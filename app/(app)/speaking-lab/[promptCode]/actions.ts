@@ -3,6 +3,7 @@
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { deleteRecording, saveRecording } from "@/lib/speaking/storage";
+import { TRANSCODED_MIME_TYPE, transcodeToOpus } from "@/lib/speaking/transcode";
 
 export type SpeakingSubmissionDraft = {
   id: string;
@@ -63,8 +64,14 @@ export async function uploadRecordingAction(
   if (file.size > MAX_RECORDING_BYTES) return { error: "Rekaman terlalu besar." };
 
   const durationSeconds = Number(formData.get("durationSeconds") ?? 0);
-  const mimeType = file.type || "audio/webm";
-  const buffer = Buffer.from(await file.arrayBuffer());
+  const originalBuffer = Buffer.from(await file.arrayBuffer());
+
+  // Fase 17 (D-046): re-encode to a much smaller voice-appropriate bitrate.
+  // Falls back to the original bytes/MIME type on any transcode failure —
+  // a failed transcode must never block a submission.
+  const transcoded = await transcodeToOpus(originalBuffer);
+  const buffer = transcoded ?? originalBuffer;
+  const mimeType = transcoded ? TRANSCODED_MIME_TYPE : file.type || "audio/webm";
   const storageKey = await saveRecording(user.id, mimeType, buffer);
 
   const recording = await prisma.speakingRecording.create({

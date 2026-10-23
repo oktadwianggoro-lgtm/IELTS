@@ -2,6 +2,71 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 17 — Keamanan: revocation token sisi server (sedang berjalan)
+
+### Ditambahkan
+
+- **Revocation JWT sisi server** — menghilangkan (bukan lagi hanya
+  mengurangi) race resurrection sign-out D-036/D-042 yang masih residual
+  ~25-30%. `User.sessionInvalidatedAt` (migrasi baru, nullable, tanpa
+  backfill) diisi lewat `lib/auth/invalidate-sessions.ts`'s
+  `invalidateSessions()` SEBELUM `signOut()` dipanggil di
+  `app/api/auth-signout/route.ts`. `auth.ts`'s `jwt` callback mengecek
+  `token.iat` terhadap timestamp ini pada setiap pemanggilan `auth()`
+  (termasuk prefetch `<Link>` lewat `proxy.ts`) dan mengembalikan `null`
+  jika token lebih lama — Auth.js lalu menghapus cookie, bukan
+  memperbaruinya, sehingga response prefetch yang terlambat tidak lagi bisa
+  menghidupkan kembali sesi. Lihat D-044 untuk detail lengkap.
+- Diverifikasi empiris: `e2e/auth.spec.ts` (4 titik sign-out per run) lolos
+  96/96 pada 8× pengulangan berturut-turut di atas production build
+  (`npm run build && npm run start`) — baseline sebelumnya ~25-30% gagal.
+
+- **Caching halaman landing (`/`)** — `app/page.tsx` sekarang
+  `force-static` (dipecah jadi Server Component tipis + Client Component
+  `components/landing/landing-content.tsx` — `force-static` ternyata
+  diam-diam tidak berpengaruh di file `"use client"`, lihat D-045).
+  `/info-ielts` dan `/privasi` SENGAJA tetap dinamis — keduanya sudah punya
+  CTA personal ("Ke Dashboard" vs "Mulai Belajar Gratis") sejak Fase 14/15
+  yang rencana awal D-008 belum perhitungkan. `lib/i18n/locale-provider.tsx`
+  sekarang resync locale dari cookie saat mount supaya cache statis ini
+  tidak mengunci semua pengunjung ke locale default.
+
+- **Pipeline transcoding audio Speaking Lab** — rekaman baru sekarang
+  di-transcode ke mono Opus/WebM 32kbps lewat `@ffmpeg-installer/ffmpeg`
+  (binary ffmpeg dibawa paket npm-nya sendiri, bukan dependency sistem —
+  lihat D-046) sebelum disimpan, lewat `lib/speaking/transcode.ts`'s
+  `transcodeToOpus()`. Rekaman ~24-26KB sebelum fase ini turun jadi ~9KB
+  untuk durasi sebanding. Rekaman yang gagal ditranskode (jarang) tetap
+  tersimpan apa adanya, tidak menggagalkan submission. Rekaman LAMA yang
+  sudah tersimpan tidak ditranskode ulang (lingkup sengaja dipersempit).
+
+- **Deployment VPS self-hosted** — `Dockerfile` (multi-stage,
+  `node:24-bookworm-slim`), `docker-compose.prod.yml` (app + Postgres;
+  Nginx tetap system service di VPS, bukan dikontainerisasi),
+  `deploy/nginx.conf.example`, dan `docs/DEPLOY.md` (panduan lengkap:
+  env production, build & run, TLS lewat certbot, update/redeploy).
+  `docker-entrypoint.sh` menjalankan `prisma migrate deploy` DAN
+  `prisma db seed` otomatis di setiap start container (lihat D-047 —
+  seeding mengisi `BandConversionTable` yang dibutuhkan skor
+  Listening/Reading, bukan cuma akun admin). Diuji sungguhan lewat
+  `docker build`/`docker run` nyata (VM Linux Docker Desktop), termasuk
+  menemukan dan memperbaiki 3 bug nyata yang hanya ketemu lewat
+  pengujian langsung (lihat D-047): `storage/` rekaman pengguna hampir
+  ikut ke-copy ke image (sekarang ada `.dockerignore`), binary ffmpeg
+  terblokir diam-diam oleh `allowScripts` npm, dan `prisma db seed`
+  gagal karena `tsx`/`lib/` tidak ada di image production.
+- **Migrasi object storage untuk rekaman** — TETAP TIDAK dikerjakan,
+  sama seperti keputusan asli D-037: tidak ada kredensial object storage
+  sungguhan di environment ini.
+
+### Lingkup fase ini (lihat D-044, D-045, D-046, D-047)
+
+- Token revocation, caching landing page, pipeline transcoding audio,
+  dan deployment VPS (Docker/Nginx/docs) sudah dikerjakan. Migrasi
+  object storage untuk rekaman TETAP TIDAK dikerjakan (lihat D-037/D-043
+  — prinsip yang sama: tidak ada kredensial sungguhan di environment
+  ini).
+
 ## Fase 16 — Infrastruktur langganan (flag + model data, bukan checkout)
 
 ### Ditambahkan

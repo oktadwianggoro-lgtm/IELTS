@@ -1,0 +1,26 @@
+# Rebuilt inside the image — never copy host artifacts in.
+/node_modules
+/.next/
+/out/
+
+# User-uploaded speaking recordings — private audio (Master Prompt §8.8).
+# Docker COPY does not respect .gitignore, so this needs its own entry:
+# without it, `docker build` would bake every recording on this machine
+# into the image. Production storage is a volume mount — see docs/DEPLOY.md.
+/storage/
+
+# Secrets — passed as runtime environment variables, never baked into an
+# image layer.
+.env*
+!.env.example
+
+# Dev-only / CI artifacts, not needed to build or run the app.
+/coverage
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+*.tsbuildinfo
+.git
+.claude/
+docker-compose.dev.yml

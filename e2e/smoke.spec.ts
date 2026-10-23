@@ -35,6 +35,24 @@ test("a not-yet-built section honestly says so instead of faking content", async
   await expect(page.getByText(/segera tersedia/i)).toBeVisible();
 });
 
+test("landing page (statically cached since Fase 17/D-045) still honors a previously chosen locale cookie", async ({
+  page,
+}) => {
+  // app/page.tsx is `force-static`, which makes getServerLocale()'s
+  // cookies() read return empty during prerendering — the server-rendered
+  // HTML is always Indonesian. LocaleProvider's mount-time cookie resync
+  // must correct this client-side, or a returning English-locale visitor
+  // would see Indonesian on every fresh load of "/".
+  await page.goto("/");
+  await page.evaluate(() => {
+    document.cookie = "locale=en; path=/; max-age=31536000; samesite=lax";
+  });
+  await page.reload();
+  await expect(
+    page.getByText("An IELTS learning platform from basics to mastery"),
+  ).toBeVisible();
+});
+
 test("language toggle switches dashboard copy to English", async ({ page }) => {
   // The dashboard greets a named user with "Halo, {name}!" instead of the
   // dictionary's generic welcome title, so assert on body copy that stays

@@ -52,6 +52,28 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       if (user) {
         token.id = user.id as string;
         token.role = (user as { role?: Role }).role ?? "STUDENT";
+        return token;
+      }
+
+      // Revocation check (Fase 17 — closes the D-036/D-042 sign-out race
+      // instead of just narrowing it). `proxy.ts` invokes this jwt callback
+      // on every navigation, re-signing the cookie with a fresh `iat`
+      // (jose's `encode()` always calls `.setIssuedAt()`). A cookie's `iat`
+      // therefore reflects when THIS specific cookie value was minted, which
+      // never changes afterward — so comparing it against a DB timestamp set
+      // at sign-out time reliably identifies any cookie minted before that
+      // sign-out, including ones already in flight (e.g. sidebar prefetches)
+      // when it happened. Returning `null` makes Auth.js clear the cookie
+      // instead of refreshing it, so a resurrecting response is no longer
+      // possible even if it lands after the sign-out response.
+      if (typeof token.id === "string" && typeof token.iat === "number") {
+        const dbUser = await prisma.user.findUnique({
+          where: { id: token.id },
+          select: { sessionInvalidatedAt: true },
+        });
+        if (!dbUser || (dbUser.sessionInvalidatedAt && token.iat * 1000 < dbUser.sessionInvalidatedAt.getTime())) {
+          return null;
+        }
       }
       return token;
     },

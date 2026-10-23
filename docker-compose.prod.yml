@@ -1,0 +1,50 @@
+name: success-ielts
+
+# Production: app + Postgres only. Nginx is NOT containerized here — it
+# runs as a system service on the VPS in front of this, terminating TLS
+# and reverse-proxying to the app port (see docs/DEPLOY.md and
+# deploy/nginx.conf.example). Single-instance by design (one VPS, one app
+# container) — none of the multi-instance concerns from Next.js's
+# self-hosting guide (shared cache handler, Server Actions encryption key
+# sync, deploymentId) apply; adding them now would be solving a scaling
+# problem this deployment doesn't have.
+services:
+  app:
+    build:
+      context: .
+      args:
+        # Leave unset on a real VPS. Only needed on a network with
+        # TLS-inspecting proxies (see Dockerfile).
+        NODE_OPTIONS: ${NODE_OPTIONS:-}
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:3000:3000" # Nginx (on the host) reaches this via localhost; never expose 3000 directly to the internet.
+    volumes:
+      - success_ielts_storage:/app/storage
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    # No published port — only `app` on the compose network can reach it.
+    volumes:
+      - success_ielts_pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  success_ielts_pg_data:
+  success_ielts_storage:

@@ -1,7 +1,13 @@
 "use client";
 
-import { createContext, useCallback, useContext, useMemo, useState } from "react";
-import { LOCALE_COOKIE, dictionary, type Dictionary, type Locale } from "./dictionary";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { LOCALE_COOKIE, dictionary, locales, type Dictionary, type Locale } from "./dictionary";
+
+function readLocaleCookie(): Locale | null {
+  const match = document.cookie.match(new RegExp(`(?:^|; )${LOCALE_COOKIE}=([^;]+)`));
+  const value = match?.[1];
+  return locales.includes(value as Locale) ? (value as Locale) : null;
+}
 
 type LocaleContextValue = {
   locale: Locale;
@@ -23,6 +29,22 @@ export function LocaleProvider({
   children: React.ReactNode;
 }) {
   const [locale, setLocaleState] = useState<Locale>(initialLocale);
+
+  // Fase 17 (D-045): app/page.tsx is now `force-static`, which makes the
+  // root layout's getServerLocale() read cookies() as empty, so
+  // `initialLocale` is always defaultLocale for that page regardless of the
+  // visitor's actual preference. Correct it once, client-side, right after
+  // mount — a no-op (no re-render) whenever the cookie already agrees.
+  useEffect(() => {
+    const cookieLocale = readLocaleCookie();
+    if (cookieLocale && cookieLocale !== locale) {
+      // One-time sync from document.cookie, an external source unreadable
+      // during SSR; idempotent (empty deps, cookie already agrees after).
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setLocaleState(cookieLocale);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount only
+  }, []);
 
   const setLocale = useCallback((next: Locale) => {
     setLocaleState(next);

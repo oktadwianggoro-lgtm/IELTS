@@ -1269,3 +1269,268 @@ docker-compose.dev.yml up -d` untuk pengembangan lokal, sesuai stack Master
   `Subscription` asli lewat webhook gateway (bukan ditulis langsung dari
   klien), (3) `PAYMENTS_ENABLED` baru dibalik ke `true` setelah (1) dan (2)
   teruji end-to-end.
+
+## Fase 17
+
+### D-044: Revocation JWT lewat kolom `User.sessionInvalidatedAt`, dicek di `jwt` callback terhadap `token.iat`
+
+- **Keputusan (lingkup):** Dari seluruh item yang ditunda ke Fase 17 di
+  dokumen ini (lihat ringkasan di D-043's "Tinjau ulang" dan referensi
+  "Fase 17" lainnya: caching halaman publik, pipeline `ffmpeg`, migrasi
+  object storage, deployment VPS/Nginx + `docs/DEPLOY.md`), pengguna
+  memilih HANYA token revocation untuk dikerjakan sekarang — pola
+  konfirmasi lingkup yang sama seperti D-043.
+- **Keputusan (mekanisme):** Kolom baru `User.sessionInvalidatedAt`
+  (`DateTime?`, nullable, tanpa backfill — user lama otomatis `null` berarti
+  "belum pernah di-revoke", pola sama dengan D-043's `Subscription`).
+  `lib/auth/invalidate-sessions.ts`'s `invalidateSessions(userId)` menulis
+  `new Date()` ke kolom ini, dipanggil di `app/api/auth-signout/route.ts`
+  SEBELUM `signOut()` — bukan sesudah — supaya jendela antara tulis-DB dan
+  cookie benar-benar terhapus seminimal mungkin. `auth.ts`'s `jwt` callback,
+  pada setiap pemanggilan LANJUTAN (bukan sign-in awal — saat itu `token.iat`
+  belum ada), query `sessionInvalidatedAt` dan mengembalikan `null` jika
+  `token.iat * 1000 < sessionInvalidatedAt.getTime()`, atau jika user sudah
+  tidak ada sama sekali (fail closed, sekaligus menutup jalur
+  `app/api/account/delete/route.ts` tanpa perlu kode tambahan di sana).
+- **Mengapa `token.iat` bisa dipercaya sebagai "kapan cookie ini diterbitkan"
+  walau di-resign tiap request:** `@auth/core`'s `jwt.encode()` memanggil
+  jose's `.setIssuedAt()` tanpa argumen pada SETIAP re-encode (termasuk
+  refresh sliding-session yang dipicu `proxy.ts` di setiap navigasi — akar
+  masalah D-036/D-042). Ini terlihat seperti membuat `iat` tidak berguna
+  untuk revocation, tapi sebenarnya sebaliknya: `token` yang MASUK ke
+  callback adalah hasil decode cookie yang DIBAWA request itu — nilai
+  `iat`-nya dipatok saat cookie tersebut TERAKHIR di-encode (response
+  sebelumnya), bukan saat callback berjalan sekarang. Begitu
+  `sessionInvalidatedAt` ditulis, encode berikutnya untuk user itu tidak
+  akan terjadi lagi (selalu `null`) sampai login baru — jadi tidak ada
+  cookie ber-`iat` lebih baru dari `sessionInvalidatedAt` yang bisa eksis
+  untuk sesi lama, termasuk prefetch yang sedang in-flight saat sign-out
+  diklik.
+- **Mengapa ini menutup race, bukan hanya mengurangi:** `proxy.ts` (lihat
+  `handleAuth` di `next-auth/lib/index.js`) meneruskan SEMUA `Set-Cookie`
+  dari pemanggilan sesi internal ke response navigasi/prefetch, baik token
+  valid maupun `null`. Sebelum fase ini, prefetch yang lambat membawa
+  Set-Cookie yang MEREFRESH cookie lama (menghidupkan kembali sesi) jika
+  tiba setelah response sign-out. Sekarang, begitu `sessionInvalidatedAt`
+  tertulis, prefetch manapun — tiba sebelum atau sesudah — membawa
+  Set-Cookie yang MENGHAPUS cookie, karena `jwt` callback-nya juga
+  mengembalikan `null`. Kedua response yang bersaing sekarang sama-sama
+  "hapus", bukan satu "refresh" lawan satu "hapus".
+- **Diverifikasi empiris:** `e2e/auth.spec.ts` (4 titik sign-out: full happy
+  path, onboarding skip, role-based access, dan test lain yang melalui
+  helper `signOut()`) dijalankan 8× berturut-turut di atas production build
+  (`npm run build && npm run start`, kondisi yang sama dipakai D-036/D-042
+  untuk mereproduksi race) — 96/96 lolos. Baseline sebelum fase ini adalah
+  ~25-30% gagal pada metodologi yang sama persis (lihat D-042).
+- **Trade-off diterima:** Setiap pemanggilan `jwt` callback LANJUTAN
+  sekarang melakukan satu query DB (`findUnique` 1 kolom) — menambah
+  latency kecil ke setiap navigasi terautentikasi. Diterima karena ini
+  persis mekanisme yang diminta sejak D-036 ("token versioning/revocation
+  check di callback jwt, cek field seperti invalidatedAt terhadap DB") dan
+  skala proyek ini (bukan traffic tinggi) membuat trade-off ini wajar.
+- **Efek samping disengaja:** `invalidateSessions()` me-revoke SEMUA sesi
+  user itu di semua device, bukan hanya sesi yang sedang sign-out. Untuk
+  aplikasi ini (umumnya satu sesi aktif per user) ini konsisten dengan
+  semantik "Keluar" yang pengguna harapkan, dan cocok dengan kata
+  "invalidatedAt" yang sudah disebut eksplisit di D-036/D-042 sebagai
+  mekanisme yang dimaksud.
+- **Tinjau ulang:** Item Fase 17 lain (caching halaman publik, `ffmpeg`,
+  object storage, deployment VPS/Nginx + `docs/DEPLOY.md`) masih menunggu
+  arahan lingkup pengguna selanjutnya — lihat CHANGELOG.md Fase 17.
+
+### D-045: Landing page (`/`) di-cache statis; `/info-ielts` dan `/privasi` TETAP dinamis (regresi dari rencana awal D-008)
+
+- **Keputusan:** Dari dua kandidat yang disebut D-008 ("halaman non-personal:
+  landing, Info IELTS"), HANYA `/` yang dibuat statis sekarang
+  (`export const dynamic = "force-static"` di `app/page.tsx`). `/info-ielts`
+  dan `/privasi` TETAP dinamis — rencana awal D-008 sudah basi karena kedua
+  halaman itu, sejak Fase 14/15, memanggil `getSession()` untuk menampilkan
+  CTA personal ("Ke Dashboard" vs "Mulai Belajar Gratis"). `force-static`
+  membuat `cookies()` mengembalikan nilai kosong untuk SELURUH route
+  (termasuk di `getSession()`/`auth()`), yang berarti setiap pengunjung —
+  termasuk yang sedang login — akan selalu melihat "Mulai Belajar Gratis",
+  menyalahi prinsip proyek ini soal tidak menyesatkan status login/fitur
+  (lihat D-035). Membangun ulang CTA itu jadi client-side (fetch session
+  lewat endpoint baru) ditolak: proyek ini konsisten memakai `auth()`/
+  `getSession()` sisi server di semua tempat lain, dan menambah pola baru
+  hanya untuk CTA kosmetik di dua halaman melanggar "jangan menambah
+  abstraksi di luar yang benar-benar diperlukan".
+- **Temuan teknis penting:** `export const dynamic = "force-static"` TIDAK
+  berpengaruh sama sekali — tanpa error maupun warning — ketika diekspor
+  dari file `"use client"`, walau dari komponen SERVER file yang sama persis
+  (dengan root layout yang sama, yang memanggil `cookies()` untuk locale)
+  berhasil menjadi statis. Diverifikasi empiris dengan route percobaan
+  (`app/page.tsx` sebagai Server Component → `○ Static`; diubah jadi
+  `"use client"` dengan isi identik → `ƒ Dynamic`, tanpa pesan apa pun yang
+  menjelaskan kenapa). `app/page.tsx` (sebelumnya client component karena
+  memakai `useLocale()`) dipecah: `app/page.tsx` jadi Server Component tipis
+  yang HANYA mengekspor `dynamic` dan merender `LandingContent`
+  (`components/landing/landing-content.tsx`, client component berisi
+  seluruh markup/interaktivitas aslinya, dipindah apa adanya).
+- **Efek samping yang diperbaiki sekaligus:** Karena `force-static` membuat
+  `getServerLocale()` membaca cookie locale sebagai kosong, HTML yang
+  di-cache selalu memakai `defaultLocale` ("id") terlepas dari preferensi
+  pengunjung. `lib/i18n/locale-provider.tsx`'s `LocaleProvider` sekarang
+  melakukan resync SATU KALI dari `document.cookie` saat mount (no-op/tanpa
+  render ulang jika cookie sudah sama) untuk mengoreksi ini — berlaku di
+  SEMUA halaman (bukan hanya `/`), bukan cuma untuk kasus ini. Pola
+  `setState` dalam `useEffect` ini sengaja dikecualikan dari
+  `react-hooks/set-state-in-effect` (satu-satunya cara membaca
+  `document.cookie`, yang tidak tersedia saat SSR).
+- **Diverifikasi:** `npm run build` menunjukkan `/` sebagai `○ (Static)`;
+  `e2e/smoke.spec.ts` (test baru: cookie locale `en` diset manual, lalu
+  reload `/` — teks Inggris tetap tampil walau halaman di-cache) dan
+  `e2e/accessibility.spec.ts` lolos di atas production build.
+- **Tinjau ulang:** Jika personalisasi CTA di `/info-ielts`/`/privasi`
+  pernah dianggap tidak penting dibanding performa, pertimbangkan
+  menghapus CTA personal itu (bukan membuatnya client-side) supaya kedua
+  halaman itu bisa ikut `force-static` dengan jujur.
+
+### D-046: Pipeline transcoding audio Speaking Lab lewat `@ffmpeg-installer/ffmpeg` (binary via npm, bukan dependency sistem)
+
+- **Keputusan (mekanisme binary):** D-037/D-042 menyebut pipeline `ffmpeg`
+  "ditambahkan saat Fase 17 (deployment)", mengisyaratkan ffmpeg sebagai
+  paket sistem yang diinstal di VPS. Sebagai gantinya dipakai
+  `@ffmpeg-installer/ffmpeg` — paket npm yang membawa binary ffmpeg statis
+  per-platform (win32/linux/darwin x64/arm) di dalam tarball-nya sendiri
+  (bukan postinstall yang men-download dari internet). Alasan: environment
+  development ini TIDAK punya ffmpeg sistem terpasang (diverifikasi:
+  `ffmpeg -version` gagal, `command not found`) — paket npm membuat
+  pipeline ini bisa ditulis DAN diverifikasi benar-benar jalan sekarang,
+  bukan ditulis buta lalu "dipercaya akan jalan nanti di VPS". Efek
+  samping yang diinginkan: deployment VPS (Fase 17 lanjutan) tidak perlu
+  langkah `apt-get install ffmpeg` sama sekali — satu dependency sistem
+  lebih sedikit untuk disiapkan.
+- **Keputusan (parameter encoding):** `lib/speaking/transcode.ts`'s
+  `transcodeToOpus()` selalu meng-encode ulang ke mono, Opus/WebM, 32kbps
+  (`ffmpeg -vn -ac 1 -c:a libopus -b:a 32k -f webm`) — TERLEPAS dari format
+  input (`components/speaking/speaking-prompt-workspace.tsx` memakai
+  `MediaRecorder` default browser, biasanya webm/opus tapi tidak dijamin
+  sama di semua browser). Menyamakan output ke satu format dikenal
+  menyederhanakan semuanya: `mimeType` yang disimpan di DB sekarang selalu
+  `TRANSCODED_MIME_TYPE` ("audio/webm;codecs=opus"), bukan `file.type` dari
+  klien (yang sebelumnya dipercaya mentah-mentah). Mono + 32kbps dipilih
+  karena ini suara bicara untuk self-assessment, bukan transkripsi presisi
+  tinggi atau musik.
+- **Keputusan (kegagalan transcode):** Jika `transcodeToOpus()`
+  mengembalikan `null` (ffmpeg gagal apa pun sebabnya — file korup, dll.),
+  `uploadRecordingAction` jatuh ke bytes ASLI (bukan menolak upload) —
+  "fitur nice-to-have gagal" tidak boleh menggagalkan alur inti
+  (menyimpan rekaman jawaban siswa), konsisten dengan prinsip proyek ini
+  soal tidak membangun hal setengah-matang yang bisa memblokir pengguna.
+- **Masalah build & perbaikan:** `@ffmpeg-installer/ffmpeg`'s `index.js`
+  melakukan `require()` dinamis untuk memilih paket binary per-platform —
+  bundler Next.js gagal build karena tidak bisa menganalisis path dinamis
+  itu secara statis ("Module not found"). Diperbaiki dengan
+  `serverExternalPackages: ["@ffmpeg-installer/ffmpeg"]` di
+  `next.config.ts`, yang membuat Next memakai `require()` Node asli untuk
+  paket ini bukan membundlenya.
+- **Diverifikasi:** `tests/unit/speaking-transcode.test.ts` (sintesis WAV
+  sine-wave 2 detik lewat ffmpeg `lavfi`, lalu assert output valid
+  WebM/Opus dan lebih kecil dari input; serta input sampah mengembalikan
+  `null`, bukan throw) dan `e2e/speaking-lab.spec.ts` (alur rekam-mic-asli
+  penuh) lolos di atas production build. Dicek langsung ke DB: rekaman
+  baru dari E2E run ini tersimpan ~8.9KB dengan `mimeType`
+  "audio/webm;codecs=opus", dibanding ~24-26KB untuk rekaman lama sebelum
+  fase ini (mimeType "audio/webm" polos).
+- **TIDAK dikerjakan (lingkup sengaja dipersempit):** Transkoding ulang
+  rekaman LAMA yang sudah tersimpan sebelum fase ini — hanya upload BARU
+  yang ditranskode. Backfill retroaktif ditolak untuk alasan yang sama
+  dengan D-043/D-039: tidak ada manfaat nyata (rekaman lama tetap valid
+  dan bisa diputar, cuma lebih besar) dibanding risiko memproses ulang
+  seluruh data pengguna yang sudah berjalan benar.
+- **Tinjau ulang:** Jika volume rekaman membesar signifikan, pertimbangkan
+  memindahkan transcoding dari sinkron-dalam-request ke job
+  antrian/background (saat ini diterima karena durasi rekaman dibatasi
+  ≤150 detik dan transcoding selesai dalam hitungan detik).
+
+### D-047: Docker image untuk deployment VPS — glibc bukan alpine, `next start` biasa bukan `output: standalone`, dan tiga bug nyata yang hanya ketemu lewat `docker build`/`docker run` sungguhan
+
+- **Keputusan (base image):** `node:24-bookworm-slim` (Debian, glibc) —
+  BUKAN `node:24-alpine` (musl). Alasan: binary ffmpeg bawaan
+  `@ffmpeg-installer/ffmpeg` (D-046) adalah build statis yang tidak
+  dijamin jalan di musl libc. VPS/Docker host produksi juga lazimnya
+  glibc-based, jadi ini sekaligus mencocokkan target asli, bukan cuma
+  workaround.
+- **Keputusan (TIDAK memakai `output: "standalone"`):** Dicoba dulu
+  (pola Docker Next.js yang biasa direkomendasikan untuk image lebih
+  kecil), lalu DIBATALKAN setelah diuji: standalone butuh `prisma` CLI +
+  dependency-nya sendiri untuk `prisma migrate deploy`/`db seed` saat
+  container start, dan tracing `@vercel/nft` tidak otomatis menyertakan
+  itu (hanya menyertakan apa yang benar-benar di-`import`/`require` oleh
+  kode aplikasi, bukan CLI yang dipanggil terpisah lewat `npx`).
+  Memecahkan ini butuh hand-picking subtree `node_modules/prisma` dari
+  stage builder — rapuh dan sulit diverifikasi penuh. Karena `prisma`
+  CLI sudah berupa `dependencies` biasa (bukan `devDependencies`) di
+  `package.json`, `npm ci --omit=dev` di stage runner membawanya otomatis
+  tanpa trik apa pun. Trade-off: image lebih besar dari standalone —
+  diterima karena target satu VPS, bukan fleet/k8s yang peduli ukuran
+  image untuk scaling cepat.
+- **Temuan 1 (serius) — `storage/` HAMPIR ikut ke-copy ke image:**
+  Mencoba `output: "standalone"` sempat menunjukkan `.next/standalone/storage/`
+  berisi REKAMAN ASLI dari mesin dev ini (audio Speaking Lab sungguhan).
+  `.gitignore` melindungi commit git, TAPI `docker build`/`COPY` tidak
+  membaca `.gitignore` sama sekali — tanpa `.dockerignore` terpisah, setiap
+  `docker build` di laptop manapun yang punya folder `storage/` terisi
+  akan membocorkan rekaman suara pengguna ke dalam image. `.dockerignore`
+  baru ditambahkan khusus karena temuan ini, dengan komentar yang
+  menjelaskan risikonya secara eksplisit — bukan sekadar menyalin daftar
+  `.gitignore` tanpa berpikir.
+- **Temuan 2 — npm `allowScripts` memblokir postinstall ffmpeg secara
+  diam-diam:** `npm ci` di stage runner mencetak warning "1 package has
+  install scripts not yet covered by allowScripts" untuk
+  `@ffmpeg-installer/linux-x64`'s `chmod u+x ffmpeg`. Binary-nya kebetulan
+  SUDAH executable dari tarball npm (diverifikasi: `ls -la` di dalam
+  container menunjukkan `-rwxr-xr-x`), jadi tidak gagal — tapi mengandalkan
+  kebetulan itu rapuh. Diperbaiki dengan menambah
+  `@ffmpeg-installer/linux-x64@4.1.0` dan `@ffmpeg-installer/win32-x64@4.1.0`
+  ke `allowScripts` di `package.json`, bukan membiarkan warning itu.
+- **Temuan 3 — `tsx` sebagai `devDependency` membuat `prisma db seed` gagal
+  di production image:** `prisma7.config.ts`'s `migrations.seed: "tsx
+  prisma/seed.ts"` butuh `tsx` di runtime; stage runner sengaja hanya
+  `npm ci --omit=dev`, jadi `tsx` tidak ada. Dipindah dari
+  `devDependencies` ke `dependencies` — `tsx` juga dipakai
+  `content:import`/`content:validate` yang relevan dijalankan di
+  production (menambah/mengubah konten lewat CMS JSON, lihat Fase 2).
+- **Temuan 4 — `prisma/seed.ts` butuh source `lib/` mentah, bukan cuma
+  `.next`:** Dijalankan langsung lewat `tsx` (bukan lewat bundler Next),
+  jadi `require("../lib/auth/password")`-nya gagal `MODULE_NOT_FOUND`
+  sampai `lib/` (dan `tsconfig.json`, untuk resolusi path `tsx`) ikut
+  di-copy ke stage runner — `.next`'s hasil build tidak cukup karena itu
+  sudah ter-bundle/minified, bukan file mentah yang bisa di-`require`
+  terpisah oleh proses lain.
+- **Keputusan (seed otomatis tiap start, bukan manual):** Awalnya
+  `docker-entrypoint.sh` HANYA menjalankan `prisma migrate deploy`,
+  dengan asumsi seeding adalah langkah manual/opsional. Salah: membaca
+  ulang `prisma/seed.ts` menunjukkan ia juga mengisi
+  `BandConversionTable`/`Achievement`/`OfficialResource` — bukan cuma
+  akun admin — dan tanpa `BandConversionTable` terisi, konversi raw-to-
+  band Listening/Reading tidak punya baris untuk dibaca sama sekali.
+  Karena seluruh `seed.ts` aman diulang (upsert-by-code, atau
+  delete+recreate tabel yang tidak punya FK dari tempat lain — lihat
+  komentar di `seedBandConversionTable()`), `docker-entrypoint.sh`
+  sekarang menjalankan `prisma migrate deploy` DAN `prisma db seed` pada
+  setiap start container, bukan sekali manual.
+- **Diverifikasi end-to-end (bukan hanya `docker build` sukses):**
+  Docker Desktop di mesin ini memakai VM Linux sungguhan
+  (`docker version` → `linux/amd64`), jadi diuji sungguhan: build image,
+  jalankan dengan Postgres container terpisah yang baru (bukan DB dev
+  yang dipakai sehari-hari), migrasi otomatis jalan, seed otomatis jalan
+  (`[seed] Admin user ready`, `Band conversion table ready: 44 rows`,
+  dst.), proses berjalan sebagai user non-root (`nextjs`, bukan `root`),
+  `storage/` bisa ditulis oleh user itu, landing page ter-cache statis
+  (`Cache-Control: s-maxage=31536000`, konsisten dengan D-045), route
+  terproteksi redirect ke `/login` dengan benar, dan Prisma Client
+  (query compiler WASM, bukan binary native) jalan terhadap DB
+  sungguhan. Semua container/image/network test dihapus setelah
+  verifikasi selesai.
+- **TIDAK dikerjakan:** Nginx TIDAK dikontainerisasi (jalan sebagai
+  system service di VPS — lihat `docker-compose.prod.yml`'s komentar
+  dan `docs/DEPLOY.md`); backup otomatis, monitoring/alerting, dan
+  multi-instance/horizontal scaling SENGAJA tidak dibangun — lihat
+  `docs/DEPLOY.md`'s bagian "What this deliberately does NOT cover".
+- **Tinjau ulang:** Jika suatu saat butuh image lebih kecil (bukan cuma
+  alasan estetika), `output: "standalone"` bisa dicoba lagi — kali ini
+  dengan rencana jelas untuk membawa `prisma` CLI (copy
+  `node_modules/prisma` + dependency-nya dari stage builder secara
+  eksplisit) alih-alih mengandalkan tracing otomatis.

@@ -33,6 +33,12 @@ model User {
   /// Null when the user only ever signs in via an OAuth provider.
   passwordHash  String?
   role          Role      @default(STUDENT)
+  /// Set on sign-out/account changes; checked in auth.ts's jwt callback
+  /// against the token's `iat` to revoke JWTs minted before this moment.
+  /// Null means "never invalidated" (no backfill needed — see D-043 for the
+  /// same no-backfill pattern). Closes the remaining D-036/D-042 sign-out
+  /// race instead of just narrowing it.
+  sessionInvalidatedAt DateTime?
 
   accounts            Account[]
   sessions            Session[]

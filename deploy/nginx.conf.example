@@ -1,0 +1,42 @@
+# Template reverse-proxy config for Success IELTS. Copy to
+# /etc/nginx/sites-available/success-ielts, replace YOUR_DOMAIN, symlink
+# into sites-enabled, then point certbot at it (see docs/DEPLOY.md).
+#
+# Why each non-obvious line is here:
+# - Host/X-Forwarded-* MUST be forwarded correctly: auth.ts sets
+#   `trustHost: true` because this app is self-hosted (not Vercel), which
+#   makes NextAuth trust whatever Host header it receives instead of a
+#   fixed AUTH_URL (D-015). An Nginx in front that does NOT forward the
+#   real Host would make auth silently build callback/redirect URLs from
+#   the wrong origin.
+# - proxy_buffering off: Next.js streams Suspense boundaries; buffering
+#   would hold the whole response until complete, defeating streaming
+#   (see Next.js's self-hosting guide, "Streaming and Suspense").
+# - client_max_body_size: Speaking Lab uploads are capped at 15MB
+#   server-side (MAX_RECORDING_BYTES) — Nginx's own default (1MB) would
+#   reject a valid upload before it even reaches the app.
+
+server {
+    listen 80;
+    server_name YOUR_DOMAIN;
+
+    # certbot --nginx (Let's Encrypt) rewrites this block to add the
+    # certificate/key and a 80->443 redirect; run it after this file is in
+    # place rather than hand-editing TLS directives here.
+
+    client_max_body_size 16m;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_http_version 1.1;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Forwarded-Host $host;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Real-IP $remote_addr;
+
+        proxy_buffering off;
+        proxy_read_timeout 90s;
+    }
+}
