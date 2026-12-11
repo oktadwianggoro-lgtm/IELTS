@@ -1,0 +1,216 @@
+{
+  "code": "LISTENING-S3-002",
+  "title": "Planning a Research Project on Canteen Food Waste",
+  "section": "SECTION_3",
+  "level": "B2",
+  "accent": "American (synthesized)",
+  "difficulty": 4,
+  "audioFile": "listening-s3-002.wav",
+  "durationSeconds": 270,
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun. Dua pembicara (Maya dan Josh).",
+  "script": [
+    { "speaker": "Maya", "text": "Hi Josh. Thanks for staying behind. I thought we should sort out the plan for our food waste project before the weekend." },
+    { "speaker": "Josh", "text": "Good idea. Did you see the email from Dr Patel this morning? She's changed a couple of things." },
+    { "speaker": "Maya", "text": "I only had a quick look. The length is different, isn't it?" },
+    { "speaker": "Josh", "text": "Yes. It was supposed to be two thousand five hundred words, but she's increased it to three thousand, because she wants a proper section on methodology." },
+    { "speaker": "Maya", "text": "Three thousand. OK. And the deadline? I've got the fourteenth of March written down." },
+    { "speaker": "Josh", "text": "That's changed too. Because of the extra words, she's given everyone another week, so it's now the twenty-first." },
+    { "speaker": "Maya", "text": "That's a relief. Now, what did she say about our proposal? I know she wasn't completely happy with it." },
+    { "speaker": "Josh", "text": "Well, she said our sources were fine, and she had no concerns about ethics. Her main point was that our research question was far too broad. Looking at food waste across the whole university just isn't realistic in six weeks." },
+    { "speaker": "Maya", "text": "So we focus on one place. What about the main canteen in the Student Union? It serves the most meals." },
+    { "speaker": "Josh", "text": "Agreed. Now, method. Originally we said we'd do an online questionnaire, asking students how much food they usually leave." },
+    { "speaker": "Maya", "text": "I've been having doubts about that. People always say response rates for online surveys are low." },
+    { "speaker": "Josh", "text": "True, but we could deal with that by offering a prize draw. I think the bigger problem is that people don't report their own behaviour accurately. If you ask someone whether they waste food, they'll tell you what sounds good, not what they actually do." },
+    { "speaker": "Maya", "text": "Exactly. So instead of asking people, we measure the waste directly. We could weigh what's left on the plates when trays are returned." },
+    { "speaker": "Josh", "text": "Yes, that should be our main source of data. Then maybe a few short interviews with students afterwards, just to find out why they left food. But the weighing comes first." },
+    { "speaker": "Maya", "text": "Fine. We'll need permission from the catering manager, though. Shall I contact her? I used to work in the canteen on Saturdays, so I know her quite well." },
+    { "speaker": "Josh", "text": "I was going to offer, but it makes more sense for you to do it. In that case, I'll set up the spreadsheet for recording the weights. I've used one for my statistics module, so I can adapt that." },
+    { "speaker": "Maya", "text": "Perfect. And what about the literature review? It's quite a big job." },
+    { "speaker": "Josh", "text": "Let's divide it. You look at studies on why people waste food, and I'll look at studies on ways to reduce it. Then we'll write it up together." },
+    { "speaker": "Maya", "text": "Sounds fair. Now, when do we start collecting data? I was thinking next Monday." },
+    { "speaker": "Josh", "text": "Next Monday is a bank holiday, remember? The canteen will be closed." },
+    { "speaker": "Maya", "text": "Oh, of course. Tuesday, then?" },
+    { "speaker": "Josh", "text": "Tuesday's fine. We can collect for five days, Tuesday to Saturday, which should give us enough data." },
+    { "speaker": "Maya", "text": "Actually, I'm not sure about Saturday. Hardly anyone eats there at weekends." },
+    { "speaker": "Josh", "text": "Good point. Let's do Tuesday to Friday then, and add the following Monday instead, so we still have five days." },
+    { "speaker": "Maya", "text": "Great. One last thing. Dr Patel mentioned an earlier study at another university that we could compare with ours. Do you remember what she said about it?" },
+    { "speaker": "Josh", "text": "She said it was useful, but its main weakness was that the sample size was too small. They only looked at about forty meals, so we can't rely too heavily on their results." },
+    { "speaker": "Maya", "text": "OK, I'll note that down. Right, I'll email the catering manager this afternoon." }
+  ],
+  "questions": [
+    {
+      "code": "LISTENING-S3-002-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Word limit for the project: ____ words",
+        "instructions": "Tulis SEBUAH ANGKA."
+      },
+      "answerKey": "3000",
+      "acceptedAnswers": ["3,000", "three thousand", "3 000"],
+      "explanation": "Awalnya 2.500 kata (distraktor), lalu dinaikkan: \"she's increased it to three thousand\".",
+      "evidence": "Josh: \"It was supposed to be two thousand five hundred words, but she's increased it to three thousand...\"",
+      "topics": ["education", "academic-discussion"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S3-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "New deadline: ____ March",
+        "instructions": "Tulis SATU KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "21",
+      "acceptedAnswers": ["21st", "twenty-first", "the 21st", "the twenty-first"],
+      "explanation": "Maya mencatat tanggal 14 Maret, tetapi tenggat diundur seminggu: \"so it's now the twenty-first\".",
+      "evidence": "Josh: \"she's given everyone another week, so it's now the twenty-first.\"",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S3-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What was the tutor's main criticism of the students' proposal?"
+      },
+      "options": [
+        { "id": "A", "text": "The sources were unreliable." },
+        { "id": "B", "text": "The research question was too broad." },
+        { "id": "C", "text": "The project raised ethical problems." }
+      ],
+      "answerKey": "B",
+      "explanation": "Dr Patel menilai sumber \"fine\" dan tidak ada masalah etika, jadi A dan C salah. \"Her main point was that our research question was far too broad.\"",
+      "evidence": "Josh: \"she said our sources were fine, and she had no concerns about ethics. Her main point was that our research question was far too broad.\"",
+      "topics": ["education", "academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S3-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "According to Josh, what is the bigger problem with an online questionnaire?"
+      },
+      "options": [
+        { "id": "A", "text": "Too few students would reply to it." },
+        { "id": "B", "text": "Students would not describe their behaviour accurately." },
+        { "id": "C", "text": "It would take too long to design." }
+      ],
+      "answerKey": "B",
+      "explanation": "Maya menyebut response rate rendah, tetapi Josh berkata itu bisa diatasi dengan undian berhadiah; \"the bigger problem is that people don't report their own behaviour accurately\". Jadi B, bukan A. Waktu desain (C) tidak dibahas.",
+      "evidence": "Josh: \"we could deal with that by offering a prize draw. I think the bigger problem is that people don't report their own behaviour accurately.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "LISTENING-S3-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What will be the students' main source of data?"
+      },
+      "options": [
+        { "id": "A", "text": "Interviews with students" },
+        { "id": "B", "text": "Weighing food left on plates" },
+        { "id": "C", "text": "Records kept by the catering staff" }
+      ],
+      "answerKey": "B",
+      "explanation": "Josh: menimbang sisa makanan \"should be our main source of data\". Wawancara hanya tambahan (\"maybe a few short interviews... But the weighing comes first\"). Catatan staf katering tidak disebut.",
+      "evidence": "Josh: \"Yes, that should be our main source of data. Then maybe a few short interviews... But the weighing comes first.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S3-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Contacting the catering manager",
+        "instructions": "Siapa yang akan mengerjakan tugas ini? Pilih A, B, atau C."
+      },
+      "options": [
+        { "id": "A", "text": "A. Maya" },
+        { "id": "B", "text": "B. Josh" },
+        { "id": "C", "text": "C. both Maya and Josh" }
+      ],
+      "answerKey": "A",
+      "explanation": "Maya menawarkan diri karena pernah bekerja di kantin dan mengenal manajernya. Josh sebenarnya ingin menawarkan diri (\"I was going to offer\"), tetapi setuju Maya yang menghubungi. Jadi A.",
+      "evidence": "Josh: \"I was going to offer, but it makes more sense for you to do it.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S3-002-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Setting up the spreadsheet for the data",
+        "instructions": "Siapa yang akan mengerjakan tugas ini? Pilih A, B, atau C."
+      },
+      "options": [
+        { "id": "A", "text": "A. Maya" },
+        { "id": "B", "text": "B. Josh" },
+        { "id": "C", "text": "C. both Maya and Josh" }
+      ],
+      "answerKey": "B",
+      "explanation": "Josh: \"I'll set up the spreadsheet for recording the weights\", karena ia sudah pernah memakai spreadsheet serupa di modul statistik.",
+      "evidence": "Josh: \"In that case, I'll set up the spreadsheet for recording the weights.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S3-002-Q8",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Writing the literature review",
+        "instructions": "Siapa yang akan mengerjakan tugas ini? Pilih A, B, atau C."
+      },
+      "options": [
+        { "id": "A", "text": "A. Maya" },
+        { "id": "B", "text": "B. Josh" },
+        { "id": "C", "text": "C. both Maya and Josh" }
+      ],
+      "answerKey": "C",
+      "explanation": "Kajian pustaka dibagi dua (Maya: alasan orang membuang makanan; Josh: cara menguranginya) lalu \"we'll write it up together\". Jadi dikerjakan berdua: C.",
+      "evidence": "Josh: \"Let's divide it... Then we'll write it up together.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S3-002-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "On which day of the week will the students start collecting data?",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "Tuesday",
+      "explanation": "Maya mengusulkan Senin, tetapi Senin depan hari libur nasional (bank holiday) dan kantin tutup, jadi mereka mulai \"Tuesday\". Sabtu juga dibatalkan, dan Senin berikutnya ditambahkan sebagai hari terakhir, bukan hari pertama.",
+      "evidence": "Maya: \"Oh, of course. Tuesday, then?\" Josh: \"Tuesday's fine.\"",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S3-002-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "wordLimit": 3,
+      "prompt": {
+        "text": "What was the main weakness of the earlier study at another university?",
+        "instructions": "Tulis TIDAK LEBIH DARI TIGA KATA."
+      },
+      "answerKey": "small sample size",
+      "acceptedAnswers": ["small sample", "a small sample", "sample too small"],
+      "explanation": "Josh: kelemahan utamanya \"the sample size was too small\"; mereka hanya meneliti sekitar empat puluh porsi makanan. Jawaban \"forty meals\" tidak tepat karena itu contoh, bukan nama kelemahannya.",
+      "evidence": "Josh: \"its main weakness was that the sample size was too small. They only looked at about forty meals...\"",
+      "topics": ["academic-discussion", "science"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

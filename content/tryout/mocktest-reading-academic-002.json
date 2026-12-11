@@ -1,0 +1,18 @@
+{
+  "code": "MOCKTEST-READING-ACADEMIC-002",
+  "title": "Academic Reading Full Mock — 3 Passages, 40 Questions",
+  "blueprint": {
+    "code": "BLUEPRINT-READING-ACADEMIC-FULL-002",
+    "title": "Academic Reading Full Mock",
+    "examType": "ACADEMIC",
+    "kind": "FULL_MOCK",
+    "skill": "READING",
+    "description": "Simulasi penuh Academic Reading: tiga passage dengan tingkat kesulitan meningkat (B2 sampai band tinggi), total 40 soal dalam 60 menit. Seperti ujian sebenarnya, tidak ada waktu tambahan untuk memindahkan jawaban, jadi bagi waktu sekitar 20 menit per passage. Mode ujian: timer berkelanjutan, navigator soal, flag/review, autosave, dan auto-submit saat waktu habis.",
+    "totalSeconds": 3600
+  },
+  "sections": [
+    { "order": 1, "readingPassageCode": "READING-AC-002" },
+    { "order": 2, "readingPassageCode": "READING-AC-003" },
+    { "order": 3, "readingPassageCode": "READING-AC-004" }
+  ]
+}

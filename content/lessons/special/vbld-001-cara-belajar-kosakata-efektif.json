@@ -48,7 +48,7 @@
         "headers": ["Kata", "Word family", "Collocation", "Contoh kalimat", "Arti"],
         "rows": [
           ["decision", "decide, decisive, decisively", "make a decision, a difficult decision", "I made a difficult decision to move.", "keputusan"],
-          ["effect", "affect (v), effective, effectively", "have an effect on, a positive effect", "Exercise has a positive effect on mood.", "pengaruh/dampak"],
+          ["effect", "effective, effectively, ineffective (jangan tertukar dengan verb 'affect')", "have an effect on, a positive effect", "Exercise has a positive effect on mood.", "pengaruh/dampak"],
           ["research", "researcher, research (v)", "carry out research, recent research", "Recent research shows that sleep matters.", "penelitian"],
           ["rain", "rainy, rainfall", "heavy rain, light rain", "Heavy rain caused floods.", "hujan"]
         ]

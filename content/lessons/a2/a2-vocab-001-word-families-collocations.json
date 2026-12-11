@@ -27,8 +27,8 @@
       },
       {
         "correct": "I need to make a decision about my university.",
-        "incorrect": "I need to take a decision about my university.",
-        "reason": "Dalam bahasa Inggris standar internasional, collocation yang umum adalah 'make a decision' (padanan 'mengambil keputusan')."
+        "incorrect": "I need to do a decision about my university.",
+        "reason": "Keputusan adalah sesuatu yang 'dihasilkan', jadi collocation-nya 'make a decision' (padanan 'mengambil keputusan'). 'Do a decision' tidak dipakai penutur asli. ('Take a decision' juga ada dalam bahasa Inggris Britania, tetapi 'make a decision' paling umum dan paling aman.)"
       },
       {
         "correct": "She does exercise every morning.",
@@ -42,8 +42,8 @@
       },
       {
         "correct": "I'm going to take the IELTS test next month.",
-        "incorrect": "I'm going to do the IELTS test next month.",
-        "reason": "Untuk mengikuti ujian, collocation yang paling umum adalah 'take a test/an exam'."
+        "incorrect": "I'm going to make the IELTS test next month.",
+        "reason": "Untuk mengikuti ujian, collocation yang paling umum adalah 'take a test/an exam' (dalam bahasa Inggris Britania 'do a test' juga wajar). 'Make a test' berarti MEMBUAT soal ujian, seperti yang dilakukan guru — bukan mengikutinya."
       }
     ],
     "realWorldExample": "Menceritakan rutinitas pagi: 'I usually have breakfast at 6, then I do some exercise and take a quick shower. Sometimes I make a mistake and forget my keys!' — empat collocation dalam dua kalimat.",
@@ -158,7 +158,7 @@
         { "id": "D", "text": "have" }
       ],
       "answerKey": "B",
-      "explanation": "Collocation yang benar adalah 'do homework'. Tugas dan pekerjaan memakai 'do'.",
+      "explanation": "Collocation yang benar adalah 'do homework'. Tugas dan pekerjaan memakai 'do'. 'Make homework' adalah terjemahan langsung dari 'membuat PR' dan salah; 'take' dan 'have' tidak dipakai untuk mengerjakan tugas.",
       "topics": ["education"],
       "estimatedSeconds": 15
     },
@@ -194,10 +194,9 @@
       "difficulty": 2,
       "prompt": {
         "text": "Find and fix the error: \"I made a lot of exercise last weekend.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
+        "instructions": "Tulis kalimat yang sudah diperbaiki; ubah kata kerjanya saja."
       },
       "answerKey": "I did a lot of exercise last weekend.",
-      "acceptedAnswers": ["I did a lot of exercise last weekend"],
       "explanation": "Collocation yang benar adalah 'do exercise'. Bentuk lampau dari do adalah did.",
       "topics": ["health"],
       "estimatedSeconds": 25
@@ -245,7 +244,7 @@
         { "id": "D", "text": "We took a great time at the beach." }
       ],
       "answerKey": "A",
-      "explanation": "Pengalaman menyenangkan memakai 'have a good/great time'.",
+      "explanation": "Pengalaman menyenangkan memakai 'have a good/great time'. 'Made/did/took a great time' bukan collocation dalam bahasa Inggris.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
     }

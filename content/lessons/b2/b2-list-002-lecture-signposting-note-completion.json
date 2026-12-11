@@ -14,10 +14,10 @@
     "Mengenali signposting language yang menandai struktur kuliah (introducing, adding, contrasting, giving examples, concluding)",
     "Memprediksi jenis kata (noun, adjective, number) dan bentuknya pada soal note completion",
     "Menghindari distractor tingkat lanjut: koreksi diri, contoh vs definisi, dan informasi yang ditolak",
-    "Mengikuti monolog akademik 8-10 menit tanpa jeda di tengah"
+    "Mengikuti monolog akademik yang panjang tanpa jeda di tengah"
   ],
   "content": {
-    "explanationId": "Listening Part 4 adalah monolog akademik — mirip kuliah singkat — tentang topik seperti biologi laut, sejarah arsitektur, atau psikologi konsumen. Tidak ada jeda di tengah rekaman, dan soalnya hampir selalu berupa **note completion** atau summary completion. Tantangan utamanya bukan kosakata sulit, melainkan **mengikuti alur** ketika pembicara terus berbicara. Untungnya, dosen yang baik selalu memberi 'rambu jalan' yang disebut **signposting**.\n\nSignposting memberi tahu Anda ke mana kuliah akan bergerak:\n- Memulai topik baru: 'Let's now turn to…', 'Moving on to…'\n- Menambah poin: 'Another factor is…', 'In addition…'\n- Kontras: 'However…', 'On the other hand…', 'Contrary to popular belief…'\n- Contoh: 'Take, for example…', 'A case in point is…'\n- Menekankan: 'What's crucial here is…', 'The key point is…'\n- Menyimpulkan: 'To sum up…', 'So, what this tells us is…'\nKarena judul/subjudul pada lembar soal biasanya mengikuti urutan signposting ini, Anda bisa tahu kapan harus pindah ke bagian catatan berikutnya.\n\n**Note completion** menuntut ejaan tepat dan bentuk kata yang sesuai tata bahasa catatan. Sebelum audio dimulai, tentukan untuk setiap gap: kata benda tunggal/jamak? adjective? angka/satuan? Baca juga batas kata (NO MORE THAN TWO WORDS AND/OR A NUMBER). Jawaban hampir selalu kata yang benar-benar diucapkan, tetapi kalimat di soal adalah parafrase dari ucapan dosen.\n\n**Distractor tingkat lanjut** di Part 4 lebih halus daripada di Part 1:\n1. **Self-correction**: 'This was first recorded in 1850 — sorry, 1805.'\n2. **Rejected idea**: 'Many people assume it's caused by temperature, but in fact salinity is the main factor.'\n3. **Example vs. category**: soal meminta kategori ('a type of ____'), audio menyebut kategori dan beberapa contoh.\n4. **Two candidates**: dua kata benda muncul berdekatan; hanya satu yang cocok secara makna dengan catatan.",
+    "explanationId": "Listening Part 4 adalah monolog akademik — mirip kuliah singkat — tentang topik seperti biologi laut, sejarah arsitektur, atau psikologi konsumen. Tidak ada jeda di tengah rekaman, audio hanya diputar sekali, dan soalnya sangat sering (meski tidak selalu) berupa **note completion** atau summary completion — kadang juga pilihan ganda atau tipe lain. Tantangan utamanya bukan kosakata sulit, melainkan **mengikuti alur** ketika pembicara terus berbicara. Untungnya, dosen yang baik selalu memberi 'rambu jalan' yang disebut **signposting**.\n\nSignposting memberi tahu Anda ke mana kuliah akan bergerak:\n- Memulai topik baru: 'Let's now turn to…', 'Moving on to…'\n- Menambah poin: 'Another factor is…', 'In addition…'\n- Kontras: 'However…', 'On the other hand…', 'Contrary to popular belief…'\n- Contoh: 'Take, for example…', 'A case in point is…'\n- Menekankan: 'What's crucial here is…', 'The key point is…'\n- Menyimpulkan: 'To sum up…', 'So, what this tells us is…'\nKarena judul/subjudul pada lembar soal biasanya mengikuti urutan signposting ini, Anda bisa tahu kapan harus pindah ke bagian catatan berikutnya.\n\n**Note completion** menuntut ejaan tepat dan bentuk kata yang sesuai tata bahasa catatan. Sebelum audio dimulai, tentukan untuk setiap gap: kata benda tunggal/jamak? adjective? angka/satuan? Baca juga batas kata (NO MORE THAN TWO WORDS AND/OR A NUMBER). Jawaban hampir selalu kata yang benar-benar diucapkan, tetapi kalimat di soal adalah parafrase dari ucapan dosen.\n\n**Distractor tingkat lanjut** di Part 4 lebih halus daripada di Part 1:\n1. **Self-correction**: 'This was first recorded in 1850 — sorry, 1805.'\n2. **Rejected idea**: 'Many people assume it's caused by temperature, but in fact salinity is the main factor.'\n3. **Example vs. category**: soal meminta kategori ('a type of ____'), audio menyebut kategori dan beberapa contoh.\n4. **Two candidates**: dua kata benda muncul berdekatan; hanya satu yang cocok secara makna dengan catatan.",
     "coreConcept": "Signposting structure of a lecture:\n- Introduce: Today I'd like to look at… / Let's begin with…\n- Move on: Turning now to… / Moving on to…\n- Add: Another key factor… / Furthermore…\n- Contrast: However… / Contrary to what many believe…\n- Example: Take… for instance / A case in point is…\n- Emphasise: What's crucial is… / The key thing to remember is…\n- Conclude: To sum up… / What this shows is…\nNote completion: predict word class and form; respect word limit; spell correctly; answer = word heard.\nAdvanced distractors: self-correction, rejected idea, example vs category, two candidates.",
     "examples": [
       {
@@ -174,9 +174,9 @@
         "instructions": "Write NO MORE THAN TWO WORDS."
       },
       "answerKey": "water temperature",
-      "acceptedAnswers": ["water temperatures", "temperature", "temperatures", "sea temperature", "sea temperatures"],
+      "acceptedAnswers": ["temperature"],
       "wordLimit": 2,
-      "explanation": "'Pollution' adalah distractor ('doesn't help, but…'). Penanda 'the real driver' menunjuk ke water temperature.",
+      "explanation": "'Pollution' adalah distractor ('doesn't help, but…'). Penanda 'the real driver' menunjuk ke water temperature ('temperature' saja juga diterima). Tulis kata yang benar-benar diucapkan dosen — jangan menggantinya dengan sinonim seperti 'sea temperature' atau mengubah tunggal/jamak.",
       "topics": ["environment", "science"],
       "estimatedSeconds": 35
     },
@@ -225,7 +225,7 @@
       "answerKey": "echolocation",
       "acceptedAnswers": ["hearing"],
       "wordLimit": 1,
-      "explanation": "Struktur 'not so much X as Y' → Y (hearing/echolocation) yang benar; 'eyesight' adalah distractor.",
+      "explanation": "Struktur 'not so much X as Y' → Y yang benar; 'eyesight' adalah distractor walaupun kelelawar memang bisa melihat. Dosen lalu memperjelas 'hearing' dengan istilah yang lebih tepat, 'echolocation' ('to be precise'), sehingga keduanya diterima — 'echolocation' adalah jawaban terbaik.",
       "topics": ["science"],
       "estimatedSeconds": 40
     },

@@ -1,0 +1,156 @@
+{
+  "code": "READING-GT-003",
+  "title": "Staff Handbook: Leave and Working Hours",
+  "examType": "GENERAL_TRAINING",
+  "level": "B1",
+  "topic": "workplace",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Annual leave. Full-time staff are entitled to 25 days of paid annual leave per year, in addition to public holidays. Part-time staff receive leave in proportion to the hours they work. The leave year runs from 1 April to 31 March. Up to five unused days may be carried over into the following leave year, but these must be taken by the end of June; any carried-over days not used by then will be lost."
+    },
+    {
+      "label": "B",
+      "text": "Booking leave. All requests should be made through the online staff portal, not by email. For periods of up to three days, you should give at least one week's notice. For longer periods, at least four weeks' notice is required. Your line manager will normally respond within five working days. Please note that during the busy period from 1 November to 31 December, no more than two people from the same team may be on leave at the same time, so requests for these months are approved in the order in which they are received."
+    },
+    {
+      "label": "C",
+      "text": "Sickness absence. If you are unable to come to work because of illness, you must phone your line manager before 9.30 am on the first day of absence. A text message or email is not acceptable. If you are off sick for more than seven calendar days, you will need to provide a note from a doctor. When you return, you will have a short meeting with your manager to discuss whether you need any support."
+    },
+    {
+      "label": "D",
+      "text": "Flexible working. After completing their six-month probation period, staff may apply to change their working pattern, for example by starting and finishing earlier, or by working four longer days instead of five. Applications are made using form FW2, which is available from the Human Resources office. A decision will be given within one month. If an application is refused, you will be told the reasons in writing, and you may appeal once."
+    },
+    {
+      "label": "E",
+      "text": "Working from home. Office-based staff may work from home for up to two days a week, by agreement with their line manager. This option is not available to staff in warehouse or driving roles. Equipment such as laptops is provided by the company, but staff are responsible for making sure they have a reliable internet connection at home."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-GT-003-Q1",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "How many days of paid annual leave do full-time staff receive, not including public holidays?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "25",
+      "acceptedAnswers": ["25 days", "twenty-five", "twenty five", "twenty-five days", "twenty five days"],
+      "explanation": "Paragraf A: \"25 days of paid annual leave per year, in addition to public holidays\". Angka 5 adalah jumlah maksimum hari yang boleh dibawa ke tahun berikutnya, bukan jatah cuti.",
+      "evidence": "Paragraf A: \"Full-time staff are entitled to 25 days of paid annual leave per year, in addition to public holidays.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-003-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Unused leave days that are carried over must be taken by the end of ____.",
+        "instructions": "Lengkapi kalimat dengan SATU KATA SAJA dari teks."
+      },
+      "answerKey": "June",
+      "explanation": "Paragraf A: hari cuti yang dibawa ke tahun berikutnya \"must be taken by the end of June\". Jangan tertukar dengan \"March\" (akhir tahun cuti).",
+      "evidence": "Paragraf A: \"these must be taken by the end of June; any carried-over days not used by then will be lost.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-003-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "How should staff request annual leave?"
+      },
+      "options": [
+        { "id": "A", "text": "By sending an email to their line manager" },
+        { "id": "B", "text": "Through the online staff portal" },
+        { "id": "C", "text": "By telephoning the Human Resources office" },
+        { "id": "D", "text": "By completing form FW2" }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf B: \"All requests should be made through the online staff portal, not by email.\" Opsi A secara tegas dilarang. Form FW2 (opsi D) adalah formulir untuk flexible working, bukan cuti.",
+      "evidence": "Paragraf B: \"All requests should be made through the online staff portal, not by email.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-003-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "A member of staff who wants two weeks of holiday must ask at least four weeks in advance.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Paragraf B: cuti sampai tiga hari cukup diberitahukan satu minggu sebelumnya; untuk periode lebih panjang dibutuhkan minimal empat minggu. Dua minggu cuti lebih dari tiga hari, jadi butuh pemberitahuan minimal empat minggu: TRUE.",
+      "evidence": "Paragraf B: \"For periods of up to three days, you should give at least one week's notice. For longer periods, at least four weeks' notice is required.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-GT-003-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Staff who are ill may inform their manager by sending a text message.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Paragraf C: staf harus menelepon manajer, dan \"A text message or email is not acceptable.\" Pernyataan bertentangan dengan teks, jadi FALSE.",
+      "evidence": "Paragraf C: \"you must phone your line manager before 9.30 am on the first day of absence. A text message or email is not acceptable.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-003-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "A note from a doctor is needed if a member of staff is off sick for more than ____ calendar days.",
+        "instructions": "Lengkapi kalimat dengan SATU KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "seven",
+      "acceptedAnswers": ["7"],
+      "explanation": "Paragraf C: \"If you are off sick for more than seven calendar days, you will need to provide a note from a doctor.\" Angka 9.30 adalah batas waktu menelepon, bukan jumlah hari.",
+      "evidence": "Paragraf C: \"If you are off sick for more than seven calendar days, you will need to provide a note from a doctor.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-003-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Which form should staff use to apply for flexible working?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "FW2",
+      "acceptedAnswers": ["form FW2", "FW 2", "form FW 2"],
+      "explanation": "Paragraf D: \"Applications are made using form FW2, which is available from the Human Resources office.\"",
+      "evidence": "Paragraf D: \"Applications are made using form FW2, which is available from the Human Resources office.\"",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "READING-GT-003-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "New staff are usually given a laptop on their first day at work.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Paragraf E hanya menyebut perusahaan menyediakan peralatan seperti laptop untuk kerja dari rumah. Tidak ada informasi KAPAN laptop diberikan atau apakah staf baru menerimanya di hari pertama. Jadi NOT GIVEN.",
+      "evidence": "Paragraf E: \"Equipment such as laptops is provided by the company...\" (tidak ada informasi tentang hari pertama staf baru)",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

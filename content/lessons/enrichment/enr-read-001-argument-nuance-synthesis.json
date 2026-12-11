@@ -92,7 +92,7 @@
         "hint": "Teks hanya membahas jangka pendek. Apakah ada informasi tentang jangka panjang?"
       },
       {
-        "prompt": "Baca teks di soal Q1 lesson ini. Tandai setiap kalimat dengan O, W, atau C.",
+        "prompt": "Baca teks tentang urban heat island di soal-soal lesson ini (paragraf A-D). Tandai setiap kalimat dengan O, W, atau C.",
         "hint": "Cari reporting verb, 'admittedly', dan 'however'."
       }
     ],
@@ -132,7 +132,7 @@
         "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "answerKey": "NO",
-      "explanation": "Paragraf B menyatakan 'to treat vegetation as the whole explanation is to overlook at least two other contributors'. Penulis menolak bahwa vegetasi adalah satu-satunya penyebab.",
+      "explanation": "Paragraf B menyatakan 'to treat vegetation as the whole explanation is to overlook at least two other contributors'. Penulis menolak bahwa vegetasi adalah satu-satunya penyebab. Pengecohnya ada di paragraf A: 'primarily a story about lost greenery' adalah pandangan para perencana kota yang dilaporkan ('the argument runs'), bukan pandangan penulis.",
       "evidence": "Paragraf B: 'Yet to treat vegetation as the whole explanation is to overlook at least two other contributors...'",
       "topics": ["environment", "cities-housing"],
       "estimatedSeconds": 90
@@ -144,10 +144,10 @@
       "prompt": {
         "text": "The writer thinks that tree-planting programmes are a waste of public money.",
         "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
-        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "answerKey": "NO",
-      "explanation": "Paragraf C: 'It would therefore be rash to claim that tree planting is ineffective', dan paragraf D: 'greenery is a necessary part of the solution'. Penulis tidak menganggapnya pemborosan.",
+      "explanation": "Paragraf C: 'It would therefore be rash to claim that tree planting is ineffective', dan paragraf D: 'greenery is a necessary part of the solution'. Penulis tidak menganggapnya pemborosan. Kalimat 'municipalities that rely on greening programmes alone are likely to be disappointed' mungkin menggoda untuk menjawab YES, tetapi yang dikritik adalah mengandalkan penghijauan SAJA, bukan penghijauan itu sendiri.",
       "evidence": "Paragraf C: 'It would therefore be rash to claim that tree planting is ineffective.'",
       "topics": ["environment", "government-law"],
       "estimatedSeconds": 75
@@ -159,10 +159,10 @@
       "prompt": {
         "text": "The writer believes the cost of reducing vehicle heat emissions would be higher than the cost of planting trees.",
         "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
-        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "answerKey": "NOT GIVEN",
-      "explanation": "Teks menyebut panas dari kendaraan sebagai faktor, tetapi sama sekali tidak membandingkan biaya penanganannya dengan biaya menanam pohon.",
+      "explanation": "Teks menyebut panas dari kendaraan sebagai faktor, tetapi sama sekali tidak membandingkan biaya penanganannya dengan biaya menanam pohon. Satu-satunya perbandingan adalah bahwa faktor lain 'harder to measure' — itu soal pengukuran, bukan biaya.",
       "topics": ["environment", "economy-business"],
       "estimatedSeconds": 75
     },
@@ -172,7 +172,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "What is the main purpose of paragraph C?",
-        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "options": [
         { "id": "A", "text": "to introduce a new cause of the heat island effect" },
@@ -181,7 +181,7 @@
         { "id": "D", "text": "to describe how satellite data are collected" }
       ],
       "answerKey": "B",
-      "explanation": "Paragraf C dimulai dengan concession ('Admittedly, these factors are harder to measure') lalu menegaskan kembali poin utama ('Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed').",
+      "explanation": "Paragraf C dimulai dengan concession ('Admittedly, these factors are harder to measure') lalu menegaskan kembali poin utama ('Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed'). Opsi A salah karena faktor lain sudah diperkenalkan di paragraf B, bukan C. Opsi C bertentangan dengan 'rash to claim that tree planting is ineffective'. Opsi D tidak dibahas di paragraf C.",
       "evidence": "Paragraf C: 'Admittedly... Nevertheless...'",
       "topics": ["environment"],
       "estimatedSeconds": 75
@@ -192,7 +192,7 @@
       "difficulty": 5,
       "prompt": {
         "text": "Which statement best summarises the writer's overall position?",
-        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "options": [
         { "id": "A", "text": "City planners have misunderstood the urban heat island and should abandon greening." },
@@ -213,11 +213,11 @@
       "prompt": {
         "text": "According to the writer, the night-time heat effect is strongest in dense districts with ____ buildings.",
         "instructions": "Choose ONE WORD from the text.",
-        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
       },
       "answerKey": "high-rise",
       "acceptedAnswers": ["tall", "highrise"],
-      "explanation": "Paragraf C menyebut 'dense, high-rise districts where the night-time effect is most pronounced'; paragraf B menyebut 'tall buildings' yang memerangkap radiasi.",
+      "explanation": "Paragraf C menyebut 'dense, high-rise districts where the night-time effect is most pronounced'; paragraf B menyebut 'tall buildings' yang memerangkap radiasi, sehingga 'tall' juga diterima. Kata bersambung (hyphenated) seperti 'high-rise' dihitung sebagai satu kata.",
       "evidence": "Paragraf C: '...particularly in dense, high-rise districts where the night-time effect is most pronounced.'",
       "wordLimit": 1,
       "topics": ["cities-housing"],

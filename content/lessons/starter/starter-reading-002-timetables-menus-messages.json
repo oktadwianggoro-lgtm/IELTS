@@ -89,7 +89,7 @@
         "note": "'Open every day except Monday' berarti Senin tutup."
       }
     ],
-    "strategy": "Langkah membaca teks fungsional:\n1. Lihat jenis teksnya: jadwal, menu, atau pesan?\n2. Baca pertanyaan dan garis bawahi kata kunci (hari, harga, nama).\n3. Untuk tabel: baca judul kolom dulu, lalu turun ke baris yang tepat.\n4. Untuk pesan: cari penerima (awal), penulis (akhir), dan permintaan/informasi utama.\n5. Periksa kata kecil (a.m./p.m., except, extra) sebelum menulis jawaban.",
+    "strategy": "Langkah membaca teks fungsional:\n1. Lihat jenis teksnya: jadwal, menu, atau pesan?\n2. Baca pertanyaan dan garis bawahi kata kunci (hari, harga, nama).\n3. Untuk tabel: baca judul kolom dulu, lalu turun ke baris yang tepat.\n4. Untuk pesan: cari penerima (awal), penulis (akhir), dan permintaan/informasi utama.\n5. Periksa kata kecil (a.m./p.m., except, extra) sebelum menulis jawaban.\n6. Untuk True/False/Not Given: teks berkata sama = TRUE; teks berkata sebaliknya = FALSE; teks tidak membahasnya = NOT GIVEN.\n7. Patuhi batas kata (mis. ONE WORD ONLY). Jawaban yang melebihi batas dihitung salah.",
     "guidedPractice": [
       {
         "prompt": "Jadwal: 'Bus 7 — departs 7:40 a.m., 12:10 p.m., 5:30 p.m.' Jam berapa bus sore berangkat?",
@@ -139,7 +139,7 @@
         "instructions": "Tulis jam saja."
       },
       "answerKey": "9:30 a.m.",
-      "acceptedAnswers": ["9:30", "9.30", "9:30 am", "9.30 a.m.", "9:30am"],
+      "acceptedAnswers": ["9:30", "9.30", "9:30 am", "9.30 a.m.", "9:30am", "9.30 am", "9.30am", "9:30 a.m", "half past nine"],
       "explanation": "Baris 'English Conversation: Sat, 9:30 a.m.' menunjukkan kelas hari Sabtu mulai jam 9:30 pagi.",
       "topics": ["education"],
       "estimatedSeconds": 30
@@ -186,8 +186,8 @@
         "instructions": "NO MORE THAN THREE WORDS."
       },
       "answerKey": "vegetable noodle soup",
-      "acceptedAnswers": ["Vegetable noodle soup", "noodle soup", "the vegetable noodle soup"],
-      "explanation": "Tanda '(v)' berarti vegetarian, dan hanya ada pada 'Vegetable noodle soup'.",
+      "acceptedAnswers": ["noodle soup"],
+      "explanation": "Tanda '(v)' berarti vegetarian, dan hanya ada pada 'Vegetable noodle soup'. Chicken rice dan fish and chips berisi daging/ikan. Ingat batas kata: 'the vegetable noodle soup' = 4 kata, melebihi batas TIGA kata, jadi dihitung salah.",
       "wordLimit": 3,
       "topics": ["everyday-services"],
       "estimatedSeconds": 30
@@ -221,8 +221,7 @@
         "instructions": "Isi dengan SATU kata."
       },
       "answerKey": "station",
-      "acceptedAnswers": ["train station"],
-      "explanation": "Pesan berkata 'meet me at the station, not the bus stop'.",
+      "explanation": "Pesan berkata 'meet me at the station, not the bus stop'. Jangan tulis 'bus stop': kata 'not' menunjukkan tempat itu BUKAN tempat bertemu. Jawaban 'train station' (2 kata) melebihi batas SATU kata.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 25
     },
@@ -235,7 +234,33 @@
         "context": "Dani – my train is late. Arriving approx. 7:15 p.m. Pls meet me at the station, not the bus stop. Thx! – Lia"
       },
       "answerKey": "FALSE",
-      "explanation": "Pesan berkata 'my train is late' (terlambat), jadi tidak tepat waktu. Perhatikan juga 'approx.' = kira-kira.",
+      "explanation": "Pesan berkata 'my train is late' (terlambat). Ini berlawanan dengan 'on time' (tepat waktu), jadi jawabannya FALSE. Perhatikan juga 'approx.' = kira-kira.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-READING-002-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The English Conversation class costs $5.",
+        "context": "CITY LIBRARY — FREE CLASSES\nEnglish Conversation: Mon & Wed, 6:00 p.m.\nComputer Basics: Tue, 10:00 a.m.\nEnglish Conversation: Sat, 9:30 a.m.\nStory Time (children): Sun, 11:00 a.m."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Judulnya 'FREE CLASSES' (kelas gratis). Jadi kelas ini tidak berbayar, dan pernyataan '$5' berlawanan dengan teks → FALSE. Ini bukan NOT GIVEN, karena teks memang memberi informasi tentang biaya (gratis).",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-READING-002-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Lia is travelling with her brother.",
+        "context": "Dani – my train is late. Arriving approx. 7:15 p.m. Pls meet me at the station, not the bus stop. Thx! – Lia"
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Pesan tidak menyebut dengan siapa Lia bepergian. Tidak ada informasi yang sama atau berlawanan, jadi jawabannya NOT GIVEN. Jangan menebak dari pengetahuan sendiri.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
     }

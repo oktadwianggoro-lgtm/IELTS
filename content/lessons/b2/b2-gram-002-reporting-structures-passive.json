@@ -75,7 +75,7 @@
       {
         "mistake": "The data was collect from 500 students.",
         "correction": "The data was collected from 500 students.",
-        "note": "Pengaruh 'dikumpulkan' — penutur Indonesia sering memasang be tetapi lupa mengubah verb menjadi V3."
+        "note": "Kata kerja Bahasa Indonesia tidak berubah bentuk ('dikumpulkan' cukup diberi awalan di-), sehingga penutur Indonesia sering sudah memasang be tetapi lupa mengubah verb menjadi V3 (collected)."
       },
       {
         "mistake": "Many houses destroyed by the flood.",
@@ -177,6 +177,7 @@
         "instructions": "Tulis bentuk passive yang tepat."
       },
       "answerKey": "is being tested",
+      "acceptedAnswers": ["'s being tested"],
       "explanation": "'At the moment' → present continuous passive: is being + V3.",
       "topics": ["health", "science"],
       "estimatedSeconds": 30
@@ -230,7 +231,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "Put the words in order: to / is / rise / expected / the / population",
-        "instructions": "Tulis kalimat lengkap."
+        "instructions": "Tulis kalimat pernyataan (bukan pertanyaan) yang lengkap."
       },
       "answerKey": "The population is expected to rise.",
       "acceptedAnswers": ["The population is expected to rise", "the population is expected to rise"],

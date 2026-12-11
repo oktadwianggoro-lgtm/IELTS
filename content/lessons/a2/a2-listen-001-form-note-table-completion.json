@@ -17,7 +17,7 @@
     "Memprediksi jenis jawaban (angka, nama, kata benda) sebelum rekaman diputar"
   ],
   "content": {
-    "explanationId": "Section 1 IELTS Listening hampir selalu berupa percakapan sehari-hari — misalnya seseorang menelepon untuk memesan hotel, mendaftar kursus, atau melaporkan barang hilang — dan soalnya biasanya **form completion** (mengisi formulir), **note completion** (melengkapi catatan), atau **table completion** (melengkapi tabel). Ini adalah bagian yang paling 'mudah' sehingga Anda harus mengincar nilai hampir sempurna di sini. Kesalahan yang paling sering bukan karena tidak paham, tetapi karena **ejaan salah, angka salah, atau melanggar batas kata**.\n\n**Batas kata (word limit)** wajib dipatuhi. Jika instruksinya 'NO MORE THAN TWO WORDS', jawaban tiga kata otomatis salah walaupun isinya benar. Contoh:\n- 'ONE WORD ONLY' → hanya satu kata.\n- 'NO MORE THAN TWO WORDS' → satu atau dua kata.\n- 'NO MORE THAN TWO WORDS AND/OR A NUMBER' → misalnya 'Green Street', '25', 'Flat 25', dan '25 Green Street' (dua kata + satu angka) semuanya boleh; tetapi '25 Green Street North' (tiga kata) tidak boleh.\nAngka ditulis dengan digit dihitung sebagai 'a number', bukan kata. Kata yang ditulis dengan tanda hubung (mis. 'part-time') dihitung satu kata.\n\n**Ejaan dan angka** adalah jebakan klasik:\n- Nama sering dieja huruf per huruf. Waspadai huruf yang mirip bunyinya: A/E/I, G/J, B/V, M/N, dan 'double' ('double L' = LL).\n- Angka nol bisa diucapkan 'oh' ('oh-seven-seven' = 077).\n- Angka 13 vs 30, 14 vs 40, 15 vs 50 dibedakan dari tekanan suku kata: thir-TEEN vs THIR-ty.\n- Pembicara sering **mengoreksi diri**: 'It's on the 15th… sorry, no, the 16th.' Jawaban yang benar adalah informasi terakhir.\n\n**Prediksi** adalah kunci. Sebelum rekaman dimulai, Anda diberi waktu membaca soal. Gunakan untuk menebak jenis jawaban: apakah setelah 'Postcode:' pasti kombinasi huruf dan angka? Apakah setelah 'Cost: £' pasti angka? Apakah setelah 'a' dibutuhkan kata benda tunggal? Dengan prediksi, telinga Anda sudah siap menangkap informasi yang tepat.",
+    "explanationId": "Part 1 (bagian pertama) IELTS Listening hampir selalu berupa percakapan sehari-hari — misalnya seseorang menelepon untuk memesan hotel, mendaftar kursus, atau melaporkan barang hilang — dan soalnya biasanya **form completion** (mengisi formulir), **note completion** (melengkapi catatan), atau **table completion** (melengkapi tabel). Ini adalah bagian yang paling 'mudah' sehingga Anda harus mengincar nilai hampir sempurna di sini. Kesalahan yang paling sering bukan karena tidak paham, tetapi karena **ejaan salah, angka salah, atau melanggar batas kata**.\n\n**Batas kata (word limit)** wajib dipatuhi. Jika instruksinya 'NO MORE THAN TWO WORDS', jawaban tiga kata otomatis salah walaupun isinya benar. Contoh:\n- 'ONE WORD ONLY' → hanya satu kata.\n- 'NO MORE THAN TWO WORDS' → satu atau dua kata.\n- 'NO MORE THAN TWO WORDS AND/OR A NUMBER' → misalnya 'Green Street', '25', 'Flat 25', dan '25 Green Street' (dua kata + satu angka) semuanya boleh; tetapi '25 Green Street North' (tiga kata) tidak boleh.\nAngka ditulis dengan digit dihitung sebagai 'a number', bukan kata. Kata yang ditulis dengan tanda hubung (mis. 'part-time') dihitung satu kata.\n\n**Ejaan dan angka** adalah jebakan klasik:\n- Nama sering dieja huruf per huruf. Waspadai huruf yang mirip bunyinya: A/E/I, G/J, B/V, M/N, dan 'double' ('double L' = LL).\n- Angka nol bisa diucapkan 'oh' ('oh-seven-seven' = 077).\n- Angka 13 vs 30, 14 vs 40, 15 vs 50 dibedakan dari tekanan suku kata: thir-TEEN vs THIR-ty.\n- Pembicara sering **mengoreksi diri**: 'It's on the 15th… sorry, no, the 16th.' Jawaban yang benar adalah informasi terakhir.\n\n**Prediksi** adalah kunci, karena rekaman hanya diputar **SEKALI**. Sebelum rekaman dimulai, Anda diberi waktu membaca soal. Gunakan untuk menebak jenis jawaban: apakah setelah 'Postcode:' pasti kombinasi huruf dan angka? Apakah setelah 'Cost: £' pasti angka? Apakah setelah 'a' dibutuhkan kata benda tunggal? Dengan prediksi, telinga Anda sudah siap menangkap informasi yang tepat.",
     "coreConcept": "Before listening: read the instructions and underline the word limit; predict the answer type (number, name, noun, date).\n- While listening: answers usually come in the same order as the questions.\n- Watch for spelling (double letters, A/E/I, G/J), numbers (13 vs 30), and self-corrections ('sorry, I mean…').\n- After listening: check spelling, singular/plural, and the word limit. A number in digits does not count as a word.",
     "examples": [
       {
@@ -41,7 +41,7 @@
         "reason": "Tekanan pada suku kata pertama (THIR-ty) menandakan 30; thir-TEEN (13) bertekanan di belakang."
       }
     ],
-    "realWorldExample": "Saat menelepon bengkel atau klinik di luar negeri, resepsionis akan menanyakan nama, nomor telepon, dan alamat, lalu mengejanya kembali. Kemampuan menangkap ejaan dan angka dengan tepat adalah keterampilan sehari-hari yang sama yang diuji di Section 1.",
+    "realWorldExample": "Saat menelepon bengkel atau klinik di luar negeri, resepsionis akan menanyakan nama, nomor telepon, dan alamat, lalu mengejanya kembali. Kemampuan menangkap ejaan dan angka dengan tepat adalah keterampilan sehari-hari yang sama yang diuji di Listening Part 1.",
     "ieltsExample": "Contoh formulir (orisinal): 'SPORTS CENTRE MEMBERSHIP — Name: Daniel (1) ____ ; Phone: (2) ____ ; Type of membership: (3) ____ ; Preferred activity: (4) ____ classes'. Instruksi: 'Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.' Prediksi: (1) nama keluarga yang kemungkinan dieja, (2) angka, (3) kata sifat/kata benda seperti 'family' atau 'student', (4) nama aktivitas seperti 'yoga'.",
     "tables": [
       {
@@ -122,7 +122,7 @@
         "difficulty": "medium"
       },
       {
-        "prompt": "Kerjakan satu latihan Section 1 dengan waktu sebenarnya. Setelah itu, kategorikan setiap kesalahan: ejaan, angka, batas kata, atau tidak mendengar.",
+        "prompt": "Kerjakan satu latihan Listening Part 1 dengan waktu sebenarnya. Setelah itu, kategorikan setiap kesalahan: ejaan, angka, batas kata, atau tidak mendengar.",
         "difficulty": "hard"
       }
     ],
@@ -179,8 +179,8 @@
         "instructions": "Tulis NO MORE THAN TWO WORDS AND/OR A NUMBER."
       },
       "answerKey": "Wednesday 14",
-      "acceptedAnswers": ["14", "14th", "Wednesday 14th", "the 14th", "Wednesday the 14th"],
-      "explanation": "Pembicara mengoreksi informasinya ('actually, no'). Tanggal yang benar adalah yang terakhir: Wednesday the 14th.",
+      "acceptedAnswers": ["14", "14th", "Wednesday 14th", "the 14th", "Wednesday the 14th", "Wednesday, 14", "Wednesday, 14th", "fourteenth", "the fourteenth", "Wednesday fourteenth", "Wednesday the fourteenth"],
+      "explanation": "Pembicara mengoreksi informasinya ('actually, no'). Tanggal yang benar adalah yang terakhir: Wednesday the 14th. 'Monday 12' adalah distractor — informasi pertama yang kemudian dibatalkan.",
       "topics": ["education"],
       "estimatedSeconds": 30
     },
@@ -190,10 +190,10 @@
       "difficulty": 2,
       "prompt": {
         "text": "Transcript: 'You can reach me on oh-seven-seven, double four, five-one-six-two.' Write the phone number.",
-        "instructions": "Tulis angka saja."
+        "instructions": "Tulis angka saja, tanpa spasi."
       },
-      "answerKey": "07744 5162",
-      "acceptedAnswers": ["077445162", "0774 45162", "07744-5162"],
+      "answerKey": "077445162",
+      "acceptedAnswers": ["07744 5162", "0774 45162", "07744-5162", "077 445 162", "077-445-162"],
       "explanation": "'Oh' = 0, 'double four' = 44. Hasilnya 0-7-7-4-4-5-1-6-2.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 30
@@ -212,7 +212,7 @@
         { "id": "D", "text": "An adjective" }
       ],
       "answerKey": "C",
-      "explanation": "Simbol £ sebelum gap menunjukkan jawabannya pasti angka (harga).",
+      "explanation": "Simbol £ sebelum gap menunjukkan jawabannya pasti angka (harga). Nama, hari, atau kata sifat tidak mungkin muncul setelah simbol mata uang.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 15
     },
@@ -238,8 +238,7 @@
         "instructions": "Tulis ONE WORD ONLY."
       },
       "answerKey": "bicycles",
-      "acceptedAnswers": ["bikes"],
-      "explanation": "Pembicara menyebut 'some bicycles' (jamak). Bentuk jamak harus ditulis lengkap dengan -s dan hanya satu kata.",
+      "explanation": "Pembicara menyebut 'some bicycles' (jamak). Bentuk jamak harus ditulis lengkap dengan -s dan hanya satu kata; 'bicycle' (tanpa -s) dianggap salah. Untuk soal completion, tulis kata yang benar-benar Anda dengar — jangan menggantinya dengan sinonim (mis. 'bikes'). Jangan pula menulis 'tickets', karena itu yang ingin dipesan (book), bukan disewa (hire).",
       "topics": ["travel-tourism"],
       "wordLimit": 1,
       "estimatedSeconds": 25

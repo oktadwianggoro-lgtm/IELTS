@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import {
+  QuestionContext,
   QuestionInput,
   toSubmittedValue,
   type QuizQuestionPublic,
@@ -48,6 +49,7 @@ function ReviewCard({
         className={cn(feedback && (feedback.correct ? "border-success" : "border-destructive"))}
       >
         <CardHeader>
+          <QuestionContext prompt={question.prompt} />
           <CardTitle className="flex items-start gap-2 text-sm font-medium">
             <span className="flex-1">{question.prompt.text}</span>
             {feedback ? (

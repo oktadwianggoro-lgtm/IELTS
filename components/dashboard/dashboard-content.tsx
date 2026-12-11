@@ -308,17 +308,25 @@ export function DashboardContent({
                   title={a.description}
                   className={cn(
                     "flex w-24 flex-col items-center gap-1 rounded-md border p-2 text-center",
-                    a.earned ? "border-brand-teal bg-brand-teal/10" : "border-border opacity-40",
+                    // Locked badges are de-emphasised with a dashed border and a faded
+                    // icon only — fading the whole tile (opacity-40) dropped the
+                    // label to ~2.5:1 contrast, failing WCAG AA (axe scan).
+                    a.earned
+                      ? "border-brand-teal bg-brand-teal/10"
+                      : "border-border text-muted-foreground border-dashed",
                   )}
                 >
                   <Icon
                     className={cn(
                       "h-6 w-6",
-                      a.earned ? "text-brand-teal" : "text-muted-foreground",
+                      a.earned ? "text-brand-teal" : "text-muted-foreground opacity-50",
                     )}
                     aria-hidden
                   />
-                  <p className="text-xs font-medium">{a.title}</p>
+                  <p className="text-xs font-medium">
+                    {a.title}
+                    {a.earned ? null : <span className="sr-only"> (belum diraih)</span>}
+                  </p>
                 </div>
               );
             })}

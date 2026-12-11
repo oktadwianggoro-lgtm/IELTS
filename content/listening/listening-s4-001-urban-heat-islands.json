@@ -1,0 +1,187 @@
+{
+  "code": "LISTENING-S4-001",
+  "title": "Lecture: Urban Heat Islands and How to Cool Cities",
+  "section": "SECTION_4",
+  "level": "C1_ENRICHMENT",
+  "accent": "American (synthesized)",
+  "difficulty": 5,
+  "audioFile": "listening-s4-001.wav",
+  "durationSeconds": 308,
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun. Monolog satu pembicara (kuliah).",
+  "script": [
+    { "speaker": "Lecturer", "text": "Good morning, everyone. Today we're turning to a topic that is becoming increasingly important for city planners: the urban heat island. The term describes the way in which a built-up area is noticeably warmer than the countryside around it. Now, you might expect this difference to be greatest in the middle of a hot afternoon, when the sun is strongest. In fact, it's usually most pronounced at night. During the day, both the city and the countryside heat up. But after sunset, rural areas cool down quickly, while the city goes on releasing heat that it has stored during the day. So the temperature gap tends to peak in the hours after dark." },
+    { "speaker": "Lecturer", "text": "So why are cities warmer? There are four main causes, and I'd like to go through them one by one." },
+    { "speaker": "Lecturer", "text": "The first concerns surfaces. Materials such as asphalt and dark roofing absorb a large proportion of the sunlight that falls on them, rather than reflecting it. The technical term here is albedo, which is essentially a measure of how much sunlight a surface reflects. Dark asphalt has a very low albedo, so it absorbs a great deal of energy and then releases it slowly as heat." },
+    { "speaker": "Lecturer", "text": "The second cause is the lack of vegetation. Plants cool the air around them through a process called evapotranspiration. That's a long word, so let me spell it: E, V, A, P, O, transpiration. Water is drawn up through the plant and evaporates from the leaves, and that evaporation uses up heat energy. When we replace fields and trees with concrete, we lose this natural cooling." },
+    { "speaker": "Lecturer", "text": "Third, there's the shape of the city itself. Where tall buildings line narrow streets, they form what are called urban canyons. Heat that would normally escape into the sky at night is instead absorbed by the walls on either side, and the buildings also reduce the wind that might otherwise carry warm air away." },
+    { "speaker": "Lecturer", "text": "And the fourth cause is what we call waste heat: heat released by human activity. The two biggest sources in most cities are vehicles and air-conditioning units. And there's an unfortunate cycle here, because as the city gets hotter, people use more air conditioning, which releases even more heat outdoors." },
+    { "speaker": "Lecturer", "text": "So what can be done? Let's look at three strategies. The first is the cool roof. This simply means coating a roof with a reflective material, often white, so that it reflects more sunlight. Cool roofs are cheap and can reduce roof surface temperatures dramatically. However, they're not ideal everywhere. In places with cold winters, a reflective roof can actually increase heating costs, because the building loses the benefit of the sun's warmth during the colder months." },
+    { "speaker": "Lecturer", "text": "The second strategy is the green roof, where a layer of soil and plants is grown on top of a building. Green roofs cool through evapotranspiration, and they have an additional advantage: they absorb rainwater, which reduces the risk of flooding during heavy storms. They are, though, considerably more expensive to install than cool roofs." },
+    { "speaker": "Lecturer", "text": "The third strategy is planting street trees. Trees provide shade and cool the air, and they're relatively affordable. People sometimes worry that roots will damage pavements, and that can happen, but it's manageable with careful choice of species and planting design. The real limitation is time. A young tree may take fifteen or twenty years to provide a substantial amount of shade, so tree planting needs to be part of a long-term plan rather than a quick fix." },
+    { "speaker": "Lecturer", "text": "Before we finish, I want to stress that the heat island effect is not only an environmental issue but also a question of social justice. It's sometimes claimed that the main problem is wealthy households running air conditioners. But research in many cities suggests something more important: lower-income districts often have far fewer trees and far more paved surfaces than wealthier ones. As a result, the people with the fewest resources to cope with extreme heat are often those exposed to the highest temperatures." },
+    { "speaker": "Lecturer", "text": "Right. Next week, I'd originally planned to discuss the health effects of extreme heat. However, our guest speaker on that topic is only available the following week, so we'll swap the order. Next week we'll look at how satellites are used to measure surface temperatures across a city, and then health the week after. Thank you." }
+  ],
+  "questions": [
+    {
+      "code": "LISTENING-S4-001-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "The temperature difference between a city and the countryside is usually greatest at ____.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "night",
+      "acceptedAnswers": ["nighttime", "night-time"],
+      "explanation": "Dosen sengaja menyebut dugaan umum (siang hari yang terik) sebagai distraktor, lalu mengoreksi: \"In fact, it's usually most pronounced at night.\" Sinyal \"In fact\" menandai informasi yang benar.",
+      "evidence": "Lecturer: \"you might expect this difference to be greatest in the middle of a hot afternoon... In fact, it's usually most pronounced at night.\"",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S4-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Surfaces: dark asphalt has a low ____, so it absorbs much of the sunlight that falls on it.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "albedo",
+      "explanation": "Dosen memperkenalkan istilah teknis: \"The technical term here is albedo\" (ukuran seberapa banyak sinar matahari dipantulkan), lalu \"Dark asphalt has a very low albedo\".",
+      "evidence": "Lecturer: \"The technical term here is albedo... Dark asphalt has a very low albedo...\"",
+      "topics": ["environment", "science"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S4-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 5,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Vegetation: plants cool the air through a process called ____.",
+        "instructions": "Tulis SATU KATA SAJA. Ejaan harus benar."
+      },
+      "answerKey": "evapotranspiration",
+      "explanation": "Dosen menyebut dan mengeja sebagian kata ini: \"evapotranspiration... E, V, A, P, O, transpiration\". Ejaan harus tepat karena ejaan yang salah dianggap salah di IELTS.",
+      "evidence": "Lecturer: \"Plants cool the air around them through a process called evapotranspiration.\"",
+      "topics": ["environment", "science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S4-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "City shape: tall buildings along narrow streets form urban ____, which trap heat and reduce wind.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "canyons",
+      "explanation": "\"Where tall buildings line narrow streets, they form what are called urban canyons.\" Gunakan bentuk jamak \"canyons\" sesuai rekaman dan kalimat soal (\"form urban ____\").",
+      "evidence": "Lecturer: \"Where tall buildings line narrow streets, they form what are called urban canyons.\"",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S4-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Waste heat: the two biggest sources are air-conditioning units and ____.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "vehicles",
+      "explanation": "\"The two biggest sources in most cities are vehicles and air-conditioning units.\" Soal sudah menyebut air conditioning, jadi jawabannya vehicles. Urutan di soal dibalik dari rekaman, hal yang umum di IELTS.",
+      "evidence": "Lecturer: \"The two biggest sources in most cities are vehicles and air-conditioning units.\"",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S4-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Cool roofs: cheap, but in places with cold winters they can increase ____ costs.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "heating",
+      "explanation": "\"In places with cold winters, a reflective roof can actually increase heating costs\" karena bangunan kehilangan kehangatan matahari di musim dingin.",
+      "evidence": "Lecturer: \"In places with cold winters, a reflective roof can actually increase heating costs...\"",
+      "topics": ["cities-housing", "environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S4-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Green roofs: absorb rainwater, which reduces the risk of ____ during heavy storms.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "flooding",
+      "acceptedAnswers": ["floods"],
+      "explanation": "\"They absorb rainwater, which reduces the risk of flooding during heavy storms.\" Bentuk \"floods\" juga tepat secara makna dan tata bahasa.",
+      "evidence": "Lecturer: \"they absorb rainwater, which reduces the risk of flooding during heavy storms.\"",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S4-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "According to the lecturer, what is the main limitation of planting street trees?"
+      },
+      "options": [
+        { "id": "A", "text": "They are expensive to plant and maintain." },
+        { "id": "B", "text": "They take many years to give significant shade." },
+        { "id": "C", "text": "Their roots cause serious damage to pavements." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pohon disebut \"relatively affordable\" (bukan A). Kerusakan trotoar oleh akar \"can happen, but it's manageable\" (bukan C). \"The real limitation is time\": pohon muda butuh 15-20 tahun untuk memberi naungan berarti. Jadi B.",
+      "evidence": "Lecturer: \"The real limitation is time. A young tree may take fifteen or twenty years to provide a substantial amount of shade...\"",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "LISTENING-S4-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Why does the lecturer describe the heat island effect as a question of social justice?"
+      },
+      "options": [
+        { "id": "A", "text": "Wealthy households' air conditioners make poorer areas hotter." },
+        { "id": "B", "text": "Poorer districts tend to have fewer trees and more paved surfaces." },
+        { "id": "C", "text": "Low-income residents cannot afford to install cool roofs." }
+      ],
+      "answerKey": "B",
+      "explanation": "Opsi A disebut sebagai klaim yang \"sometimes claimed\", lalu dosen menyatakan ada hal yang lebih penting: distrik berpenghasilan rendah \"often have far fewer trees and far more paved surfaces\". Jadi B. Opsi C tidak disebutkan.",
+      "evidence": "Lecturer: \"It's sometimes claimed that the main problem is wealthy households running air conditioners. But research in many cities suggests something more important: lower-income districts often have far fewer trees and far more paved surfaces...\"",
+      "topics": ["society-culture", "cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "LISTENING-S4-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What will the next lecture focus on?"
+      },
+      "options": [
+        { "id": "A", "text": "Using satellites to measure city temperatures" },
+        { "id": "B", "text": "The effects of extreme heat on health" },
+        { "id": "C", "text": "Designing buildings that stay cool" }
+      ],
+      "answerKey": "A",
+      "explanation": "Rencana awal memang membahas kesehatan (B), tetapi karena pembicara tamu baru bisa minggu berikutnya, urutannya ditukar: \"Next week we'll look at how satellites are used to measure surface temperatures\". Jadi A.",
+      "evidence": "Lecturer: \"I'd originally planned to discuss the health effects of extreme heat. However... we'll swap the order. Next week we'll look at how satellites are used to measure surface temperatures...\"",
+      "topics": ["science"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

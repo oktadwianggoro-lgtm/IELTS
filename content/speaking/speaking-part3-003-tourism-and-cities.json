@@ -1,0 +1,24 @@
+{
+  "code": "SPEAKING-PART3-003",
+  "title": "Part 3 — Tourism and Cities",
+  "part": "PART3",
+  "level": "C1_ENRICHMENT",
+  "topic": "Tourism and cities",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "We've been talking about a crowded place you visited. I'd like to discuss with you some more general questions about tourism and cities.",
+  "followUpQuestions": [
+    "How does large-scale tourism affect the people who live in popular cities?",
+    "Should famous destinations limit the number of visitors they allow? Why or why not?",
+    "Why do you think so many tourists prefer well-known attractions to lesser-known places?",
+    "How do you think tourism might change over the next few decades?"
+  ],
+  "prepSeconds": 10,
+  "responseSeconds": 240,
+  "modelAnswer": "It's a real double-edged sword, I think. On the plus side, tourism brings in money and jobs – hotels, restaurants, drivers, craftspeople – and in places like Bali a huge share of the local economy depends on it. But the downsides can be quite severe for residents. Rents and property prices tend to shoot up as more homes are turned into short-term holiday lets, which can push local families out of the very neighbourhoods they grew up in. Then there's the strain on infrastructure – traffic, water shortages, rubbish. So the benefits are real, but they're not always shared fairly with the people who bear the costs.\n\nIn some cases, yes, I'd say it's become necessary. When a historic site or a fragile natural area is being damaged by sheer numbers, limiting visitors – through timed tickets or a daily cap, for example – seems a sensible way of protecting it for the future. The difficulty is that caps can make travel more exclusive, because if tickets become scarce, prices tend to rise and only wealthier visitors can afford them. So perhaps the better approach is to combine limits at the most vulnerable spots with efforts to spread visitors out, like promoting other areas or encouraging people to travel outside peak season.\n\nPartly it's about security, I suppose. If you've only got a week off and you've spent a lot on the trip, you want to be sure it's worth it, and famous places feel like a safe bet. Social media has amplified that, too – people often want the same photo they've seen hundreds of times online, almost as proof they've been there. And practically speaking, well-known places are just easier: better transport, more information in English, more choice of accommodation. Lesser-known places can be wonderful, but they demand more effort and a bit more confidence.\n\nThat's hard to predict, but I imagine a few things will shift. Climate change is likely to have a big impact – some destinations may become uncomfortably hot in summer, so travel could move to different seasons or cooler regions. I also suspect there'll be growing pressure, both from governments and from travellers themselves, to cut the carbon footprint of flying, which might mean people taking fewer but longer trips, or holidaying closer to home. And technology will probably make it easier to manage crowds in real time – apps that tell you a site's busy and suggest an alternative, that kind of thing. Whether virtual tourism will ever replace the real thing, though, I very much doubt.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya mengembangkan jawaban abstrak secara runtut (posisi → alasan → contoh → nuansa/kesimpulan) tanpa kehilangan arah atau berhenti lama.",
+    "Lexical Resource: Saya memakai kosakata yang presisi dan idiomatis secara wajar (double-edged sword, strain on infrastructure, a safe bet, carbon footprint, peak season) tanpa terdengar dihafalkan.",
+    "Grammatical Range & Accuracy: Saya berspekulasi tentang masa depan dan hal hipotetis dengan variasi struktur yang akurat (is likely to, may, I suspect there'll be..., Whether ... I very much doubt).",
+    "Pronunciation: Saya memakai penekanan kalimat dan chunking (mengelompokkan kata per frasa) sehingga jawaban panjang tetap jelas dan enak didengar."
+  ]
+}

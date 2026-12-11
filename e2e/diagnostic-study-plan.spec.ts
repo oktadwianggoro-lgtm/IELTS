@@ -10,9 +10,10 @@ async function fillAllQuestions(page: Page) {
   for (let i = 0; i < radioGroupCount; i++) {
     await radioGroups.nth(i).locator('[role="radio"]').first().click();
   }
-  const orderingInput = page.getByPlaceholder(/Tulis urutan/i);
-  if (await orderingInput.isVisible().catch(() => false)) {
-    await orderingInput.fill("A, B, C, D");
+  const orderingInputs = page.getByPlaceholder(/Tulis urutan/i);
+  const orderingCount = await orderingInputs.count();
+  for (let i = 0; i < orderingCount; i++) {
+    await orderingInputs.nth(i).fill("A, B, C, D");
   }
   const freeTextInputs = page.getByPlaceholder("Jawaban Anda");
   const freeTextCount = await freeTextInputs.count();

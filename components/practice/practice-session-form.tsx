@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import {
+  QuestionContext,
   QuestionInput,
   toSubmittedValue,
   type QuizQuestionPublic,
@@ -54,6 +55,7 @@ function PracticeCard({
     <>
       <Card className={cn(result && (result.correct ? "border-success" : "border-destructive"))}>
         <CardHeader>
+          <QuestionContext prompt={question.prompt} />
           <CardTitle className="flex items-start gap-2 text-sm font-medium">
             <span className="flex-1">{question.prompt.text}</span>
             {result ? (

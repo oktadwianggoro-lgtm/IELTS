@@ -75,7 +75,7 @@
       {
         "mistake": "Menghilangkan 's' karena Bahasa Indonesia tidak menandai jamak secara morfologis: 'three main factor'.",
         "correction": "three main factors",
-        "note": "Di level band 8+, kesalahan plural adalah sumber kehilangan poin teknis yang paling sering bagi penutur Indonesia."
+        "note": "Di level band 8+, kesalahan plural termasuk sumber kehilangan poin teknis yang paling sering bagi penutur Indonesia."
       },
       {
         "mistake": "Menulis lebih dari batas kata karena ingin 'lengkap': 'a very large car park' untuk NO MORE THAN TWO WORDS.",
@@ -144,7 +144,7 @@
         { "id": "D", "text": "She has no clear opinion about it." }
       ],
       "answerKey": "B",
-      "explanation": "'Encouraging' adalah evaluasi positif yang hati-hati, dan 'That said... premature' memperingatkan agar hasilnya tidak dilebih-lebihkan.",
+      "explanation": "'Encouraging' adalah evaluasi positif yang hati-hati, dan 'That said... premature' memperingatkan agar hasilnya tidak dilebih-lebihkan. Opsi A menggoda karena kata 'cure' terdengar di audio, tetapi dosen justru mengatakan terlalu dini untuk membicarakan obat. Opsi C bertentangan dengan pujian atas perekrutan yang cepat, dan opsi D salah karena sikapnya jelas.",
       "topics": ["health", "science"],
       "estimatedSeconds": 50
     },
@@ -163,7 +163,7 @@
         { "id": "D", "text": "to show that car-free areas are expensive" }
       ],
       "answerKey": "B",
-      "explanation": "'However' menunjukkan bahwa contoh Freiburg dipakai untuk membantah kritik bahwa lingkungan tanpa mobil membuat keluarga pergi.",
+      "explanation": "'However' menunjukkan bahwa contoh Freiburg dipakai untuk membantah kritik bahwa lingkungan tanpa mobil membuat keluarga pergi. Opsi A menggoda karena kata 'critics' muncul lebih dulu, tetapi contoh itu justru melawan kritik tersebut (banyak anak = banyak keluarga).",
       "topics": ["cities-housing"],
       "estimatedSeconds": 45
     },
@@ -177,7 +177,7 @@
         "context": "Coordinator: Before we can interview you, we'll need a few references — three, to be exact."
       },
       "answerKey": "references",
-      "explanation": "'Three' menuntut bentuk jamak. 'Reference' tanpa 's' dianggap salah.",
+      "explanation": "'Three' menuntut bentuk jamak, dan audio menyebut 'references'. 'Reference' tanpa 's' dianggap salah, dan 'reference letters' melebihi batas satu kata.",
       "wordLimit": 1,
       "topics": ["workplace"],
       "estimatedSeconds": 30
@@ -196,7 +196,7 @@
         { "id": "D", "text": "basement freezer room area" }
       ],
       "answerKey": "C",
-      "explanation": "Hanya 'freezer room' yang memenuhi batas dua kata dan tetap menjawab inti informasi. Opsi lain tiga kata atau lebih.",
+      "explanation": "Hanya 'freezer room' yang memenuhi batas dua kata dan tetap menjawab inti informasi. Opsi lain tiga kata atau lebih ('the' juga dihitung sebagai kata), sehingga otomatis salah meskipun isinya benar.",
       "topics": ["science", "test-strategy"],
       "estimatedSeconds": 35
     },
@@ -224,7 +224,7 @@
       },
       "answerKey": "shorten",
       "acceptedAnswers": ["cut", "reduce", "condense", "trim"],
-      "explanation": "Kritik halus ('I just wonder whether the reader needs all of that') menyiratkan bahwa pendahuluan perlu dipersingkat.",
+      "explanation": "Kritik halus ('I just wonder whether the reader needs all of that') menyiratkan bahwa pendahuluan perlu dipersingkat. 'Very detailed' terdengar seperti pujian, tetapi kalimat berikutnya menunjukkan bahwa detailnya terlalu banyak. (Ini latihan inferensi; di tes asli jawaban isian biasanya diambil langsung dari kata di audio.)",
       "topics": ["education"],
       "estimatedSeconds": 45
     },

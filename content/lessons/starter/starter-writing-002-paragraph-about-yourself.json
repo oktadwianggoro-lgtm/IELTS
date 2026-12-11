@@ -182,15 +182,19 @@
     },
     {
       "code": "STARTER-WRITING-002-Q4",
-      "type": "ERROR_CORRECTION",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
       "prompt": {
-        "text": "Correct the capital letters: \"my friend speaks english and japanese.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
+        "text": "Look at this sentence: \"my friend speaks english and japanese on mondays.\" Which words need a capital letter?"
       },
-      "answerKey": "My friend speaks English and Japanese.",
-      "acceptedAnswers": ["My friend speaks English and Japanese"],
-      "explanation": "Awal kalimat (My) dan nama bahasa (English, Japanese) harus kapital.",
+      "options": [
+        { "id": "A", "text": "my, friend, english" },
+        { "id": "B", "text": "my, english, japanese, mondays" },
+        { "id": "C", "text": "english, japanese" },
+        { "id": "D", "text": "my, speaks, mondays" }
+      ],
+      "answerKey": "B",
+      "explanation": "Kapital dipakai untuk awal kalimat (My), nama bahasa (English, Japanese), dan nama hari (Mondays). Kalimat yang benar: 'My friend speaks English and Japanese on Mondays.' Kata biasa seperti 'friend' dan 'speaks' tidak kapital.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -203,7 +207,7 @@
         "instructions": "Tambahkan tanda baca yang benar."
       },
       "answerKey": "I am Rudi. I am 20 years old.",
-      "acceptedAnswers": ["I am Rudi. I am 20 years old", "I'm Rudi. I'm 20 years old.", "I am Rudi. I'm 20 years old."],
+      "acceptedAnswers": ["I am Rudi. I am 20 years old", "I'm Rudi. I'm 20 years old.", "I am Rudi. I'm 20 years old.", "I'm Rudi. I am 20 years old.", "I'm Rudi. I'm 20 years old"],
       "explanation": "Dua kalimat lengkap harus dipisah dengan titik, dan kalimat kedua dimulai dengan huruf kapital.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
@@ -234,7 +238,7 @@
         { "id": "D", "text": "I live in Solo, but I study in Solo." }
       ],
       "answerKey": "B",
-      "explanation": "'Small' dan 'clean' membuat kontras (kecil, tetapi bersih). Pilihan lain tidak memiliki ide yang berlawanan.",
+      "explanation": "'Small' dan 'clean' membuat kontras (kecil, tetapi bersih: ada hal kurang baik dan hal baik). Pilihan lain tidak berlawanan: suka nasi dan makan setiap hari itu sejalan (A); punya kucing dan kucingnya hitam hanya tambahan informasi (C); tinggal dan belajar di kota yang sama juga sejalan (D). Untuk A, C, dan D, kata yang cocok adalah 'and'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 25
     }

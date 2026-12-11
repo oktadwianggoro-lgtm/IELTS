@@ -5,79 +5,158 @@
   "title": "Mendengarkan Angka, Tanggal, dan Waktu",
   "level": "STARTER",
   "skill": "LISTENING",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001"],
   "topics": ["personal-information"],
   "objectives": [
-    "Mengenali angka 1-100 saat diucapkan dalam bahasa Inggris",
-    "Memahami cara menyebutkan tanggal dan bulan",
+    "Mengenali angka 1-100 saat diucapkan dalam bahasa Inggris, terutama pasangan -teen/-ty",
+    "Memahami cara menyebutkan tanggal, bulan, dan tahun",
     "Memahami cara menyebutkan jam dalam bahasa Inggris"
   ],
   "content": {
-    "explanationId": "Di bagian awal IELTS Listening, informasi seperti angka, tanggal, dan waktu sangat sering muncul — misalnya nomor telepon, tanggal lahir, atau jam janji temu. Karena informasi ini biasanya hanya disebutkan SATU KALI, kemampuan mengenali angka dan waktu dengan cepat sangat penting dilatih sejak awal.",
-    "coreConcept": "Numbers: 13 (thirteen) vs 30 (thirty) sound similar — listen for the stress on the last syllable in '-teen' numbers. Dates are said as 'the first of May' or 'May first'. Time is said as 'half past three' (3:30) or 'quarter to four' (3:45) in everyday British-style English, or simply 'three thirty'.",
+    "explanationId": "Angka, tanggal, dan jam ada di mana-mana: nomor rumah, harga, tanggal lahir, jam janji temu. Di **IELTS Listening Part 1** (percakapan sehari-hari), informasi seperti ini sangat sering menjadi jawaban. Audio IELTS hanya diputar **satu kali**, jadi Anda harus bisa mengenali angka dengan cepat.\n\n**Angka -teen dan -ty.** Ini jebakan nomor satu. Angka 13-19 berakhir dengan **-teen** (thirteen, fourteen, fifteen), sedangkan 30, 40, 50 berakhir dengan **-ty** (thirty, forty, fifty). Bunyinya mirip. Perhatikan dua hal:\n- tekanan suara: thir**TEEN** (tekanan di akhir) vs **THIR**ty (tekanan di awal)\n- bunyi akhir: -teen panjang dan diakhiri bunyi 'n'; -ty pendek, tanpa 'n'\n\n**Tanggal.** Untuk tanggal, bahasa Inggris memakai **angka urutan** (ordinal): first (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), twenty-first (21st). Cara mengucapkan: 'the fifth of July' (gaya Inggris) atau 'July fifth' (gaya Amerika). Tahun biasanya dibaca dua-dua: 1998 = 'nineteen ninety-eight'. Tahun 2000-an bisa dibaca 'two thousand and five' (2005) atau 'twenty twenty-four' (2024).\n\n**Jam.** Ada dua cara:\n1. Cara digital (paling mudah): 9:30 = 'nine thirty', 4:15 = 'four fifteen'.\n2. Cara 'past/to': 9:30 = 'half past nine', 4:15 = 'quarter past four', 3:45 = 'quarter to four' (15 menit sebelum jam 4).\nHati-hati: 'setengah sepuluh' dalam bahasa Indonesia = 9:30, tetapi dalam bahasa Inggris 9:30 disebut dengan jam **sebelumnya**: 'half past **nine**'. Dalam bahasa Inggris British sehari-hari, orang juga berkata 'half nine', dan artinya tetap **9:30**, bukan 8:30.\n\nKabar baik: di IELTS, Anda boleh menulis angka sebagai **digit** (14, bukan fourteen). Tetapi angkanya harus benar: menulis 40 untuk 14 berarti jawaban salah.",
+    "coreConcept": "Numbers:\n- 13-19 end in -teen (stress at the end: thir-TEEN)\n- 30, 40, 50... end in -ty (stress at the start: THIR-ty)\nDates use ordinal numbers: the first (1st), the third (3rd), the fifth (5th) of May / May fifth.\nYears: 1998 = nineteen ninety-eight; 2005 = two thousand and five; 2024 = twenty twenty-four.\nTime:\n- 9:30 = nine thirty = half past nine\n- 4:15 = four fifteen = quarter past four\n- 3:45 = three forty-five = quarter to four\n- a.m. = morning (before 12 noon); p.m. = after 12 noon",
     "examples": [
       {
         "correct": "The appointment is at half past nine. (9:30)",
-        "incorrect": "The appointment is at nine half. (menerjemahkan langsung dari 'setengah sepuluh')",
-        "reason": "Dalam bahasa Inggris, 'half past' + jam SEBELUMNYA dipakai untuk menit ke-30, berbeda dengan pola 'setengah' dalam bahasa Indonesia yang merujuk ke jam berikutnya."
+        "incorrect": "The appointment is at half ten. (maksudnya 9:30, diterjemahkan dari 'setengah sepuluh')",
+        "reason": "Bahasa Inggris menyebut jam SEBELUMNYA untuk menit ke-30: 9:30 = 'half past nine' (atau 'half nine' dalam bahasa Inggris British). 'Half ten' berarti 10:30."
       },
       {
         "correct": "My birthday is on the fifth of July. / My birthday is on July fifth.",
         "incorrect": "My birthday is on five July.",
-        "reason": "Tanggal dalam bahasa Inggris memakai angka urutan (fifth, bukan five) dan kata 'of' atau urutan terbalik, bukan ditulis apa adanya seperti angka biasa."
+        "reason": "Saat mengucapkan tanggal, pakai angka urutan (fifth), bukan angka biasa (five)."
+      },
+      {
+        "correct": "There are fourteen (14) people in the group.",
+        "incorrect": "There are forty (40) people in the group. (salah dengar)",
+        "reason": "'Fourteen' punya tekanan di akhir dan bunyi 'n'. 'Forty' punya tekanan di awal dan tidak ada bunyi 'n'."
+      },
+      {
+        "correct": "I was born in 2003. (two thousand and three)",
+        "incorrect": "I was born in 2003. (dibaca 'two zero zero three')",
+        "reason": "Tahun tidak dibaca digit per digit. 2003 dibaca 'two thousand and three'."
+      }
+    ],
+    "realWorldExample": "Anda menelepon dokter gigi. Resepsionis berkata: 'We have an appointment on Tuesday the thirteenth at quarter past ten.' Anda harus menulis: Tuesday, 13th, 10:15. Jika Anda salah dengar 'thirteenth' sebagai 'thirtieth' (30th), Anda akan datang di hari yang salah.",
+    "ieltsExample": "Contoh gaya IELTS Listening Part 1 (orisinal). Anda mendengar: 'The course starts on the fifteenth of March, and the first class is at half past six in the evening.' Soal: Start date: ________ March. Time of first class: ________ p.m. Jawaban: 15 (atau 15th) dan 6:30. Perhatikan: 'fifteenth' dengan tekanan di akhir = 15, bukan 50.",
+    "tables": [
+      {
+        "title": "Pasangan angka yang mirip bunyinya",
+        "headers": ["-teen (tekanan di akhir)", "-ty (tekanan di awal)"],
+        "rows": [
+          ["13 thir-TEEN", "30 THIR-ty"],
+          ["14 four-TEEN", "40 FOR-ty"],
+          ["15 fif-TEEN", "50 FIF-ty"],
+          ["16 six-TEEN", "60 SIX-ty"],
+          ["17 seven-TEEN", "70 SEVEN-ty"],
+          ["18 eigh-TEEN", "80 EIGH-ty"],
+          ["19 nine-TEEN", "90 NINE-ty"]
+        ]
+      },
+      {
+        "title": "Cara menyebut jam",
+        "headers": ["Jam", "Cara digital", "Cara past/to"],
+        "rows": [
+          ["7:00", "seven o'clock", "seven o'clock"],
+          ["7:15", "seven fifteen", "quarter past seven"],
+          ["7:30", "seven thirty", "half past seven"],
+          ["7:45", "seven forty-five", "quarter to eight"],
+          ["7:10", "seven ten", "ten past seven"],
+          ["7:50", "seven fifty", "ten to eight"]
+        ]
+      },
+      {
+        "title": "Angka urutan untuk tanggal",
+        "headers": ["Tanggal", "Ditulis", "Diucapkan"],
+        "rows": [
+          ["1", "1st", "first"],
+          ["2", "2nd", "second"],
+          ["3", "3rd", "third"],
+          ["5", "5th", "fifth"],
+          ["12", "12th", "twelfth"],
+          ["21", "21st", "twenty-first"],
+          ["30", "30th", "thirtieth"]
+        ]
       }
     ],
     "commonMistakes": [
       {
         "mistake": "Mendengar 'thirteen' (13) tapi menulis '30' karena bunyinya mirip 'thirty'.",
-        "correction": "Perhatikan tekanan suara: thirTEEN (tekanan di akhir) vs THIRty (tekanan di awal).",
-        "note": "Ini kesalahan paling umum pada listening angka bagi pemula."
+        "correction": "Perhatikan tekanan dan bunyi akhir: thirTEEN (tekanan di akhir, ada bunyi 'n') vs THIRty (tekanan di awal).",
+        "note": "Ini kesalahan paling umum pada soal angka bagi pemula."
       },
       {
-        "mistake": "Menulis '9.30' sebagai '10.00' setelah mendengar 'half past nine'.",
-        "correction": "'Half past nine' = 9:30, bukan 10:00.",
-        "note": "'Half past' selalu merujuk ke 30 menit SETELAH jam yang disebutkan."
+        "mistake": "Menulis 8:30 setelah mendengar 'half past nine' atau 'half nine', karena teringat 'setengah sembilan'.",
+        "correction": "'Half past nine' = 'half nine' = 9:30.",
+        "note": "Bahasa Indonesia melihat ke jam berikutnya (setengah sepuluh = 9:30). Bahasa Inggris melihat ke jam sebelumnya (half past nine = 9:30)."
+      },
+      {
+        "mistake": "Mengucapkan tanggal dengan angka biasa: 'on seventeen August'.",
+        "correction": "On the seventeenth of August. / On August seventeenth.",
+        "note": "Bahasa Indonesia memakai angka biasa untuk tanggal (17 Agustus), tetapi bahasa Inggris memakai angka urutan."
+      },
+      {
+        "mistake": "Mengira 'quarter to four' berarti 4:15.",
+        "correction": "'Quarter to four' = 15 menit SEBELUM jam 4 = 3:45. 'Quarter past four' = 4:15.",
+        "note": "'To' = menuju (sebelum), 'past' = lewat (sesudah)."
       }
     ],
-    "strategy": "Saat berlatih listening untuk angka/tanggal/waktu, selalu tuliskan apa yang Anda dengar SEGERA, jangan menunggu sampai akhir kalimat karena informasi ini mudah terlupa. Latih juga membedakan pasangan angka yang mirip bunyi (13/30, 14/40, dst).",
+    "strategy": "Langkah mendengarkan angka, tanggal, dan jam:\n1. Sebelum audio mulai, baca soalnya. Apakah jawabannya angka, tanggal, atau jam?\n2. Tulis jawaban SEGERA saat Anda mendengarnya. Angka mudah terlupa.\n3. Untuk 13-19 vs 30-90: dengarkan tekanan dan bunyi 'n' di akhir.\n4. Untuk jam: dengarkan 'past' (sesudah) atau 'to' (sebelum).\n5. Hati-hati dengan koreksi: 'It's at 3... oh no, sorry, at 4.' Tulis angka yang terakhir.\n6. Tulis angka sebagai digit (14, 9:30) supaya cepat.",
     "guidedPractice": [
       {
-        "prompt": "Dengarkan (dalam hati) dan tuliskan angka: 'fourteen' vs 'forty'. Mana yang lebih besar?",
-        "hint": "'-teen' = belasan, '-ty' = puluhan."
+        "prompt": "Ucapkan dengan keras, lalu bandingkan: 'fourteen' dan 'forty'. Di bagian mana tekanannya?",
+        "hint": "four-TEEN (akhir) vs FOR-ty (awal)."
       },
       {
-        "prompt": "Ucapkan jam 4:15 dalam bahasa Inggris dua cara berbeda.",
-        "hint": "'quarter past four' atau 'four fifteen'."
+        "prompt": "Ucapkan jam 4:15 dalam bahasa Inggris dengan dua cara berbeda.",
+        "hint": "'four fifteen' atau 'quarter past four'."
+      },
+      {
+        "prompt": "Bagaimana mengucapkan tanggal 17 Agustus dalam bahasa Inggris?",
+        "hint": "'the seventeenth of August' atau 'August seventeenth'."
+      },
+      {
+        "prompt": "Tulis dalam angka: 'quarter to eleven'.",
+        "hint": "15 menit sebelum jam 11."
       }
     ],
     "independentPractice": [
       {
-        "prompt": "Tuliskan tanggal lahir Anda dalam bahasa Inggris menggunakan format 'the ... of ...'.",
+        "prompt": "Tulis tanggal lahir Anda dan cara mengucapkannya dalam bahasa Inggris (pakai 'the ... of ...').",
         "difficulty": "easy"
       },
       {
-        "prompt": "Tuliskan 3 jam berbeda (mis. 2:30, 6:45, 9:15) dalam bahasa Inggris.",
+        "prompt": "Tulis 3 jam berbeda (2:30, 6:45, 9:15) dengan dua cara: cara digital dan cara past/to.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Ucapkan tahun-tahun ini dengan keras: 1995, 2008, 2019, 2030.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman menyebut 10 angka acak antara 13 dan 99 (campur -teen dan -ty). Tulis angka yang Anda dengar, lalu cek hasilnya.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Angka '-teen' dan '-ty' sering tertukar karena bunyi mirip — dengarkan tekanan suaranya. Tanggal memakai angka urutan (first, second, third). Waktu memakai 'half past', 'quarter past/to', atau angka langsung.",
+    "summary": "Angka -teen dan -ty mudah tertukar: dengarkan tekanan dan bunyi akhirnya. Tanggal memakai angka urutan (first, second, third, fifth). Jam bisa disebut dengan cara digital (nine thirty) atau cara past/to (half past nine). Ingat: half past nine = 9:30, bukan 8:30. Di IELTS, tulis angka sebagai digit.",
     "checklist": [
       "Saya bisa membedakan angka '-teen' dan '-ty' saat mendengar",
-      "Saya bisa menyebutkan tanggal dengan format yang benar",
-      "Saya bisa menyebutkan jam dengan 'half past' dan 'quarter past/to'"
+      "Saya bisa menyebutkan tanggal dengan angka urutan",
+      "Saya tahu arti 'half past', 'quarter past', dan 'quarter to'",
+      "Saya bisa mengucapkan tahun dengan benar"
     ],
-    "applicationTask": "Minta seseorang menyebutkan 5 angka acak antara 13-99 secara lisan, lalu tuliskan angka yang Anda dengar."
+    "applicationTask": "Selama satu hari, setiap kali Anda melihat jam, ucapkan waktunya dalam bahasa Inggris dengan dua cara (mis. 'ten fifteen' dan 'quarter past ten'). Lalu minta teman menyebutkan 5 angka acak antara 13 dan 99, dan tulis angka yang Anda dengar."
   },
-  "sourceNotes": "Materi orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
   "questions": [
     {
       "code": "STARTER-LISTENING-001-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
       "prompt": {
-        "text": "You hear: \"There are fourteen students in the class.\" How many students?"
+        "text": "You hear: \"There are fourteen students in the class.\" How many students are there?"
       },
       "options": [
         { "id": "A", "text": "4" },
@@ -86,25 +165,25 @@
         { "id": "D", "text": "44" }
       ],
       "answerKey": "B",
-      "explanation": "'Fourteen' = 14, dengan tekanan suara di suku kata terakhir.",
+      "explanation": "'Fourteen' = 14 (tekanan di akhir: four-TEEN). Pilihan yang menjebak adalah 40 (forty), yang tekanannya di awal dan tidak berakhir dengan bunyi 'n'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
     {
       "code": "STARTER-LISTENING-001-Q2",
       "type": "MULTIPLE_CHOICE",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
         "text": "You hear: \"The meeting starts at half past two.\" What time does the meeting start?"
       },
       "options": [
-        { "id": "A", "text": "2:00" },
+        { "id": "A", "text": "1:30" },
         { "id": "B", "text": "2:15" },
         { "id": "C", "text": "2:30" },
         { "id": "D", "text": "3:00" }
       ],
       "answerKey": "C",
-      "explanation": "'Half past two' berarti pukul 2:30.",
+      "explanation": "'Half past two' = 30 menit lewat jam 2 = 2:30. Jangan pilih 1:30 karena teringat 'setengah dua' dalam bahasa Indonesia. 2:15 adalah 'quarter past two'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -113,12 +192,12 @@
       "type": "SHORT_ANSWER",
       "difficulty": 2,
       "prompt": {
-        "text": "Write 3:45 the way it is usually said in spoken English using 'quarter'.",
-        "instructions": "Tulis dalam format 'quarter to/past...'."
+        "text": "How do you say 3:45 using the word 'quarter'?",
+        "instructions": "Tulis tiga kata: quarter ... ...."
       },
       "answerKey": "quarter to four",
-      "acceptedAnswers": ["a quarter to four", "Quarter to four"],
-      "explanation": "3:45 adalah 15 menit sebelum jam 4, jadi disebut 'quarter to four'.",
+      "acceptedAnswers": ["a quarter to four", "quarter to 4", "a quarter to 4"],
+      "explanation": "3:45 adalah 15 menit sebelum jam 4, jadi 'quarter to four'. 'Quarter past three' salah, karena itu berarti 3:15.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
     },
@@ -128,11 +207,11 @@
       "difficulty": 1,
       "prompt": {
         "text": "My birthday is on the ____ of May. (tanggal 3)",
-        "instructions": "Tulis angka urutan untuk tanggal 3."
+        "instructions": "Tulis angka urutan (ordinal) untuk tanggal 3, dalam huruf atau angka."
       },
       "answerKey": "third",
-      "acceptedAnswers": ["Third"],
-      "explanation": "Tanggal 3 dalam bahasa Inggris adalah 'third', bukan 'three'.",
+      "acceptedAnswers": ["3rd"],
+      "explanation": "Tanggal 3 dalam bahasa Inggris adalah 'third' (3rd), bukan 'three'. Tanggal memakai angka urutan.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -140,15 +219,49 @@
       "code": "STARTER-LISTENING-001-Q5",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
-      "prompt": { "text": "Which pair of numbers is easiest to confuse when listening?" },
+      "prompt": {
+        "text": "You hear: \"The exam is on the thirtieth of June.\" What is the date?"
+      },
       "options": [
-        { "id": "A", "text": "13 and 30" },
-        { "id": "B", "text": "13 and 14" },
-        { "id": "C", "text": "30 and 40" },
-        { "id": "D", "text": "1 and 10" }
+        { "id": "A", "text": "3 June" },
+        { "id": "B", "text": "13 June" },
+        { "id": "C", "text": "30 June" },
+        { "id": "D", "text": "31 June" }
       ],
-      "answerKey": "A",
-      "explanation": "13 (thirteen) dan 30 (thirty) adalah pasangan paling sering tertukar karena bunyi akhirnya mirip.",
+      "answerKey": "C",
+      "explanation": "'Thirtieth' = tanggal 30 (THIR-ti-eth, tekanan di awal). Tanggal 13 adalah 'thirteenth' (thir-TEENTH), dan tanggal 3 adalah 'third'. Juni juga hanya punya 30 hari, jadi 31 Juni tidak ada.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-LISTENING-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A British friend says: \"Let's meet at half nine.\" What time is it?"
+      },
+      "options": [
+        { "id": "A", "text": "8:30" },
+        { "id": "B", "text": "9:30" },
+        { "id": "C", "text": "9:50" },
+        { "id": "D", "text": "10:30" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Half nine' adalah bentuk pendek dari 'half past nine' = 9:30. Jebakannya adalah 8:30, karena dalam bahasa Indonesia 'setengah sembilan' berarti 8:30.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-LISTENING-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The library opened in ____.",
+        "context": "Transcript: 'The library opened in two thousand and fifteen.'",
+        "instructions": "Tulis tahun dalam angka (digit)."
+      },
+      "answerKey": "2015",
+      "explanation": "'Two thousand and fifteen' = 2015. Bukan 2050 (two thousand and fifty): 'fifteen' punya tekanan di akhir (fif-TEEN).",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     }

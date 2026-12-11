@@ -1,0 +1,329 @@
+{
+  "code": "LISTENING-S1-002",
+  "title": "Booking a Holiday Cottage",
+  "section": "SECTION_1",
+  "level": "A2",
+  "accent": "American (synthesized)",
+  "difficulty": 2,
+  "audioFile": "listening-s1-002.wav",
+  "durationSeconds": 258,
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "script": [
+    {
+      "speaker": "Agent",
+      "text": "Good afternoon, Seaview Holiday Cottages, Lucy speaking. How can I help you?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Oh, hello. I'd like to book a cottage for a short family holiday in June, if you've got anything available."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Certainly. Let me just open a booking form. Could I have your name, please?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Yes, it's Sandra Thornley."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Is that T, H, O, R, N, T, O, N?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "No, it's Thornley. T, H, O, R, N, L, E, Y."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you, Mrs Thornley. And when were you hoping to arrive?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Well, we were planning to come on the fifteenth of June, but my husband has just found out that he has to work that weekend, so it'll have to be the seventeenth instead."
+    },
+    {
+      "speaker": "Agent",
+      "text": "The seventeenth of June. And how many nights would you like to stay?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "We originally wanted five, but because we're starting later, I think four nights is all we can manage. So we'd leave on the twenty-first."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Four nights, leaving on the twenty-first. And how many people will there be?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Two adults and two children. The children are six and nine."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Lovely. Now, for those dates I have two cottages free. There's Oak Cottage, which is our largest. It has three bedrooms and its own garden. And there's Willow Cottage, which has two bedrooms and is right next to the path down to the beach."
+    },
+    {
+      "speaker": "Caller",
+      "text": "Hmm. Oak Cottage sounds nice, but we don't really need three bedrooms. What are the prices?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "Oak Cottage is one hundred and ten pounds a night, and Willow Cottage is ninety-five pounds a night."
+    },
+    {
+      "speaker": "Caller",
+      "text": "In that case, we'll take Willow. Being close to the beach is more important for the children anyway."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Good choice. So that's Willow Cottage, at ninety-five pounds per night. Now, I'll need your address for the confirmation letter."
+    },
+    {
+      "speaker": "Caller",
+      "text": "It's twenty-eight Marsh Road, Hollinsford."
+    },
+    {
+      "speaker": "Agent",
+      "text": "And the postcode?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "B, H, seven, three, Q, D."
+    },
+    {
+      "speaker": "Agent",
+      "text": "B, H, seven, three, Q, D. Thank you. We also offer a few extras. Some families like to hire bicycles during their stay."
+    },
+    {
+      "speaker": "Caller",
+      "text": "I did think about that, but I've heard the roads around there are quite narrow and busy, so I wouldn't feel comfortable with the children on bikes."
+    },
+    {
+      "speaker": "Agent",
+      "text": "That's understandable. We can also arrange early check-in, from twelve o'clock instead of four."
+    },
+    {
+      "speaker": "Caller",
+      "text": "Oh, that would be useful."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Actually, I'm sorry. I've just checked, and early check-in isn't available on the seventeenth, because the cleaners need the whole morning."
+    },
+    {
+      "speaker": "Caller",
+      "text": "Never mind. Is there anything else?"
+    },
+    {
+      "speaker": "Agent",
+      "text": "Yes, we can leave a welcome basket in the kitchen, with bread, milk, eggs and some local cheese, so you don't have to go shopping as soon as you arrive."
+    },
+    {
+      "speaker": "Caller",
+      "text": "Oh, that sounds perfect. Yes, please add that."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Done. And can I ask how you heard about us?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Well, I remember seeing an advert in a newspaper years ago, but actually it was my sister who suggested you this time. She stayed with you last summer."
+    },
+    {
+      "speaker": "Agent",
+      "text": "How nice. I'll make a note of that. Finally, could I have a contact phone number?"
+    },
+    {
+      "speaker": "Caller",
+      "text": "Yes, it's oh seven seven double oh, nine double oh, four six one."
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thank you, Mrs Thornley. You'll receive your confirmation in the post within a few days."
+    },
+    {
+      "speaker": "Caller",
+      "text": "Thanks very much. Goodbye."
+    }
+  ],
+  "questions": [
+    {
+      "code": "LISTENING-S1-002-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Customer's surname: Sandra ____",
+        "instructions": "Tulis SATU KATA SAJA. Perhatikan ejaan yang disebutkan."
+      },
+      "answerKey": "Thornley",
+      "explanation": "Agen salah menebak ejaan \"T-H-O-R-N-T-O-N\", lalu penelepon mengoreksi: \"No, it's Thornley. T, H, O, R, N, L, E, Y.\" Selalu tulis ejaan yang terakhir dikonfirmasi.",
+      "evidence": "Caller: \"No, it's Thornley. T, H, O, R, N, L, E, Y.\"",
+      "topics": [
+        "personal-information",
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S1-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Arrival date: ____ June",
+        "instructions": "Tulis SATU KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "17",
+      "acceptedAnswers": [
+        "17th",
+        "seventeenth",
+        "the 17th",
+        "the seventeenth"
+      ],
+      "explanation": "Rencana awal tanggal 15 (distraktor), tetapi suaminya harus bekerja, \"so it'll have to be the seventeenth instead\". Tanggal 21 adalah tanggal pulang.",
+      "evidence": "Caller: \"we were planning to come on the fifteenth of June, but... it'll have to be the seventeenth instead.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S1-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Number of nights: ____",
+        "instructions": "Tulis SATU KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "4",
+      "acceptedAnswers": [
+        "four"
+      ],
+      "explanation": "Awalnya ingin lima malam (distraktor), lalu diubah: \"I think four nights is all we can manage\". Agen mengonfirmasi \"Four nights\".",
+      "evidence": "Caller: \"We originally wanted five, but... I think four nights is all we can manage.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S1-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Name of cottage: ____ Cottage",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "Willow",
+      "explanation": "Ada dua pilihan: Oak Cottage (tiga kamar, lebih mahal) dan Willow Cottage. Penelepon tidak butuh tiga kamar dan memilih \"we'll take Willow\" karena dekat pantai.",
+      "evidence": "Caller: \"In that case, we'll take Willow.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S1-002-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Price per night: £____",
+        "instructions": "Tulis SEBUAH ANGKA."
+      },
+      "answerKey": "95",
+      "acceptedAnswers": [
+        "ninety-five",
+        "ninety five",
+        "95.00"
+      ],
+      "explanation": "Willow Cottage \"ninety-five pounds a night\". Angka 110 adalah harga Oak Cottage yang tidak dipilih.",
+      "evidence": "Agent: \"Oak Cottage is one hundred and ten pounds a night, and Willow Cottage is ninety-five pounds a night.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S1-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Postcode: ____",
+        "instructions": "Tulis kode pos persis seperti yang disebutkan (huruf dan angka)."
+      },
+      "answerKey": "BH7 3QD",
+      "acceptedAnswers": [
+        "BH73QD",
+        "BH7-3QD"
+      ],
+      "explanation": "Penelepon menyebut \"B, H, seven, three, Q, D\" dan agen mengulanginya. Format kode pos Inggris biasanya ditulis BH7 3QD.",
+      "evidence": "Caller: \"B, H, seven, three, Q, D.\"",
+      "topics": [
+        "personal-information"
+      ],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S1-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which extra service does the caller book?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Bicycle hire"
+        },
+        {
+          "id": "B",
+          "text": "Early check-in"
+        },
+        {
+          "id": "C",
+          "text": "A welcome food basket"
+        }
+      ],
+      "answerKey": "C",
+      "explanation": "Sepeda ditolak karena jalan sempit dan ramai; early check-in sempat menarik, tetapi ternyata tidak tersedia tanggal 17. Yang akhirnya dipesan adalah welcome basket: \"Yes, please add that.\" Inilah pola distraktor khas Part 1: dua pilihan disebut lalu gugur.",
+      "evidence": "Caller: \"Oh, that sounds perfect. Yes, please add that.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S1-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "How did the caller find out about the cottages this time?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A family member recommended them."
+        },
+        {
+          "id": "B",
+          "text": "She found them on the internet."
+        },
+        {
+          "id": "C",
+          "text": "She saw an advert in a newspaper."
+        }
+      ],
+      "answerKey": "A",
+      "explanation": "Iklan koran hanya diingat dari \"years ago\" (distraktor). Untuk kali ini, \"it was my sister who suggested you\". Saudara perempuan = anggota keluarga, jadi A. Internet tidak disebut sama sekali.",
+      "evidence": "Caller: \"I remember seeing an advert in a newspaper years ago, but actually it was my sister who suggested you this time.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 40
+    }
+  ]
+}

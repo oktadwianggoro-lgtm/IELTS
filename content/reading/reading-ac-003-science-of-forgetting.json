@@ -1,0 +1,551 @@
+{
+  "code": "READING-AC-003",
+  "title": "Why We Forget, and Why It May Be Useful",
+  "examType": "ACADEMIC",
+  "level": "C1_ENRICHMENT",
+  "topic": "science",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "In the 1880s, the German psychologist Hermann Ebbinghaus carried out one of the first systematic studies of memory, using himself as the only participant. To minimise the influence of meaning, he memorised lists of nonsense syllables and then tested how many he could still recall after intervals ranging from minutes to days. The pattern he recorded, a steep loss of information shortly after learning followed by a much slower decline, has become known as the forgetting curve. Although his method would be considered limited by modern standards, later studies using larger groups and more meaningful material have broadly confirmed the shape of the curve. Ebbinghaus also noticed that lists he relearned after apparently forgetting them took less time to master the second time, suggesting that some trace of the original learning survived even when he could no longer recall it."
+    },
+    {
+      "label": "B",
+      "text": "For much of the following century, forgetting was treated simply as a failure: memories were assumed to fade like ink exposed to sunlight, a process referred to as decay. Yet decay proved surprisingly difficult to demonstrate. When researchers controlled for what participants did between learning and testing, much of the apparent fading could be explained instead by interference, the disruption of one memory by others. Learning a new phone number, for instance, can make an old one hard to retrieve, while the old number may in turn intrude when one is trying to recall the new one. On this view, information is frequently not lost at all but becomes difficult to locate among competing memories."
+    },
+    {
+      "label": "C",
+      "text": "A notable feature of interference is that it is greatest between similar items. Students who study two closely related languages in the same term often report mixing up vocabulary, whereas those combining a language with, say, chemistry rarely experience the same confusion. Nor is the effect limited to languages: musicians practising two similar pieces, or drivers who switch between cars with controls in different positions, describe the same kind of mix-up. This has practical implications: a timetable that places similar subjects back to back may unintentionally increase the risk that one will disrupt the other, although evidence on how much this matters outside the laboratory remains limited."
+    },
+    {
+      "label": "D",
+      "text": "Perhaps the most robust finding in memory research is that the timing of study matters as much as its quantity. Material reviewed in several sessions spread over days or weeks is retained far longer than the same material studied for an equal total time in a single block, a phenomenon known as the spacing effect. Paradoxically, the explanation seems to lie in forgetting itself. When some forgetting has occurred before a review, the learner must work harder to reconstruct the information, and this effort appears to strengthen the memory more than an effortless repetition would. Psychologists describe such conditions as desirable difficulties: they make learning feel slower and less successful at the time, yet produce better long-term results."
+    },
+    {
+      "label": "E",
+      "text": "A closely related finding concerns testing. Traditionally, tests have been viewed as a means of measuring what has been learned rather than as a way of learning. However, numerous experiments have shown that the act of retrieving information from memory, for example by attempting practice questions without consulting notes, strengthens it more effectively than rereading the same material. Learners themselves tend to underestimate this benefit, partly because rereading produces a comfortable sense of familiarity that is easily mistaken for mastery. Interestingly, the benefit appears even when learners initially give a wrong answer, provided they are shown the correct one soon afterwards. Low-stakes quizzes, flashcards and attempting to explain a topic from memory to a friend all exploit the same principle."
+    },
+    {
+      "label": "F",
+      "text": "Sleep adds a further dimension. During sleep, and particularly during certain deep stages, the brain appears to replay and reorganise recently acquired information, strengthening some memories while allowing others to weaken. Studies in which participants learn material in the evening and are tested the following morning commonly find better retention than when an equivalent period is spent awake. For students who habitually sacrifice sleep in order to study late into the night, the implication is uncomfortable: the hours gained may partly undermine the very learning they were intended to support. Researchers caution, however, that sleep is no substitute for study: it appears to strengthen what has already been learned rather than adding anything new."
+    },
+    {
+      "label": "G",
+      "text": "Increasingly, researchers argue that forgetting should not be regarded merely as a flaw. A memory system that retained every detail with equal strength would be overwhelmed by irrelevant information, making it harder to generalise from experience or to update knowledge that has become outdated, such as a friend's former address. Rare individuals with exceptionally detailed autobiographical memory sometimes describe their ability as a burden rather than a gift. From this perspective, forgetting functions as a filter, giving priority to information that is used repeatedly and allowing the rest to fade. The challenge for learners, then, is not to prevent forgetting altogether but to signal to the brain, through spacing, retrieval and adequate sleep, which knowledge deserves to be kept."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-AC-003-Q1",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph B.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "iv",
+      "explanation": "Paragraf B menjelaskan bahwa anggapan lama \"memori memudar seperti tinta\" (decay) ternyata sulit dibuktikan, dan banyak lupa justru disebabkan interference. Jadi paragraf ini mempertanyakan gagasan bahwa memori sekadar memudar (iv). Judul v (similarity) terlalu spesifik; itu fokus paragraf C.",
+      "evidence": "Paragraf B: \"memories were assumed to fade like ink exposed to sunlight... Yet decay proved surprisingly difficult to demonstrate.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-003-Q2",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph C.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "v",
+      "explanation": "Gagasan utama paragraf C: interference paling besar terjadi antara materi yang mirip (dua bahasa yang berdekatan). Judul ix adalah jebakan: paragraf ini tidak mengatakan bahasa lebih sulit daripada sains; contoh kimia hanya dipakai untuk menunjukkan materi yang TIDAK mirip jarang tertukar.",
+      "evidence": "Paragraf C: \"A notable feature of interference is that it is greatest between similar items.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-003-Q3",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph D.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "ii",
+      "explanation": "Paragraf D membahas spacing effect dan menjelaskan bahwa sedikit lupa sebelum review membuat otak bekerja lebih keras merekonstruksi informasi, sehingga memori lebih kuat. Itu persis judul ii. Judul iii (filter) memang juga positif tentang lupa, tetapi itu gagasan paragraf G tentang fungsi lupa secara umum, bukan tentang jadwal review.",
+      "evidence": "Paragraf D: \"When some forgetting has occurred before a review, the learner must work harder to reconstruct the information, and this effort appears to strengthen the memory...\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-003-Q4",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph E.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "i",
+      "explanation": "Paragraf E mengontraskan pandangan lama (tes hanya untuk mengukur) dengan temuan baru (mengingat kembali lewat latihan soal memperkuat memori). Judul i merangkum kontras ini. Judul viii (emosi) tidak berkaitan: \"comfortable sense of familiarity\" bukan pembahasan emosi dalam mengingat.",
+      "evidence": "Paragraf E: \"Traditionally, tests have been viewed as a means of measuring what has been learned rather than as a way of learning. However... retrieving information from memory... strengthens it...\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-003-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph F.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "vi",
+      "explanation": "Paragraf F membahas peran tidur: selama tidur otak \"replay and reorganise\" informasi baru, sehingga proses belajar berlanjut di malam hari. Judul vi tepat. Judul vii (usia lanjut) tidak dibahas sama sekali.",
+      "evidence": "Paragraf F: \"During sleep... the brain appears to replay and reorganise recently acquired information, strengthening some memories...\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-003-Q6",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph G.",
+        "instructions": "Pilih judul (i-ix) yang paling tepat untuk paragraf ini. Ada lebih banyak judul daripada paragraf; setiap judul hanya dipakai sekali."
+      },
+      "options": [
+        {
+          "id": "i",
+          "text": "i. Tests as a tool for learning, not only for measurement"
+        },
+        {
+          "id": "ii",
+          "text": "ii. Why a little forgetting before review is helpful"
+        },
+        {
+          "id": "iii",
+          "text": "iii. Forgetting as a useful filter"
+        },
+        {
+          "id": "iv",
+          "text": "iv. Questioning the idea that memories simply fade"
+        },
+        {
+          "id": "v",
+          "text": "v. Similarity as a source of confusion"
+        },
+        {
+          "id": "vi",
+          "text": "vi. Learning that continues during the night"
+        },
+        {
+          "id": "vii",
+          "text": "vii. How memory declines in later life"
+        },
+        {
+          "id": "viii",
+          "text": "viii. The emotional side of remembering"
+        },
+        {
+          "id": "ix",
+          "text": "ix. Why languages are harder to learn than sciences"
+        }
+      ],
+      "answerKey": "iii",
+      "explanation": "Paragraf G berargumen bahwa lupa bukan sekadar kelemahan, melainkan \"functions as a filter\" yang memprioritaskan informasi yang sering dipakai. Judul iii tepat. Judul ii juga positif tentang lupa, tetapi khusus tentang jeda sebelum review (paragraf D).",
+      "evidence": "Paragraf G: \"From this perspective, forgetting functions as a filter, giving priority to information that is used repeatedly...\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-003-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to paragraph A, how do later studies relate to Ebbinghaus's work?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "They showed that his forgetting curve was the wrong shape."
+        },
+        {
+          "id": "B",
+          "text": "They broadly supported his findings despite using different methods."
+        },
+        {
+          "id": "C",
+          "text": "They found that people forget meaningful material faster than nonsense syllables."
+        },
+        {
+          "id": "D",
+          "text": "They repeated his experiment using only one participant."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf A: studi lanjutan dengan kelompok lebih besar dan materi yang lebih bermakna (metode berbeda) \"have broadly confirmed the shape of the curve\". Jadi B. Opsi A bertentangan dengan teks; C tidak disebut; D salah karena studi lanjutan memakai \"larger groups\".",
+      "evidence": "Paragraf A: \"later studies using larger groups and more meaningful material have broadly confirmed the shape of the curve.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-003-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer uses the example of phone numbers in paragraph B to show that"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "old memories always fade more quickly than new ones."
+        },
+        {
+          "id": "B",
+          "text": "memories can interfere with each other in both directions."
+        },
+        {
+          "id": "C",
+          "text": "numbers are harder to remember than words."
+        },
+        {
+          "id": "D",
+          "text": "new learning permanently erases older information."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Contohnya dua arah: nomor baru membuat nomor lama sulit diingat, DAN nomor lama bisa mengganggu saat mengingat nomor baru. Jadi memori saling mengganggu ke dua arah (B). Opsi D salah karena paragraf justru menyimpulkan informasi sering \"not lost at all\", hanya sulit ditemukan.",
+      "evidence": "Paragraf B: \"Learning a new phone number... can make an old one hard to retrieve, while the old number may in turn intrude when one is trying to recall the new one.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-003-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "According to the writer, what makes spaced study effective?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "It requires less total study time than a single session."
+        },
+        {
+          "id": "B",
+          "text": "The effort of recalling partly forgotten material strengthens memory."
+        },
+        {
+          "id": "C",
+          "text": "It prevents similar subjects from interfering with each other."
+        },
+        {
+          "id": "D",
+          "text": "It makes learners feel more confident while they are studying."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf D: ketika sudah ada sedikit lupa sebelum review, pembelajar harus berusaha lebih keras merekonstruksi informasi, dan usaha inilah yang memperkuat memori (B). Opsi A salah karena perbandingannya memakai \"equal total time\". Opsi D bertentangan: desirable difficulties justru membuat belajar terasa \"slower and less successful at the time\".",
+      "evidence": "Paragraf D: \"the learner must work harder to reconstruct the information, and this effort appears to strengthen the memory more than an effortless repetition would.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-003-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Learners often confuse the feeling of ____ that comes from rereading with genuine mastery.",
+        "instructions": "Lengkapi kalimat dengan TIDAK LEBIH DARI DUA KATA dari passage."
+      },
+      "answerKey": "familiarity",
+      "acceptedAnswers": [
+        "comfortable familiarity"
+      ],
+      "explanation": "Paragraf E: membaca ulang menghasilkan \"a comfortable sense of familiarity that is easily mistaken for mastery\". Kata kunci yang mengisi rumpang adalah \"familiarity\".",
+      "evidence": "Paragraf E: \"rereading produces a comfortable sense of familiarity that is easily mistaken for mastery.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-003-Q11",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Conditions that make learning feel harder at the time but improve long-term retention are known as ____.",
+        "instructions": "Lengkapi kalimat dengan TIDAK LEBIH DARI DUA KATA dari passage."
+      },
+      "answerKey": "desirable difficulties",
+      "explanation": "Paragraf D: \"Psychologists describe such conditions as desirable difficulties\". Istilah ini dua kata, tepat sesuai batas. Menulis \"difficulties\" saja tidak cukup karena tidak menyebut istilah lengkapnya.",
+      "evidence": "Paragraf D: \"Psychologists describe such conditions as desirable difficulties: they make learning feel slower and less successful at the time, yet produce better long-term results.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-003-Q12",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Material learned in the evening is usually remembered better the next morning than after the same amount of time spent ____.",
+        "instructions": "Lengkapi kalimat dengan SATU KATA SAJA dari passage."
+      },
+      "answerKey": "awake",
+      "explanation": "Paragraf F: belajar malam lalu diuji keesokan pagi menghasilkan retensi lebih baik dibanding \"when an equivalent period is spent awake\". \"The same amount of time\" = parafrase \"an equivalent period\".",
+      "evidence": "Paragraf F: \"commonly find better retention than when an equivalent period is spent awake.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-AC-003-Q13",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "wordLimit": 3,
+      "prompt": {
+        "text": "What type of unusually detailed memory do some rare people describe as a burden?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI TIGA KATA dari passage."
+      },
+      "answerKey": "autobiographical memory",
+      "acceptedAnswers": [
+        "autobiographical",
+        "detailed autobiographical memory"
+      ],
+      "explanation": "Paragraf G: \"Rare individuals with exceptionally detailed autobiographical memory sometimes describe their ability as a burden\". Jawaban \"exceptionally detailed autobiographical memory\" berisi empat kata sehingga melebihi batas dan dianggap salah.",
+      "evidence": "Paragraf G: \"Rare individuals with exceptionally detailed autobiographical memory sometimes describe their ability as a burden rather than a gift.\"",
+      "topics": [
+        "science",
+        "education"
+      ],
+      "estimatedSeconds": 45
+    }
+  ]
+}

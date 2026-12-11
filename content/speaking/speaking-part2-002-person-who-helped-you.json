@@ -1,0 +1,25 @@
+{
+  "code": "SPEAKING-PART2-002",
+  "title": "Part 2 — Describe a Person Who Helped You",
+  "part": "PART2",
+  "level": "B1",
+  "topic": "A person who helped you",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "Describe a person who helped you at an important time in your life.",
+  "cueCardPoints": [
+    "who this person is",
+    "when and how they helped you",
+    "why they decided to help you",
+    "and explain how you felt about the help they gave you"
+  ],
+  "followUpQuestions": [],
+  "prepSeconds": 60,
+  "responseSeconds": 120,
+  "modelAnswer": "I'd like to talk about my English teacher from senior high school, Mrs Ratna. She taught me for two years, and honestly, I don't think I'd be preparing for IELTS now without her.\n\nThe time she really helped me was in my final year. I'd decided I wanted to apply for a scholarship to study abroad, but my English was, well, pretty average, and I was very nervous about speaking. One day after class I mentioned it to her, half expecting her to say it was too late. Instead, she offered to meet me twice a week after school, completely free. We'd practise speaking for about forty minutes, and she'd give me short articles to read and summarise. She also read through my scholarship essay – I think it went through about six drafts – and she was very honest about what wasn't working.\n\nAs for why she helped me, I actually asked her that once. She told me that when she was young, nobody in her village could help her with English, so she'd had to figure everything out by herself. I think she just didn't want me to struggle the way she had.\n\nLooking back, I feel incredibly grateful. At the time I was a bit embarrassed, because I felt like I was taking up her free time, but she never made me feel like a burden. In the end I didn't get that particular scholarship, but my confidence improved so much that I started speaking up in class, and I later got a place at a good university. We still message each other now and then, and whenever I have good news, she's one of the first people I tell.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya berbicara terus selama 1-2 menit, membahas keempat poin cue card secara berurutan dengan penanda lisan yang alami (As for..., Looking back..., In the end...).",
+    "Lexical Resource: Saya memakai ungkapan yang tepat untuk perasaan dan bantuan (grateful, embarrassed, a burden, speak up, figure things out), bukan hanya 'happy' dan 'help' berulang kali.",
+    "Grammatical Range & Accuracy: Saya bercerita dengan bentuk lampau yang tepat: past simple untuk kejadian, past perfect untuk kejadian yang lebih dulu (I'd decided..., she'd had to...), dan 'would' untuk kebiasaan di masa lalu (We'd practise...).",
+    "Pronunciation: Saya mengucapkan akhiran -ed dengan benar (helped /t/, decided /ɪd/, improved /d/) dan memakai intonasi untuk menunjukkan bagian cerita yang penting atau emosional."
+  ]
+}

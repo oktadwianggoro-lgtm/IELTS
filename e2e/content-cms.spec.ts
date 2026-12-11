@@ -45,7 +45,7 @@ test.describe("content CMS", () => {
     // Preview renders real lesson content, not a placeholder.
     await expect(page.getByRole("heading", { name: /Alphabet dan Spelling/i })).toBeVisible();
     await expect(page.getByText(/mengeja/i).first()).toBeVisible();
-    await expect(page.getByText(/5 soal/i)).toBeVisible();
+    await expect(page.getByText(/\d+ soal/i).first()).toBeVisible();
   });
 
   test("admin can walk a lesson through the full editorial workflow", async ({ page }) => {

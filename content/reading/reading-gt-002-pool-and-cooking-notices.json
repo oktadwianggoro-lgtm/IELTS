@@ -1,0 +1,138 @@
+{
+  "code": "READING-GT-002",
+  "title": "Two Local Notices: Pool Changes and Cooking Classes",
+  "examType": "GENERAL_TRAINING",
+  "level": "A2",
+  "topic": "everyday-services",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Parkside Leisure Centre, Swimming Pool Changes. The main pool will be closed for repairs from 1 July to 14 July. During this time, the small pool will stay open every day from 7 am to 8 pm. Children's swimming lessons will continue, but they will move to Saturday mornings only. Adult lessons are cancelled until the main pool opens again. Members who cannot use the pool during the repairs can ask for a free one-week pass to the gym. Please speak to a member of staff at reception. Please note: the lockers in the changing rooms no longer use keys. You now choose your own four-number code each time you use a locker."
+    },
+    {
+      "label": "B",
+      "text": "Evening Cooking Classes at Hill Street Community Hall. Learn to cook simple, healthy meals in a friendly group. Classes take place every Tuesday and Thursday from 6.30 pm to 8.30 pm, starting on 5 September. Each course lasts six weeks. All ingredients are provided. Please bring an apron and a container to take your food home. There are only 12 places in each class, so book early. To book, call Maria on 01632 960 418. Beginners are very welcome. You do not need any cooking experience."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-GT-002-Q1",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "The main pool will be closed for two weeks.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Teks A: kolam utama ditutup dari 1 Juli sampai 14 Juli, yaitu 14 hari = dua minggu. Jadi TRUE.",
+      "evidence": "Teks A: \"The main pool will be closed for repairs from 1 July to 14 July.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-002-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "There will be no swimming lessons for children while the main pool is closed.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks A: les renang anak TETAP berjalan (\"will continue\"), hanya pindah ke Sabtu pagi. Yang dibatalkan adalah les dewasa. Jadi pernyataan bertentangan dengan teks: FALSE.",
+      "evidence": "Teks A: \"Children's swimming lessons will continue, but they will move to Saturday mornings only. Adult lessons are cancelled...\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-002-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The small pool is usually busier than the main pool.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks A hanya menyebut jam buka kolam kecil selama perbaikan. Tidak ada informasi tentang kolam mana yang biasanya lebih ramai. Jadi NOT GIVEN.",
+      "evidence": "Teks A: \"the small pool will stay open every day from 7 am to 8 pm\" (tidak ada informasi tentang keramaian)",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-002-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Students on the cooking course must buy their own ingredients.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks B: \"All ingredients are provided\", artinya bahan sudah disediakan. Peserta hanya perlu membawa celemek dan wadah. Jadi FALSE.",
+      "evidence": "Teks B: \"All ingredients are provided. Please bring an apron and a container to take your food home.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "People who have never cooked before can join the classes.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Teks B: \"Beginners are very welcome. You do not need any cooking experience.\" Orang yang belum pernah memasak boleh ikut, jadi TRUE.",
+      "evidence": "Teks B: \"Beginners are very welcome. You do not need any cooking experience.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-002-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Where should members go to ask for a free gym pass?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA dari teks."
+      },
+      "answerKey": "reception",
+      "acceptedAnswers": ["at reception", "the reception", "to reception"],
+      "explanation": "Teks A: \"Please speak to a member of staff at reception.\" Jawaban \"a member of staff\" tidak menjawab pertanyaan \"where\" dan melebihi dua kata.",
+      "evidence": "Teks A: \"Please speak to a member of staff at reception.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "How many weeks does each cooking course last?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "six",
+      "acceptedAnswers": ["6", "six weeks", "6 weeks"],
+      "explanation": "Teks B: \"Each course lasts six weeks.\" Angka 12 adalah jumlah tempat per kelas, bukan lama kursus.",
+      "evidence": "Teks B: \"Each course lasts six weeks.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "READING-GT-002-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Apart from an apron, what should students bring to the cooking class?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA dari teks."
+      },
+      "answerKey": "a container",
+      "acceptedAnswers": ["container"],
+      "explanation": "Teks B: \"Please bring an apron and a container to take your food home.\" Selain celemek, peserta membawa wadah (container). Bahan masakan tidak perlu dibawa karena sudah disediakan.",
+      "evidence": "Teks B: \"Please bring an apron and a container to take your food home.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 35
+    }
+  ]
+}

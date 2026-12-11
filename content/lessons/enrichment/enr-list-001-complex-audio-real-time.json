@@ -82,8 +82,8 @@
         "note": "Suara laki-laki dan perempuan membantu, tetapi Section 3 kadang memiliki dua pembicara bergender sama."
       },
       {
-        "mistake": "Memilih opsi yang memuat kata persis dari audio.",
-        "correction": "Opsi yang memuat kata persis sering adalah pengecoh; jawaban benar biasanya diparafrase.",
+        "mistake": "Pada soal multiple choice/matching, langsung memilih opsi yang memuat kata persis dari audio.",
+        "correction": "Opsi yang memuat kata persis sering adalah pengecoh; jawaban benar pada soal pilihan biasanya diparafrase. (Untuk soal isian/gap fill, Anda tetap menulis kata yang terdengar di audio.)",
         "note": "Prinsip ini semakin kuat di Section 3-4."
       }
     ],
@@ -137,9 +137,9 @@
         "instructions": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
         "context": "Tutor: Right, your presentation was pencilled in for Tuesday the 9th. Student: Is that still the plan? Tutor: Actually, no — the department meeting clashes with it, so I've moved all presentations to Friday the 12th."
       },
-      "answerKey": "Friday",
-      "acceptedAnswers": ["Friday 12th", "12th", "the 12th", "12 Friday", "Friday 12"],
-      "explanation": "'Actually, no' menandakan koreksi. Jadwal awal (Selasa tanggal 9) dibatalkan; jadwal final adalah Jumat tanggal 12.",
+      "answerKey": "Friday 12th",
+      "acceptedAnswers": ["Friday", "12th", "the 12th", "Friday 12", "12th Friday", "Friday, 12th", "Friday, 12", "Fri 12th", "12 Friday", "Friday the 12th", "Friday, the 12th"],
+      "explanation": "'Actually, no' menandakan koreksi. Jadwal awal (Tuesday the 9th) adalah pengecoh karena memang disebut lebih dulu, tetapi kemudian dibatalkan; jadwal final adalah Friday the 12th. 'Friday 12th' atau 'Friday the 12th' (dua kata + satu angka) masih dalam batas 'TWO WORDS AND/OR A NUMBER'.",
       "topics": ["education"],
       "wordLimit": 2,
       "estimatedSeconds": 40
@@ -173,8 +173,7 @@
         "context": "Lecturer: For much of the twentieth century, biologists assumed that day length triggered the migration. That view has not entirely disappeared, but the consensus now is that food availability is the decisive factor, with day length playing only a supporting role."
       },
       "answerKey": "food availability",
-      "acceptedAnswers": ["availability of food", "food supply"],
-      "explanation": "Pola 'biologists assumed... the consensus now is' membedakan pandangan lama (day length) dari pandangan terkini (food availability).",
+      "explanation": "Pola 'biologists assumed... the consensus now is' membedakan pandangan lama (day length) dari pandangan terkini (food availability). 'Day length' menggoda karena disebut dua kali dan 'has not entirely disappeared', tetapi kini hanya 'supporting role'. 'Availability of food' (tiga kata) melebihi batas dua kata, jadi tulis persis 'food availability'.",
       "topics": ["science"],
       "wordLimit": 2,
       "estimatedSeconds": 45

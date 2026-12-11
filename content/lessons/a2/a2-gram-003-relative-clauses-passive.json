@@ -41,9 +41,9 @@
         "reason": "Passive membutuhkan V3 (grown), bukan V1."
       },
       {
-        "correct": "The new hospital was opened in 2022.",
-        "incorrect": "The new hospital opened by the government in 2022 was.",
-        "reason": "Past passive: was/were + V3, dengan urutan subjek + was + V3."
+        "correct": "Two new hospitals were opened in 2022.",
+        "incorrect": "Two new hospitals was opened in 2022.",
+        "reason": "Past passive: was/were + V3. Subjek jamak (hospitals) memakai 'were'; 'was' hanya untuk subjek tunggal."
       }
     ],
     "realWorldExample": "Menjelaskan kota Anda kepada turis: 'Bandung is a city which is famous for its cool weather. Many factory outlets were opened here in the 2000s, and there is a street where you can buy cheap clothes. The people who live here are very friendly.'",
@@ -152,7 +152,7 @@
         { "id": "D", "text": "what" }
       ],
       "answerKey": "B",
-      "explanation": "'Doctor' adalah orang, sehingga relative pronoun yang tepat adalah 'who'.",
+      "explanation": "'Doctor' adalah orang, sehingga relative pronoun yang tepat adalah 'who'. 'Which' untuk benda, 'where' untuk tempat, dan 'what' bukan relative pronoun setelah kata benda.",
       "topics": ["health"],
       "estimatedSeconds": 15
     },
@@ -165,7 +165,7 @@
         "instructions": "Tulis satu relative pronoun."
       },
       "answerKey": "where",
-      "explanation": "Park adalah tempat terjadinya kegiatan (running) → 'where'.",
+      "explanation": "Park adalah tempat terjadinya kegiatan (running) → 'where'. 'Which' atau 'that' tidak bisa dipakai sendirian di sini karena klausa 'I go running every morning' sudah lengkap dan tidak punya objek yang hilang.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 20
     },
@@ -192,7 +192,7 @@
         "instructions": "Tulis 2 kata yang hilang."
       },
       "answerKey": "is grown",
-      "explanation": "Present simple passive: is + V3. 'Coffee' tunggal → 'is grown'. Pelaku (farmers) tidak perlu disebut karena sudah jelas.",
+      "explanation": "Present simple passive: is + V3. 'Coffee' tunggal → 'is grown'. Pelaku (farmers) tidak perlu disebut karena sudah jelas. 'Is grow' salah (passive butuh V3), dan 'are grown' salah karena 'coffee' tunggal.",
       "topics": ["economy-business"],
       "estimatedSeconds": 30
     },
@@ -208,7 +208,7 @@
         { "id": "D", "text": "The bridge were built in 1995." }
       ],
       "answerKey": "C",
-      "explanation": "Past passive: was + V3. 'Bridge' tunggal → 'was', dan V3 dari build adalah 'built'.",
+      "explanation": "Past passive: was + V3. 'Bridge' tunggal → 'was', dan V3 dari build adalah 'built'. A memakai V1 (build), B kehilangan 'was', dan D memakai 'were' untuk subjek tunggal.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 20
     },
@@ -239,7 +239,7 @@
         { "id": "D", "text": "The station is designing local engineers." }
       ],
       "answerKey": "B",
-      "explanation": "Kalimat aktif diubah ke passive tanpa mengubah pelaku: objek (the station) menjadi subjek, ditambah was + V3 + by + pelaku.",
+      "explanation": "Kalimat aktif diubah ke passive tanpa mengubah pelaku: objek (the station) menjadi subjek, ditambah was + V3 + by + pelaku. A dan D membuat stasiun menjadi pelaku (maknanya mustahil), sedangkan C membalik siapa merancang siapa.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
     }

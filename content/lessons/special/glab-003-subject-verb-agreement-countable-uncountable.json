@@ -179,7 +179,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "The library has a lot of useful information.",
-      "acceptedAnswers": ["The library has a lot of useful information", "The library has much useful information.", "The library has much useful information", "The library has lots of useful information.", "The library has lots of useful information"],
+      "acceptedAnswers": ["The library has a lot of useful information", "The library has much useful information.", "The library has much useful information", "The library has lots of useful information.", "The library has lots of useful information", "The library has plenty of useful information.", "The library has plenty of useful information", "The library has a great deal of useful information.", "The library has a great deal of useful information", "The library has some useful information.", "The library has some useful information"],
       "explanation": "'Information' uncountable: tidak memakai -s dan tidak memakai 'many'. Gunakan 'a lot of' atau 'much'.",
       "topics": ["education"],
       "estimatedSeconds": 40
@@ -222,7 +222,7 @@
         { "id": "D", "text": "There is less jobs in rural areas." }
       ],
       "answerKey": "C",
-      "explanation": "'Jobs' countable jamak → 'there are' dan 'fewer'.",
+      "explanation": "'Jobs' countable jamak → 'there are' dan 'fewer'. A dan D salah karena 'there is' dipakai dengan noun jamak; B memakai 'less', yang dalam tulisan formal (seperti IELTS Writing) dianggap salah untuk noun jamak yang dapat dihitung.",
       "topics": ["workplace"],
       "estimatedSeconds": 30
     },

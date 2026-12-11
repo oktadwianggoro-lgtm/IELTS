@@ -7,8 +7,13 @@
   "skill": "WRITING",
   "estimatedMinutes": 30,
   "order": 1,
-  "prerequisites": ["A1-WRIT-001"],
-  "topics": ["personal-information", "education"],
+  "prerequisites": [
+    "A1-WRIT-001"
+  ],
+  "topics": [
+    "personal-information",
+    "education"
+  ],
   "objectives": [
     "Memahami fungsi topic sentence sebagai kalimat utama paragraf",
     "Menulis paragraf 5-7 kalimat tentang diri sendiri atau rutinitas harian",
@@ -45,25 +50,71 @@
     "tables": [
       {
         "title": "Contoh paragraf rutinitas dan fungsinya",
-        "headers": ["Bagian", "Kalimat", "Fungsi"],
+        "headers": [
+          "Bagian",
+          "Kalimat",
+          "Fungsi"
+        ],
         "rows": [
-          ["Topic sentence", "My weekday mornings are very busy.", "Ide utama"],
-          ["Support 1", "First, I wake up at 5 a.m. and pray.", "Detail berurutan"],
-          ["Support 2", "Then, I take a shower and have breakfast with my family.", "Detail berurutan"],
-          ["Support 3", "After that, I ride my motorbike to the office.", "Detail berurutan"],
-          ["Support 4", "Finally, I start work at 7.30.", "Detail berurutan"],
-          ["Concluding sentence", "It is a busy routine, but I like it.", "Penutup + perasaan"]
+          [
+            "Topic sentence",
+            "My weekday mornings are very busy.",
+            "Ide utama"
+          ],
+          [
+            "Support 1",
+            "First, I wake up at 5 a.m. and pray.",
+            "Detail berurutan"
+          ],
+          [
+            "Support 2",
+            "Then, I take a shower and have breakfast with my family.",
+            "Detail berurutan"
+          ],
+          [
+            "Support 3",
+            "After that, I ride my motorbike to the office.",
+            "Detail berurutan"
+          ],
+          [
+            "Support 4",
+            "Finally, I start work at 7.30.",
+            "Detail berurutan"
+          ],
+          [
+            "Concluding sentence",
+            "It is a busy routine, but I like it.",
+            "Penutup + perasaan"
+          ]
         ]
       },
       {
         "title": "Topic sentence untuk berbagai topik",
-        "headers": ["Topik", "Contoh topic sentence"],
+        "headers": [
+          "Topik",
+          "Contoh topic sentence"
+        ],
         "rows": [
-          ["Diri sendiri", "I am a friendly person who loves meeting new people."],
-          ["Keluarga", "There are five people in my family."],
-          ["Akhir pekan", "My weekends are usually quiet and relaxing."],
-          ["Sekolah/kerja", "I really enjoy my job at a small bakery."],
-          ["Rumah", "My house is small, but it is very comfortable."]
+          [
+            "Diri sendiri",
+            "I am a friendly person who loves meeting new people."
+          ],
+          [
+            "Keluarga",
+            "There are five people in my family."
+          ],
+          [
+            "Akhir pekan",
+            "My weekends are usually quiet and relaxing."
+          ],
+          [
+            "Sekolah/kerja",
+            "I really enjoy my job at a small bakery."
+          ],
+          [
+            "Rumah",
+            "My house is small, but it is very comfortable."
+          ]
         ]
       }
     ],
@@ -81,7 +132,7 @@
       {
         "mistake": "Menulis 'First I wake up' tanpa koma, atau 'After that I…' lalu kalimat sangat panjang dengan banyak 'and'.",
         "correction": "First, I wake up at 6. After that, I have breakfast.",
-        "note": "Pakai koma setelah sequencing word di awal kalimat, dan pecah kalimat yang terlalu panjang."
+        "note": "Dalam tulisan formal, biasakan memakai koma setelah sequencing word di awal kalimat (First, … / After that, …) supaya lebih jelas, dan pecah kalimat yang terlalu panjang dengan banyak 'and'."
       },
       {
         "mistake": "Menulis paragraf sebagai daftar bernomor atau dengan setiap kalimat di baris baru.",
@@ -141,16 +192,32 @@
       "code": "A1-WRIT-002-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "Which sentence is the best topic sentence for a paragraph about your daily routine?" },
+      "prompt": {
+        "text": "Which sentence is the best topic sentence for a paragraph about your daily routine?"
+      },
       "options": [
-        { "id": "A", "text": "I eat noodles at 7 p.m." },
-        { "id": "B", "text": "My daily routine is simple but busy." },
-        { "id": "C", "text": "Finally, I go to bed." },
-        { "id": "D", "text": "Thank you for reading." }
+        {
+          "id": "A",
+          "text": "I eat noodles at 7 p.m."
+        },
+        {
+          "id": "B",
+          "text": "My daily routine is simple but busy."
+        },
+        {
+          "id": "C",
+          "text": "Finally, I go to bed."
+        },
+        {
+          "id": "D",
+          "text": "Thank you for reading."
+        }
       ],
       "answerKey": "B",
-      "explanation": "Topic sentence menyatakan ide utama secara umum. Opsi lain hanya detail atau bukan kalimat paragraf yang tepat.",
-      "topics": ["personal-information"],
+      "explanation": "Topic sentence menyatakan ide utama secara umum: 'My daily routine is simple but busy.' A hanya satu detail, C adalah kalimat pendukung terakhir (ada 'Finally'), dan D bukan bagian isi paragraf.",
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 20
     },
     {
@@ -162,14 +229,28 @@
         "context": "(1) My best friend, Rina, is a very kind person. (2) She always helps me with my homework. (3) She shares her food with classmates. (4) The weather in Jakarta is hot. (5) Everyone in our class likes her."
       },
       "options": [
-        { "id": "A", "text": "Sentence 2" },
-        { "id": "B", "text": "Sentence 3" },
-        { "id": "C", "text": "Sentence 4" },
-        { "id": "D", "text": "Sentence 5" }
+        {
+          "id": "A",
+          "text": "Sentence 2"
+        },
+        {
+          "id": "B",
+          "text": "Sentence 3"
+        },
+        {
+          "id": "C",
+          "text": "Sentence 4"
+        },
+        {
+          "id": "D",
+          "text": "Sentence 5"
+        }
       ],
       "answerKey": "C",
-      "explanation": "Paragraf ini tentang sifat baik Rina. Kalimat tentang cuaca Jakarta keluar dari topik.",
-      "topics": ["personal-information"],
+      "explanation": "Paragraf ini tentang sifat baik Rina. Kalimat 2, 3, dan 5 semuanya mendukung ide itu, sedangkan kalimat 4 tentang cuaca Jakarta keluar dari topik.",
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 30
     },
     {
@@ -181,9 +262,13 @@
         "instructions": "Isi dengan satu sequencing word untuk langkah terakhir."
       },
       "answerKey": "Finally",
-      "acceptedAnswers": ["finally", "Lastly", "lastly"],
-      "explanation": "'Finally' menandai langkah terakhir dalam urutan rutinitas.",
-      "topics": ["personal-information"],
+      "acceptedAnswers": [
+        "Lastly"
+      ],
+      "explanation": "'Finally' (atau 'Lastly') menandai langkah terakhir dalam urutan rutinitas. 'Then' atau 'Next' tidak menunjukkan bahwa ini langkah terakhir.",
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 20
     },
     {
@@ -195,9 +280,15 @@
         "instructions": "Tulis urutan huruf, mis. A-B-C-D."
       },
       "answerKey": "B-D-A-C",
-      "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
+      "acceptedAnswers": [
+        "BDAC",
+        "B, D, A, C",
+        "B D A C"
+      ],
       "explanation": "B adalah topic sentence, D dan A adalah kalimat pendukung berurutan (First, Then), C adalah concluding sentence.",
-      "topics": ["personal-information"],
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 40
     },
     {
@@ -206,27 +297,46 @@
       "difficulty": 1,
       "prompt": {
         "text": "Statement: A good paragraph can talk about many different main ideas.",
-        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+        "context": "Lesson note: A good paragraph talks about ONE main idea. The first sentence (the topic sentence) tells the reader the main idea. If you have a different idea, start a new paragraph.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks di atas."
       },
       "answerKey": "FALSE",
-      "explanation": "Satu paragraf hanya membahas satu ide utama. Ide lain sebaiknya ditulis di paragraf baru.",
-      "topics": ["education"],
+      "explanation": "Teks mengatakan paragraf yang baik membahas SATU ide utama, dan ide lain ditulis di paragraf baru. Ini bertentangan dengan pernyataan, jadi FALSE (bukan NOT GIVEN).",
+      "topics": [
+        "education"
+      ],
       "estimatedSeconds": 15
     },
     {
       "code": "A1-WRIT-002-Q6",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
-      "prompt": { "text": "Which is the best concluding sentence for a paragraph that starts 'My hometown is small but beautiful'?" },
+      "prompt": {
+        "text": "Which is the best concluding sentence for a paragraph that starts 'My hometown is small but beautiful'?"
+      },
       "options": [
-        { "id": "A", "text": "I am always happy when I go back to my lovely hometown." },
-        { "id": "B", "text": "My sister is a nurse." },
-        { "id": "C", "text": "First, I wake up early." },
-        { "id": "D", "text": "That is all, thank you." }
+        {
+          "id": "A",
+          "text": "I am always happy when I go back to my lovely hometown."
+        },
+        {
+          "id": "B",
+          "text": "My sister is a nurse."
+        },
+        {
+          "id": "C",
+          "text": "First, I wake up early."
+        },
+        {
+          "id": "D",
+          "text": "That is all, thank you."
+        }
       ],
       "answerKey": "A",
       "explanation": "Kalimat penutup yang baik mengulang ide utama (kampung halaman yang indah) dan menambah perasaan penulis.",
-      "topics": ["cities-housing"],
+      "topics": [
+        "cities-housing"
+      ],
       "estimatedSeconds": 25
     },
     {
@@ -234,18 +344,15 @@
       "type": "SHORT_ANSWER",
       "difficulty": 3,
       "prompt": {
-        "text": "Write a topic sentence for a paragraph about your family. Start with \"My family\".",
-        "instructions": "Tulis satu kalimat lengkap yang menyatakan ide utama."
+        "text": "Copy the TOPIC SENTENCE of this paragraph.",
+        "context": "My family is small but very happy. My father is a teacher, and my mother works at a hospital. My little brother is only seven years old. We have dinner together every evening and talk about our day. I feel lucky to have such a happy family.",
+        "instructions": "Tulis kalimatnya persis seperti di teks."
       },
       "answerKey": "My family is small but very happy.",
-      "acceptedAnswers": [
-        "My family is very important to me.",
-        "My family is big and friendly.",
-        "My family is small but happy.",
-        "My family is very close."
+      "explanation": "Topic sentence adalah kalimat pertama yang menyatakan ide utama (keluarga kecil tetapi bahagia). Kalimat 2-4 adalah detail pendukung, dan kalimat terakhir ('I feel lucky…') adalah concluding sentence, bukan topic sentence.",
+      "topics": [
+        "personal-information"
       ],
-      "explanation": "Topic sentence yang baik dimulai dengan 'My family' lalu memberi ide umum (kecil, bahagia, penting, dekat) yang akan dijelaskan di kalimat berikutnya. Jawaban lain yang lengkap dan umum juga dapat diterima.",
-      "topics": ["personal-information"],
       "estimatedSeconds": 40
     }
   ]

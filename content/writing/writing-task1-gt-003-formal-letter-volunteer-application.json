@@ -1,0 +1,17 @@
+{
+  "code": "WRITING-TASK1-GT-003",
+  "title": "Formal Letter: Applying for a Volunteer Role at a Library",
+  "taskType": "TASK1_GENERAL_TRAINING",
+  "level": "B2",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "You have seen an advertisement for volunteers to help at a public library in your area at weekends.\n\nWrite a letter to the library manager. In your letter:\n- say which volunteer role you are interested in and why\n- describe the experience and skills that make you suitable\n- ask for some further information about the role\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear Sir or Madam,",
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "Dear Sir or Madam,\n\nI am writing in response to your advertisement in last week's community newsletter for weekend volunteers at Cendana Public Library. I would particularly like to apply for the role of children's reading assistant, as I believe that good reading habits formed early make a lasting difference to young people's lives.\n\nI am currently in the final year of a degree in primary education, and for the past two years I have run a weekly storytelling session for children aged six to ten at a community learning centre near my home. This has taught me how to keep young readers engaged and how to choose books that suit different ability levels. In addition, I worked part-time at my university library last year, so I am familiar with cataloguing software and would be happy to help at the lending desk.\n\nBefore committing, I would be grateful if you could provide some further details. I would like to know how many hours volunteers are expected to work each weekend and whether any training is offered before starting.\n\nI look forward to hearing from you.\n\nYours faithfully,\nRizky Pratama",
+  "checklistItems": [
+    "Task Achievement: Apakah saya menyebut peran yang saya lamar beserta alasannya, menjelaskan pengalaman yang relevan, dan mengajukan pertanyaan yang spesifik (bukan sekadar 'please tell me more')?",
+    "Coherence & Cohesion: Apakah kalimat pertama langsung menyatakan tujuan surat, dan setiap poin instruksi punya paragraf sendiri yang mengalir logis?",
+    "Lexical Resource: Apakah nada saya formal dan konsisten (Dear Sir or Madam ... Yours faithfully), tanpa kontraksi atau ungkapan santai, dengan kosakata yang tepat untuk pengalaman dan keterampilan?",
+    "Grammatical Range & Accuracy: Apakah saya memakai present perfect untuk pengalaman yang masih berlangsung (I have run ... for two years) dan susunan kata yang benar dalam pertanyaan tidak langsung (I would like to know how many hours volunteers ARE expected...)?"
+  ]
+}

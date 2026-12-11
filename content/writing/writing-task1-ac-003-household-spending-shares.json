@@ -1,0 +1,68 @@
+{
+  "code": "WRITING-TASK1-AC-003",
+  "title": "Household Spending by Category (1995 and 2025)",
+  "taskType": "TASK1_ACADEMIC",
+  "level": "C1_ENRICHMENT",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "The table below shows the proportion of total household spending that went on seven categories in one country in 1995 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "visualData": {
+    "type": "table",
+    "headers": [
+      "Spending category",
+      "1995",
+      "2025"
+    ],
+    "rows": [
+      [
+        "Food and drink",
+        "34%",
+        "21%"
+      ],
+      [
+        "Housing and utilities",
+        "22%",
+        "31%"
+      ],
+      [
+        "Transport",
+        "12%",
+        "15%"
+      ],
+      [
+        "Clothing and footwear",
+        "10%",
+        "5%"
+      ],
+      [
+        "Leisure and entertainment",
+        "8%",
+        "11%"
+      ],
+      [
+        "Health and education",
+        "6%",
+        "10%"
+      ],
+      [
+        "Other",
+        "8%",
+        "7%"
+      ],
+      [
+        "Total",
+        "100%",
+        "100%"
+      ]
+    ]
+  },
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "The table compares how the average household budget in one country was divided among seven categories of expenditure in 1995 and 2025.\n\nThe most significant change over the thirty-year period was that housing replaced food as the largest single area of spending. More generally, the shares allocated to food and clothing shrank considerably, while almost every other category absorbed a larger proportion of the budget.\n\nIn 1995, food and drink accounted for just over a third of household spending (34%), but by 2025 this figure had dropped to 21%. Clothing and footwear followed a similar pattern, with its share halving from 10% to 5%. Housing and utilities, on the other hand, rose from 22% to 31%, meaning that by 2025 this category represented almost a third of all expenditure.\n\nAmong the smaller categories, health and education recorded the sharpest proportional growth, from 6% to 10%, and leisure and entertainment increased from 8% to 11%. Transport also gained ground, though more modestly, rising by three percentage points to 15%. The only remaining category, miscellaneous spending, was virtually unchanged at 7%, compared with 8% in 1995.",
+  "checklistItems": [
+    "Task Achievement: Apakah overview saya menangkap perubahan terbesar (housing menggantikan food sebagai pos terbesar) dan pola umum naik/turun, tanpa menumpuk angka di paragraf overview?",
+    "Coherence & Cohesion: Apakah kategori saya kelompokkan dengan cerdas (yang menyusut vs. yang membesar, pos besar vs. pos kecil) alih-alih membahas tujuh kategori berurutan seperti daftar?",
+    "Lexical Resource: Apakah saya memakai variasi bahasa proporsi (share, proportion, accounted for, absorbed, just over a third) dan membedakan 'percentage points' (12% → 15%) dari 'percent'?",
+    "Grammatical Range & Accuracy: Apakah saya memakai struktur kompleks dengan akurat, misalnya klausa partisipel (meaning that..., with its share halving...) dan past perfect (had dropped to 21% by 2025)?",
+    "Task Achievement: Apakah semua persentase dan arah perubahan yang saya tulis sudah saya cek ulang dengan tabel?"
+  ]
+}

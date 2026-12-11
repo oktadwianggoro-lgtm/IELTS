@@ -17,7 +17,7 @@
     "Menerapkan strategi sebelum, selama, dan sesudah audio diputar"
   ],
   "content": {
-    "explanationId": "IELTS Listening sama untuk peserta Academic maupun General Training. Tes ini terdiri dari **4 part** dengan total **40 soal** (biasanya 10 soal per part) dan berlangsung sekitar **30 menit**. Audio hanya diputar **satu kali**, jadi Anda harus membaca soal lebih dulu dan mendengar dengan fokus. Setiap jawaban benar bernilai satu poin, lalu skor mentah dari 40 dikonversi menjadi band.\n\nSetiap part memiliki konteks yang khas, dan tingkat kesulitannya cenderung naik:\n1. **Part 1**: percakapan dua orang dalam situasi sehari-hari, misalnya menelepon untuk memesan tempat, mendaftar kursus, atau melaporkan barang hilang. Biasanya berisi nama, angka, tanggal, dan alamat.\n2. **Part 2**: monolog dalam konteks sosial sehari-hari, misalnya pemandu wisata menjelaskan fasilitas taman, atau pengumuman tentang acara komunitas.\n3. **Part 3**: percakapan hingga empat orang dalam konteks pendidikan atau pelatihan, misalnya mahasiswa berdiskusi dengan dosen tentang tugas. Fokusnya pada pendapat, persetujuan, dan ketidaksetujuan.\n4. **Part 4**: monolog akademik seperti kuliah singkat tentang topik ilmiah. Biasanya tidak ada jeda di tengah, sehingga paling menantang.\n\nSoal tentang **waktu transfer** sering membingungkan. Pada tes berbasis kertas (paper-based), Anda menulis jawaban di lembar soal selama audio diputar, lalu mendapat sekitar **10 menit tambahan** di akhir untuk memindahkan jawaban ke answer sheet. Pada tes berbasis komputer (computer-delivered), Anda mengetik jawaban langsung, sehingga hanya ada sekitar **2 menit** di akhir untuk memeriksa jawaban. Di kedua format, ejaan dan grammar jawaban harus benar; jawaban yang salah eja dianggap salah.\n\nTantangan terbesar di level B1 adalah **distractor**, yaitu informasi pengecoh yang sengaja dimasukkan dalam audio. Penutur sering menyebut satu jawaban, lalu mengoreksinya: 'The meeting is on Tuesday... oh no, sorry, it's been moved to Thursday.' Ada juga pilihan yang disebut tetapi ditolak ('We thought about the museum, but it's closed on Mondays'), dan kata yang sama persis dengan pilihan jawaban tetapi dalam konteks berbeda. Pelajar yang langsung menulis kata pertama yang mereka dengar akan sering salah.\n\nKunci menghadapi distractor adalah mendengarkan sampai ide selesai. Waspadai kata sinyal seperti **but, actually, however, sorry, I mean, in fact, no wait, instead, originally**. Setelah kata-kata ini, biasanya informasi berubah. Ingat juga bahwa soal hampir selalu memakai paraphrase dari audio, jadi dengarkan makna, bukan hanya kata yang sama."
+    "explanationId": "IELTS Listening sama untuk peserta Academic maupun General Training. Tes ini terdiri dari **4 part** dengan total **40 soal** (biasanya 10 soal per part) dan berlangsung sekitar **30 menit**. Audio hanya diputar **satu kali**, jadi Anda harus membaca soal lebih dulu dan mendengar dengan fokus. Setiap jawaban benar bernilai satu poin, lalu skor mentah dari 40 dikonversi menjadi band.\n\nSetiap part memiliki konteks yang khas, dan tingkat kesulitannya cenderung naik:\n1. **Part 1**: percakapan dua orang dalam situasi sehari-hari, misalnya menelepon untuk memesan tempat, mendaftar kursus, atau melaporkan barang hilang. Biasanya berisi nama, angka, tanggal, dan alamat.\n2. **Part 2**: monolog dalam konteks sosial sehari-hari, misalnya pemandu wisata menjelaskan fasilitas taman, atau pengumuman tentang acara komunitas.\n3. **Part 3**: percakapan hingga empat orang dalam konteks pendidikan atau pelatihan, misalnya mahasiswa berdiskusi dengan dosen tentang tugas. Fokusnya pada pendapat, persetujuan, dan ketidaksetujuan.\n4. **Part 4**: monolog akademik seperti kuliah singkat tentang topik ilmiah. Biasanya tidak ada jeda di tengah, sehingga paling menantang.\n\nSoal tentang **waktu transfer** sering membingungkan. Pada tes berbasis kertas (paper-based), Anda menulis jawaban di lembar soal selama audio diputar, lalu mendapat sekitar **10 menit tambahan** di akhir untuk memindahkan jawaban ke answer sheet. Pada tes berbasis komputer (computer-delivered), Anda mengetik jawaban langsung, sehingga hanya ada sekitar **2 menit** di akhir untuk memeriksa jawaban. Di kedua format, ejaan dan grammar jawaban harus benar; jawaban yang salah eja dianggap salah. Ejaan British maupun American sama-sama diterima, dan Anda boleh menulis jawaban dengan huruf kapital semua.\n\nTantangan terbesar di level B1 adalah **distractor**, yaitu informasi pengecoh yang sengaja dimasukkan dalam audio. Penutur sering menyebut satu jawaban, lalu mengoreksinya: 'The meeting is on Tuesday... oh no, sorry, it's been moved to Thursday.' Ada juga pilihan yang disebut tetapi ditolak ('We thought about the museum, but it's closed on Mondays'), dan kata yang sama persis dengan pilihan jawaban tetapi dalam konteks berbeda. Pelajar yang langsung menulis kata pertama yang mereka dengar akan sering salah.\n\nKunci menghadapi distractor adalah mendengarkan sampai ide selesai. Waspadai kata sinyal seperti **but, actually, however, sorry, I mean, in fact, no wait, instead, originally**. Setelah kata-kata ini, biasanya informasi berubah. Ingat juga bahwa soal hampir selalu memakai paraphrase dari audio, jadi dengarkan makna, bukan hanya kata yang sama."
 ,
     "coreConcept": "IELTS Listening: 4 parts, 40 questions, about 30 minutes, audio played ONCE.\n- Part 1: conversation, everyday social context (bookings, registrations).\n- Part 2: monologue, everyday social context (tours, announcements).\n- Part 3: conversation (up to 4 speakers), education/training context.\n- Part 4: monologue, academic lecture.\nTransfer time: paper-based ≈ 10 extra minutes to copy answers; computer-delivered ≈ 2 minutes to check.\nDistractors: corrections (Tuesday → Thursday), rejected options, repeated words used with a different meaning, numbers changed. Signal words: but, actually, however, sorry, I mean, instead, originally.",
     "examples": [
@@ -151,7 +151,7 @@
         { "id": "D", "text": "60" }
       ],
       "answerKey": "B",
-      "explanation": "IELTS Listening memiliki 40 soal yang terbagi dalam 4 part.",
+      "explanation": "IELTS Listening memiliki 40 soal yang terbagi dalam 4 part (biasanya 10 soal per part). Angka 30 sering tertukar dengan durasi audio (sekitar 30 menit), bukan jumlah soal.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 15
     },
@@ -167,7 +167,7 @@
         { "id": "D", "text": "Part 4" }
       ],
       "answerKey": "D",
-      "explanation": "Part 4 adalah monolog akademik, biasanya berbentuk kuliah tentang topik ilmiah atau sejarah.",
+      "explanation": "Part 4 adalah monolog akademik, biasanya berbentuk kuliah tentang topik ilmiah atau sejarah. Part 3 juga berkonteks pendidikan, tetapi bentuknya percakapan/diskusi (2-4 pembicara), bukan kuliah. Part 1 dan 2 berkonteks sosial sehari-hari.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
     },
@@ -182,7 +182,7 @@
       },
       "answerKey": "Friday",
       "acceptedAnswers": ["Fridays", "friday", "fridays"],
-      "explanation": "'Wednesdays' adalah informasi lama. Setelah 'But ... we've moved it to', jawabannya berubah menjadi Friday.",
+      "explanation": "'Wednesdays' adalah informasi lama. Setelah 'But ... we've moved it to', jawabannya berubah menjadi Friday. 'Wednesday' adalah distractor: itu jadwal biasa yang tidak berlaku bulan ini.",
       "wordLimit": 1,
       "topics": ["everyday-services"],
       "estimatedSeconds": 30
@@ -198,7 +198,7 @@
       },
       "answerKey": "462950",
       "acceptedAnswers": ["462 950"],
-      "explanation": "Penutur mengoreksi nomornya ('no, that's my old number'). Enam angka terakhir yang benar adalah 462 950.",
+      "explanation": "Penutur mengoreksi nomornya ('no, that's my old number'). Enam angka terakhir yang benar adalah 462 950. Distractornya 462 590 (nomor lama): hanya urutan angka 5 dan 9 yang tertukar, jadi dengarkan dengan teliti.",
       "topics": ["personal-information"],
       "estimatedSeconds": 35
     },

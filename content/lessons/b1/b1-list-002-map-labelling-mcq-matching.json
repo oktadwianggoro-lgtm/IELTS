@@ -164,7 +164,7 @@
         { "id": "D", "text": "north" }
       ],
       "answerKey": "B",
-      "explanation": "Menghadap utara, kiri Anda adalah barat. Setelah belok kiri, Anda menghadap barat.",
+      "explanation": "Menghadap utara, kiri Anda adalah barat. Setelah belok kiri, Anda menghadap barat. Jawaban 'east' adalah jebakan umum: timur ada di sebelah KANAN orang yang menghadap utara.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
     },
@@ -240,11 +240,11 @@
       "type": "SHORT_ANSWER",
       "difficulty": 2,
       "prompt": {
-        "text": "Which preposition phrase means 'in the space with one thing on each side'?",
+        "text": "Which preposition means 'in the space with one thing on each side' (as in '___ the gym and the pool')?",
         "instructions": "Tulis SATU kata."
       },
       "answerKey": "between",
-      "explanation": "'Between A and B' berarti berada di antara dua benda, satu di setiap sisi.",
+      "explanation": "'Between A and B' berarti berada di antara dua benda, satu di setiap sisi. 'Among' dipakai untuk di tengah banyak benda (lebih dari dua), dan 'next to' hanya berarti bersebelahan dengan satu benda.",
       "wordLimit": 1,
       "topics": ["test-strategy"],
       "estimatedSeconds": 20

@@ -37,7 +37,7 @@
       }
     ],
     "realWorldExample": "Saat membaca opini di koran tentang kebijakan ganjil-genap, pembaca kritis membedakan: apa yang dikatakan pejabat (dikutip), apa data yang disajikan, dan apa sikap penulis sendiri (biasanya di paragraf penutup atau lewat kata seperti 'unfortunately', 'a welcome step'). Keterampilan ini sama persis dengan yang diuji di soal YNNG.",
-    "ieltsExample": "Teks pada soal-soal di bawah (lihat prompt.context) adalah contoh paragraf argumentatif gaya IELTS Academic tentang 'four-day school week'. Bacalah sekali secara utuh, garis bawahi bahasa evaluatif penulis, lalu kerjakan soal YNNG dan inference.",
+    "ieltsExample": "Teks yang ditampilkan di atas soal-soal mini-quiz lesson ini adalah contoh paragraf argumentatif gaya IELTS Academic tentang 'four-day school week'. Perhatikan polanya: 'Supporters claim that…' (opini pihak lain) → 'Admittedly…' (penulis mengakui sebagian) → 'However, it would be a mistake…' (penulis menolak) → 'may therefore make sense… but only if…' (sikap akhir bersyarat). Bacalah sekali secara utuh, garis bawahi bahasa evaluatif penulis, lalu kerjakan soal YNNG dan inference.",
     "tables": [
       {
         "title": "TFNG vs YNNG",
@@ -144,7 +144,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "The writer accepts that teachers tend to be more satisfied under the four-day system.",
-        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day.",
         "instructions": "Tulis YES, NO, atau NOT GIVEN."
       },
       "answerKey": "YES",
@@ -159,7 +159,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "The four-day week has saved districts more money than they originally expected.",
-        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day.",
         "instructions": "Tulis YES, NO, atau NOT GIVEN."
       },
       "answerKey": "NOT GIVEN",
@@ -173,7 +173,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "The writer thinks all communities should reject the four-day week.",
-        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day.",
         "instructions": "Tulis YES, NO, atau NOT GIVEN."
       },
       "answerKey": "NO",
@@ -188,7 +188,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "What can be inferred about children from low-income families?",
-        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1."
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day."
       },
       "options": [
         { "id": "A", "text": "They prefer having a free day each week." },
@@ -197,7 +197,7 @@
         { "id": "D", "text": "Their parents oppose the four-day week." }
       ],
       "answerKey": "B",
-      "explanation": "Teks menyebut orang tua mereka sering tidak bisa mengatur pengawasan atau kegiatan bermanfaat pada hari kelima → mereka cenderung menghabiskan hari itu tanpa kegiatan berguna. A, C, D tidak didukung teks.",
+      "explanation": "Teks menyebut orang tua mereka sering tidak bisa mengatur pengawasan atau kegiatan bermanfaat pada hari kelima → mereka cenderung menghabiskan hari itu tanpa kegiatan berguna. A (preferensi anak), C (sekolah dengan hari lebih panjang) dan D (orang tua menentang kebijakan) sama sekali tidak dibahas — memilihnya berarti menambahkan asumsi di luar teks.",
       "evidence": "\"…their parents are often unable to arrange supervision or enriching activities on the fifth day.\"",
       "topics": ["education", "society-culture"],
       "estimatedSeconds": 60
@@ -207,13 +207,13 @@
       "type": "SHORT_ANSWER",
       "difficulty": 3,
       "prompt": {
-        "text": "According to the writer, what condition must be met for a four-day week to make sense? Answer in NO MORE THAN THREE WORDS.",
-        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1."
+        "text": "According to the writer, what must schools offer on the free day for a four-day week to make sense? Write NO MORE THAN TWO WORDS.",
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day."
       },
       "answerKey": "structured programmes",
-      "acceptedAnswers": ["structured programs", "structured programmes on the free day", "offering structured programmes"],
-      "wordLimit": 3,
-      "explanation": "Kalimat terakhir: 'but only if schools offer structured programmes on the free day'.",
+      "acceptedAnswers": ["structured programs"],
+      "wordLimit": 2,
+      "explanation": "Kalimat terakhir: 'but only if schools offer structured programmes on the free day'. Jawaban dua kata 'structured programmes' (ejaan Amerika 'programs' juga diterima). Menyalin 'structured programmes on the free day' melebihi batas kata dan akan dianggap salah.",
       "evidence": "\"…but only if schools offer structured programmes on the free day.\"",
       "topics": ["education"],
       "estimatedSeconds": 40

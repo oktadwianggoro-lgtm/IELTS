@@ -17,7 +17,7 @@
     "Menyusun complex sentence yang akurat sebagai syarat band 6+"
   ],
   "content": {
-    "explanationId": "Deskriptor band 6 untuk Grammatical Range and Accuracy menyebut 'a mix of simple and complex sentence forms', sedangkan band 7 menyebut 'a variety of complex structures'. Complex sentence berarti kalimat yang memiliki klausa utama dan setidaknya satu klausa bawahan. Pelajaran ini fokus pada dua jenis klausa bawahan yang paling produktif — **noun clause** dan **adverbial clause** — serta satu teknik gaya akademik: **nominalisation**.\n\n**Noun clause** berfungsi seperti kata benda: bisa menjadi subjek atau objek. Contoh: 'What surprised me was the price.' (subjek), 'Researchers have found that sleep improves memory.' (objek), 'It is unclear whether the policy will work.' Kesalahan yang sangat sering terjadi adalah memakai susunan pertanyaan di dalam noun clause: 'I don't know where is the station' — seharusnya 'where the station is'. Di dalam noun clause, susunannya kembali ke **subjek + kata kerja**.\n\n**Adverbial clause** memberi informasi tambahan tentang sebab (because, since, as), kontras (although, even though, while, whereas), tujuan (so that, in order that), waktu (when, once, as soon as, until) dan syarat (if, unless, provided that, as long as). Kunci akurasinya: satu kalimat cukup satu penghubung. Bahasa Indonesia sering memakai pasangan 'Walaupun… tetapi…' atau 'Karena… maka…', tetapi bahasa Inggris tidak memakai 'although… but…' atau 'because… so…' bersamaan.\n\n**Nominalisation** adalah mengubah kata kerja atau adjektiva menjadi kata benda agar informasi lebih padat dan objektif. 'Prices increased rapidly, so many families struggled' → 'The rapid increase in prices caused hardship for many families.' Perhatikan bahwa adverb (rapidly) berubah menjadi adjective (rapid), dan pelaku sering berpindah ke frasa 'of/in'. Di band 5.5-6.5, cukup gunakan nominalisation secara selektif — 2-3 kali per esai — terutama di topic sentence dan kesimpulan.",
+    "explanationId": "Untuk kriteria Grammatical Range and Accuracy, kira-kira di band 6 pemeriksa mengharapkan campuran kalimat sederhana dan kompleks, sedangkan di band 7 ke atas diharapkan variasi struktur kompleks yang lebih luas dan sering bebas kesalahan. Complex sentence berarti kalimat yang memiliki klausa utama dan setidaknya satu klausa bawahan. Pelajaran ini fokus pada dua jenis klausa bawahan yang paling produktif — **noun clause** dan **adverbial clause** — serta satu teknik gaya akademik: **nominalisation**.\n\n**Noun clause** berfungsi seperti kata benda: bisa menjadi subjek atau objek. Contoh: 'What surprised me was the price.' (subjek), 'Researchers have found that sleep improves memory.' (objek), 'It is unclear whether the policy will work.' Kesalahan yang sangat sering terjadi adalah memakai susunan pertanyaan di dalam noun clause: 'I don't know where is the station' — seharusnya 'where the station is'. Di dalam noun clause, susunannya kembali ke **subjek + kata kerja**.\n\n**Adverbial clause** memberi informasi tambahan tentang sebab (because, since, as), kontras (although, even though, while, whereas), tujuan (so that, in order that), waktu (when, once, as soon as, until) dan syarat (if, unless, provided that, as long as). Kunci akurasinya: satu kalimat cukup satu penghubung. Bahasa Indonesia sering memakai pasangan 'Walaupun… tetapi…' atau 'Karena… maka…', tetapi bahasa Inggris tidak memakai 'although… but…' atau 'because… so…' bersamaan.\n\n**Nominalisation** adalah mengubah kata kerja atau adjektiva menjadi kata benda agar informasi lebih padat dan objektif. 'Prices increased rapidly, so many families struggled' → 'The rapid increase in prices caused hardship for many families.' Perhatikan bahwa adverb (rapidly) berubah menjadi adjective (rapid), dan pelaku sering berpindah ke frasa 'of/in'. Di band 5.5-6.5, cukup gunakan nominalisation secara selektif — 2-3 kali per esai — terutama di topic sentence dan kesimpulan.",
     "coreConcept": "Noun clause: that / whether (if) / wh-word + subject + verb (statement word order).\n- Subject: What matters most is consistency. / Whether it works remains unclear.\n- Object: Studies show that… / I wonder why prices are rising.\nAdverbial clause: subordinator + subject + verb, joined to a main clause.\n- Cause: because, since, as | Contrast: although, even though, while, whereas\n- Purpose: so that | Time: once, as soon as, until | Condition: unless, provided that\nNominalisation: verb/adjective -> noun (+ of/in phrase); adverb -> adjective.\n- Pollution increased sharply -> a sharp increase in pollution.",
     "examples": [
       {
@@ -161,7 +161,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Although the course was expensive, it was worth every rupiah.",
-      "acceptedAnswers": ["Although the course was expensive, it was worth every rupiah", "The course was expensive, but it was worth every rupiah."],
+      "acceptedAnswers": ["Although the course was expensive, it was worth every rupiah", "The course was expensive, but it was worth every rupiah.", "Although the course was expensive it was worth every rupiah.", "The course was expensive but it was worth every rupiah.", "Even though the course was expensive, it was worth every rupiah."],
       "explanation": "'Although' dan 'but' tidak dipakai bersamaan. Hapus salah satunya.",
       "topics": ["education"],
       "estimatedSeconds": 40
@@ -187,7 +187,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "Rewrite using nominalisation: \"Unemployment rose sharply, which worried economists.\"",
-        "instructions": "Mulai dengan 'The sharp…'"
+        "instructions": "Mulai dengan 'The sharp…' dan akhiri dengan '…worried economists.'"
       },
       "answerKey": "The sharp rise in unemployment worried economists.",
       "acceptedAnswers": ["The sharp rise in unemployment worried economists", "The sharp increase in unemployment worried economists."],
@@ -226,7 +226,7 @@
         { "id": "D", "text": "Time" }
       ],
       "answerKey": "B",
-      "explanation": "'So that' menyatakan tujuan (agar remaja cukup tidur).",
+      "explanation": "'So that' menyatakan tujuan (agar remaja cukup tidur). Jangan tertukar dengan 'so … that' (akibat) atau 'so' saja (akibat): di sini klausa menjawab pertanyaan 'untuk apa?', bukan 'apa akibatnya?'.",
       "topics": ["education", "health"],
       "estimatedSeconds": 25
     },

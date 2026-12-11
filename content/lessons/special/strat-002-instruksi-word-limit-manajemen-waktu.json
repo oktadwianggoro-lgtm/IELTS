@@ -16,7 +16,7 @@
     "Membagi waktu secara realistis di Listening, Reading, Writing, dan Speaking"
   ],
   "content": {
-    "explanationId": "Banyak peserta kehilangan poin bukan karena tidak tahu jawabannya, tetapi karena **tidak membaca instruksi**. Di Listening dan Reading, banyak soal isian (completion) memiliki batas kata, misalnya **'NO MORE THAN TWO WORDS AND/OR A NUMBER'** atau **'ONE WORD ONLY'**. Jika Anda menulis lebih dari batas itu, jawaban dianggap salah walaupun isinya benar. Jadi instruksi bukan sekadar hiasan; instruksi adalah bagian dari soal.\n\nBagaimana menghitung kata? Aturan praktisnya:\n- Angka yang ditulis dengan digit (15, 2026, 7.30) dihitung sebagai **satu angka**, bukan kata.\n- Kata yang disambung tanda hubung (well-known, part-time) dihitung sebagai **satu kata**.\n- Artikel 'a', 'an', 'the' tetap dihitung sebagai kata. Jika batasnya dua kata dan jawabannya 'the old bridge', itu tiga kata — salah.\n- Instruksi 'AND/OR A NUMBER' berarti Anda boleh menulis: satu kata, dua kata, satu angka, atau kata + angka (misalnya '15 minutes' = satu angka + satu kata).\n\nSelain batas kata, perhatikan juga **ejaan dan tata bahasa**. Jawaban yang salah eja dianggap salah. Jawaban juga harus pas secara grammar dengan kalimat soal: jika soal berbunyi 'The museum is closed on ____', jawabannya 'Mondays' (kata benda), bukan 'close'. Ejaan Inggris Britania maupun Amerika biasanya sama-sama diterima (colour/color), tetapi konsistenlah. Huruf besar/kecil umumnya tidak memengaruhi nilai, tetapi tulisan harus jelas dibaca.\n\nKeterampilan kedua adalah **manajemen waktu**. Di Reading, Anda punya 60 menit untuk 3 teks tanpa tambahan waktu memindahkan jawaban — jadi kira-kira 20 menit per teks, dengan teks ketiga biasanya paling sulit. Di Writing, Task 2 bernilai lebih besar daripada Task 1, sehingga idealnya Task 1 sekitar 20 menit dan Task 2 sekitar 40 menit. Di Listening, rekaman hanya diputar **satu kali**, jadi waktu jeda sebelum setiap bagian harus dipakai untuk membaca soal berikutnya. Di Speaking, waktu diatur oleh penguji; tugas Anda adalah memakai waktu 1 menit persiapan Part 2 untuk menulis catatan singkat, lalu berbicara sampai penguji menghentikan Anda.\n\nKunci terakhir: **jangan terpaku pada satu soal**. Setiap soal Listening dan Reading bernilai sama (1 poin). Jika satu soal memakan lebih dari 1-2 menit, tandai, tebak sementara, dan lanjutkan. Tidak ada pengurangan nilai untuk jawaban salah, jadi **jangan pernah meninggalkan jawaban kosong**.",
+    "explanationId": "Banyak peserta kehilangan poin bukan karena tidak tahu jawabannya, tetapi karena **tidak membaca instruksi**. Di Listening dan Reading, banyak soal isian (completion) memiliki batas kata, misalnya **'NO MORE THAN TWO WORDS AND/OR A NUMBER'** atau **'ONE WORD ONLY'**. Jika Anda menulis lebih dari batas itu, jawaban dianggap salah walaupun isinya benar. Jadi instruksi bukan sekadar hiasan; instruksi adalah bagian dari soal.\n\nBagaimana menghitung kata? Aturan praktisnya:\n- Angka yang ditulis dengan digit (15, 2026, 7.30) dihitung sebagai **satu angka**, bukan kata.\n- Kata yang disambung tanda hubung (well-known, part-time) dihitung sebagai **satu kata**.\n- Artikel 'a', 'an', 'the' tetap dihitung sebagai kata. Jika batasnya dua kata dan jawabannya 'the old bridge', itu tiga kata — salah.\n- Instruksi 'AND/OR A NUMBER' berarti Anda boleh menulis: satu kata, dua kata, satu angka, atau kata + angka (misalnya '15 minutes' = satu angka + satu kata).\n\nSelain batas kata, perhatikan juga **ejaan dan tata bahasa**. Jawaban yang salah eja dianggap salah. Jawaban juga harus pas secara grammar dengan kalimat soal: jika soal berbunyi 'The museum is closed on ____', jawabannya 'Mondays' (kata benda), bukan 'close'. Ejaan Inggris Britania maupun Amerika biasanya sama-sama diterima (colour/color), tetapi konsistenlah. Huruf besar/kecil umumnya tidak memengaruhi nilai, tetapi tulisan harus jelas dibaca.\n\nKeterampilan kedua adalah **manajemen waktu**. Di Reading, Anda punya 60 menit untuk 3 teks tanpa tambahan waktu memindahkan jawaban — jadi kira-kira 20 menit per teks, dengan teks ketiga biasanya paling sulit. Di Writing, Task 2 berbobot dua kali lipat Task 1, sehingga idealnya Task 1 sekitar 20 menit dan Task 2 sekitar 40 menit. Di Listening, rekaman hanya diputar **satu kali**, jadi waktu jeda sebelum setiap bagian harus dipakai untuk membaca soal berikutnya. Di Speaking, waktu diatur oleh penguji; tugas Anda adalah memakai waktu 1 menit persiapan Part 2 untuk menulis catatan singkat, lalu berbicara sampai penguji menghentikan Anda.\n\nKunci terakhir: **jangan terpaku pada satu soal**. Setiap soal Listening dan Reading bernilai sama (1 poin). Jika satu soal memakan lebih dari 1-2 menit, tandai, tebak sementara, dan lanjutkan. Tidak ada pengurangan nilai untuk jawaban salah, jadi **jangan pernah meninggalkan jawaban kosong**.",
     "coreConcept": "Word limit rules:\n- NO MORE THAN TWO WORDS AND/OR A NUMBER → max 2 words, or 1 number, or words + a number.\n- ONE WORD ONLY → exactly one word.\n- Numbers in digits count as a number, not a word; hyphenated words count as one word; articles (a/an/the) count as words.\n- Spelling and grammar must fit the gap.\nTime plan: Reading ~20 min per passage; Writing Task 1 ~20 min, Task 2 ~40 min; Listening: read ahead in every pause; never leave a blank (no negative marking).",
     "examples": [
       {
@@ -30,9 +30,9 @@
         "reason": "'45 minutes' = satu angka + satu kata (sah). Versi kedua menambah kata yang tidak perlu dan melebihi batas."
       },
       {
-        "correct": "Gap: 'Visitors must bring their own ____.' Answer: 'towels'",
+        "correct": "Gap: 'Visitors must bring their own ____.' Recording: '...so please bring your own towels.' Answer: 'towels'",
         "incorrect": "Answer: 'towel'",
-        "reason": "Kalimat 'their own ____' bersifat umum untuk banyak pengunjung; jika rekaman/teks menyebut bentuk jamak, bentuk tunggal bisa dianggap salah. Salin bentuk kata dengan tepat."
+        "reason": "Rekaman menyebut bentuk jamak 'towels', jadi bentuk tunggal 'towel' dianggap salah. Salin bentuk kata (tunggal/jamak) persis seperti yang Anda dengar atau baca."
       },
       {
         "correct": "Writing: Task 1 selesai di menit ke-20, Task 2 dikerjakan 40 menit.",
@@ -59,9 +59,9 @@
         "title": "Rencana waktu per section",
         "headers": ["Section", "Total waktu", "Pembagian yang disarankan", "Catatan penting"],
         "rows": [
-          ["Listening", "± 30 menit", "Baca soal di setiap jeda; tulis jawaban sambil mendengar", "Rekaman diputar sekali; versi kertas ada waktu transfer jawaban"],
+          ["Listening", "± 30 menit", "Baca soal di setiap jeda; tulis jawaban sambil mendengar", "Rekaman diputar sekali; versi kertas +10 menit untuk memindahkan jawaban, versi komputer ± 2 menit untuk mengecek"],
           ["Reading", "60 menit", "Teks 1: 17-18 menit, Teks 2: 20 menit, Teks 3: 22 menit", "Tidak ada waktu tambahan untuk memindahkan jawaban"],
-          ["Writing", "60 menit", "Task 1: 20 menit, Task 2: 40 menit (termasuk 5 menit rencana dan 3-5 menit cek)", "Task 2 bernilai lebih besar"],
+          ["Writing", "60 menit", "Task 1: 20 menit, Task 2: 40 menit (termasuk 5 menit rencana dan 3-5 menit cek)", "Task 2 berbobot dua kali Task 1"],
           ["Speaking", "11-14 menit", "Part 1: 4-5 menit, Part 2: 1 menit persiapan + 1-2 menit bicara, Part 3: 4-5 menit", "Diatur penguji; bicara sampai dihentikan"]
         ]
       }
@@ -140,7 +140,7 @@
         { "id": "D", "text": "350" }
       ],
       "answerKey": "C",
-      "explanation": "'the city centre' berisi tiga kata karena 'the' ikut dihitung, sehingga melebihi batas.",
+      "explanation": "'the city centre' berisi tiga kata karena 'the' ikut dihitung, sehingga melebihi batas. Opsi lain sah: 'city centre' (2 kata), '12 June' (1 angka + 1 kata), '350' (1 angka).",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
     },
@@ -209,7 +209,7 @@
         "instructions": "Tulis jawaban yang sah."
       },
       "answerKey": "35 minutes",
-      "acceptedAnswers": ["35 mins", "thirty-five minutes"],
+      "acceptedAnswers": ["thirty-five minutes"],
       "explanation": "Hapus 'about' (kata berlebih). '35 minutes' = satu angka + satu kata dan aman dari salah eja.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 40

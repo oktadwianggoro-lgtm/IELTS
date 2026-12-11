@@ -42,7 +42,7 @@
       }
     ],
     "realWorldExample": "Saat menerima telepon dari customer service: 'I'm just calling to let you know that your parcel will arrive a day later than planned.' Tujuannya adalah to inform (memberi tahu), dan 'a day later than planned' adalah paraphrase dari 'delayed'.",
-    "ieltsExample": "Listening Section 2/3 (contoh orisinal): Question — 'What does Tom think about the new library?' A. It is too far away. B. It is better than he expected. C. It is too crowded. Recording — 'I thought it'd be a long journey, but actually it only takes ten minutes. And it's much nicer inside than I imagined, though it does get busy at lunchtime.' Jawaban: B. Opsi A dibantah, opsi C hanya disebut sebagai detail kecil ('at lunchtime').",
+    "ieltsExample": "Listening Part 2/3 (contoh orisinal): Question — 'What does Tom think about the new library?' A. It is too far away. B. It is better than he expected. C. It is too crowded. Recording — 'I thought it'd be a long journey, but actually it only takes ten minutes. And it's much nicer inside than I imagined, though it does get busy at lunchtime.' Jawaban: B. Opsi A dibantah, opsi C hanya disebut sebagai detail kecil ('at lunchtime').",
     "tables": [
       {
         "title": "Paraphrase umum di Listening",
@@ -173,7 +173,7 @@
         { "id": "D", "text": "The concert was very loud." }
       ],
       "answerKey": "A",
-      "explanation": "'Called off' adalah paraphrase dari 'cancelled'.",
+      "explanation": "'Called off' adalah paraphrase dari 'cancelled'. Opsi B ('moved indoors') memakai kata 'outdoor' sebagai jebakan, C (ditunda) tidak disebut, dan D tidak ada hubungannya dengan rekaman.",
       "topics": ["society-culture"],
       "estimatedSeconds": 25
     },
@@ -204,8 +204,8 @@
         "instructions": "Tulis satu kata."
       },
       "answerKey": "request",
-      "acceptedAnswers": ["Request", "to request"],
-      "explanation": "'Could you possibly…?' adalah bentuk permintaan sopan (request), bukan pertanyaan tentang kemampuan.",
+      "acceptedAnswers": ["to request", "requesting"],
+      "explanation": "'Could you possibly…?' adalah bentuk permintaan sopan (request), bukan pertanyaan tentang kemampuan. Tidak ada keluhan (complain), dan pembicara tidak memberi informasi (inform) — ia meminta sesuatu.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 20
     },
@@ -218,7 +218,7 @@
         "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
       },
       "answerKey": "FALSE",
-      "explanation": "'Wasn't cheap' berarti mahal, kebalikan dari 'inexpensive'. Pernyataan bertentangan dengan rekaman → FALSE.",
+      "explanation": "'Wasn't cheap' berarti mahal, kebalikan dari 'inexpensive'. Pernyataan bertentangan dengan rekaman → FALSE, bukan NOT GIVEN, karena harga hotel memang dibicarakan.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
     },
@@ -236,7 +236,7 @@
         { "id": "D", "text": "informing" }
       ],
       "answerKey": "B",
-      "explanation": "'Why don't you…?' adalah frasa untuk memberi saran (suggesting).",
+      "explanation": "'Why don't you…?' adalah frasa untuk memberi saran (suggesting). Walaupun bentuknya pertanyaan, pembicara tidak meminta maaf, mengeluh, atau sekadar memberi informasi.",
       "topics": ["education"],
       "estimatedSeconds": 20
     },
@@ -245,11 +245,11 @@
       "type": "GAP_FILL",
       "difficulty": 3,
       "prompt": {
-        "text": "Recording: 'I'd like to get my money back, please.' Notes: 'Customer wants a ____.'",
+        "text": "Recording: 'I'd like to get my money back, please.' Complete the paraphrase that might appear in a question option: 'The customer is asking for a ____.'",
         "instructions": "Tulis ONE WORD ONLY."
       },
       "answerKey": "refund",
-      "explanation": "'Get my money back' adalah paraphrase dari 'refund'.",
+      "explanation": "'Get my money back' adalah paraphrase dari 'refund'. Catatan: ini latihan mengenali paraphrase seperti di opsi pilihan ganda. Pada soal completion IELTS yang sebenarnya, jawaban yang Anda tulis harus kata yang benar-benar diucapkan di rekaman.",
       "topics": ["everyday-services"],
       "wordLimit": 1,
       "estimatedSeconds": 25

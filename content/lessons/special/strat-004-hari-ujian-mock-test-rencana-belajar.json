@@ -45,8 +45,8 @@
         "rows": [
           ["Starter", "Alfabet, angka, kalimat dasar, kosakata sehari-hari", "Belum siap tes", "± 1-3 bulan"],
           ["A1", "Grammar dasar, kalimat sederhana, percakapan pendek", "± Band 2.5-3.5", "± 2-4 bulan"],
-          ["A2", "Paragraf sederhana, Listening percakapan, Reading teks pendek", "± Band 4.0-5.0", "± 3-5 bulan"],
-          ["B1", "Format IELTS, strategi soal, esai dasar", "± Band 5.0-5.5", "± 3-6 bulan"],
+          ["A2", "Paragraf sederhana, Listening percakapan, Reading teks pendek", "± Band 3.5-4.5", "± 3-5 bulan"],
+          ["B1", "Format IELTS, strategi soal, esai dasar", "± Band 4.5-5.5", "± 3-6 bulan"],
           ["B2", "Akurasi grammar, kosakata tematik, argumen yang jelas", "± Band 5.5-6.5", "± 4-6 bulan"],
           ["C1", "Kosakata akademik, struktur kompleks, kelancaran", "± Band 6.5-7.5", "± 4-8 bulan"],
           ["Band 7.5-9", "Nuansa, presisi, gaya alami, konsistensi", "Band 7.5-9", "Sangat bervariasi; butuh paparan intensif"]
@@ -194,7 +194,7 @@
         "instructions": "Tulis satu kata."
       },
       "answerKey": "repeat",
-      "acceptedAnswers": ["say", "rephrase"],
+      "acceptedAnswers": ["rephrase"],
       "explanation": "Meminta pengulangan pertanyaan adalah hal yang wajar di Speaking: 'Could you repeat the question, please?'",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20

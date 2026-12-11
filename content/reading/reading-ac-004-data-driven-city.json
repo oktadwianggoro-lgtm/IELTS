@@ -1,0 +1,395 @@
+{
+  "code": "READING-AC-004",
+  "title": "Counting What Counts: The Limits of the Data-Driven City",
+  "examType": "ACADEMIC",
+  "level": "C1_ENRICHMENT",
+  "topic": "cities-housing",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Few ideas in urban policy have spread as quickly as the promise that cities can be managed through data. Sensors embedded in roads report traffic volumes minute by minute; smart meters record household energy use; anonymised mobile-phone signals reveal how crowds move through a district on a festival night. Advocates argue that this torrent of information allows officials to replace guesswork with evidence, directing scarce resources precisely where they are needed. I do not dispute that some of these gains are real. A transport authority that can see in real time where buses are bunching together is plainly better placed to respond than one relying on passenger complaints. My concern is rather with a quieter assumption that often accompanies such projects: that whatever can be measured most easily is what matters most."
+    },
+    {
+      "label": "B",
+      "text": "The difficulty is an old one, long recognised by economists and management theorists: once a number becomes a target, people begin to optimise the number rather than the outcome it was intended to represent. A city that rewards its street-cleaning contractors according to the tonnage of rubbish collected may find that heavy, easily reached waste is removed promptly while scattered litter in narrow side streets is ignored. Nothing in the data would reveal the problem, because the data were never designed to capture it. The contractors in such a system are not necessarily behaving dishonestly; they are simply responding rationally to the incentive they have been given. To my mind, this is not an argument against measurement as such, but it is a powerful argument against treating any single indicator as a faithful picture of reality."
+    },
+    {
+      "label": "C",
+      "text": "A second, subtler problem concerns who is visible in the data at all. Systems that rely on smartphone apps to report potholes or broken streetlights tend to generate more reports from areas whose residents are younger, wealthier and more digitally confident. If repair crews are then dispatched according to the volume of reports, the result can be a pattern of investment that mirrors existing inequalities rather than correcting them. A similar pattern can arise with telephone hotlines, since residents who feel confident dealing with officials are more likely to complain in the first place. Defenders of such systems sometimes respond that the remedy is simply more data. I find this unconvincing. Adding further streams of information from the same unequal sources is unlikely to fill the gaps; what is required is a deliberate effort to seek out the experience of those who are under-represented, which may mean the decidedly low-tech practice of knocking on doors."
+    },
+    {
+      "label": "D",
+      "text": "It would be unfair, however, to present data-driven management as uniquely prone to error. Decisions made without systematic evidence have frequently been shaped by the loudest voices at public meetings or by the personal preferences of senior officials, and these biases are, if anything, harder to detect than those embedded in a dataset. One of the genuine virtues of quantitative methods is that their assumptions can, at least in principle, be written down, examined and challenged. The question, then, is not whether cities should use data but how the use of data can be made accountable."
+    },
+    {
+      "label": "E",
+      "text": "Here I believe transparency is necessary but not sufficient. Publishing the raw figures behind a policy decision is a welcome step, yet few residents have the time or expertise to interpret a spreadsheet of sensor readings. More valuable, in my view, is a requirement that authorities explain in plain language which indicators they rely on, what those indicators leave out, and how they intend to check for unintended consequences. Explanations of this kind also make it easier for journalists, community groups and elected representatives to ask informed questions on residents' behalf. Several municipalities have begun to publish registers of the automated systems they use; whether these registers will lead to meaningful public scrutiny remains to be seen."
+    },
+    {
+      "label": "F",
+      "text": "There is also the matter of what citizens are asked to give up. Much urban data is described as anonymous, but researchers have repeatedly shown that apparently anonymous location records can be linked back to individuals when combined with other information. Nor is the risk merely theoretical, since datasets released for one harmless purpose may later be combined with others in ways their creators never anticipated. It seems to me unreasonable to expect residents to accept continuous monitoring of their movements merely because a city has declared it to be in the public interest. The burden of proof should lie with the authority to show that a given form of collection is necessary and proportionate, not with residents to demonstrate that it is harmful."
+    },
+    {
+      "label": "G",
+      "text": "None of this suggests that the enthusiasm for urban data is misplaced. Used thoughtfully, measurement can reveal problems that would otherwise remain hidden: dangerous junctions, overcrowded clinics, homes that lose heat at alarming rates. But the most important qualities of a good city, such as a sense of safety, trust between neighbours and the feeling that one's voice is heard, resist straightforward quantification. Numbers can show where a problem appears, but they rarely reveal why it matters to the people who experience it. A city that attends only to what its dashboards display risks becoming very efficient at achieving the wrong things. The art of urban governance, I would argue, lies in holding numbers and judgement in tension, allowing each to correct the other."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-AC-004-Q1",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The writer accepts that real-time data has brought some genuine benefits to the running of cities.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "YES",
+      "explanation": "Di paragraf A penulis berkata \"I do not dispute that some of these gains are real\" dan memberi contoh otoritas transportasi yang bisa melihat bus menumpuk secara real time. Penulis menerima adanya manfaat nyata, jadi YES. Kritik penulis ditujukan pada asumsi lain, bukan pada manfaatnya.",
+      "evidence": "Paragraf A: \"I do not dispute that some of these gains are real. A transport authority that can see in real time where buses are bunching together is plainly better placed to respond...\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-004-Q2",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer believes that cities should stop using measurement when it produces misleading results.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "NO",
+      "explanation": "Setelah memberi contoh indikator yang menyesatkan (tonase sampah), penulis menegaskan \"this is not an argument against measurement as such\"; yang ia tolak adalah mengandalkan SATU indikator saja. Di paragraf D ia juga menyatakan pertanyaannya bukan apakah kota harus memakai data. Pernyataan bertentangan dengan pandangan penulis, jadi NO.",
+      "evidence": "Paragraf B: \"To my mind, this is not an argument against measurement as such, but it is a powerful argument against treating any single indicator as a faithful picture of reality.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q3",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Most cities pay their street-cleaning contractors according to the weight of rubbish they collect.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Contoh kontraktor kebersihan di paragraf B bersifat hipotetis (\"A city that rewards... may find...\"). Penulis tidak menyatakan berapa banyak kota yang benar-benar membayar berdasarkan berat sampah, apalagi \"most cities\". Jadi NOT GIVEN. Jebakannya: kata \"tonnage\" dan \"rubbish\" muncul di teks.",
+      "evidence": "Paragraf B: \"A city that rewards its street-cleaning contractors according to the tonnage of rubbish collected may find...\" (contoh hipotetis, tanpa klaim tentang kebanyakan kota)",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q4",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer thinks that collecting more data from the same sources would solve the problem of under-represented groups.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "NO",
+      "explanation": "Paragraf C: pembela sistem berkata solusinya \"simply more data\", tetapi penulis menjawab \"I find this unconvincing\" dan menyatakan tambahan data dari sumber yang sama \"is unlikely to fill the gaps\". Pandangan penulis bertentangan dengan pernyataan, jadi NO. Hati-hati: pendapat \"more data\" milik pihak lain, bukan penulis.",
+      "evidence": "Paragraf C: \"Defenders of such systems sometimes respond that the remedy is simply more data. I find this unconvincing. Adding further streams of information from the same unequal sources is unlikely to fill the gaps...\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q5",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 5,
+      "prompt": {
+        "text": "According to the writer, biases in decisions made without data are easier to identify than biases in datasets.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "NO",
+      "explanation": "Paragraf D menyatakan bias dari rapat publik atau preferensi pejabat \"are, if anything, harder to detect than those embedded in a dataset\". Pernyataan soal mengatakan sebaliknya (\"easier to identify\"), jadi NO. Frasa \"if anything\" hanya melunakkan klaim, tidak mengubah arahnya.",
+      "evidence": "Paragraf D: \"these biases are, if anything, harder to detect than those embedded in a dataset.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q6",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer believes residents should have to show that a form of data collection is harmful before it can be challenged.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "NO",
+      "explanation": "Paragraf F: penulis berpendapat beban pembuktian ada pada otoritas (harus menunjukkan pengumpulan data \"necessary and proportionate\"), \"not with residents to demonstrate that it is harmful\". Pernyataan menempatkan beban pada warga, bertentangan dengan pandangan penulis, jadi NO.",
+      "evidence": "Paragraf F: \"The burden of proof should lie with the authority to show that a given form of collection is necessary and proportionate, not with residents to demonstrate that it is harmful.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-004-Q7",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "In the writer's view, some of the most important qualities of a city are difficult to measure.",
+        "instructions": "Pilih YES jika pernyataan sesuai dengan pandangan penulis, NO jika bertentangan, NOT GIVEN jika tidak mungkin diketahui pendapat penulis tentang hal ini."
+      },
+      "answerKey": "YES",
+      "explanation": "Paragraf G: kualitas terpenting kota yang baik (rasa aman, kepercayaan antartetangga, merasa didengar) \"resist straightforward quantification\", artinya sulit diukur dengan angka. Sesuai pernyataan, jadi YES.",
+      "evidence": "Paragraf G: \"the most important qualities of a good city, such as a sense of safety, trust between neighbours and the feeling that one's voice is heard, resist straightforward quantification.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-004-Q8",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewarding contractors according to the weight of waste they collect ...",
+        "instructions": "Pilih akhir kalimat (A-F) yang paling tepat. Ada lebih banyak pilihan daripada soal."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A. may encourage workers to focus on a figure rather than the intended result."
+        },
+        {
+          "id": "B",
+          "text": "B. may reinforce existing inequalities between neighbourhoods."
+        },
+        {
+          "id": "C",
+          "text": "C. would be more useful to most residents than releasing raw figures alone."
+        },
+        {
+          "id": "D",
+          "text": "D. has made anonymous location records impossible to trace."
+        },
+        {
+          "id": "E",
+          "text": "E. is the only reliable way to identify dangerous junctions."
+        },
+        {
+          "id": "F",
+          "text": "F. has reduced the influence of senior officials on decisions."
+        }
+      ],
+      "answerKey": "A",
+      "explanation": "Paragraf B: begitu angka menjadi target, orang mengoptimalkan angkanya, bukan hasil yang seharusnya diwakili. Kontraktor dibayar per tonase sehingga sampah berat cepat diangkut, tetapi sampah tercecer di gang sempit diabaikan. Itu A. Opsi B tidak cocok karena contoh ini tidak menyebut ketimpangan antarlingkungan kaya-miskin; itu isu paragraf C.",
+      "evidence": "Paragraf B: \"once a number becomes a target, people begin to optimise the number rather than the outcome it was intended to represent.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-004-Q9",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Sending repair crews according to the number of reports made through apps ...",
+        "instructions": "Pilih akhir kalimat (A-F) yang paling tepat. Ada lebih banyak pilihan daripada soal."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A. may encourage workers to focus on a figure rather than the intended result."
+        },
+        {
+          "id": "B",
+          "text": "B. may reinforce existing inequalities between neighbourhoods."
+        },
+        {
+          "id": "C",
+          "text": "C. would be more useful to most residents than releasing raw figures alone."
+        },
+        {
+          "id": "D",
+          "text": "D. has made anonymous location records impossible to trace."
+        },
+        {
+          "id": "E",
+          "text": "E. is the only reliable way to identify dangerous junctions."
+        },
+        {
+          "id": "F",
+          "text": "F. has reduced the influence of senior officials on decisions."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf C: laporan lewat aplikasi lebih banyak datang dari wilayah yang warganya lebih muda, kaya, dan melek digital, sehingga pengiriman kru berdasarkan jumlah laporan \"mirrors existing inequalities rather than correcting them\". Itu B. Opsi A tidak tepat karena masalahnya bukan pekerja yang mengejar angka, melainkan siapa yang terlihat dalam data.",
+      "evidence": "Paragraf C: \"If repair crews are then dispatched according to the volume of reports, the result can be a pattern of investment that mirrors existing inequalities rather than correcting them.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-004-Q10",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Explaining in plain language what official indicators leave out ...",
+        "instructions": "Pilih akhir kalimat (A-F) yang paling tepat. Ada lebih banyak pilihan daripada soal."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "A. may encourage workers to focus on a figure rather than the intended result."
+        },
+        {
+          "id": "B",
+          "text": "B. may reinforce existing inequalities between neighbourhoods."
+        },
+        {
+          "id": "C",
+          "text": "C. would be more useful to most residents than releasing raw figures alone."
+        },
+        {
+          "id": "D",
+          "text": "D. has made anonymous location records impossible to trace."
+        },
+        {
+          "id": "E",
+          "text": "E. is the only reliable way to identify dangerous junctions."
+        },
+        {
+          "id": "F",
+          "text": "F. has reduced the influence of senior officials on decisions."
+        }
+      ],
+      "answerKey": "C",
+      "explanation": "Paragraf E: mempublikasikan angka mentah memang langkah baik, tetapi sedikit warga punya waktu atau keahlian membacanya; \"More valuable, in my view\" adalah penjelasan dalam bahasa sederhana tentang indikator dan apa yang tidak tercakup. Itu C. Opsi D bertentangan dengan paragraf F (data anonim justru BISA dilacak).",
+      "evidence": "Paragraf E: \"Publishing the raw figures... is a welcome step, yet few residents have the time or expertise to interpret a spreadsheet... More valuable, in my view, is a requirement that authorities explain in plain language which indicators they rely on, what those indicators leave out...\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-004-Q11",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the writer's main purpose in paragraph D?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "To argue that data-driven methods are free from bias"
+        },
+        {
+          "id": "B",
+          "text": "To acknowledge a strength of data-based decision-making compared with the alternatives"
+        },
+        {
+          "id": "C",
+          "text": "To criticise officials for ignoring the views expressed at public meetings"
+        },
+        {
+          "id": "D",
+          "text": "To explain why sensor readings are often inaccurate"
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf D dibuka dengan \"It would be unfair...\" lalu mengakui kelebihan metode kuantitatif: asumsinya bisa ditulis, diperiksa, dan ditantang, sedangkan bias keputusan tanpa data lebih sulit dideteksi. Tujuannya mengakui kekuatan pendekatan data (B). Opsi A terlalu ekstrem: penulis tidak bilang data bebas bias, hanya tidak \"uniquely prone to error\". Opsi C keliru: rapat publik disebut sebagai sumber bias, bukan sesuatu yang diabaikan pejabat.",
+      "evidence": "Paragraf D: \"It would be unfair, however, to present data-driven management as uniquely prone to error... One of the genuine virtues of quantitative methods is that their assumptions can... be written down, examined and challenged.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q12",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which of the following best summarises the writer's overall position?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Cities should rely on the judgement of experienced officials instead of data."
+        },
+        {
+          "id": "B",
+          "text": "Data is valuable, but it must be accountable and balanced by human judgement."
+        },
+        {
+          "id": "C",
+          "text": "The collection of urban data should be limited to public transport."
+        },
+        {
+          "id": "D",
+          "text": "Most urban problems could be solved by installing better sensors."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Penulis mengakui manfaat data (A, G), menuntut akuntabilitas (D, E), dan menutup dengan \"holding numbers and judgement in tension, allowing each to correct the other\". Itu B. Opsi A salah karena penulis tidak ingin data diganti; opsi D bertentangan dengan kritiknya terhadap solusi \"more data\".",
+      "evidence": "Paragraf G: \"None of this suggests that the enthusiasm for urban data is misplaced... The art of urban governance, I would argue, lies in holding numbers and judgement in tension, allowing each to correct the other.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "READING-AC-004-Q13",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "To reach residents who are under-represented in the data, the writer suggests the low-tech practice of knocking on ____.",
+        "instructions": "Lengkapi ringkasan dengan SATU KATA SAJA dari passage."
+      },
+      "answerKey": "doors",
+      "explanation": "Paragraf C: upaya menjangkau kelompok yang kurang terwakili \"may mean the decidedly low-tech practice of knocking on doors\". Gunakan bentuk jamak \"doors\" sesuai teks.",
+      "evidence": "Paragraf C: \"which may mean the decidedly low-tech practice of knocking on doors.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-AC-004-Q14",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "The writer concludes that good urban governance means keeping numbers and ____ in tension, so that each can correct the other.",
+        "instructions": "Lengkapi ringkasan dengan SATU KATA SAJA dari passage."
+      },
+      "answerKey": "judgement",
+      "acceptedAnswers": [
+        "judgment"
+      ],
+      "explanation": "Kalimat terakhir paragraf G: \"holding numbers and judgement in tension, allowing each to correct the other\". Ejaan Amerika \"judgment\" juga diterima.",
+      "evidence": "Paragraf G: \"The art of urban governance, I would argue, lies in holding numbers and judgement in tension, allowing each to correct the other.\"",
+      "topics": [
+        "cities-housing",
+        "technology"
+      ],
+      "estimatedSeconds": 40
+    }
+  ]
+}

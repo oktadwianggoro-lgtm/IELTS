@@ -57,7 +57,7 @@
           ["When", "waktu", "When do you get up?", "I get up at 5."],
           ["Who", "orang", "Who do you live with?", "I live with my parents."],
           ["Why", "alasan", "Why do you like it?", "Because it's relaxing."],
-          ["How", "cara", "How do you go to work?", "I go by motorbike."],
+          ["How", "cara", "How do you get to work?", "I go by motorbike."],
           ["How often", "frekuensi", "How often do you read?", "Twice a week."]
         ]
       },
@@ -67,7 +67,7 @@
         "rows": [
           ["I / you / we / they", "Do you like tea?", "Yes, I do.", "No, I don't."],
           ["he / she / it", "Does she like tea?", "Yes, she does.", "No, she doesn't."],
-          ["(be) I", "Are you a student?", "Yes, I am.", "No, I'm not."],
+          ["(be) you → jawab dengan I", "Are you a student?", "Yes, I am.", "No, I'm not."],
           ["(be) he / she / it", "Is he your brother?", "Yes, he is.", "No, he isn't."]
         ]
       }
@@ -150,7 +150,7 @@
         { "id": "D", "text": "Where you do live?" }
       ],
       "answerKey": "B",
-      "explanation": "Urutan Wh-question: Where + do + you + live?",
+      "explanation": "Urutan Wh-question: Where + do + you + live? A tidak punya 'do'. C salah karena 'you' memakai 'do', bukan 'does'. D salah urutan: 'do' harus sebelum subjek 'you'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -194,7 +194,7 @@
         { "id": "D", "text": "Yes, I does." }
       ],
       "answerKey": "B",
-      "explanation": "Pertanyaan dengan 'Do you...?' dijawab 'Yes, I do.'",
+      "explanation": "Pertanyaan dengan 'Do you...?' dijawab dengan kata bantu yang sama: 'Yes, I do.' A salah karena 'like' butuh objek dan jawaban pendek memakai 'do'. C salah karena 'am' hanya untuk pertanyaan 'Are you...?'. D salah karena 'I' memakai 'do', bukan 'does'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -210,7 +210,7 @@
         { "id": "D", "text": "Because it's healthy." }
       ],
       "answerKey": "C",
-      "explanation": "'How often' meminta frekuensi → 'Once a week'.",
+      "explanation": "'How often' meminta frekuensi (seberapa sering) → 'Once a week'. A menjawab 'Where?', B menjawab 'Who with?', dan D menjawab 'Why?'.",
       "topics": ["health"],
       "estimatedSeconds": 20
     },

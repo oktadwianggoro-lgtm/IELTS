@@ -230,7 +230,7 @@
         "instructions": "Jawab dengan satu kata dalam Bahasa Inggris."
       },
       "answerKey": "stress",
-      "acceptedAnswers": ["sounds", "sound", "linking", "intonation", "pace", "tempo", "pauses", "rhythm", "endings", "pronunciation"],
+      "acceptedAnswers": ["sounds", "sound", "linking", "intonation", "pace", "tempo", "pauses", "pause", "rhythm", "endings", "pronunciation", "speed", "chunking", "chunks"],
       "explanation": "Aspek yang dicek: bunyi, tekanan (stress), linking, intonasi, dan tempo.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 30

@@ -1,0 +1,25 @@
+{
+  "code": "SPEAKING-PART1-003",
+  "title": "Part 1 — Your Neighbourhood",
+  "part": "PART1",
+  "level": "B1",
+  "topic": "Your neighbourhood",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "In this part, the examiner asks you some short questions about yourself and familiar everyday topics. Answer each question naturally in two to four sentences – give a direct answer, then add a reason, detail or example.",
+  "followUpQuestions": [
+    "Can you describe the neighbourhood where you live?",
+    "How long have you lived there?",
+    "What do you like most about your neighbourhood?",
+    "Is there anything you would like to change about it?",
+    "Do you know many of your neighbours?"
+  ],
+  "prepSeconds": 0,
+  "responseSeconds": 120,
+  "modelAnswer": "It's a fairly quiet residential area on the edge of the city. It's mostly small houses packed quite closely together, with narrow streets where kids ride their bikes in the afternoon. There's a little mosque, a few food stalls and a minimarket on the corner, so it's pretty convenient.\n\nFor about eight years now. My family moved there when I was in junior high school, so it really feels like home – I know almost every shortcut and most of the shop owners.\n\nProbably the sense of community. People still say hello to each other, and when someone's having a wedding or there's a problem, like flooding, everybody turns up to help. That's quite different from some of the newer housing estates, where people barely talk to each other.\n\nI'd love it if there were more green space. Apart from a tiny field next to the school, there isn't really anywhere to walk or sit outside, so most people just stay indoors in the evening. Even a small park would make a big difference.\n\nYes, quite a few, actually. Our neighbourhood association organises a clean-up once a month, so you end up chatting to people you might not otherwise meet. I'd say I know most of the families on my street by name.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya menjawab dengan lancar dan menghubungkan ide dengan penghubung lisan yang alami (so, apart from, that's quite different from), bukan 'firstly, secondly' seperti esai.",
+    "Lexical Resource: Saya memakai kosakata tentang tempat tinggal yang spesifik (residential area, housing estate, green space, sense of community) dan bukan hanya 'nice' atau 'good'.",
+    "Grammatical Range & Accuracy: Saya memakai present perfect dengan 'for' untuk lama tinggal (I've lived there for eight years), bukan 'I live there since...', dan memakai 'I'd love it if there were...' untuk keinginan.",
+    "Pronunciation: Saya memakai bentuk kontraksi dan intonasi yang wajar (it's, there's, I'd) sehingga jawaban terdengar seperti percakapan, bukan teks yang dibaca."
+  ]
+}

@@ -100,3 +100,17 @@ describe("gradeAnswer — string answer keys from lesson content", () => {
     );
   });
 });
+
+describe("gradeAnswer — typographic tolerance", () => {
+  it("ignores a trailing full stop and curly apostrophes on free-text answers", () => {
+    const q = { type: "ERROR_CORRECTION", answerKey: "She doesn't work in a hospital." };
+    expect(gradeAnswer(q, "She doesn't work in a hospital")).toBe(true);
+    expect(gradeAnswer(q, "she doesn’t work in a hospital.")).toBe(true);
+    expect(gradeAnswer(q, "She don't work in a hospital.")).toBe(false);
+  });
+
+  it("still treats inner punctuation as significant", () => {
+    const q = { type: "SHORT_ANSWER", answerKey: "My brother, who lives in Bali, is a chef." };
+    expect(gradeAnswer(q, "My brother who lives in Bali is a chef")).toBe(false);
+  });
+});

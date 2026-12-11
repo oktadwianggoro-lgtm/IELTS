@@ -5,7 +5,7 @@
   "title": "Memperkenalkan Diri dengan Percaya Diri",
   "level": "STARTER",
   "skill": "SPEAKING",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001", "STARTER-VOCAB-001"],
   "topics": ["personal-information"],
@@ -15,41 +15,96 @@
     "Menjawab pertanyaan personal dasar dengan kalimat lengkap, bukan hanya satu kata"
   ],
   "content": {
-    "explanationId": "IELTS Speaking Part 1 selalu dimulai dengan pertanyaan tentang diri Anda: nama, asal, pekerjaan/studi. Meskipun topiknya sederhana, banyak pemula menjawab terlalu singkat (hanya satu kata) sehingga terdengar kurang lancar. Kuncinya adalah menjawab dengan kalimat lengkap dan, jika memungkinkan, menambah sedikit detail.",
-    "coreConcept": "Answer with a full sentence, not just one word. Question: 'Where are you from?' Weak answer: 'Jakarta.' Better answer: 'I'm from Jakarta, the capital city of Indonesia.' Adding one small extra detail makes your answer sound more natural and complete.",
+    "explanationId": "IELTS Speaking adalah percakapan tatap muka dengan seorang examiner (penguji), selama 11-14 menit. Bagian pertamanya, **Part 1** (sekitar 4-5 menit), berisi pertanyaan tentang hal-hal yang Anda kenal: diri Anda, pekerjaan atau sekolah, rumah, dan kegiatan sehari-hari. Di awal, examiner biasanya menanyakan nama Anda dan melihat kartu identitas Anda.\n\nPertanyaannya mudah, tetapi banyak pemula menjawab dengan **satu kata saja**: 'Jakarta.' 'Student.' 'Yes.' Jawaban seperti ini terlalu pendek. Examiner menilai cara Anda berbicara, jadi ia perlu mendengar **kalimat** dari Anda, bukan hanya kata.\n\nRumus sederhana untuk menjawab:\n1. Jawab langsung dengan **kalimat lengkap**: 'I'm from Jakarta.'\n2. Tambahkan **satu detail kecil**: alasan, contoh, atau informasi tambahan: 'I'm from Jakarta. It's a very big and busy city.'\nDua kalimat sudah cukup untuk pertanyaan Part 1 yang sederhana.\n\nJika Anda tidak mendengar atau tidak paham pertanyaannya, Anda **boleh** meminta examiner mengulang: **'Sorry, could you repeat the question, please?'** Ini sopan dan wajar. Jangan diam saja.\n\nTips penting: jangan menghafal jawaban panjang kata per kata. Jawaban hafalan terdengar tidak alami, dan examiner bisa mengenalinya. Lebih baik hafalkan **pola kalimat** (I'm from..., I work as..., I live in...) lalu isi dengan informasi Anda sendiri.",
+    "coreConcept": "Answer with a full sentence, not just one word.\n- Weak: 'Jakarta.'\n- Better: 'I'm from Jakarta. It's the capital city of Indonesia.'\nFormula: direct answer (full sentence) + one small extra detail.\nUseful patterns:\n- My name is... / You can call me...\n- I'm from... / I live in...\n- I'm a student. I study... / I work as a/an...\n- Sorry, could you repeat the question, please?",
     "examples": [
       {
-        "correct": "Q: What's your name? A: My name is Fajar, and you can just call me Fajar.",
-        "incorrect": "Q: What's your name? A: Fajar.",
-        "reason": "Jawaban satu kata terdengar terlalu singkat; kalimat lengkap membuat Anda terdengar lebih lancar dan natural."
+        "correct": "Q: What can I call you? A: You can call me Fajar.",
+        "incorrect": "Q: What can I call you? A: Fajar Nugroho Saputra, sir.",
+        "reason": "Pertanyaan ini menanyakan nama panggilan, jadi sebut nama pendek Anda dengan kalimat 'You can call me...'."
       },
       {
-        "correct": "Q: Are you a student? A: Yes, I am. I'm studying business at university.",
+        "correct": "Q: Are you a student? A: Yes, I am. I'm studying business at a university in Bandung.",
         "incorrect": "Q: Are you a student? A: Yes.",
-        "reason": "Menambahkan sedikit informasi setelah 'Yes/No' membuat jawaban terasa lebih lengkap, bukan sekadar menjawab ya/tidak."
+        "reason": "Setelah 'Yes, I am', tambahkan satu detail. Jawaban terasa lengkap dan menunjukkan kemampuan Anda."
+      },
+      {
+        "correct": "Q: Where are you from? A: I'm from Medan. It's in North Sumatra.",
+        "incorrect": "Q: Where are you from? A: I from Medan.",
+        "reason": "Kalimat butuh kata kerja 'am': 'I am (I'm) from Medan'."
+      },
+      {
+        "correct": "Q: What do you do? A: I work as a nurse in a hospital.",
+        "incorrect": "Q: What do you do? A: I am work as a nurse.",
+        "reason": "Jangan memakai 'am' bersama kata kerja 'work'. Pilih 'I work as a nurse' atau 'I am a nurse'."
+      }
+    ],
+    "realWorldExample": "Hari pertama kursus bahasa Inggris, guru berkata: 'Please introduce yourself.' Anda menjawab: 'Hello, my name is Dewi Lestari, but you can call me Dewi. I'm from Surabaya, and I'm a student at a university there. I like watching films in my free time.' Empat kalimat sederhana, jelas, dan lengkap.",
+    "ieltsExample": "Contoh gaya pembukaan IELTS Speaking Part 1 (orisinal). Examiner: 'Can you tell me your full name, please?' Kandidat: 'My full name is Rizky Pratama.' Examiner: 'And what can I call you?' Kandidat: 'You can call me Rizky.' Examiner: 'Do you work or are you a student?' Kandidat: 'I'm a student. I'm studying accounting at a university in Yogyakarta.'",
+    "tables": [
+      {
+        "title": "Pertanyaan umum dan pola jawaban",
+        "headers": ["Pertanyaan", "Pola jawaban", "Contoh detail tambahan"],
+        "rows": [
+          ["What's your full name?", "My full name is...", "-"],
+          ["What can I call you?", "You can call me...", "-"],
+          ["How do you spell your name?", "It's B-U-D-I.", "(eja dengan nama huruf bahasa Inggris)"],
+          ["Where are you from?", "I'm from...", "It's a small town in Central Java."],
+          ["Where do you live?", "I live in...", "I live with my family."],
+          ["Do you work or are you a student?", "I'm a student. / I work as a/an...", "I study engineering. / I work in a bank."],
+          ["(tidak paham)", "Sorry, could you repeat the question, please?", "-"]
+        ]
+      },
+      {
+        "title": "Jawaban lemah vs jawaban lebih baik",
+        "headers": ["Jawaban lemah", "Jawaban lebih baik"],
+        "rows": [
+          ["Student.", "I'm a student. I study English at a language school."],
+          ["Bogor.", "I live in Bogor. It's a cool and green city."],
+          ["Yes.", "Yes, I do. I play football every weekend."],
+          ["(diam)", "Sorry, could you repeat the question, please?"]
+        ]
       }
     ],
     "commonMistakes": [
       {
         "mistake": "Menjawab pertanyaan hanya dengan satu kata (mis. 'Jakarta', 'Student', 'Yes').",
-        "correction": "Selalu ubah jawaban satu kata menjadi kalimat lengkap: 'I'm from Jakarta.'",
-        "note": "Examiner menilai kelancaran (fluency) — jawaban terlalu pendek membuat sulit menilai kemampuan berbicara Anda."
+        "correction": "Selalu jawab dengan kalimat lengkap: 'I'm from Jakarta.' Lalu tambahkan satu detail.",
+        "note": "Examiner perlu mendengar kalimat Anda untuk menilai kemampuan berbicara Anda."
       },
       {
-        "mistake": "Berhenti lama (jeda panjang) sebelum menjawab pertanyaan sederhana tentang diri sendiri.",
-        "correction": "Latih jawaban untuk pertanyaan umum (nama, asal, pekerjaan) sampai lancar tanpa perlu berpikir lama.",
-        "note": "Pertanyaan tentang diri sendiri seharusnya bisa dijawab cepat karena Anda paling tahu jawabannya."
+        "mistake": "Menghilangkan 'am': 'I from Bandung.' / 'I student.'",
+        "correction": "I'm from Bandung. / I'm a student.",
+        "note": "Dalam bahasa Indonesia, 'Saya dari Bandung' tidak butuh kata kerja. Dalam bahasa Inggris, 'am' wajib ada."
+      },
+      {
+        "mistake": "Memakai 'am' bersama kata kerja lain: 'I am live in Depok.' / 'I am work in a bank.'",
+        "correction": "I live in Depok. / I work in a bank.",
+        "note": "Untuk kebiasaan dan fakta, cukup pakai kata kerja (live, work) tanpa 'am'."
+      },
+      {
+        "mistake": "Diam lama saat tidak paham pertanyaan.",
+        "correction": "Sorry, could you repeat the question, please?",
+        "note": "Meminta pertanyaan diulang itu boleh dan sopan. Diam terlalu lama justru membuat Anda terlihat kurang lancar."
       }
     ],
-    "strategy": "Latih menjawab 5 pertanyaan paling umum (nama, asal, pekerjaan/studi, tempat tinggal, hobi) sampai Anda bisa menjawab masing-masing dalam waktu kurang dari 5 detik tanpa jeda panjang.",
+    "strategy": "Langkah berlatih memperkenalkan diri:\n1. Siapkan pola kalimat untuk 5 topik dasar: nama, asal, tempat tinggal, pekerjaan/studi, hobi.\n2. Untuk setiap topik, siapkan satu detail tambahan tentang diri Anda.\n3. Latih menjawab dengan keras sampai Anda bisa mulai berbicara dalam 2-3 detik setelah pertanyaan.\n4. Rekam diri Anda. Dengarkan: apakah setiap jawaban berupa kalimat lengkap?\n5. Hafalkan kalimat 'Sorry, could you repeat the question, please?' untuk dipakai jika perlu.",
     "guidedPractice": [
       {
         "prompt": "Jawab secara lisan: 'What's your name and where are you from?'",
-        "hint": "Gabungkan dua informasi dalam satu kalimat atau dua kalimat pendek."
+        "hint": "My name is ..., and I'm from ...."
       },
       {
         "prompt": "Jawab secara lisan: 'Do you work or are you a student?'",
-        "hint": "Mulai dengan 'I work as...' atau 'I'm a student...' lalu tambah detail."
+        "hint": "Mulai dengan 'I work as...' atau 'I'm a student...' lalu tambah satu detail."
+      },
+      {
+        "prompt": "Ubah jawaban satu kata ini menjadi dua kalimat: 'Where do you live?' — 'Bekasi.'",
+        "hint": "I live in Bekasi. + satu detail tentang Bekasi atau rumah Anda."
+      },
+      {
+        "prompt": "Ucapkan kalimat untuk meminta examiner mengulang pertanyaan.",
+        "hint": "Sorry, could you ... the question, please?"
       }
     ],
     "independentPractice": [
@@ -58,17 +113,26 @@
         "difficulty": "easy"
       },
       {
-        "prompt": "Latih menjawab 'Tell me about your hometown' dengan 2-3 kalimat.",
+        "prompt": "Tulis 5 pertanyaan dari tabel. Untuk setiap pertanyaan, tulis jawaban dua kalimat (jawaban + detail). Lalu ucapkan tanpa melihat catatan.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Latih menjawab 'Tell me about your hometown' dengan 3 kalimat.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman bertanya 5 pertanyaan dasar secara acak. Jawab setiap pertanyaan dalam 2 kalimat tanpa jeda panjang.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Jawaban Speaking Part 1 sebaiknya berupa kalimat lengkap, bukan satu kata, dan idealnya ditambah sedikit detail. Latih pertanyaan umum sampai lancar tanpa jeda panjang.",
+    "summary": "Di Speaking Part 1, jawab dengan kalimat lengkap, bukan satu kata, lalu tambahkan satu detail kecil. Pakai pola sederhana: I'm from..., I live in..., I work as..., You can call me.... Jangan menghafal jawaban panjang. Jika tidak paham, minta examiner mengulang pertanyaan dengan sopan.",
     "checklist": [
       "Saya bisa memperkenalkan diri dalam 3-4 kalimat tanpa jeda panjang",
       "Saya bisa mengeja nama saya dengan jelas saat diminta",
-      "Saya menjawab pertanyaan personal dengan kalimat lengkap, bukan satu kata"
+      "Saya menjawab pertanyaan personal dengan kalimat lengkap + satu detail",
+      "Saya tahu cara meminta examiner mengulang pertanyaan"
     ],
-    "applicationTask": "Latih menjawab 5 pertanyaan dasar (nama, asal, pekerjaan, tempat tinggal, hobi) secara lisan berturut-turut tanpa jeda lebih dari 2 detik di antara jawaban."
+    "applicationTask": "Latih menjawab 5 pertanyaan dasar (nama, asal, tempat tinggal, pekerjaan/studi, hobi) secara lisan berturut-turut. Setiap jawaban 2 kalimat. Rekam, lalu dengarkan: apakah ada jawaban satu kata atau kalimat tanpa 'am/is/are'?"
   },
   "sourceNotes": "Materi dan contoh pertanyaan orisinal tim Success IELTS, terinspirasi dari format umum IELTS Speaking Part 1 (bukan kutipan soal resmi apa pun).",
   "questions": [
@@ -76,7 +140,7 @@
       "code": "STARTER-SPEAKING-001-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "Which is the better Speaking Part 1 answer to \"Where are you from?\"" },
+      "prompt": { "text": "Which is the best Speaking Part 1 answer to \"Where are you from?\"" },
       "options": [
         { "id": "A", "text": "Jakarta." },
         { "id": "B", "text": "I'm from Jakarta, the capital city of Indonesia." },
@@ -84,7 +148,7 @@
         { "id": "D", "text": "Yes, Jakarta." }
       ],
       "answerKey": "B",
-      "explanation": "Jawaban kalimat lengkap dengan sedikit detail tambahan terdengar lebih lancar dan natural.",
+      "explanation": "B adalah kalimat lengkap dengan satu detail tambahan. A dan C terlalu pendek (bukan kalimat lengkap). D salah karena 'Where...?' tidak dijawab dengan 'Yes'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -93,12 +157,12 @@
       "type": "SHORT_ANSWER",
       "difficulty": 2,
       "prompt": {
-        "text": "Turn this one-word answer into a full sentence: Question \"Are you a student?\" Answer: \"Yes.\"",
-        "instructions": "Tulis jawaban kalimat lengkap."
+        "text": "Question: \"Are you a student?\" Answer: \"Yes.\" Make the answer a full sentence. Use: Yes + I am + a student.",
+        "instructions": "Tulis satu kalimat lengkap."
       },
       "answerKey": "Yes, I am a student.",
-      "acceptedAnswers": ["Yes, I am.", "Yes, I'm a student.", "yes, i am a student"],
-      "explanation": "Menambahkan subjek dan kata kerja setelah 'Yes' membuat jawaban menjadi kalimat lengkap.",
+      "acceptedAnswers": ["Yes, I am a student", "Yes, I'm a student.", "Yes, I'm a student", "Yes I am a student", "Yes I'm a student"],
+      "explanation": "Kalimat lengkap butuh subjek (I) dan kata kerja (am): 'Yes, I am a student.' Bentuk pendek 'Yes, I'm a student.' juga benar.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -107,16 +171,16 @@
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
       "prompt": {
-        "text": "What is the main weakness of answering IELTS Speaking Part 1 with only one word?"
+        "text": "What is the main problem with answering IELTS Speaking Part 1 questions with only one word?"
       },
       "options": [
-        { "id": "A", "text": "It is grammatically wrong" },
-        { "id": "B", "text": "It makes fluency harder to assess" },
+        { "id": "A", "text": "It is always grammatically wrong" },
+        { "id": "B", "text": "The examiner hears too little of your English" },
         { "id": "C", "text": "It is too formal" },
-        { "id": "D", "text": "It is too long" }
+        { "id": "D", "text": "It takes too much time" }
       ],
       "answerKey": "B",
-      "explanation": "Jawaban satu kata membuat examiner kesulitan menilai kelancaran (fluency) Anda.",
+      "explanation": "Jawaban satu kata memberi examiner terlalu sedikit contoh bahasa Inggris Anda, sehingga kemampuan Anda sulit terlihat. A salah: dalam percakapan, jawaban pendek tidak selalu salah grammar, hanya terlalu sedikit. C dan D juga salah: satu kata tidak formal dan tidak memakan waktu.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -125,18 +189,18 @@
       "type": "GAP_FILL",
       "difficulty": 1,
       "prompt": {
-        "text": "\"My name is Dina, and you can ____ call me Dina.\"",
-        "instructions": "Isi dengan satu kata."
+        "text": "\"My full name is Andina Putri, but you can ____ me Dina.\"",
+        "instructions": "Isi dengan satu kata kerja."
       },
-      "answerKey": "just",
-      "explanation": "Frasa umum 'you can just call me...' dipakai untuk memberi nama panggilan.",
+      "answerKey": "call",
+      "explanation": "Pola 'You can call me...' dipakai untuk memberi tahu nama panggilan Anda.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
     {
       "code": "STARTER-SPEAKING-001-Q5",
       "type": "MULTIPLE_CHOICE",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
         "text": "What should you do if you don't understand a Speaking Part 1 question?"
       },
@@ -144,12 +208,42 @@
         { "id": "A", "text": "Stay silent until the examiner moves on" },
         { "id": "B", "text": "Politely ask the examiner to repeat the question" },
         { "id": "C", "text": "Answer a different question instead" },
-        { "id": "D", "text": "End the interview" }
+        { "id": "D", "text": "Stop the test" }
       ],
       "answerKey": "B",
-      "explanation": "Meminta examiner mengulang pertanyaan dengan sopan adalah hal yang wajar dan diperbolehkan.",
+      "explanation": "Meminta examiner mengulang pertanyaan dengan sopan ('Sorry, could you repeat the question, please?') itu boleh dan wajar. Diam atau menjawab pertanyaan lain membuat jawaban Anda tidak relevan.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-SPEAKING-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "The examiner asks: \"What can I call you?\" Choose the best answer." },
+      "options": [
+        { "id": "A", "text": "You can call me Dina." },
+        { "id": "B", "text": "I am call Dina." },
+        { "id": "C", "text": "My call is Dina." },
+        { "id": "D", "text": "Call." }
+      ],
+      "answerKey": "A",
+      "explanation": "Jawaban yang benar memakai pola dari pertanyaan: 'You can call me...'. B salah grammar ('am' + 'call'), C tidak bermakna, dan D bukan jawaban.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-SPEAKING-001-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I am work in a bank.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I work in a bank.",
+      "acceptedAnswers": ["I work in a bank", "I work at a bank.", "I work at a bank", "I'm working in a bank.", "I am working in a bank."],
+      "explanation": "Jangan memakai 'am' bersama kata kerja 'work'. Yang benar: 'I work in a bank.' (Bentuk 'I'm working in a bank' juga benar secara grammar, tetapi untuk pekerjaan tetap, 'I work' paling umum.)",
+      "topics": ["workplace"],
+      "estimatedSeconds": 25
     }
   ]
 }

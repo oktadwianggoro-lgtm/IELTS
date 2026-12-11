@@ -33,8 +33,8 @@
       },
       {
         "correct": "My eyes are tired because I have been studying on my laptop for five hours.",
-        "incorrect": "My eyes are tired because I have studied on my laptop for five hours.",
-        "reason": "Penekanan pada durasi aktivitas yang baru saja/masih berlangsung dan efeknya terlihat sekarang → present perfect continuous lebih alami."
+        "incorrect": "My eyes are tired because I am studying on my laptop for five hours.",
+        "reason": "Durasi aktivitas dari masa lalu sampai sekarang ('for five hours') yang efeknya terlihat sekarang → present perfect continuous. Present continuous ('am studying') tidak bisa dipakai dengan 'for' + durasi sampai sekarang."
       },
       {
         "correct": "I visited Singapore in 2022.",
@@ -184,11 +184,11 @@
       "difficulty": 2,
       "prompt": {
         "text": "Find and fix the error: \"I have finished my bachelor's degree in 2020.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA bentuk kata kerjanya."
       },
       "answerKey": "I finished my bachelor's degree in 2020.",
-      "acceptedAnswers": ["I finished my bachelor's degree in 2020", "I completed my bachelor's degree in 2020."],
-      "explanation": "'In 2020' adalah waktu lampau spesifik yang sudah selesai, jadi memakai past simple 'finished', bukan present perfect.",
+      "acceptedAnswers": ["I finished my bachelor’s degree in 2020."],
+      "explanation": "'In 2020' adalah waktu lampau spesifik yang sudah selesai, jadi memakai past simple 'finished', bukan present perfect. Kata 'sudah' dalam Bahasa Indonesia sering membuat pelajar memilih 'have finished', padahal penanda waktu lampau spesifik menuntut past simple.",
       "topics": ["education"],
       "estimatedSeconds": 35
     },
@@ -215,7 +215,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "We have known each other since primary school.",
-      "acceptedAnswers": ["We have known each other since primary school"],
+      "acceptedAnswers": ["We've known each other since primary school."],
       "explanation": "'Know' adalah stative verb sehingga tidak dipakai dalam bentuk continuous; gunakan present perfect 'have known'.",
       "topics": ["society-culture"],
       "estimatedSeconds": 35
@@ -229,7 +229,7 @@
         "instructions": "Mulai dengan 'I have been...'."
       },
       "answerKey": "I have been working at this bank for three years.",
-      "acceptedAnswers": ["I have been working at this bank for three years", "I've been working at this bank for three years."],
+      "acceptedAnswers": ["I have been working at this bank for 3 years.", "I have been working here for three years.", "I have been working here for 3 years."],
       "explanation": "Aktivitas dimulai di masa lalu dan masih berlangsung → present perfect continuous + 'for' + durasi.",
       "topics": ["workplace"],
       "estimatedSeconds": 45

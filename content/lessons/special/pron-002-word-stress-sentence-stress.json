@@ -31,17 +31,17 @@
       },
       {
         "correct": "ecoNOmic, phoTOgraphy, uniVERsity",
-        "incorrect": "Economic, PHOtography, UNIversity",
+        "incorrect": "ECOnomic, PHOtography, UNIversity",
         "reason": "Akhiran -ic, -y setelah -graph-, dan -ity menarik tekanan ke suku kata sebelumnya."
       },
       {
-        "correct": "I'd LIKE a CUP of TEA. (to, a, of lemah)",
+        "correct": "I'd LIKE a CUP of TEA. ('d, a, of lemah)",
         "incorrect": "I WOULD LIKE A CUP OF TEA. (semua kata ditekan sama)",
         "reason": "Menekan semua kata membuat ucapan terdengar seperti robot dan informasi penting tidak menonjol."
       }
     ],
     "realWorldExample": "Saat memesan di kafe di luar negeri, Anda bilang 'a VEgetable SANDwich, please'. Jika diucapkan 've-ge-TA-ble', pelayan mungkin perlu mengulang. Tekanan kata yang benar membuat pendengar langsung mengenali kata tersebut.",
-    "ieltsExample": "Speaking Part 3 (orisinal): 'Do you think technology has improved education?' Jawaban dengan sentence stress alami: 'I THINK it has, ESpecially in RURal AREas, because STUdents can now ACcess ONline COURses.' Kata kunci (think, especially, rural, students, access, online, courses) ditekan; 'it', 'in', 'because', 'can' lemah.",
+    "ieltsExample": "Speaking Part 3 (orisinal): 'Do you think technology has improved education?' Jawaban dengan sentence stress alami: 'I THINK it has, esPEcially in RURal AREas, because STUdents can now ACcess ONline COURses.' Kata kunci (think, especially, rural, students, access, online, courses) ditekan; 'it', 'in', 'because', 'can' lemah.",
     "tables": [
       {
         "title": "Pola word stress yang berguna",
@@ -76,7 +76,7 @@
       },
       {
         "mistake": "Mengucapkan setiap function word dengan penuh: 'I want TOO go TOO THE market'.",
-        "correction": "I WANT tə GO tə thə MARket.",
+        "correction": "I WANT /tə/ GO /tə/ /ðə/ MARket.",
         "note": "Membaca kata per kata dengan bunyi penuh membuat ritme tidak alami dan memperlambat bicara."
       },
       {
@@ -191,12 +191,12 @@
       "type": "SHORT_ANSWER",
       "difficulty": 2,
       "prompt": {
-        "text": "Write the stressed syllable of 'develop' in capital letters (e.g. HAPpy).",
-        "instructions": "Tulis kata lengkap dengan suku kata yang ditekan dalam huruf kapital."
+        "text": "The word 'develop' has three syllables: de - ve - lop. Which syllable is stressed?",
+        "instructions": "Tulis angkanya saja: 1, 2, atau 3."
       },
-      "answerKey": "deVElop",
-      "acceptedAnswers": ["deVELop", "de-VE-lop", "VE", "de-VEL-op"],
-      "explanation": "'Develop' ditekan di suku kedua: deVElop.",
+      "answerKey": "2",
+      "acceptedAnswers": ["second", "2nd", "two"],
+      "explanation": "'Develop' /dɪˈveləp/ ditekan di suku kedua: deVElop. Menekan suku terakhir (deveLOP, jawaban 3) adalah kesalahan khas penutur Indonesia, dan suku pertama 'de' justru lemah.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 30
     },

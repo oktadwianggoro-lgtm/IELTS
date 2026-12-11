@@ -1,0 +1,24 @@
+{
+  "code": "SPEAKING-PART3-002",
+  "title": "Part 3 — Helping Others and the Community",
+  "part": "PART3",
+  "level": "B2",
+  "topic": "Helping others and the community",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "We've been talking about a person who helped you. I'd like to discuss with you some more general questions about helping others and the community.",
+  "followUpQuestions": [
+    "Why do you think some people choose to do volunteer work?",
+    "Should schools require students to do community service? Why or why not?",
+    "Do you think people help their neighbours less than they did in the past?",
+    "Who should be mainly responsible for helping people in need – the government or individuals?"
+  ],
+  "prepSeconds": 10,
+  "responseSeconds": 240,
+  "modelAnswer": "I think the motives vary quite a lot. For some people it's genuinely about giving something back – maybe they've been through a hard time themselves and someone helped them, so they want to do the same for others. But there are practical reasons too. Young people, for example, often volunteer because it looks good on a CV or a scholarship application, and it's a way to gain experience when paid jobs are hard to find. And I suppose some people simply enjoy the social side of it – meeting people they'd never come across otherwise.\n\nOn balance, I'd say yes, as long as it's organised properly. A lot of teenagers live in a bit of a bubble, and spending a few hours helping at, say, an orphanage or a beach clean-up can open their eyes to problems they'd never otherwise see. The risk, though, is that if it's compulsory and badly managed, students just treat it as another box to tick, and the organisations end up supervising people who don't really want to be there. So I think schools should give students some choice in where they help – that would make it feel less like a punishment.\n\nIn big cities, I think that's probably true. People move around much more for work, they live in apartment blocks where they might not even know who's next door, and everyone's busy. But I wouldn't say people have become less kind – it's more that the help has moved online. Now, if someone's in trouble, a crowdfunding campaign can raise money from thousands of strangers in a few days, which would've been unthinkable twenty years ago. And in smaller towns and villages here, the tradition of gotong royong – everyone pitching in together – is still very much alive.\n\nI don't really see it as an either-or question. The government should definitely provide the basics – healthcare, support for people with disabilities, help after natural disasters – because those needs are too big and too important to leave to charity. But individuals and communities often respond faster and understand local needs better. During floods, for instance, it's usually neighbours and local mosques or churches that hand out food first, long before official aid arrives. So ideally the two should complement each other rather than one replacing the other.",
+  "checklistItems": [
+    "Fluency & Coherence: Setiap jawaban saya punya pendapat yang jelas, lalu dikembangkan dengan alasan, contoh, dan (bila perlu) sisi lain, bukan hanya satu-dua kalimat.",
+    "Lexical Resource: Saya memakai ungkapan untuk membahas isu sosial secara alami (give something back, a box to tick, pitch in, complement each other, people in need).",
+    "Grammatical Range & Accuracy: Saya memakai struktur untuk menimbang dan berspekulasi (as long as..., if it's compulsory..., which would've been unthinkable..., should + verb) dengan akurat.",
+    "Pronunciation: Saya memakai intonasi untuk menandai kontras dan penekanan (But..., The risk, though, is...) sehingga alur argumen mudah diikuti pendengar."
+  ]
+}

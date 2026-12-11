@@ -155,7 +155,7 @@
         { "id": "E", "text": "Paragraph E" }
       ],
       "answerKey": "A",
-      "explanation": "Paragraf A: 'many people laughed at the idea. They said the weather was too hot and the hills were too steep' — ini alasan orang meragukan skema tersebut.",
+      "explanation": "Paragraf A: 'many people laughed at the idea. They said the weather was too hot and the hills were too steep' — ini alasan orang meragukan skema tersebut. Paragraf D juga menyebut 'hills', tetapi di sana bukit dibahas sebagai alasan sepeda listrik populer, bukan alasan keraguan — jangan terkecoh kata yang sama.",
       "evidence": "Paragraf A: 'They said the weather was too hot and the hills were too steep for cycling.'",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 60
@@ -177,7 +177,7 @@
         { "id": "E", "text": "Paragraph E" }
       ],
       "answerKey": "B",
-      "explanation": "Paragraf B menjelaskan langkah penggunaan: download app, scan a code, ride, dan return the bicycle to a station.",
+      "explanation": "Paragraf B menjelaskan langkah penggunaan: download app, scan a code, ride, dan return the bicycle to a station. Paragraf D membahas siapa penggunanya dan untuk apa, bukan cara memakainya.",
       "evidence": "Paragraf B: 'Users download a free app, scan a code on the bicycle and ride away.'",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 50
@@ -199,7 +199,7 @@
         { "id": "E", "text": "Paragraph E" }
       ],
       "answerKey": "C",
-      "explanation": "'Theft' adalah paraphrase dari 'bicycles were stolen'. Paragraf C menyebut tindakan: GPS trackers dan deposit, sehingga sepeda hilang turun hampir 80%.",
+      "explanation": "'Theft' adalah paraphrase dari 'bicycles were stolen'. Paragraf C menyebut tindakan: GPS trackers dan deposit, sehingga sepeda hilang turun hampir 80%. Paragraf B menyebut aturan mengembalikan sepeda ke stasiun, tetapi tidak dikaitkan dengan pencurian.",
       "evidence": "Paragraf C: 'The council responded by fitting GPS trackers to every bicycle and by introducing a deposit…'",
       "topics": ["cities-housing"],
       "estimatedSeconds": 60
@@ -221,7 +221,7 @@
         { "id": "E", "text": "Paragraph E" }
       ],
       "answerKey": "E",
-      "explanation": "'People who run businesses' = 'shop owners'; 'criticism' = 'complain'. Ada di paragraf E.",
+      "explanation": "'People who run businesses' = 'shop owners'; 'criticism' = 'complain'. Ada di paragraf E. Car drivers di paragraf yang sama juga mengkritik, tetapi mereka bukan pemilik usaha.",
       "evidence": "Paragraf E: 'Some shop owners complain that the stations take up parking spaces…'",
       "topics": ["economy-business"],
       "estimatedSeconds": 60
@@ -237,7 +237,7 @@
       },
       "answerKey": "25",
       "acceptedAnswers": ["25 stations", "twenty-five"],
-      "explanation": "Paragraf B: 'The scheme opened with 300 bicycles and 25 stations'. Angka 300 adalah jumlah sepeda — jebakan.",
+      "explanation": "Paragraf B: 'The scheme opened with 300 bicycles and 25 stations'. Angka 300 adalah jumlah sepeda, dan 90 adalah jumlah stasiun sekarang (paragraf D) — keduanya jebakan.",
       "evidence": "Paragraf B: '…opened with 300 bicycles and 25 stations…'",
       "wordLimit": 2,
       "topics": ["travel-tourism"],
@@ -253,7 +253,7 @@
         "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
       },
       "answerKey": "30 minutes",
-      "acceptedAnswers": ["30 mins", "thirty minutes", "the first 30 minutes"],
+      "acceptedAnswers": ["thirty minutes", "first 30 minutes", "the first 30 minutes", "30 min", "30 mins"],
       "explanation": "Paragraf B: 'The first 30 minutes cost nothing' — 'cost nothing' adalah paraphrase dari 'without paying'.",
       "evidence": "Paragraf B: 'The first 30 minutes cost nothing…'",
       "wordLimit": 2,
@@ -270,7 +270,6 @@
         "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
       },
       "answerKey": "older residents",
-      "acceptedAnswers": ["Older residents", "older people"],
       "explanation": "Paragraf D: electric bicycles 'have become especially popular with older residents' — 'especially popular' = 'particularly likes'.",
       "evidence": "Paragraf D: '…especially popular with older residents, who find them easier on the hills.'",
       "wordLimit": 2,
@@ -287,7 +286,6 @@
         "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
       },
       "answerKey": "public meetings",
-      "acceptedAnswers": ["Public meetings"],
       "explanation": "Paragraf E: 'The council plans to hold public meetings next year to discuss where future stations should go.' Salin dalam bentuk jamak: 'meetings'.",
       "evidence": "Paragraf E: 'The council plans to hold public meetings next year…'",
       "wordLimit": 2,

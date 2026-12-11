@@ -75,7 +75,7 @@
       {
         "mistake": "Menghilangkan 'the' sebelum kata benda yang sudah spesifik: 'Quality of education in rural areas is low.'",
         "correction": "The quality of education in rural areas is low.",
-        "note": "Pola 'the + noun + of' hampir selalu butuh 'the' karena frasa 'of' membuat rujukannya spesifik. Interferensi dari Bahasa Indonesia yang tidak memiliki artikel."
+        "note": "Pola 'the + noun + of' sangat sering butuh 'the' karena frasa 'of' membuat rujukannya spesifik (ada pengecualian seperti 'a lack of', 'a number of'). Interferensi dari Bahasa Indonesia yang tidak memiliki artikel."
       },
       {
         "mistake": "Menjamakkan kata benda uncountable karena dalam Bahasa Indonesia bisa diulang: 'informations', 'equipments', 'researches'.",
@@ -154,7 +154,7 @@
         { "id": "D", "text": "The growing numbers of tourist visiting the island is damaging the coral reefs." }
       ],
       "answerKey": "B",
-      "explanation": "Kepala subjek 'the number' bersifat tunggal sehingga memakai 'is'. Opsi C kehilangan artikel, opsi D salah pada 'tourist' dan 'numbers... is'.",
+      "explanation": "Kepala subjek adalah 'the number' (tunggal), sehingga kata kerjanya 'is damaging'. Opsi A menggoda karena kata benda terdekat 'tourists' jamak, tetapi 'are' salah karena tidak mengikuti kepala subjek. Opsi C kehilangan artikel ('The growing number', 'the coral reefs'), dan opsi D salah pada 'tourist' (harus jamak) serta 'numbers... is' (tidak cocok).",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40
     },
@@ -169,9 +169,11 @@
       "answerKey": "There is now a large body of research showing that exercise improves concentration.",
       "acceptedAnswers": [
         "There is now a large body of research showing that exercise improves concentration",
-        "There are now many studies showing that exercise improves concentration."
+        "There are now many studies showing that exercise improves concentration.",
+        "There is now a large body of research which shows that exercise improves concentration.",
+        "There is now a large body of research that shows that exercise improves concentration."
       ],
-      "explanation": "'Research' adalah kata benda uncountable; 'a body of research' sudah menunjukkan jumlah yang besar tanpa perlu bentuk jamak.",
+      "explanation": "'Research' adalah kata benda uncountable sehingga tidak bisa dijamakkan menjadi 'researches'; 'a large body of research' sudah menunjukkan jumlah yang besar. Alternatif countable yang juga benar: 'many studies'.",
       "topics": ["health", "science"],
       "estimatedSeconds": 45
     },
@@ -180,11 +182,12 @@
       "type": "GAP_FILL",
       "difficulty": 3,
       "prompt": {
-        "text": "One of the factors that ____ (contribute) to the decline in reading habits is the availability of short-form video.",
-        "instructions": "Isi dengan bentuk kata kerja yang tepat."
+        "text": "The availability of short-form video, together with longer working hours, ____ (contribute) to the decline in reading habits.",
+        "instructions": "Isi dengan SATU kata: bentuk present simple yang tepat dari kata kerja dalam kurung."
       },
-      "answerKey": "contribute",
-      "explanation": "Kata kerja dalam relative clause mengikuti antecedent 'factors' (jamak), sehingga 'contribute'. Kata kerja utama 'is' mengikuti 'one'. Ini jebakan klasik di band 7-8.",
+      "answerKey": "contributes",
+      "explanation": "Kepala subjek adalah 'the availability' (tunggal). Frasa 'together with longer working hours' hanyalah sisipan dan TIDAK membuat subjek menjadi jamak (berbeda dengan 'and'). Jadi kata kerjanya 'contributes'. Jawaban 'contribute' menggoda karena 'video' dan 'hours' berada tepat sebelum kata kerja — ini jebakan klasik di band 7-8.",
+      "wordLimit": 1,
       "topics": ["media", "society-culture"],
       "estimatedSeconds": 45
     },
@@ -200,7 +203,7 @@
         { "id": "D", "text": "An education is a key to reducing a poverty." }
       ],
       "answerKey": "B",
-      "explanation": "'Education' dan 'poverty' dipakai secara umum sehingga tanpa artikel; 'the key' spesifik (kunci utama). Pola ini sangat umum di esai Task 2.",
+      "explanation": "'Education' dan 'poverty' dipakai secara umum sehingga tanpa artikel; 'the key' merujuk pada kunci utama. Opsi C menggoda karena 'is key to' (tanpa artikel) memang bisa diterima, tetapi 'the poverty in general' salah: kemiskinan secara umum tidak memakai 'the'. Opsi A dan D menambahkan artikel pada kata benda abstrak umum.",
       "topics": ["education", "economy-business"],
       "estimatedSeconds": 40
     },
@@ -230,9 +233,11 @@
       "acceptedAnswers": [
         "The leaflet contains a lot of useful information about recycling",
         "The leaflet contains much useful information about recycling.",
-        "The leaflet contains plenty of useful information about recycling."
+        "The leaflet contains plenty of useful information about recycling.",
+        "The leaflet contains a great deal of useful information about recycling.",
+        "The leaflet contains lots of useful information about recycling."
       ],
-      "explanation": "'Information' uncountable, sehingga tidak bisa memakai 'many'. Gunakan 'a lot of', 'plenty of', atau 'much'.",
+      "explanation": "'Information' uncountable, sehingga tidak bisa memakai 'many' atau bentuk jamak 'informations'. Gunakan 'a lot of', 'plenty of', 'a great deal of', atau 'much' (formal).",
       "topics": ["environment"],
       "estimatedSeconds": 50
     },

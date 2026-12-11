@@ -37,7 +37,7 @@
       }
     ],
     "realWorldExample": "Mahasiswa yang menulis tinjauan pustaka harus mencatat 'siapa menemukan apa' dari banyak artikel. Teknik scan nama → baca sekitar → catat temuan dengan parafrase adalah keterampilan yang sama dengan matching features.",
-    "ieltsExample": "Teks contoh pada prompt.context soal-soal di bawah membahas penelitian tentang tidur dan memori dengan tiga peneliti. Kerjakan soal matching features dengan strategi 'scan nama dulu', lalu soal sentence endings dengan filter tata bahasa dan makna.",
+    "ieltsExample": "Teks contoh 'Sleep and Memory' yang ditampilkan di atas soal-soal mini-quiz lesson ini membahas penelitian tentang tidur dan memori dengan tiga peneliti. Kerjakan soal matching features dengan strategi 'scan nama dulu', lalu soal sentence endings dengan filter tata bahasa dan makna.",
     "tables": [
       {
         "title": "Perbandingan Dua Tipe Matching",
@@ -151,7 +151,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "Which researcher identified a factor that can cancel out the positive effect of sleep?",
-        "context": "Lihat teks 'Sleep and Memory' pada soal Q1.",
+        "context": "Sleep and Memory\n\nThe link between sleep and learning has interested scientists for over a century. In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep, suggesting that sleep helps to consolidate new information. Building on this, Dr Marco Silva studied university students and found that those who slept for eight hours after a vocabulary lesson recalled 30% more words than those who stayed awake. He also noted, however, that the benefit disappeared if students drank alcohol before bed. More recently, Dr Aisha Bello turned her attention to daytime rest. She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep, although it was less effective for learning physical skills such as typing. Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done.",
         "instructions": "Choose A, B, or C."
       },
       "options": [
@@ -171,7 +171,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "Which researcher used animals to provide early evidence of how sleep affects learning?",
-        "context": "Lihat teks 'Sleep and Memory' pada soal Q1.",
+        "context": "Sleep and Memory\n\nThe link between sleep and learning has interested scientists for over a century. In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep, suggesting that sleep helps to consolidate new information. Building on this, Dr Marco Silva studied university students and found that those who slept for eight hours after a vocabulary lesson recalled 30% more words than those who stayed awake. He also noted, however, that the benefit disappeared if students drank alcohol before bed. More recently, Dr Aisha Bello turned her attention to daytime rest. She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep, although it was less effective for learning physical skills such as typing. Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done.",
         "instructions": "Choose A, B, or C."
       },
       "options": [
@@ -191,7 +191,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "Complete the sentence: \"Daytime naps were found to be less useful for…\"",
-        "context": "Lihat teks 'Sleep and Memory' pada soal Q1."
+        "context": "Sleep and Memory\n\nThe link between sleep and learning has interested scientists for over a century. In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep, suggesting that sleep helps to consolidate new information. Building on this, Dr Marco Silva studied university students and found that those who slept for eight hours after a vocabulary lesson recalled 30% more words than those who stayed awake. He also noted, however, that the benefit disappeared if students drank alcohol before bed. More recently, Dr Aisha Bello turned her attention to daytime rest. She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep, although it was less effective for learning physical skills such as typing. Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done."
       },
       "options": [
         { "id": "A", "text": "students who drink alcohol." },
@@ -211,7 +211,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "Complete the sentence: \"Silva thinks it is too early to…\"",
-        "context": "Lihat teks 'Sleep and Memory' pada soal Q1."
+        "context": "Sleep and Memory\n\nThe link between sleep and learning has interested scientists for over a century. In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep, suggesting that sleep helps to consolidate new information. Building on this, Dr Marco Silva studied university students and found that those who slept for eight hours after a vocabulary lesson recalled 30% more words than those who stayed awake. He also noted, however, that the benefit disappeared if students drank alcohol before bed. More recently, Dr Aisha Bello turned her attention to daytime rest. She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep, although it was less effective for learning physical skills such as typing. Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done."
       },
       "options": [
         { "id": "A", "text": "repeat Weiss's experiments with humans." },

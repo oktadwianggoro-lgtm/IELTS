@@ -55,9 +55,11 @@ test.describe("Listening Lab", () => {
     const main = page.locator("main");
     await expect(main.getByText("Joining Riverside Library")).toBeVisible();
     await expect(main.getByText("Planning a Renewable Energy Presentation")).toBeVisible();
-    // Section 2 and 4 have no seeded content yet — must say so honestly,
-    // not silently omit the section or show a fake "coming soon" badge.
-    await expect(main.getByText("Segera tersedia")).toHaveCount(2);
+    // Every section (1-4) now has seeded content (Fase 18), so no section
+    // should claim to be empty. An empty section would still render
+    // "Segera tersedia" honestly — that path is unchanged.
+    await expect(main.getByText("Harbourside Wetland Centre", { exact: false })).toBeVisible();
+    await expect(main.getByText("Segera tersedia")).toHaveCount(0);
   });
 
   test("practice mode never leaks the transcript before checking, reveals it after, and logs attempts", async ({

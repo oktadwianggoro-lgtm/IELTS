@@ -32,7 +32,7 @@
       },
       {
         "correct": "While we were walking to the hotel, it suddenly started to rain.",
-        "incorrect": "While we walked to the hotel, it suddenly was starting to rain.",
+        "incorrect": "While we were walking to the hotel, it suddenly was starting to rain.",
         "reason": "Kegiatan latar yang panjang memakai past continuous; kejadian singkat yang tiba-tiba memakai past simple."
       },
       {
@@ -181,7 +181,7 @@
         { "id": "D", "text": "while" }
       ],
       "answerKey": "B",
-      "explanation": "'In the end' dipakai untuk hasil akhir setelah ada kesulitan. 'At the end' harus diikuti 'of…'.",
+      "explanation": "'In the end' dipakai untuk hasil akhir setelah ada kesulitan. 'At the end' harus diikuti 'of…' (at the end of the day). 'First' untuk langkah pertama, bukan hasil akhir, dan 'while' harus diikuti klausa yang sedang berlangsung.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
     },
@@ -208,7 +208,7 @@
         "instructions": "Tulis bentuk kata kerja yang tepat (2 kata)."
       },
       "answerKey": "were having",
-      "explanation": "Kegiatan latar yang sedang berlangsung saat sesuatu terjadi tiba-tiba → past continuous: were having.",
+      "explanation": "Kegiatan latar yang sedang berlangsung saat sesuatu terjadi tiba-tiba → past continuous: were having (subjek 'we' → were, bukan was). 'Had' kurang tepat karena piknik sedang berlangsung ketika hujan mulai turun.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -218,10 +218,10 @@
       "difficulty": 3,
       "prompt": {
         "text": "Find and fix the error: \"I was very enjoy the concert last night.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
+        "instructions": "Tulis kalimat yang sudah diperbaiki dan gunakan kata 'really'."
       },
       "answerKey": "I really enjoyed the concert last night.",
-      "acceptedAnswers": ["I enjoyed the concert last night.", "I enjoyed the concert very much last night.", "I really enjoyed the concert last night"],
+      "acceptedAnswers": ["I enjoyed the concert last night.", "I enjoyed the concert very much last night.", "I enjoyed the concert a lot last night."],
       "explanation": "'Enjoy' adalah kata kerja; bentuk lampaunya 'enjoyed'. Tidak memakai 'was' dan 'very' diganti 'really' atau 'very much'.",
       "topics": ["society-culture"],
       "estimatedSeconds": 30

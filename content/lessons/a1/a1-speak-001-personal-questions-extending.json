@@ -7,8 +7,14 @@
   "skill": "SPEAKING",
   "estimatedMinutes": 25,
   "order": 0,
-  "prerequisites": ["STARTER-SPEAKING-002"],
-  "topics": ["personal-information", "education", "workplace"],
+  "prerequisites": [
+    "STARTER-SPEAKING-002"
+  ],
+  "topics": [
+    "personal-information",
+    "education",
+    "workplace"
+  ],
   "objectives": [
     "Menjawab pertanyaan personal dengan tense yang sama seperti pertanyaannya",
     "Memperpanjang jawaban menjadi 2-3 kalimat dengan pola Answer + Reason + Example",
@@ -45,23 +51,66 @@
     "tables": [
       {
         "title": "Pola A-R-E dengan contoh",
-        "headers": ["Pertanyaan", "Answer", "Reason", "Example/Extra"],
+        "headers": [
+          "Pertanyaan",
+          "Answer",
+          "Reason",
+          "Example/Extra"
+        ],
         "rows": [
-          ["Do you like cooking?", "Yes, I do.", "It's relaxing for me.", "For example, I often make soup on Sundays."],
-          ["Where do you live?", "I live in Yogyakarta.", "I moved there because of my job.", "It's a quiet city with many students."],
-          ["Did you go out last weekend?", "Yes, I did.", "I wanted to see my cousins.", "We had lunch at a small restaurant."],
-          ["Do you like reading?", "Not really.", "I find it a bit boring.", "I prefer watching videos online."]
+          [
+            "Do you like cooking?",
+            "Yes, I do.",
+            "It's relaxing for me.",
+            "For example, I often make soup on Sundays."
+          ],
+          [
+            "Where do you live?",
+            "I live in Yogyakarta.",
+            "I moved there because of my job.",
+            "It's a quiet city with many students."
+          ],
+          [
+            "Did you go out last weekend?",
+            "Yes, I did.",
+            "I wanted to see my cousins.",
+            "We had lunch at a small restaurant."
+          ],
+          [
+            "Do you like reading?",
+            "Not really.",
+            "I find it a bit boring.",
+            "I prefer watching videos online."
+          ]
         ]
       },
       {
         "title": "Frasa awal jawaban yang berguna",
-        "headers": ["Situasi", "Frasa"],
+        "headers": [
+          "Situasi",
+          "Frasa"
+        ],
         "rows": [
-          ["Setuju/suka", "Yes, I do. / Yes, definitely. / I really like it."],
-          ["Tidak suka", "Not really. / No, I don't, actually."],
-          ["Kadang-kadang", "Sometimes. It depends on…"],
-          ["Menambah detail", "For example, … / I usually … / Also, …"],
-          ["Memberi alasan", "…because … / The main reason is …"]
+          [
+            "Setuju/suka",
+            "Yes, I do. / Yes, definitely. / I really like it."
+          ],
+          [
+            "Tidak suka",
+            "Not really. / No, I don't, actually."
+          ],
+          [
+            "Kadang-kadang",
+            "Sometimes. It depends on…"
+          ],
+          [
+            "Menambah detail",
+            "For example, … / I usually … / Also, …"
+          ],
+          [
+            "Memberi alasan",
+            "…because … / The main reason is …"
+          ]
         ]
       }
     ],
@@ -139,16 +188,32 @@
       "code": "A1-SPEAK-001-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "Which is the best Part 1 answer to \"Do you like your neighbourhood?\"" },
+      "prompt": {
+        "text": "Which is the best Part 1 answer to \"Do you like your neighbourhood?\""
+      },
       "options": [
-        { "id": "A", "text": "Yes." },
-        { "id": "B", "text": "Yes, I like." },
-        { "id": "C", "text": "Yes, I do. It's quiet and clean, and there is a nice park near my house." },
-        { "id": "D", "text": "Yes, I am." }
+        {
+          "id": "A",
+          "text": "Yes."
+        },
+        {
+          "id": "B",
+          "text": "Yes, I like."
+        },
+        {
+          "id": "C",
+          "text": "Yes, I do. It's quiet and clean, and there is a nice park near my house."
+        },
+        {
+          "id": "D",
+          "text": "Yes, I am."
+        }
       ],
       "answerKey": "C",
-      "explanation": "Jawaban C memakai kata bantu yang benar ('I do'), kalimat lengkap, dan menambah detail.",
-      "topics": ["cities-housing"],
+      "explanation": "Jawaban C memakai kata bantu yang benar ('I do'), kalimat lengkap, dan menambah detail. A terlalu pendek, B salah karena 'like' butuh object (it), dan D salah karena pertanyaan 'Do you…?' dijawab dengan 'I do', bukan 'I am'.",
+      "topics": [
+        "cities-housing"
+      ],
       "estimatedSeconds": 20
     },
     {
@@ -160,9 +225,15 @@
         "instructions": "Isi dua kata, dipisahkan koma (mis. do, go)."
       },
       "answerKey": "did, went",
-      "acceptedAnswers": ["did,went", "did went", "did / went"],
+      "acceptedAnswers": [
+        "did,went",
+        "did went",
+        "did / went"
+      ],
       "explanation": "Pertanyaan memakai 'Did' (past simple), jadi jawaban singkat 'Yes, I did' dan kata kerja lampau 'went'.",
-      "topics": ["personal-information"],
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 30
     },
     {
@@ -174,9 +245,17 @@
         "instructions": "Tulis jawaban yang sudah diperbaiki."
       },
       "answerKey": "Yes, I like it.",
-      "acceptedAnswers": ["Yes, I do.", "Yes, I like it", "Yes, I do", "Yes, I do. I like it."],
-      "explanation": "'Like' membutuhkan object ('it'), atau cukup gunakan jawaban singkat 'Yes, I do.'",
-      "topics": ["personal-information"],
+      "acceptedAnswers": [
+        "Yes, I do.",
+        "Yes, I do. I like it.",
+        "Yes, I like cooking.",
+        "Yes, I enjoy it.",
+        "Yes, I do. I enjoy it."
+      ],
+      "explanation": "'Like' membutuhkan object ('it' atau 'cooking'), atau cukup gunakan jawaban singkat 'Yes, I do' karena pertanyaannya dimulai dengan 'Do'.",
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 25
     },
     {
@@ -188,25 +267,47 @@
         "instructions": "Tulis urutan huruf, mis. A-B-C."
       },
       "answerKey": "B-C-A",
-      "acceptedAnswers": ["BCA", "B, C, A", "B C A"],
+      "acceptedAnswers": [
+        "BCA",
+        "B, C, A",
+        "B C A"
+      ],
       "explanation": "Answer (B) → Reason dengan 'because' (C) → Example dengan 'For example' (A).",
-      "topics": ["health"],
+      "topics": [
+        "health"
+      ],
       "estimatedSeconds": 30
     },
     {
       "code": "A1-SPEAK-001-Q5",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
-      "prompt": { "text": "How long should a typical IELTS Speaking Part 1 answer be at this level?" },
+      "prompt": {
+        "text": "How long should a typical IELTS Speaking Part 1 answer be at this level?"
+      },
       "options": [
-        { "id": "A", "text": "One word" },
-        { "id": "B", "text": "About 2-3 sentences" },
-        { "id": "C", "text": "About two minutes" },
-        { "id": "D", "text": "As long as possible" }
+        {
+          "id": "A",
+          "text": "One word"
+        },
+        {
+          "id": "B",
+          "text": "About 2-3 sentences"
+        },
+        {
+          "id": "C",
+          "text": "About two minutes"
+        },
+        {
+          "id": "D",
+          "text": "As long as possible"
+        }
       ],
       "answerKey": "B",
-      "explanation": "Part 1 punya banyak pertanyaan singkat; 2-3 kalimat (sekitar 15-25 detik) adalah panjang yang ideal.",
-      "topics": ["test-strategy"],
+      "explanation": "Part 1 punya banyak pertanyaan singkat dalam 4-5 menit; 2-3 kalimat (sekitar 15-25 detik) adalah panjang yang ideal. Satu kata terlalu pendek, sedangkan dua menit atau 'sepanjang mungkin' terlalu panjang untuk Part 1 (berbicara 1-2 menit adalah tugas Part 2).",
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 15
     },
     {
@@ -214,18 +315,18 @@
       "type": "SENTENCE_TRANSFORMATION",
       "difficulty": 3,
       "prompt": {
-        "text": "Extend this answer by adding a reason with 'because': \"I like my job.\"",
-        "instructions": "Tulis satu kalimat lengkap dengan 'because'."
+        "text": "Join the two sentences into ONE sentence using 'because': \"I like my job. My colleagues are friendly.\"",
+        "instructions": "Tulis satu kalimat lengkap dengan 'because'. Jangan menambah atau menghapus ide."
       },
       "answerKey": "I like my job because my colleagues are friendly.",
       "acceptedAnswers": [
-        "I like my job because it is interesting.",
-        "I like my job because it's interesting.",
-        "I like my job because I can help people.",
-        "I like my job because I learn new things."
+        "Because my colleagues are friendly, I like my job.",
+        "I like my job because my colleagues are very friendly."
       ],
-      "explanation": "Pola yang benar: kalimat utama + because + subjek + kata kerja. Alasan apa pun yang logis dan gramatikal dapat diterima.",
-      "topics": ["workplace"],
+      "explanation": "Kalimat kedua adalah alasan, jadi digabung dengan 'because': kalimat utama + because + alasan. Jangan menulis 'I like my job, because of my colleagues are friendly' — 'because of' diikuti kata benda saja, bukan kalimat.",
+      "topics": [
+        "workplace"
+      ],
       "estimatedSeconds": 40
     },
     {
@@ -234,11 +335,14 @@
       "difficulty": 1,
       "prompt": {
         "text": "Statement: It is a good idea to memorise long answers word for word for IELTS Speaking Part 1.",
-        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+        "context": "Lesson note: Do not memorise long answers word for word. Examiners can usually hear a memorised answer because it sounds flat and unnatural. Instead, learn the A-R-E pattern (Answer + Reason + Example) and some useful phrases, and use your own ideas in the test.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks di atas."
       },
       "answerKey": "FALSE",
-      "explanation": "Jawaban hafalan terdengar tidak alami. Lebih baik menghafal pola (A-R-E) dan frasa berguna, bukan jawaban utuh.",
-      "topics": ["test-strategy"],
+      "explanation": "Teks mengatakan 'Do not memorise long answers word for word', yaitu kebalikan dari pernyataan. Karena teks bertentangan dengan pernyataan, jawabannya FALSE (bukan NOT GIVEN).",
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 15
     }
   ]

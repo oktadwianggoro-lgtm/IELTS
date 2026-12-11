@@ -193,7 +193,7 @@
       },
       "answerKey": "Did you see my message?",
       "acceptedAnswers": ["Did you see my message"],
-      "explanation": "Setelah 'did', kata kerja kembali ke bentuk dasar: see.",
+      "explanation": "Setelah 'did', kata kerja kembali ke bentuk dasar: see. 'Did' sudah menunjukkan masa lalu, jadi 'saw' tidak boleh dipakai lagi.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -209,7 +209,7 @@
         { "id": "D", "text": "The teacher gave us many useful advice." }
       ],
       "answerKey": "C",
-      "explanation": "'Advice' uncountable: tidak memakai a/an, tidak jamak, dan tidak memakai 'many'.",
+      "explanation": "'Advice' uncountable: tidak memakai a/an (B salah), tidak punya bentuk jamak 'advices' (A salah), dan tidak memakai 'many' (D salah). Jadi yang benar 'some useful advice'.",
       "topics": ["education"],
       "estimatedSeconds": 25
     },
@@ -225,7 +225,7 @@
         { "id": "D", "text": "some" }
       ],
       "answerKey": "B",
-      "explanation": "Yang dihitung adalah 'bottles' (countable, jamak), jadi 'how many'.",
+      "explanation": "Yang dihitung adalah 'bottles' (countable, jamak), jadi 'how many'. 'How much' hanya untuk uncountable (how much water), sedangkan 'how any' dan 'how some' bukan bentuk yang benar.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 20
     },
@@ -265,7 +265,7 @@
         "instructions": "Ada DUA kesalahan. Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Yesterday I bought some furniture for my room.",
-      "acceptedAnswers": ["Yesterday I bought some furniture for my room", "Yesterday, I bought some furniture for my room."],
+      "acceptedAnswers": ["Yesterday, I bought some furniture for my room.", "I bought some furniture for my room yesterday."],
       "explanation": "'Yesterday' → past simple: buy → bought. 'Furniture' uncountable, jadi tanpa -s.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 35

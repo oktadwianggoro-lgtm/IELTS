@@ -16,7 +16,7 @@
     "Memeriksa connotation, register, dan kekuatan makna sebelum mengganti kata umum dengan sinonim"
   ],
   "content": {
-    "explanationId": "Pelajar band 7 biasanya sudah tahu banyak kata 'less common' — tetapi menggunakannya kurang tepat. Mereka mengganti 'big' dengan 'gargantuan', 'problem' dengan 'conundrum', dan 'show' dengan 'elucidate', sering kali hanya karena sinonim itu muncul di thesaurus. Pembaca penutur asli langsung merasakan ada yang janggal. Gejala ini sering disebut **'thesaurus English'**: kata-katanya benar secara kamus, tetapi tidak cocok dengan konteks, register, atau kata di sekitarnya.\n\nYang membedakan band 8-9 adalah **presisi**: kata yang dipilih menyampaikan nuansa yang tepat. 'A significant increase' dan 'a dramatic increase' bukan sinonim bebas — yang kedua menyiratkan perubahan yang mengejutkan dan cepat. 'Exacerbate' bukan sekadar 'make worse'; kata itu dipakai untuk masalah yang sudah ada sebelumnya. Penulis band 9 memakai kata yang jarang hanya ketika kata itu memang paling tepat, dan memakai kata umum ketika kata umum yang paling jelas.\n\nTiga filter untuk setiap kata 'canggih':\n- **Collocation** — Kata apa yang biasanya muncul bersamanya? Kita bilang 'pose a threat', 'conduct research', 'bridge the gap', bukan 'make a threat', 'do a research', 'close the gap' (yang terakhir ada, tetapi maknanya sedikit berbeda).\n- **Register** — Apakah kata ini cocok untuk esai akademik, percakapan Speaking, atau surat informal? 'Kids' terlalu santai untuk Task 2; 'progeny' terlalu kaku untuk hampir semua konteks.\n- **Connotation dan kekuatan** — Apakah kata ini positif, negatif, atau netral? Apakah terlalu kuat ('catastrophic') untuk situasi yang sebenarnya sedang ('problematic')?\n\nKosakata 'less common' yang paling efektif di IELTS justru sering berupa **collocation dan frasa** yang terdengar alami, bukan kata tunggal yang langka: 'a disproportionate burden', 'erode public trust', 'a double-edged sword' (dipakai sekali, bukan setiap esai), 'in the long run', 'at the expense of'. Frasa seperti ini menunjukkan bahwa Anda memahami bagaimana kata bekerja bersama, dan itu adalah tanda penguasaan yang sebenarnya.\n\nTerakhir, hindari **hafalan frasa siap pakai** yang tidak terkait topik ('In this day and age', 'It is a well-known fact that', 'a hot-button issue'). Penguji sangat terbiasa mengenalinya, dan frasa semacam ini memberi kesan bahwa bahasa Anda tidak fleksibel.",
+    "explanationId": "Pelajar band 7 biasanya sudah tahu banyak kata 'less common' — tetapi menggunakannya kurang tepat. Mereka mengganti 'big' dengan 'gargantuan', 'problem' dengan 'conundrum', dan 'show' dengan 'elucidate', sering kali hanya karena sinonim itu muncul di thesaurus. Pembaca penutur asli langsung merasakan ada yang janggal. Gejala ini sering disebut **'thesaurus English'**: kata-katanya benar secara kamus, tetapi tidak cocok dengan konteks, register, atau kata di sekitarnya.\n\nYang membedakan band 8-9 adalah **presisi**: kata yang dipilih menyampaikan nuansa yang tepat. 'A significant increase' dan 'a dramatic increase' bukan sinonim bebas — yang kedua menyiratkan perubahan yang mengejutkan dan cepat. 'Exacerbate' bukan sekadar 'make worse'; kata itu dipakai untuk masalah yang sudah ada sebelumnya. Penulis band 9 memakai kata yang jarang hanya ketika kata itu memang paling tepat, dan memakai kata umum ketika kata umum yang paling jelas.\n\nTiga filter untuk setiap kata 'canggih':\n- **Collocation** — Kata apa yang biasanya muncul bersamanya? Kita bilang 'pose a threat', 'conduct research', 'bridge the gap', bukan 'make a threat', 'make a research', atau 'connect the gap'.\n- **Register** — Apakah kata ini cocok untuk esai akademik, percakapan Speaking, atau surat informal? 'Kids' terlalu santai untuk Task 2; 'progeny' terlalu kaku untuk hampir semua konteks.\n- **Connotation dan kekuatan** — Apakah kata ini positif, negatif, atau netral? Apakah terlalu kuat ('catastrophic') untuk situasi yang sebenarnya sedang ('problematic')?\n\nKosakata 'less common' yang paling efektif di IELTS justru sering berupa **collocation dan frasa** yang terdengar alami, bukan kata tunggal yang langka: 'a disproportionate burden', 'erode public trust', 'a double-edged sword' (dipakai sekali, bukan setiap esai), 'in the long run', 'at the expense of'. Frasa seperti ini menunjukkan bahwa Anda memahami bagaimana kata bekerja bersama, dan itu adalah tanda penguasaan yang sebenarnya.\n\nTerakhir, hindari **hafalan frasa siap pakai** yang tidak terkait topik ('In this day and age', 'It is a well-known fact that', 'a hot-button issue'). Penguji sangat terbiasa mengenalinya, dan frasa semacam ini memberi kesan bahwa bahasa Anda tidak fleksibel.",
     "coreConcept": "Precision > rarity.\n- Use a less common word only when it is the most accurate choice.\n- Check three filters: collocation (what words go with it?), register (formal/neutral/informal), connotation and strength (positive/negative; mild/strong).\n- Prefer natural collocations: 'pose a risk', 'mitigate the impact', 'a marked decline', 'widen the gap', 'meet demand'.\n- Avoid 'thesaurus English' (e.g., 'gargantuan problems', 'elucidate the graph') and memorised fillers ('In this day and age').",
     "examples": [
       {
@@ -151,7 +151,7 @@
         { "id": "D", "text": "The line graph depicts a gargantuan increment in online sales." }
       ],
       "answerKey": "B",
-      "explanation": "'Shows a sharp rise' adalah collocation alami untuk Task 1. Opsi lain memakai kata yang terlalu formal, tidak tepat, atau salah collocation.",
+      "explanation": "'Shows a sharp rise' adalah collocation alami untuk Task 1. Opsi A dan C memakai 'elucidate/explicate' (menjelaskan hal rumit — grafik tidak 'menjelaskan'), dan C juga salah bentuk ('a big growing'). Opsi D terdengar canggih, tetapi 'gargantuan increment' adalah thesaurus English yang tidak alami.",
       "topics": ["economy-business"],
       "estimatedSeconds": 40
     },
@@ -161,11 +161,12 @@
       "difficulty": 3,
       "prompt": {
         "text": "Antibiotic resistance ____ a serious threat to global health.",
-        "instructions": "Isi dengan satu kata kerja yang berkolokasi alami dengan 'threat'."
+        "instructions": "Isi dengan SATU kata kerja (bukan 'is') yang berkolokasi alami dengan 'threat'. Perhatikan subject-verb agreement."
       },
       "answerKey": "poses",
-      "acceptedAnswers": ["pose", "represents"],
-      "explanation": "'Pose a threat' adalah collocation baku. 'Represents' juga diterima, tetapi 'poses' paling alami.",
+      "acceptedAnswers": ["represents", "constitutes", "presents"],
+      "explanation": "'Pose a threat' adalah collocation baku, dan karena subjeknya tunggal ('antibiotic resistance') bentuknya 'poses'. 'Represents', 'constitutes', dan 'presents' juga diterima, tetapi 'poses' paling alami. 'Pose' tanpa -s salah karena tidak cocok dengan subjek tunggal; 'makes' atau 'gives' bukan collocation yang alami dengan 'threat'.",
+      "wordLimit": 1,
       "topics": ["health"],
       "estimatedSeconds": 30
     },
@@ -197,7 +198,10 @@
       "acceptedAnswers": [
         "Scientists conducted research on coral bleaching",
         "Scientists carried out research on coral bleaching.",
-        "Scientists did research on coral bleaching."
+        "Scientists did research on coral bleaching.",
+        "Scientists conducted a study on coral bleaching.",
+        "Scientists carried out a study on coral bleaching.",
+        "Scientists researched coral bleaching."
       ],
       "explanation": "Collocation yang benar: 'conduct/carry out research'. 'Research' juga uncountable, jadi tanpa 'a'.",
       "topics": ["science", "environment"],
@@ -234,7 +238,7 @@
         { "id": "D", "text": "solve" }
       ],
       "answerKey": "A",
-      "explanation": "'Bridge the gap' adalah collocation baku yang berarti mengurangi kesenjangan. 'Narrow the gap' juga alami.",
+      "explanation": "'Bridge the gap' adalah collocation baku yang berarti mengurangi kesenjangan ('narrow the gap' dan 'close the gap' juga alami, tetapi tidak ada di pilihan). 'Fix', 'repair', dan 'solve' adalah terjemahan langsung dari 'memperbaiki/menyelesaikan' dan tidak berkolokasi dengan 'gap'.",
       "topics": ["education"],
       "estimatedSeconds": 30
     },

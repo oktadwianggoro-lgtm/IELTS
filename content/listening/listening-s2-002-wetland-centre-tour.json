@@ -1,0 +1,188 @@
+{
+  "code": "LISTENING-S2-002",
+  "title": "Welcome Talk at Harbourside Wetland Centre",
+  "section": "SECTION_2",
+  "level": "B1",
+  "accent": "American (synthesized)",
+  "difficulty": 3,
+  "audioFile": "listening-s2-002.wav",
+  "durationSeconds": 247,
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun. Monolog satu pembicara.",
+  "script": [
+    { "speaker": "Guide", "text": "Good morning, everyone, and welcome to the Harbourside Wetland Centre. My name's Tom, and I'm one of the volunteer guides here. Before you head off to explore, I'd like to give you a quick introduction to the centre and some practical information." },
+    { "speaker": "Guide", "text": "First, a little history. You might think that this area has always been marshland, but in fact the site you're standing on was once a busy brickworks. When the factory closed in the nineteen-seventies, the deep clay pits it left behind slowly filled with rainwater, and birds began to arrive. The local council bought the land in nineteen ninety-four, but it took several years to prepare the site, and the centre itself didn't open to the public until two thousand and two. So we've now been welcoming visitors for more than twenty years." },
+    { "speaker": "Guide", "text": "Now, let me tell you about the main areas you can visit. If you look at the map in your leaflet, you'll see four of them." },
+    { "speaker": "Guide", "text": "Closest to us is the Reed Walk. This is a wooden boardwalk that goes right through the tall reeds. It's completely flat and wide enough for wheelchairs and pushchairs, so it's ideal if anyone in your group has difficulty with steps. In summer you'll see plenty of dragonflies along there." },
+    { "speaker": "Guide", "text": "Beyond the Reed Walk is the Kingfisher Hide. That's a small wooden building where you can sit quietly and watch the birds on the main lake without disturbing them. It's reached by a flight of steps, I'm afraid, so it isn't accessible for wheelchair users. Please keep your voices down when you're inside." },
+    { "speaker": "Guide", "text": "If you've brought children with you, they'll love the Discovery Pond. Here they can try pond-dipping, which means using a net to catch small water creatures, looking at them in a tray, and then gently putting them back. You don't need to bring anything, because nets, trays and identification charts are all provided. Just collect them from the shed beside the pond." },
+    { "speaker": "Guide", "text": "The fourth area is the Meadow Trail, a longer circular walk through the wildflower fields. Unfortunately, part of the path was damaged by flooding last month, so the Meadow Trail is closed at the moment. We hope to reopen it by the end of the month." },
+    { "speaker": "Guide", "text": "Next, our guided walks. A lot of visitors find these the best way to learn about the wildlife here. For many years the daily walk started at eleven o'clock in the morning from the Kingfisher Hide. However, this season we've made two changes. The walk now starts at two o'clock in the afternoon, when it's usually less busy, and the meeting point is outside the café, so it's easier to find. The walk lasts about an hour and it's free, but numbers are limited to fifteen people, so please put your name on the list at the information desk." },
+    { "speaker": "Guide", "text": "One request about feeding the birds. Many people like to bring bread for the ducks, but please don't. You may have heard that bread attracts rats, and that can certainly happen, but the main reason we ask you not to give it is that bread fills the birds up without giving them the nutrition they actually need, so it can make them unwell. If you'd like to feed them, special grain is on sale in the shop." },
+    { "speaker": "Guide", "text": "Finally, a word about membership. If you enjoy your visit today, you might like to become a member. Members get free entry all year round, a quarterly magazine, and a ten percent discount in our shop. You'll find application forms at the information desk." },
+    { "speaker": "Guide", "text": "Right, that's everything from me. Enjoy your visit, and do come and find me if you have any questions." }
+  ],
+  "questions": [
+    {
+      "code": "LISTENING-S2-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What was the site used for before it became a wetland?"
+      },
+      "options": [
+        { "id": "A", "text": "Farming" },
+        { "id": "B", "text": "Making bricks" },
+        { "id": "C", "text": "Fishing" }
+      ],
+      "answerKey": "B",
+      "explanation": "Pemandu berkata \"the site you're standing on was once a busy brickworks\" (pabrik batu bata). \"Marshland\" disebut sebagai anggapan yang keliru, bukan penggunaan sebelumnya.",
+      "evidence": "Guide: \"in fact the site you're standing on was once a busy brickworks.\"",
+      "topics": ["environment", "travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S2-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "The centre opened to the public in ____.",
+        "instructions": "Tulis SEBUAH ANGKA (tahun)."
+      },
+      "answerKey": "2002",
+      "explanation": "Tahun 1994 adalah saat dewan kota membeli lahan (distraktor). Pusat ini baru dibuka untuk umum \"in two thousand and two\" = 2002.",
+      "evidence": "Guide: \"The local council bought the land in nineteen ninety-four, but... the centre itself didn't open to the public until two thousand and two.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S2-002-Q3",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Reed Walk",
+        "instructions": "Pilih informasi (A-E) yang sesuai dengan area ini menurut pemandu."
+      },
+      "options": [
+        { "id": "A", "text": "A. suitable for wheelchair users" },
+        { "id": "B", "text": "B. currently closed" },
+        { "id": "C", "text": "C. equipment provided for children" },
+        { "id": "D", "text": "D. visitors must book in advance" },
+        { "id": "E", "text": "E. starting point of the guided walk" }
+      ],
+      "answerKey": "A",
+      "explanation": "Reed Walk \"completely flat and wide enough for wheelchairs and pushchairs\". Kingfisher Hide justru TIDAK bisa diakses kursi roda karena bertangga.",
+      "evidence": "Guide: \"It's completely flat and wide enough for wheelchairs and pushchairs...\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S2-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Discovery Pond",
+        "instructions": "Pilih informasi (A-E) yang sesuai dengan area ini menurut pemandu."
+      },
+      "options": [
+        { "id": "A", "text": "A. suitable for wheelchair users" },
+        { "id": "B", "text": "B. currently closed" },
+        { "id": "C", "text": "C. equipment provided for children" },
+        { "id": "D", "text": "D. visitors must book in advance" },
+        { "id": "E", "text": "E. starting point of the guided walk" }
+      ],
+      "answerKey": "C",
+      "explanation": "Di Discovery Pond anak-anak bisa pond-dipping dan \"nets, trays and identification charts are all provided\". Itu C.",
+      "evidence": "Guide: \"You don't need to bring anything, because nets, trays and identification charts are all provided.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S2-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Meadow Trail",
+        "instructions": "Pilih informasi (A-E) yang sesuai dengan area ini menurut pemandu."
+      },
+      "options": [
+        { "id": "A", "text": "A. suitable for wheelchair users" },
+        { "id": "B", "text": "B. currently closed" },
+        { "id": "C", "text": "C. equipment provided for children" },
+        { "id": "D", "text": "D. visitors must book in advance" },
+        { "id": "E", "text": "E. starting point of the guided walk" }
+      ],
+      "answerKey": "B",
+      "explanation": "Sebagian jalurnya rusak karena banjir, \"so the Meadow Trail is closed at the moment\". Itu B. Opsi E tidak cocok untuk area mana pun: guided walk dulu mulai dari Kingfisher Hide, sekarang dari depan kafe.",
+      "evidence": "Guide: \"part of the path was damaged by flooding last month, so the Meadow Trail is closed at the moment.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S2-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Guided walk: starts at ____ every day",
+        "instructions": "Tulis TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "2 pm",
+      "acceptedAnswers": ["2pm", "2 p.m.", "2p.m.", "2:00", "2.00", "2:00 pm", "2.00 pm", "two o'clock", "two pm", "14:00", "14.00", "2 o'clock"],
+      "explanation": "Dulu pukul 11 pagi (distraktor), tetapi musim ini \"The walk now starts at two o'clock in the afternoon\". Jawaban: 2 pm.",
+      "evidence": "Guide: \"For many years the daily walk started at eleven o'clock... The walk now starts at two o'clock in the afternoon...\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "LISTENING-S2-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Guided walk: meet outside the ____",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "café",
+      "acceptedAnswers": ["cafe"],
+      "explanation": "Titik kumpul dulu di Kingfisher Hide, tetapi sekarang \"the meeting point is outside the café\". Information desk hanya tempat mendaftarkan nama.",
+      "evidence": "Guide: \"...and the meeting point is outside the café, so it's easier to find.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S2-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the main reason visitors are asked not to feed bread to the ducks?"
+      },
+      "options": [
+        { "id": "A", "text": "It attracts rats to the site." },
+        { "id": "B", "text": "It does not give the birds the nutrition they need." },
+        { "id": "C", "text": "It makes the water in the lake dirty." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pemandu mengakui roti bisa menarik tikus, tetapi menegaskan \"the main reason\" adalah roti membuat burung kenyang tanpa memberi nutrisi yang dibutuhkan. Kata \"main reason\" adalah sinyal jawaban; A hanyalah alasan tambahan. Air kotor (C) tidak disebut.",
+      "evidence": "Guide: \"You may have heard that bread attracts rats, and that can certainly happen, but the main reason... is that bread fills the birds up without giving them the nutrition they actually need...\"",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S2-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Members receive a ____ discount in the shop.",
+        "instructions": "Tulis TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "10%",
+      "acceptedAnswers": ["10 percent", "ten percent", "10 per cent", "ten per cent", "10 %"],
+      "explanation": "Anggota mendapat \"a ten percent discount in our shop\". Bisa ditulis 10% atau ten percent. Angka lima belas (15) adalah batas peserta guided walk, bukan diskon.",
+      "evidence": "Guide: \"Members get free entry all year round, a quarterly magazine, and a ten percent discount in our shop.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

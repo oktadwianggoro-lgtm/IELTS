@@ -145,7 +145,7 @@
         "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
       },
       "answerKey": "TRUE",
-      "explanation": "Teks: 'The Green School Project started in 2018' — 'began' adalah sinonim dari 'started'.",
+      "explanation": "Teks: 'The Green School Project started in 2018' — 'began' adalah sinonim dari 'started', dan tahunnya sama → TRUE.",
       "evidence": "Kalimat 1: 'The Green School Project started in 2018…'",
       "topics": ["environment"],
       "estimatedSeconds": 40
@@ -160,7 +160,7 @@
         "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
       },
       "answerKey": "FALSE",
-      "explanation": "Teks menyebut 'three primary schools' di awal proyek, bukan lima. Ada informasi yang bertentangan → FALSE.",
+      "explanation": "Teks menyebut 'three primary schools' di awal proyek, bukan lima. Ada informasi yang bertentangan → FALSE. Jangan terkecoh oleh 'more than ten schools' — itu jumlah sekarang (today), bukan di awal.",
       "evidence": "Kalimat 2: 'Students at three primary schools began collecting…'",
       "topics": ["education"],
       "estimatedSeconds": 40
@@ -170,12 +170,12 @@
       "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 3,
       "prompt": {
-        "text": "Students exchanged bottles for food.",
+        "text": "Students received books and other school supplies in return for the bottles they collected.",
         "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
         "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
       },
-      "answerKey": "FALSE",
-      "explanation": "Teks menyebut botol ditukar dengan 'books and stationery', bukan makanan. Informasi tentang apa yang ditukar ada dan berbeda → FALSE.",
+      "answerKey": "TRUE",
+      "explanation": "Teks: '…exchanging them for books and stationery.' 'In return for' adalah paraphrase dari 'exchanging… for', dan 'other school supplies' adalah paraphrase dari 'stationery' (alat tulis). Maknanya sama → TRUE. Jangan memilih NOT GIVEN hanya karena kata 'supplies' atau 'in return' tidak ada di teks.",
       "evidence": "Kalimat 2: '…exchanging them for books and stationery.'",
       "topics": ["environment"],
       "estimatedSeconds": 45

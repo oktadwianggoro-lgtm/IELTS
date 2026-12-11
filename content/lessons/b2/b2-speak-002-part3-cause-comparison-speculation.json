@@ -91,7 +91,7 @@
       {
         "mistake": "Mengucapkan setiap kata dengan penekanan penuh dan jeda, termasuk 'to', 'of', 'and'.",
         "correction": "Lemahkan kata fungsi dan sambungkan konsonan ke vokal.",
-        "note": "Bahasa Indonesia adalah syllable-timed (setiap suku kata sama panjang), sedangkan bahasa Inggris stress-timed."
+        "note": "Bahasa Indonesia cenderung syllable-timed (suku kata diucapkan dengan panjang yang relatif sama), sedangkan bahasa Inggris cenderung stress-timed: suku kata bertekanan menonjol, kata fungsi dilemahkan."
       }
     ],
     "strategy": "1. Dengarkan kata tanya: Why → sebab; How different → perbandingan; Will… future → spekulasi.\n2. Beri jawaban langsung di kalimat pertama ('I'd say it's mainly because…').\n3. Kembangkan dengan formula: alasan → akibat/detail → contoh → (opsional) pengakuan sisi lain.\n4. Targetkan 3-5 kalimat (sekitar 30-45 detik) per jawaban.\n5. Jika butuh waktu berpikir, gunakan pengisi alami: 'That's an interesting question… I haven't really thought about it, but…'\n6. Latih connected speech dengan shadowing: putar audio 10 detik, tirukan ritme dan penyambungan kata.",
@@ -167,9 +167,12 @@
         "Nowadays people are busier than in the past",
         "Nowadays, people are busier than in the past.",
         "Nowadays people are much busier than in the past.",
-        "Nowadays people are busier than they were in the past."
+        "Nowadays people are busier than they were in the past.",
+        "Nowadays, people are much busier than in the past.",
+        "Nowadays, people are busier than they were in the past.",
+        "People are busier nowadays than in the past."
       ],
-      "explanation": "Butuh kata kerja 'are', dan 'busy' adalah adjective satu-dua suku kata sehingga comparative-nya 'busier', bukan 'more busy'.",
+      "explanation": "Butuh kata kerja 'are' (Bahasa Indonesia 'orang lebih sibuk' tidak memakai 'be'), dan 'busy' adalah adjective dua suku kata berakhiran -y sehingga comparative-nya 'busier', bukan 'more busy'.",
       "topics": ["society-culture"],
       "estimatedSeconds": 35
     },
@@ -198,9 +201,9 @@
         "instructions": "Isi dengan satu kata penghubung kontras."
       },
       "answerKey": "whereas",
-      "acceptedAnswers": ["while", "whilst"],
+      "acceptedAnswers": ["while", "whilst", "but"],
       "wordLimit": 1,
-      "explanation": "'Whereas/while' menghubungkan dua klausa yang membandingkan dua kelompok secara kontras.",
+      "explanation": "'Whereas/while' menghubungkan dua klausa yang membandingkan dua kelompok secara kontras — ini pilihan terbaik untuk menunjukkan range di Part 3. 'But' juga benar secara tata bahasa, tetapi lebih sederhana. 'Although' kurang tepat di sini karena bermakna konsesi ('meskipun'), bukan perbandingan dua kelompok.",
       "topics": ["society-culture"],
       "estimatedSeconds": 25
     },
@@ -233,7 +236,11 @@
         "Public transport in my town is not as good as in Jakarta",
         "Public transport in my town is not as good as it is in Jakarta.",
         "Public transport in my town is not nearly as good as in Jakarta.",
-        "Public transport in my town is not as good as that in Jakarta."
+        "Public transport in my town is not as good as that in Jakarta.",
+        "Public transport in my town is not as good as Jakarta's.",
+        "Public transport in my town is not as good as public transport in Jakarta.",
+        "Public transport in my town is not as good as the public transport in Jakarta.",
+        "Public transport in my town is not nearly as good as it is in Jakarta."
       ],
       "explanation": "'Worse than' dapat diparafrase menjadi 'not as good as' — variasi struktur perbandingan yang berguna di Part 3.",
       "topics": ["cities-housing"],

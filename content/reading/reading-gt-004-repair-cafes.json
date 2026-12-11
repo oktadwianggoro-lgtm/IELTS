@@ -1,0 +1,215 @@
+{
+  "code": "READING-GT-004",
+  "title": "Repair Cafés: A New Life for Broken Things",
+  "examType": "GENERAL_TRAINING",
+  "level": "B2",
+  "topic": "society-culture",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "On the first Saturday of every month, a church hall in the small town of Ashford Vale fills with an unusual mix of objects: table lamps, children's toys, torn jackets, bicycles with flat tyres and toasters that no longer toast. Their owners have come to a repair café, a free event at which volunteers with practical skills help visitors fix items that would otherwise be thrown away. Over tea and homemade cake, a retired electrician might be found taking apart a radio while a teenager watches closely, and a local tailor might be showing a visitor how to replace a zip."
+    },
+    {
+      "label": "B",
+      "text": "The idea behind repair cafés is simple. Many household goods are thrown away not because they are beyond repair but because their owners do not know how to repair them, or because professional repair seems more expensive than buying something new. Repair cafés aim to change both situations. Visitors are not charged for the service, although most events have a donation box to cover the cost of hiring the hall and buying spare parts. Crucially, visitors are expected to stay with their item and take part in the repair, rather than simply leaving it and collecting it later."
+    },
+    {
+      "label": "C",
+      "text": "This emphasis on taking part is what organisers regard as the heart of the movement. \"We're not a free repair shop,\" explains Helen Okafor, who started the Ashford Vale group four years ago. \"If someone goes home knowing how to change a fuse or sew on a button, they'll do it themselves next time, and they might help a neighbour too.\" Volunteers are encouraged to explain each step and to let visitors handle the tools whenever it is safe to do so."
+    },
+    {
+      "label": "D",
+      "text": "Not every item can be saved. Some electronic devices are glued or sealed in ways that make them almost impossible to open without causing damage, and spare parts for older models can be hard to find. Organisers keep a simple record of each repair attempt, noting the type of item, the fault and whether the repair succeeded. At Ashford Vale, roughly two out of three items brought in leave in working order. Items that cannot be fixed are often taken apart so that useful components can be kept for future repairs."
+    },
+    {
+      "label": "E",
+      "text": "Safety is taken seriously. All electrical items are tested by a qualified volunteer before they are returned to their owners, and visitors are asked to sign a short form accepting that volunteers cannot guarantee their work. Sharp tools are kept at a separate table, and children must be accompanied by an adult at all times."
+    },
+    {
+      "label": "F",
+      "text": "Beyond the practical benefits, many participants say the social side matters just as much. For older residents who live alone, the monthly event offers regular contact with people of different ages, while younger volunteers gain skills and experience that look good on a job application. Some groups have gone further, running short workshops on basic bicycle maintenance or clothing repair in local schools."
+    },
+    {
+      "label": "G",
+      "text": "Anyone hoping to set up a repair café in their own area is advised to start small. Experienced organisers recommend finding a free or low-cost venue, recruiting at least three or four volunteers with different skills, for example electrical work, sewing and woodwork, and arranging insurance before the first event. Advertising through local libraries, noticeboards and community social media groups is usually enough to attract the first visitors."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-GT-004-Q1",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Visitors must pay a fixed fee to have an item repaired.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Paragraf B: \"Visitors are not charged for the service\"; yang ada hanya kotak donasi sukarela. Pernyataan \"must pay a fixed fee\" bertentangan dengan teks, jadi FALSE.",
+      "evidence": "Paragraf B: \"Visitors are not charged for the service, although most events have a donation box...\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-004-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Visitors can leave their item with the volunteers and come back for it later.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Paragraf B: pengunjung \"are expected to stay with their item and take part in the repair, rather than simply leaving it and collecting it later\". Pernyataan menggambarkan hal yang justru tidak diharapkan, jadi FALSE.",
+      "evidence": "Paragraf B: \"visitors are expected to stay with their item and take part in the repair, rather than simply leaving it and collecting it later.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Helen Okafor used to work as an electrician.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Paragraf A menyebut \"a retired electrician\" sebagai contoh relawan, tetapi tidak dikatakan bahwa itu Helen Okafor. Paragraf C hanya menyebut Helen memulai kelompok ini empat tahun lalu, tanpa informasi pekerjaannya dulu. Jadi NOT GIVEN.",
+      "evidence": "Paragraf C: \"explains Helen Okafor, who started the Ashford Vale group four years ago.\" (pekerjaan Helen tidak disebutkan)",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Electrical items are checked by a qualified person before they go back to their owners.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Paragraf E: \"All electrical items are tested by a qualified volunteer before they are returned to their owners.\" \"Checked\" = \"tested\", \"go back to their owners\" = \"returned to their owners\". Jadi TRUE.",
+      "evidence": "Paragraf E: \"All electrical items are tested by a qualified volunteer before they are returned to their owners.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-004-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains a reason why some modern devices are difficult to repair?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" },
+        { "id": "F", "text": "Paragraph F" },
+        { "id": "G", "text": "Paragraph G" }
+      ],
+      "answerKey": "D",
+      "explanation": "Paragraf D: beberapa perangkat elektronik \"glued or sealed\" sehingga hampir mustahil dibuka tanpa merusaknya. Paragraf B menyebut alasan orang membuang barang (tidak tahu cara memperbaiki, biaya), bukan alasan perangkat sulit diperbaiki.",
+      "evidence": "Paragraf D: \"Some electronic devices are glued or sealed in ways that make them almost impossible to open without causing damage...\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-GT-004-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which paragraph contains advice on how to attract the first visitors?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" },
+        { "id": "F", "text": "Paragraph F" },
+        { "id": "G", "text": "Paragraph G" }
+      ],
+      "answerKey": "G",
+      "explanation": "Paragraf G memberi saran memasang iklan di perpustakaan, papan pengumuman, dan grup media sosial komunitas, yang \"is usually enough to attract the first visitors\".",
+      "evidence": "Paragraf G: \"Advertising through local libraries, noticeboards and community social media groups is usually enough to attract the first visitors.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains a benefit for people who live on their own?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" },
+        { "id": "F", "text": "Paragraph F" },
+        { "id": "G", "text": "Paragraph G" }
+      ],
+      "answerKey": "F",
+      "explanation": "Paragraf F: bagi warga lanjut usia yang tinggal sendiri (\"who live alone\"), acara bulanan memberi kontak rutin dengan orang dari berbagai usia. \"Live on their own\" = parafrase \"live alone\".",
+      "evidence": "Paragraf F: \"For older residents who live alone, the monthly event offers regular contact with people of different ages...\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to Helen Okafor, what is the main purpose of a repair café?"
+      },
+      "options": [
+        { "id": "A", "text": "To offer a cheaper alternative to professional repair shops" },
+        { "id": "B", "text": "To teach people skills that they can use again and share with others" },
+        { "id": "C", "text": "To raise money to pay for the church hall" },
+        { "id": "D", "text": "To collect spare parts from items that cannot be fixed" }
+      ],
+      "answerKey": "B",
+      "explanation": "Helen menegaskan \"We're not a free repair shop\" (jadi bukan A); tujuannya agar orang pulang dengan keterampilan baru, bisa memperbaiki sendiri lain kali, dan mungkin membantu tetangga (B). Opsi C dan D memang disebut di teks (kotak donasi, komponen disimpan), tetapi bukan tujuan utama menurut Helen.",
+      "evidence": "Paragraf C: \"We're not a free repair shop... If someone goes home knowing how to change a fuse or sew on a button, they'll do it themselves next time, and they might help a neighbour too.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-GT-004-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "At Ashford Vale, about ____ out of every three items brought in are successfully repaired.",
+        "instructions": "Lengkapi kalimat dengan SATU KATA DAN/ATAU SEBUAH ANGKA."
+      },
+      "answerKey": "two",
+      "acceptedAnswers": ["2"],
+      "explanation": "Paragraf D: \"roughly two out of three items brought in leave in working order\". \"Leave in working order\" berarti berhasil diperbaiki.",
+      "evidence": "Paragraf D: \"At Ashford Vale, roughly two out of three items brought in leave in working order.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-004-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Apart from a venue and volunteers, what do experienced organisers recommend arranging before the first event?",
+        "instructions": "Jawab dengan TIDAK LEBIH DARI DUA KATA dari teks."
+      },
+      "answerKey": "insurance",
+      "explanation": "Paragraf G: penyelenggara berpengalaman menyarankan tiga hal: mencari tempat (venue), merekrut relawan, dan \"arranging insurance before the first event\". Soal sudah menyingkirkan tempat dan relawan, jadi jawabannya asuransi (insurance).",
+      "evidence": "Paragraf G: \"...and arranging insurance before the first event.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

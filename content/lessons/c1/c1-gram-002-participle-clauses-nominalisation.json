@@ -162,14 +162,13 @@
       "difficulty": 3,
       "prompt": {
         "text": "The vaccines, which were developed in record time, saved millions of lives.\nRewrite using a reduced participle clause.",
-        "instructions": "Tulis ulang kalimat lengkap."
+        "instructions": "Tulis ulang kalimat lengkap. Perhatikan tanda baca: makna non-defining harus tetap sama."
       },
       "answerKey": "The vaccines, developed in record time, saved millions of lives.",
       "acceptedAnswers": [
-        "The vaccines developed in record time saved millions of lives.",
         "Developed in record time, the vaccines saved millions of lives."
       ],
-      "explanation": "Relative clause pasif 'which were developed' direduksi menjadi past participle 'developed'.",
+      "explanation": "Relative clause pasif 'which were developed' direduksi menjadi past participle 'developed'. Karena klausa aslinya non-defining (diapit koma), komanya harus dipertahankan: tanpa koma ('The vaccines developed in record time saved…') maknanya berubah menjadi defining — seolah hanya vaksin yang dikembangkan cepat yang menyelamatkan nyawa.",
       "topics": ["health"],
       "estimatedSeconds": 45
     },
@@ -215,7 +214,8 @@
         "Having analysed the survey results, the researchers revised their hypothesis.",
         "After analyzing the survey results, the researchers revised their hypothesis.",
         "Having analyzed the survey results, the researchers revised their hypothesis.",
-        "After having analysed the survey results, the researchers revised their hypothesis."
+        "After having analysed the survey results, the researchers revised their hypothesis.",
+        "After having analyzed the survey results, the researchers revised their hypothesis."
       ],
       "explanation": "Setelah preposisi 'after' dibutuhkan V-ing ('analysing'), atau ganti dengan perfect participle 'Having analysed'.",
       "topics": ["science"],

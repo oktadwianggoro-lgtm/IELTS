@@ -37,8 +37,8 @@
       },
       {
         "correct": "There was a traffic jam on the toll road this morning.",
-        "incorrect": "The traffic was stuck very macet this morning.",
-        "reason": "Gunakan frasa standar 'traffic jam' atau 'heavy traffic'."
+        "incorrect": "The traffic was very stuck on the toll road this morning.",
+        "reason": "'Macet' diterjemahkan langsung menjadi 'stuck'. Gunakan frasa standar 'traffic jam' atau 'heavy traffic'; 'stuck' dipakai untuk orang/kendaraan ('We got stuck in traffic')."
       },
       {
         "correct": "My doctor gave me a prescription for some medicine.",
@@ -47,7 +47,7 @@
       }
     ],
     "realWorldExample": "Menceritakan hidup sebagai mahasiswa: 'I enrolled at a university in Semarang last year. I commute by bus because it's affordable, but during rush hour it's very crowded. I try to save money by cooking at home, and I follow the news on social media.'",
-    "ieltsExample": "Speaking Part 1 — 'How do you usually travel to work or school?' Jawaban: 'I usually take public transport, mostly the TransJakarta bus, because the fare is cheap. The only problem is the traffic jams during rush hour.' Listening Section 1 sering berisi formulir pendaftaran kursus (education), pemesanan tiket (transport), atau klinik (health).",
+    "ieltsExample": "Speaking Part 1 — 'How do you usually travel to work or school?' Jawaban: 'I usually take public transport, mostly the TransJakarta bus, because the fare is cheap. The only problem is the traffic jams during rush hour.' Listening Part 1 sering berisi formulir pendaftaran kursus (education), pemesanan tiket (transport), atau klinik (health).",
     "tables": [
       {
         "title": "Kosakata inti per tema",
@@ -152,11 +152,11 @@
       "options": [
         { "id": "A", "text": "salary" },
         { "id": "B", "text": "fare" },
-        { "id": "C", "text": "fee school" },
+        { "id": "C", "text": "tuition" },
         { "id": "D", "text": "budget" }
       ],
       "answerKey": "B",
-      "explanation": "Ongkos naik kendaraan umum disebut 'fare'.",
+      "explanation": "Ongkos naik kendaraan umum disebut 'fare'. 'Salary' adalah gaji, 'tuition' adalah biaya pendidikan, dan 'budget' adalah anggaran — tidak ada yang cocok dengan ongkos bus.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 15
     },
@@ -181,11 +181,11 @@
       "type": "GAP_FILL",
       "difficulty": 2,
       "prompt": {
-        "text": "Solar and wind power are types of ____ energy.",
-        "instructions": "Tulis satu kata."
+        "text": "Solar and wind power are types of r________ energy.",
+        "instructions": "Tulis satu kata yang diawali huruf r (energi terbarukan)."
       },
       "answerKey": "renewable",
-      "explanation": "Energi matahari dan angin adalah 'renewable energy' (energi terbarukan).",
+      "explanation": "Energi matahari dan angin adalah 'renewable energy' (energi terbarukan) karena sumbernya tidak habis. Kata lain seperti 'clean' atau 'green' juga bisa dipakai di dunia nyata, tetapi collocation yang paling umum di IELTS adalah 'renewable energy'.",
       "topics": ["environment"],
       "estimatedSeconds": 20
     },
@@ -215,7 +215,7 @@
         { "id": "D", "text": "crowded" }
       ],
       "answerKey": "B",
-      "explanation": "'Affordable' berarti harganya terjangkau, sinonimnya 'inexpensive'.",
+      "explanation": "'Affordable' berarti harganya terjangkau, sinonimnya 'inexpensive'. 'Expensive' justru lawan katanya, sedangkan 'reliable' (andal) dan 'crowded' (padat) tidak berhubungan dengan harga.",
       "topics": ["economy-business"],
       "estimatedSeconds": 15
     },
@@ -225,7 +225,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "Many students work part-time because they cannot ____ to pay the high rent.",
-        "instructions": "Tulis satu kata kerja."
+        "instructions": "Tulis satu kata kerja dari tema Money yang berarti 'mampu (secara keuangan)'."
       },
       "answerKey": "afford",
       "explanation": "'Cannot afford to + V1' berarti tidak mampu membayar/membeli.",

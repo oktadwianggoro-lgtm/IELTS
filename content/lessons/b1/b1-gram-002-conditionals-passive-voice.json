@@ -153,7 +153,7 @@
         { "id": "D", "text": "If more parks would be built, children play outside more." }
       ],
       "answerKey": "A",
-      "explanation": "First conditional passive: klausa if memakai present simple passive (are built), klausa utama memakai will + V1.",
+      "explanation": "First conditional passive: klausa if memakai present simple passive (are built), klausa utama memakai will + V1. B salah karena ada 'will' di klausa if, C salah karena tidak ada 'are' (passive tanpa be), D salah karena ada 'would' di klausa if.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 35
     },
@@ -167,7 +167,7 @@
       },
       "answerKey": "were",
       "acceptedAnswers": ["was"],
-      "explanation": "Second conditional memakai past simple di klausa if. Bentuk formal yang dianjurkan untuk semua subjek adalah 'were'.",
+      "explanation": "Second conditional memakai past simple di klausa if. Bentuk formal yang dianjurkan untuk semua subjek adalah 'were'; 'was' juga diterima dalam bahasa sehari-hari, tetapi 'were' lebih aman untuk Writing. 'Am' atau 'will be' salah karena tidak cocok dengan 'would'.",
       "topics": ["education"],
       "estimatedSeconds": 25
     },
@@ -211,7 +211,7 @@
         { "id": "D", "text": "If you will mix blue and yellow, you get green." }
       ],
       "answerKey": "B",
-      "explanation": "Zero conditional untuk fakta umum: present simple di kedua klausa ('mix' ... 'get').",
+      "explanation": "Zero conditional untuk fakta umum: present simple di kedua klausa ('mix' ... 'get'). A memakai 'will have got' yang tidak tepat untuk fakta umum, C mencampur past simple dengan present, dan D menaruh 'will' di klausa if.",
       "topics": ["science"],
       "estimatedSeconds": 30
     },

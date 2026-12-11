@@ -192,7 +192,8 @@
       "type": "MULTIPLE_CHOICE",
       "difficulty": 3,
       "prompt": {
-        "text": "Classify this sentence from the text: 'In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid.'"
+        "text": "What is the function of this sentence in the paragraph: 'In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid.'?",
+        "context": "Rewilding — the large-scale restoration of ecosystems by reintroducing species and allowing natural processes to resume — has attracted fierce debate. Its advocates maintain that it will revitalise struggling rural economies through nature tourism. Such optimism, however, rests on a handful of high-profile cases. In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid. None of this means rewilding lacks value; its ecological case is, in my view, compelling. But its economic promise has been oversold, and policymakers would do well to treat the two arguments separately."
       },
       "options": [
         { "id": "A", "text": "The writer's main claim" },
@@ -201,7 +202,7 @@
         { "id": "D", "text": "A concession to the advocates" }
       ],
       "answerKey": "C",
-      "explanation": "Kalimat ini berisi data/observasi yang mendukung bantahan penulis terhadap optimisme ekonomi para advocates — fungsinya sebagai evidence untuk rebuttal.",
+      "explanation": "Kalimat ini berisi data/observasi yang mendukung bantahan penulis ('Such optimism, however, rests on a handful of high-profile cases') terhadap optimisme ekonomi para advocates — fungsinya sebagai evidence untuk rebuttal. Bukan counterclaim (B), karena justru melemahkan klaim advocates; bukan concession (D), karena tidak mengakui kebenaran pihak lawan — concession-nya ada di kalimat 'None of this means rewilding lacks value'.",
       "topics": ["environment"],
       "estimatedSeconds": 45
     },

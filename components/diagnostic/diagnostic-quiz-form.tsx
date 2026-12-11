@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import {
+  QuestionContext,
   QuestionInput,
   toSubmittedValue,
   type QuizQuestionPublic,
@@ -49,6 +50,7 @@ export function DiagnosticQuizForm({
       {questions.map((q, i) => (
         <Card key={q.code}>
           <CardHeader>
+            <QuestionContext prompt={q.prompt} />
             <CardTitle className="text-sm font-medium">
               {i + 1}. {q.prompt.text}
             </CardTitle>

@@ -2,6 +2,55 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 19 — Review ahli seluruh materi, lab latihan diperluas, launcher tahan banting
+
+### Diperbaiki
+
+- **Teks bacaan/transkrip tidak tampil di kuis.** Soal yang merujuk teks
+  menyimpannya di `prompt.context`, tetapi tidak satu pun layar kuis
+  merendernya. Kini `QuestionContext` menampilkannya di mini-quiz lesson,
+  Latihan Harian, Buku Kesalahan, dan Diagnostic Test.
+- **Penilaian jawaban teks bebas terlalu ketat**: titik/tanda seru/tanya di
+  akhir dan apostrof melengkung (’, otomatis dari keyboard HP) tidak lagi
+  membuat jawaban benar dinilai salah. Tanda baca di tengah kalimat tetap
+  dinilai.
+- **Launcher gagal bila satu file materi sedang tidak valid**: impor materi
+  kini tidak fatal (aplikasi tetap jalan dengan materi lama + peringatan),
+  setiap langkah dicatat ke `storage/logs/launcher.log` dan 30 baris
+  terakhirnya ditampilkan saat gagal, `prisma generate` dijalankan,
+  `npm install` diulang bila `package-lock.json` berubah, port 3000 yang
+  sudah terpakai langsung membuka browser, dan browser dibuka saat server
+  benar-benar merespons (bukan setelah jeda tetap).
+- Kontras lencana pencapaian yang belum diraih di Beranda (2.55:1 → lolos
+  WCAG AA): tidak lagi memudarkan teks, cukup border putus-putus dan ikon pudar.
+
+### Diubah
+
+- **Review ahli seluruh 106 lesson**: setiap soal diselesaikan ulang dan
+  diperiksa kuncinya; fakta format IELTS diseragamkan (Listening "Part" bukan
+  "Section", waktu transfer kertas vs komputer, bobot Task 2, pertanyaan
+  lanjutan Part 2, pembulatan band); soal dengan dua jawaban yang bisa
+  dibenarkan diperbaiki; jawaban alternatif yang melanggar batas kata dihapus
+  dan variasi yang benar ditambahkan; soal teks bebas yang tidak bisa dinilai
+  otomatis diubah menjadi pilihan ganda atau dibatasi; kutipan band
+  descriptor resmi diparafrasekan; IPA dan pola tekanan kata dikoreksi; enam
+  lesson Starter -001 dan A1-GRAM-001 yang masih tipis dibangun ulang lengkap.
+
+### Ditambahkan
+
+- Reading Lab: 6 passage baru (Academic B2-Band 9, General Training A2-B2),
+  78 kutipan bukti diverifikasi terhadap teks.
+- Tryout: **Academic Reading full mock** (3 passage, 40 soal, 60 menit).
+- Listening Lab: 4 audio baru — kini Part 1-4 semuanya terisi;
+  `durationSeconds` disinkronkan dengan durasi WAV sebenarnya.
+- Writing Lab: 8 task baru (Task 1 Academic, surat GT informal/formal, dan
+  keempat tipe esai Task 2) dengan contoh jawaban setara band 8-9.
+- Speaking Lab: 6 prompt baru (Part 1, 2, 3) dengan model answer.
+- Tes: `question-context.test.tsx`, kasus penilaian baru di
+  `grade-answer.test.ts`, dan pemindaian aksesibilitas halaman lesson & modul.
+- E2E disesuaikan dengan konten yang kini lengkap (tidak ada lagi modul atau
+  section Listening yang kosong; jumlah soal tidak lagi di-hardcode).
+
 ## Fase 18 — Kurikulum lengkap dari nol sampai Band 9, tampilan lesson baru, tombol jalankan
 
 ### Ditambahkan

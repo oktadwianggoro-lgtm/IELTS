@@ -5,7 +5,7 @@
   "title": "Present Simple vs Present Continuous",
   "level": "A1",
   "skill": "GRAMMAR",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001"],
   "topics": ["personal-information"],
@@ -15,8 +15,8 @@
     "Dapat memilih tense yang tepat berdasarkan konteks waktu"
   ],
   "content": {
-    "explanationId": "Present simple dan present continuous sama-sama membicarakan 'sekarang', tapi maknanya berbeda. Present simple dipakai untuk kebiasaan rutin atau fakta umum ('I drink coffee every morning' - kebiasaan). Present continuous dipakai untuk sesuatu yang sedang terjadi SAAT INI JUGA ('I am drinking coffee right now' - sedang berlangsung). Memahami perbedaan ini penting karena sering muncul di IELTS Listening dan Speaking.",
-    "coreConcept": "Present Simple: I/You/We/They + verb (base form); He/She/It + verb+s. Used for habits, routines, facts: 'She works in a hospital.' Present Continuous: subject + am/is/are + verb-ing. Used for actions happening right now or temporary situations: 'She is working late this week.'",
+    "explanationId": "Present simple dan present continuous sama-sama membicarakan 'sekarang', tetapi maknanya berbeda. **Present simple** dipakai untuk kebiasaan rutin, jadwal, dan fakta umum: 'I drink coffee every morning' (kebiasaan). **Present continuous** dipakai untuk sesuatu yang sedang terjadi SAAT INI JUGA atau situasi sementara: 'I am drinking coffee right now' (sedang berlangsung).\n\nDalam Bahasa Indonesia, kita cukup menambah kata 'sedang' atau tidak menambah apa-apa: 'Saya minum kopi' bisa berarti kebiasaan atau kegiatan saat ini. Bahasa Inggris berbeda: bentuk kata kerjanya sendiri yang berubah. Karena itu penutur Indonesia sering lupa 'am/is/are' atau lupa akhiran '-s' untuk he/she/it.\n\nCara membentuknya:\n- Present simple: I/You/We/They + kata kerja dasar (I work); He/She/It + kata kerja + -s/-es (She works, He watches).\n- Present continuous: subjek + am/is/are + kata kerja-ing (I am working, She is working, They are working).\n- Negatif: I don't work / She doesn't work; I'm not working / She isn't working.\n\nAda juga kata kerja yang biasanya **tidak** memakai bentuk -ing karena menyatakan keadaan, bukan aksi, misalnya like, love, want, know, understand, need. Jadi kita berkata 'I want a coffee now', bukan 'I am wanting a coffee now'.\n\nDi IELTS, perbedaan ini sangat sering muncul. Di Speaking Part 1, pertanyaan 'Do you work or are you a student?' dijawab dengan present simple ('I work in a bank') atau present continuous untuk situasi sementara ('At the moment I'm studying for my degree'). Memakai tense yang tepat menunjukkan kontrol tata bahasa yang baik.",
+    "coreConcept": "Present Simple: I/You/We/They + base verb; He/She/It + verb + -s/-es.\n- Use for habits, routines, timetables and facts: 'She works in a hospital.'\n- Time words: always, usually, often, sometimes, never, every day.\nPresent Continuous: subject + am/is/are + verb-ing.\n- Use for actions happening now or temporary situations: 'She is working late this week.'\n- Time words: now, right now, at the moment, today, this week, Look!\nState verbs (like, want, know, need, understand) are normally used in the simple form, not -ing.",
     "examples": [
       {
         "correct": "I usually walk to work, but today I am taking the bus.",
@@ -27,29 +27,88 @@
         "correct": "She is studying for her exam right now.",
         "incorrect": "She studies for her exam right now.",
         "reason": "'Right now' adalah penanda waktu untuk present continuous, bukan present simple."
+      },
+      {
+        "correct": "My brother lives in Surabaya.",
+        "incorrect": "My brother live in Surabaya.",
+        "reason": "Subjek 'my brother' = he, jadi kata kerja present simple wajib memakai -s: 'lives'."
+      },
+      {
+        "correct": "I know the answer.",
+        "incorrect": "I am knowing the answer.",
+        "reason": "'Know' adalah state verb (keadaan pikiran), jadi biasanya tidak memakai bentuk -ing."
+      },
+      {
+        "correct": "They are not watching TV at the moment.",
+        "incorrect": "They not watching TV at the moment.",
+        "reason": "Present continuous selalu butuh 'be' (am/is/are). Kalimat negatif: are + not + verb-ing."
+      }
+    ],
+    "realWorldExample": "Anda menelepon teman: 'Hi! What are you doing?' Teman menjawab: 'I'm cooking dinner. I usually cook on Fridays because my wife works late.' Perhatikan: 'I'm cooking' (sedang terjadi saat telepon), 'I usually cook' (kebiasaan), 'my wife works late' (rutinitas).",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'Do you work or are you a student?' Jawaban yang baik: 'I'm a student. I study accounting at a university in Bandung, and at the moment I'm preparing for my final exams, so I'm studying every evening.' Present simple untuk fakta (I study accounting), present continuous untuk situasi sementara (at the moment I'm preparing).",
+    "tables": [
+      {
+        "title": "Perbandingan Present Simple dan Present Continuous",
+        "headers": ["Aspek", "Present Simple", "Present Continuous"],
+        "rows": [
+          ["Fungsi", "Kebiasaan, rutinitas, fakta, jadwal", "Sedang terjadi sekarang, situasi sementara"],
+          ["Positif", "I work / She works", "I am working / She is working"],
+          ["Negatif", "I don't work / She doesn't work", "I'm not working / She isn't working"],
+          ["Pertanyaan", "Do you work? / Does she work?", "Are you working? / Is she working?"],
+          ["Penanda waktu", "always, usually, often, every day, on Mondays", "now, right now, at the moment, today, this week"]
+        ]
+      },
+      {
+        "title": "Aturan ejaan -s dan -ing",
+        "headers": ["Aturan", "Contoh -s (he/she/it)", "Contoh -ing"],
+        "rows": [
+          ["Umum", "work → works", "work → working"],
+          ["Berakhir -ch, -sh, -s, -x, -o", "watch → watches, go → goes", "watch → watching"],
+          ["Konsonan + y", "study → studies", "study → studying"],
+          ["Berakhir -e", "write → writes", "write → writing (buang -e)"],
+          ["Satu vokal + satu konsonan (suku kata tunggal)", "run → runs", "run → running (konsonan digandakan)"]
+        ]
       }
     ],
     "commonMistakes": [
       {
         "mistake": "He is working in a bank. (untuk menyatakan pekerjaan tetap/permanen)",
         "correction": "He works in a bank.",
-        "note": "Pekerjaan tetap adalah FAKTA, jadi memakai present simple, bukan present continuous — kesalahan umum penutur Indonesia karena ingin menekankan 'sedang' bekerja."
+        "note": "Pekerjaan tetap adalah FAKTA, jadi memakai present simple. Penutur Indonesia sering memakai '-ing' karena ingin menerjemahkan 'sedang bekerja'. 'He is working in a bank' hanya tepat untuk pekerjaan sementara."
       },
       {
         "mistake": "Lupa menambahkan 's' pada present simple untuk he/she/it: 'She work every day.'",
         "correction": "She works every day.",
-        "note": "Subjek tunggal orang ketiga (he/she/it) wajib menambah 's' atau 'es' pada kata kerja present simple."
+        "note": "Bahasa Indonesia tidak mengubah kata kerja sesuai subjek, jadi akhiran -s mudah terlupa. Subjek orang ketiga tunggal (he/she/it, my mother, the bus) wajib memakai -s/-es."
+      },
+      {
+        "mistake": "I studying English now.",
+        "correction": "I am studying English now.",
+        "note": "Kata 'sedang' diterjemahkan menjadi -ing saja, padahal 'am/is/are' wajib ada."
+      },
+      {
+        "mistake": "Do she like coffee?",
+        "correction": "Does she like coffee?",
+        "note": "Untuk he/she/it, pertanyaan present simple memakai 'does', dan kata kerjanya kembali ke bentuk dasar (like, bukan likes)."
       }
     ],
-    "strategy": "Cari kata penanda waktu dalam kalimat untuk menentukan tense: 'always, usually, every day, often' → present simple. 'now, right now, at the moment, currently, today' → present continuous.",
+    "strategy": "1. Cari kata penanda waktu: always, usually, every day, often → present simple; now, right now, at the moment, today, this week, Look! → present continuous.\n2. Tanyakan: apakah ini kebiasaan/fakta tetap, atau sedang terjadi/sementara?\n3. Cek subjek: he/she/it → tambahkan -s (present simple) atau pakai 'is' (present continuous).\n4. Cek apakah kata kerjanya state verb (like, want, know, need). Jika ya, pakai bentuk simple.\n5. Baca ulang kalimat: pastikan present continuous selalu punya am/is/are.",
     "guidedPractice": [
       {
-        "prompt": "Pilih tense yang benar: 'She (watch/is watching) TV every evening.'",
-        "hint": "'Every evening' = kebiasaan → present simple."
+        "prompt": "Pilih tense yang benar: 'She (watch/watches/is watching) TV every evening.'",
+        "hint": "'Every evening' = kebiasaan → present simple, dan subjeknya 'she' → watches."
       },
       {
         "prompt": "Pilih tense yang benar: 'Look! It (rains/is raining) outside.'",
         "hint": "'Look!' menandakan sedang terjadi → present continuous."
+      },
+      {
+        "prompt": "Pilih yang benar: 'I (need/am needing) a new phone.'",
+        "hint": "'Need' adalah state verb → bentuk simple."
+      },
+      {
+        "prompt": "Ubah ke kalimat negatif: 'My father drives to work.'",
+        "hint": "He/she/it → doesn't + kata kerja dasar."
       }
     ],
     "independentPractice": [
@@ -59,16 +118,26 @@
       },
       {
         "prompt": "Buat 2 kalimat present continuous tentang apa yang sedang Anda lakukan saat ini.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 kalimat tentang anggota keluarga Anda (he/she) dengan present simple. Periksa akhiran -s.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab pertanyaan Speaking ini dalam 3-4 kalimat, gunakan kedua tense: 'Do you work or are you a student?'",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Present simple untuk kebiasaan/fakta tetap, present continuous untuk hal yang sedang berlangsung atau situasi sementara. Perhatikan kata penanda waktu untuk menentukan tense yang tepat.",
+    "summary": "Present simple untuk kebiasaan, fakta tetap, dan jadwal (I work, she works). Present continuous untuk hal yang sedang berlangsung atau situasi sementara (I am working). Perhatikan kata penanda waktu, jangan lupa -s untuk he/she/it, jangan lupa am/is/are untuk bentuk -ing, dan pakai bentuk simple untuk state verbs seperti like, want, know.",
     "checklist": [
-      "Saya memahami kapan memakai present simple vs present continuous",
-      "Saya bisa membentuk present continuous dengan benar (be + verb-ing)",
-      "Saya bisa mengenali kata penanda waktu untuk memilih tense yang tepat"
+      "Saya bisa memakai present simple untuk kebiasaan dan fakta",
+      "Saya bisa membentuk present continuous dengan benar (am/is/are + verb-ing)",
+      "Saya bisa mengenali kata penanda waktu untuk memilih tense yang tepat",
+      "Saya ingat menambahkan -s untuk he/she/it",
+      "Saya tahu bahwa state verbs (know, want, like) biasanya tidak memakai -ing"
     ],
-    "applicationTask": "Tulis 4 kalimat: 2 tentang kebiasaan Anda (present simple) dan 2 tentang apa yang sedang terjadi di sekitar Anda sekarang (present continuous)."
+    "applicationTask": "Tulis 4 kalimat: 2 tentang kebiasaan Anda (present simple) dan 2 tentang apa yang sedang terjadi di sekitar Anda sekarang (present continuous). Lalu rekam diri Anda menjawab 'Do you work or are you a student?' selama 30 detik dengan memakai kedua tense."
   },
   "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
   "questions": [
@@ -84,7 +153,7 @@
         { "id": "D", "text": "I drinks coffee every morning." }
       ],
       "answerKey": "B",
-      "explanation": "Kebiasaan rutin ('every morning') memakai present simple: 'I drink'.",
+      "explanation": "Kebiasaan rutin ('every morning') memakai present simple: 'I drink'. A memakai present continuous yang tidak cocok untuk kebiasaan, C tidak punya 'am', dan D salah karena subjek 'I' tidak memakai -s.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -97,7 +166,8 @@
         "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
       },
       "answerKey": "is sleeping",
-      "explanation": "'Look!' menandakan sesuatu sedang terjadi saat ini → present continuous: 'is sleeping'.",
+      "acceptedAnswers": ["'s sleeping", "The baby is sleeping", "The baby's sleeping"],
+      "explanation": "'Look!' menandakan sesuatu sedang terjadi saat ini → present continuous: 'is sleeping'. 'Sleeps' salah karena itu untuk kebiasaan.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -107,11 +177,10 @@
       "difficulty": 2,
       "prompt": {
         "text": "Find and fix the error: \"She work in a hospital.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
+        "instructions": "Tulis kalimat lengkap yang sudah diperbaiki."
       },
       "answerKey": "She works in a hospital.",
-      "acceptedAnswers": ["She works in a hospital"],
-      "explanation": "Subjek 'she' (orang ketiga tunggal) butuh akhiran '-s' pada kata kerja present simple: 'works'.",
+      "explanation": "Subjek 'she' (orang ketiga tunggal) butuh akhiran '-s' pada kata kerja present simple: 'works'. 'She is working' kurang tepat karena pekerjaan di rumah sakit adalah fakta tetap.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -127,7 +196,7 @@
         { "id": "D", "text": "He work in a bank." }
       ],
       "answerKey": "B",
-      "explanation": "Pekerjaan tetap adalah fakta, sehingga memakai present simple: 'He works'.",
+      "explanation": "Pekerjaan tetap adalah fakta, sehingga memakai present simple: 'He works'. A secara tata bahasa benar tetapi menunjukkan pekerjaan sementara, bukan permanen. C tidak punya 'is', D tidak punya -s.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -137,13 +206,42 @@
       "difficulty": 2,
       "prompt": {
         "text": "Complete with the correct form of 'study': \"Right now, I ____ English.\"",
-        "instructions": "Tulis bentuk kata kerja yang benar."
+        "instructions": "Tulis bentuk kata kerja yang benar saja."
       },
       "answerKey": "am studying",
-      "acceptedAnswers": ["'m studying"],
-      "explanation": "'Right now' menandakan present continuous: 'am studying'.",
+      "acceptedAnswers": ["'m studying", "I am studying", "I'm studying"],
+      "explanation": "'Right now' menandakan present continuous: 'am studying'. 'Study' (present simple) dipakai untuk kebiasaan, bukan yang sedang terjadi.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-GRAM-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "I am wanting a glass of water." },
+        { "id": "B", "text": "I want a glass of water." },
+        { "id": "C", "text": "I wants a glass of water." },
+        { "id": "D", "text": "I wanting a glass of water." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Want' adalah state verb, jadi memakai bentuk simple walaupun keinginannya sekarang: 'I want'. A memakai -ing yang tidak lazim untuk 'want', C salah karena 'I' tidak memakai -s, D tidak punya 'am'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "____ your sister live in Jakarta?",
+        "instructions": "Tulis SATU kata."
+      },
+      "answerKey": "Does",
+      "explanation": "Pertanyaan present simple untuk he/she/it ('your sister') memakai 'Does' + kata kerja dasar 'live'. 'Do' dipakai untuk I/you/we/they, dan 'Is' tidak cocok karena kata kerjanya 'live', bukan 'living'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
     }
   ]
 }

@@ -16,7 +16,7 @@
     "Membuat dan memelihara personal error log yang benar-benar mengurangi kesalahan berulang"
   ],
   "content": {
-    "explanationId": "Pada tingkat lanjut, sebagian besar kesalahan kosakata bukan lagi karena tidak tahu kata, tetapi karena **interferensi**: otak secara otomatis memakai pola Bahasa Indonesia. Kesalahan ini sulit dilihat karena terasa 'benar' bagi penutur Indonesia. Contohnya 'I am agree', 'discuss about', 'make a decision for', atau 'actual' dalam arti 'terkini'. Satu kesalahan seperti ini tidak fatal, tetapi jika muncul berulang, penguji akan melihatnya sebagai pola dan itu menahan skor Lexical Resource di sekitar band 7.\n\nAda tiga kelompok utama:\n- **False friends** — kata yang mirip bentuknya tetapi maknanya berbeda: 'actual' (sebenarnya, bukan 'aktual/terkini'), 'sympathetic' (berempati, bukan 'simpatik/menyenangkan'), 'eventually' (akhirnya, bukan 'mungkin/sewaktu-waktu'), 'until now' (menyiratkan keadaan sudah berubah, bukan 'masih').\n- **Word choice karena terjemahan** — 'open/close the light' (buka/tutup lampu), 'borrow' vs 'lend' (keduanya 'pinjam'), 'say' vs 'tell', 'see' vs 'watch' vs 'look at', 'rise' vs 'raise'.\n- **Preposition** — Bahasa Indonesia memakai 'tentang', 'di', 'pada', 'untuk' dengan pola berbeda: 'discuss about' (salah, cukup 'discuss'), 'depend of', 'married with', 'interested on', 'the reason of'.\n\nCara paling ampuh untuk menghilangkan pola ini adalah **personal error log**. Ini bukan sekadar daftar kesalahan; ini alat diagnosis. Setiap kali guru, teman, atau Anda sendiri menemukan kesalahan, catat kalimat aslinya, perbaikannya, kategorinya, dan — yang paling penting — **mengapa** kesalahan itu terjadi (misalnya 'terjemahan langsung dari \"membahas tentang\"'). Setelah 20-30 entri, polanya akan terlihat jelas.\n\nError log hanya bekerja jika ditinjau secara rutin. Cara yang efektif: setiap minggu, pilih tiga entri yang paling sering muncul, tulis lima kalimat baru yang memakai bentuk yang benar, dan ucapkan kalimat itu dengan suara keras. Sebelum ujian, baca ulang log Anda — itu adalah daftar periksa paling relevan yang bisa Anda miliki, jauh lebih berguna daripada daftar umum dari internet.",
+    "explanationId": "Pada tingkat lanjut, sebagian besar kesalahan kosakata bukan lagi karena tidak tahu kata, tetapi karena **interferensi**: otak secara otomatis memakai pola Bahasa Indonesia. Kesalahan ini sulit dilihat karena terasa 'benar' bagi penutur Indonesia. Contohnya 'I am agree', 'discuss about', 'make a decision for', atau 'actual' dalam arti 'terkini'. Satu kesalahan seperti ini tidak fatal, tetapi jika muncul berulang, penguji akan melihatnya sebagai pola dan itu menahan skor Lexical Resource di sekitar band 7.\n\nAda tiga kelompok utama:\n- **False friends** — kata yang mirip bentuknya tetapi maknanya berbeda: 'actual' (sebenarnya, bukan 'aktual/terkini'), 'sympathetic' (berempati, bukan 'simpatik/menyenangkan'), 'frustrated' (kesal karena terhalang mencapai sesuatu, bukan 'frustasi' dalam arti sehari-hari 'stres berat/putus asa'),'until now' (menyiratkan keadaan sudah berubah, bukan 'masih').\n- **Word choice karena terjemahan** — 'open/close the light' (buka/tutup lampu), 'borrow' vs 'lend' (keduanya 'pinjam'), 'say' vs 'tell', 'see' vs 'watch' vs 'look at', 'rise' vs 'raise'.\n- **Preposition** — Bahasa Indonesia memakai 'tentang', 'di', 'pada', 'untuk' dengan pola berbeda: 'discuss about' (salah, cukup 'discuss'), 'depend of', 'married with', 'interested on', 'the reason of'.\n\nCara paling ampuh untuk menghilangkan pola ini adalah **personal error log**. Ini bukan sekadar daftar kesalahan; ini alat diagnosis. Setiap kali guru, teman, atau Anda sendiri menemukan kesalahan, catat kalimat aslinya, perbaikannya, kategorinya, dan — yang paling penting — **mengapa** kesalahan itu terjadi (misalnya 'terjemahan langsung dari \"membahas tentang\"'). Setelah 20-30 entri, polanya akan terlihat jelas.\n\nError log hanya bekerja jika ditinjau secara rutin. Cara yang efektif: setiap minggu, pilih tiga entri yang paling sering muncul, tulis lima kalimat baru yang memakai bentuk yang benar, dan ucapkan kalimat itu dengan suara keras. Sebelum ujian, baca ulang log Anda — itu adalah daftar periksa paling relevan yang bisa Anda miliki, jauh lebih berguna daripada daftar umum dari internet.",
     "coreConcept": "Personal error log entry = original sentence + correction + category + cause + new example.\n- Categories: FALSE FRIEND, WORD CHOICE, PREPOSITION, COLLOCATION, WORD FORM.\n- Common Indonesian-influenced errors: 'discuss about' → discuss; 'I am agree' → I agree; 'actual' (= current) → current/topical; 'depend of' → depend on; 'married with' → married to; 'borrow me' → lend me.\n- Review weekly: pick the top 3 recurring entries and produce 5 new correct sentences for each.",
     "examples": [
       {
@@ -46,7 +46,7 @@
       }
     ],
     "realWorldExample": "Seorang profesional Indonesia di perusahaan multinasional menulis kepada atasannya: 'I want to discuss about the actual condition of the project.' Atasannya memahami maksudnya, tetapi email itu terasa kurang matang. Setelah memakai error log selama dua bulan, ia menyadari tiga pola terbesarnya ('discuss about', 'actual', 'informations') dan semuanya hilang dari emailnya.",
-    "ieltsExample": "Dalam Speaking Part 3, kandidat band 7 sering berkata 'I am agree with this opinion because nowadays people more care about health.' Dua kesalahan terkait interferensi ('am agree', urutan 'more care') muncul dalam satu kalimat. Kandidat band 8+ mengatakan: 'I'd agree with that, largely because people seem to care much more about their health these days.'",
+    "ieltsExample": "Dalam Speaking Part 3, kandidat band 6-7 sering berkata 'I am agree with this opinion because nowadays people more care about health.' Dua kesalahan terkait interferensi ('am agree', urutan 'more care') muncul dalam satu kalimat. Kandidat band 8+ mengatakan: 'I'd agree with that, largely because people seem to care much more about their health these days.'",
     "tables": [
       {
         "title": "False friends dan terjemahan langsung yang sering muncul",
@@ -174,7 +174,7 @@
         { "id": "D", "text": "eventual" }
       ],
       "answerKey": "B",
-      "explanation": "'Topical' berarti sedang hangat dibicarakan. 'Actual' adalah false friend (artinya 'sebenarnya'), dan 'eventual' berarti 'pada akhirnya'.",
+      "explanation": "'Topical' berarti sedang hangat dibicarakan. 'Actual' menggoda karena mirip 'aktual', tetapi itu false friend (artinya 'nyata/sebenarnya'). 'Factual' berarti berdasarkan fakta, dan 'eventual' berarti 'yang terjadi pada akhirnya'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 35
     },
@@ -187,8 +187,8 @@
         "instructions": "Isi dengan satu preposition."
       },
       "answerKey": "from",
-      "acceptedAnswers": ["to"],
-      "explanation": "'Different from' adalah bentuk standar (British English juga menerima 'different to'). 'Different with' adalah terjemahan dari 'berbeda dengan'.",
+      "acceptedAnswers": ["to", "than"],
+      "explanation": "'Different from' adalah bentuk standar yang aman di semua varian (British English juga menerima 'different to', dan American English sering memakai 'different than' sebelum klausa seperti 'what her parents had expected'). 'Different with' salah — itu terjemahan langsung dari 'berbeda dengan'.",
       "wordLimit": 1,
       "topics": ["education"],
       "estimatedSeconds": 25
@@ -205,7 +205,7 @@
         { "id": "D", "text": "Rice is very high price this year." }
       ],
       "answerKey": "B",
-      "explanation": "Price dideskripsikan 'high/low'; barangnya yang 'expensive/cheap'. Opsi A adalah terjemahan langsung dari 'harganya mahal'.",
+      "explanation": "Price dideskripsikan 'high/low'; barangnya yang 'expensive/cheap'. Opsi A menggoda karena merupakan terjemahan langsung dari 'harganya mahal', tetapi harga tidak 'expensive'. Opsi C punya masalah yang sama ('costly' juga untuk barang/tindakan), dan opsi D tidak gramatikal (tanpa artikel dan struktur yang salah).",
       "topics": ["economy-business"],
       "estimatedSeconds": 35
     },
@@ -220,7 +220,8 @@
       "answerKey": "I agree that young people nowadays care more about their appearance.",
       "acceptedAnswers": [
         "I agree that young people nowadays care more about their appearance",
-        "I agree that nowadays young people care more about their appearance."
+        "I agree that nowadays young people care more about their appearance.",
+        "I agree that young people care more about their appearance nowadays."
       ],
       "explanation": "'Agree' adalah verb (bukan 'am agree'), dan 'more' diletakkan setelah verb: 'care more about'.",
       "topics": ["society-culture"],

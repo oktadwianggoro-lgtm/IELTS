@@ -30,7 +30,7 @@
         "reason": "'Change' (mengubah) berbeda dengan 'cancel' (membatalkan). Baca kata kerja di kalimat alasan dengan teliti."
       },
       {
-        "correct": "Jadwal: '08:15* … *Mon–Fri only' → Bus 08:15 tidak ada pada hari Sabtu.",
+        "correct": "Jadwal: '08:15* … *Mon–Fri only' → Bus 08:15 tidak ada pada hari Sabtu dan Minggu.",
         "incorrect": "→ Bus 08:15 ada setiap hari.",
         "reason": "Tanda * merujuk ke catatan kaki. Selalu baca catatan kaki di bawah jadwal."
       },
@@ -149,7 +149,7 @@
         "instructions": "Tulis angka dengan simbol mata uang."
       },
       "answerKey": "£95",
-      "acceptedAnswers": ["95", "£95 p/w", "95 pounds", "£95.00"],
+      "acceptedAnswers": ["95", "£95 p/w", "95 pounds", "£95.00", "£95 per week", "95 pounds per week"],
       "explanation": "'£95 p/w' = £95 per week.",
       "evidence": "£95 p/w incl. bills and Wi-Fi.",
       "topics": ["cities-housing"],
@@ -199,7 +199,7 @@
         { "id": "D", "text": "To change her homework" }
       ],
       "answerKey": "B",
-      "explanation": "Kalimat alasan menulis: 'I am writing to tell you that I can't come to class on Thursday' → ia akan tidak masuk kelas.",
+      "explanation": "Kalimat alasan menulis: 'I am writing to tell you that I can't come to class on Thursday' → ia tidak bisa masuk kelas. A salah (dokter hanya alasan), C salah (ia hanya absen satu kali, tidak membatalkan kursus), D salah (ia meminta PR dikirim, bukan diubah).",
       "evidence": "I am writing to tell you that I can't come to class on Thursday",
       "topics": ["education"],
       "estimatedSeconds": 30
@@ -214,8 +214,7 @@
         "instructions": "ONE WORD ONLY."
       },
       "answerKey": "homework",
-      "acceptedAnswers": ["the homework", "Homework"],
-      "explanation": "Permintaan ditandai 'Could you please send me the homework by email?' → homework.",
+      "explanation": "Permintaan ditandai 'Could you please send me the homework by email?' → homework. Instruksi ONE WORD ONLY berarti 'the homework' (dua kata) melanggar batas kata dan di IELTS dihitung salah.",
       "wordLimit": 1,
       "evidence": "Could you please send me the homework by email?",
       "topics": ["education"],
@@ -236,7 +235,7 @@
         { "id": "D", "text": "18:45" }
       ],
       "answerKey": "B",
-      "explanation": "Bus 09:00 dari City Centre tiba di University pukul 09:25, sebelum 9:30. 09:12 adalah jam di Hospital, bukan City Centre.",
+      "explanation": "Bus 09:00 dari City Centre tiba di University pukul 09:25, sebelum 9:30. 09:12 adalah jam di Hospital, bukan City Centre. Bus 07:30 juga tiba sebelum 9:30, tetapi soal menanyakan bus PALING AKHIR (latest), dan bus 18:45 tiba pukul 19:10.",
       "evidence": "City Centre (dep.): 09:00 … University (arr.): 09:25",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40

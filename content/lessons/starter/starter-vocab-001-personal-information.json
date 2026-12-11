@@ -5,7 +5,7 @@
   "title": "Kosakata Informasi Pribadi: Memperkenalkan Diri",
   "level": "STARTER",
   "skill": "VOCABULARY",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001"],
   "topics": ["personal-information"],
@@ -15,62 +15,128 @@
     "Memahami perbedaan 'I am' untuk identitas dan 'I have' untuk kepemilikan/keluarga"
   ],
   "content": {
-    "explanationId": "Sebelum bisa bercakap-cakap panjang dalam bahasa Inggris, langkah pertama adalah menguasai kosakata untuk memperkenalkan diri: nama, umur, pekerjaan, asal kota/negara, dan keluarga. Kosakata ini akan terus dipakai di hampir semua bagian IELTS Speaking Part 1, jadi menguasainya sejak awal akan sangat membantu.",
-    "coreConcept": "To introduce yourself, you need key vocabulary: name, age, job/occupation, hometown, and family. Use 'I am' (I'm) for identity and jobs: 'I am a student.' Use 'I have' for family and possessions: 'I have two sisters.' Use 'I come from' or 'I am from' for origin: 'I come from Surabaya.'",
+    "explanationId": "Langkah pertama berbicara bahasa Inggris adalah memperkenalkan diri: **nama, umur, asal, pekerjaan, dan keluarga**. Kosakata ini dipakai setiap hari dan juga di awal **IELTS Speaking Part 1**. Di lesson ini Anda belajar kata-kata inti dan tiga pola kalimat yang paling penting.\n\n**Pola 1: I am (I'm)** untuk identitas: nama, umur, pekerjaan, asal, dan kebangsaan.\n- I'm Budi. / I'm 20 years old.\n- I'm a student. / I'm an engineer.\n- I'm from Indonesia. / I'm Indonesian.\nPerhatikan: sebelum pekerjaan, pakai **a** atau **an** (a teacher, an engineer). Pakai 'an' jika kata berikutnya dimulai dengan bunyi vokal (a, e, i, o, u).\n\n**Pola 2: I have** untuk keluarga dan benda yang Anda miliki.\n- I have two sisters. / I have a cat.\nHati-hati: untuk umur, bahasa Inggris **tidak** memakai 'have'. 'Saya berumur 20 tahun' = 'I am 20 years old', bukan 'I have 20 years'.\n\n**Pola 3: I'm from / I come from** untuk asal. 'I'm from Surabaya' dan 'I come from Surabaya' sama artinya. Bedakan **nama negara** dan **kebangsaan**: Indonesia (negara) → Indonesian (orang/kebangsaan). Jadi: 'I'm from Indonesia' atau 'I'm Indonesian', bukan 'I'm Indonesia'.\n\nCara belajar terbaik: jangan hanya menghafal daftar kata. Buat kalimat tentang diri Anda sendiri dengan setiap kata, lalu ucapkan dengan keras.",
+    "coreConcept": "Three key patterns:\n- I am (I'm) + name / age / job / nationality: I'm Sari. I'm 25 years old. I'm a nurse. I'm Indonesian.\n- I have + family / things: I have one brother. I have a motorbike.\n- I'm from / I come from + place: I'm from Bandung.\nUse a/an before a job: a teacher, an engineer.\nCountry vs nationality: Indonesia → Indonesian; Japan → Japanese.",
     "examples": [
       {
         "correct": "I am a teacher. I am from Bandung. I have one brother.",
         "incorrect": "I have a teacher. I am from Bandung. I am one brother.",
-        "reason": "'Teacher' adalah identitas/pekerjaan, jadi pakai 'I am', bukan 'I have'. 'Brother' adalah anggota keluarga, jadi pakai 'I have', bukan 'I am'."
+        "reason": "'Teacher' adalah pekerjaan Anda, jadi pakai 'I am'. 'Brother' adalah anggota keluarga, jadi pakai 'I have'."
       },
       {
-        "correct": "My name is Sari. I am twenty-five years old.",
+        "correct": "My name is Sari. I am twenty-five years old. / I am twenty-five.",
         "incorrect": "My name is Sari. I am twenty-five years.",
-        "reason": "Saat menyebutkan umur dalam bahasa Inggris, kata 'years old' harus lengkap, tidak boleh hanya 'years'."
+        "reason": "Untuk umur, pakai 'I am 25 years old' atau cukup 'I am 25'. Jangan berhenti di 'years' tanpa 'old'."
+      },
+      {
+        "correct": "I'm a student.",
+        "incorrect": "I'm student.",
+        "reason": "Sebelum pekerjaan atau status (satu orang), pakai 'a' atau 'an'."
+      },
+      {
+        "correct": "I'm Indonesian. / I'm from Indonesia.",
+        "incorrect": "I'm Indonesia.",
+        "reason": "'Indonesia' adalah nama negara. Untuk menyebut kebangsaan, pakai 'Indonesian'."
+      }
+    ],
+    "realWorldExample": "Di bandara luar negeri, petugas bertanya: 'Where are you from?' Anda menjawab: 'I'm from Indonesia.' Petugas: 'What do you do?' Anda: 'I'm an engineer.' Petugas: 'Are you travelling alone?' Anda: 'No, I'm with my wife. We have two children, but they're at home.'",
+    "ieltsExample": "Contoh gaya IELTS Speaking Part 1 (orisinal). Examiner: 'Do you work or are you a student?' Kandidat: 'I'm a student. I'm 19 years old, and I study nursing at a college in Malang.' Examiner: 'Do you have a big family?' Kandidat: 'Not really. I have one older sister and one younger brother.'",
+    "tables": [
+      {
+        "title": "Kosakata informasi pribadi",
+        "headers": ["English", "Bahasa Indonesia", "Contoh kalimat"],
+        "rows": [
+          ["first name / surname", "nama depan / nama belakang", "My first name is Dewi."],
+          ["age", "umur", "I'm 22 years old."],
+          ["job / occupation", "pekerjaan", "I'm a nurse."],
+          ["student", "pelajar / mahasiswa", "I'm a university student."],
+          ["hometown", "kota asal", "My hometown is Padang."],
+          ["country / nationality", "negara / kebangsaan", "I'm from Indonesia. I'm Indonesian."],
+          ["married / single", "menikah / lajang", "I'm single."],
+          ["brother / sister", "saudara laki-laki / perempuan", "I have two sisters."],
+          ["parents", "orang tua", "My parents are teachers."]
+        ]
+      },
+      {
+        "title": "Pekerjaan: a atau an?",
+        "headers": ["a + bunyi konsonan", "an + bunyi vokal"],
+        "rows": [
+          ["a teacher", "an engineer"],
+          ["a doctor", "an accountant"],
+          ["a driver", "an artist"],
+          ["a nurse", "an office worker"]
+        ]
       }
     ],
     "commonMistakes": [
       {
-        "mistake": "I have 25 years old. (menerjemahkan langsung dari 'saya punya umur 25 tahun')",
+        "mistake": "I have 25 years old. (terjemahan langsung dari 'saya punya umur 25 tahun')",
         "correction": "I am 25 years old.",
-        "note": "Bahasa Inggris memakai 'be' (am/is/are) untuk umur, bukan 'have', berbeda dengan pola bahasa Indonesia."
+        "note": "Bahasa Inggris memakai 'am/is/are' untuk umur, bukan 'have'."
+      },
+      {
+        "mistake": "I'm student. / I'm teacher.",
+        "correction": "I'm a student. / I'm a teacher.",
+        "note": "Bahasa Indonesia tidak memakai kata 'a/an' ('Saya guru'), jadi kata ini sering terlupa."
+      },
+      {
+        "mistake": "I'm Indonesia.",
+        "correction": "I'm Indonesian. / I'm from Indonesia.",
+        "note": "Nama negara (Indonesia) berbeda dengan kebangsaan (Indonesian)."
       },
       {
         "mistake": "I am from my hometown is Jakarta.",
         "correction": "I am from Jakarta. / My hometown is Jakarta.",
-        "note": "Pilih salah satu pola kalimat; menggabungkan keduanya membuat kalimat tidak gramatikal."
+        "note": "Pilih salah satu pola kalimat; menggabungkan keduanya membuat kalimat salah."
       }
     ],
-    "strategy": "Saat belajar kosakata baru, buat kalimat lengkap tentang diri Anda sendiri untuk setiap kata, bukan hanya menghafal daftar kata lepas. Ini membantu kosakata lebih mudah diingat dan langsung siap dipakai saat berbicara.",
+    "strategy": "Langkah belajar kosakata perkenalan diri:\n1. Pelajari kata di tabel, lalu tulis satu kalimat tentang diri Anda untuk setiap kata.\n2. Periksa pola: umur/pekerjaan/asal → I am; keluarga/benda → I have.\n3. Periksa 'a/an' sebelum pekerjaan.\n4. Ucapkan kalimat-kalimat itu dengan keras setiap hari sampai lancar.\n5. Ulangi setelah 1 hari, 3 hari, dan 7 hari supaya tidak lupa.",
     "guidedPractice": [
       {
-        "prompt": "Lengkapi: My name ___ Budi. I ___ from Yogyakarta.",
-        "hint": "Gunakan 'is' untuk 'name', 'am' untuk 'I'."
+        "prompt": "Lengkapi: 'My name ___ Budi. I ___ from Yogyakarta.'",
+        "hint": "Pakai 'is' untuk 'my name', dan 'am' untuk 'I'."
       },
       {
-        "prompt": "Buat satu kalimat tentang pekerjaan Anda menggunakan 'I am a/an...'.",
+        "prompt": "Buat satu kalimat tentang pekerjaan Anda dengan 'I am a/an...'.",
         "hint": "Contoh: I am a student. / I am an engineer."
+      },
+      {
+        "prompt": "Pilih 'a' atau 'an': I'm ___ accountant. / I'm ___ doctor.",
+        "hint": "Accountant dimulai dengan bunyi vokal."
+      },
+      {
+        "prompt": "Perbaiki: 'I have 30 years old and I am two children.'",
+        "hint": "Umur → am; keluarga → have."
       }
     ],
     "independentPractice": [
       {
-        "prompt": "Tuliskan 4 kalimat memperkenalkan diri: nama, umur, asal, dan pekerjaan.",
+        "prompt": "Tulis 4 kalimat memperkenalkan diri: nama, umur, asal, dan pekerjaan.",
         "difficulty": "easy"
       },
       {
-        "prompt": "Tuliskan 2 kalimat tentang keluarga Anda menggunakan 'I have'.",
+        "prompt": "Tulis 2 kalimat tentang keluarga Anda menggunakan 'I have'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 kalimat tentang teman Anda dengan 'He is / She is' dan 'He has / She has' (mis. 'She is a nurse. She has two children.').",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Perkenalkan diri secara lisan selama 30 detik tanpa catatan: nama, umur, asal, pekerjaan, dan keluarga. Rekam dan periksa pola I am / I have.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Memperkenalkan diri dalam bahasa Inggris memakai 'I am' untuk identitas/pekerjaan/umur, 'I have' untuk keluarga/kepemilikan, dan 'I come from' / 'I am from' untuk asal.",
+    "summary": "Untuk memperkenalkan diri, pakai 'I am' untuk nama, umur, pekerjaan, dan kebangsaan; 'I have' untuk keluarga dan benda; 'I'm from / I come from' untuk asal. Ingat 'a/an' sebelum pekerjaan, 'years old' untuk umur, dan bedakan Indonesia (negara) dengan Indonesian (kebangsaan).",
     "checklist": [
       "Saya bisa menyebutkan nama, umur, dan pekerjaan saya dalam bahasa Inggris",
       "Saya tahu kapan memakai 'I am' dan kapan memakai 'I have'",
+      "Saya memakai 'a/an' sebelum pekerjaan",
       "Saya bisa menulis 2-3 kalimat sederhana tentang keluarga saya"
     ],
-    "applicationTask": "Latih memperkenalkan diri secara lisan selama 30 detik: nama, umur, asal, pekerjaan, dan satu anggota keluarga."
+    "applicationTask": "Latih memperkenalkan diri secara lisan selama 30 detik: nama, umur, asal, pekerjaan, dan satu anggota keluarga. Lalu tulis perkenalan itu dan cek: apakah ada 'a/an' sebelum pekerjaan dan 'am' untuk umur?"
   },
-  "sourceNotes": "Materi orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
   "questions": [
     {
       "code": "STARTER-VOCAB-001-Q1",
@@ -84,7 +150,7 @@
         { "id": "D", "text": "I am 20 year." }
       ],
       "answerKey": "B",
-      "explanation": "Umur dalam bahasa Inggris memakai 'am/is/are' + angka + 'years old', bukan 'have'.",
+      "explanation": "Umur memakai 'I am' + angka + 'years old'. A salah karena memakai 'have'. C salah karena 'I' memakai 'am', bukan 'is'. D salah karena tidak ada 'years old'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -97,57 +163,85 @@
         "instructions": "Isi dengan 'am' atau 'have'."
       },
       "answerKey": "have",
-      "explanation": "Untuk menyebutkan anggota keluarga, gunakan 'have', bukan 'am'.",
+      "explanation": "Untuk menyebutkan anggota keluarga, pakai 'have': 'I have two brothers.' 'I am two brothers' berarti 'saya adalah dua saudara laki-laki', dan itu tidak masuk akal.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
     {
       "code": "STARTER-VOCAB-001-Q3",
       "type": "MULTIPLE_CHOICE",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": { "text": "Which sentence correctly describes a job?" },
       "options": [
         { "id": "A", "text": "I have a nurse." },
         { "id": "B", "text": "I am a nurse." },
-        { "id": "C", "text": "I from a nurse." },
+        { "id": "C", "text": "I am nurse." },
         { "id": "D", "text": "I nurse." }
       ],
       "answerKey": "B",
-      "explanation": "Pekerjaan adalah identitas, jadi memakai 'I am a/an + pekerjaan'.",
+      "explanation": "Pekerjaan memakai 'I am a/an + pekerjaan'. A berarti 'saya punya seorang perawat'. C tidak punya 'a'. D tidak punya kata kerja 'am'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
     {
       "code": "STARTER-VOCAB-001-Q4",
-      "type": "SHORT_ANSWER",
+      "type": "ERROR_CORRECTION",
       "difficulty": 2,
       "prompt": {
-        "text": "Rewrite correctly: 'I from Bandung.'",
+        "text": "Find and fix the error: \"I from Bandung.\"",
         "instructions": "Tulis kalimat yang benar."
       },
       "answerKey": "I am from Bandung.",
-      "acceptedAnswers": ["I'm from Bandung.", "i am from bandung", "i'm from bandung"],
-      "explanation": "Kalimat butuh kata kerja 'am' sebelum 'from': 'I am from Bandung.'",
+      "acceptedAnswers": ["I am from Bandung", "I'm from Bandung.", "I'm from Bandung", "I come from Bandung.", "I come from Bandung"],
+      "explanation": "Kalimat butuh kata kerja. Tambahkan 'am' sebelum 'from': 'I am from Bandung.' ('I come from Bandung' juga benar.)",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
     {
       "code": "STARTER-VOCAB-001-Q5",
       "type": "MATCHING",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
-        "text": "Match the sentence starter with its correct use.",
-        "instructions": "Pilih pasangan yang benar untuk 'I have two sisters.'"
+        "text": "What does this sentence tell us? \"I have two sisters.\""
       },
       "options": [
-        { "id": "A", "text": "Menyebutkan pekerjaan" },
-        { "id": "B", "text": "Menyebutkan keluarga" },
-        { "id": "C", "text": "Menyebutkan umur" },
-        { "id": "D", "text": "Menyebutkan asal kota" }
+        { "id": "A", "text": "Pekerjaan" },
+        { "id": "B", "text": "Keluarga" },
+        { "id": "C", "text": "Umur" },
+        { "id": "D", "text": "Asal kota" }
       ],
       "answerKey": "B",
-      "explanation": "'I have two sisters' digunakan untuk menyebutkan anggota keluarga.",
+      "explanation": "'I have two sisters' (saya punya dua saudara perempuan) memberi informasi tentang keluarga.",
       "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "I'm from Indonesia. I'm ____.",
+        "instructions": "Isi dengan kata kebangsaan (satu kata)."
+      },
+      "answerKey": "Indonesian",
+      "explanation": "Negara = Indonesia; kebangsaan = Indonesian. 'I'm Indonesia' salah.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "I'm a engineer." },
+        { "id": "B", "text": "I'm an engineer." },
+        { "id": "C", "text": "I'm engineer." },
+        { "id": "D", "text": "I have an engineer." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Engineer' dimulai dengan bunyi vokal (e), jadi pakai 'an'. A salah ('a' sebelum bunyi vokal), C tidak punya 'an', dan D berarti 'saya punya seorang insinyur'.",
+      "topics": ["workplace"],
       "estimatedSeconds": 20
     }
   ]

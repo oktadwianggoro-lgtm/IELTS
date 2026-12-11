@@ -12,9 +12,7 @@ import { registerAndLandOnDashboard } from "./helpers";
  */
 test.describe("Accessibility (axe-core)", () => {
   async function scan(page: import("@playwright/test").Page) {
-    const results = await new AxeBuilder({ page })
-      .withTags(["wcag2a", "wcag2aa"])
-      .analyze();
+    const results = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa"]).analyze();
     const serious = results.violations.filter(
       (v) => v.impact === "critical" || v.impact === "serious",
     );
@@ -45,5 +43,24 @@ test.describe("Accessibility (axe-core)", () => {
   test("dashboard (authenticated) has no critical/serious violations", async ({ page }) => {
     await registerAndLandOnDashboard(page, "a11y-dashboard");
     expect(await scan(page)).toEqual([]);
+  });
+
+  test("lesson page (redesigned in Fase 18) has no critical/serious violations", async ({
+    page,
+  }) => {
+    // STRAT-001 exercises every new piece at once: gradient hero, orange
+    // auto-links in a lettered list, tables, callouts and the references list.
+    await registerAndLandOnDashboard(page, "a11y-lesson");
+    await page.goto("/materi/PATH-TEST-STRATEGY/TEST-STRATEGY/STRAT-001");
+    await expect(page.getByRole("link", { name: "www.ielts.org" }).first()).toBeVisible();
+    const violations = await scan(page);
+    expect(violations, JSON.stringify(violations, null, 2)).toEqual([]);
+  });
+
+  test("module timeline page has no critical/serious violations", async ({ page }) => {
+    await registerAndLandOnDashboard(page, "a11y-module");
+    await page.goto("/materi/PATH-B2/B2-READING");
+    const violations = await scan(page);
+    expect(violations, JSON.stringify(violations, null, 2)).toEqual([]);
   });
 });

@@ -27,7 +27,7 @@
       {
         "correct": "Gap-fill (ONE WORD ONLY): teks berbunyi 'the decline of artisanal fisheries'. Jawaban: artisanal",
         "incorrect": "Jawaban: traditional (parafrase sendiri)",
-        "reason": "Untuk summary/gap-fill dari teks, kata harus diambil dari teks. Parafrase sendiri dianggap salah meskipun maknanya mirip."
+        "reason": "Jika instruksi meminta kata 'from the text/passage', kata harus disalin dari teks. Parafrase sendiri dianggap salah meskipun maknanya mirip. (Pada summary completion yang memakai kotak pilihan kata, Anda memilih dari kotak, bukan dari teks.)"
       },
       {
         "correct": "Statement: 'The project was funded by the government.' Teks: 'The project received public funding.' → TRUE, bukti: kalimat paragraf C baris 3.",
@@ -84,7 +84,7 @@
       },
       {
         "mistake": "Menulis parafrase sendiri di gap-fill.",
-        "correction": "Salin kata dari teks dengan ejaan persis.",
+        "correction": "Jika instruksi meminta kata dari teks, salin kata itu dengan ejaan persis.",
         "note": "Pelajar tingkat lanjut sering terlalu percaya diri dengan kosakata mereka sendiri."
       }
     ],
@@ -155,7 +155,7 @@
         "context": "The scheme was first piloted in three mid-sized towns in 2017. Its success there persuaded the ministry to extend it nationwide, including to remote villages, two years later."
       },
       "answerKey": "FALSE",
-      "explanation": "Teks menyatakan uji coba pertama dilakukan di 'three mid-sized towns' — bertentangan dengan 'rural areas'. Desa baru dimasukkan dua tahun kemudian.",
+      "explanation": "Teks menyatakan uji coba pertama dilakukan di 'three mid-sized towns' — bertentangan dengan 'rural areas'. Pengecohnya adalah 'remote villages': desa memang disebut, tetapi baru dimasukkan dua tahun kemudian, bukan pada uji coba pertama.",
       "evidence": "'The scheme was first piloted in three mid-sized towns in 2017.'",
       "topics": ["government-law"],
       "estimatedSeconds": 50
@@ -170,7 +170,7 @@
         "context": "The scheme was first piloted in three mid-sized towns in 2017. Its success there persuaded the ministry to extend it nationwide, including to remote villages, two years later."
       },
       "answerKey": "NOT GIVEN",
-      "explanation": "Alasan perluasan adalah 'its success'; teks tidak menyebut biaya atau alternatif sama sekali.",
+      "explanation": "Alasan perluasan adalah 'its success'; teks tidak menyebut biaya atau alternatif sama sekali. Jangan menjawab FALSE: teks tidak mengatakan bahwa skema itu lebih mahal — informasinya memang tidak ada.",
       "topics": ["government-law", "economy-business"],
       "estimatedSeconds": 50
     },
@@ -184,7 +184,7 @@
         "context": "While warming seas played some part, the team concluded that the principal driver of the collapse was the spread of industrial trawling, which replaced the small-scale methods local communities had used for generations."
       },
       "answerKey": "industrial",
-      "explanation": "'Principal driver' = 'mainly', dan metode yang dimaksud adalah 'industrial trawling'. Jawaban harus diambil dari teks; 'modern' atau 'commercial' salah meskipun maknanya dekat.",
+      "explanation": "'Principal driver' = 'mainly', dan metode yang dimaksud adalah 'industrial trawling'. Jawaban harus diambil dari teks; 'modern' atau 'commercial' salah meskipun maknanya dekat. 'Small-scale' adalah pengecoh: itu metode lama masyarakat lokal yang justru digantikan, bukan penyebab utama. 'Warming' juga salah karena hanya 'played some part'.",
       "evidence": "'...the principal driver of the collapse was the spread of industrial trawling...'",
       "wordLimit": 1,
       "topics": ["environment", "economy-business"],

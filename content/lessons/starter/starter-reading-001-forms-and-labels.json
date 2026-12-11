@@ -5,51 +5,111 @@
   "title": "Membaca Formulir, Label, dan Pengumuman Pendek",
   "level": "STARTER",
   "skill": "READING",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001"],
   "topics": ["personal-information"],
   "objectives": [
     "Memahami kata-kata umum pada formulir (name, address, date of birth, signature)",
     "Dapat menemukan informasi spesifik dari pengumuman pendek",
-    "Mengenali kata kunci penanda informasi penting (open, closed, free, required)"
+    "Mengenali kata kunci penanda informasi penting (open, closed, free, required, except)"
   ],
   "content": {
-    "explanationId": "Membaca dalam bahasa Inggris tidak selalu berarti membaca teks panjang. Di kehidupan sehari-hari maupun di awal pembelajaran IELTS Reading, kemampuan membaca formulir, label, dan pengumuman pendek dengan cepat adalah keterampilan dasar yang sangat penting. Fokusnya adalah menemukan informasi spesifik, bukan memahami setiap kata.",
-    "coreConcept": "'Scanning' means looking quickly for specific information (like a name or date), not reading every word. Common form words: 'Full Name', 'Date of Birth' (DOB), 'Address', 'Signature'. Common sign/notice words: 'Open', 'Closed', 'Free Entry', 'Required', 'Please wait here'.",
+    "explanationId": "Membaca dalam bahasa Inggris tidak selalu berarti membaca teks panjang. Setiap hari kita membaca teks pendek: **formulir** (form), **label** pada kemasan, dan **pengumuman** (notice/sign) di toko, kantor, atau stasiun. Untuk teks seperti ini, Anda tidak perlu memahami setiap kata. Anda cukup menemukan **informasi yang Anda butuhkan**.\n\nCara membaca ini disebut **scanning**: mata Anda bergerak cepat untuk mencari satu informasi, misalnya jam, tanggal, harga, atau nama. Contoh: Anda ingin tahu kapan toko buka. Anda tidak membaca semua tulisan; Anda langsung mencari kata 'Open' dan angka jam.\n\n**Formulir** memakai kata-kata yang selalu sama. Jika Anda hafal kata-kata ini, mengisi formulir menjadi mudah (lihat tabel). Hati-hati dengan **Date of Birth** (tanggal lahir, bukan umur) dan **Surname** (nama belakang/nama keluarga). Format tanggal juga berbeda: di Inggris dan Indonesia, 05/12/2000 = 5 Desember 2000, tetapi di Amerika = 12 Mei 2000. Jika ragu, tulis bulan dengan huruf: 5 December 2000.\n\n**Pengumuman** biasanya sangat pendek dan sering tanpa kalimat lengkap: 'Closed on Sundays', 'No entry', 'Staff only'. Perhatikan kata-kata kecil yang mengubah arti:\n- **not / no** (tidak / dilarang)\n- **except** (kecuali)\n- **only** (hanya)\n- **free** (gratis) vs **extra** (biaya tambahan)\n\nDi IELTS **General Training Reading**, bagian pertama berisi teks sehari-hari seperti pengumuman, iklan, dan jadwal. Soal **True/False/Not Given** juga sering muncul: TRUE = teks mengatakan hal yang sama; FALSE = teks mengatakan hal yang berlawanan; NOT GIVEN = teks tidak memberi informasi itu.",
+    "coreConcept": "Scanning = looking quickly for one piece of information (a time, a date, a name). You do not read every word.\nCommon form words: First name, Surname, Date of Birth, Address, Contact number, Signature.\nCommon notice words: Open, Closed, Free, No entry, Staff only, Required, except, only.\nTrue/False/Not Given:\n- TRUE = the text says the same thing\n- FALSE = the text says the opposite\n- NOT GIVEN = the text does not say",
     "examples": [
       {
-        "correct": "On a form, 'Date of Birth' means the day you were born, so you write a date like '12/05/2000'.",
-        "incorrect": "Writing your current age instead of a date for 'Date of Birth'.",
-        "reason": "'Date of Birth' meminta TANGGAL lahir, bukan umur sekarang — kesalahan umum pemula saat mengisi formulir."
+        "correct": "Date of Birth: 12/05/2000 (the day you were born)",
+        "incorrect": "Date of Birth: 24 (umur sekarang)",
+        "reason": "'Date of Birth' meminta TANGGAL lahir, bukan umur. Kolom umur biasanya ditulis 'Age'."
       },
       {
-        "correct": "A sign says 'Closed on Sundays' — this means the shop does NOT open on Sunday.",
-        "incorrect": "Mengira 'Closed on Sundays' berarti toko buka setiap hari termasuk Minggu.",
-        "reason": "'Closed on [hari]' secara spesifik menyebutkan kapan TUTUP, bukan kapan buka."
+        "correct": "A sign says 'Closed on Sundays'. → The shop does NOT open on Sunday.",
+        "incorrect": "→ The shop opens every day.",
+        "reason": "'Closed on [hari]' menyebutkan kapan toko TUTUP."
+      },
+      {
+        "correct": "Surname: Santoso / First name: Budi",
+        "incorrect": "Surname: Budi / First name: Santoso",
+        "reason": "'Surname' = nama belakang/nama keluarga. 'First name' = nama depan."
+      },
+      {
+        "correct": "A sign says 'Open every day except Monday'. → You cannot visit on Monday.",
+        "incorrect": "→ You can visit only on Monday.",
+        "reason": "'Except' berarti 'kecuali'. Jadi Senin adalah satu-satunya hari tutup."
+      }
+    ],
+    "realWorldExample": "Anda mendaftar di klinik. Formulirnya berisi: 'Surname / First name / Date of Birth / Contact number / Signature'. Di pintu ada pengumuman: 'Open Mon-Fri 8 a.m.-4 p.m. Closed on public holidays.' Dengan scanning, Anda tahu dalam beberapa detik: klinik buka Senin sampai Jumat, jam 8 pagi sampai 4 sore, dan tutup pada hari libur nasional.",
+    "ieltsExample": "Contoh gaya IELTS General Training Reading, bagian pertama (orisinal). Teks: 'SWIMMING POOL — Open daily 6 a.m.-8 p.m. Children under 10 must be with an adult. Towels are not provided.' Soal True/False/Not Given: 'Children under 10 can swim alone.' Jawaban: FALSE (teks berkata mereka harus bersama orang dewasa). 'The pool has a café.' Jawaban: NOT GIVEN (teks tidak menyebut kafe).",
+    "tables": [
+      {
+        "title": "Kata-kata umum pada formulir",
+        "headers": ["Kata di formulir", "Arti", "Contoh isi"],
+        "rows": [
+          ["First name / Given name", "nama depan", "Budi"],
+          ["Surname / Family name / Last name", "nama belakang / nama keluarga", "Santoso"],
+          ["Date of Birth (DOB)", "tanggal lahir", "5 December 2000"],
+          ["Age", "umur", "24"],
+          ["Nationality", "kewarganegaraan", "Indonesian"],
+          ["Address", "alamat", "12 Melati Street, Bandung"],
+          ["Contact number", "nomor telepon", "0812 3456 789"],
+          ["Signature", "tanda tangan", "(tanda tangan Anda)"],
+          ["Required / *", "wajib diisi", "-"]
+        ]
+      },
+      {
+        "title": "Kata-kata umum pada pengumuman",
+        "headers": ["Tulisan", "Arti"],
+        "rows": [
+          ["Open / Closed", "buka / tutup"],
+          ["No entry", "dilarang masuk"],
+          ["Staff only", "hanya untuk karyawan"],
+          ["Free entry / Admission free", "masuk gratis"],
+          ["Please wait here", "silakan menunggu di sini"],
+          ["Out of order", "rusak / tidak berfungsi"],
+          ["except", "kecuali"]
+        ]
       }
     ],
     "commonMistakes": [
       {
-        "mistake": "Membaca setiap kata pada formulir/pengumuman satu per satu dari awal, membuang banyak waktu.",
-        "correction": "Scan dulu untuk menemukan kata kunci yang relevan dengan pertanyaan, baru baca detailnya.",
-        "note": "Scanning adalah keterampilan yang akan terus dipakai di seluruh Reading Lab IELTS."
+        "mistake": "Membaca setiap kata dari awal sampai akhir, sehingga membuang banyak waktu.",
+        "correction": "Lihat dulu apa yang dicari, lalu scan untuk menemukan kata kunci itu.",
+        "note": "Scanning adalah keterampilan yang akan terus dipakai di semua bagian IELTS Reading."
       },
       {
-        "mistake": "Mengabaikan kata negasi kecil seperti 'not', 'closed', 'except'.",
-        "correction": "Kata-kata kecil ini sering mengubah makna kalimat secara total.",
-        "note": "'Open except Sundays' sangat berbeda artinya dengan 'Open on Sundays'."
+        "mistake": "Mengabaikan kata kecil seperti 'not', 'except', 'only'.",
+        "correction": "Baca kata-kata kecil ini dengan teliti, karena bisa membalik arti.",
+        "note": "'Open except Sundays' (tutup hari Minggu) sangat berbeda dengan 'Open on Sundays' (buka hari Minggu)."
+      },
+      {
+        "mistake": "Menulis nama lengkap atau nama depan di kolom 'Surname'.",
+        "correction": "Surname = nama belakang/nama keluarga saja. Jika Anda hanya punya satu nama, ikuti petunjuk di formulir atau tanyakan kepada petugas.",
+        "note": "Banyak orang Indonesia tidak punya nama keluarga, jadi kolom ini sering membingungkan."
+      },
+      {
+        "mistake": "Menjawab FALSE padahal teks tidak membahas informasi itu sama sekali.",
+        "correction": "Jika teks tidak menyebut informasi itu, jawabannya NOT GIVEN.",
+        "note": "FALSE hanya jika teks mengatakan hal yang berlawanan."
       }
     ],
-    "strategy": "Sebelum membaca detail, lihat dulu judul/konteks dokumen (formulir apa? pengumuman tentang apa?). Lalu cari kata kunci yang sesuai pertanyaan Anda, jangan baca semuanya dari awal sampai akhir.",
+    "strategy": "Langkah membaca formulir dan pengumuman:\n1. Lihat judul atau jenis teks: formulir apa? pengumuman tentang apa?\n2. Baca pertanyaan dan tentukan informasi yang dicari (jam, hari, harga, nama).\n3. Scan teks untuk menemukan kata kunci itu. Jangan baca semuanya.\n4. Baca kalimat di sekitar kata kunci dengan teliti, termasuk kata kecil (not, except, only).\n5. Untuk True/False/Not Given: sama = TRUE, berlawanan = FALSE, tidak disebut = NOT GIVEN.",
     "guidedPractice": [
       {
         "prompt": "Sebuah formulir meminta 'Full Name' dan 'Contact Number'. Apa yang harus Anda isi di masing-masing kolom?",
         "hint": "Full Name = nama lengkap, Contact Number = nomor telepon."
       },
       {
-        "prompt": "Tanda bertuliskan 'No entry after 9 PM'. Apa artinya?",
-        "hint": "Tidak boleh masuk setelah jam 9 malam."
+        "prompt": "Pengumuman bertuliskan 'No entry after 9 p.m.' Apakah Anda boleh masuk jam 10 malam?",
+        "hint": "'After 9 p.m.' = setelah jam 9 malam."
+      },
+      {
+        "prompt": "Di pintu tertulis 'Staff only'. Apakah tamu boleh masuk?",
+        "hint": "'Only' = hanya."
+      },
+      {
+        "prompt": "Teks: 'The museum is open every day.' Pernyataan: 'The museum has a shop.' TRUE, FALSE, atau NOT GIVEN?",
+        "hint": "Apakah teks menyebut toko?"
       }
     ],
     "independentPractice": [
@@ -58,19 +118,28 @@
         "difficulty": "easy"
       },
       {
-        "prompt": "Tuliskan 3 contoh pengumuman pendek (sign) yang mungkin Anda temui di tempat umum, dalam bahasa Inggris.",
+        "prompt": "Isi formulir sederhana ini tentang diri Anda dalam bahasa Inggris: First name, Surname, Date of Birth, Nationality, Address.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 contoh pengumuman pendek (sign) yang mungkin Anda lihat di tempat umum, dalam bahasa Inggris, beserta artinya.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis satu pengumuman pendek (3 baris) tentang jam buka sebuah toko. Lalu buat 3 pernyataan True/False/Not Given tentang pengumuman itu: satu TRUE, satu FALSE, dan satu NOT GIVEN.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Membaca formulir dan pengumuman pendek membutuhkan scanning (mencari informasi spesifik) bukan membaca kata per kata. Perhatikan kata kunci seperti 'closed', 'required', 'except' yang sering mengubah makna.",
+    "summary": "Formulir dan pengumuman dibaca dengan scanning: cari informasi yang dibutuhkan, jangan baca setiap kata. Hafalkan kata formulir (Surname, Date of Birth, Signature) dan kata pengumuman (Closed, No entry, Staff only). Perhatikan kata kecil seperti 'not', 'except', dan 'only'. Untuk True/False/Not Given: sama = TRUE, berlawanan = FALSE, tidak disebut = NOT GIVEN.",
     "checklist": [
-      "Saya memahami kata-kata umum pada formulir (name, address, date of birth)",
+      "Saya memahami kata-kata umum pada formulir (surname, date of birth, signature)",
       "Saya bisa menemukan informasi spesifik dari pengumuman pendek dengan cepat",
-      "Saya memperhatikan kata negasi kecil yang mengubah makna kalimat"
+      "Saya memperhatikan kata kecil seperti not, except, dan only",
+      "Saya tahu perbedaan TRUE, FALSE, dan NOT GIVEN"
     ],
-    "applicationTask": "Cari satu formulir berbahasa Inggris (bisa dari internet) dan identifikasi arti setiap kolom yang ada."
+    "applicationTask": "Cari satu formulir berbahasa Inggris (misalnya formulir pendaftaran hotel atau kursus di internet). Tulis arti setiap kolom. Lalu foto atau salin 2 pengumuman berbahasa Inggris di tempat umum dan tulis artinya dalam bahasa Indonesia."
   },
-  "sourceNotes": "Materi dan contoh formulir/pengumuman orisinal tim Success IELTS; tidak mengambil dari dokumen resmi manapun.",
+  "sourceNotes": "Materi dan contoh formulir/pengumuman orisinal tim Success IELTS; tidak mengambil dari buku atau dokumen resmi manapun.",
   "questions": [
     {
       "code": "STARTER-READING-001-Q1",
@@ -78,13 +147,13 @@
       "difficulty": 1,
       "prompt": { "text": "On a form, what should you write under 'Date of Birth'?" },
       "options": [
-        { "id": "A", "text": "Your current age" },
+        { "id": "A", "text": "Your age" },
         { "id": "B", "text": "The date you were born" },
         { "id": "C", "text": "Today's date" },
         { "id": "D", "text": "Your address" }
       ],
       "answerKey": "B",
-      "explanation": "'Date of Birth' meminta tanggal lahir, bukan umur sekarang.",
+      "explanation": "'Date of Birth' meminta tanggal lahir. Umur ditulis di kolom 'Age', bukan 'Date of Birth'. Tanggal hari ini juga bukan jawabannya.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -93,27 +162,29 @@
       "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 2,
       "prompt": {
-        "text": "A shop sign says: \"Open Monday to Saturday, Closed on Sundays.\" Statement: The shop is open every day.",
-        "instructions": "Tentukan apakah pernyataan ini True, False, atau Not Given berdasarkan tanda tersebut."
+        "text": "The shop is open every day.",
+        "context": "SHOP SIGN: Open Monday to Saturday. Closed on Sundays.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan tanda tersebut."
       },
       "answerKey": "FALSE",
-      "explanation": "Tanda secara eksplisit menyatakan toko tutup pada hari Minggu, jadi pernyataan 'buka setiap hari' adalah False.",
-      "topics": ["personal-information"],
+      "explanation": "Tanda itu berkata toko tutup hari Minggu. Ini berlawanan dengan 'open every day', jadi jawabannya FALSE (bukan NOT GIVEN, karena teks memang membahas hari buka).",
+      "topics": ["everyday-services"],
       "estimatedSeconds": 25
     },
     {
       "code": "STARTER-READING-001-Q3",
       "type": "SHORT_ANSWER",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
-        "text": "A sign says: \"No entry after 9 PM.\" What time is the last time you can enter?",
-        "instructions": "Jawab dengan jam."
+        "text": "Can you go into the building at 10 p.m.?",
+        "context": "SIGN: No entry after 9 p.m.",
+        "instructions": "Write YES or NO."
       },
-      "answerKey": "9 PM",
-      "acceptedAnswers": ["9pm", "9:00 PM", "nine PM", "before 9 PM", "just before 9 PM"],
-      "explanation": "'No entry AFTER 9 PM' berarti Anda masih bisa masuk SAMPAI jam 9 malam.",
-      "topics": ["personal-information"],
-      "estimatedSeconds": 25
+      "answerKey": "NO",
+      "acceptedAnswers": ["No, you can't", "No, you cannot"],
+      "explanation": "'No entry after 9 p.m.' berarti dilarang masuk setelah jam 9 malam. Jam 10 malam sudah lewat jam 9, jadi jawabannya NO.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
     },
     {
       "code": "STARTER-READING-001-Q4",
@@ -127,7 +198,7 @@
         { "id": "D", "text": "Date of Birth" }
       ],
       "answerKey": "C",
-      "explanation": "'Contact Number' adalah kolom untuk nomor telepon yang bisa dihubungi.",
+      "explanation": "'Contact Number' adalah kolom untuk nomor telepon yang bisa dihubungi. 'Signature' adalah tanda tangan, bukan nomor.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -136,13 +207,45 @@
       "type": "GAP_FILL",
       "difficulty": 2,
       "prompt": {
-        "text": "\"Free entry for children ____ accompanied by an adult.\" Which word best completes this, meaning a condition?",
-        "instructions": "Isi dengan satu kata."
+        "text": "Surname: ____",
+        "context": "Hello! My name is Rina Kusuma. Rina is my first name, and Kusuma is my family name.",
+        "instructions": "Isi kolom formulir dengan SATU kata."
       },
-      "answerKey": "if",
-      "acceptedAnswers": ["when"],
-      "explanation": "Kata 'if' (atau 'when') menandakan syarat: anak-anak masuk gratis JIKA/SAAT ditemani orang dewasa.",
+      "answerKey": "Kusuma",
+      "explanation": "'Surname' = nama keluarga/nama belakang. Teks berkata 'Kusuma is my family name', jadi jawabannya Kusuma. 'Rina' adalah first name (nama depan).",
       "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-READING-001-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Visitors can buy drinks in the library.",
+        "context": "CITY LIBRARY\nOpen every day except Monday, 9 a.m. - 5 p.m.\nEntry is free.\nPlease be quiet."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Pengumuman hanya membahas hari dan jam buka, biaya masuk, dan aturan untuk tenang. Tidak ada informasi tentang membeli minuman, jadi jawabannya NOT GIVEN (bukan FALSE).",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-READING-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "When is the library closed?",
+        "context": "CITY LIBRARY\nOpen every day except Monday, 9 a.m. - 5 p.m.\nEntry is free.\nPlease be quiet."
+      },
+      "options": [
+        { "id": "A", "text": "On Monday" },
+        { "id": "B", "text": "On Sunday" },
+        { "id": "C", "text": "Every day" },
+        { "id": "D", "text": "Only at 9 a.m." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Every day except Monday' = setiap hari kecuali Senin. Jadi perpustakaan tutup hari Senin. Hari Minggu buka, karena tidak disebut sebagai pengecualian.",
+      "topics": ["everyday-services"],
       "estimatedSeconds": 20
     }
   ]

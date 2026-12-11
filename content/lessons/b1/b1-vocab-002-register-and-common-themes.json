@@ -17,7 +17,7 @@
     "Menghindari campuran register yang membuat tulisan terdengar tidak konsisten"
   ],
   "content": {
-    "explanationId": "Register adalah tingkat keformalan bahasa. Dalam Bahasa Indonesia kita juga mengenalnya: kepada teman kita bilang 'gue nggak bisa dateng', kepada dosen kita menulis 'Mohon maaf, saya tidak dapat hadir'. Bahasa Inggris pun sama. Pilihan register yang tepat menunjukkan bahwa Anda paham konteks, dan inilah salah satu hal yang dinilai di Lexical Resource IELTS.\n\nDi IELTS, register yang dibutuhkan berbeda-beda:\n- **Writing Task 2 dan Task 1 Academic**: formal/akademik. Hindari kontraksi (don't → do not), phrasal verb santai (get rid of → eliminate), dan kata slang (kids, stuff, a lot of → many/a great deal of).\n- **Writing Task 1 General Training (surat)**: tergantung penerima. Surat ke perusahaan = formal; ke rekan kerja atau tetangga = semi-formal; ke teman = informal.\n- **Speaking**: semi-formal hingga informal yang alami. Bahasa yang terlalu kaku ('Furthermore, I would like to elucidate...') justru terdengar seperti hafalan.\n\nCiri-ciri bahasa formal dalam Writing: kata yang lebih presisi berasal dari Latin (increase, obtain, require, sufficient), bentuk pasif dan impersonal ('It is widely believed that...'), tanpa kontraksi, dan tanpa pertanyaan retoris berlebihan. Bahasa informal biasanya memakai phrasal verb (put up with, find out), kontraksi, kata emosional (awesome, terrible), dan sapaan langsung ke pembaca ('you know').\n\nSelain register, Anda perlu kosakata tema. IELTS sering mengangkat topik environment, work, crime, government, transport, dan media. Pelajari kosakata tema ini dalam bentuk **collocation** (pasangan kata yang alami), misalnya 'reduce carbon emissions', 'commit a crime', 'impose a fine', 'ease traffic congestion', 'spread misinformation'. Collocation membuat tulisan terdengar natural dan membantu Anda mengenali paraphrase di Listening dan Reading.\n\nKesalahan umum di level ini adalah **mencampur register**: satu paragraf formal tiba-tiba diselipi 'Plus, it's super bad for the planet.' Penguji akan melihat ketidakkonsistenan ini. Biasakan untuk menentukan register sebelum menulis, lalu pertahankan register itu sampai akhir."
+    "explanationId": "Register adalah tingkat keformalan bahasa. Dalam Bahasa Indonesia kita juga mengenalnya: kepada teman kita bilang 'gue nggak bisa dateng', kepada dosen kita menulis 'Mohon maaf, saya tidak dapat hadir'. Bahasa Inggris pun sama. Pilihan register yang tepat menunjukkan bahwa Anda paham konteks, dan inilah salah satu hal yang dinilai di Lexical Resource IELTS.\n\nDi IELTS, register yang dibutuhkan berbeda-beda:\n- **Writing Task 2 dan Task 1 Academic**: formal/akademik. Hindari kontraksi (don't → do not), phrasal verb santai (get rid of → eliminate), serta kata informal atau slang (kids → children, stuff → things/items, a lot of → many/a great deal of).\n- **Writing Task 1 General Training (surat)**: tergantung penerima. Surat ke perusahaan = formal; ke rekan kerja atau tetangga = semi-formal; ke teman = informal.\n- **Speaking**: semi-formal hingga informal yang alami. Bahasa yang terlalu kaku ('Furthermore, I would like to elucidate...') justru terdengar seperti hafalan.\n\nCiri-ciri bahasa formal dalam Writing: kata yang lebih presisi berasal dari Latin (increase, obtain, require, sufficient), bentuk pasif dan impersonal ('It is widely believed that...'), tanpa kontraksi, dan tanpa pertanyaan retoris berlebihan. Bahasa informal biasanya memakai phrasal verb (put up with, find out), kontraksi, kata emosional (awesome, terrible), dan sapaan langsung ke pembaca ('you know').\n\nSelain register, Anda perlu kosakata tema. IELTS sering mengangkat topik environment, work, crime, government, transport, dan media. Pelajari kosakata tema ini dalam bentuk **collocation** (pasangan kata yang alami), misalnya 'reduce carbon emissions', 'commit a crime', 'impose a fine', 'ease traffic congestion', 'spread misinformation'. Collocation membuat tulisan terdengar natural dan membantu Anda mengenali paraphrase di Listening dan Reading.\n\nKesalahan umum di level ini adalah **mencampur register**: satu paragraf formal tiba-tiba diselipi 'Plus, it's super bad for the planet.' Penguji akan melihat ketidakkonsistenan ini. Biasakan untuk menentukan register sebelum menulis, lalu pertahankan register itu sampai akhir."
 ,
     "coreConcept": "Register = level of formality.\n- Formal (Task 2, Task 1 Academic, formal letters): no contractions, precise single-word verbs (investigate, reduce, obtain), impersonal structures (It is argued that...), no slang.\n- Semi-formal (letters to colleagues/neighbours, Speaking): polite, some contractions, some phrasal verbs.\n- Informal (letters to friends): contractions, phrasal verbs, idioms, direct address.\nInformal → Formal: a lot of → a large number of/a great deal of; get → obtain/receive; kids → children; big → significant; find out → discover; cut down on → reduce; think → believe/consider.\nLearn theme vocabulary as collocations: reduce emissions, commit a crime, impose a penalty, ease congestion, spread misinformation.",
     "examples": [
@@ -170,15 +170,13 @@
       "difficulty": 3,
       "prompt": {
         "text": "Rewrite in formal style: \"The government should cut down on the money it spends on stuff like roads.\"",
-        "instructions": "Ganti 'cut down on' dan 'stuff like' dengan ekspresi formal."
+        "instructions": "Mulai dengan 'The government should reduce its spending on...'. Ganti 'stuff like roads' dengan frasa formal yang memakai kata INFRASTRUCTURE dan SUCH AS."
       },
       "answerKey": "The government should reduce its spending on infrastructure such as roads.",
       "acceptedAnswers": [
-        "The government should reduce the amount of money it spends on infrastructure such as roads.",
-        "The government should reduce its spending on things such as roads.",
-        "The government should decrease its spending on infrastructure such as roads."
+        "The government should reduce its spending on infrastructure, such as roads."
       ],
-      "explanation": "'Cut down on' → 'reduce/decrease'; 'stuff like' → 'such as'. Kata 'infrastructure' membuat kalimat lebih presisi.",
+      "explanation": "'Cut down on the money it spends on' → 'reduce its spending on'; 'stuff like' → 'such as'. Kata 'infrastructure' (jalan, jembatan, dll.) menggantikan 'stuff' yang terlalu informal dan tidak presisi.",
       "topics": ["government-law"],
       "estimatedSeconds": 50
     },
@@ -216,19 +214,19 @@
     },
     {
       "code": "B1-VOCAB-002-Q6",
-      "type": "ERROR_CORRECTION",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 3,
       "prompt": {
-        "text": "Find and fix the register problem in this essay sentence: \"Social media platforms spread misinformation, and it's a big deal.\"",
-        "instructions": "Ubah bagian informal menjadi formal."
+        "text": "This essay sentence has a register problem: \"Social media platforms spread misinformation, and it's a big deal.\" Which revision is best for a Task 2 essay?"
       },
-      "answerKey": "Social media platforms spread misinformation, and this is a serious problem.",
-      "acceptedAnswers": [
-        "Social media platforms spread misinformation, which is a serious problem.",
-        "Social media platforms spread misinformation, and this is a significant problem.",
-        "Social media platforms spread misinformation, and it is a serious problem."
+      "options": [
+        { "id": "A", "text": "Social media platforms spread misinformation, and it's a huge deal." },
+        { "id": "B", "text": "Social media platforms spread misinformation, and this is a serious problem." },
+        { "id": "C", "text": "Social media platforms spread misinformation, and it is a big deal, you know." },
+        { "id": "D", "text": "Social media platforms spread misinformation, and that's really bad." }
       ],
-      "explanation": "'It's' (kontraksi) dan 'a big deal' (informal) diganti dengan 'this is/it is a serious/significant problem'.",
+      "answerKey": "B",
+      "explanation": "B menghapus kontraksi ('it's') dan mengganti ungkapan informal 'a big deal' dengan 'a serious problem'. A masih memakai kontraksi dan 'deal' yang informal, C menambahkan 'you know' yang khas bahasa lisan, dan D memakai kontraksi serta 'really bad' yang terlalu santai.",
       "topics": ["media"],
       "estimatedSeconds": 45
     },

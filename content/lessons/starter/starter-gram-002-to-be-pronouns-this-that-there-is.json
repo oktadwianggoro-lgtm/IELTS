@@ -16,7 +16,7 @@
     "Memakai there is/there are untuk menyebut sesuatu yang ada di suatu tempat"
   ],
   "content": {
-    "explanationId": "Dalam Bahasa Indonesia kita bisa berkata 'Saya guru' atau 'Rumahnya besar' tanpa kata kerja. Dalam Bahasa Inggris, kalimat seperti itu **wajib** punya kata kerja. Untuk kalimat yang menjelaskan siapa, apa, di mana, atau bagaimana sesuatu, kata kerjanya adalah verb **'to be'**: am, is, atau are. Jadi 'Saya guru' menjadi 'I am a teacher', dan 'Rumahnya besar' menjadi 'The house is big'.\n\nBentuk 'to be' bergantung pada subjeknya. Subjek biasanya berupa kata ganti (pronoun):\n- I → am\n- he, she, it (satu orang/benda) → is\n- you, we, they (banyak, atau 'you') → are\nBentuk pendek (contraction) sangat umum dalam percakapan: I'm, you're, he's, she's, it's, we're, they're. Untuk negatif, tambahkan **not** setelah am/is/are (I'm not, she isn't, they aren't). Untuk pertanyaan, pindahkan am/is/are ke depan: 'Are you a student?' 'Is she at home?'\n\nUntuk menunjuk benda, kita memakai **this/that/these/those**. Bedanya ada pada dua hal: jarak (dekat atau jauh) dan jumlah (satu atau banyak). This (ini, satu, dekat), that (itu, satu, jauh), these (ini, banyak, dekat), those (itu, banyak, jauh). Bahasa Indonesia tidak membedakan jumlah di sini, jadi perhatikan baik-baik: 'these book' salah, yang benar 'these books'.\n\nTerakhir, **there is/there are** berarti 'ada' (sesuatu ada di suatu tempat). Pakai **there is** untuk satu benda atau benda tak terhitung, dan **there are** untuk banyak benda: 'There is a bed in my room.' 'There are two windows.' Jangan pakai 'have' untuk arti ini: 'In my room have a bed' adalah terjemahan langsung dari Bahasa Indonesia dan salah.\n\nTopik ini sangat penting untuk IELTS. Di Speaking Part 1 Anda akan menjelaskan diri, rumah, dan kota Anda. Di Writing, kesalahan kecil seperti 'she are' atau hilangnya 'is' langsung menurunkan nilai Grammatical Range and Accuracy.",
+    "explanationId": "Dalam Bahasa Indonesia kita bisa berkata 'Saya guru' atau 'Rumahnya besar' tanpa kata kerja. Dalam Bahasa Inggris, kalimat seperti itu **wajib** punya kata kerja. Untuk kalimat yang menjelaskan siapa, apa, di mana, atau bagaimana sesuatu, kata kerjanya adalah verb **'to be'**: am, is, atau are. Jadi 'Saya guru' menjadi 'I am a teacher', dan 'Rumahnya besar' menjadi 'The house is big'.\n\nBentuk 'to be' bergantung pada subjeknya. Subjek biasanya berupa kata ganti (pronoun):\n- I → am\n- he, she, it (satu orang/benda) → is\n- you, we, they (banyak, atau 'you') → are\nBentuk pendek (contraction) sangat umum dalam percakapan: I'm, you're, he's, she's, it's, we're, they're. Untuk negatif, tambahkan **not** setelah am/is/are (I'm not, she isn't, they aren't). Untuk pertanyaan, pindahkan am/is/are ke depan: 'Are you a student?' 'Is she at home?'\n\nUntuk menunjuk benda, kita memakai **this/that/these/those**. Bedanya ada pada dua hal: jarak (dekat atau jauh) dan jumlah (satu atau banyak). This (ini, satu, dekat), that (itu, satu, jauh), these (ini, banyak, dekat), those (itu, banyak, jauh). Bahasa Indonesia tidak membedakan jumlah di sini, jadi perhatikan baik-baik: 'these book' salah, yang benar 'these books'.\n\nTerakhir, **there is/there are** berarti 'ada' (sesuatu ada di suatu tempat). Pakai **there is** untuk satu benda atau benda tak terhitung, dan **there are** untuk banyak benda: 'There is a bed in my room.' 'There are two windows.' Jangan pakai 'have' untuk arti ini: 'In my room have a bed' adalah terjemahan langsung dari Bahasa Indonesia dan salah.\n\nTopik ini sangat penting untuk IELTS. Di Speaking Part 1 Anda akan menjelaskan diri, rumah, dan kota Anda. Di Writing, kesalahan kecil seperti 'she are' atau hilangnya 'is' bisa menurunkan nilai Grammatical Range and Accuracy, terutama jika sering terjadi.",
     "coreConcept": "Subject + be + noun/adjective/place:\n- I am (I'm) / He, She, It is (he's) / You, We, They are (we're)\n- Negative: am not, is not (isn't), are not (aren't)\n- Question: Am I...? Is she...? Are they...?\nDemonstratives: this (one, near), that (one, far), these (many, near), those (many, far).\nExistence: There is + singular/uncountable noun; There are + plural noun.",
     "examples": [
       {
@@ -160,7 +160,7 @@
         { "id": "D", "text": "be" }
       ],
       "answerKey": "C",
-      "explanation": "'My parents' adalah dua orang (jamak), jadi memakai 'are'.",
+      "explanation": "'My parents' adalah dua orang (jamak), jadi memakai 'are'. 'Am' hanya untuk 'I', dan 'is' hanya untuk satu orang/benda. 'Be' adalah bentuk dasar dan tidak dipakai di sini.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -173,7 +173,7 @@
         "instructions": "Isi dengan satu kata: is atau are."
       },
       "answerKey": "are",
-      "explanation": "'Two bedrooms' jamak, jadi 'there are'.",
+      "explanation": "'Two bedrooms' jamak (lebih dari satu), jadi 'there are'. 'There is' hanya untuk satu benda, mis. 'There is one bedroom.'",
       "topics": ["cities-housing"],
       "estimatedSeconds": 15
     },
@@ -203,7 +203,7 @@
         { "id": "D", "text": "These shoe are nice." }
       ],
       "answerKey": "B",
-      "explanation": "Banyak benda (shoes) dan jauh → 'those', dengan kata kerja 'are'.",
+      "explanation": "Banyak benda (shoes) dan jauh → 'those', dengan kata kerja 'are'. 'This' dan 'that' hanya untuk satu benda, jadi A dan C salah. D salah karena 'these' untuk benda yang dekat, dan 'shoe' seharusnya jamak (shoes).",
       "topics": ["everyday-services"],
       "estimatedSeconds": 20
     },
@@ -230,7 +230,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "There is a big market in my city.",
-      "acceptedAnswers": ["There is a big market in my city", "There's a big market in my city.", "In my city there is a big market.", "In my city, there is a big market."],
+      "acceptedAnswers": ["There is a big market in my city", "There's a big market in my city.", "In my city there is a big market.", "In my city, there is a big market.", "There's a big market in my city", "In my city there's a big market.", "In my city, there's a big market.", "In my city there is a big market", "In my city, there is a big market"],
       "explanation": "Arti 'ada' dalam Bahasa Inggris memakai 'there is/there are', bukan 'have'. Satu market → 'there is'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
@@ -244,8 +244,8 @@
         "instructions": "Tulis jawaban pendek negatif."
       },
       "answerKey": "No, I'm not.",
-      "acceptedAnswers": ["No, I'm not", "No, I am not.", "No, I am not"],
-      "explanation": "Jawaban pendek untuk 'Are you...?' memakai 'I am': 'No, I'm not.'",
+      "acceptedAnswers": ["No, I'm not", "No, I am not.", "No, I am not", "No I'm not.", "No I'm not", "No I am not"],
+      "explanation": "Jawaban pendek untuk 'Are you...?' memakai 'I am': 'No, I'm not.' Jangan menulis 'No, I amn't' (bentuk ini tidak ada) atau 'No, I don't' (pertanyaan memakai 'are', bukan 'do').",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     }

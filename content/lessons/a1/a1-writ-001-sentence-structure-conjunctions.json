@@ -16,7 +16,7 @@
     "Memakai tanda baca yang tepat sebelum konjungsi"
   ],
   "content": {
-    "explanationId": "Kalimat bahasa Inggris punya urutan yang cukup tetap: **Subject + Verb + Object (S-V-O)**. Subjek adalah pelaku (I, my sister, the students), verb adalah kata kerja (play, eat, is), dan object adalah sesuatu yang dikenai pekerjaan (football, rice, English). Contoh: 'My brother (S) plays (V) football (O).' Setelah object, kita bisa menambah keterangan tempat dan waktu: '...in the park every Sunday.'\n\nBahasa Indonesia sering membolehkan kalimat tanpa kata kerja, misalnya 'Saya guru' atau 'Rumah saya besar'. Dalam bahasa Inggris, **setiap kalimat wajib punya kata kerja**. Jika tidak ada kata kerja lain, pakai to be: 'I am a teacher.' 'My house is big.' Selain itu, bahasa Inggris tidak boleh menghilangkan subjek: tulis 'It is hot today', bukan 'Is hot today'.\n\nSetelah bisa menulis kalimat sederhana dengan benar, langkah berikutnya adalah menggabungkan dua kalimat dengan **konjungsi (conjunction)**. Lima konjungsi dasar:\n- **and** → menambah informasi yang sejalan\n- **but** → menunjukkan kontras/perbedaan\n- **or** → memberi pilihan\n- **because** → memberi alasan (sebab)\n- **so** → menunjukkan hasil (akibat)\n\nPerhatikan perbedaan **because** dan **so**. 'I was tired, so I went to bed.' (lelah → akibatnya tidur). 'I went to bed because I was tired.' (tidur ← sebabnya lelah). Keduanya benar, tetapi arah logikanya berlawanan. Jangan memakai because dan so dalam satu kalimat yang sama, karena dalam bahasa Inggris ini salah (berbeda dengan 'karena… maka…' dalam bahasa Indonesia).\n\nUntuk IELTS Writing, kalimat yang benar dan tergabung dengan rapi akan membantu nilai **Grammatical Range and Accuracy** dan **Coherence and Cohesion**. Di level A1, targetnya bukan kalimat panjang dan rumit, melainkan kalimat yang selalu lengkap (ada S dan V) dan terhubung dengan logis.",
+    "explanationId": "Kalimat bahasa Inggris punya urutan yang cukup tetap: **Subject + Verb + Object (S-V-O)**. Subjek adalah pelaku (I, my sister, the students), verb adalah kata kerja (play, eat, is), dan object adalah sesuatu yang dikenai pekerjaan (football, rice, English). Contoh: 'My brother (S) plays (V) football (O).' Setelah object, kita bisa menambah keterangan tempat dan waktu: '...in the park every Sunday.'\n\nBahasa Indonesia sering membolehkan kalimat tanpa kata kerja, misalnya 'Saya guru' atau 'Rumah saya besar'. Dalam bahasa Inggris, **setiap kalimat wajib punya kata kerja**. Jika tidak ada kata kerja lain, pakai to be: 'I am a teacher.' 'My house is big.' Selain itu, bahasa Inggris tidak boleh menghilangkan subjek: tulis 'It is hot today', bukan 'Is hot today'.\n\nSetelah bisa menulis kalimat sederhana dengan benar, langkah berikutnya adalah menggabungkan dua kalimat dengan **konjungsi (conjunction)**. Lima konjungsi dasar:\n- **and** → menambah informasi yang sejalan\n- **but** → menunjukkan kontras/perbedaan\n- **or** → memberi pilihan\n- **because** → memberi alasan (sebab)\n- **so** → menunjukkan hasil (akibat)\n\nPerhatikan perbedaan **because** dan **so**. 'I was tired, so I went to bed.' (lelah → akibatnya tidur). 'I went to bed because I was tired.' (tidur ← sebabnya lelah). Keduanya benar, tetapi arah logikanya berlawanan. Jangan memakai because dan so sekaligus untuk menghubungkan sebab dan akibat yang sama ('Because I was tired, so I went to bed' salah), walaupun dalam bahasa Indonesia 'karena… maka…' terdengar wajar.\n\nUntuk IELTS Writing, kalimat yang benar dan tergabung dengan rapi akan membantu nilai **Grammatical Range and Accuracy** dan **Coherence and Cohesion**. Di level A1, targetnya bukan kalimat panjang dan rumit, melainkan kalimat yang selalu lengkap (ada S dan V) dan terhubung dengan logis.",
     "coreConcept": "Basic sentence: Subject + Verb + Object (+ place + time).\n- My sister reads books in her room every night.\nEvery sentence needs a subject AND a verb. No other verb? Use be: She is a nurse.\nJoin two sentences with a conjunction:\n- and (add), but (contrast), or (choice), because (reason), so (result)\n- Use a comma before 'but' and 'so' when they join two full sentences: I like tea, but I don't like coffee.",
     "examples": [
       {
@@ -179,7 +179,7 @@
         "instructions": "Isi dengan satu konjungsi: and, but, or, because, so."
       },
       "answerKey": "but",
-      "explanation": "Ingin membeli tetapi terlalu mahal adalah kontras, jadi memakai 'but'.",
+      "explanation": "Ingin membeli tetapi terlalu mahal adalah kontras, jadi memakai 'but'. 'So' dan 'because' tidak logis di sini, dan 'and' tidak menunjukkan pertentangan.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -192,7 +192,7 @@
         "instructions": "Isi dengan satu konjungsi: and, but, or, because, so."
       },
       "answerKey": "so",
-      "explanation": "Terlambat masuk kelas adalah akibat dari ketinggalan bus, jadi memakai 'so'.",
+      "explanation": "Terlambat masuk kelas adalah akibat dari ketinggalan bus, jadi memakai 'so'. 'Because' membalik logikanya (terlambat bukan sebab ketinggalan bus), dan 'and' hanya menambah informasi tanpa menunjukkan hubungan sebab-akibat.",
       "topics": ["education"],
       "estimatedSeconds": 20
     },
@@ -211,7 +211,7 @@
         "I was tired, so I went to bed early",
         "I went to bed early because I was tired."
       ],
-      "explanation": "'Because' dan 'so' tidak boleh dipakai bersamaan. Hapus salah satunya.",
+      "explanation": "'Because' dan 'so' tidak boleh dipakai bersamaan untuk sebab-akibat yang sama. Hapus salah satunya: 'Because I was tired, I went to bed early' atau 'I was tired, so I went to bed early'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
     },

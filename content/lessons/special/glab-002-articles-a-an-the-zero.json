@@ -91,9 +91,9 @@
         "note": "'Government' (pemerintah negara tertentu) butuh 'the'; setelah 'more' noun yang dapat dihitung harus jamak."
       },
       {
-        "mistake": "She is the best student in class. Indonesia is a one of the largest countries.",
-        "correction": "She is the best student in the class. Indonesia is one of the largest countries.",
-        "note": "'one of the + plural' tidak memakai 'a' di depannya; kelas yang jelas dari konteks memakai 'the'."
+        "mistake": "She is best student in her class. Indonesia is a one of the largest countries.",
+        "correction": "She is the best student in her class. Indonesia is one of the largest countries.",
+        "note": "Superlatif wajib memakai 'the' (the best); pola 'one of the + noun jamak' tidak memakai 'a' di depannya."
       }
     ],
     "strategy": "1. Tanyakan: apakah noun ini dapat dihitung (countable)?\n2. Jika countable dan tunggal → wajib ada a/an, the, atau determiner lain (my, this).\n3. Tanyakan: apakah pendengar tahu benda mana yang dimaksud? Ya → the. Tidak → a/an.\n4. Jika jamak atau uncountable dengan makna umum → tanpa artikel.\n5. Untuk a/an, ucapkan katanya dalam hati dan dengarkan bunyi pertamanya.\n6. Saat mengecek esai Writing, lingkari semua noun tunggal dan periksa artikelnya satu per satu.",

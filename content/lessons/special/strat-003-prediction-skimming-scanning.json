@@ -87,7 +87,7 @@
       {
         "mistake": "Menulis jawaban pertama yang terdengar di Listening padahal pembicara kemudian meralatnya.",
         "correction": "Tunggu sampai pembicara selesai; perhatikan kata seperti 'actually', 'sorry, I mean', 'no, wait'.",
-        "note": "Ralat (distractor) adalah jebakan paling umum di Listening Section 1."
+        "note": "Ralat (distractor) adalah jebakan paling umum di Listening Part 1."
       },
       {
         "mistake": "Menjawab NOT GIVEN padahal teks jelas bertentangan dengan pernyataan.",
@@ -152,7 +152,7 @@
         { "id": "D", "text": "Reading slowly from the beginning" }
       ],
       "answerKey": "B",
-      "explanation": "Scanning dipakai untuk mencari informasi spesifik seperti tanggal, angka, atau nama.",
+      "explanation": "Scanning dipakai untuk mencari informasi spesifik seperti tanggal, angka, atau nama. Skimming (A) hanya menangkap ide utama, sedangkan menerjemahkan atau membaca pelan dari awal (C, D) membuang waktu.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
     },
@@ -210,7 +210,7 @@
         "instructions": "Write A NUMBER (time)."
       },
       "answerKey": "10:45",
-      "acceptedAnswers": ["10.45", "10:45 am", "10.45 am", "ten forty-five", "10:45am"],
+      "acceptedAnswers": ["10.45", "10:45 am", "10.45 am", "ten forty-five", "10:45am", "10.45am"],
       "explanation": "Pembicara meralat waktu awal (10:15) menjadi 10:45. Jawaban pertama adalah distractor.",
       "topics": ["test-strategy", "health"],
       "estimatedSeconds": 30
@@ -243,7 +243,7 @@
         "instructions": "Tulis satu kata dalam Bahasa Inggris."
       },
       "answerKey": "increase",
-      "acceptedAnswers": ["rise", "up", "increases", "go up", "goes up"],
+      "acceptedAnswers": ["rise", "up", "increases", "rises", "increasing", "rising", "go up", "goes up"],
       "explanation": "Panah ke atas dipakai untuk menyatakan kenaikan (increase/rise).",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20

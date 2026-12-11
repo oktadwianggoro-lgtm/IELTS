@@ -82,7 +82,7 @@
         "note": "Biasanya pembicara memperkenalkan diri atau saling menyebut nama di 20 detik pertama."
       }
     ],
-    "strategy": "1. Gunakan waktu membaca untuk menggarisbawahi: SIAPA (nama/peran) dan JENIS pertanyaan (opinion, reason, agree, decide).\n2. Parafrase cepat setiap opsi di kepala (A = terlalu kecil, B = masalah tak terduga, C = mengonfirmasi).\n3. Saat mendengar, catat simbol cepat: ✓ (setuju), ✗ (menolak), ? (ragu) di samping opsi.\n4. Waspadai kata kontras dan perubahan pikiran; jawab berdasarkan posisi akhir.\n5. Untuk soal 'agree', pastikan KEDUA pembicara menyatakan setuju.\n6. Jika terlewat satu soal, segera pindah ke soal berikutnya agar tidak kehilangan dua sekaligus.",
+    "strategy": "1. Gunakan waktu membaca untuk menggarisbawahi: SIAPA (nama/peran) dan JENIS pertanyaan (opinion, reason, agree, decide).\n2. Parafrase cepat setiap opsi di kepala (A = terlalu kecil, B = masalah tak terduga, C = mengonfirmasi).\n3. Saat mendengar, catat simbol cepat: ✓ (setuju), ✗ (menolak), ? (ragu) di samping opsi.\n4. Waspadai kata kontras dan perubahan pikiran; jawab berdasarkan posisi akhir.\n5. Untuk soal 'agree', pastikan KEDUA pembicara menyatakan setuju.\n6. Audio hanya diputar SEKALI. Jika terlewat satu soal, segera pindah ke soal berikutnya agar tidak kehilangan dua sekaligus.",
     "guidedPractice": [
       {
         "prompt": "Apa sikap pembicara? 'The lecture was informative, I'll give it that, but I could hardly stay awake.'",
@@ -214,16 +214,20 @@
     },
     {
       "code": "B2-LIST-001-Q6",
-      "type": "SHORT_ANSWER",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 3,
       "prompt": {
-        "text": "What does Sara imply about the lab? Answer in NO MORE THAN THREE WORDS.",
+        "text": "What does Sara imply about Joe's suggestion?",
         "context": "Joe: \"Let's run the experiment in Lab 2 on Monday.\" Sara: \"Well, Lab 2 is where the first-years have their induction all Monday morning…\""
       },
-      "answerKey": "it is busy",
-      "acceptedAnswers": ["it's busy", "it is occupied", "it's not available", "not available", "busy", "occupied", "it is unavailable", "unavailable"],
-      "wordLimit": 3,
-      "explanation": "Sara tidak menolak secara langsung, tetapi menyiratkan bahwa Lab 2 sedang dipakai (tidak tersedia) pada Senin pagi.",
+      "options": [
+        { "id": "A", "text": "Lab 2 is the best place for the experiment." },
+        { "id": "B", "text": "Lab 2 will probably not be available on Monday morning." },
+        { "id": "C", "text": "The first-years should help with the experiment." },
+        { "id": "D", "text": "The experiment should be cancelled." }
+      ],
+      "answerKey": "B",
+      "explanation": "Sara tidak menolak secara langsung, tetapi dengan menyebut bahwa mahasiswa baru memakai Lab 2 sepanjang Senin pagi, ia menyiratkan lab itu tidak tersedia (sebaiknya pilih waktu/tempat lain). C memakai kata 'first-years' dari audio tetapi maknanya tidak disebut; D terlalu ekstrem — ia hanya keberatan dengan waktunya, bukan eksperimennya.",
       "topics": ["education", "science"],
       "estimatedSeconds": 40
     }

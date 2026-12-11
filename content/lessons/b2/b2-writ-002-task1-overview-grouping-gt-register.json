@@ -17,7 +17,7 @@
     "Menjaga register yang konsisten (formal, semi-formal, informal) dalam surat Task 1 General Training"
   ],
   "content": {
-    "explanationId": "Di Task 1 Academic, deskriptor Task Achievement band 6 menuntut 'an overview with information appropriately selected', dan band 7 menuntut 'a clear overview of main trends, differences or stages'. Tanpa overview, skor Task Achievement Anda kemungkinan besar tertahan di band 5 — sebagus apa pun tata bahasanya. **Overview** adalah 1-2 kalimat yang menjawab pertanyaan: 'Kalau saya hanya boleh menyampaikan dua hal paling penting dari grafik ini, apa itu?' Overview tidak memuat angka detail; cukup tren umum, nilai tertinggi/terendah, atau perubahan terbesar.\n\nSetiap jenis visual punya pola overview yang khas:\n- **Line graph**: arah tren keseluruhan + garis yang paling menonjol ('Overall, all three countries saw rising car ownership, with China showing by far the steepest growth').\n- **Bar chart / table**: kategori tertinggi-terendah dan perbandingan kunci.\n- **Pie chart**: komponen terbesar dan perubahan proporsi jika ada dua tahun.\n- **Process**: jumlah tahap, awal dan akhir ('The process consists of six stages, beginning with… and ending with…'); atau apakah prosesnya siklus.\n- **Map**: perubahan terbesar secara umum ('The village became far more urbanised, with farmland replaced by housing and roads').\n\n**Grouping** berarti mengelompokkan data ke dalam dua body paragraph dengan logika yang jelas, bukan mendeskripsikan setiap angka satu per satu dari kiri ke kanan. Kelompokkan berdasarkan kesamaan tren (yang naik vs yang turun), periode waktu (sebelum vs sesudah titik tertentu), kategori (laki-laki vs perempuan), atau area peta (utara vs selatan). Pilih angka yang mendukung pola, jangan semua angka.\n\nUntuk **Task 1 General Training**, tantangannya adalah **register**. Soal akan menyebut penerima: teman (informal), manajer/pemilik properti yang Anda kenal (semi-formal), atau perusahaan/dewan kota yang tidak Anda kenal (formal). Kesalahan umum penutur Indonesia adalah mencampur register: membuka dengan 'Dear Sir or Madam' lalu menulis 'Hey, guess what!', atau sebaliknya menulis surat ke teman dengan 'I am writing to inform you that…'. Pemeriksa menilai konsistensi nada dari salam pembuka, isi, sampai penutup.",
+    "explanationId": "Di Task 1 Academic, kriteria Task Achievement secara garis besar mengharapkan overview dengan informasi yang dipilih secara tepat di band 6, dan overview yang jelas tentang tren, perbedaan, atau tahapan utama di band 7. Tanpa overview yang jelas, skor Task Achievement Anda sulit naik melewati sekitar band 5 — sebagus apa pun tata bahasanya. **Overview** adalah 1-2 kalimat yang menjawab pertanyaan: 'Kalau saya hanya boleh menyampaikan dua hal paling penting dari grafik ini, apa itu?' Overview tidak memuat angka detail; cukup tren umum, nilai tertinggi/terendah, atau perubahan terbesar.\n\nSetiap jenis visual punya pola overview yang khas:\n- **Line graph**: arah tren keseluruhan + garis yang paling menonjol ('Overall, all three countries saw rising car ownership, with China showing by far the steepest growth').\n- **Bar chart / table**: kategori tertinggi-terendah dan perbandingan kunci.\n- **Pie chart**: komponen terbesar dan perubahan proporsi jika ada dua tahun.\n- **Process**: jumlah tahap, awal dan akhir ('The process consists of six stages, beginning with… and ending with…'); atau apakah prosesnya siklus.\n- **Map**: perubahan terbesar secara umum ('The village became far more urbanised, with farmland replaced by housing and roads').\n\n**Grouping** berarti mengelompokkan data ke dalam dua body paragraph dengan logika yang jelas, bukan mendeskripsikan setiap angka satu per satu dari kiri ke kanan. Kelompokkan berdasarkan kesamaan tren (yang naik vs yang turun), periode waktu (sebelum vs sesudah titik tertentu), kategori (laki-laki vs perempuan), atau area peta (utara vs selatan). Pilih angka yang mendukung pola, jangan semua angka.\n\nUntuk **Task 1 General Training**, tantangannya adalah **register**. Soal akan menyebut penerima: teman (informal), manajer/pemilik properti yang Anda kenal (semi-formal), atau perusahaan/dewan kota yang tidak Anda kenal (formal). Kesalahan umum penutur Indonesia adalah mencampur register: membuka dengan 'Dear Sir or Madam' lalu menulis 'Hey, guess what!', atau sebaliknya menulis surat ke teman dengan 'I am writing to inform you that…'. Pemeriksa menilai konsistensi nada dari salam pembuka, isi, sampai penutup.",
     "coreConcept": "Academic Task 1 structure (150-190 words):\n- Introduction: paraphrase what the visual shows (1 sentence).\n- Overview: 1-2 sentences on the main trends/differences/stages; no detailed numbers.\n- Body 1 & 2: grouped data with selected figures and comparisons.\nGrouping logic: similar trends / time periods / categories / map areas.\nGT Task 1 register:\n- Formal: Dear Sir or Madam, … Yours faithfully. No contractions, indirect requests.\n- Semi-formal: Dear Mr Tan, … Kind regards / Yours sincerely. Polite but warmer.\n- Informal: Hi Rina, … Best wishes / See you soon. Contractions, phrasal verbs, friendly tone.",
     "examples": [
       {
@@ -187,14 +187,17 @@
       "difficulty": 3,
       "prompt": {
         "text": "Rewrite this request in a formal register for a letter to a company: \"Can you send me a new one ASAP?\"",
-        "instructions": "Mulai dengan 'I would be grateful if…'"
+        "instructions": "Mulai dengan 'I would be grateful if you could…'. Ganti 'a new one' dengan 'a replacement' dan 'ASAP' dengan frasa formal yang lengkap."
       },
       "answerKey": "I would be grateful if you could send me a replacement as soon as possible.",
       "acceptedAnswers": [
         "I would be grateful if you could send me a replacement as soon as possible",
         "I would be grateful if you could send me a new one as soon as possible.",
         "I would be grateful if you could send a replacement as soon as possible.",
-        "I would be grateful if you could send me a replacement at your earliest convenience."
+        "I would be grateful if you could send me a replacement at your earliest convenience.",
+        "I would be grateful if you could send a replacement at your earliest convenience.",
+        "I would be grateful if you could please send me a replacement as soon as possible.",
+        "I would be grateful if you could send me a replacement as quickly as possible."
       ],
       "explanation": "Register formal: permintaan tidak langsung ('I would be grateful if you could'), kata yang lebih formal ('replacement'), dan tanpa singkatan 'ASAP'.",
       "topics": ["everyday-services"],
@@ -237,20 +240,20 @@
     },
     {
       "code": "B2-WRIT-002-Q7",
-      "type": "ERROR_CORRECTION",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 3,
       "prompt": {
-        "text": "This sentence is from a letter to a close friend and sounds too formal. Rewrite it informally: \"I am writing to inform you that I will be unable to attend your birthday celebration.\"",
-        "instructions": "Tulis satu kalimat informal."
+        "text": "This sentence is from a letter to a close friend and sounds too formal: \"I am writing to inform you that I will be unable to attend your birthday celebration.\" Which is the best informal version?",
+        "instructions": "Pilih versi yang paling sesuai untuk surat kepada sahabat."
       },
-      "answerKey": "I'm really sorry, but I can't make it to your birthday party.",
-      "acceptedAnswers": [
-        "I'm so sorry, but I can't come to your birthday party.",
-        "Sorry, but I won't be able to make it to your birthday party.",
-        "I'm really sorry but I can't come to your birthday party.",
-        "I'm afraid I can't make it to your birthday party."
+      "options": [
+        { "id": "A", "text": "I regret to inform you that I shall be unable to attend your celebration." },
+        { "id": "B", "text": "I'm really sorry, but I can't make it to your birthday party." },
+        { "id": "C", "text": "Hey, no party for me, too busy lol." },
+        { "id": "D", "text": "Please be advised that my attendance at your party is not possible." }
       ],
-      "explanation": "Register informal: kontraksi (I'm, can't), ungkapan akrab (make it), dan kata sehari-hari (party). Variasi lain yang bernada akrab juga dapat diterima.",
+      "answerKey": "B",
+      "explanation": "B memakai register informal yang tetap sopan: kontraksi (I'm, can't), ungkapan akrab (make it), dan kata sehari-hari (party). A dan D masih sangat formal (regret to inform, shall, please be advised). C terlalu santai dan tidak sopan — singkatan chat seperti 'lol' tidak cocok bahkan untuk surat informal di IELTS.",
       "topics": ["personal-information"],
       "estimatedSeconds": 45
     }

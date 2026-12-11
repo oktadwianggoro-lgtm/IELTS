@@ -27,8 +27,8 @@
       },
       {
         "correct": "I'm going to take the IELTS test in March. I've already booked it.",
-        "incorrect": "I will take the IELTS test in March. I've already booked it.",
-        "reason": "Rencana yang sudah diputuskan sebelumnya (sudah dipesan) lebih tepat dengan 'be going to' atau present continuous."
+        "incorrect": "I'm going to taking the IELTS test in March. I've already booked it.",
+        "reason": "Rencana yang sudah diputuskan sebelumnya (sudah dipesan) memakai 'be going to', dan setelah 'going to' kata kerjanya selalu V1 (take), bukan V-ing."
       },
       {
         "correct": "You should drink more water.",
@@ -41,9 +41,9 @@
         "reason": "Modal tidak pernah ditambah -s, bahkan untuk he/she/it."
       },
       {
-        "correct": "If you mix red and white, you get pink.",
-        "incorrect": "If you mix red and white, you will got pink.",
-        "reason": "Fakta yang selalu benar memakai zero conditional (present + present). Selain itu, 'will' harus diikuti V1, bukan V2."
+        "correct": "If water gets very cold, it turns into ice.",
+        "incorrect": "If water get very cold, it turn into ice.",
+        "reason": "Fakta yang selalu benar memakai zero conditional (present simple + present simple). Karena subjeknya tunggal (water / it), kata kerja present simple wajib ditambah -s: gets, turns."
       }
     ],
     "realWorldExample": "Merencanakan akhir pekan dengan teman lewat chat: 'I'm meeting Dina at the library on Saturday morning. We're going to practise speaking together. If you're free, you could join us! I'll send you the location.' — empat fungsi masa depan dalam satu pesan.",
@@ -92,7 +92,7 @@
       },
       {
         "mistake": "You must to study harder. / He shoulds study.",
-        "correction": "You should study harder. / He should study.",
+        "correction": "You must study harder. / He should study.",
         "note": "Modal tidak memakai 'to' setelahnya dan tidak ditambah -s untuk orang ketiga tunggal."
       },
       {
@@ -161,7 +161,7 @@
         { "id": "D", "text": "If it sunny, we will go to the beach." }
       ],
       "answerKey": "B",
-      "explanation": "First conditional: If + present simple ('is'), will + V1 ('will go'). Tidak ada 'will' di klausa if.",
+      "explanation": "First conditional: If + present simple ('is'), will + V1 ('will go'). Tidak ada 'will' di klausa if, jadi A salah. C salah urutan kata, dan D kehilangan 'is' (kalimat bahasa Inggris wajib punya kata kerja).",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 25
     },
@@ -177,7 +177,7 @@
         { "id": "D", "text": "should" }
       ],
       "answerKey": "B",
-      "explanation": "Prediksi berdasarkan bukti yang terlihat sekarang (awan gelap) memakai 'be going to'.",
+      "explanation": "Prediksi berdasarkan bukti yang terlihat sekarang (awan gelap) memakai 'be going to'. 'Will' (A) lebih cocok untuk prediksi berdasarkan pendapat ('I think it will rain tomorrow'), bukan bukti di depan mata. 'Is raining to' tidak ada dalam bahasa Inggris, dan 'should' berarti saran, bukan prediksi.",
       "topics": ["environment"],
       "estimatedSeconds": 20
     },
@@ -190,7 +190,7 @@
         "instructions": "Tulis bentuk kata kerja yang tepat."
       },
       "answerKey": "melts",
-      "explanation": "Fakta umum yang selalu benar → zero conditional: present simple di kedua klausa. Subjek 'it' → 'melts'.",
+      "explanation": "Fakta umum yang selalu benar → zero conditional: present simple di kedua klausa. Subjek 'it' → 'melts' (jangan lupa -s). 'Will melt' kurang tepat karena ini fakta umum, bukan kemungkinan di masa depan.",
       "topics": ["science"],
       "estimatedSeconds": 20
     },
@@ -220,7 +220,7 @@
         { "id": "D", "text": "If I see the doctor, I feel better." }
       ],
       "answerKey": "B",
-      "explanation": "Janji temu pribadi dengan waktu yang sudah pasti paling alami memakai present continuous: 'I'm seeing the doctor at 10 a.m. tomorrow.'",
+      "explanation": "Janji temu pribadi dengan waktu yang sudah pasti paling alami memakai present continuous: 'I'm seeing the doctor at 10 a.m. tomorrow.' A adalah keputusan/pendapat tanpa jadwal, C hanya kemungkinan tanpa waktu pasti, dan D adalah zero conditional (kebiasaan), bukan janji temu.",
       "topics": ["health"],
       "estimatedSeconds": 25
     },
@@ -229,12 +229,11 @@
       "type": "SENTENCE_TRANSFORMATION",
       "difficulty": 3,
       "prompt": {
-        "text": "Rewrite with 'unless': \"If you don't book early, you won't get a cheap ticket.\" → ____ you book early, you won't get a cheap ticket.",
-        "instructions": "Tulis satu kata yang hilang."
+        "text": "Rewrite with 'unless': \"If you don't book early, you won't get a cheap ticket.\" → Unless ____, you won't get a cheap ticket.",
+        "instructions": "Tulis tiga kata yang hilang."
       },
-      "answerKey": "Unless",
-      "acceptedAnswers": ["unless"],
-      "explanation": "'Unless' berarti 'if… not', sehingga 'If you don't book early' = 'Unless you book early'.",
+      "answerKey": "you book early",
+      "explanation": "'Unless' sudah berarti 'if… not', sehingga 'If you don't book early' = 'Unless you book early'. Jangan menulis 'you don't book early' — 'unless' + negatif menghasilkan makna ganda negatif yang salah.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 25
     },
@@ -248,7 +247,7 @@
       },
       "answerKey": "will",
       "acceptedAnswers": ["'ll"],
-      "explanation": "B baru memutuskan membantu saat itu juga (keputusan spontan/tawaran) → will.",
+      "explanation": "B baru memutuskan membantu saat itu juga (keputusan spontan/tawaran) → will. 'Am going to' kurang tepat karena B tidak merencanakannya sebelumnya.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     }

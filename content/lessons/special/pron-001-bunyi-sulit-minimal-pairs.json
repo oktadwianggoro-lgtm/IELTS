@@ -217,7 +217,7 @@
         "instructions": "Tulis simbol bunyi, misalnya /s/."
       },
       "answerKey": "/ɪz/",
-      "acceptedAnswers": ["ɪz", "/iz/", "iz", "/əz/"],
+      "acceptedAnswers": ["ɪz", "/iz/", "iz", "/əz/", "əz"],
       "explanation": "Setelah bunyi /tʃ/, akhiran -es dibaca /ɪz/ dan menambah satu suku kata.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 30

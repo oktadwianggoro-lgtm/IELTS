@@ -5,7 +5,7 @@
   "title": "Alphabet dan Spelling: Mengeja Nama, Tempat, dan Email",
   "level": "STARTER",
   "skill": "GRAMMAR",
-  "estimatedMinutes": 15,
+  "estimatedMinutes": 20,
   "order": 0,
   "prerequisites": [],
   "topics": ["personal-information"],
@@ -15,62 +15,128 @@
     "Memahami kapan diminta untuk 'spell' sesuatu dalam percakapan"
   ],
   "content": {
-    "explanationId": "Dalam bahasa Inggris, setiap huruf alfabet memiliki nama sendiri saat diucapkan satu per satu — ini disebut 'spelling' (mengeja). Kemampuan mengeja sangat penting di tahap awal belajar karena sering dipakai untuk menyebutkan nama, alamat email, atau kode referensi, baik dalam percakapan sehari-hari maupun pada bagian awal tes IELTS Listening.",
-    "coreConcept": "The English alphabet has 26 letters, from A to Z. Each letter has its own name, which is often different from how it looks in writing (for example, the letter 'W' is pronounced 'double-u', not 'wuh'). When we say a word letter-by-letter, we are 'spelling' it. Example: 'My name is Budi. That's B-U-D-I.'",
+    "explanationId": "Bahasa Inggris memakai 26 huruf yang sama dengan Bahasa Indonesia (A sampai Z). Tetapi **nama hurufnya berbeda**. Contoh: huruf A dibaca 'ei', huruf E dibaca 'i', dan huruf I dibaca 'ai'. Menyebut kata huruf demi huruf disebut **spelling** (mengeja). Contoh: 'My name is Budi. That's B-U-D-I.'\n\nKapan Anda perlu mengeja? Sangat sering:\n- saat menyebut nama Anda di hotel, bank, atau klinik\n- saat memberi alamat email lewat telepon\n- saat orang lain tidak yakin cara menulis nama jalan atau kota Anda\nKalimat yang sering Anda dengar: **'Can you spell that, please?'** atau **'How do you spell your name?'** Artinya: tolong sebutkan hurufnya satu per satu.\n\nCara mudah mengingat nama huruf adalah mengelompokkan huruf yang bunyinya mirip (lihat tabel di bawah). Huruf yang paling sering salah bagi orang Indonesia adalah **A, E, I** (huruf vokal), **G dan J**, serta **H** (dibaca 'eic', bukan 'ha'). Untuk dua huruf yang sama berurutan, orang sering berkata **'double'**: 'double L' = LL, 'double O' = OO.\n\nUntuk email, simbol juga punya nama: **@ = 'at'**, **. = 'dot'**, **_ = 'underscore'**, **- = 'dash'** atau 'hyphen'. Jadi budi.s@gmail.com dibaca 'budi dot s at gmail dot com'.\n\nMengapa ini penting untuk IELTS? Di **Listening Part 1**, pembicara sering mengeja nama orang atau nama jalan, dan Anda harus menulisnya. Audio hanya diputar **satu kali**, dan satu huruf yang salah membuat jawaban salah. Jadi kuasai nama huruf sejak sekarang.",
+    "coreConcept": "The English alphabet has 26 letters (A-Z). Each letter has a name:\n- A (ei), E (i), I (ai), O (ou), U (yu)\n- G (ji) and J (jei) are different!\n- H (eic), R (ar), W (double-u), Y (wai), Z (zed in British English, zee in American English)\nTo spell = to say a word letter by letter: 'Budi. That's B-U-D-I.'\nTwo same letters together: 'double L' = LL.\nEmail: @ = at, . = dot, _ = underscore.",
     "examples": [
       {
         "correct": "Could you spell your surname, please? — Yes, it's T-A-N-A-K-A.",
         "incorrect": "Could you spell your surname, please? — Tanaka.",
-        "reason": "Permintaan 'spell' berarti diminta mengeja huruf demi huruf, bukan mengucapkan kata secara utuh."
+        "reason": "'Spell' berarti menyebut huruf satu per satu, bukan mengucapkan kata secara utuh."
       },
       {
-        "correct": "My email is budi dot s at gmail dot com — B-U-D-I, DOT, S.",
-        "incorrect": "My email is budi.s@gmail.com (diucapkan cepat sebagai satu kata tanpa dieja).",
-        "reason": "Saat memberikan informasi lisan seperti alamat email, huruf dan simbol perlu disebut satu per satu agar jelas didengar, terutama lewat telepon atau rekaman audio."
+        "correct": "My email is budi.s@gmail.com. That's B-U-D-I, dot, S, at gmail dot com.",
+        "incorrect": "My email is budisgmailcom. (diucapkan cepat tanpa 'dot' dan 'at')",
+        "reason": "Simbol dalam email harus disebut: '.' = dot, '@' = at. Tanpa itu, pendengar tidak tahu cara menulisnya."
+      },
+      {
+        "correct": "My name is Gita. That's G-I-T-A. (G dibaca 'ji', I dibaca 'ai')",
+        "incorrect": "My name is Gita. That's 'ge-i-te-a'. (dibaca seperti alfabet Indonesia)",
+        "reason": "Jika Anda memakai nama huruf Indonesia, penutur bahasa Inggris akan menulis huruf yang salah."
+      },
+      {
+        "correct": "My street is Mill Road. That's M-I-double L.",
+        "incorrect": "My street is Mill Road. That's M-I-L.",
+        "reason": "'Mill' punya dua huruf L. Sebut 'double L' atau 'L-L' agar tidak ada huruf yang hilang."
+      }
+    ],
+    "realWorldExample": "Anda memesan kamar hotel lewat telepon. Resepsionis bertanya: 'What's your surname, please?' Anda menjawab: 'Wibowo.' Ia bertanya lagi: 'Sorry, can you spell that?' Anda menjawab: 'W-I-B-O-W-O.' (dibaca: dabel-yu, ai, bi, ou, dabel-yu, ou). Karena Anda mengeja dengan nama huruf bahasa Inggris, ia menulis nama Anda dengan benar.",
+    "ieltsExample": "Contoh gaya IELTS Listening Part 1 (orisinal). Anda mendengar: 'Can I have your name?' — 'Yes, it's Sarah Lowe. That's L-O-W-E.' Di lembar soal tertulis: Surname: ________. Jawaban yang benar: LOWE. Jika Anda menulis 'Low' atau 'Lowi', jawaban dinilai salah. (Di IELTS, Anda boleh menulis jawaban dengan huruf kapital semua.)",
+    "tables": [
+      {
+        "title": "Kelompok huruf menurut bunyi namanya",
+        "headers": ["Bunyi (kira-kira)", "Huruf", "Catatan"],
+        "rows": [
+          ["ei (seperti 'day')", "A, H, J, K", "H = 'eic', J = 'jei', K = 'kei'"],
+          ["i panjang (seperti 'see')", "B, C, D, E, G, P, T, V", "E = 'i', G = 'ji'"],
+          ["e pendek (seperti 'bed')", "F, L, M, N, S, X", "dibaca 'ef', 'el', 'em', 'en', 'es', 'eks'"],
+          ["ai (seperti 'my')", "I, Y", "I = 'ai', Y = 'wai'"],
+          ["ou (seperti 'go')", "O", "dalam nomor telepon, 0 juga sering dibaca 'oh'"],
+          ["yu (seperti 'you')", "Q, U, W", "Q = 'kyu', U = 'yu', W = 'dabel-yu'"],
+          ["ar (seperti 'car')", "R", "hati-hati: bunyinya mirip huruf 'A' dalam bahasa Indonesia"],
+          ["zed / zi", "Z", "'zed' (Inggris), 'zee' (Amerika)"]
+        ]
+      },
+      {
+        "title": "Simbol dalam email dan alamat",
+        "headers": ["Simbol", "Dibaca", "Contoh"],
+        "rows": [
+          ["@", "at", "rina@mail.com = rina at mail dot com"],
+          [".", "dot", "ali.k = ali dot k"],
+          ["_", "underscore", "dewi_99 = dewi underscore nine nine"],
+          ["-", "dash / hyphen", "budi-s = budi dash s"],
+          ["LL, SS, EE", "double L, double S, double E", "Hill = H-I-double L"]
+        ]
       }
     ],
     "commonMistakes": [
       {
-        "mistake": "Melafalkan huruf 'E' seperti bunyi 'e' pada kata Indonesia 'elang'.",
-        "correction": "Dalam bahasa Inggris, huruf 'E' dilafalkan /iː/, seperti pada kata 'easy'.",
-        "note": "Perbedaan pelafalan ini sering membuat ejaan nama sulit dipahami oleh penutur asli."
+        "mistake": "Membaca huruf 'E' seperti 'e' dalam bahasa Indonesia (seperti pada kata 'enak').",
+        "correction": "Dalam bahasa Inggris, huruf 'E' dibaca 'i' (/iː/), seperti pada kata 'easy'.",
+        "note": "Karena itu, orang Inggris bisa menulis 'A' saat Anda menyebut 'e'. Nama Anda jadi salah tulis."
       },
       {
-        "mistake": "Melafalkan huruf 'I' seperti huruf 'E' dalam bahasa Indonesia.",
-        "correction": "Huruf 'I' dalam bahasa Inggris dilafalkan /aɪ/, seperti pada kata 'eye'.",
-        "note": "Huruf I dan E paling sering tertukar oleh pemula."
+        "mistake": "Membaca huruf 'I' seperti 'i' dalam bahasa Indonesia.",
+        "correction": "Huruf 'I' dibaca 'ai' (/aɪ/), seperti kata 'eye' (mata).",
+        "note": "E dan I paling sering tertukar oleh pemula. Ingat: E = 'i', I = 'ai'."
+      },
+      {
+        "mistake": "Membaca 'G' sebagai 'ge' dan 'J' sebagai 'je' seperti alfabet Indonesia.",
+        "correction": "G dibaca 'ji' (/dʒiː/), J dibaca 'jei' (/dʒeɪ/).",
+        "note": "Nama seperti Joko dan Gita sering salah tulis karena dua huruf ini."
+      },
+      {
+        "mistake": "Membaca 'H' sebagai 'ha'.",
+        "correction": "H dibaca 'eic' (/eɪtʃ/).",
+        "note": "'Ha' tidak dikenal sebagai nama huruf dalam bahasa Inggris."
       }
     ],
-    "strategy": "Saat listening meminta Anda mencatat nama atau kode, dengarkan baik-baik huruf yang bunyinya mirip dan sering tertukar (B/P, M/N, S/F), lalu tuliskan huruf besar persis seperti yang diucapkan tanpa menambah atau mengurangi.",
+    "strategy": "Cara berlatih mengeja:\n1. Pelajari nama huruf per kelompok bunyi (lihat tabel), bukan dari A sampai Z sekaligus.\n2. Latih mengeja nama Anda, nama kota, dan email Anda setiap hari sampai lancar.\n3. Saat mengeja, beri jeda kecil di antara huruf dan pakai 'double' untuk huruf ganda.\n4. Saat mendengar ejaan, tulis setiap huruf langsung. Jangan menunggu sampai kata selesai.\n5. Hati-hati dengan pasangan yang mirip: E/I, G/J, A/R, B/P/V, M/N.",
     "guidedPractice": [
       {
         "prompt": "Ejakan nama depan Anda menggunakan nama huruf bahasa Inggris.",
-        "hint": "Contoh: 'Budi' = B-U-D-I"
+        "hint": "Contoh: 'Budi' = B-U-D-I (bi, yu, di, ai)."
       },
       {
         "prompt": "Ejakan nama kota tempat tinggal Anda.",
-        "hint": "Ingat: huruf 'J' dibaca /dʒeɪ/, bukan seperti 'J' dalam bahasa Indonesia."
+        "hint": "Ingat: huruf 'J' dibaca 'jei', bukan 'je'."
+      },
+      {
+        "prompt": "Bagaimana cara mengeja 'Anna'?",
+        "hint": "A-double N-A."
+      },
+      {
+        "prompt": "Bacakan alamat email ini dengan keras: siti_r@mail.com",
+        "hint": "siti underscore r at mail dot com."
       }
     ],
     "independentPractice": [
       {
-        "prompt": "Tuliskan ejaan alamat email Anda dalam bahasa Inggris, termasuk kata 'dot' dan 'at'.",
+        "prompt": "Tulis cara membaca alamat email Anda dalam bahasa Inggris, termasuk kata 'dot' dan 'at'.",
         "difficulty": "easy"
       },
       {
-        "prompt": "Tuliskan ejaan nama lengkap dan nomor rumah Anda seolah-olah sedang didiktekan lewat telepon.",
+        "prompt": "Ejakan nama lengkap Anda (nama depan dan nama belakang) dengan keras, seolah-olah sedang menelepon hotel. Rekam dan dengarkan.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman mengeja 5 nama atau kata secara acak. Tulis setiap huruf yang Anda dengar, lalu cocokkan hasilnya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ejakan nama jalan rumah Anda dan nama 3 anggota keluarga tanpa melihat tabel.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Alphabet bahasa Inggris memiliki 26 huruf, masing-masing dengan pelafalan sendiri yang sering berbeda dari bahasa Indonesia. Spelling (mengeja) adalah keterampilan dasar yang penting untuk menyebutkan nama, alamat, dan email dengan jelas.",
+    "summary": "Bahasa Inggris memakai 26 huruf yang sama, tetapi nama hurufnya berbeda dari bahasa Indonesia. Ingat yang sering salah: A = 'ei', E = 'i', I = 'ai', G = 'ji', J = 'jei', H = 'eic'. Pakai 'double' untuk huruf ganda, dan 'at', 'dot', 'underscore' untuk email. Kemampuan ini penting di kehidupan sehari-hari dan di IELTS Listening Part 1.",
     "checklist": [
-      "Saya bisa menyebutkan 26 huruf alphabet dengan pelafalan yang benar",
+      "Saya bisa menyebutkan 26 huruf alphabet dengan nama huruf bahasa Inggris",
+      "Saya bisa membedakan E/I dan G/J saat mengeja",
       "Saya bisa mengeja nama dan alamat email saya sendiri",
-      "Saya memahami kapan diminta untuk 'spell' sesuatu"
+      "Saya tahu arti 'double L', 'at', dan 'dot'"
     ],
-    "applicationTask": "Latih mengeja nama lengkap, alamat, dan email Anda sampai lancar tanpa ragu, lalu minta teman mendengarkan dan menuliskannya."
+    "applicationTask": "Latih mengeja nama lengkap, nama jalan, dan email Anda sampai lancar. Lalu bacakan kepada teman atau keluarga. Minta mereka menulis apa yang mereka dengar. Apakah hasilnya sama persis?"
   },
-  "sourceNotes": "Materi disusun orisinal oleh tim Success IELTS untuk level Starter/Pre-A1; tidak mengambil teks dari buku atau tes resmi manapun.",
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
   "questions": [
     {
       "code": "STARTER-GRAM-001-Q1",
@@ -80,11 +146,11 @@
       "options": [
         { "id": "A", "text": "E" },
         { "id": "B", "text": "I" },
-        { "id": "C", "text": "Y" },
+        { "id": "C", "text": "H" },
         { "id": "D", "text": "A" }
       ],
       "answerKey": "B",
-      "explanation": "Huruf 'I' dilafalkan /aɪ/, persis seperti kata 'eye'. Huruf 'E' dilafalkan /iː/, bukan /aɪ/.",
+      "explanation": "Huruf 'I' dibaca 'ai' (/aɪ/), sama seperti kata 'eye'. Huruf 'E' dibaca 'i', huruf 'A' dibaca 'ei', dan huruf 'H' dibaca 'eic'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -100,35 +166,34 @@
         { "id": "D", "text": "Smithe" }
       ],
       "answerKey": "A",
-      "explanation": "S-M-I-T-H dieja huruf demi huruf menjadi 'Smith'.",
+      "explanation": "Hurufnya S-M-I-T-H, jadi 'Smith'. 'Smyth' memakai Y (bukan I), 'Smitt' tidak punya H, dan 'Smithe' punya huruf E tambahan.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
     {
       "code": "STARTER-GRAM-001-Q3",
       "type": "SHORT_ANSWER",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
-        "text": "Spell the word \"CAT\" using English letter names.",
+        "text": "Spell the word \"CAT\" letter by letter.",
         "instructions": "Tulis huruf dipisahkan tanda hubung, contoh: A-B-C"
       },
       "answerKey": "C-A-T",
-      "acceptedAnswers": ["c-a-t", "C A T", "c a t"],
-      "explanation": "Kata 'CAT' terdiri dari huruf C, A, T — dieja C-A-T.",
+      "acceptedAnswers": ["C A T", "C, A, T", "C-A-T."],
+      "explanation": "Kata 'CAT' terdiri dari huruf C, A, T, jadi dieja C-A-T (dibaca: si, ei, ti).",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
     },
     {
       "code": "STARTER-GRAM-001-Q4",
       "type": "GAP_FILL",
-      "difficulty": 2,
+      "difficulty": 1,
       "prompt": {
-        "text": "Could you ____ your name, please?",
+        "text": "Could you ____ your name, please? — Yes, it's R-I-N-A.",
         "instructions": "Lengkapi dengan satu kata yang berarti 'mengeja'."
       },
       "answerKey": "spell",
-      "acceptedAnswers": ["Spell"],
-      "explanation": "'Spell' adalah kata kerja yang berarti menyebutkan huruf satu per satu dari sebuah kata.",
+      "explanation": "'Spell' adalah kata kerja yang berarti menyebutkan huruf satu per satu. Jawabannya (R-I-N-A) menunjukkan bahwa orang itu sedang mengeja.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
     },
@@ -137,19 +202,44 @@
       "type": "ORDERING",
       "difficulty": 2,
       "prompt": {
-        "text": "Put these letters into correct alphabetical order.",
-        "instructions": "Urutkan dari yang paling awal ke paling akhir dalam alfabet."
+        "text": "Put these names in alphabetical order (A to Z): (A) Maya (B) Dewi (C) Rudi (D) Agus",
+        "instructions": "Tulis urutan huruf pilihan, mis. C, A, B, D."
       },
-      "options": [
-        { "id": "opt1", "text": "D" },
-        { "id": "opt2", "text": "B" },
-        { "id": "opt3", "text": "C" },
-        { "id": "opt4", "text": "A" }
-      ],
-      "answerKey": ["opt4", "opt2", "opt3", "opt1"],
-      "explanation": "Urutan alfabet dimulai dari A, B, C, D — sehingga urutan yang benar adalah A-B-C-D.",
+      "answerKey": "D-B-A-C",
+      "acceptedAnswers": ["D, B, A, C", "DBAC", "D B A C"],
+      "explanation": "Lihat huruf pertama setiap nama: Agus (A), Dewi (D), Maya (M), Rudi (R). Urutan A-Z: Agus (D), Dewi (B), Maya (A), Rudi (C). Jadi jawabannya D, B, A, C.",
       "topics": ["personal-information"],
-      "estimatedSeconds": 25
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STARTER-GRAM-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which letter has the name 'jay' (/dʒeɪ/)?" },
+      "options": [
+        { "id": "A", "text": "G" },
+        { "id": "B", "text": "J" },
+        { "id": "C", "text": "Y" },
+        { "id": "D", "text": "A" }
+      ],
+      "answerKey": "B",
+      "explanation": "J dibaca 'jei' (/dʒeɪ/). Pilihan yang menjebak adalah G, yang dibaca 'ji' (/dʒiː/). Y dibaca 'wai' dan A dibaca 'ei'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-GRAM-001-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Write the email address you hear.",
+        "context": "Transcript: 'My email is rina dot k at mail dot com.'",
+        "instructions": "Tulis alamat email lengkap dengan simbolnya."
+      },
+      "answerKey": "rina.k@mail.com",
+      "explanation": "'Dot' = titik (.) dan 'at' = @. Jadi 'rina dot k at mail dot com' ditulis rina.k@mail.com.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
     }
   ]
 }

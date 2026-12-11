@@ -16,7 +16,7 @@
     "Menulis tanggal dari ucapan seperti 'the twenty-first of March'"
   ],
   "content": {
-    "explanationId": "Di IELTS Listening Section 1, hampir selalu ada jawaban berupa angka: nomor telepon, harga, waktu, tanggal, atau jumlah orang. Jawaban ini terlihat mudah, tetapi banyak peserta kehilangan poin karena salah mendengar 13 dan 30, atau 15 dan 50. Satu digit yang salah berarti jawabannya salah seluruhnya.\n\nPerbedaan **-teen** dan **-ty** ada pada dua hal:\n1. **Tekanan**: angka -teen ditekan di belakang (thir-TEEN, four-TEEN, fif-TEEN), sedangkan angka -ty ditekan di depan (THIR-ty, FOR-ty, FIF-ty).\n2. **Bunyi akhir**: -teen punya bunyi /n/ yang jelas dan vokal panjang /iːn/; -ty berakhir pendek /ti/ — dalam aksen Amerika sering terdengar seperti 'thirdy' atau 'fordy'.\nSelain itu, perhatikan konteks: tiket konser seharga 'fifteen' atau 'fifty' pounds? Umur anak 'thirteen' atau 'thirty'? Logika bisa membantu.\n\n**Harga** ditulis dengan simbol mata uang: 'four pounds fifty' = £4.50, 'twelve dollars ninety-nine' = $12.99. Pembicara sering tidak menyebut kata 'pence' atau 'cents'. **Waktu** bisa disebut dua cara: 'seven forty-five' atau 'a quarter to eight' (7:45); 'half past six' (6:30); 'ten past nine' (9:10). Hati-hati: 'half past six' BUKAN 5:30 seperti 'setengah enam' dalam bahasa Indonesia!\n\n**Tanggal** dalam British English biasanya diucapkan 'the twenty-first of March' dan bisa ditulis 21 March atau 21/03. Kenali bentuk ordinal: first (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), twelfth (12th), twentieth (20th), twenty-second (22nd). Dalam soal, pembicara juga sering mengoreksi diri: 'It's on the fourteenth... oh no, sorry, the fifteenth.' Jawaban yang benar selalu informasi TERAKHIR yang dikonfirmasi.",
+    "explanationId": "Di IELTS Listening Part 1, hampir selalu ada jawaban berupa angka: nomor telepon, harga, waktu, tanggal, atau jumlah orang. Jawaban ini terlihat mudah, tetapi banyak peserta kehilangan poin karena salah mendengar 13 dan 30, atau 15 dan 50. Satu digit yang salah berarti jawabannya salah seluruhnya.\n\nPerbedaan **-teen** dan **-ty** ada pada dua hal:\n1. **Tekanan**: angka -teen ditekan di belakang (thir-TEEN, four-TEEN, fif-TEEN), sedangkan angka -ty ditekan di depan (THIR-ty, FOR-ty, FIF-ty).\n2. **Bunyi akhir**: -teen punya bunyi /n/ yang jelas dan vokal panjang /iːn/; -ty berakhir pendek /ti/ — dalam aksen Amerika sering terdengar seperti 'thirdy' atau 'fordy'.\nSelain itu, perhatikan konteks: tiket konser seharga 'fifteen' atau 'fifty' pounds? Umur anak 'thirteen' atau 'thirty'? Logika bisa membantu.\n\n**Harga** ditulis dengan simbol mata uang: 'four pounds fifty' = £4.50, 'twelve dollars ninety-nine' = $12.99. Pembicara sering tidak menyebut kata 'pence' atau 'cents'. **Waktu** bisa disebut dua cara: 'seven forty-five' atau 'a quarter to eight' (7:45); 'half past six' (6:30); 'ten past nine' (9:10). Hati-hati: 'half past six' BUKAN 5:30 seperti 'setengah enam' dalam bahasa Indonesia!\n\n**Tanggal** dalam British English biasanya diucapkan 'the twenty-first of March' dan bisa ditulis 21 March atau 21/03. Kenali bentuk ordinal: first (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), twelfth (12th), twentieth (20th), twenty-second (22nd). Dalam soal, pembicara juga sering mengoreksi diri: 'It's on the fourteenth... oh no, sorry, the fifteenth.' Jawaban yang benar selalu informasi TERAKHIR yang dikonfirmasi.",
     "coreConcept": "Teen vs ty:\n- -teen: stress on the END → thir-TEEN (13), four-TEEN (14), fif-TEEN (15); long /iːn/ sound\n- -ty: stress on the START → THIR-ty (30), FOR-ty (40), FIF-ty (50); short /ti/ ending\nTimes: half past six = 6:30; a quarter to eight = 7:45; ten past nine = 9:10\nPrices: four pounds fifty = £4.50; nineteen ninety-nine = 19.99\nDates: the twenty-first of March = 21 March; listen for corrections ('sorry, I mean…') and write the FINAL answer.",
     "examples": [
       {
@@ -35,13 +35,13 @@
         "reason": "Pembicara mengoreksi informasinya. Tulis informasi terakhir yang dikonfirmasi."
       },
       {
-        "correct": "Audio: 'It's twelve ninety-nine.' → £12.99",
+        "correct": "Audio: 'This T-shirt is twelve ninety-nine.' → £12.99",
         "incorrect": "→ £1299",
         "reason": "Dalam harga, dua angka setelah angka pertama biasanya pence/cents. Konteks (harga kaos) juga menunjukkan £12.99, bukan £1,299."
       }
     ],
     "realWorldExample": "Saat menelepon restoran untuk reservasi: 'A table for four, please, on Friday the thirteenth at a quarter to eight.' Petugas mengulang: 'So that's Friday the thirteenth, seven forty-five, for four people?' Mengulang informasi seperti ini adalah cara orang memastikan angka yang mirip tidak salah dengar — dan sering juga terjadi di rekaman IELTS.",
-    "ieltsExample": "Di IELTS Listening Section 1, Anda mungkin melengkapi formulir: 'Price per person: £ ______' atau 'Start date: ______'. Transkrip contoh: 'The course is forty pounds... sorry, I mean fourteen pounds per lesson, and it starts on the second of June.' Jawaban: 14 dan 2 June. Pembicara sering sengaja menyebut angka yang mirip sebagai pengecoh.",
+    "ieltsExample": "Di IELTS Listening Part 1, Anda mungkin melengkapi formulir: 'Price per person: £ ______' atau 'Start date: ______'. Transkrip contoh: 'The course is forty pounds... sorry, I mean fourteen pounds per lesson, and it starts on the second of June.' Jawaban: 14 dan 2 June. Pembicara sering sengaja menyebut angka yang mirip sebagai pengecoh.",
     "tables": [
       {
         "title": "Angka -teen vs -ty",
@@ -83,7 +83,7 @@
       {
         "mistake": "Menulis angka pertama yang didengar padahal pembicara kemudian mengoreksi.",
         "correction": "Tunggu sampai kalimat selesai; tulis angka yang terakhir dikonfirmasi.",
-        "note": "Pengecoh koreksi ('No, wait...', 'Actually...', 'Sorry, I mean...') sangat umum di Section 1."
+        "note": "Pengecoh koreksi ('No, wait...', 'Actually...', 'Sorry, I mean...') sangat umum di Part 1."
       },
       {
         "mistake": "Mendengar angka -ty seperti 'thirty' dan menulis 13 karena terbiasa dengan bahasa Indonesia yang tekanannya datar.",
@@ -128,7 +128,7 @@
         "difficulty": "hard"
       }
     ],
-    "summary": "Angka adalah jawaban paling sering di IELTS Listening Section 1. Bedakan -teen (tekanan belakang, /n/ jelas) dari -ty (tekanan depan, akhir pendek). Ingat 'half past seven' = 7:30, tulis harga dengan simbol dan desimal, dan selalu tulis informasi terakhir setelah koreksi pembicara.",
+    "summary": "Angka adalah jawaban paling sering di IELTS Listening Part 1. Bedakan -teen (tekanan belakang, /n/ jelas) dari -ty (tekanan depan, akhir pendek). Ingat 'half past seven' = 7:30, tulis harga dengan simbol dan desimal, dan selalu tulis informasi terakhir setelah koreksi pembicara.",
     "checklist": [
       "Saya bisa membedakan 13/30, 14/40, 15/50 dari tekanan suku kata",
       "Saya bisa menulis waktu dari ucapan seperti 'a quarter to eight'",
@@ -165,7 +165,7 @@
         "instructions": "Tulis waktu dalam angka (mis. 9:15)."
       },
       "answerKey": "6:30",
-      "acceptedAnswers": ["6.30", "18:30", "6:30 pm", "6.30 pm", "18.30", "half past six"],
+      "acceptedAnswers": ["6.30", "18:30", "6:30 pm", "6.30 pm", "6:30pm", "6.30pm", "6:30 p.m.", "18.30", "half past six"],
       "explanation": "'Half past six' = 6:30 (setengah jam setelah jam enam), bukan 5:30.",
       "topics": ["education"],
       "estimatedSeconds": 25
@@ -180,7 +180,7 @@
         "instructions": "Tulis angka saja."
       },
       "answerKey": "14",
-      "acceptedAnswers": ["14.00", "fourteen", "£14"],
+      "acceptedAnswers": ["14.00", "fourteen", "£14", "£14.00"],
       "explanation": "Pembicara mengoreksi 'forty' menjadi 'fourteen'. Jawaban adalah informasi terakhir: 14.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 25
@@ -215,7 +215,7 @@
         { "id": "D", "text": "9:45" }
       ],
       "answerKey": "B",
-      "explanation": "'A quarter to nine' = 15 menit sebelum jam sembilan = 8:45.",
+      "explanation": "'A quarter to nine' = 15 menit sebelum jam sembilan = 8:45. Pilihan C (9:15) adalah 'a quarter past nine'; jangan tertukar antara 'to' (kurang) dan 'past' (lewat).",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
     },

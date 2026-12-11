@@ -1,12 +1,14 @@
 "use client";
 
+import { BookOpenText } from "lucide-react";
+import { RichText } from "@/components/content/rich-text";
 import { Input } from "@/components/ui/input";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 
 export type QuizQuestionPublic = {
   code: string;
   type: string;
-  prompt: { text: string; instructions?: string };
+  prompt: { text: string; instructions?: string; context?: string };
   options: { id: string; text: string }[] | null;
 };
 
@@ -20,6 +22,21 @@ const YES_NO_OPTIONS = [
   { id: "NO", label: "No" },
   { id: "NOT GIVEN", label: "Not Given" },
 ];
+
+/** The reading passage / listening transcript excerpt a question is about
+ * (`prompt.context` in content JSON). Shown above the question text in every
+ * quiz surface so a question never refers to a text the learner can't see. */
+export function QuestionContext({ prompt }: { prompt: { context?: string } }) {
+  if (!prompt.context?.trim()) return null;
+  return (
+    <div className="bg-muted/50 mb-2 max-h-80 overflow-y-auto rounded-lg border p-3 text-sm font-normal">
+      <p className="text-muted-foreground mb-1.5 flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase">
+        <BookOpenText className="h-3.5 w-3.5" aria-hidden /> Teks
+      </p>
+      <RichText text={prompt.context} />
+    </div>
+  );
+}
 
 /** Renders the right input widget for a question's type. Shared by the
  * lesson mini-quiz and the diagnostic test so both stay visually/behaviourally

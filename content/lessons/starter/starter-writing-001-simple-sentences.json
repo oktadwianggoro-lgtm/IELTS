@@ -5,51 +5,105 @@
   "title": "Menulis Kalimat dan Paragraf Pendek tentang Diri Sendiri",
   "level": "STARTER",
   "skill": "WRITING",
-  "estimatedMinutes": 20,
+  "estimatedMinutes": 25,
   "order": 0,
   "prerequisites": ["STARTER-GRAM-001", "STARTER-VOCAB-001"],
   "topics": ["personal-information"],
   "objectives": [
-    "Menulis kalimat lengkap dengan subject-verb-object yang benar",
+    "Menulis kalimat lengkap dengan susunan subject-verb-object yang benar",
     "Menulis paragraf pendek (3-5 kalimat) yang runtut tentang diri sendiri",
     "Menggunakan huruf kapital dan tanda baca dasar dengan benar"
   ],
   "content": {
-    "explanationId": "Sebelum bisa menulis esai panjang seperti pada IELTS Writing Task 2, Anda perlu menguasai dasar: menulis kalimat lengkap yang benar, lalu menggabungkannya menjadi paragraf pendek yang runtut. Setiap kalimat bahasa Inggris butuh subjek dan kata kerja — ini berbeda dengan bahasa Indonesia yang terkadang bisa melesapkan subjek.",
-    "coreConcept": "Every English sentence needs a subject and a verb: 'I study English.' (not just 'Study English.'). Start sentences with a capital letter and end with a period. A short paragraph about yourself can follow this order: name/basic info → where you live/work → one hobby or interest → one more detail.",
+    "explanationId": "Semua tulisan panjang, termasuk esai IELTS nanti, dibangun dari satu hal sederhana: **kalimat lengkap**. Di lesson ini Anda belajar menulis kalimat yang benar, lalu menyusun beberapa kalimat menjadi paragraf pendek tentang diri Anda.\n\n**Kalimat lengkap** dalam bahasa Inggris minimal punya **subjek** (siapa) dan **kata kerja** (melakukan apa / adalah apa). Sering juga ada **objek** atau keterangan. Susunannya tetap: **Subject + Verb + Object**.\n- I (subjek) + study (kata kerja) + English (objek).\n- My sister (subjek) + is (kata kerja) + a nurse.\nDalam bahasa Indonesia, kita kadang menghilangkan subjek ('Tinggal di Jakarta') atau kata kerja ('Saya guru'). Dalam bahasa Inggris, keduanya **wajib** ada: 'I live in Jakarta.' 'I am a teacher.'\n\n**Huruf kapital dan titik.** Setiap kalimat dimulai dengan huruf kapital dan diakhiri titik (.). Kata 'I' selalu ditulis kapital. Nama orang dan nama kota juga diawali huruf kapital: Rina, Semarang.\n\n**Menggabungkan kalimat.** Jika dua kalimat punya subjek dan kata kerja yang sama, Anda bisa menggabungkannya dengan **and**: 'I like coffee. I like tea.' → 'I like coffee and tea.'\n\n**Paragraf pendek** tentang diri sendiri bisa mengikuti urutan sederhana: nama → tempat tinggal → pekerjaan/sekolah → hobi. Tiga sampai lima kalimat yang benar sudah cukup di level ini.",
+    "coreConcept": "Every English sentence needs a subject and a verb.\n- Subject + Verb + Object: I study English. / She likes music.\n- Not: 'Study English.' (no subject) / 'I a student.' (no verb)\nStart every sentence with a capital letter. End it with a full stop (.).\nAlways write 'I' as a capital letter. Names of people and places start with a capital: Rina, Jakarta.\nJoin two ideas with 'and': I like reading and writing.\nShort paragraph order: name → where you live → job/school → hobby.",
     "examples": [
       {
         "correct": "My name is Rina. I live in Semarang. I work as a nurse. I like reading books.",
         "incorrect": "my name rina. live in semarang. work as nurse. like reading books.",
-        "reason": "Kalimat yang benar butuh huruf kapital di awal, kata kerja 'is'/'am', dan subjek 'I' pada setiap kalimat baru."
+        "reason": "Kalimat yang benar butuh huruf kapital di awal, kata kerja 'is', subjek 'I' pada setiap kalimat, dan 'a' sebelum pekerjaan."
       },
       {
-        "correct": "I have two hobbies: cooking and swimming.",
-        "incorrect": "I have two hobbies cooking and swimming",
-        "reason": "Tanda titik dua (:) dipakai sebelum daftar, dan kalimat harus diakhiri tanda baca (titik)."
+        "correct": "I study English every day.",
+        "incorrect": "I English study every day.",
+        "reason": "Susunan bahasa Inggris: subjek (I) + kata kerja (study) + objek (English)."
+      },
+      {
+        "correct": "My father is a farmer.",
+        "incorrect": "My father a farmer.",
+        "reason": "Kalimat ini tidak punya kata kerja. Tambahkan 'is'."
+      },
+      {
+        "correct": "Rina and I live in Bali.",
+        "incorrect": "rina and i live in bali",
+        "reason": "Awal kalimat, nama orang (Rina), kata 'I', dan nama tempat (Bali) harus kapital. Kalimat diakhiri titik."
+      }
+    ],
+    "realWorldExample": "Anda mendaftar di grup belajar online. Formulirnya meminta: 'Write 3-4 sentences about yourself.' Anda menulis: 'My name is Bayu. I live in Malang. I am a high school student. I like playing football and watching films.' Empat kalimat pendek, tetapi semuanya benar dan jelas.",
+    "ieltsExample": "Di IELTS Writing, Task 1 minimal 150 kata dan Task 2 minimal 250 kata. Kedengarannya panjang, tetapi semuanya tersusun dari kalimat-kalimat lengkap. Salah satu kriteria penilaian adalah Grammatical Range and Accuracy (keragaman dan ketepatan grammar). Kalimat tanpa subjek atau tanpa kata kerja adalah kesalahan dasar yang bisa menurunkan nilai ini. Jadi kebiasaan menulis kalimat lengkap perlu dilatih sejak sekarang.",
+    "tables": [
+      {
+        "title": "Susunan kalimat: Subject + Verb + Object",
+        "headers": ["Subject (siapa)", "Verb (kata kerja)", "Object / keterangan"],
+        "rows": [
+          ["I", "study", "English."],
+          ["I", "am", "a student."],
+          ["My brother", "works", "in a bank."],
+          ["We", "live", "in Surabaya."],
+          ["My parents", "are", "teachers."]
+        ]
+      },
+      {
+        "title": "Cek cepat kalimat Anda",
+        "headers": ["Cek", "Contoh benar"],
+        "rows": [
+          ["Ada subjek?", "I live in Bogor. (bukan: Live in Bogor.)"],
+          ["Ada kata kerja?", "I am a student. (bukan: I a student.)"],
+          ["Huruf kapital di awal kalimat dan pada 'I'?", "My friend and I play football."],
+          ["Nama orang/kota diawali kapital?", "Rina lives in Jakarta."],
+          ["Titik di akhir kalimat?", "I like music."]
+        ]
       }
     ],
     "commonMistakes": [
       {
         "mistake": "Menulis kalimat tanpa subjek: 'Live in Jakarta. Work as a teacher.'",
         "correction": "I live in Jakarta. I work as a teacher.",
-        "note": "Dalam bahasa Inggris, subjek 'I' wajib ada di setiap kalimat, tidak boleh dilesapkan seperti kadang terjadi di bahasa Indonesia."
+        "note": "Dalam bahasa Indonesia, subjek kadang dihilangkan ('Tinggal di Jakarta'). Dalam bahasa Inggris, subjek wajib ada."
       },
       {
-        "mistake": "Tidak memakai huruf kapital di awal kalimat atau nama (mis. 'jakarta', 'budi').",
-        "correction": "Nama kota dan nama orang selalu diawali huruf kapital: Jakarta, Budi.",
-        "note": "Ini kesalahan kecil tapi sering muncul dan mudah diperbaiki dengan kebiasaan."
+        "mistake": "Menulis kalimat tanpa kata kerja: 'I a student.' / 'My house near the school.'",
+        "correction": "I am a student. / My house is near the school.",
+        "note": "'Saya mahasiswa' tidak butuh kata kerja dalam bahasa Indonesia, tetapi bahasa Inggris butuh 'am/is/are'."
+      },
+      {
+        "mistake": "Tidak memakai huruf kapital di awal kalimat atau pada nama (mis. 'jakarta', 'budi', 'i').",
+        "correction": "Jakarta, Budi, I.",
+        "note": "Ini kesalahan kecil, tetapi sering muncul. Biasakan memeriksanya setiap selesai menulis."
+      },
+      {
+        "mistake": "Menghilangkan 'a/an' sebelum pekerjaan: 'I work as nurse.'",
+        "correction": "I work as a nurse.",
+        "note": "Bahasa Indonesia tidak punya 'a/an', jadi kata ini sering terlupa."
       }
     ],
-    "strategy": "Sebelum menulis paragraf, buat dulu daftar singkat poin-poin yang ingin disampaikan (nama, tempat tinggal, pekerjaan, hobi). Urutkan poin-poin itu secara logis, baru ubah masing-masing menjadi kalimat lengkap.",
+    "strategy": "Langkah menulis paragraf pendek tentang diri sendiri:\n1. Tulis daftar 4 poin: nama, tempat tinggal, pekerjaan/sekolah, hobi.\n2. Ubah setiap poin menjadi satu kalimat lengkap: subjek + kata kerja + objek.\n3. Gabungkan dua ide yang mirip dengan 'and' jika bisa.\n4. Baca ulang setiap kalimat: ada subjek? ada kata kerja? huruf kapital? titik?\n5. Perbaiki, lalu tulis ulang versi yang bersih.",
     "guidedPractice": [
       {
         "prompt": "Perbaiki kalimat ini: 'live in bandung and work as a teacher'",
-        "hint": "Tambahkan subjek 'I', huruf kapital, dan tanda baca."
+        "hint": "Tambahkan subjek 'I', huruf kapital pada 'Bandung' dan awal kalimat, dan titik di akhir."
       },
       {
         "prompt": "Gabungkan dua kalimat pendek menjadi satu: 'I like coffee.' + 'I like tea.'",
         "hint": "Gunakan 'and': 'I like coffee and tea.'"
+      },
+      {
+        "prompt": "Tambahkan kata kerja yang hilang: 'My mother a cook.'",
+        "hint": "Satu orang → is."
+      },
+      {
+        "prompt": "Susun kata-kata ini menjadi kalimat: 'football / I / play / on Sundays'.",
+        "hint": "Subjek + kata kerja + objek + keterangan waktu."
       }
     ],
     "independentPractice": [
@@ -58,17 +112,26 @@
         "difficulty": "easy"
       },
       {
-        "prompt": "Tulis paragraf 4-5 kalimat tentang diri Anda, termasuk satu hobi dan alasan Anda menyukainya.",
+        "prompt": "Tulis 3 kalimat tentang anggota keluarga Anda. Pastikan setiap kalimat punya subjek dan kata kerja.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 4-5 kalimat tentang diri Anda, termasuk satu hobi. Gabungkan dua ide dengan 'and'.",
         "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 5 kalimat tentang seorang teman (pakai 'He/She'). Periksa kata kerja: 'She lives', 'He works'.",
+        "difficulty": "hard"
       }
     ],
-    "summary": "Kalimat bahasa Inggris selalu butuh subjek dan kata kerja. Paragraf pendek tentang diri sendiri bisa disusun dengan urutan: identitas → tempat tinggal/pekerjaan → hobi → detail tambahan. Perhatikan huruf kapital dan tanda baca.",
+    "summary": "Kalimat bahasa Inggris selalu butuh subjek dan kata kerja, dengan susunan Subject + Verb + Object. Mulai kalimat dengan huruf kapital, akhiri dengan titik, dan selalu tulis 'I' dengan kapital. Paragraf pendek tentang diri sendiri bisa disusun: nama → tempat tinggal → pekerjaan/sekolah → hobi.",
     "checklist": [
       "Saya bisa menulis kalimat lengkap dengan subjek dan kata kerja",
-      "Saya bisa menulis paragraf pendek (3-5 kalimat) yang runtut tentang diri saya",
-      "Saya memperhatikan huruf kapital dan tanda baca dengan benar"
+      "Saya memakai susunan Subject + Verb + Object",
+      "Saya memakai huruf kapital dan titik dengan benar",
+      "Saya bisa menulis paragraf pendek (3-5 kalimat) yang runtut tentang diri saya"
     ],
-    "applicationTask": "Tulis paragraf perkenalan diri (4-5 kalimat) dan periksa kembali: apakah setiap kalimat punya subjek, huruf kapital di awal, dan tanda baca di akhir?"
+    "applicationTask": "Tulis paragraf perkenalan diri (4-5 kalimat). Lalu periksa setiap kalimat dengan tabel 'Cek cepat kalimat Anda': subjek, kata kerja, huruf kapital, dan titik. Tulis ulang versi yang sudah diperbaiki."
   },
   "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
   "questions": [
@@ -77,12 +140,12 @@
       "type": "ERROR_CORRECTION",
       "difficulty": 2,
       "prompt": {
-        "text": "Find and fix the error: \"live in jakarta and work as a doctor.\"",
-        "instructions": "Tulis ulang kalimat yang sudah diperbaiki."
+        "text": "Fix the sentence: \"live in jakarta and work as a doctor.\"",
+        "instructions": "Tambahkan subjek 'I' di awal kalimat dan perbaiki huruf kapital. Tulis kalimat lengkapnya."
       },
       "answerKey": "I live in Jakarta and work as a doctor.",
-      "acceptedAnswers": ["I live in Jakarta and work as a doctor"],
-      "explanation": "Kalimat butuh subjek 'I' di awal dan huruf kapital pada 'Jakarta'.",
+      "acceptedAnswers": ["I live in Jakarta and work as a doctor", "I live in Jakarta and I work as a doctor.", "I live in Jakarta and I work as a doctor", "I live in Jakarta, and I work as a doctor."],
+      "explanation": "Kalimat ini tidak punya subjek. Tambahkan 'I' di awal. 'Jakarta' adalah nama kota, jadi harus diawali huruf kapital.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
     },
@@ -90,7 +153,7 @@
       "code": "STARTER-WRITING-001-Q2",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "Which sentence is correctly punctuated and capitalized?" },
+      "prompt": { "text": "Which sentence has correct capital letters and punctuation?" },
       "options": [
         { "id": "A", "text": "my name is Dewi" },
         { "id": "B", "text": "My name is dewi." },
@@ -98,7 +161,7 @@
         { "id": "D", "text": "my Name is Dewi" }
       ],
       "answerKey": "C",
-      "explanation": "Huruf pertama kalimat dan nama orang harus kapital, dan kalimat diakhiri titik.",
+      "explanation": "Huruf pertama kalimat (My) dan nama orang (Dewi) harus kapital, dan kalimat diakhiri titik. A dan D tidak diawali kapital dan tidak ada titik. B menulis nama 'dewi' dengan huruf kecil.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -107,11 +170,11 @@
       "type": "GAP_FILL",
       "difficulty": 1,
       "prompt": {
-        "text": "____ work as an engineer in Surabaya.",
-        "instructions": "Isi dengan subjek yang tepat."
+        "text": "My name is Bayu. ____ work as an engineer in Surabaya.",
+        "instructions": "Bayu menulis tentang dirinya sendiri. Isi dengan subjek yang tepat (satu kata)."
       },
       "answerKey": "I",
-      "explanation": "Setiap kalimat bahasa Inggris butuh subjek; di sini subjeknya adalah 'I'.",
+      "explanation": "Bayu menulis tentang dirinya sendiri, jadi subjeknya 'I'. Setiap kalimat bahasa Inggris butuh subjek, dan 'I' selalu ditulis kapital.",
       "topics": ["personal-information"],
       "estimatedSeconds": 15
     },
@@ -120,33 +183,58 @@
       "type": "ORDERING",
       "difficulty": 2,
       "prompt": {
-        "text": "Put these sentences in the most logical order for a short self-introduction paragraph.",
-        "instructions": "Urutkan dari yang paling awal."
+        "text": "Put these sentences in the best order for a short paragraph: (A) I also enjoy playing badminton on weekends. (B) My name is Andi. (C) I work as a graphic designer there. (D) I live in Medan.",
+        "instructions": "Tulis urutan huruf, mis. A, C, B, D."
       },
-      "options": [
-        { "id": "s1", "text": "I also enjoy playing badminton on weekends." },
-        { "id": "s2", "text": "My name is Andi." },
-        { "id": "s3", "text": "I work as a graphic designer." },
-        { "id": "s4", "text": "I live in Medan." }
-      ],
-      "answerKey": ["s2", "s4", "s3", "s1"],
-      "explanation": "Urutan logis: nama → tempat tinggal → pekerjaan → hobi, dari informasi paling umum ke detail tambahan.",
+      "answerKey": "B-D-C-A",
+      "acceptedAnswers": ["B, D, C, A", "BDCA", "B D C A"],
+      "explanation": "Mulai dengan nama (B). Lalu tempat tinggal (D). Kalimat C memakai kata 'there' (di sana = di Medan), jadi C harus setelah D. Hobi dengan kata 'also' (A) menjadi penutup. Jadi B, D, C, A.",
       "topics": ["personal-information"],
-      "estimatedSeconds": 30
+      "estimatedSeconds": 40
     },
     {
       "code": "STARTER-WRITING-001-Q5",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Combine these two sentences into one using 'and': \"I like reading. I like writing.\"",
+        "instructions": "Tulis satu kalimat gabungan. Jangan ulangi 'I like'."
+      },
+      "answerKey": "I like reading and writing.",
+      "acceptedAnswers": ["I like reading and writing"],
+      "explanation": "Kedua kalimat punya subjek dan kata kerja yang sama (I like), jadi cukup ditulis sekali, lalu gabungkan objeknya dengan 'and': 'I like reading and writing.'",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-WRITING-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which is a complete sentence?" },
+      "options": [
+        { "id": "A", "text": "Very busy every day." },
+        { "id": "B", "text": "My brother a doctor." },
+        { "id": "C", "text": "My brother is a doctor." },
+        { "id": "D", "text": "Is a doctor." }
+      ],
+      "answerKey": "C",
+      "explanation": "C punya subjek (My brother) dan kata kerja (is). A tidak punya subjek maupun kata kerja. B tidak punya kata kerja. D tidak punya subjek.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-WRITING-001-Q7",
       "type": "SHORT_ANSWER",
       "difficulty": 2,
       "prompt": {
-        "text": "Combine these two sentences using 'and': \"I like reading. I like writing.\"",
-        "instructions": "Tulis satu kalimat gabungan."
+        "text": "Put the words in the correct order to make a sentence: English / study / I / every day",
+        "instructions": "Tulis kalimat lengkap dengan huruf kapital dan titik."
       },
-      "answerKey": "I like reading and writing.",
-      "acceptedAnswers": ["I like reading and writing", "i like reading and writing."],
-      "explanation": "Dua kalimat dengan subjek dan kata kerja sama bisa digabung dengan 'and' sebelum objek kedua.",
-      "topics": ["personal-information"],
-      "estimatedSeconds": 25
+      "answerKey": "I study English every day.",
+      "acceptedAnswers": ["I study English every day", "Every day I study English.", "Every day, I study English.", "Every day I study English", "Every day, I study English"],
+      "explanation": "Susunannya Subject (I) + Verb (study) + Object (English) + keterangan waktu (every day). 'Every day' juga boleh diletakkan di awal kalimat.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
     }
   ]
 }

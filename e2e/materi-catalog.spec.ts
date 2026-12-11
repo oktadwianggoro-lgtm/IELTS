@@ -34,22 +34,21 @@ test.describe("materi catalog and lesson page", () => {
     await page.goto("/materi");
     await expect(page.getByRole("heading", { name: "Materi" })).toBeVisible();
     await expect(main.getByText("Starter / Pre-A1")).toBeVisible();
-    await expect(main.getByText("Grammar Lab")).toBeVisible(); // a special track with no lessons yet
+    await expect(main.getByText("Grammar Lab")).toBeVisible();
 
     await main.getByText("Starter / Pre-A1").first().click();
     await expect(page).toHaveURL(/\/materi\/PATH-STARTER$/);
     await expect(main.getByText("Grammar", { exact: true })).toBeVisible();
     await expect(main.getByText("Listening", { exact: true })).toBeVisible();
 
-    // A module with no published lessons says so honestly. Uses a special
-    // track (not a main-level skill module) so this stays true regardless
-    // of how much main-path content gets seeded over time.
+    // Since Fase 18 every module has published lessons, so the module page
+    // is checked as a numbered timeline with per-lesson metadata.
     await page.goto("/materi/PATH-GRAMMAR-LAB/GRAMMAR-LAB");
-    await expect(page.getByText(/segera tersedia/i)).toBeVisible();
+    await expect(main.getByText(/0 dari \d+ lesson selesai/)).toBeVisible();
 
     await page.goto("/materi/PATH-STARTER/STARTER-FOUNDATIONS");
     await expect(page.getByText(/Alphabet dan Spelling/i)).toBeVisible();
-    await expect(page.getByText(/5 soal/i)).toBeVisible();
+    await expect(page.getByText(/\d+ soal/i).first()).toBeVisible();
   });
 
   test("a non-published lesson 404s for a student even with a guessed URL", async ({ page }) => {
@@ -73,9 +72,10 @@ test.describe("materi catalog and lesson page", () => {
     for (let i = 0; i < radioGroupCount; i++) {
       await radioGroups.nth(i).locator('[role="radio"]').first().click();
     }
-    const orderingInput = page.getByPlaceholder(/Tulis urutan/i);
-    if (await orderingInput.isVisible().catch(() => false)) {
-      await orderingInput.fill("A, B, C, D");
+    const orderingInputs = page.getByPlaceholder(/Tulis urutan/i);
+    const orderingCount = await orderingInputs.count();
+    for (let i = 0; i < orderingCount; i++) {
+      await orderingInputs.nth(i).fill("A, B, C, D");
     }
     const freeTextInputs = page.getByPlaceholder("Jawaban Anda");
     const freeTextCount = await freeTextInputs.count();
@@ -84,7 +84,7 @@ test.describe("materi catalog and lesson page", () => {
     }
 
     await page.getByRole("button", { name: "Periksa Jawaban" }).click();
-    await expect(page.getByText(/\/ 5 benar/)).toBeVisible();
+    await expect(page.getByText(/\d+ \/ \d+ benar/)).toBeVisible();
 
     // Bookmark
     await page.getByRole("button", { name: /^Simpan$/ }).click();

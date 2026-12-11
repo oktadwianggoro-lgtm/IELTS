@@ -16,7 +16,7 @@
     "Menjalankan self-editing checklist yang efisien dalam lima menit terakhir Writing"
   ],
   "content": {
-    "explanationId": "Banyak pelajar mengira cohesion berarti memakai linking words: 'Firstly', 'Moreover', 'Furthermore', 'In addition', 'On the other hand'. Di band 7, penggunaan connectors memang sudah bervariasi, tetapi sering ada **overuse** — hampir setiap kalimat dibuka dengan connector, sehingga tulisan terasa mekanis. Di band 8-9, cohesion hampir tidak terlihat: kalimat-kalimat terhubung secara alami karena **cara informasi disusun**, bukan karena label yang ditempelkan di depannya.\n\nTiga alat cohesion tingkat lanjut:\n- **Referencing** — memakai 'this', 'these', 'such', 'the former/the latter', 'it', 'they', dan terutama **'this + noun'** ('this shift', 'this trend', 'such measures') untuk merujuk kembali ke ide sebelumnya. 'This' sendirian sering ambigu; 'this reluctance' jauh lebih jelas.\n- **Lexical chains** — rangkaian kata yang berkaitan dalam satu paragraf: 'tuition fees → the cost of study → this financial burden → debt → repayments'. Rantai ini menjaga topik tetap terhubung tanpa mengulang kata yang sama.\n- **Thematic progression** — informasi baru di akhir satu kalimat menjadi titik awal kalimat berikutnya (pola 'given → new'). Contoh: 'Many cities now offer **bike-sharing schemes**. **These schemes** are cheapest when they are linked to **public transport**. **Such integration**, however, requires...' Pembaca tidak perlu 'melompat' karena setiap kalimat dimulai dari sesuatu yang sudah dikenal.\n\nKetika tiga alat ini bekerja, Anda membutuhkan jauh lebih sedikit connectors. Connectors tetap penting untuk menandai hubungan logis yang tidak jelas (kontras, konsesi, akibat), tetapi tidak perlu di setiap kalimat. Sebagai patokan kasar, satu atau dua connector eksplisit per paragraf sering sudah cukup bila referencing dan progresinya kuat.\n\nBagian kedua lesson ini adalah **self-editing lima menit terakhir**. Di band 8+, satu kesalahan yang terlihat jelas (misalnya 'informations', posisi yang bertentangan, atau kalimat yang tidak selesai) bisa merusak kesan keseluruhan. Lima menit terakhir bukan untuk menambah ide, tetapi untuk menjalankan checklist yang terfokus: struktur dan posisi, referencing yang ambigu, kesalahan pribadi yang berulang, dan detail teknis. Checklist ini harus sudah dilatih sebelum ujian sehingga bisa dijalankan secara otomatis.",
+    "explanationId": "Banyak pelajar mengira cohesion berarti memakai linking words: 'Firstly', 'Moreover', 'Furthermore', 'In addition', 'On the other hand'. Di band 7, penggunaan connectors memang sudah bervariasi, tetapi sering ada **overuse** — hampir setiap kalimat dibuka dengan connector, sehingga tulisan terasa mekanis. Di band 8-9, cohesion hampir tidak terlihat: kalimat-kalimat terhubung secara alami karena **cara informasi disusun**, bukan karena label yang ditempelkan di depannya.\n\nTiga alat cohesion tingkat lanjut:\n- **Referencing** — memakai 'this', 'these', 'such', 'the former/the latter', 'it', 'they', dan terutama **'this + noun'** ('this shift', 'this trend', 'such measures') untuk merujuk kembali ke ide sebelumnya. 'This' sendirian sering ambigu; 'this reluctance' jauh lebih jelas.\n- **Lexical chains** — rangkaian kata yang berkaitan dalam satu paragraf: 'tuition fees → the cost of study → this financial burden → debt → repayments'. Rantai ini menjaga topik tetap terhubung tanpa mengulang kata yang sama.\n- **Thematic progression** — informasi baru di akhir satu kalimat menjadi titik awal kalimat berikutnya (pola 'given → new'). Contoh: 'Many cities now offer **bike-sharing schemes**. **These schemes** are cheapest when they are linked to **public transport**. **Such integration**, however, requires...' Pembaca tidak perlu 'melompat' karena setiap kalimat dimulai dari sesuatu yang sudah dikenal.\n\nKetika tiga alat ini bekerja, Anda membutuhkan jauh lebih sedikit connectors. Connectors tetap penting untuk menandai hubungan logis yang tidak jelas (kontras, konsesi, akibat), tetapi tidak perlu di setiap kalimat. Sebagai patokan kasar, satu atau dua connector eksplisit per paragraf sering sudah cukup bila referencing dan progresinya kuat.\n\nBagian kedua lesson ini adalah **self-editing lima menit terakhir**. Di band 8+, kesalahan sesekali masih bisa ditoleransi, tetapi kesalahan yang mudah dicegah dan terlihat jelas (misalnya 'informations', posisi yang bertentangan, atau kalimat yang tidak selesai) mengurangi kesan kontrol yang dicari penguji. Lima menit terakhir bukan untuk menambah ide, tetapi untuk menjalankan checklist yang terfokus: struktur dan posisi, referencing yang ambigu, kesalahan pribadi yang berulang, dan detail teknis. Checklist ini harus sudah dilatih sebelum ujian sehingga bisa dijalankan secara otomatis.",
     "coreConcept": "Cohesion = how sentences connect, not how many linking words you use.\n- Referencing: prefer 'this + noun' ('this policy', 'such measures') over a bare 'this'.\n- Lexical chains: related words across a paragraph (cost → burden → debt → repayment).\n- Thematic progression: start each sentence with known information, end with new information (given → new).\n- Connectors: use them for logical relations that are not already clear; avoid opening every sentence with one.\n5-minute self-edit: (1) position & paragraphing, (2) ambiguous references, (3) personal recurring errors, (4) technical details (spelling, plurals, articles, word count).",
     "examples": [
       {
@@ -145,7 +145,7 @@
         { "id": "D", "text": "Moreover, plastic is bad." }
       ],
       "answerKey": "B",
-      "explanation": "'This measure' merujuk dengan jelas ke larangan kantong plastik. 'This' dan 'it' tanpa noun lebih ambigu.",
+      "explanation": "'This measure' merujuk dengan jelas ke larangan kantong plastik dan sekaligus menambah informasi baru yang spesifik. Opsi A bisa dipahami, tetapi 'This' tanpa noun kurang presisi; opsi C memakai 'it' dan 'they' yang rujukannya kabur; opsi D memakai connector tanpa rujukan sama sekali.",
       "topics": ["environment"],
       "estimatedSeconds": 35
     },
@@ -184,8 +184,8 @@
       "type": "ERROR_CORRECTION",
       "difficulty": 3,
       "prompt": {
-        "text": "Improve the reference: \"Many employees now work remotely. This has advantages.\" Replace 'This' with 'This' + a suitable noun.",
-        "instructions": "Tulis kalimat kedua yang sudah diperbaiki."
+        "text": "Improve the reference: \"Many employees now work remotely. This has advantages.\" Replace 'This' with 'This' + ONE suitable noun.",
+        "instructions": "Tulis kalimat kedua lengkap yang sudah diperbaiki (This + satu noun + has advantages)."
       },
       "answerKey": "This shift has advantages.",
       "acceptedAnswers": [
@@ -193,7 +193,16 @@
         "This trend has advantages.",
         "This change has advantages.",
         "This practice has advantages.",
-        "This development has advantages."
+        "This development has advantages.",
+        "This approach has advantages.",
+        "This move has advantages.",
+        "This option has advantages.",
+        "This arrangement has its advantages.",
+        "This shift has its advantages.",
+        "This trend has its advantages.",
+        "This phenomenon has advantages.",
+        "This transition has advantages.",
+        "This pattern has advantages."
       ],
       "explanation": "'This + noun' (shift/trend/arrangement) membuat rujukan jelas dan sekaligus membangun lexical chain.",
       "topics": ["workplace"],

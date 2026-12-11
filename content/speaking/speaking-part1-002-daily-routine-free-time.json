@@ -1,0 +1,25 @@
+{
+  "code": "SPEAKING-PART1-002",
+  "title": "Part 1 — Daily Routine and Free Time",
+  "part": "PART1",
+  "level": "A2",
+  "topic": "Daily routine and free time",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "In this part, the examiner asks you some short questions about yourself and familiar everyday topics. Answer each question naturally in two to four sentences – give a direct answer, then add a reason, detail or example.",
+  "followUpQuestions": [
+    "What time do you usually get up on weekdays?",
+    "Which part of the day do you enjoy most? Why?",
+    "What do you usually do in your free time?",
+    "Do you have more free time now than when you were a child?",
+    "Is there a new hobby you'd like to try in the future?"
+  ],
+  "prepSeconds": 0,
+  "responseSeconds": 120,
+  "modelAnswer": "Usually around half past five, actually. I like to have breakfast and get ready slowly before the roads get busy – if I leave even twenty minutes later, the traffic's terrible.\n\nI'd say the evening. Once I'm home from work I can finally relax, have dinner with my family and chat about our day. Mornings are always a bit of a rush, so the evening feels like my own time.\n\nMostly I watch films or play badminton with a few friends from the office – we book a court every Saturday morning. And if I'm feeling lazy, I just stay in and scroll through my phone, which isn't very productive, I know.\n\nNo, definitely less. When I was a kid, I had the whole afternoon free after school, so I'd spend hours playing football outside. Now, between work and housework, I'm lucky if I get a couple of free hours a day.\n\nYes, I'd love to learn to cook properly. At the moment I can only make really simple things like fried rice, so I'd like to take a short class and learn a few traditional dishes from my grandmother's hometown.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya langsung menjawab pertanyaan lalu menambahkan satu alasan atau contoh, tanpa jeda panjang untuk mencari kata.",
+    "Lexical Resource: Saya memakai kata dan frasa sehari-hari yang tepat untuk rutinitas (get ready, a bit of a rush, stay in, book a court), bukan hanya 'do' dan 'go' berulang-ulang.",
+    "Grammatical Range & Accuracy: Saya membedakan present simple untuk kebiasaan sekarang (I usually...) dan 'used to/would' atau past simple untuk masa kecil (When I was a kid, I'd...).",
+    "Pronunciation: Saya mengucapkan akhiran kata dengan jelas (-s pada 'gets', -ed pada 'played') dan memberi tekanan pada kata penting agar jawaban tidak terdengar datar."
+  ]
+}

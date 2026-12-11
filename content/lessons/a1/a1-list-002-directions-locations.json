@@ -16,7 +16,7 @@
     "Mengenali penanda urutan (first, then, after that, finally) dalam petunjuk arah"
   ],
   "content": {
-    "explanationId": "Petunjuk arah dan lokasi adalah tema favorit IELTS Listening, terutama Section 2 (sering berupa soal peta/map labelling) dan kadang Section 1. Anda mendengar seseorang menjelaskan jalan menuju suatu tempat atau menjelaskan letak bangunan, lalu Anda harus memilih huruf di peta atau menulis nama tempat. Kosakata yang dipakai sebenarnya terbatas, sehingga bisa dikuasai dengan latihan.\n\nAda dua kelompok bahasa yang perlu Anda kenali:\n- **Kata kerja arah (gerakan)**: go straight on / go along (jalan lurus), turn left / turn right (belok), take the first/second left (ambil belokan pertama/kedua ke kiri), cross the road/bridge (menyeberang), go past the bank (melewati), walk to the end of the street (sampai ujung jalan).\n- **Preposisi lokasi (posisi diam)**: next to (di sebelah), opposite (di seberang/berhadapan), between A and B (di antara), behind (di belakang), in front of (di depan), on the corner of (di sudut), on your left/right (di sebelah kiri/kanan Anda).\n\nPetunjuk arah selalu berurutan, dan pembicara memakai penanda urutan: first, then, after that, when you reach..., finally. Penanda ini membantu Anda tahu kapan satu langkah selesai dan langkah berikutnya dimulai. Saat mengikuti peta, gunakan jari atau pensil untuk 'berjalan' di peta mengikuti setiap instruksi — jangan hanya mendengar.\n\nPerhatikan juga sudut pandang. 'On your left' berarti kiri dari arah orang yang berjalan, bukan kiri halaman kertas. Jika rute berbelok ke bawah peta, kiri dan kanan Anda bisa terbalik dibanding kiri dan kanan kertas. Ini sumber kesalahan paling umum dalam soal peta. Selain itu, 'opposite' dalam bahasa Inggris berarti berhadapan di seberang jalan — bukan 'berlawanan arah'.",
+    "explanationId": "Petunjuk arah dan lokasi adalah tema favorit IELTS Listening, terutama Part 2 (sering berupa soal peta/map labelling) dan kadang Part 1. Anda mendengar seseorang menjelaskan jalan menuju suatu tempat atau menjelaskan letak bangunan, lalu Anda harus memilih huruf di peta atau menulis nama tempat. Kosakata yang dipakai sebenarnya terbatas, sehingga bisa dikuasai dengan latihan.\n\nAda dua kelompok bahasa yang perlu Anda kenali:\n- **Kata kerja arah (gerakan)**: go straight on / go along (jalan lurus), turn left / turn right (belok), take the first/second left (ambil belokan pertama/kedua ke kiri), cross the road/bridge (menyeberang), go past the bank (melewati), walk to the end of the street (sampai ujung jalan).\n- **Preposisi lokasi (posisi diam)**: next to (di sebelah), opposite (di seberang/berhadapan), between A and B (di antara), behind (di belakang), in front of (di depan), on the corner of (di sudut), on your left/right (di sebelah kiri/kanan Anda).\n\nPetunjuk arah selalu berurutan, dan pembicara memakai penanda urutan: first, then, after that, when you reach..., finally. Penanda ini membantu Anda tahu kapan satu langkah selesai dan langkah berikutnya dimulai. Saat mengikuti peta, gunakan jari atau pensil untuk 'berjalan' di peta mengikuti setiap instruksi — jangan hanya mendengar.\n\nPerhatikan juga sudut pandang. 'On your left' berarti kiri dari arah orang yang berjalan, bukan kiri halaman kertas. Jika rute berbelok ke bawah peta, kiri dan kanan Anda bisa terbalik dibanding kiri dan kanan kertas. Ini sumber kesalahan paling umum dalam soal peta. Selain itu, 'opposite' dalam bahasa Inggris berarti berhadapan di seberang jalan — bukan 'berlawanan arah'.",
     "coreConcept": "Directions (movement): go straight on, turn left/right, take the second right, cross the road, go past the park, at the end of the street\nLocation (position): next to, opposite (across the street, facing), between A and B, behind, in front of, on the corner of X and Y, on your left/right\nSequence markers: first, then, after that, when you get to…, finally\nRule: 'left/right' depends on the walker's direction, not the page.",
     "examples": [
       {
@@ -41,7 +41,7 @@
       }
     ],
     "realWorldExample": "Turis bertanya di jalan: 'Excuse me, how do I get to the museum?' Jawaban: 'Go straight on along this road and take the second left. Walk past the park, and the museum is on your right, opposite the hotel. It takes about five minutes.' Kalau Anda bisa mengikuti petunjuk ini di kepala, Anda juga bisa mengerjakan soal peta IELTS.",
-    "ieltsExample": "IELTS Listening Section 2 sering memberi peta dengan huruf A-H dan daftar tempat (mis. café, toilets, gift shop). Transkrip contoh: 'As you come in through the main entrance, the gift shop is immediately on your left. If you go straight on, you'll see the café at the end of the corridor, next to the toilets.' Anda memilih huruf di peta yang sesuai dengan setiap tempat.",
+    "ieltsExample": "IELTS Listening Part 2 sering memberi peta dengan huruf A-H dan daftar tempat (mis. café, toilets, gift shop). Transkrip contoh: 'As you come in through the main entrance, the gift shop is immediately on your left. If you go straight on, you'll see the café at the end of the corridor, next to the toilets.' Anda memilih huruf di peta yang sesuai dengan setiap tempat.",
     "tables": [
       {
         "title": "Bahasa arah dan lokasi",
@@ -151,12 +151,12 @@
       "difficulty": 2,
       "prompt": {
         "text": "Where is the café?",
-        "context": "Transcript: \"Walk along Station Road. You'll see a bookshop and a cinema. The café is between them, so it's between the bookshop and the cinema.\"",
+        "context": "Transcript: \"Walk along Station Road. You'll see a bookshop and a cinema. The café is right between the bookshop and the cinema, so you can't miss it.\"",
         "instructions": "NO MORE THAN FIVE WORDS."
       },
       "answerKey": "between the bookshop and the cinema",
-      "acceptedAnswers": ["between the bookshop and cinema", "between bookshop and cinema", "Between the bookshop and the cinema"],
-      "explanation": "Pembicara menyatakan dengan jelas: 'between the bookshop and the cinema'.",
+      "acceptedAnswers": ["between the bookshop and cinema", "between bookshop and cinema", "between the cinema and the bookshop", "between the cinema and bookshop", "between cinema and bookshop"],
+      "explanation": "Pembicara menyatakan dengan jelas: 'between the bookshop and the cinema'. Jawaban harus memakai 'between ... and ...'; menulis 'next to the bookshop' saja tidak lengkap.",
       "wordLimit": 5,
       "topics": ["cities-housing"],
       "estimatedSeconds": 25
@@ -176,7 +176,7 @@
         { "id": "D", "text": "On the second road on the left" }
       ],
       "answerKey": "B",
-      "explanation": "Rute: lurus → belokan KEDUA ke KANAN (Park Lane) → di ujung jalan, sebelah kiri, di sebelah apotek.",
+      "explanation": "Rute: lurus → belokan KEDUA ke KANAN (Park Lane) → di ujung jalan, sebelah kiri, di sebelah apotek. A salah (jalan pertama, bank tidak disebut), C salah (awal jalan dan 'opposite'), D salah karena jalannya di kanan, bukan di kiri — 'on the left' hanya posisi kantor pos di ujung Park Lane.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
     },
@@ -214,12 +214,12 @@
       "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 3,
       "prompt": {
-        "text": "Statement: The toilets are on the left of the main entrance.",
+        "text": "Statement: When you come in through the main entrance, the toilets are on your left.",
         "context": "Transcript: \"When you come in through the main entrance, the ticket office is on your right. The toilets are opposite the ticket office.\"",
         "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
       },
       "answerKey": "TRUE",
-      "explanation": "Ticket office ada di kanan; toilet berada di seberangnya (opposite), berarti di sisi kiri saat masuk dari pintu utama.",
+      "explanation": "Ticket office ada di kanan Anda saat masuk; toilet berada di seberangnya (opposite), berarti di sisi kiri Anda. Jadi pernyataan sesuai dengan transkrip (TRUE), walaupun kata 'left' untuk toilet tidak diucapkan langsung.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
     },

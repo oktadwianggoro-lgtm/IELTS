@@ -17,7 +17,7 @@
     "Memanfaatkan 1 menit persiapan dengan catatan kata kunci yang efektif"
   ],
   "content": {
-    "explanationId": "Di Speaking Part 2, Anda menerima cue card berisi topik dan 3-4 poin panduan, diberi **1 menit persiapan**, lalu berbicara **1-2 menit** tanpa interupsi. Banyak pelajar Indonesia berhenti setelah 40-50 detik karena kehabisan ide, atau menjawab setiap poin seperti daftar: 'The place is Bali. I went with my family. I went there in 2019. I felt happy.' Hasilnya terdengar seperti formulir, bukan cerita — dan Fluency & Coherence tertahan di band 5.\n\nKunci Part 2 adalah **alur cerita**. Gunakan pola lima langkah:\n1. **Setting**: kapan, di mana, dengan siapa, dan mengapa (latar belakang).\n2. **Kejadian**: apa yang terjadi secara berurutan.\n3. **Puncak/momen kunci**: bagian paling menarik, lucu, sulit, atau mengejutkan.\n4. **Perasaan**: bagaimana perasaan Anda saat itu (dan mengapa).\n5. **Refleksi**: apa artinya bagi Anda sekarang, apa yang Anda pelajari, atau apa yang akan Anda lakukan berbeda.\nLangkah 4 dan 5 biasanya menjawab poin terakhir cue card ('and explain why…'), dan inilah bagian yang paling sering dilupakan.\n\n**Narrative tenses** membuat cerita akurat dan menunjukkan grammatical range: past continuous untuk latar ('It was pouring with rain and we were waiting at the bus stop'), past simple untuk kejadian utama ('Suddenly, a man ran up to us'), past perfect untuk kejadian sebelumnya ('I realised I had left my wallet on the train'). Tambahkan **used to/would** untuk kebiasaan masa lalu dan modal perfect untuk refleksi ('I should have checked the weather').\n\n**Detail spesifik** adalah perbedaan antara band 5.5 dan band 6.5. Bandingkan 'We ate delicious food' dengan 'We had grilled fish wrapped in banana leaves, still smoking from the charcoal'. Detail indera (apa yang Anda lihat, dengar, cium, rasakan), nama tempat, angka, dan dialog singkat membuat cerita mudah diikuti dan memperpanjang jawaban secara alami.",
+    "explanationId": "Di Speaking Part 2, Anda menerima cue card berisi topik dan 3-4 poin panduan, diberi **1 menit persiapan** (Anda diberi kertas dan pensil untuk mencatat), lalu berbicara **1-2 menit** tanpa interupsi. Setelah itu pemeriksa mungkin mengajukan satu atau dua pertanyaan singkat. Banyak pelajar Indonesia berhenti setelah 40-50 detik karena kehabisan ide, atau menjawab setiap poin seperti daftar: 'The place is Bali. I went with my family. I went there in 2019. I felt happy.' Hasilnya terdengar seperti formulir, bukan cerita — dan ini cenderung menahan skor Fluency and Coherence.\n\nKunci Part 2 adalah **alur cerita**. Gunakan pola lima langkah:\n1. **Setting**: kapan, di mana, dengan siapa, dan mengapa (latar belakang).\n2. **Kejadian**: apa yang terjadi secara berurutan.\n3. **Puncak/momen kunci**: bagian paling menarik, lucu, sulit, atau mengejutkan.\n4. **Perasaan**: bagaimana perasaan Anda saat itu (dan mengapa).\n5. **Refleksi**: apa artinya bagi Anda sekarang, apa yang Anda pelajari, atau apa yang akan Anda lakukan berbeda.\nLangkah 4 dan 5 biasanya menjawab poin terakhir cue card ('and explain why…'), dan inilah bagian yang paling sering dilupakan.\n\n**Narrative tenses** membuat cerita akurat dan menunjukkan grammatical range: past continuous untuk latar ('It was pouring with rain and we were waiting at the bus stop'), past simple untuk kejadian utama ('Suddenly, a man ran up to us'), past perfect untuk kejadian sebelumnya ('I realised I had left my wallet on the train'). Tambahkan **used to/would** untuk kebiasaan masa lalu dan modal perfect untuk refleksi ('I should have checked the weather').\n\n**Detail spesifik** adalah salah satu pembeda utama antara jawaban yang biasa saja dan jawaban yang kuat. Bandingkan 'We ate delicious food' dengan 'We had grilled fish wrapped in banana leaves, still smoking from the charcoal'. Detail indera (apa yang Anda lihat, dengar, cium, rasakan), nama tempat, angka, dan dialog singkat membuat cerita mudah diikuti dan memperpanjang jawaban secara alami.",
     "coreConcept": "Part 2 story arc (aim for 1:45-2:00):\n1. Setting — when, where, who, why (past continuous for background).\n2. Events — in sequence (past simple + sequencers: at first, then, after that).\n3. Key moment — the turning point (suddenly, to my surprise, it turned out that…).\n4. Feelings — how and why (I was absolutely thrilled / my heart was pounding).\n5. Reflection — meaning now (Looking back, … / If I hadn't…, … / I should have…).\nNarrative tenses: past continuous (background), past simple (main events), past perfect (earlier events).\nSpecific detail: names, numbers, senses, short reported speech.",
     "examples": [
       {
@@ -173,7 +173,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Two years ago I visited my uncle in Medan and he cooked a special dish for me.",
-      "acceptedAnswers": ["Two years ago I visited my uncle in Medan and he cooked a special dish for me", "Two years ago, I visited my uncle in Medan and he cooked a special dish for me."],
+      "acceptedAnswers": ["Two years ago I visited my uncle in Medan and he cooked a special dish for me", "Two years ago, I visited my uncle in Medan and he cooked a special dish for me.", "Two years ago I visited my uncle in Medan, and he cooked a special dish for me.", "Two years ago, I visited my uncle in Medan, and he cooked a special dish for me."],
       "explanation": "'Two years ago' menandakan masa lalu → past simple: visited, cooked.",
       "topics": ["personal-information"],
       "estimatedSeconds": 40
@@ -183,16 +183,14 @@
       "type": "ORDERING",
       "difficulty": 2,
       "prompt": {
-        "text": "Put the story stages in the recommended order: Feelings / Setting / Reflection / Key moment / Events",
-        "instructions": "Tulis urutan dipisahkan tanda hubung, mis. A - B - C."
+        "text": "Put the story stages in the recommended order:\nA. Feelings\nB. Setting\nC. Reflection\nD. Key moment\nE. Events",
+        "instructions": "Tulis urutan huruf dipisahkan koma, mis. A, B, C, D, E."
       },
-      "answerKey": "Setting - Events - Key moment - Feelings - Reflection",
+      "answerKey": "B-E-D-A-C",
       "acceptedAnswers": [
-        "Setting, Events, Key moment, Feelings, Reflection",
-        "setting - events - key moment - feelings - reflection",
-        "Setting-Events-Key moment-Feelings-Reflection"
+        "Setting, Events, Key moment, Feelings, Reflection"
       ],
-      "explanation": "Alur yang dianjurkan: latar → kejadian → momen kunci → perasaan → refleksi.",
+      "explanation": "Alur yang dianjurkan: Setting (B) → Events (E) → Key moment (D) → Feelings (A) → Reflection (C). Refleksi di akhir biasanya menjawab poin terakhir cue card ('explain why/how you felt').",
       "topics": ["test-strategy"],
       "estimatedSeconds": 30
     },

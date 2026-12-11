@@ -17,7 +17,7 @@
     "Menghindari kesalahan Task Response yang khas: menyimpang dari pertanyaan, ide tidak dikembangkan, dan posisi berubah-ubah"
   ],
   "content": {
-    "explanationId": "Banyak esai Task 2 tertahan di band 5.5 bukan karena tata bahasanya, tetapi karena **Task Response** dan **Coherence & Cohesion**. Deskriptor band 6 menuntut 'a relevant position although the conclusions may become unclear or repetitive'; band 7 menuntut 'a clear position throughout'. Artinya, pemeriksa ingin tahu jawaban Anda sejak introduction, dan melihat jawaban itu dipertahankan secara konsisten di setiap paragraf.\n\n**Thesis statement** adalah kalimat (biasanya kalimat terakhir introduction) yang menjawab pertanyaan secara langsung. Untuk soal 'To what extent do you agree?', thesis harus menyebut tingkat persetujuan ('I largely agree…', 'I completely disagree…'). Untuk soal 'Discuss both views and give your opinion', thesis menyebut kedua pandangan dan posisi Anda. Hindari thesis yang mengambang seperti 'This essay will discuss both sides' tanpa opini — itu salah satu penyebab paling umum band 5.\n\nSetiap body paragraph sebaiknya mengikuti **PEEL**:\n- **P**oint: topic sentence yang menyatakan satu alasan utama untuk posisi Anda.\n- **E**xplanation: jelaskan mengapa/bagaimana alasan itu berlaku (1-2 kalimat).\n- **E**xample: berikan contoh spesifik — situasi hipotetis, data umum, atau pengalaman yang masuk akal.\n- **L**ink: hubungkan kembali ke pertanyaan/thesis.\nPenulis Indonesia cenderung menumpuk banyak ide dalam satu paragraf tanpa menjelaskannya ('Technology is good because it is fast, cheap, easy, and modern'). Pemeriksa lebih menghargai **dua ide yang dikembangkan penuh** daripada lima ide yang hanya disebut.\n\n**Counterargument** menunjukkan Anda berpikir kritis. Polanya: akui pandangan lawan → bantah (rebuttal) dengan alasan → kembali ke posisi Anda. Contoh: 'Admittedly, online classes reduce travel costs. However, these savings are outweighed by the loss of face-to-face feedback, which…'. Counterargument bisa diletakkan di awal paragraf kedua atau sebagai paragraf tersendiri, asalkan selalu diakhiri dengan rebuttal yang mendukung posisi Anda. Kesimpulan kemudian merangkum posisi yang SAMA dengan thesis — tanpa ide baru.",
+    "explanationId": "Banyak esai Task 2 tertahan di band 5.5 bukan karena tata bahasanya, tetapi karena **Task Response** dan **Coherence & Cohesion**. Secara garis besar, di band 6 penulis sudah punya posisi yang relevan tetapi kesimpulannya bisa kabur atau berulang, sedangkan di band 7 posisi harus jelas dari awal sampai akhir esai. Artinya, pemeriksa ingin tahu jawaban Anda sejak introduction, dan melihat jawaban itu dipertahankan secara konsisten di setiap paragraf.\n\n**Thesis statement** adalah kalimat (biasanya kalimat terakhir introduction) yang menjawab pertanyaan secara langsung. Untuk soal 'To what extent do you agree?', thesis harus menyebut tingkat persetujuan ('I largely agree…', 'I completely disagree…'). Untuk soal 'Discuss both views and give your opinion', thesis menyebut kedua pandangan dan posisi Anda. Hindari thesis yang mengambang seperti 'This essay will discuss both sides' tanpa opini — itu salah satu penyebab paling umum band 5.\n\nSetiap body paragraph sebaiknya mengikuti **PEEL**:\n- **P**oint: topic sentence yang menyatakan satu alasan utama untuk posisi Anda.\n- **E**xplanation: jelaskan mengapa/bagaimana alasan itu berlaku (1-2 kalimat).\n- **E**xample: berikan contoh spesifik — situasi hipotetis, data umum, atau pengalaman yang masuk akal.\n- **L**ink: hubungkan kembali ke pertanyaan/thesis.\nPenulis Indonesia cenderung menumpuk banyak ide dalam satu paragraf tanpa menjelaskannya ('Technology is good because it is fast, cheap, easy, and modern'). Pemeriksa lebih menghargai **dua ide yang dikembangkan penuh** daripada lima ide yang hanya disebut.\n\n**Counterargument** menunjukkan Anda berpikir kritis. Polanya: akui pandangan lawan → bantah (rebuttal) dengan alasan → kembali ke posisi Anda. Contoh: 'Admittedly, online classes reduce travel costs. However, these savings are outweighed by the loss of face-to-face feedback, which…'. Counterargument bisa diletakkan di awal paragraf kedua atau sebagai paragraf tersendiri, asalkan selalu diakhiri dengan rebuttal yang mendukung posisi Anda. Kesimpulan kemudian merangkum posisi yang SAMA dengan thesis — tanpa ide baru.",
     "coreConcept": "Essay structure (approx. 260-290 words):\n- Introduction: paraphrase the question + thesis (direct answer to the question).\n- Body 1 & 2: PEEL — Point (topic sentence), Explanation, Example, Link.\n- Counterargument: Admittedly / It is true that + opposing view → However + rebuttal → link to thesis.\n- Conclusion: restate position + summarise main reasons; no new ideas.\nThesis by question type:\n- Agree/disagree: state the extent (completely / largely / partly).\n- Discuss both views: name both + your opinion.\n- Advantages outweigh disadvantages?: say which outweighs.",
     "examples": [
       {
@@ -148,7 +148,7 @@
       "type": "ORDERING",
       "difficulty": 3,
       "prompt": {
-        "text": "Put the sentences in PEEL order: (a) Therefore, investing in bike lanes is a cost-effective way to improve public health. (b) The main benefit of cycle lanes is that they encourage people to exercise. (c) In Copenhagen, for example, around half of commuters cycle to work or school. (d) When cycling feels safe, many residents choose it over driving for short trips.",
+        "text": "Put the sentences in PEEL order: (a) Therefore, investing in bike lanes is a cost-effective way to improve public health. (b) The main benefit of cycle lanes is that they encourage people to exercise. (c) In Copenhagen, for example, a large proportion of commuters cycle to work or school. (d) When cycling feels safe, many residents choose it over driving for short trips.",
         "instructions": "Tulis urutan huruf, mis. a-b-c-d."
       },
       "answerKey": "b-d-c-a",
@@ -188,19 +188,20 @@
     },
     {
       "code": "B2-WRIT-001-Q5",
-      "type": "ERROR_CORRECTION",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 3,
       "prompt": {
-        "text": "This introduction has a Task Response problem. Rewrite the second sentence as a clear thesis that agrees with the statement: \"Nowadays, many people work from home. In this essay I will talk about working from home.\"",
-        "instructions": "Tulis kalimat thesis yang baru (satu kalimat)."
+        "text": "Question: 'Working from home is better for employees than working in an office. To what extent do you agree or disagree?' A student wrote: \"Nowadays, many people work from home. In this essay I will talk about working from home.\" Which sentence is the best replacement for the second sentence?",
+        "instructions": "Pilih thesis yang paling baik menjawab pertanyaan."
       },
-      "answerKey": "I strongly believe that working from home benefits both employees and employers.",
-      "acceptedAnswers": [
-        "I believe that working from home benefits both employees and employers.",
-        "I agree that working from home is beneficial.",
-        "I strongly agree that working from home has more advantages than disadvantages."
+      "options": [
+        { "id": "A", "text": "Working from home has become a very popular topic in modern society." },
+        { "id": "B", "text": "I largely agree, since remote work saves commuting time and gives employees more control over their schedules, although some may feel isolated." },
+        { "id": "C", "text": "This essay will discuss the advantages and disadvantages of working from home." },
+        { "id": "D", "text": "Some people like working from home, while others prefer the office." }
       ],
-      "explanation": "Kalimat asli hanya mengumumkan topik ('I will talk about…') tanpa posisi. Thesis harus menyatakan pendapat secara langsung. Jawaban lain yang menyatakan posisi setuju dengan jelas juga dapat diterima.",
+      "answerKey": "B",
+      "explanation": "Kalimat asli hanya mengumumkan topik ('I will talk about…') tanpa posisi. B menyatakan tingkat persetujuan ('largely agree') beserta alasan utama, sesuai tipe soal 'To what extent'. A dan D hanya pernyataan umum tanpa posisi; C masih mengumumkan topik dan tidak menjawab pertanyaan.",
       "topics": ["workplace"],
       "estimatedSeconds": 60
     },

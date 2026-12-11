@@ -17,7 +17,7 @@
     "Menerapkan struktur kondisional untuk menaikkan skor Grammatical Range and Accuracy di Writing dan Speaking"
   ],
   "content": {
-    "explanationId": "Conditional adalah kalimat 'jika… maka…'. Dalam Bahasa Indonesia kita cukup berkata 'Kalau saya belajar, saya lulus' tanpa mengubah bentuk kata kerja, entah itu kebiasaan, kemungkinan nyata, khayalan, atau penyesalan masa lalu. Bahasa Inggris berbeda: **bentuk tense di kedua klausa menunjukkan seberapa nyata kondisinya dan kapan waktunya**. Inilah alasan banyak pelajar Indonesia menulis 'If I study harder, I would pass' — campuran yang tidak konsisten.\n\nAda empat tipe dasar:\n- **Zero conditional** (if + present, present): fakta umum atau hukum alam.\n- **First conditional** (if + present, will/can/may + V1): kemungkinan nyata di masa depan.\n- **Second conditional** (if + past, would/could/might + V1): situasi khayalan atau kecil kemungkinannya, sekarang/masa depan.\n- **Third conditional** (if + had + V3, would/could/might have + V3): khayalan tentang masa lalu yang sudah tidak bisa diubah.\n\n**Mixed conditional** menggabungkan waktu yang berbeda. Tipe paling umum: kondisi masa lalu → akibat sekarang ('If I had taken that scholarship, I would be living in Australia now'). Tipe lain: kondisi permanen sekarang → akibat masa lalu ('If she were more organised, she wouldn't have missed the deadline'). Struktur ini sangat berguna di Speaking Part 2 dan 3 ketika Anda merefleksikan pengalaman.\n\n**Modal perfect** (modal + have + V3) dipakai untuk membicarakan masa lalu dengan nuansa:\n- should have / shouldn't have → penyesalan atau kritik ('seharusnya')\n- must have → deduksi yakin ('pasti sudah')\n- might have / may have / could have → spekulasi ('mungkin sudah')\n- can't have / couldn't have → deduksi negatif yakin ('tidak mungkin sudah')\n\nDi IELTS, pemeriksa tidak menilai berapa banyak rumus yang Anda hafal, tetapi apakah Anda memakai **berbagai struktur kompleks secara akurat dan alami**. Satu atau dua conditional yang tepat dalam esai Task 2 (misalnya untuk menyampaikan konsekuensi kebijakan) dan satu modal perfect di Speaking sudah menunjukkan rentang tata bahasa setara band 6-7.",
+    "explanationId": "Conditional adalah kalimat 'jika… maka…'. Dalam Bahasa Indonesia kita cukup berkata 'Kalau saya belajar, saya lulus' tanpa mengubah bentuk kata kerja, entah itu kebiasaan, kemungkinan nyata, khayalan, atau penyesalan masa lalu. Bahasa Inggris berbeda: **bentuk tense di kedua klausa menunjukkan seberapa nyata kondisinya dan kapan waktunya**. Inilah alasan banyak pelajar Indonesia menulis 'If I study harder, I would pass' — campuran yang tidak konsisten.\n\nAda empat tipe dasar:\n- **Zero conditional** (if + present, present): fakta umum atau hukum alam.\n- **First conditional** (if + present, will/can/may + V1): kemungkinan nyata di masa depan.\n- **Second conditional** (if + past, would/could/might + V1): situasi khayalan atau kecil kemungkinannya, sekarang/masa depan.\n- **Third conditional** (if + had + V3, would/could/might have + V3): khayalan tentang masa lalu yang sudah tidak bisa diubah.\n\n**Mixed conditional** menggabungkan waktu yang berbeda. Tipe paling umum: kondisi masa lalu → akibat sekarang ('If I had taken that scholarship, I would be living in Australia now'). Tipe lain: kondisi permanen sekarang → akibat masa lalu ('If she were more organised, she wouldn't have missed the deadline'). Struktur ini sangat berguna di Speaking Part 2 dan 3 ketika Anda merefleksikan pengalaman.\n\n**Modal perfect** (modal + have + V3) dipakai untuk membicarakan masa lalu dengan nuansa:\n- should have / shouldn't have → penyesalan atau kritik ('seharusnya')\n- must have → deduksi yakin ('pasti sudah')\n- might have / may have / could have → spekulasi ('mungkin sudah')\n- can't have / couldn't have → deduksi negatif yakin ('tidak mungkin sudah')\n\nDi IELTS, pemeriksa tidak menilai berapa banyak rumus yang Anda hafal, tetapi apakah Anda memakai **berbagai struktur kompleks secara akurat dan alami**. Conditional yang tepat dalam esai Task 2 (misalnya untuk menyampaikan konsekuensi kebijakan) dan modal perfect di Speaking membantu menunjukkan rentang tata bahasa — tetapi nilai tetap bergantung pada akurasi dan variasi struktur Anda secara keseluruhan, bukan pada satu-dua kalimat 'pamer'.",
     "coreConcept": "Zero: If + present simple, present simple (general truth).\n- First: If + present simple, will/can/may + base verb (real future possibility).\n- Second: If + past simple (were for all persons), would/could/might + base verb (unreal present/future).\n- Third: If + had + past participle, would/could/might have + past participle (unreal past).\n- Mixed (past -> present): If + had + V3, would + base verb + now.\n- Mixed (present -> past): If + past simple, would have + V3.\n- Modal perfect: should have / must have / might have / could have / can't have + past participle.",
     "examples": [
       {
@@ -78,7 +78,7 @@
       {
         "mistake": "If I will get a band 7, I will apply for the scholarship.",
         "correction": "If I get a band 7, I will apply for the scholarship.",
-        "note": "Bahasa Indonesia memakai 'akan' di kedua bagian ('Kalau saya akan dapat…'), tetapi bahasa Inggris tidak memakai 'will' dalam klausa if untuk kondisi masa depan."
+        "note": "Karena kondisinya tentang masa depan, pelajar sering menambahkan 'will' (terbawa kata 'akan'). Dalam bahasa Inggris, klausa if untuk kondisi masa depan tetap memakai present simple; 'will' hanya di klausa hasil."
       },
       {
         "mistake": "If I would have more time, I would join a club.",
@@ -200,7 +200,7 @@
         { "id": "D", "text": "She should forget about it." }
       ],
       "answerKey": "C",
-      "explanation": "Buktinya belum pasti, jadi spekulasi masa lalu yang paling logis adalah 'might have forgotten'. 'Must forget' salah bentuk, 'can't have' bertentangan dengan bukti.",
+      "explanation": "Buktinya belum pasti (bisa saja ia lupa, sakit, atau terjebak macet), jadi spekulasi masa lalu yang paling logis adalah 'might have forgotten'. A ('must forget') salah bentuk — deduksi masa lalu butuh 'must have + V3'. B ('can't have forgotten') menyatakan keyakinan bahwa ia TIDAK lupa, padahal tidak ada bukti yang mendukungnya. D ('should forget') adalah nasihat, bukan deduksi.",
       "topics": ["workplace"],
       "estimatedSeconds": 40
     },
@@ -217,7 +217,12 @@
         "If the government had acted quickly, the flood wouldn't have caused serious damage.",
         "If the government had acted more quickly, the flood would not have caused serious damage.",
         "If the government had acted more quickly, the flood wouldn't have caused serious damage.",
-        "If the government had acted quickly, the flood would not have caused such serious damage."
+        "If the government had acted quickly, the flood would not have caused such serious damage.",
+        "If the government had acted quickly, the flood wouldn't have caused such serious damage.",
+        "If the government had acted faster, the flood would not have caused serious damage.",
+        "If the government had acted faster, the flood wouldn't have caused serious damage.",
+        "If the government had acted quickly, the flood might not have caused serious damage.",
+        "If the government had acted quickly, the flood might not have caused such serious damage."
       ],
       "explanation": "Third conditional: if + had + V3 (had acted), would not have + V3 (wouldn't have caused). Kedua fakta dibalik (did not → had; caused → wouldn't have caused).",
       "topics": ["environment", "government-law"],
@@ -245,10 +250,11 @@
       "difficulty": 2,
       "prompt": {
         "text": "If you heat ice, it ____ (melt).",
-        "instructions": "Tulis bentuk kata kerja yang tepat."
+        "instructions": "Gunakan zero conditional (fakta umum). Tulis SATU kata."
       },
       "answerKey": "melts",
-      "explanation": "Fakta ilmiah → zero conditional: if + present simple, present simple ('melts').",
+      "wordLimit": 1,
+      "explanation": "Fakta ilmiah → zero conditional: if + present simple, present simple ('melts'). 'Will melt' (first conditional) juga gramatikal, tetapi soal ini meminta zero conditional satu kata untuk fakta yang selalu benar.",
       "topics": ["science"],
       "estimatedSeconds": 20
     },

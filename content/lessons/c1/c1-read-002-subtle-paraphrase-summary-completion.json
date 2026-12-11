@@ -137,7 +137,7 @@
       "type": "SUMMARY_COMPLETION",
       "difficulty": 4,
       "prompt": {
-        "text": "Summary: For roughly two decades after its development, the method was initially used only by a small number of ______.",
+        "text": "Summary: For roughly two decades after its development, the method was used only by a small number of ______.",
         "context": "Passage: Although the technique of carbon dating was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
         "instructions": "Choose ONE WORD ONLY from the passage."
       },
@@ -207,11 +207,11 @@
       "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 4,
       "prompt": {
-        "text": "Statement: The new policy reduced air pollution in the city centre.",
+        "text": "Statement: In its first two years, the low-emission zone reduced air pollution in the city centre.",
         "context": "Passage: Despite considerable investment and extensive publicity, the low-emission zone failed to bring about any measurable improvement in air quality within the city centre during its first two years."
       },
       "answerKey": "FALSE",
-      "explanation": "'Failed to bring about any measurable improvement' = tidak mengurangi polusi. Pernyataan bertentangan dengan teks → FALSE. Kata 'investment' dan 'publicity' tidak relevan.",
+      "explanation": "'Failed to bring about any measurable improvement in air quality … during its first two years' = tidak mengurangi polusi pada periode itu. Pernyataan bertentangan dengan teks → FALSE. (Periode waktu sengaja disamakan: teks tidak berkata apa pun tentang tahun-tahun sesudahnya.) Kata 'investment' dan 'publicity' tidak relevan.",
       "topics": ["environment"],
       "estimatedSeconds": 45
     },
@@ -225,7 +225,14 @@
         "instructions": "Choose ONE WORD ONLY from the passage for each gap. Write both answers separated by a comma."
       },
       "answerKey": "scepticism, support",
-      "acceptedAnswers": ["scepticism,support", "skepticism, support", "scepticism support"],
+      "acceptedAnswers": [
+        "scepticism,support",
+        "scepticism support",
+        "scepticism and support",
+        "skepticism, support",
+        "skepticism,support",
+        "skepticism support"
+      ],
       "explanation": "'Met with widespread scepticism' → 'regarded with considerable scepticism'; 'gained substantial support' → 'gave it strong support'. Kedua kata disalin persis dari teks.",
       "topics": ["science"],
       "estimatedSeconds": 70
@@ -237,12 +244,12 @@
       "prompt": { "text": "Which phrase is the closest paraphrase of 'by no means universal'?" },
       "options": [
         { "id": "A", "text": "found everywhere" },
-        { "id": "B", "text": "far from widespread / not found everywhere" },
+        { "id": "B", "text": "certainly not found everywhere" },
         { "id": "C", "text": "never found" },
-        { "id": "D", "text": "universally rejected" }
+        { "id": "D", "text": "rare in most places" }
       ],
       "answerKey": "B",
-      "explanation": "'By no means universal' = sama sekali tidak berlaku di mana-mana. Tidak berarti 'tidak pernah ada' (C), hanya tidak menyeluruh.",
+      "explanation": "'By no means universal' = jelas TIDAK berlaku di semua tempat/kasus — tetapi bisa saja masih cukup umum. 'By no means' menegasikan 'universal' secara tegas, bukan mengubahnya menjadi 'jarang'. Karena itu D ('rare in most places') terlalu jauh, C ('never found') berlebihan, dan A adalah kebalikannya.",
       "topics": ["academic-discussion"],
       "estimatedSeconds": 30
     }

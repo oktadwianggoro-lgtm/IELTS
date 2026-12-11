@@ -1,0 +1,392 @@
+{
+  "code": "READING-AC-002",
+  "title": "Guardians of the Shoreline: Why Mangroves Matter",
+  "examType": "ACADEMIC",
+  "level": "B2",
+  "topic": "environment",
+  "sourceNotes": "Teks dan soal orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "paragraphs": [
+    {
+      "label": "A",
+      "text": "Along many tropical and subtropical coastlines, where rivers meet the sea, grow forests unlike any other. Mangroves are trees and shrubs that have adapted to survive in salty, waterlogged mud that is flooded by the tide twice a day. For most land plants, such conditions would be fatal: salt damages living tissue, and mud that is constantly underwater contains very little oxygen for roots. Mangroves overcome these problems in a variety of ways. Some species filter out most of the salt at their roots, while others absorb it and then release it through special glands on their leaves. Many also produce roots that grow upwards out of the mud like pencils, allowing them to take in air when the tide is low."
+    },
+    {
+      "label": "B",
+      "text": "For centuries, coastal communities regarded mangroves as useful but unremarkable. The wood was cut for fuel and building poles, and the shallow channels between the roots provided fish, crabs and shellfish. In the second half of the twentieth century, however, mangroves came to be seen by many governments as wasteland: land that would be more productive if it were cleared. Large areas were converted into fish and shrimp ponds, rice fields, ports and housing. Estimates vary, but it is widely accepted that a substantial share of the world's mangrove cover was lost during this period. Because the forests were rarely given a market value of their own, their disappearance attracted little attention at the time."
+    },
+    {
+      "label": "C",
+      "text": "Scientific interest in mangroves grew rapidly once researchers began to measure what these forests actually do. One of their most valuable functions is protecting the coast. The dense network of roots and trunks slows down incoming waves, so that the water reaching the shore behind a wide belt of mangroves carries far less energy than water arriving at an unprotected beach. The roots also trap fine particles carried by rivers and tides, and over time this sediment can raise the level of the ground. In some locations, this process allows mangrove forests to keep pace with gradually rising sea levels, something a concrete sea wall cannot do."
+    },
+    {
+      "label": "D",
+      "text": "Mangroves are also remarkably efficient at storing carbon. Like all trees, they absorb carbon dioxide as they grow, but their most striking feature is what happens below ground. Because the mud is low in oxygen, fallen leaves and dead roots decompose extremely slowly, and the carbon they contain can remain locked in the soil for centuries. Measured per hectare, the amount of carbon stored in mangrove soils is often several times greater than that held in the soils of tropical forests on land. When a mangrove is cleared and its soil is exposed to the air, however, much of that stored carbon is released."
+    },
+    {
+      "label": "E",
+      "text": "The forests support livelihoods as well. The sheltered water between the roots acts as a nursery where young fish and shrimp can feed and hide from predators before moving out to open water. As a result, fishing communities working many kilometres from the nearest mangrove may depend on these habitats without realising it. Honey, medicinal plants and materials for traditional crafts are further products that local people collect, and in some coastal villages these resources act as an important safety net during seasons when fishing is poor."
+    },
+    {
+      "label": "F",
+      "text": "Recognising these benefits, many countries have launched replanting programmes, but the results have been mixed. A common mistake has been to plant seedlings on open mudflats simply because the land is available, even though these areas lie too low and remain underwater for too long for young trees to survive. Another problem is that projects often plant only one fast-growing species in neat rows, producing a plantation that offers fewer benefits than a natural, mixed forest. Specialists now argue that the most successful approach is often to restore the conditions that mangroves need, for example by reopening blocked channels so that tidal water can flow normally, and then to allow seeds from nearby trees to arrive naturally. Where replanting is necessary, they recommend choosing sites where mangroves grew in the past."
+    },
+    {
+      "label": "G",
+      "text": "Perhaps the greatest lesson of recent decades is that mangrove protection works best when local residents are directly involved. Communities that hold secure rights to use a forest have a clear reason to look after it, and in several regions village groups now patrol their mangroves, manage sustainable harvesting and monitor the health of young trees. Researchers point out that such arrangements are frequently cheaper and longer-lasting than projects managed entirely by outside agencies."
+    }
+  ],
+  "questions": [
+    {
+      "code": "READING-AC-002-Q1",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Some kinds of mangrove get rid of salt through their leaves.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Paragraf A menyebut sebagian spesies menyerap garam lalu \"release it through special glands on their leaves\". \"Get rid of salt through their leaves\" adalah parafrase dari kalimat itu, jadi TRUE. Jangan terkecoh oleh spesies lain yang menyaring garam di akar: pernyataan hanya bilang \"some kinds\", jadi tetap benar.",
+      "evidence": "Paragraf A: \"Some species filter out most of the salt at their roots, while others absorb it and then release it through special glands on their leaves.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-002-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "During the second half of the twentieth century, many governments considered mangroves to be valuable and in need of protection.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Paragraf B justru mengatakan pada periode itu banyak pemerintah menganggap mangrove sebagai \"wasteland\" (lahan tak berguna) yang sebaiknya dibuka. Ini bertentangan langsung dengan \"valuable and in need of protection\", jadi FALSE, bukan NOT GIVEN.",
+      "evidence": "Paragraf B: \"In the second half of the twentieth century, however, mangroves came to be seen by many governments as wasteland: land that would be more productive if it were cleared.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-002-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Mangroves reduce the energy of waves more effectively than concrete sea walls do.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Paragraf C memang membandingkan mangrove dengan tembok laut beton, tetapi hanya dalam hal kemampuan mengikuti kenaikan permukaan laut (\"keep pace with gradually rising sea levels\"). Teks TIDAK membandingkan kemampuan keduanya meredam energi gelombang; perbandingan gelombang hanya dengan \"an unprotected beach\". Karena itu NOT GIVEN. Jebakannya: kata \"sea wall\" muncul di paragraf yang sama.",
+      "evidence": "Paragraf C: \"...water arriving at an unprotected beach... allows mangrove forests to keep pace with gradually rising sea levels, something a concrete sea wall cannot do.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "READING-AC-002-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Clearing a mangrove forest can release carbon that was stored in its soil.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Kalimat terakhir paragraf D menyatakan bahwa ketika mangrove dibuka dan tanahnya terpapar udara, sebagian besar karbon yang tersimpan dilepaskan. Pernyataan ini sesuai, jadi TRUE.",
+      "evidence": "Paragraf D: \"When a mangrove is cleared and its soil is exposed to the air, however, much of that stored carbon is released.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-AC-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Shrimp farming has been the main cause of mangrove loss around the world.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Paragraf B menyebut tambak ikan dan udang sebagai salah satu penggunaan lahan bekas mangrove, bersama sawah, pelabuhan, dan perumahan. Namun teks tidak pernah menyebut mana yang PALING besar pengaruhnya (\"main cause\"). Karena tidak ada peringkat, jawabannya NOT GIVEN, bukan TRUE.",
+      "evidence": "Paragraf B: \"Large areas were converted into fish and shrimp ponds, rice fields, ports and housing.\" (tidak ada penyebab utama yang disebutkan)",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains a reason why dead plant material breaks down slowly?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "id": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "id": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "id": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "id": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "id": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "id": "G",
+          "text": "Paragraph G"
+        }
+      ],
+      "answerKey": "D",
+      "explanation": "Paragraf D menjelaskan bahwa karena lumpur rendah oksigen, daun dan akar mati \"decompose extremely slowly\". \"Breaks down slowly\" = parafrase dari \"decompose extremely slowly\", dan alasannya adalah kadar oksigen yang rendah. Paragraf A juga menyebut oksigen rendah, tetapi dalam konteks akar yang perlu bernapas, bukan pembusukan.",
+      "evidence": "Paragraf D: \"Because the mud is low in oxygen, fallen leaves and dead roots decompose extremely slowly.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-002-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains an explanation of how people who live far from mangroves may still benefit from them?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "id": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "id": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "id": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "id": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "id": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "id": "G",
+          "text": "Paragraph G"
+        }
+      ],
+      "answerKey": "E",
+      "explanation": "Paragraf E: mangrove menjadi tempat pembesaran ikan dan udang muda yang kemudian pindah ke laut lepas, sehingga nelayan yang bekerja \"many kilometres from the nearest mangrove\" tetap bergantung padanya. Paragraf G membahas warga lokal (yang tinggal dekat mangrove), jadi bukan jawabannya.",
+      "evidence": "Paragraf E: \"As a result, fishing communities working many kilometres from the nearest mangrove may depend on these habitats without realising it.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-002-Q8",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains a description of how some mangroves obtain air?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "id": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "id": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "id": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "id": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "id": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "id": "G",
+          "text": "Paragraph G"
+        }
+      ],
+      "answerKey": "A",
+      "explanation": "Paragraf A menyebut akar yang tumbuh ke atas keluar dari lumpur \"like pencils\" sehingga bisa mengambil udara saat air surut. Paragraf D juga menyebut oksigen, tetapi tentang pembusukan di dalam tanah, bukan cara pohon mendapatkan udara.",
+      "evidence": "Paragraf A: \"Many also produce roots that grow upwards out of the mud like pencils, allowing them to take in air when the tide is low.\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-002-Q9",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains an example of a mistake in choosing where to plant?",
+        "instructions": "Pilih huruf paragraf (A-G) yang berisi informasi tersebut."
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Paragraph A"
+        },
+        {
+          "id": "B",
+          "text": "Paragraph B"
+        },
+        {
+          "id": "C",
+          "text": "Paragraph C"
+        },
+        {
+          "id": "D",
+          "text": "Paragraph D"
+        },
+        {
+          "id": "E",
+          "text": "Paragraph E"
+        },
+        {
+          "id": "F",
+          "text": "Paragraph F"
+        },
+        {
+          "id": "G",
+          "text": "Paragraph G"
+        }
+      ],
+      "answerKey": "F",
+      "explanation": "Paragraf F menyebut \"A common mistake\": menanam bibit di dataran lumpur terbuka hanya karena lahannya tersedia, padahal terlalu rendah dan terlalu lama terendam. Ini jelas contoh kesalahan memilih lokasi tanam.",
+      "evidence": "Paragraf F: \"A common mistake has been to plant seedlings on open mudflats simply because the land is available, even though these areas lie too low...\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to paragraph G, why does community involvement help to protect mangroves?"
+      },
+      "options": [
+        {
+          "id": "A",
+          "text": "Local residents usually have scientific training in forest management."
+        },
+        {
+          "id": "B",
+          "text": "Communities with secure rights to a forest have a reason to look after it."
+        },
+        {
+          "id": "C",
+          "text": "Outside agencies are no longer willing to fund mangrove projects."
+        },
+        {
+          "id": "D",
+          "text": "Villages can earn large profits by selling mangrove wood."
+        }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf G: komunitas yang memiliki hak aman (\"secure rights\") untuk memanfaatkan hutan punya alasan jelas untuk merawatnya. Opsi A tidak disebut (tidak ada soal pelatihan ilmiah), C tidak disebut (teks hanya membandingkan biaya dengan proyek lembaga luar), dan D bertentangan dengan gagasan \"sustainable harvesting\".",
+      "evidence": "Paragraf G: \"Communities that hold secure rights to use a forest have a clear reason to look after it...\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "READING-AC-002-Q11",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Replanting programmes have often had disappointing results. Seedlings have been placed on open ____ that lie too low and stay underwater for too long.",
+        "instructions": "Lengkapi ringkasan dengan TIDAK LEBIH DARI DUA KATA dari passage."
+      },
+      "answerKey": "mudflats",
+      "acceptedAnswers": [
+        "mud flats",
+        "mud-flats"
+      ],
+      "explanation": "Paragraf F: bibit ditanam \"on open mudflats\" yang terlalu rendah dan terlalu lama tergenang. Kata \"open\" sudah ada di soal, jadi cukup tulis \"mudflats\".",
+      "evidence": "Paragraf F: \"plant seedlings on open mudflats simply because the land is available\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-002-Q12",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Some projects plant just one fast-growing species in rows, creating a ____ that offers fewer benefits than a natural, mixed forest.",
+        "instructions": "Lengkapi ringkasan dengan TIDAK LEBIH DARI DUA KATA dari passage."
+      },
+      "answerKey": "plantation",
+      "explanation": "Paragraf F: menanam satu spesies dalam barisan rapi menghasilkan \"a plantation that offers fewer benefits than a natural, mixed forest\". Artikel \"a\" sudah ada di soal.",
+      "evidence": "Paragraf F: \"producing a plantation that offers fewer benefits than a natural, mixed forest\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-AC-002-Q13",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Specialists suggest restoring natural conditions, for instance by reopening blocked ____ so that tidal water can flow normally.",
+        "instructions": "Lengkapi ringkasan dengan TIDAK LEBIH DARI DUA KATA dari passage."
+      },
+      "answerKey": "channels",
+      "explanation": "Paragraf F: \"reopening blocked channels so that tidal water can flow normally\". Jawaban harus bentuk jamak \"channels\" agar sesuai dengan teks.",
+      "evidence": "Paragraf F: \"for example by reopening blocked channels so that tidal water can flow normally\"",
+      "topics": [
+        "environment"
+      ],
+      "estimatedSeconds": 40
+    }
+  ]
+}

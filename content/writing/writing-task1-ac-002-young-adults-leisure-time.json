@@ -1,0 +1,63 @@
+{
+  "code": "WRITING-TASK1-AC-002",
+  "title": "Weekly Leisure Time of Young Adults (2004–2024)",
+  "taskType": "TASK1_ACADEMIC",
+  "level": "B2",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "The table below shows the average number of hours per week that young adults aged 18–24 in one country spent on four leisure activities between 2004 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "visualData": {
+    "type": "table",
+    "headers": [
+      "Activity (hours per week)",
+      "2004",
+      "2009",
+      "2014",
+      "2019",
+      "2024"
+    ],
+    "rows": [
+      [
+        "Watching television",
+        "14.5",
+        "12.0",
+        "9.5",
+        "7.0",
+        "5.5"
+      ],
+      [
+        "Using social media",
+        "1.0",
+        "4.5",
+        "9.0",
+        "13.5",
+        "15.0"
+      ],
+      [
+        "Sport and exercise",
+        "4.0",
+        "4.2",
+        "4.5",
+        "4.4",
+        "4.6"
+      ],
+      [
+        "Reading for pleasure",
+        "3.5",
+        "3.0",
+        "2.5",
+        "2.0",
+        "2.2"
+      ]
+    ]
+  },
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "The table shows how many hours a week young adults aged 18 to 24 in one country devoted to four leisure activities between 2004 and 2024.\n\nOverall, the period saw a striking reversal between the two most time-consuming pastimes: television, which dominated in 2004, was overtaken by social media, which had become by far the most popular activity by 2024. Meanwhile, the time spent on sport hardly changed, and reading declined modestly.\n\nIn 2004, young adults watched television for 14.5 hours a week, more than three times as long as they spent on any other activity, whereas social media took up only an hour. Television viewing then fell steadily, reaching 5.5 hours in 2024. Social media use moved in the opposite direction, climbing to 9 hours in 2014, when it was almost level with television, before reaching 15 hours in 2024, nearly three times the figure for television.\n\nSport and exercise, by contrast, remained stable at between 4 and 4.6 hours. Reading for pleasure, the least popular activity from 2009 onwards, slipped from 3.5 to 2 hours by 2019 before edging up to 2.2 hours in 2024.",
+  "checklistItems": [
+    "Task Achievement: Apakah ada overview yang jelas (pergeseran dari televisi ke media sosial, olahraga stabil) dan saya memilih angka kunci saja, bukan menyalin ke-20 angka di tabel satu per satu?",
+    "Task Achievement: Apakah setiap angka yang saya kutip sama persis dengan tabel dan satuannya (jam per minggu) jelas bagi pembaca?",
+    "Coherence & Cohesion: Apakah saya mengelompokkan data secara logis (dua aktivitas yang berubah besar vs. dua yang relatif stabil), dengan satu fokus per paragraf?",
+    "Lexical Resource: Apakah kata kerja tren saya bervariasi dan sesuai besar-kecilnya perubahan (fell steadily, climbed, remained stable, edged up), bukan 'increase/decrease' terus-menerus?",
+    "Grammatical Range & Accuracy: Apakah saya memakai past simple untuk data lampau, past perfect bila perlu (had become ... by 2024), dan pola perbandingan seperti 'nearly three times the figure for' dengan benar?"
+  ]
+}

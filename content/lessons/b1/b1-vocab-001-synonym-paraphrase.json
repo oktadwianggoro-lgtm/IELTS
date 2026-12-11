@@ -17,7 +17,7 @@
     "Menghindari sinonim yang 'salah konteks' atau terlalu dipaksakan"
   ],
   "content": {
-    "explanationId": "Paraphrase artinya mengungkapkan ide yang sama dengan kata-kata berbeda. Ini adalah 'jantung' IELTS. Di Listening dan Reading, soal hampir tidak pernah memakai kata yang sama persis dengan audio atau teks. Soal mungkin menulis 'children', sementara teks menulis 'young people under 12'. Jika Anda hanya mencari kata yang sama (word matching), Anda akan sering tertipu. Di Writing dan Speaking, mengulang kata dari soal secara terus-menerus menunjukkan kosakata terbatas dan menurunkan skor Lexical Resource.\n\nMengapa IELTS dirancang seperti ini? Karena tes ini mengukur pemahaman, bukan kemampuan mencocokkan huruf. Seseorang yang benar-benar paham bahasa Inggris bisa mengenali bahwa 'a rise in obesity' dan 'more people are becoming overweight' membicarakan hal yang sama. Itulah kemampuan yang dibutuhkan di kampus atau tempat kerja berbahasa Inggris.\n\nAda tiga teknik paraphrase dasar yang bisa Anda kuasai di level B1:\n1. **Sinonim**: ganti kata dengan kata lain yang maknanya sama dalam konteks itu. 'important' → 'essential', 'students' → 'learners'.\n2. **Ubah word form**: ganti kelas kata. 'Technology has developed rapidly' → 'There has been rapid development in technology'.\n3. **Ubah struktur kalimat**: aktif ke pasif, atau ubah urutan ide. 'Many people use smartphones' → 'Smartphones are used by many people'.\nParaphrase terbaik biasanya menggabungkan dua atau tiga teknik sekaligus.\n\nHati-hati: tidak semua sinonim di kamus bisa saling menggantikan. 'Big problem' bisa menjadi 'serious problem' atau 'major problem', tetapi tidak 'huge trouble' dalam tulisan akademik. Kata 'sick' dan 'ill' mirip, tetapi 'illness' lebih umum untuk penyakit jangka panjang. Kata teknis seperti 'internet', 'vaccine', atau 'university' biasanya tidak perlu diganti; memaksakan sinonim justru bisa membuat makna kabur. Prinsipnya: lebih baik paraphrase sederhana yang akurat daripada sinonim 'canggih' yang salah.\n\nDalam lesson ini Anda akan membangun bank sinonim untuk tiga tema yang paling sering muncul di IELTS: education, technology, dan health. Belajarlah dalam bentuk frasa, bukan kata tunggal, misalnya 'acquire knowledge', 'rapid technological advances', 'maintain a healthy lifestyle'. Frasa lebih mudah dipakai dengan benar daripada kata yang berdiri sendiri."
+    "explanationId": "Paraphrase artinya mengungkapkan ide yang sama dengan kata-kata berbeda. Ini adalah 'jantung' IELTS. Di Listening dan Reading, soal hampir tidak pernah memakai kata yang sama persis dengan audio atau teks. Soal mungkin menulis 'children', sementara teks menulis 'young people under 12'. Jika Anda hanya mencari kata yang sama (word matching), Anda akan sering tertipu. Di Writing dan Speaking, mengulang kata dari soal secara terus-menerus menunjukkan kosakata terbatas dan menurunkan skor Lexical Resource.\n\nMengapa IELTS dirancang seperti ini? Karena tes ini mengukur pemahaman, bukan kemampuan mencocokkan huruf. Seseorang yang benar-benar paham bahasa Inggris bisa mengenali bahwa 'a rise in obesity' dan 'more people are becoming overweight' membicarakan hal yang sama. Itulah kemampuan yang dibutuhkan di kampus atau tempat kerja berbahasa Inggris.\n\nAda tiga teknik paraphrase dasar yang bisa Anda kuasai di level B1:\n1. **Sinonim**: ganti kata dengan kata lain yang maknanya sama dalam konteks itu. 'important' → 'essential', 'students' → 'learners'.\n2. **Ubah word form**: ganti kelas kata. 'Technology has developed rapidly' → 'There has been rapid development in technology'.\n3. **Ubah struktur kalimat**: aktif ke pasif, atau ubah urutan ide. 'Many people use smartphones' → 'Smartphones are used by many people'.\nParaphrase terbaik biasanya menggabungkan dua atau tiga teknik sekaligus.\n\nHati-hati: tidak semua sinonim di kamus bisa saling menggantikan. 'Big problem' bisa menjadi 'serious problem' atau 'major problem', tetapi tidak 'huge trouble' dalam tulisan akademik. Kata 'disease' dan 'illness' juga tidak selalu bisa ditukar: 'disease' biasanya dipakai untuk penyakit tertentu yang punya nama medis ('heart disease'), sedangkan 'illness' lebih umum untuk keadaan sakit ('a long illness'). Kata teknis seperti 'internet', 'vaccine', atau 'university' biasanya tidak perlu diganti; memaksakan sinonim justru bisa membuat makna kabur. Prinsipnya: lebih baik paraphrase sederhana yang akurat daripada sinonim 'canggih' yang salah.\n\nDalam lesson ini Anda akan membangun bank sinonim untuk tiga tema yang paling sering muncul di IELTS: education, technology, dan health. Belajarlah dalam bentuk frasa, bukan kata tunggal, misalnya 'acquire knowledge', 'rapid technological advances', 'maintain a healthy lifestyle'. Frasa lebih mudah dipakai dengan benar daripada kata yang berdiri sendiri."
 ,
     "coreConcept": "Paraphrase = same meaning, different words.\n- Technique 1 — Synonyms: important → essential/crucial; students → learners; help → assist.\n- Technique 2 — Word form: 'Prices increased sharply' → 'There was a sharp increase in prices.'\n- Technique 3 — Structure: active ↔ passive, clause order, 'because' ↔ 'due to'.\n- Combine techniques for stronger paraphrases.\n- Keep technical terms and proper nouns; change only what can be changed accurately.\n- In Listening/Reading, expect the question to paraphrase the text; listen/read for MEANING, not identical words.",
     "examples": [
@@ -73,7 +73,7 @@
         "rows": [
           ["healthy", "fit, in good shape, well", "sehat", "maintain a healthy lifestyle"],
           ["disease", "illness, medical condition, health problem", "penyakit", "chronic medical conditions"],
-          ["fat / overweight", "obese, obesity (noun)", "kegemukan", "rising obesity rates"],
+          ["very overweight", "obese (adj), obesity (noun)", "kegemukan berat/obesitas", "rising obesity rates"],
           ["exercise", "physical activity, working out", "olahraga", "regular physical activity"],
           ["doctor", "medical professional, GP, physician", "dokter", "consult a medical professional"]
         ]
@@ -96,7 +96,7 @@
         "note": "Kata yang sama persis sering justru menjadi jebakan (distractor); jawaban yang benar biasanya diparafrasekan."
       },
       {
-        "mistake": "The government should give more attention for health. → 'The government should give more focus for health.'",
+        "mistake": "The government should give more focus for health.",
         "correction": "The government should pay more attention to public health.",
         "note": "Collocation 'pay attention to' tidak bisa diganti sembarangan. Paraphrase harus tetap memakai collocation yang benar."
       }
@@ -178,12 +178,12 @@
       "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 3,
       "prompt": {
-        "text": "Statement: Hospitals in the region now have more staff than before.",
+        "text": "Statement: Hospitals in the region now employ more medical staff than before.",
         "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks.",
         "context": "Over the past five years, the number of medical professionals working in hospitals across the region has doubled, although many clinics in rural areas still struggle to find qualified nurses."
       },
       "answerKey": "TRUE",
-      "explanation": "'The number of medical professionals ... has doubled' adalah paraphrase dari 'more staff than before'. Maknanya sama, jadi TRUE.",
+      "explanation": "'The number of medical professionals working in hospitals ... has doubled' adalah paraphrase dari 'employ more medical staff than before'. Maknanya sama, jadi TRUE. Bagian 'rural clinics still struggle to find nurses' adalah jebakan: itu tentang klinik di desa, bukan rumah sakit, sehingga tidak membuat pernyataan FALSE.",
       "evidence": "'the number of medical professionals working in hospitals across the region has doubled'",
       "topics": ["health"],
       "estimatedSeconds": 50
@@ -207,12 +207,12 @@
       "type": "GAP_FILL",
       "difficulty": 2,
       "prompt": {
-        "text": "Original: \"Many adults are overweight.\" Paraphrase: \"____ is a growing problem among adults.\"",
+        "text": "Original: \"More and more adults are seriously overweight.\" Paraphrase: \"____ is a growing problem among adults.\"",
         "instructions": "Tulis satu kata (noun)."
       },
       "answerKey": "Obesity",
       "acceptedAnswers": ["obesity"],
-      "explanation": "'Overweight' (adjective) diparafrasekan menjadi noun 'obesity' sebagai subjek kalimat.",
+      "explanation": "'Seriously overweight' (adjective) diparafrasekan menjadi noun 'obesity' sebagai subjek kalimat, dan 'more and more' menjadi 'a growing problem'. 'Obese' salah di sini karena subjek kalimat membutuhkan noun, bukan adjective.",
       "topics": ["health"],
       "estimatedSeconds": 30
     },
@@ -241,11 +241,11 @@
       "difficulty": 3,
       "prompt": {
         "text": "Fix the unnatural paraphrase: \"Governments should give more focus for public health.\"",
-        "instructions": "Tulis kalimat yang alami dengan collocation yang benar."
+        "instructions": "Tulis ulang seluruh kalimat. Ganti 'give more focus for' dengan collocation yang memakai kata ATTENTION."
       },
       "answerKey": "Governments should pay more attention to public health.",
-      "acceptedAnswers": ["Governments should focus more on public health.", "Governments should pay more attention to public health", "Governments should focus more on public health"],
-      "explanation": "Collocation yang benar adalah 'pay attention to' atau 'focus on'. 'Give focus for' tidak alami dalam bahasa Inggris.",
+      "acceptedAnswers": ["Governments should pay greater attention to public health.", "Governments should give more attention to public health."],
+      "explanation": "Collocation yang paling alami adalah 'pay attention to' (atau 'focus on'). 'Give focus for' tidak alami: 'focus' dan 'attention' diikuti preposisi 'on'/'to', bukan 'for'.",
       "topics": ["health", "government-law"],
       "estimatedSeconds": 40
     }

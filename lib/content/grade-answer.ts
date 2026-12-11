@@ -2,8 +2,19 @@ import "server-only";
 
 type QuestionOption = { id: string; text: string };
 
+/** Case-insensitive, whitespace-collapsed comparison that also forgives
+ * typographic noise a correct learner shouldn't be marked wrong for: curly
+ * quotes/apostrophes (phone keyboards insert ’ automatically) and a
+ * trailing full stop / ! / ? on a sentence answer. Inner punctuation still
+ * counts — commas in a non-defining clause are part of what's being tested. */
 function normalize(s: string): string {
-  return s.trim().toLowerCase().replace(/\s+/g, " ");
+  return s
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/[\u201C\u201D]/g, '"')
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, " ")
+    .replace(/\s*[.!?]+$/, "");
 }
 
 function stringMatches(

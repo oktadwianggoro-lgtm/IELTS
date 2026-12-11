@@ -140,7 +140,7 @@
         { "id": "D", "text": "As mentioned above, it was beautiful." }
       ],
       "answerKey": "B",
-      "explanation": "Opsi B adalah signposting percakapan yang menonjolkan poin utama. Opsi lain terdengar seperti esai tertulis.",
+      "explanation": "Opsi B adalah signposting percakapan yang menonjolkan poin utama. Opsi A ('Firstly, I will describe'), C ('In conclusion'), dan D ('As mentioned above') adalah signposting tulisan/esai yang terdengar dibacakan dalam percakapan.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
     },
@@ -156,7 +156,7 @@
         { "id": "D", "text": "Reading is very important for everybody in the world and it is good for the brain." }
       ],
       "answerKey": "C",
-      "explanation": "Opsi C memberi jawaban langsung yang bernuansa, alasan dengan contoh, dan kesimpulan singkat yang kembali ke pertanyaan.",
+      "explanation": "Opsi C memberi jawaban langsung yang bernuansa, alasan dengan contoh, dan kesimpulan singkat yang kembali ke pertanyaan. Opsi B memakai struktur yang benar secara urutan tetapi dengan signposting esai yang mekanis ('firstly... thirdly, in conclusion'); opsi A menumpuk alasan pendek dan menggantung; opsi D tidak menjawab pertanyaan.",
       "topics": ["media", "society-culture"],
       "estimatedSeconds": 50
     },
@@ -212,16 +212,18 @@
       "difficulty": 3,
       "prompt": {
         "text": "Replace the essay-style ending with a natural spoken wrap-up: \"In conclusion, the countryside is better for old people.\"",
-        "instructions": "Mulai dengan 'So overall, ...'"
+        "instructions": "Ganti 'In conclusion,' dengan 'So overall, I'd say' dan pertahankan sisa kalimat (the countryside is better for old people)."
       },
-      "answerKey": "So overall, I'd say the countryside suits older people better.",
+      "answerKey": "So overall, I'd say the countryside is better for old people.",
       "acceptedAnswers": [
         "So overall, I'd say the countryside is better for older people.",
         "So overall, I think the countryside is better for older people.",
-        "So overall, I'd say the countryside is better for old people.",
-        "So overall, I'd say the countryside suits older people better"
+        "So overall, I would say the countryside is better for old people.",
+        "So overall I'd say the countryside is better for old people.",
+        "So overall, I'd say that the countryside is better for old people.",
+        "So overall, I'd say the countryside suits older people better."
       ],
-      "explanation": "'So overall, I'd say...' adalah penutup lisan yang alami, menggantikan 'In conclusion' yang terdengar seperti esai.",
+      "explanation": "'So overall, I'd say...' adalah penutup lisan yang alami, menggantikan 'In conclusion' yang terdengar seperti esai. 'I'd say' juga sedikit melunakkan klaim sehingga terdengar seperti pendapat pribadi dalam percakapan. (Versi 'older people' juga diterima karena sedikit lebih sopan.)",
       "topics": ["cities-housing"],
       "estimatedSeconds": 40
     },

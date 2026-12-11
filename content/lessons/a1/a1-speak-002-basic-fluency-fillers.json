@@ -7,8 +7,13 @@
   "skill": "SPEAKING",
   "estimatedMinutes": 25,
   "order": 1,
-  "prerequisites": ["A1-SPEAK-001"],
-  "topics": ["personal-information", "test-strategy"],
+  "prerequisites": [
+    "A1-SPEAK-001"
+  ],
+  "topics": [
+    "personal-information",
+    "test-strategy"
+  ],
   "objectives": [
     "Memahami arti fluency (kelancaran) dalam IELTS Speaking",
     "Memakai 5-6 frasa filler alami untuk mendapat waktu berpikir",
@@ -45,25 +50,71 @@
     "tables": [
       {
         "title": "Filler alami dan kapan memakainya",
-        "headers": ["Filler", "Kapan dipakai", "Contoh"],
+        "headers": [
+          "Filler",
+          "Kapan dipakai",
+          "Contoh"
+        ],
         "rows": [
-          ["Well, …", "Memulai jawaban dengan santai", "Well, I live in a small town."],
-          ["Let me think…", "Butuh 1-2 detik untuk berpikir", "Let me think… maybe pizza."],
-          ["That's a good question.", "Pertanyaan tak terduga/sulit", "That's a good question. I've never thought about it."],
-          ["I mean, …", "Menjelaskan ulang ide", "It's far. I mean, it takes an hour by bus."],
-          ["Actually, …", "Info yang sedikit berbeda/mengejutkan", "Actually, I don't drink coffee."],
-          ["Just a moment…", "Situasi nyata (telepon, toko)", "Just a moment, let me check."]
+          [
+            "Well, …",
+            "Memulai jawaban dengan santai",
+            "Well, I live in a small town."
+          ],
+          [
+            "Let me think…",
+            "Butuh 1-2 detik untuk berpikir",
+            "Let me think… maybe pizza."
+          ],
+          [
+            "That's a good question.",
+            "Pertanyaan tak terduga/sulit",
+            "That's a good question. I've never thought about it."
+          ],
+          [
+            "I mean, …",
+            "Menjelaskan ulang ide",
+            "It's far. I mean, it takes an hour by bus."
+          ],
+          [
+            "Actually, …",
+            "Info yang sedikit berbeda/mengejutkan",
+            "Actually, I don't drink coffee."
+          ],
+          [
+            "Just a moment…",
+            "Situasi nyata (telepon, toko)",
+            "Just a moment, let me check."
+          ]
         ]
       },
       {
         "title": "Ganti kebiasaan Indonesia dengan frasa bahasa Inggris",
-        "headers": ["Hindari", "Ganti dengan"],
+        "headers": [
+          "Hindari",
+          "Ganti dengan"
+        ],
         "rows": [
-          ["eee… / hmm… (panjang)", "Well… / Let me think…"],
-          ["apa ya…", "What's the word… / How can I say it…"],
-          ["gitu / kayak gitu", "…and things like that."],
-          ["Diam saat lupa kata", "It's a kind of… / the thing you use for…"],
-          ["I don't know. (lalu berhenti)", "That's a good question. I think…"]
+          [
+            "eee… / hmm… (panjang)",
+            "Well… / Let me think…"
+          ],
+          [
+            "apa ya…",
+            "What's the word… / How can I say it…"
+          ],
+          [
+            "gitu / kayak gitu",
+            "…and things like that."
+          ],
+          [
+            "Diam saat lupa kata",
+            "It's a kind of… / the thing you use for…"
+          ],
+          [
+            "I don't know. (lalu berhenti)",
+            "That's a good question. I think…"
+          ]
         ]
       }
     ],
@@ -141,32 +192,64 @@
       "code": "A1-SPEAK-002-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "In IELTS Speaking, what does 'fluency' mainly mean?" },
+      "prompt": {
+        "text": "In IELTS Speaking, what does 'fluency' mainly mean?"
+      },
       "options": [
-        { "id": "A", "text": "Speaking very fast" },
-        { "id": "B", "text": "Speaking without long pauses" },
-        { "id": "C", "text": "Using very difficult words" },
-        { "id": "D", "text": "Never making any mistakes" }
+        {
+          "id": "A",
+          "text": "Speaking very fast"
+        },
+        {
+          "id": "B",
+          "text": "Speaking without long pauses"
+        },
+        {
+          "id": "C",
+          "text": "Using very difficult words"
+        },
+        {
+          "id": "D",
+          "text": "Never making any mistakes"
+        }
       ],
       "answerKey": "B",
       "explanation": "Fluency adalah kemampuan berbicara terus tanpa jeda panjang, bukan berbicara cepat atau tanpa kesalahan.",
-      "topics": ["test-strategy"],
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 15
     },
     {
       "code": "A1-SPEAK-002-Q2",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 1,
-      "prompt": { "text": "You need two seconds to think before answering. What is the best thing to say?" },
+      "prompt": {
+        "text": "You need two seconds to think before answering. What is the best thing to say?"
+      },
       "options": [
-        { "id": "A", "text": "Eee… apa ya…" },
-        { "id": "B", "text": "(Stay silent for 6 seconds)" },
-        { "id": "C", "text": "Let me think…" },
-        { "id": "D", "text": "I don't know." }
+        {
+          "id": "A",
+          "text": "Eee… apa ya…"
+        },
+        {
+          "id": "B",
+          "text": "(Stay silent for 6 seconds)"
+        },
+        {
+          "id": "C",
+          "text": "Let me think…"
+        },
+        {
+          "id": "D",
+          "text": "I don't know."
+        }
       ],
       "answerKey": "C",
-      "explanation": "'Let me think…' adalah filler bahasa Inggris yang alami untuk mendapat waktu berpikir.",
-      "topics": ["test-strategy"],
+      "explanation": "'Let me think…' adalah filler bahasa Inggris yang alami untuk mendapat waktu berpikir. A memakai filler bahasa Indonesia, B (diam lama) merusak kelancaran, dan D menghentikan jawaban sebelum Anda sempat menjawab.",
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 15
     },
     {
@@ -178,9 +261,16 @@
         "instructions": "Isi dengan satu kata."
       },
       "answerKey": "use",
-      "acceptedAnswers": ["need", "carry", "bring"],
+      "acceptedAnswers": [
+        "need",
+        "carry",
+        "bring",
+        "take"
+      ],
       "explanation": "Frasa 'the thing you use when/for…' membantu menjelaskan benda yang namanya Anda lupa.",
-      "topics": ["personal-information"],
+      "topics": [
+        "personal-information"
+      ],
       "estimatedSeconds": 20
     },
     {
@@ -191,14 +281,28 @@
         "text": "Which filler is best for this situation: \"You want to give information that is a little surprising or different.\""
       },
       "options": [
-        { "id": "A", "text": "Actually, …" },
-        { "id": "B", "text": "Let me think…" },
-        { "id": "C", "text": "Just a moment…" },
-        { "id": "D", "text": "That's a good question." }
+        {
+          "id": "A",
+          "text": "Actually, …"
+        },
+        {
+          "id": "B",
+          "text": "Let me think…"
+        },
+        {
+          "id": "C",
+          "text": "Just a moment…"
+        },
+        {
+          "id": "D",
+          "text": "That's a good question."
+        }
       ],
       "answerKey": "A",
       "explanation": "'Actually' dipakai untuk memberi informasi yang sedikit berbeda atau mengejutkan, mis. 'Actually, I don't drink coffee.'",
-      "topics": ["test-strategy"],
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 20
     },
     {
@@ -207,11 +311,14 @@
       "difficulty": 2,
       "prompt": {
         "text": "Statement: Using a filler in every sentence makes your answer sound more fluent.",
-        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+        "context": "Lesson note: Fillers such as 'Well…' or 'Let me think…' give you time to think. But too many fillers are a problem: if every sentence starts with 'Well, you know, actually, I mean…', your answer sounds empty and unnatural. One filler at the start of an answer is usually enough.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks di atas."
       },
       "answerKey": "FALSE",
-      "explanation": "Filler yang berlebihan terdengar dibuat-buat dan kosong. Satu filler di awal jawaban biasanya sudah cukup.",
-      "topics": ["test-strategy"],
+      "explanation": "Teks mengatakan filler yang terlalu banyak membuat jawaban terdengar kosong dan tidak alami — kebalikan dari pernyataan. Karena teks bertentangan dengan pernyataan, jawabannya FALSE.",
+      "topics": [
+        "test-strategy"
+      ],
       "estimatedSeconds": 15
     },
     {
@@ -220,12 +327,13 @@
       "difficulty": 3,
       "prompt": {
         "text": "Improve this answer by removing the extra fillers: \"Well, you know, actually, I mean, I like swimming.\"",
-        "instructions": "Tulis jawaban dengan hanya satu filler di awal."
+        "instructions": "Pertahankan HANYA filler pertama, hapus filler lainnya. Tulis kalimat lengkapnya."
       },
       "answerKey": "Well, I like swimming.",
-      "acceptedAnswers": ["Well, I like swimming", "Actually, I like swimming.", "Actually, I like swimming"],
-      "explanation": "Cukup satu filler di awal, lalu langsung isi jawaban. Filler yang menumpuk tidak menambah makna.",
-      "topics": ["health"],
+      "explanation": "Cukup satu filler di awal ('Well,'), lalu langsung isi jawaban: 'Well, I like swimming.' Filler yang menumpuk (you know, actually, I mean) tidak menambah makna dan membuat jawaban terdengar dibuat-buat.",
+      "topics": [
+        "health"
+      ],
       "estimatedSeconds": 25
     },
     {
@@ -233,19 +341,19 @@
       "type": "SHORT_ANSWER",
       "difficulty": 3,
       "prompt": {
-        "text": "You forgot the word 'library'. Explain it using \"a place where…\".",
-        "instructions": "Tulis satu frasa atau kalimat pendek."
+        "text": "You forgot the word 'library'. Complete the explanation: \"It's a place where you can ____ books.\"",
+        "instructions": "Tulis SATU kata kerja."
       },
-      "answerKey": "a place where you can borrow books",
+      "answerKey": "borrow",
       "acceptedAnswers": [
-        "a place where you can read books",
-        "a place where people borrow books",
-        "a place where you borrow books",
-        "It's a place where you can borrow books."
+        "read"
       ],
-      "explanation": "Menjelaskan dengan 'a place where…' membuat Anda tetap berbicara tanpa jeda panjang saat lupa kata.",
-      "topics": ["education"],
-      "estimatedSeconds": 30
+      "explanation": "Perpustakaan adalah tempat Anda bisa meminjam (borrow) atau membaca (read) buku. 'Buy' salah karena tempat membeli buku adalah bookshop. Pola 'a place where…' membuat Anda tetap berbicara tanpa jeda panjang saat lupa kata.",
+      "topics": [
+        "education"
+      ],
+      "estimatedSeconds": 30,
+      "wordLimit": 1
     }
   ]
 }

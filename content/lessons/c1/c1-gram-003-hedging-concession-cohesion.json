@@ -208,14 +208,15 @@
       "difficulty": 4,
       "prompt": {
         "text": "Find and fix the parallelism error: \"The new curriculum aims to develop critical thinking, encouraging collaboration, and that students become more creative.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki dengan tiga unsur sejajar."
+        "instructions": "Tulis kalimat yang sudah diperbaiki dengan tiga unsur sejajar (to + V). Untuk unsur ketiga, gunakan kata kerja 'foster' + 'creativity'."
       },
       "answerKey": "The new curriculum aims to develop critical thinking, to encourage collaboration, and to foster creativity.",
       "acceptedAnswers": [
+        "The new curriculum aims to develop critical thinking, to encourage collaboration and to foster creativity.",
         "The new curriculum aims to develop critical thinking, encourage collaboration, and foster creativity.",
+        "The new curriculum aims to develop critical thinking, encourage collaboration and foster creativity.",
         "The new curriculum aims to develop critical thinking, to encourage collaboration, and to make students more creative.",
-        "The new curriculum aims to develop critical thinking, encourage collaboration, and make students more creative.",
-        "The new curriculum aims to develop critical thinking, encourage collaboration and foster creativity."
+        "The new curriculum aims to develop critical thinking, encourage collaboration, and make students more creative."
       ],
       "explanation": "Ketiga tujuan harus berbentuk sama setelah 'aims to': (to) develop…, (to) encourage…, (to) foster/make…",
       "topics": ["education"],
@@ -246,11 +247,11 @@
       "difficulty": 4,
       "prompt": {
         "text": "Although public libraries are expensive to maintain, they remain essential community spaces.\nBegin: Despite …",
-        "instructions": "Tulis ulang kalimat lengkap dengan makna yang sama."
+        "instructions": "Tulis ulang kalimat lengkap dengan makna yang sama. Gunakan bentuk V-ing setelah 'Despite'."
       },
       "answerKey": "Despite being expensive to maintain, public libraries remain essential community spaces.",
       "acceptedAnswers": [
-        "Despite the cost of maintaining them, public libraries remain essential community spaces.",
+        "Despite being expensive to maintain public libraries remain essential community spaces.",        "Despite the cost of maintaining them, public libraries remain essential community spaces.",
         "Despite the fact that public libraries are expensive to maintain, they remain essential community spaces.",
         "Despite the high cost of maintaining them, public libraries remain essential community spaces.",
         "Despite their maintenance costs, public libraries remain essential community spaces."

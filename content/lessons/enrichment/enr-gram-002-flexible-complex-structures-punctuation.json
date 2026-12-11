@@ -147,10 +147,10 @@
         { "id": "A", "text": "Housing costs have risen sharply, as a result, many young adults live with their parents." },
         { "id": "B", "text": "Housing costs have risen sharply; as a result, many young adults live with their parents." },
         { "id": "C", "text": "Housing costs have risen sharply: as a result many young adults, live with their parents." },
-        { "id": "D", "text": "Housing costs have risen sharply as a result; many young adults live with their parents." }
+        { "id": "D", "text": "Housing costs have risen sharply, as a result; many young adults live with their parents." }
       ],
       "answerKey": "B",
-      "explanation": "'As a result' menghubungkan dua klausa independen sehingga butuh semicolon (atau titik) sebelumnya dan koma sesudahnya. Opsi A adalah comma splice.",
+      "explanation": "'As a result' menghubungkan dua klausa independen sehingga butuh semicolon (atau titik) sebelumnya dan koma sesudahnya. Opsi A menggoda karena komanya terlihat wajar, tetapi itu comma splice (dua klausa lengkap disambung koma saja). Opsi C salah karena ada koma di antara subjek 'many young adults' dan kata kerja 'live'. Opsi D menempelkan 'as a result' ke klausa pertama dengan koma lalu semicolon, sehingga hubungan sebab-akibatnya kacau.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 40
     },
@@ -180,7 +180,7 @@
         { "id": "D", "text": "The committee, having reviewed the evidence, rejected the proposal." }
       ],
       "answerKey": "B",
-      "explanation": "Pada opsi B, 'the proposal' seolah-olah yang meninjau bukti. Subjek participle clause harus sama dengan subjek klausa utama.",
+      "explanation": "Pada opsi B, 'the proposal' seolah-olah yang meninjau bukti. Subjek participle clause harus sama dengan subjek klausa utama. Opsi A dan D benar karena 'the committee' yang meninjau; opsi C memakai klausa lengkap dengan subjek sendiri ('the committee had reviewed'), jadi tidak ada participle yang menggantung.",
       "topics": ["government-law"],
       "estimatedSeconds": 45
     },
@@ -213,7 +213,7 @@
         { "id": "D", "text": "The survey: identified three main concerns, cost, safety and noise." }
       ],
       "answerKey": "C",
-      "explanation": "Colon dipakai setelah klausa lengkap ('The survey identified three main concerns') untuk memperkenalkan daftar.",
+      "explanation": "Colon dipakai setelah klausa lengkap ('The survey identified three main concerns') untuk memperkenalkan daftar. Opsi B menggoda karena sering terlihat di tulisan sehari-hari, tetapi dalam tulisan formal colon tidak diletakkan langsung setelah kata kerja 'were'. Opsi A dan D memisahkan kata kerja dari objek atau subjeknya.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 35
     },
@@ -239,8 +239,8 @@
         "instructions": "Jawab dengan NO MORE THAN TWO WORDS."
       },
       "answerKey": "comma splice",
-      "acceptedAnswers": ["comma-splice", "comma splices"],
-      "explanation": "Dua klausa independen digabung hanya dengan koma; ini disebut comma splice.",
+      "acceptedAnswers": ["comma-splice", "comma splices", "a comma splice", "comma fault"],
+      "explanation": "Dua klausa independen ('The data were incomplete' dan 'the conclusions were therefore unreliable') digabung hanya dengan koma; ini disebut comma splice. 'Therefore' di tengah klausa kedua tidak berfungsi sebagai konjungsi, jadi tetap butuh titik atau semicolon.",
       "wordLimit": 2,
       "topics": ["science"],
       "estimatedSeconds": 30

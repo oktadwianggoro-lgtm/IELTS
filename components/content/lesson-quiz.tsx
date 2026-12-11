@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { checkQuizAnswerAction, type QuizCheckResult } from "@/app/(app)/materi/actions";
 import {
+  QuestionContext,
   QuestionInput,
   toSubmittedValue,
   type QuizQuestionPublic,
@@ -53,6 +54,7 @@ export function LessonQuiz({ questions }: { questions: QuizQuestionPublic[] }) {
             className={cn(result && (result.correct ? "border-success" : "border-destructive"))}
           >
             <CardHeader>
+              <QuestionContext prompt={q.prompt} />
               <CardTitle className="flex items-start gap-2 text-sm font-medium">
                 <span>{i + 1}.</span>
                 <span className="flex-1">{q.prompt.text}</span>

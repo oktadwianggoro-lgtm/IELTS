@@ -33,7 +33,7 @@
       {
         "correct": "Have you ever tried Padang food?",
         "incorrect": "Did you ever tried Padang food?",
-        "reason": "Untuk menanyakan pengalaman seumur hidup tanpa waktu spesifik, pakai present perfect: Have + subject + ever + V3."
+        "reason": "Setelah 'did' kata kerja harus kembali ke V1 ('tried' salah). Selain itu, untuk menanyakan pengalaman seumur hidup tanpa waktu spesifik, bentuk yang paling umum adalah present perfect: Have + subject + ever + V3."
       },
       {
         "correct": "I haven't finished my essay yet.",
@@ -42,8 +42,8 @@
       },
       {
         "correct": "While I was studying, my brother was playing games.",
-        "incorrect": "While I studied, my brother played games all evening at the same moment.",
-        "reason": "Dua kegiatan panjang yang berlangsung bersamaan paling jelas diungkapkan dengan past continuous di kedua klausa."
+        "incorrect": "While I studying, my brother playing games.",
+        "reason": "Dua kegiatan panjang yang berlangsung bersamaan diungkapkan dengan past continuous, dan past continuous WAJIB memakai was/were + V-ing. Penutur Indonesia sering menghilangkan 'was/were' karena bahasa Indonesia cukup memakai kata 'sedang'."
       }
     ],
     "realWorldExample": "Saat bercerita kepada teman tentang liburan: 'Last month I went to Yogyakarta with my family. We were walking around Malioboro when it started to rain, so we ran into a small café. I have never tasted such good gudeg before!' — tiga tense bekerja sama dalam satu cerita pendek.",
@@ -145,7 +145,7 @@
       "code": "A2-GRAM-001-Q1",
       "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
-      "prompt": { "text": "Choose the correct option: 'I ____ a shower when the lights went out.'" },
+      "prompt": { "text": "Choose the correct option: 'I ____ a shower when the lights went out, so I had to finish in the dark.'" },
       "options": [
         { "id": "A", "text": "took" },
         { "id": "B", "text": "was taking" },
@@ -153,7 +153,7 @@
         { "id": "D", "text": "am taking" }
       ],
       "answerKey": "B",
-      "explanation": "Mandi adalah kegiatan panjang yang sedang berlangsung ketika listrik padam (kejadian singkat), jadi memakai past continuous 'was taking'.",
+      "explanation": "Mandi adalah kegiatan panjang yang sedang berlangsung ketika listrik padam (kejadian singkat), jadi memakai past continuous 'was taking'. 'Took' (A) berarti mandi baru dimulai setelah listrik padam, padahal kalimat mengatakan ia harus menyelesaikan mandinya dalam gelap. 'Have taken' dan 'am taking' tidak cocok untuk cerita masa lalu.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -166,7 +166,7 @@
         "instructions": "Tulis bentuk kata kerja yang tepat."
       },
       "answerKey": "visited",
-      "explanation": "'Three years ago' adalah waktu spesifik yang sudah selesai → past simple 'visited'.",
+      "explanation": "'Three years ago' adalah waktu spesifik yang sudah selesai → past simple 'visited'. 'Have visited' salah karena present perfect tidak dipakai bersama 'ago'.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
     },
@@ -180,7 +180,7 @@
       },
       "answerKey": "I met my best friend in 2015.",
       "acceptedAnswers": ["I met my best friend in 2015"],
-      "explanation": "Tahun tertentu (in 2015) menuntut past simple. Present perfect tidak dipakai dengan waktu spesifik yang sudah selesai.",
+      "explanation": "Tahun tertentu (in 2015) menuntut past simple. Present perfect (have met) tidak dipakai dengan waktu spesifik yang sudah selesai. Perhatikan juga bentuk V2 'met' (bukan 'meeted').",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
     },
@@ -209,8 +209,8 @@
         "instructions": "Tulis bagian yang hilang saja (3 kata)."
       },
       "answerKey": "have never been",
-      "acceptedAnswers": ["'ve never been", "have never flown", "'ve never flown", "had never been"],
-      "explanation": "'Pertama kali' berarti sebelumnya belum pernah → present perfect dengan never: 'I have never been on a plane before.'",
+      "acceptedAnswers": ["'ve never been", "have never flown", "'ve never flown"],
+      "explanation": "'Pertama kali' berarti sebelumnya belum pernah, dan kalimatnya tentang SEKARANG ('This is…') → present perfect dengan never: 'I have never been on a plane before.' 'Had never been' (past perfect) salah karena tidak ada titik waktu masa lalu sebagai acuan; 'never went' juga salah karena pengalaman sampai sekarang memakai present perfect.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40
     },
@@ -223,7 +223,7 @@
         "instructions": "Tulis bentuk kata kerja yang tepat."
       },
       "answerKey": "was cooking",
-      "explanation": "Dua kegiatan panjang yang berlangsung bersamaan dengan 'while' → past continuous di kedua klausa: 'was cooking'.",
+      "explanation": "Dua kegiatan panjang yang berlangsung bersamaan dengan 'while' → past continuous di kedua klausa: 'was cooking'. 'Were cooking' salah karena subjeknya tunggal (Rina); 'cooked' kurang tepat karena klausa kedua (were doing) menunjukkan kegiatan yang sedang berlangsung.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },

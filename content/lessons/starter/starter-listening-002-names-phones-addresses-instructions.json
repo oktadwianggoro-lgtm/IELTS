@@ -16,7 +16,7 @@
     "Memahami instruksi kelas sederhana (open your book, listen and repeat, dll.)"
   ],
   "content": {
-    "explanationId": "Di IELTS Listening Section 1, Anda sering mendengar percakapan seperti pendaftaran, pemesanan, atau formulir. Pembicara akan **mengeja nama**, **menyebut nomor telepon**, dan **memberikan alamat**. Jawaban harus ditulis dengan ejaan tepat — satu huruf salah berarti jawaban salah. Karena itu, kemampuan ini sangat penting walaupun terlihat sederhana.\n\n**Mengeja nama.** Pembicara biasanya berkata 'That's S-A-R-A-H.' Perhatikan huruf yang sering tertukar bagi orang Indonesia: A (dibaca /eɪ/ seperti 'ei'), E (/iː/ seperti 'i'), I (/aɪ/ seperti 'ai'), G (/dʒiː/ 'ji') dan J (/dʒeɪ/ 'jei'). Jika ada dua huruf sama berurutan, pembicara sering berkata **'double'**: 'double L' = LL, 'double E' = EE.\n\n**Nomor telepon.** Nomor biasanya dibaca satu per satu: 'oh-eight-one-two...'. Angka 0 sering dibaca **'oh'** (seperti huruf O), dan angka berulang dibaca 'double': 'double five' = 55. Pembicara juga sering berhenti sebentar di antara kelompok angka. Tulis angka dalam kelompok yang sama agar mudah dicek.\n\n**Alamat.** Alamat dalam Bahasa Inggris dimulai dari nomor rumah, lalu nama jalan: '24 Park Road'. Kata seperti Road, Street, Avenue, dan Lane sering disingkat di tulisan (Rd, St, Ave), tetapi saat mendengar, catat kata lengkapnya. Nama jalan yang tidak umum biasanya akan dieja.\n\n**Instruksi kelas.** Di kelas atau saat tes, Anda akan mendengar perintah singkat: 'Open your books', 'Listen and repeat', 'Work in pairs', 'Write your answer on the answer sheet', 'Don't turn the page'. Instruksi IELTS juga memakai bahasa seperti ini, jadi Anda harus memahaminya dengan cepat.",
+    "explanationId": "Di IELTS Listening Part 1, Anda sering mendengar percakapan seperti pendaftaran, pemesanan, atau formulir. Pembicara akan **mengeja nama**, **menyebut nomor telepon**, dan **memberikan alamat**. Jawaban harus ditulis dengan ejaan tepat — satu huruf salah berarti jawaban salah. Karena itu, kemampuan ini sangat penting walaupun terlihat sederhana.\n\n**Mengeja nama.** Pembicara biasanya berkata 'That's S-A-R-A-H.' Perhatikan huruf yang sering tertukar bagi orang Indonesia: A (dibaca /eɪ/ seperti 'ei'), E (/iː/ seperti 'i'), I (/aɪ/ seperti 'ai'), G (/dʒiː/ 'ji') dan J (/dʒeɪ/ 'jei'). Jika ada dua huruf sama berurutan, pembicara sering berkata **'double'**: 'double L' = LL, 'double E' = EE.\n\n**Nomor telepon.** Nomor biasanya dibaca satu per satu: 'oh-eight-one-two...'. Angka 0 sering dibaca **'oh'** (seperti huruf O), dan angka berulang dibaca 'double': 'double five' = 55. Pembicara juga sering berhenti sebentar di antara kelompok angka. Tulis angka dalam kelompok yang sama agar mudah dicek.\n\n**Alamat.** Alamat dalam Bahasa Inggris dimulai dari nomor rumah, lalu nama jalan: '24 Park Road'. Kata seperti Road, Street, Avenue, dan Lane sering disingkat di tulisan (Rd, St, Ave), tetapi saat mendengar, catat kata lengkapnya. Nama jalan yang tidak umum biasanya akan dieja.\n\n**Instruksi kelas.** Di kelas atau saat tes, Anda akan mendengar perintah singkat: 'Open your books', 'Listen and repeat', 'Work in pairs', 'Write your answer on the answer sheet', 'Don't turn the page'. Instruksi IELTS juga memakai bahasa seperti ini, jadi Anda harus memahaminya dengan cepat.",
     "coreConcept": "Listening for spelling and numbers:\n- Letters: A /eɪ/, E /iː/, I /aɪ/, G /dʒiː/, J /dʒeɪ/, Y /waɪ/, W /'dʌbəljuː/\n- 'double L' = LL; 'double seven' = 77\n- 0 is often said 'oh' in phone numbers\n- Address order: number + street name + street type (24 Park Road)\n- Classroom instructions use the base verb: Open..., Listen..., Write..., Don't...",
     "examples": [
       {
@@ -25,13 +25,13 @@
         "reason": "'Double L' berarti dua huruf L. Huruf ganda yang terlewat adalah kesalahan paling umum."
       },
       {
-        "correct": "Heard: 'oh-eight-one, double three, five-two' → Written: 081 335 2",
+        "correct": "Heard: 'oh-eight-one, double three, five-two' → Written: 081 33 52",
         "incorrect": "Written: 81 35 2",
         "reason": "'Oh' = 0 dan 'double three' = 33. Jangan lupa angka 0 di awal."
       },
       {
-        "correct": "Heard: 'Jay, E, N, Y' → Written: JENY",
-        "incorrect": "Written: GENY",
+        "correct": "Heard: 'Jay, E, double N, Y' → Written: JENNY",
+        "incorrect": "Written: GENNY",
         "reason": "Huruf J dibaca /dʒeɪ/ ('jei'), sedangkan G dibaca /dʒiː/ ('ji'). Keduanya sering tertukar."
       },
       {
@@ -41,7 +41,7 @@
       }
     ],
     "realWorldExample": "Anda menelepon klinik untuk membuat janji. Resepsionis bertanya: 'Can you spell your name, please?' Anda menjawab 'R-I-Z-K-Y'. Lalu ia membacakan kembali nomor Anda: 'So that's oh-eight-five-six, double two, four-nine-one?' Anda harus mendengarkan dengan teliti untuk memastikan datanya benar.",
-    "ieltsExample": "Contoh gaya Listening Section 1 (orisinal): Seorang pria mendaftar kursus. 'Name? — Daniel Price, P-R-I-C-E. — Phone? — oh-seven-seven-double-oh, four-one-six. — Address? — 9 Mill Lane, that's M-I-double L.' Soal formulir meminta Anda mengisi: Surname: ____, Phone: ____, Address: 9 ____ Lane.",
+    "ieltsExample": "Contoh gaya Listening Part 1 (orisinal): Seorang pria mendaftar kursus. 'Name? — Daniel Price, P-R-I-C-E. — Phone? — oh-seven-seven-double-oh, four-one-six. — Address? — 9 Mill Lane, that's M-I-double L.' Soal formulir meminta Anda mengisi: Surname: ____, Phone: ____, Address: 9 ____ Lane.",
     "tables": [
       {
         "title": "Huruf yang sering tertukar (untuk telinga Indonesia)",
@@ -53,8 +53,9 @@
           ["G", "ji", "J (jei)"],
           ["J", "jei", "G (ji)"],
           ["K", "kei", "Q (kyu)"],
-          ["R", "ar", "A (ei)"],
-          ["W", "dabel-yu", "double U"]
+          ["R", "ar", "A (karena mirip bunyi 'a' Indonesia)"],
+          ["B / P / V", "bi / pi / vi", "satu sama lain (bunyi akhirnya sama: 'i')"],
+          ["W", "dabel-yu", "sering salah dibaca 'we' seperti alfabet Indonesia"]
         ]
       },
       {
@@ -93,7 +94,7 @@
         "note": "Nomor rumah selalu di depan dalam alamat berbahasa Inggris."
       }
     ],
-    "strategy": "Langkah saat mendengar nama, nomor, dan alamat:\n1. Sebelum audio mulai, baca formulir: apa yang perlu diisi (nama, nomor, alamat)?\n2. Saat ejaan dimulai, tulis huruf satu per satu dengan cepat, jangan menunggu kata selesai.\n3. Dengarkan kata 'double' dan 'oh'.\n4. Tulis nomor telepon dalam kelompok sesuai jeda pembicara.\n5. Pembicara kadang mengoreksi diri ('Sorry, it's 15, not 50'). Selalu tulis jawaban terakhir.\n6. Setelah selesai, periksa ejaan dan huruf kapital pada nama.",
+    "strategy": "Langkah saat mendengar nama, nomor, dan alamat:\n1. Sebelum audio mulai, baca formulir: apa yang perlu diisi (nama, nomor, alamat)?\n2. Saat ejaan dimulai, tulis huruf satu per satu dengan cepat, jangan menunggu kata selesai.\n3. Dengarkan kata 'double' dan 'oh'.\n4. Tulis nomor telepon dalam kelompok sesuai jeda pembicara.\n5. Pembicara kadang mengoreksi diri ('Sorry, it's 15, not 50'). Selalu tulis jawaban terakhir.\n6. Setelah selesai, periksa ejaan. Satu huruf salah = jawaban salah. (Di IELTS, Anda boleh menulis semua jawaban dengan huruf kapital, jadi tidak perlu khawatir soal huruf besar/kecil.)",
     "guidedPractice": [
       {
         "prompt": "Tulis nama ini: 'W-A-T-T-S, that's double T.'",
@@ -174,7 +175,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "You hear the letters \"jay - ee - ar - ai\". Which name is it?",
-        "context": "Transcript: 'J-E-R-I.' (letters said: jay, ee, ar, ai)"
+        "context": "Transcript: 'My first name is spelled jay ... ee ... ar ... ai.'"
       },
       "options": [
         { "id": "A", "text": "GERI" },
@@ -183,7 +184,7 @@
         { "id": "D", "text": "JARE" }
       ],
       "answerKey": "C",
-      "explanation": "'Jay' = J, 'ee' = E, 'ar' = R, 'ai' = I. Jadi JERI. Jangan tertukar G (ji) dan J (jei).",
+      "explanation": "'Jay' = J, 'ee' = E, 'ar' = R, 'ai' = I. Jadi JERI. GERI salah karena G dibaca 'ji', bukan 'jei'. JIRE dan JARE salah karena 'ee' adalah huruf E (bukan I atau A), dan 'ai' adalah huruf I.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
