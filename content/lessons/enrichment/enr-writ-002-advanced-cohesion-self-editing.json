@@ -1,0 +1,246 @@
+{
+  "code": "ENR-WRIT-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-WRITING",
+  "title": "Paragraph Cohesion Tingkat Lanjut & Self-Editing Checklist 5 Menit Terakhir",
+  "level": "C1_ENRICHMENT",
+  "skill": "WRITING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["ENR-WRIT-001"],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Membangun cohesion melalui referencing, lexical chains, dan thematic progression, bukan hanya linking words",
+    "Mengurangi penggunaan connectors yang berlebihan atau mekanis",
+    "Menjalankan self-editing checklist yang efisien dalam lima menit terakhir Writing"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar mengira cohesion berarti memakai linking words: 'Firstly', 'Moreover', 'Furthermore', 'In addition', 'On the other hand'. Di band 7, penggunaan connectors memang sudah bervariasi, tetapi sering ada **overuse** — hampir setiap kalimat dibuka dengan connector, sehingga tulisan terasa mekanis. Di band 8-9, cohesion hampir tidak terlihat: kalimat-kalimat terhubung secara alami karena **cara informasi disusun**, bukan karena label yang ditempelkan di depannya.\n\nTiga alat cohesion tingkat lanjut:\n- **Referencing** — memakai 'this', 'these', 'such', 'the former/the latter', 'it', 'they', dan terutama **'this + noun'** ('this shift', 'this trend', 'such measures') untuk merujuk kembali ke ide sebelumnya. 'This' sendirian sering ambigu; 'this reluctance' jauh lebih jelas.\n- **Lexical chains** — rangkaian kata yang berkaitan dalam satu paragraf: 'tuition fees → the cost of study → this financial burden → debt → repayments'. Rantai ini menjaga topik tetap terhubung tanpa mengulang kata yang sama.\n- **Thematic progression** — informasi baru di akhir satu kalimat menjadi titik awal kalimat berikutnya (pola 'given → new'). Contoh: 'Many cities now offer **bike-sharing schemes**. **These schemes** are cheapest when they are linked to **public transport**. **Such integration**, however, requires...' Pembaca tidak perlu 'melompat' karena setiap kalimat dimulai dari sesuatu yang sudah dikenal.\n\nKetika tiga alat ini bekerja, Anda membutuhkan jauh lebih sedikit connectors. Connectors tetap penting untuk menandai hubungan logis yang tidak jelas (kontras, konsesi, akibat), tetapi tidak perlu di setiap kalimat. Sebagai patokan kasar, satu atau dua connector eksplisit per paragraf sering sudah cukup bila referencing dan progresinya kuat.\n\nBagian kedua lesson ini adalah **self-editing lima menit terakhir**. Di band 8+, satu kesalahan yang terlihat jelas (misalnya 'informations', posisi yang bertentangan, atau kalimat yang tidak selesai) bisa merusak kesan keseluruhan. Lima menit terakhir bukan untuk menambah ide, tetapi untuk menjalankan checklist yang terfokus: struktur dan posisi, referencing yang ambigu, kesalahan pribadi yang berulang, dan detail teknis. Checklist ini harus sudah dilatih sebelum ujian sehingga bisa dijalankan secara otomatis.",
+    "coreConcept": "Cohesion = how sentences connect, not how many linking words you use.\n- Referencing: prefer 'this + noun' ('this policy', 'such measures') over a bare 'this'.\n- Lexical chains: related words across a paragraph (cost → burden → debt → repayment).\n- Thematic progression: start each sentence with known information, end with new information (given → new).\n- Connectors: use them for logical relations that are not already clear; avoid opening every sentence with one.\n5-minute self-edit: (1) position & paragraphing, (2) ambiguous references, (3) personal recurring errors, (4) technical details (spelling, plurals, articles, word count).",
+    "examples": [
+      {
+        "correct": "Many governments have raised fuel taxes. This policy is intended to discourage car use, but its impact on rural households can be severe.",
+        "incorrect": "Many governments have raised fuel taxes. This is intended to discourage car use, but it can be severe on rural households.",
+        "reason": "'This policy' dan 'its impact' jelas rujukannya; 'This' dan 'it' tanpa noun membuat pembaca menebak apa yang dimaksud."
+      },
+      {
+        "correct": "Online platforms collect vast amounts of personal data. Such data can be sold to advertisers, who use it to target users with remarkable precision.",
+        "incorrect": "Online platforms collect vast amounts of personal data. Moreover, advertisers buy information. Furthermore, users are targeted.",
+        "reason": "Versi benar memakai referencing ('Such data') dan thematic progression; versi salah menumpuk connectors tanpa hubungan informasi yang nyata."
+      },
+      {
+        "correct": "The city introduced congestion charging in 2019. The charge reduced traffic in the centre by a fifth, and the revenue it generated was reinvested in buses.",
+        "incorrect": "The city introduced congestion charging in 2019. Firstly, traffic decreased. Secondly, there was money. Finally, buses improved.",
+        "reason": "Lexical chain ('congestion charging → the charge → the revenue it generated') menghubungkan ide lebih alami daripada urutan 'Firstly/Secondly/Finally' yang mekanis."
+      },
+      {
+        "correct": "Older workers bring experience; younger ones bring familiarity with new technology. The former is hard to teach, whereas the latter can be acquired relatively quickly.",
+        "incorrect": "Older workers bring experience; younger ones bring familiarity with new technology. Experience of older workers is hard to teach, whereas familiarity with new technology of younger workers can be acquired relatively quickly.",
+        "reason": "'The former/the latter' menghindari pengulangan panjang ketika dua hal baru saja disebut berurutan."
+      }
+    ],
+    "realWorldExample": "Laporan tahunan perusahaan yang ditulis dengan baik jarang memakai 'Moreover' atau 'Furthermore'. Pembaca tetap bisa mengikuti alurnya karena setiap kalimat merujuk balik ke kalimat sebelumnya ('This growth...', 'The new strategy...'). Penulis profesional menggunakan struktur informasi, bukan tanda penghubung, untuk membawa pembaca.",
+    "ieltsExample": "Dalam Task 1, kalimat seperti 'Coal remained the dominant source until 2005. Its share then declined steadily, falling below that of gas for the first time in 2012.' menunjukkan referencing ('Its share', 'that of gas') dan progresi yang rapi. Bandingkan dengan 'Coal was the highest. Moreover, it decreased. In addition, gas increased.' — connectors banyak, tetapi hubungan antar-informasi lemah.",
+    "tables": [
+      {
+        "title": "Alat cohesion tingkat lanjut",
+        "headers": ["Alat", "Contoh", "Fungsi", "Hindari"],
+        "rows": [
+          ["This/These + noun", "this trend, these measures, such concerns", "Merujuk ide sebelumnya dengan jelas", "'This' sendirian untuk ide yang kompleks"],
+          ["The former / the latter", "The former is costly; the latter is slow.", "Membedakan dua hal yang baru disebut", "Dipakai ketika ada lebih dari dua hal"],
+          ["Lexical chain", "pollution → emissions → air quality → respiratory illness", "Menjaga topik tanpa repetisi", "Sinonim yang tidak tepat demi variasi"],
+          ["Thematic progression", "...bike schemes. These schemes...", "Kalimat baru dimulai dari info yang dikenal", "Setiap kalimat dimulai dengan topik baru"],
+          ["Substitution / ellipsis", "Some cities have done so; others have not.", "Menghindari pengulangan frasa kerja", "Rujukan yang terlalu jauh"]
+        ]
+      },
+      {
+        "title": "Self-editing checklist 5 menit terakhir",
+        "headers": ["Menit", "Fokus", "Pertanyaan"],
+        "rows": [
+          ["1", "Struktur & posisi", "Apakah posisi di pendahuluan dan kesimpulan sama? Apakah setiap paragraf punya satu fokus?"],
+          ["2", "Referencing", "Apakah setiap 'this/it/they' jelas rujukannya? Perlu ditambah noun?"],
+          ["3", "Kesalahan pribadi", "Periksa 2 kategori kesalahan pribadi teratas (mis. articles, SVA)"],
+          ["4", "Detail teknis", "Ejaan kata umum, plural, uncountable nouns, tanda baca"],
+          ["5", "Connectors & jumlah kata", "Hapus connector yang tidak perlu; pastikan jumlah kata cukup"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Membuka hampir setiap kalimat dengan connector: 'Firstly... Moreover... Furthermore... In addition... Besides...'",
+        "correction": "Pertahankan connector hanya untuk hubungan logis penting (kontras, akibat); hubungkan sisanya melalui referencing dan progresi.",
+        "note": "Banyak materi persiapan ujian di Indonesia mengajarkan daftar connectors sebagai 'kunci skor tinggi', sehingga pelajar memakainya secara berlebihan."
+      },
+      {
+        "mistake": "Memakai 'Besides' sebagai pengganti formal 'Moreover': 'Besides, the government should invest in education.'",
+        "correction": "In addition / Moreover / Beyond this — atau hubungkan dengan referencing.",
+        "note": "'Besides' terasa informal dan sering dipakai karena terjemahan dari 'Selain itu'."
+      },
+      {
+        "mistake": "Rujukan 'it' yang ambigu: 'The government should fund the programme because it is important.'",
+        "correction": "The government should fund the programme because early literacy is crucial to later achievement.",
+        "note": "Bahasa Indonesia lebih toleran terhadap rujukan implisit ('karena itu penting'), tetapi dalam tulisan akademik Inggris rujukan harus jelas."
+      },
+      {
+        "mistake": "Memakai lima menit terakhir untuk menambah ide baru di kesimpulan.",
+        "correction": "Gunakan lima menit untuk checklist editing; kesimpulan seharusnya tidak memperkenalkan argumen baru.",
+        "note": "Ide baru di akhir sering menghasilkan kalimat terburu-buru yang penuh kesalahan."
+      }
+    ],
+    "strategy": "1. Saat merencanakan, tulis kata kunci untuk lexical chain setiap paragraf (4-5 kata terkait).\n2. Saat menulis, mulai setiap kalimat baru dengan merujuk informasi dari kalimat sebelumnya bila memungkinkan.\n3. Gunakan 'this/these/such + noun' alih-alih 'this' sendirian.\n4. Batasi connectors eksplisit untuk hubungan logis yang benar-benar perlu ditandai.\n5. Hentikan penulisan esai di menit 35 untuk Task 2 (atau sisakan 5 menit di akhir 60 menit) dan jalankan checklist 5 menit secara berurutan.\n6. Latih checklist minimal 10 kali dalam latihan agar menjadi otomatis saat ujian.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki referencing: 'Many students work part-time. This affects them. It makes it harder for them to do it.'",
+        "hint": "Ganti setiap 'this/it' dengan noun yang jelas: this commitment, their studies, coursework."
+      },
+      {
+        "prompt": "Tulis ulang dengan mengurangi connectors dan memakai thematic progression: 'Tourism brings money. Moreover, it creates jobs. Furthermore, local people get income. In addition, the government gets taxes.'",
+        "hint": "Mulai kalimat kedua dari 'money/revenue', kalimat ketiga dari 'jobs', dst."
+      },
+      {
+        "prompt": "Buat lexical chain 5 kata untuk paragraf tentang 'obesity among children'.",
+        "hint": "Contoh: diet → calorie intake → sugary snacks → weight gain → long-term health risks."
+      },
+      {
+        "prompt": "Gunakan 'the former/the latter' untuk menggabungkan: 'Public libraries offer free books. Bookshops offer the newest titles. Free books benefit low-income readers. The newest titles attract enthusiasts.'",
+        "hint": "Sebut dua tempat di kalimat pertama, lalu rujuk dengan 'the former' dan 'the latter'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil satu esai lama dan hitung connectors di awal kalimat. Hapus setengahnya dan perbaiki hubungan dengan referencing.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 150 kata tentang dampak kecerdasan buatan pada pekerjaan administratif dengan maksimal dua connectors eksplisit. Tandai referencing dan lexical chain yang Anda pakai.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis tiga esai Task 2 dalam waktu 40 menit masing-masing dan jalankan checklist 5 menit. Catat berapa kesalahan yang ditemukan pada setiap langkah checklist.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Cohesion band 8-9 dicapai melalui referencing yang jelas ('this + noun'), lexical chains, dan thematic progression, sehingga connectors hanya dipakai ketika benar-benar diperlukan. Lima menit terakhir digunakan untuk checklist editing yang terfokus: posisi, referencing, kesalahan pribadi, dan detail teknis.",
+    "checklist": [
+      "Saya bisa memakai 'this/these/such + noun' untuk rujukan yang jelas",
+      "Saya bisa membangun lexical chain dalam satu paragraf",
+      "Saya bisa menyusun kalimat dengan pola given → new",
+      "Saya tidak lagi membuka setiap kalimat dengan connector",
+      "Saya punya checklist 5 menit yang sudah dilatih"
+    ],
+    "applicationTask": "Tulis esai Task 2 (40 menit) untuk prompt: 'Some people believe that international tourism damages local cultures. To what extent do you agree?' Berhenti di menit 35 dan jalankan checklist 5 menit. Setelah selesai, tandai dengan warna: referencing (biru), lexical chain (hijau), connectors (merah). Jika merah lebih banyak dari biru, revisi satu paragraf."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-WRIT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which second sentence shows the clearest reference? First sentence: 'Several cities have banned single-use plastic bags.'" },
+      "options": [
+        { "id": "A", "text": "This is good for the environment." },
+        { "id": "B", "text": "This measure has cut litter significantly in coastal areas." },
+        { "id": "C", "text": "It is good and they like it." },
+        { "id": "D", "text": "Moreover, plastic is bad." }
+      ],
+      "answerKey": "B",
+      "explanation": "'This measure' merujuk dengan jelas ke larangan kantong plastik. 'This' dan 'it' tanpa noun lebih ambigu.",
+      "topics": ["environment"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-WRIT-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which pair of sentences shows given → new thematic progression?" },
+      "options": [
+        { "id": "A", "text": "Many schools now teach coding. Furthermore, sports are popular." },
+        { "id": "B", "text": "Many schools now teach coding. Coding lessons are most effective when linked to real projects." },
+        { "id": "C", "text": "Many schools now teach coding. Teachers are paid low salaries." },
+        { "id": "D", "text": "Many schools now teach coding. In addition, the weather is changing." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kalimat kedua dimulai dari informasi yang sudah dikenal ('Coding lessons') lalu menambahkan informasi baru. Opsi lain melompat ke topik baru.",
+      "topics": ["education", "technology"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-WRIT-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Cities can either expand outwards or build upwards. The ____ consumes farmland, while the latter increases density.",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "former",
+      "explanation": "'The former' merujuk pada pilihan pertama (expand outwards), 'the latter' pada pilihan kedua (build upwards).",
+      "wordLimit": 1,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-WRIT-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Improve the reference: \"Many employees now work remotely. This has advantages.\" Replace 'This' with 'This' + a suitable noun.",
+        "instructions": "Tulis kalimat kedua yang sudah diperbaiki."
+      },
+      "answerKey": "This shift has advantages.",
+      "acceptedAnswers": [
+        "This arrangement has advantages.",
+        "This trend has advantages.",
+        "This change has advantages.",
+        "This practice has advantages.",
+        "This development has advantages."
+      ],
+      "explanation": "'This + noun' (shift/trend/arrangement) membuat rujukan jelas dan sekaligus membangun lexical chain.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-WRIT-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "According to the lesson, what should you NOT do in the last five minutes of Writing?" },
+      "options": [
+        { "id": "A", "text": "Check that your position is consistent." },
+        { "id": "B", "text": "Check ambiguous references." },
+        { "id": "C", "text": "Add a new argument to the conclusion." },
+        { "id": "D", "text": "Check your personal recurring errors." }
+      ],
+      "answerKey": "C",
+      "explanation": "Lima menit terakhir untuk editing. Menambahkan argumen baru di kesimpulan berisiko menghasilkan kalimat terburu-buru dan bukan fungsi kesimpulan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-WRIT-002-Q6",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Order the 5-minute checklist steps as taught: (A) technical details, (B) structure and position, (C) personal recurring errors, (D) referencing, (E) connectors and word count.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D-E."
+      },
+      "answerKey": "B-D-C-A-E",
+      "acceptedAnswers": ["BDCAE", "B, D, C, A, E", "B D C A E"],
+      "explanation": "Urutan checklist: struktur & posisi → referencing → kesalahan pribadi → detail teknis → connectors & jumlah kata.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-WRIT-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: The lesson argues that using a linking word at the start of almost every sentence is the main feature of band 9 cohesion.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menyatakan bahwa overuse connectors terasa mekanis; cohesion band 8-9 terutama berasal dari referencing, lexical chain, dan thematic progression.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

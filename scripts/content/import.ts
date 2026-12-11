@@ -420,8 +420,69 @@ async function main() {
   console.log(summary("Speaking prompts", speakingPromptCounts));
   console.log(summary("Test blueprints", blueprintCounts));
   console.log(summary("Mock tests", mockTestCounts));
+
+  if (!process.argv.includes("--publish-drafts")) {
+    console.log(
+      "\nSemua konten yang baru dibuat/diperbarui berstatus DRAFT. Gunakan CMS admin untuk meninjau dan menerbitkan.",
+    );
+    return;
+  }
+
+  // Opt-in shortcut for a local/self-study install (used by
+  // Jalankan-Aplikasi.bat): publish ONLY rows that are still DRAFT and whose
+  // code comes from this repo's content/ files. IN_REVIEW/APPROVED/ARCHIVED
+  // rows and anything created in the admin CMS are left alone, so the
+  // editorial workflow still governs everything else.
+  const where = (codes: string[]) => ({ code: { in: codes }, reviewStatus: "DRAFT" as const });
+  const data = { reviewStatus: "PUBLISHED" as const, reviewedAt: new Date() };
+  const lessonCodes = result.lessons.map((l) => l.code);
+  const questionCodes = [
+    ...result.lessons.flatMap((l) => l.questions.map((q) => q.code)),
+    ...result.listeningPassages.flatMap((p) => p.questions.map((q) => q.code)),
+    ...result.readingPassages.flatMap((p) => p.questions.map((q) => q.code)),
+  ];
+  const published = {
+    lessons: (await prisma.lesson.updateMany({ where: where(lessonCodes), data })).count,
+    // Question has no reviewedAt column — status only.
+    questions: (
+      await prisma.question.updateMany({
+        where: where(questionCodes),
+        data: { reviewStatus: "PUBLISHED" },
+      })
+    ).count,
+    listening: (
+      await prisma.listeningPassage.updateMany({
+        where: where(result.listeningPassages.map((x) => x.code)),
+        data,
+      })
+    ).count,
+    reading: (
+      await prisma.readingPassage.updateMany({
+        where: where(result.readingPassages.map((x) => x.code)),
+        data,
+      })
+    ).count,
+    writing: (
+      await prisma.writingTask.updateMany({
+        where: where(result.writingTasks.map((x) => x.code)),
+        data,
+      })
+    ).count,
+    speaking: (
+      await prisma.speakingPrompt.updateMany({
+        where: where(result.speakingPrompts.map((x) => x.code)),
+        data,
+      })
+    ).count,
+    mockTests: (
+      await prisma.mockTest.updateMany({
+        where: where(result.mockTests.map((x) => x.code)),
+        data,
+      })
+    ).count,
+  };
   console.log(
-    "\nSemua konten yang baru dibuat/diperbarui berstatus DRAFT. Gunakan CMS admin untuk meninjau dan menerbitkan.",
+    `\n--publish-drafts: diterbitkan ${published.lessons} lesson, ${published.questions} soal, ${published.listening} listening, ${published.reading} reading, ${published.writing} writing, ${published.speaking} speaking, ${published.mockTests} mock test (hanya yang masih DRAFT).`,
   );
 }
 

@@ -1,0 +1,253 @@
+{
+  "code": "STARTER-LISTENING-002",
+  "coursePathCode": "PATH-STARTER",
+  "moduleCode": "STARTER-LISTENING",
+  "title": "Mendengar Ejaan Nama, Nomor Telepon, Alamat, dan Instruksi Kelas",
+  "level": "STARTER",
+  "skill": "LISTENING",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["STARTER-LISTENING-001"],
+  "topics": ["personal-information", "everyday-services", "education"],
+  "objectives": [
+    "Menuliskan nama yang dieja huruf per huruf dengan benar, termasuk 'double' letters",
+    "Mencatat nomor telepon yang dibacakan per digit, termasuk 'oh' dan 'double'",
+    "Mencatat alamat sederhana (nomor rumah, nama jalan, kode pos)",
+    "Memahami instruksi kelas sederhana (open your book, listen and repeat, dll.)"
+  ],
+  "content": {
+    "explanationId": "Di IELTS Listening Section 1, Anda sering mendengar percakapan seperti pendaftaran, pemesanan, atau formulir. Pembicara akan **mengeja nama**, **menyebut nomor telepon**, dan **memberikan alamat**. Jawaban harus ditulis dengan ejaan tepat — satu huruf salah berarti jawaban salah. Karena itu, kemampuan ini sangat penting walaupun terlihat sederhana.\n\n**Mengeja nama.** Pembicara biasanya berkata 'That's S-A-R-A-H.' Perhatikan huruf yang sering tertukar bagi orang Indonesia: A (dibaca /eɪ/ seperti 'ei'), E (/iː/ seperti 'i'), I (/aɪ/ seperti 'ai'), G (/dʒiː/ 'ji') dan J (/dʒeɪ/ 'jei'). Jika ada dua huruf sama berurutan, pembicara sering berkata **'double'**: 'double L' = LL, 'double E' = EE.\n\n**Nomor telepon.** Nomor biasanya dibaca satu per satu: 'oh-eight-one-two...'. Angka 0 sering dibaca **'oh'** (seperti huruf O), dan angka berulang dibaca 'double': 'double five' = 55. Pembicara juga sering berhenti sebentar di antara kelompok angka. Tulis angka dalam kelompok yang sama agar mudah dicek.\n\n**Alamat.** Alamat dalam Bahasa Inggris dimulai dari nomor rumah, lalu nama jalan: '24 Park Road'. Kata seperti Road, Street, Avenue, dan Lane sering disingkat di tulisan (Rd, St, Ave), tetapi saat mendengar, catat kata lengkapnya. Nama jalan yang tidak umum biasanya akan dieja.\n\n**Instruksi kelas.** Di kelas atau saat tes, Anda akan mendengar perintah singkat: 'Open your books', 'Listen and repeat', 'Work in pairs', 'Write your answer on the answer sheet', 'Don't turn the page'. Instruksi IELTS juga memakai bahasa seperti ini, jadi Anda harus memahaminya dengan cepat.",
+    "coreConcept": "Listening for spelling and numbers:\n- Letters: A /eɪ/, E /iː/, I /aɪ/, G /dʒiː/, J /dʒeɪ/, Y /waɪ/, W /'dʌbəljuː/\n- 'double L' = LL; 'double seven' = 77\n- 0 is often said 'oh' in phone numbers\n- Address order: number + street name + street type (24 Park Road)\n- Classroom instructions use the base verb: Open..., Listen..., Write..., Don't...",
+    "examples": [
+      {
+        "correct": "Heard: 'My surname is Collins, C-O-double L-I-N-S.' → Written: COLLINS",
+        "incorrect": "Written: COLINS",
+        "reason": "'Double L' berarti dua huruf L. Huruf ganda yang terlewat adalah kesalahan paling umum."
+      },
+      {
+        "correct": "Heard: 'oh-eight-one, double three, five-two' → Written: 081 335 2",
+        "incorrect": "Written: 81 35 2",
+        "reason": "'Oh' = 0 dan 'double three' = 33. Jangan lupa angka 0 di awal."
+      },
+      {
+        "correct": "Heard: 'Jay, E, N, Y' → Written: JENY",
+        "incorrect": "Written: GENY",
+        "reason": "Huruf J dibaca /dʒeɪ/ ('jei'), sedangkan G dibaca /dʒiː/ ('ji'). Keduanya sering tertukar."
+      },
+      {
+        "correct": "Heard: 'It's 15 Hill Street.' → Written: 15 Hill Street",
+        "incorrect": "Written: Hill Street 15",
+        "reason": "Dalam Bahasa Inggris, nomor rumah ditulis di depan nama jalan."
+      }
+    ],
+    "realWorldExample": "Anda menelepon klinik untuk membuat janji. Resepsionis bertanya: 'Can you spell your name, please?' Anda menjawab 'R-I-Z-K-Y'. Lalu ia membacakan kembali nomor Anda: 'So that's oh-eight-five-six, double two, four-nine-one?' Anda harus mendengarkan dengan teliti untuk memastikan datanya benar.",
+    "ieltsExample": "Contoh gaya Listening Section 1 (orisinal): Seorang pria mendaftar kursus. 'Name? — Daniel Price, P-R-I-C-E. — Phone? — oh-seven-seven-double-oh, four-one-six. — Address? — 9 Mill Lane, that's M-I-double L.' Soal formulir meminta Anda mengisi: Surname: ____, Phone: ____, Address: 9 ____ Lane.",
+    "tables": [
+      {
+        "title": "Huruf yang sering tertukar (untuk telinga Indonesia)",
+        "headers": ["Huruf", "Bunyi (kira-kira)", "Sering tertukar dengan"],
+        "rows": [
+          ["A", "ei", "E (i)"],
+          ["E", "i", "I (ai)"],
+          ["I", "ai", "Y (wai)"],
+          ["G", "ji", "J (jei)"],
+          ["J", "jei", "G (ji)"],
+          ["K", "kei", "Q (kyu)"],
+          ["R", "ar", "A (ei)"],
+          ["W", "dabel-yu", "double U"]
+        ]
+      },
+      {
+        "title": "Instruksi kelas yang umum",
+        "headers": ["Instruksi", "Arti"],
+        "rows": [
+          ["Open your books to page 10.", "Buka buku halaman 10."],
+          ["Listen and repeat.", "Dengarkan dan ulangi."],
+          ["Work in pairs.", "Bekerja berpasangan."],
+          ["Write your answers on the answer sheet.", "Tulis jawaban di lembar jawaban."],
+          ["Don't turn the page.", "Jangan membalik halaman."],
+          ["Circle the correct answer.", "Lingkari jawaban yang benar."],
+          ["Complete the form.", "Lengkapi formulir."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'E' saat mendengar 'I' (/aɪ/), atau 'A' saat mendengar 'E' (/iː/).",
+        "correction": "Ingat: A = 'ei', E = 'i', I = 'ai'.",
+        "note": "Nama huruf vokal dalam Bahasa Inggris berbeda dari Bahasa Indonesia. Ini sumber kesalahan nomor satu."
+      },
+      {
+        "mistake": "Mengabaikan kata 'double', sehingga 'double S' ditulis satu S.",
+        "correction": "Setiap mendengar 'double', langsung tulis dua huruf/angka yang sama.",
+        "note": "Kata 'double' tidak dipakai saat mengeja dalam Bahasa Indonesia, sehingga sering tidak diperhatikan."
+      },
+      {
+        "mistake": "Tidak mengenali 'oh' sebagai angka 0.",
+        "correction": "Dalam nomor telepon, 'oh' = 0.",
+        "note": "Banyak pelajar mengira 'oh' adalah seruan atau huruf O."
+      },
+      {
+        "mistake": "Menulis alamat dengan urutan Indonesia: 'Jalan Melati 12' → 'Melati Street 12'.",
+        "correction": "12 Melati Street",
+        "note": "Nomor rumah selalu di depan dalam alamat berbahasa Inggris."
+      }
+    ],
+    "strategy": "Langkah saat mendengar nama, nomor, dan alamat:\n1. Sebelum audio mulai, baca formulir: apa yang perlu diisi (nama, nomor, alamat)?\n2. Saat ejaan dimulai, tulis huruf satu per satu dengan cepat, jangan menunggu kata selesai.\n3. Dengarkan kata 'double' dan 'oh'.\n4. Tulis nomor telepon dalam kelompok sesuai jeda pembicara.\n5. Pembicara kadang mengoreksi diri ('Sorry, it's 15, not 50'). Selalu tulis jawaban terakhir.\n6. Setelah selesai, periksa ejaan dan huruf kapital pada nama.",
+    "guidedPractice": [
+      {
+        "prompt": "Tulis nama ini: 'W-A-T-T-S, that's double T.'",
+        "hint": "Double T = TT."
+      },
+      {
+        "prompt": "Tulis nomor ini: 'oh-two-one, five-double-eight, three-oh.'",
+        "hint": "Oh = 0, double eight = 88."
+      },
+      {
+        "prompt": "Ubah ke urutan alamat Bahasa Inggris: 'Jalan Kenanga nomor 7'.",
+        "hint": "Nomor di depan, lalu nama jalan, lalu 'Street/Road'."
+      },
+      {
+        "prompt": "Apa arti 'Work in pairs'?",
+        "hint": "Pair = dua orang."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Minta teman mengeja 5 nama (nama asing lebih baik). Tulis dan cek hasilnya.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Bacakan nomor telepon Anda dengan gaya Bahasa Inggris ('oh', 'double') dan rekam. Dengarkan apakah jelas.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Dengarkan video berbahasa Inggris tentang pendaftaran hotel atau klinik. Catat setiap nama, nomor, atau alamat yang disebut.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Untuk menangkap ejaan dan angka: kuasai nama huruf (terutama A, E, I, G, J), perhatikan 'double' dan 'oh', tulis nomor dalam kelompok, dan ingat urutan alamat (nomor + nama jalan). Pahami juga instruksi kelas yang memakai kata kerja perintah.",
+    "checklist": [
+      "Saya bisa membedakan bunyi huruf A, E, I, G, dan J",
+      "Saya bisa menuliskan 'double' letters dan 'double' numbers dengan benar",
+      "Saya tahu bahwa 'oh' dalam nomor telepon berarti 0",
+      "Saya bisa menulis alamat dengan urutan Bahasa Inggris",
+      "Saya memahami instruksi kelas yang umum"
+    ],
+    "applicationTask": "Isi formulir pendaftaran sederhana untuk tiga 'orang': minta anggota keluarga atau teman membacakan nama (dieja), nomor telepon, dan alamat dalam Bahasa Inggris. Setelah itu, cocokkan hasil Anda dengan data asli dan hitung berapa yang benar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STARTER-LISTENING-002-Q1",
+      "type": "SHORT_ANSWER",
+      "difficulty": 1,
+      "prompt": {
+        "text": "You hear: \"My surname is Hill, H-I-double L.\" Write the surname.",
+        "context": "Transcript: 'My surname is Hill, H-I-double L.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "Hill",
+      "acceptedAnswers": ["HILL", "hill"],
+      "explanation": "'Double L' berarti dua huruf L: H-I-L-L.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q2",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "You hear: \"My number is oh-eight-one-two, double six, four-seven.\" Write the number.",
+        "context": "Transcript: 'My number is oh-eight-one-two, double six, four-seven.'",
+        "instructions": "Tulis angka saja."
+      },
+      "answerKey": "08126647",
+      "acceptedAnswers": ["0812 66 47", "0812 6647", "0812-66-47", "0812-6647"],
+      "explanation": "'Oh' = 0 dan 'double six' = 66, jadi 0812 66 47.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "You hear the letters \"jay - ee - ar - ai\". Which name is it?",
+        "context": "Transcript: 'J-E-R-I.' (letters said: jay, ee, ar, ai)"
+      },
+      "options": [
+        { "id": "A", "text": "GERI" },
+        { "id": "B", "text": "JIRE" },
+        { "id": "C", "text": "JERI" },
+        { "id": "D", "text": "JARE" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Jay' = J, 'ee' = E, 'ar' = R, 'ai' = I. Jadi JERI. Jangan tertukar G (ji) dan J (jei).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Address: 18 ____ Road",
+        "context": "Transcript: 'I live at 18 Green Road. Green is G-R-double E-N.'",
+        "instructions": "Isi dengan SATU kata."
+      },
+      "answerKey": "Green",
+      "acceptedAnswers": ["green", "GREEN"],
+      "explanation": "Nama jalan dieja G-R-double E-N = GREEN. 'Double E' = EE.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "The teacher says \"Listen and repeat.\" What should you do?" },
+      "options": [
+        { "id": "A", "text": "Write the words in your book" },
+        { "id": "B", "text": "Hear the words, then say them again" },
+        { "id": "C", "text": "Read the text silently" },
+        { "id": "D", "text": "Talk to your partner" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Listen and repeat' = dengarkan, lalu ucapkan kembali.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the correct house number?",
+        "context": "Transcript: 'My address is 50 King Street... oh sorry, no, it's 15 King Street.'",
+        "instructions": "Tulis angka saja."
+      },
+      "answerKey": "15",
+      "acceptedAnswers": ["fifteen"],
+      "explanation": "Pembicara mengoreksi dirinya ('sorry, no, it's 15'). Selalu tulis informasi terakhir yang sudah dikoreksi.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q7",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which instruction means 'Jangan membalik halaman'?" },
+      "options": [
+        { "id": "A", "text": "Open your books." },
+        { "id": "B", "text": "Complete the form." },
+        { "id": "C", "text": "Don't turn the page." },
+        { "id": "D", "text": "Work in pairs." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Turn the page' = membalik halaman; 'Don't' = jangan.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "code": "VBLD-001",
+  "coursePathCode": "PATH-VOCAB-BUILDER",
+  "moduleCode": "VOCAB-BUILDER",
+  "title": "Cara Belajar Kosakata yang Efektif dan High-Frequency Words",
+  "level": "STARTER",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education"],
+  "objectives": [
+    "Memahami apa artinya 'mengetahui' sebuah kata (makna, bentuk, pelafalan, collocation, penggunaan)",
+    "Menggunakan spaced repetition untuk mengingat kosakata jangka panjang",
+    "Membangun word families dan collocation notebook",
+    "Memprioritaskan high-frequency words sebelum kata yang jarang"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar menghafal daftar kata seperti 'environment = lingkungan' lalu lupa seminggu kemudian. Atau, mereka ingat artinya tetapi tidak bisa memakainya dalam kalimat. Masalahnya, **mengetahui sebuah kata** jauh lebih dari sekadar tahu terjemahannya. Anda perlu tahu: maknanya, ejaan dan pelafalannya (termasuk tekanan), jenis katanya, **word family**-nya (environment, environmental, environmentally), kata-kata yang biasa muncul bersamanya (**collocation**: protect the environment, environmental damage), dan apakah kata itu formal atau santai.\n\nPrioritas pertama adalah **high-frequency words**: kata-kata yang paling sering muncul dalam bahasa Inggris. Sekitar 2.000-3.000 kata yang paling umum mencakup sebagian besar kata dalam percakapan dan teks sehari-hari. Artinya, menguasai kata seperti *increase, reduce, important, problem, provide, improve, develop, people, government, however* jauh lebih berguna daripada menghafal kata langka seperti *ubiquitous* atau *quintessential* sejak awal. Di IELTS, kosakata yang tepat dan alami lebih dihargai daripada kata 'canggih' yang dipakai dengan salah.\n\nTeknik kedua adalah **spaced repetition** (pengulangan berjarak). Otak kita lupa dengan cepat setelah pertama kali belajar, tetapi setiap kali kita mengingat kembali tepat sebelum lupa, ingatan menjadi lebih kuat dan bertahan lebih lama. Jadwal sederhana: ulangi kata baru setelah **1 hari, 3 hari, 7 hari, 14 hari, dan 30 hari**. Aplikasi flashcard atau fitur review di aplikasi ini bisa mengatur jadwal ini otomatis. Yang penting: **uji diri sendiri** (lihat kata → coba ingat artinya dan buat kalimat), jangan hanya membaca ulang daftar.\n\nTeknik ketiga adalah **collocation notebook**. Alih-alih menulis kata tunggal, tulis kata dalam **frasa** dan **contoh kalimat**. Contoh: bukan 'decision = keputusan', tetapi 'make a decision (BUKAN do a decision) — I made a decision to study abroad.' Penutur Indonesia sering menerjemahkan langsung ('do a mistake', 'big rain'), sehingga mencatat collocation sangat membantu. Gabungkan dengan **word families**: setiap kali belajar satu kata, catat bentuk noun, verb, adjective, dan adverb-nya. Dengan cara ini, satu kata yang Anda pelajari bisa menjadi tiga atau empat kata yang bisa dipakai.",
+    "coreConcept": "Knowing a word = meaning + form (spelling, pronunciation, stress) + part of speech + word family + collocations + register.\n- Learn high-frequency words first (the most common 2,000-3,000 words).\n- Spaced repetition: review after 1, 3, 7, 14, 30 days; test yourself, don't just reread.\n- Collocation notebook: record words in phrases + example sentences (make a decision, heavy rain).\n- Word families: decide (v), decision (n), decisive (adj), decisively (adv).",
+    "examples": [
+      {
+        "correct": "Catatan: 'make a decision — I need to make a decision about my major.'",
+        "incorrect": "Catatan: 'decision = keputusan'",
+        "reason": "Catatan dengan collocation dan contoh kalimat menunjukkan cara memakai kata, bukan hanya artinya."
+      },
+      {
+        "correct": "There was heavy rain last night.",
+        "incorrect": "There was big rain last night.",
+        "reason": "Collocation yang benar adalah 'heavy rain', bukan terjemahan langsung 'hujan besar'."
+      },
+      {
+        "correct": "She made a mistake in her essay.",
+        "incorrect": "She did a mistake in her essay.",
+        "reason": "Collocation tetap: 'make a mistake'. Tidak bisa ditebak dari Bahasa Indonesia ('melakukan kesalahan')."
+      },
+      {
+        "correct": "Mengulang 20 kata baru pada hari ke-1, 3, 7, 14, dan 30 dengan menguji diri.",
+        "incorrect": "Menghafal 200 kata dalam satu malam sebelum ujian.",
+        "reason": "Pengulangan berjarak menyimpan kata di memori jangka panjang; menghafal massal cepat dilupakan."
+      }
+    ],
+    "realWorldExample": "Banyak orang belajar nama-nama rekan kerja baru dengan cara yang mirip spaced repetition: mendengar nama di hari pertama, memakai nama itu lagi di hari berikutnya, lalu beberapa hari kemudian. Lama-kelamaan nama itu melekat. Kosakata bekerja dengan cara yang sama.",
+    "ieltsExample": "Di Writing Task 2 (contoh orisinal), kalimat 'The government should do more effort to reduce pollution' memiliki kesalahan collocation. Versi yang benar: 'The government should make more effort to reduce pollution.' Penguji menilai Lexical Resource bukan hanya dari jumlah kata sulit, tetapi dari ketepatan dan kealamian pilihan kata.",
+    "tables": [
+      {
+        "title": "Contoh halaman collocation notebook",
+        "headers": ["Kata", "Word family", "Collocation", "Contoh kalimat", "Arti"],
+        "rows": [
+          ["decision", "decide, decisive, decisively", "make a decision, a difficult decision", "I made a difficult decision to move.", "keputusan"],
+          ["effect", "affect (v), effective, effectively", "have an effect on, a positive effect", "Exercise has a positive effect on mood.", "pengaruh/dampak"],
+          ["research", "researcher, research (v)", "carry out research, recent research", "Recent research shows that sleep matters.", "penelitian"],
+          ["rain", "rainy, rainfall", "heavy rain, light rain", "Heavy rain caused floods.", "hujan"]
+        ]
+      },
+      {
+        "title": "High-frequency words yang sangat berguna untuk IELTS",
+        "headers": ["Kata", "Jenis", "Arti", "Contoh"],
+        "rows": [
+          ["increase", "verb/noun", "meningkat/peningkatan", "Prices increased sharply."],
+          ["reduce", "verb", "mengurangi", "We should reduce waste."],
+          ["provide", "verb", "menyediakan", "Schools provide free lunches."],
+          ["improve", "verb", "meningkatkan/memperbaiki", "Technology can improve health care."],
+          ["important", "adjective", "penting", "Sleep is important for students."],
+          ["problem", "noun", "masalah", "Traffic is a serious problem."],
+          ["however", "adverb", "namun", "It is cheap. However, it is slow."],
+          ["affect", "verb", "memengaruhi", "Pollution affects our health."]
+        ]
+      },
+      {
+        "title": "Jadwal spaced repetition",
+        "headers": ["Ulangan ke-", "Kapan", "Cara"],
+        "rows": [
+          ["1", "1 hari setelah belajar", "Lihat kata, ingat arti, buat kalimat"],
+          ["2", "3 hari", "Uji diri tanpa melihat catatan"],
+          ["3", "7 hari", "Pakai kata dalam paragraf pendek"],
+          ["4", "14 hari", "Pakai dalam berbicara (rekam)"],
+          ["5", "30 hari", "Uji akhir; kata yang lupa kembali ke jadwal awal"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "do a mistake / do a decision",
+        "correction": "make a mistake / make a decision",
+        "note": "Terjemahan langsung 'melakukan' menjadi 'do'. Collocation dengan make/do harus dihafal sebagai frasa."
+      },
+      {
+        "mistake": "Memakai kata langka yang tidak dipahami: 'The ubiquitous pollution is quintessential.'",
+        "correction": "Pollution is everywhere and is a serious problem.",
+        "note": "Kata 'canggih' yang salah konteks justru menurunkan nilai. Kuasai high-frequency words lebih dulu."
+      },
+      {
+        "mistake": "Hanya mencatat arti Bahasa Indonesia tanpa contoh kalimat.",
+        "correction": "Catat collocation, word family, dan satu contoh kalimat untuk setiap kata.",
+        "note": "Satu kata Indonesia bisa punya beberapa padanan Inggris dengan penggunaan berbeda (misalnya 'besar': big, large, heavy, great)."
+      },
+      {
+        "mistake": "The pollution effects our health.",
+        "correction": "Pollution affects our health.",
+        "note": "'Affect' (verb) dan 'effect' (noun) sering tertukar. Mencatat word family membantu membedakannya."
+      }
+    ],
+    "strategy": "1. Pilih 10-15 kata baru per hari, utamakan high-frequency words dan kata dari teks yang Anda baca.\n2. Untuk setiap kata, catat: arti, pelafalan/tekanan, word family, 1-2 collocation, dan satu contoh kalimat buatan sendiri.\n3. Masukkan ke sistem spaced repetition (flashcard) dengan jadwal 1-3-7-14-30 hari.\n4. Saat review, uji diri: tutup artinya dan coba ingat, lalu buat kalimat baru.\n5. Pakai kata baru secara aktif dalam tulisan atau rekaman bicara dalam minggu yang sama.\n6. Kelompokkan kata berdasarkan topik IELTS (education, environment, technology, dll.).",
+    "guidedPractice": [
+      {
+        "prompt": "Buat word family untuk 'develop'.",
+        "hint": "develop (v), development (n), developed/developing (adj), developer (n)."
+      },
+      {
+        "prompt": "Pilih collocation yang benar: (do / make) homework, (do / make) a mistake, (do / make) research.",
+        "hint": "do homework, make a mistake, do research."
+      },
+      {
+        "prompt": "Tulis halaman collocation notebook untuk kata 'opportunity'.",
+        "hint": "Collocation: a great opportunity, have the opportunity to, job opportunities."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Mulai collocation notebook Anda dengan 10 kata dari tabel high-frequency words.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat flashcard untuk 15 kata dan jadwalkan review 1-3-7-14-30 hari. Catat berapa kata yang masih Anda ingat di hari ke-7.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 120 kata tentang 'how to learn a language effectively' yang memakai minimal 8 kata dan 5 collocation dari notebook Anda.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Mengetahui kata berarti tahu makna, bentuk, pelafalan, word family, collocation, dan penggunaannya. Prioritaskan high-frequency words, gunakan spaced repetition (1-3-7-14-30 hari) dengan menguji diri, dan catat kata dalam collocation notebook lengkap dengan word family dan contoh kalimat.",
+    "checklist": [
+      "Saya mencatat kata baru lengkap dengan collocation dan contoh kalimat",
+      "Saya mengulang kosakata dengan jadwal spaced repetition",
+      "Saya bisa membuat word family dari kata yang saya pelajari",
+      "Saya memprioritaskan high-frequency words"
+    ],
+    "applicationTask": "Siapkan collocation notebook (buku atau digital) dengan kolom: kata, word family, collocation, contoh kalimat, arti, tanggal review. Isi 50 kata dalam dua minggu pertama dan ikuti jadwal review."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "VBLD-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct collocation." },
+      "options": [
+        { "id": "A", "text": "do a decision" },
+        { "id": "B", "text": "make a decision" },
+        { "id": "C", "text": "take a decide" },
+        { "id": "D", "text": "create a decision" }
+      ],
+      "answerKey": "B",
+      "explanation": "Collocation yang benar adalah 'make a decision'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "There was ____ rain yesterday, so the streets flooded.",
+        "instructions": "Tulis satu kata (collocation yang tepat)."
+      },
+      "answerKey": "heavy",
+      "explanation": "Collocation untuk hujan lebat adalah 'heavy rain', bukan 'big rain'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "According to the lesson, what is the best way to review vocabulary?" },
+      "options": [
+        { "id": "A", "text": "Reread the list many times in one night" },
+        { "id": "B", "text": "Test yourself at increasing intervals (1, 3, 7, 14, 30 days)" },
+        { "id": "C", "text": "Review only once after a month" },
+        { "id": "D", "text": "Learn only very rare words" }
+      ],
+      "answerKey": "B",
+      "explanation": "Spaced repetition dengan menguji diri pada jarak yang makin panjang membantu ingatan jangka panjang.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Air pollution effects people's health.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Air pollution affects people's health.",
+      "acceptedAnswers": ["Air pollution affects people's health", "Air pollution has an effect on people's health."],
+      "explanation": "'Affect' adalah verb; 'effect' adalah noun.",
+      "topics": ["environment", "health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The ____ of new roads has reduced travel time. (develop)",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "development",
+      "explanation": "Setelah 'The' dan sebelum 'of' dibutuhkan noun: 'development'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which word should a beginner learn FIRST for IELTS?" },
+      "options": [
+        { "id": "A", "text": "quintessential" },
+        { "id": "B", "text": "ubiquitous" },
+        { "id": "C", "text": "increase" },
+        { "id": "D", "text": "perspicacious" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Increase' adalah high-frequency word yang sangat sering dipakai di IELTS; kata lain jarang dipakai.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-001-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": { "text": "Which verb collocates with 'research'?" },
+      "options": [
+        { "id": "A", "text": "make" },
+        { "id": "B", "text": "carry out" },
+        { "id": "C", "text": "take" },
+        { "id": "D", "text": "give" }
+      ],
+      "answerKey": "B",
+      "explanation": "Collocation yang umum: 'carry out research' atau 'do research'.",
+      "topics": ["science"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

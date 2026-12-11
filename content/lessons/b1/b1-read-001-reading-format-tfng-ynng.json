@@ -1,0 +1,252 @@
+{
+  "code": "B1-READ-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-READING",
+  "title": "Format Reading Academic vs General Training & T/F/NG vs Y/N/NG",
+  "level": "B1",
+  "skill": "READING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["test-strategy", "science", "environment"],
+  "objectives": [
+    "Memahami perbedaan format IELTS Reading Academic dan General Training",
+    "Mengelola waktu 60 menit untuk 40 soal tanpa waktu transfer tambahan",
+    "Membedakan TRUE/FALSE/NOT GIVEN (fakta) dan YES/NO/NOT GIVEN (pendapat penulis)",
+    "Menerapkan langkah sistematis untuk memutuskan FALSE vs NOT GIVEN"
+  ],
+  "content": {
+    "explanationId": "IELTS Reading berlangsung **60 menit** untuk **40 soal**. Berbeda dengan Listening, **tidak ada waktu tambahan untuk memindahkan jawaban** pada tes berbasis kertas: 60 menit sudah termasuk menulis di answer sheet. Ada dua versi Reading, dan Anda hanya mengerjakan satu sesuai modul yang Anda pilih:\n- **Academic**: tiga teks panjang (masing-masing sekitar 700-900 kata) dari sumber seperti jurnal, buku, majalah, dan surat kabar. Topiknya umum-akademik, misalnya sejarah teknologi, psikologi, atau ekologi. Tidak perlu pengetahuan khusus.\n- **General Training**: tiga section dengan teks yang lebih praktis. Section 1 berisi beberapa teks pendek sehari-hari (iklan, jadwal, pengumuman). Section 2 berisi teks terkait pekerjaan (kebijakan kantor, panduan pelatihan). Section 3 berisi satu teks panjang tentang topik umum.\nSkor mentah kedua versi dikonversi ke band dengan tabel berbeda: untuk band yang sama, General Training umumnya membutuhkan lebih banyak jawaban benar karena teksnya dianggap lebih mudah.\n\nTipe soal yang paling banyak membuat pelajar Indonesia frustrasi adalah **TRUE/FALSE/NOT GIVEN (T/F/NG)** dan **YES/NO/NOT GIVEN (Y/N/NG)**. Keduanya mirip, tetapi objeknya berbeda:\n- **T/F/NG** menguji **informasi faktual** dalam teks. Pertanyaannya: apakah pernyataan ini sesuai dengan fakta di teks?\n- **Y/N/NG** menguji **pendapat atau klaim penulis**. Pertanyaannya: apakah pernyataan ini sesuai dengan pandangan penulis? Biasanya muncul pada teks argumentatif.\nJangan menulis 'YES' untuk soal T/F/NG atau 'TRUE' untuk soal Y/N/NG; jawaban seperti itu bisa dianggap salah.\n\nArti ketiga jawaban:\n- **TRUE/YES**: teks menyatakan hal yang sama (biasanya dengan paraphrase).\n- **FALSE/NO**: teks menyatakan hal yang **bertentangan**. Harus ada bukti yang membuat pernyataan itu tidak mungkin benar.\n- **NOT GIVEN**: teks **tidak memberi cukup informasi** untuk memastikan benar atau salah. Topiknya mungkin disebut, tetapi detail yang ditanyakan tidak ada.\nPerbedaan FALSE dan NOT GIVEN adalah sumber kesalahan terbesar. Tanyakan: 'Apakah teks mengatakan kebalikannya?' Jika ya → FALSE. 'Apakah teks diam tentang detail ini?' → NOT GIVEN.\n\nJebakan yang sering muncul: kata pembatas seperti **all, some, most, always, usually, only, first, never**. Jika teks berkata 'some farmers use drones' dan pernyataan berkata 'all farmers use drones', jawabannya FALSE. Jika teks berkata 'drones are used in farming' dan pernyataan berkata 'drones are expensive', jawabannya NOT GIVEN jika harga tidak dibahas. Selalu jawab berdasarkan teks, bukan pengetahuan umum Anda. Soal T/F/NG dan Y/N/NG juga mengikuti urutan teks, sehingga Anda bisa bergerak maju secara sistematis."
+,
+    "coreConcept": "IELTS Reading: 60 minutes, 40 questions, 3 sections/passages; no extra transfer time.\n- Academic: 3 long texts from journals, books, magazines, newspapers.\n- General Training: Section 1 everyday texts; Section 2 workplace texts; Section 3 one longer general text.\nTRUE/FALSE/NOT GIVEN → factual information.\nYES/NO/NOT GIVEN → the writer's views or claims.\n- TRUE/YES: the text agrees (usually paraphrased).\n- FALSE/NO: the text contradicts the statement.\n- NOT GIVEN: the text does not say enough to decide.\nWatch qualifiers: all/some/most, always/sometimes, only, first, never. Answers follow the order of the text. Never use outside knowledge.",
+    "examples": [
+      {
+        "correct": "Text: 'Most of the city's buses now run on electricity.' Statement: 'All buses in the city are electric.' → FALSE",
+        "incorrect": "→ TRUE",
+        "reason": "'Most' tidak sama dengan 'all'. Teks menyiratkan ada bus yang belum listrik, sehingga pernyataan bertentangan dengan teks."
+      },
+      {
+        "correct": "Text: 'The museum opened in 1998 and attracts many school groups.' Statement: 'The museum is free for school groups.' → NOT GIVEN",
+        "incorrect": "→ FALSE",
+        "reason": "Teks tidak membahas biaya sama sekali. Tidak ada informasi yang bertentangan, hanya tidak ada informasi."
+      },
+      {
+        "correct": "Text (opinion): 'In my view, homework in primary school does more harm than good.' Statement: 'The writer believes homework benefits young children.' → NO",
+        "incorrect": "→ FALSE",
+        "reason": "Pernyataan tentang pendapat penulis memakai format Y/N/NG; penulis berpendapat sebaliknya, jadi NO."
+      },
+      {
+        "correct": "Text: 'Solar panels were first installed on the school roof in 2015.' Statement: 'The school has had solar panels since 2015.' → TRUE",
+        "incorrect": "→ NOT GIVEN",
+        "reason": "Pernyataan adalah paraphrase dari teks ('first installed in 2015' = 'has had since 2015'). Maknanya sama."
+      }
+    ],
+    "realWorldExample": "Ketika membaca berita di media sosial, Anda perlu membedakan antara yang benar-benar dikatakan sumber, yang bertentangan, dan yang hanya dugaan. Jika artikel menulis 'a study suggests coffee may reduce stress', lalu seseorang menulis 'coffee cures stress', itu tidak didukung teks. Keterampilan T/F/NG adalah keterampilan berpikir kritis sehari-hari.",
+    "ieltsExample": "Academic Reading, teks tentang urban farming: 'Although rooftop gardens cannot feed an entire city, they can supply local restaurants with fresh herbs.' Pernyataan 1: 'Rooftop gardens could provide all the food a city needs.' → FALSE. Pernyataan 2: 'Rooftop gardens are popular with restaurant customers.' → NOT GIVEN (popularitas di kalangan pelanggan tidak dibahas). Pernyataan 3: 'Some restaurants get herbs from rooftop gardens.' → TRUE.",
+    "tables": [
+      {
+        "title": "Academic vs General Training Reading",
+        "headers": ["Aspek", "Academic", "General Training"],
+        "rows": [
+          ["Durasi / soal", "60 menit / 40 soal", "60 menit / 40 soal"],
+          ["Struktur", "3 teks panjang", "Section 1: teks pendek sehari-hari; Section 2: teks kerja; Section 3: 1 teks panjang"],
+          ["Sumber teks", "Jurnal, buku, majalah, surat kabar", "Iklan, jadwal, pengumuman, panduan kerja, artikel umum"],
+          ["Konversi skor", "Lebih sedikit jawaban benar untuk band yang sama", "Lebih banyak jawaban benar untuk band yang sama"],
+          ["Waktu transfer", "Tidak ada tambahan", "Tidak ada tambahan"]
+        ]
+      },
+      {
+        "title": "T/F/NG vs Y/N/NG",
+        "headers": ["Aspek", "TRUE/FALSE/NOT GIVEN", "YES/NO/NOT GIVEN"],
+        "rows": [
+          ["Yang diuji", "Fakta / informasi", "Pendapat / klaim penulis"],
+          ["Jenis teks", "Deskriptif, informatif", "Argumentatif, opini"],
+          ["Setuju", "TRUE", "YES"],
+          ["Bertentangan", "FALSE", "NO"],
+          ["Tidak ada info", "NOT GIVEN", "NOT GIVEN"],
+          ["Pertanyaan kunci", "Apakah faktanya sama?", "Apakah penulis berpendapat begitu?"]
+        ]
+      },
+      {
+        "title": "Diagnosis FALSE vs NOT GIVEN",
+        "headers": ["Situasi dalam teks", "Jawaban"],
+        "rows": [
+          ["Teks menyatakan kebalikan dari pernyataan", "FALSE / NO"],
+          ["Kata pembatas berbeda (some vs all, sometimes vs always)", "FALSE / NO"],
+          ["Topik disebut, tetapi detail yang ditanyakan tidak ada", "NOT GIVEN"],
+          ["Pernyataan menambah informasi baru (penyebab, harga, perasaan) yang tidak disebut", "NOT GIVEN"],
+          ["Pernyataan hanya benar menurut pengetahuan umum, bukan teks", "NOT GIVEN"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab FALSE karena informasi tidak ditemukan di teks.",
+        "correction": "Jika teks tidak membahas detail tersebut, jawabannya NOT GIVEN.",
+        "note": "Banyak pelajar berpikir 'tidak ada = salah'. Dalam IELTS, FALSE membutuhkan bukti yang bertentangan."
+      },
+      {
+        "mistake": "Memakai pengetahuan umum: 'Semua orang tahu Jakarta macet, jadi TRUE.'",
+        "correction": "Jawab hanya berdasarkan teks, meskipun pernyataan itu benar di dunia nyata.",
+        "note": "Pelajar yang menguasai topik justru sering tertipu karena mengisi kekosongan dengan pengetahuan sendiri."
+      },
+      {
+        "mistake": "Menulis 'T', 'F', atau 'YES' pada soal T/F/NG secara asal.",
+        "correction": "Tulis jawaban sesuai format yang diminta: TRUE/FALSE/NOT GIVEN atau YES/NO/NOT GIVEN.",
+        "note": "Menukar format bisa membuat jawaban dianggap salah."
+      },
+      {
+        "mistake": "Mengabaikan kata pembatas seperti 'only', 'most', 'first'.",
+        "correction": "Lingkari kata pembatas di pernyataan dan bandingkan langsung dengan teks.",
+        "note": "Bahasa Indonesia sehari-hari sering longgar memakai 'semua' dan 'kebanyakan', sehingga perbedaan ini terlewat."
+      }
+    ],
+    "strategy": "Manajemen waktu: sekitar 20 menit per teks; jangan menghabiskan lebih dari 1-2 menit untuk satu soal.\nLangkah T/F/NG dan Y/N/NG:\n1. Baca pernyataan; garis bawahi kata kunci dan lingkari kata pembatas (all, only, most, first).\n2. Scan teks untuk lokasi yang maknanya sama (ingat: soal mengikuti urutan teks).\n3. Baca kalimat itu dan kalimat sebelum/sesudahnya dengan teliti.\n4. Tanyakan: sama → TRUE/YES; bertentangan → FALSE/NO; tidak cukup info → NOT GIVEN.\n5. Jika ragu antara FALSE dan NOT GIVEN, cari kalimat yang membuat pernyataan TIDAK MUNGKIN benar. Tidak ada? → NOT GIVEN.\n6. Pada tes kertas, tulis jawaban langsung di answer sheet karena tidak ada waktu transfer.",
+    "guidedPractice": [
+      {
+        "prompt": "Text: 'Some species of frog can survive being frozen.' Statement: 'All frogs can survive freezing temperatures.' Jawaban?",
+        "hint": "Bandingkan 'some' dan 'all'."
+      },
+      {
+        "prompt": "Text: 'The library was renovated in 2019.' Statement: 'The renovation cost more than expected.' Jawaban?",
+        "hint": "Apakah teks membahas biaya?"
+      },
+      {
+        "prompt": "Text: 'I am convinced that four-day working weeks would increase productivity.' Statement: 'The writer thinks shorter working weeks could make employees more productive.' Format soal dan jawabannya?",
+        "hint": "Ini pendapat penulis → Y/N/NG. Apakah maknanya sama?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat tabel perbandingan Academic vs General Training dari ingatan, lalu tentukan versi mana yang sesuai dengan tujuan Anda (kuliah, kerja, atau migrasi).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil satu paragraf berita sains (100 kata). Tulis 2 pernyataan TRUE, 2 FALSE, dan 2 NOT GIVEN tentang paragraf itu.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil satu artikel opini (editorial). Tulis 5 pernyataan Y/N/NG tentang pendapat penulis, termasuk minimal 2 NOT GIVEN yang menjebak, dan jelaskan alasan setiap jawaban.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "IELTS Reading berlangsung 60 menit untuk 40 soal tanpa waktu transfer tambahan. Academic memakai tiga teks panjang akademik; General Training memakai teks sehari-hari, teks kerja, dan satu teks panjang. T/F/NG menguji fakta, Y/N/NG menguji pendapat penulis. FALSE/NO berarti teks bertentangan; NOT GIVEN berarti teks tidak memberi informasi yang cukup.",
+    "checklist": [
+      "Saya bisa menjelaskan perbedaan Reading Academic dan General Training",
+      "Saya tahu bahwa Reading tidak memiliki waktu transfer tambahan",
+      "Saya bisa membedakan kapan memakai T/F/NG dan Y/N/NG",
+      "Saya bisa membedakan FALSE dan NOT GIVEN dengan alasan yang jelas",
+      "Saya memperhatikan kata pembatas seperti all, some, only, dan first"
+    ],
+    "applicationTask": "Kerjakan satu reading passage di Reading Lab aplikasi ini dalam 20 menit. Untuk setiap soal T/F/NG atau Y/N/NG yang salah, tulis kalimat bukti dari teks dan jelaskan dalam satu kalimat mengapa jawaban yang benar adalah TRUE/FALSE/NOT GIVEN."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-READ-001-Q1",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: All the town's schools now have their own vegetable gardens.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN.",
+        "context": "In the past decade, several schools in the town have created small vegetable gardens, which pupils look after during lunch breaks. Teachers say the gardens help children understand where food comes from."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyebut 'several schools', bukan semua sekolah. 'All' bertentangan dengan 'several', jadi FALSE.",
+      "evidence": "'several schools in the town have created small vegetable gardens'",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-READ-001-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The school gardens are funded by the local council.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN.",
+        "context": "In the past decade, several schools in the town have created small vegetable gardens, which pupils look after during lunch breaks. Teachers say the gardens help children understand where food comes from."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks tidak membahas sumber dana kebun sama sekali, sehingga tidak bisa dipastikan benar atau salah.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-READ-001-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: Pupils take care of the gardens when they are not in lessons.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN.",
+        "context": "In the past decade, several schools in the town have created small vegetable gardens, which pupils look after during lunch breaks. Teachers say the gardens help children understand where food comes from."
+      },
+      "answerKey": "TRUE",
+      "explanation": "'Look after during lunch breaks' adalah paraphrase dari 'take care of ... when they are not in lessons'.",
+      "evidence": "'which pupils look after during lunch breaks'",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-READ-001-Q4",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The writer believes electric scooters should be banned from city pavements.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN.",
+        "context": "Electric scooters are often criticised, but I think the problem is not the scooters themselves. If cities built proper lanes for them, riders would not need to use pavements at all. Banning them would simply push people back into cars."
+      },
+      "answerKey": "NO",
+      "explanation": "Penulis menolak pelarangan ('Banning them would simply push people back into cars') dan mengusulkan jalur khusus. Pandangannya bertentangan dengan pernyataan, jadi NO.",
+      "evidence": "'Banning them would simply push people back into cars.'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-READ-001-Q5",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The writer thinks electric scooters are cheaper than public transport.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN.",
+        "context": "Electric scooters are often criticised, but I think the problem is not the scooters themselves. If cities built proper lanes for them, riders would not need to use pavements at all. Banning them would simply push people back into cars."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Penulis tidak membandingkan harga scooter dengan transportasi umum. Pendapat tentang biaya tidak disebut.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-READ-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which statement about IELTS Reading is correct?" },
+      "options": [
+        { "id": "A", "text": "Paper-based candidates get 10 extra minutes to transfer answers." },
+        { "id": "B", "text": "Academic and General Training use exactly the same texts." },
+        { "id": "C", "text": "The test lasts 60 minutes, including writing answers on the answer sheet." },
+        { "id": "D", "text": "There are 60 questions in total." }
+      ],
+      "answerKey": "C",
+      "explanation": "Reading berlangsung 60 menit untuk 40 soal, dan tidak ada waktu transfer tambahan. Academic dan GT memakai teks berbeda.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-READ-001-Q7",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "A statement asks about the writer's OPINION in an argumentative passage. Which answer format is used?" },
+      "options": [
+        { "id": "A", "text": "TRUE / FALSE / NOT GIVEN" },
+        { "id": "B", "text": "YES / NO / NOT GIVEN" },
+        { "id": "C", "text": "Matching headings" },
+        { "id": "D", "text": "Short answer" }
+      ],
+      "answerKey": "B",
+      "explanation": "Pendapat atau klaim penulis diuji dengan YES/NO/NOT GIVEN; fakta diuji dengan TRUE/FALSE/NOT GIVEN.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

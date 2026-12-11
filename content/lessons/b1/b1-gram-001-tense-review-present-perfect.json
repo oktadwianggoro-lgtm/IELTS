@@ -1,0 +1,254 @@
+{
+  "code": "B1-GRAM-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-GRAMMAR",
+  "title": "Review 12 Tenses & Present Perfect vs Present Perfect Continuous",
+  "level": "B1",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "workplace"],
+  "objectives": [
+    "Meninjau kembali 12 tenses bahasa Inggris dan rumus dasarnya dalam satu peta yang utuh",
+    "Membedakan present perfect (hasil/jumlah) dan present perfect continuous (durasi/proses)",
+    "Memilih tense yang tepat berdasarkan penanda waktu di Speaking dan Writing IELTS",
+    "Menghindari kesalahan tense yang khas penutur Bahasa Indonesia"
+  ],
+  "content": {
+    "explanationId": "Bahasa Indonesia tidak mengubah bentuk kata kerja untuk menunjukkan waktu. Kita cukup menambah kata seperti 'sudah', 'sedang', 'akan', atau 'kemarin'. Bahasa Inggris berbeda: waktu dan aspek ditandai langsung pada kata kerja. Karena itu penutur Indonesia sering 'membawa' kebiasaan bahasa ibu dan menulis 'Yesterday I go to campus'. Di IELTS, kesalahan tense seperti ini langsung menurunkan skor Grammatical Range and Accuracy, baik di Writing maupun Speaking.\n\nCara paling mudah memahami 12 tenses adalah melihatnya sebagai kombinasi dua hal: **waktu** (present, past, future) dan **aspek** (simple, continuous, perfect, perfect continuous). Simple = fakta atau kejadian utuh. Continuous = sedang berlangsung. Perfect = sudah selesai sebelum titik waktu tertentu dan masih relevan. Perfect continuous = sudah berlangsung selama durasi tertentu sampai titik waktu tertentu. Tiga waktu dikali empat aspek = 12 tenses.\n\nDi level B1 fokus utama Anda adalah pasangan yang paling sering tertukar: **present perfect** (have/has + V3) dan **present perfect continuous** (have/has been + V-ing). Keduanya menghubungkan masa lalu dengan sekarang, tetapi penekanannya berbeda:\n- Present perfect menekankan **hasil** atau **jumlah**: 'I have written three essays this week.'\n- Present perfect continuous menekankan **durasi** atau **proses** yang masih berlangsung: 'I have been writing essays all morning.'\n- Kata kerja keadaan (stative verbs) seperti know, believe, own, understand tidak memakai bentuk continuous: 'I have known her for ten years', bukan 'I have been knowing her'.\n\nPerbedaan lain yang wajib dikuasai adalah present perfect vs past simple. Jika ada waktu lampau yang spesifik dan sudah selesai (yesterday, in 2019, last week, two days ago), gunakan past simple. Jika periode waktunya belum selesai atau tidak disebutkan (this year, so far, ever, recently, since 2020), gunakan present perfect. Dalam Speaking Part 1, pertanyaan seperti 'Have you ever visited a museum?' biasanya dijawab dengan present perfect lalu dilanjutkan past simple untuk detail: 'Yes, I have. I went to the National Museum last year.'\n\nAnda tidak perlu memakai 12 tenses di setiap jawaban IELTS. Yang dinilai adalah ketepatan dan variasi yang wajar. Tenses yang paling sering muncul di IELTS adalah present simple, past simple, present perfect, present continuous, future (will/be going to), dan past continuous. Kuasai enam itu dengan akurat terlebih dahulu, lalu gunakan perfect continuous ketika memang ingin menekankan durasi."
+,
+    "coreConcept": "Tense = TIME (present/past/future) + ASPECT (simple/continuous/perfect/perfect continuous).\n- Present perfect: have/has + past participle → result, experience, or quantity up to now: 'She has finished two drafts.'\n- Present perfect continuous: have/has been + verb-ing → duration or ongoing activity up to now: 'She has been working on the draft since 9 a.m.'\n- Use 'for' + period (for three years) and 'since' + starting point (since 2021).\n- Stative verbs (know, believe, own, like, understand) normally avoid continuous forms.\n- Finished past time (yesterday, in 2019, ago) → past simple, not present perfect.",
+    "examples": [
+      {
+        "correct": "I have lived in Bandung since 2018.",
+        "incorrect": "I live in Bandung since 2018.",
+        "reason": "'Since 2018' menghubungkan masa lalu sampai sekarang, jadi harus present perfect (atau present perfect continuous), bukan present simple."
+      },
+      {
+        "correct": "I have read four chapters of the textbook today.",
+        "incorrect": "I have been reading four chapters of the textbook today.",
+        "reason": "Ada jumlah yang sudah selesai (four chapters), sehingga present perfect lebih tepat. Present perfect continuous menekankan durasi, bukan jumlah."
+      },
+      {
+        "correct": "My eyes are tired because I have been studying on my laptop for five hours.",
+        "incorrect": "My eyes are tired because I have studied on my laptop for five hours.",
+        "reason": "Penekanan pada durasi aktivitas yang baru saja/masih berlangsung dan efeknya terlihat sekarang → present perfect continuous lebih alami."
+      },
+      {
+        "correct": "I visited Singapore in 2022.",
+        "incorrect": "I have visited Singapore in 2022.",
+        "reason": "'In 2022' adalah waktu lampau spesifik yang sudah selesai → past simple."
+      },
+      {
+        "correct": "I have known my best friend for twelve years.",
+        "incorrect": "I have been knowing my best friend for twelve years.",
+        "reason": "'Know' adalah stative verb, jadi tidak dipakai dalam bentuk continuous meskipun ada durasi."
+      }
+    ],
+    "realWorldExample": "Dalam wawancara kerja, pewawancara bertanya 'How long have you been working in marketing?' Jawaban yang tepat: 'I have been working in marketing for four years, and I have managed more than twenty campaigns.' Kalimat pertama menekankan durasi, kalimat kedua menekankan jumlah hasil.",
+    "ieltsExample": "Speaking Part 1 — Examiner: 'How long have you been studying English?' Kandidat: 'I have been studying English since junior high school, so about eight years. I have taken a few online courses as well, and last year I joined a speaking club.' Perhatikan perpaduan present perfect continuous (durasi), present perfect (pengalaman), dan past simple (waktu spesifik).",
+    "tables": [
+      {
+        "title": "Peta 12 Tenses (contoh kata kerja: study)",
+        "headers": ["Tense", "Rumus", "Contoh", "Fungsi utama"],
+        "rows": [
+          ["Present simple", "S + V1(s/es)", "She studies every night.", "Kebiasaan, fakta umum"],
+          ["Present continuous", "S + am/is/are + V-ing", "She is studying now.", "Sedang terjadi, situasi sementara"],
+          ["Present perfect", "S + have/has + V3", "She has studied three units.", "Pengalaman, hasil, jumlah sampai sekarang"],
+          ["Present perfect continuous", "S + have/has been + V-ing", "She has been studying for two hours.", "Durasi aktivitas sampai sekarang"],
+          ["Past simple", "S + V2", "She studied yesterday.", "Kejadian selesai di waktu lampau spesifik"],
+          ["Past continuous", "S + was/were + V-ing", "She was studying when I called.", "Sedang berlangsung di titik lampau"],
+          ["Past perfect", "S + had + V3", "She had studied before the test started.", "Lebih dulu terjadi sebelum kejadian lampau lain"],
+          ["Past perfect continuous", "S + had been + V-ing", "She had been studying for hours before she slept.", "Durasi sebelum titik lampau"],
+          ["Future simple", "S + will + V1", "She will study tomorrow.", "Keputusan spontan, prediksi"],
+          ["Future continuous", "S + will be + V-ing", "She will be studying at 8 p.m.", "Sedang berlangsung di titik masa depan"],
+          ["Future perfect", "S + will have + V3", "She will have studied ten units by June.", "Selesai sebelum titik masa depan"],
+          ["Future perfect continuous", "S + will have been + V-ing", "By June she will have been studying for a year.", "Durasi sampai titik masa depan"]
+        ]
+      },
+      {
+        "title": "Present Perfect vs Present Perfect Continuous",
+        "headers": ["Aspek", "Present perfect", "Present perfect continuous"],
+        "rows": [
+          ["Fokus", "Hasil / jumlah / pengalaman", "Durasi / proses / aktivitas"],
+          ["Pertanyaan khas", "How many...? How much...?", "How long...?"],
+          ["Contoh", "I have written 500 words.", "I have been writing since lunch."],
+          ["Stative verbs", "Bisa: I have known him for years.", "Tidak bisa: *I have been knowing him."],
+          ["Penanda waktu", "ever, never, already, yet, so far, just", "for, since, all day, lately, recently"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Yesterday I go to the library.",
+        "correction": "Yesterday I went to the library.",
+        "note": "Dalam Bahasa Indonesia kata 'kemarin' sudah cukup menunjukkan waktu, tetapi bahasa Inggris tetap mewajibkan bentuk past (V2)."
+      },
+      {
+        "mistake": "I have graduated from university in 2021.",
+        "correction": "I graduated from university in 2021.",
+        "note": "Kata 'sudah' dalam Bahasa Indonesia sering diterjemahkan menjadi 'have', padahal waktu lampau spesifik menuntut past simple."
+      },
+      {
+        "mistake": "I am working here since 2020.",
+        "correction": "I have been working here since 2020. / I have worked here since 2020.",
+        "note": "'Since' dan 'for' untuk periode sampai sekarang harus memakai perfect, bukan present continuous."
+      },
+      {
+        "mistake": "I have been understanding the topic now.",
+        "correction": "I understand the topic now.",
+        "note": "'Understand' adalah stative verb; tidak dipakai dalam bentuk continuous."
+      }
+    ],
+    "strategy": "1. Cari penanda waktu terlebih dahulu: waktu lampau spesifik → past simple; for/since/so far/ever → perfect.\n2. Tanyakan: apakah saya menekankan HASIL/JUMLAH (present perfect) atau DURASI/PROSES (present perfect continuous)?\n3. Cek apakah kata kerjanya stative (know, believe, own, want, understand). Jika ya, hindari bentuk continuous.\n4. Di Speaking, jawab pertanyaan sesuai tense yang dipakai penguji, lalu tambahkan detail dengan past simple.\n5. Saat proofreading Writing, garis bawahi semua kata kerja dan cocokkan dengan penanda waktunya.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih: 'I (have read / have been reading) this novel for two weeks, but I haven't finished it.'",
+        "hint": "Penekanan pada durasi dan aktivitas belum selesai → present perfect continuous."
+      },
+      {
+        "prompt": "Pilih: 'Our city (has built / has been building) three new hospitals since 2015.'",
+        "hint": "Ada jumlah hasil (three hospitals) → present perfect."
+      },
+      {
+        "prompt": "Pilih: 'She (has moved / moved) to Surabaya two years ago.'",
+        "hint": "'Ago' selalu menunjuk waktu lampau spesifik → past simple."
+      },
+      {
+        "prompt": "Ubah ke future perfect: 'By December, I (complete) the course.'",
+        "hint": "will have + V3."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat tentang pengalaman belajar bahasa Inggris Anda: satu present perfect, satu present perfect continuous, satu past simple.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Jawab pertanyaan Speaking Part 1 'How long have you lived in your hometown?' dalam 3-4 kalimat dengan minimal dua tense berbeda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 80 kata tentang perubahan teknologi di sekolah Anda sejak Anda kecil, memakai present perfect, past simple, dan future simple dengan tepat.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "12 tenses adalah kombinasi waktu (present/past/future) dan aspek (simple/continuous/perfect/perfect continuous). Present perfect menekankan hasil, jumlah, atau pengalaman; present perfect continuous menekankan durasi atau proses. Waktu lampau spesifik selalu memakai past simple, dan stative verbs menghindari bentuk continuous.",
+    "checklist": [
+      "Saya bisa menyebutkan rumus 12 tenses dan fungsi utamanya",
+      "Saya bisa membedakan present perfect (hasil/jumlah) dan present perfect continuous (durasi)",
+      "Saya bisa memilih antara present perfect dan past simple berdasarkan penanda waktu",
+      "Saya bisa menghindari bentuk continuous untuk stative verbs"
+    ],
+    "applicationTask": "Rekam diri Anda menjawab dua pertanyaan: 'How long have you been studying at your current school or job?' dan 'What have you achieved there so far?' Dengarkan ulang dan tulis setiap kata kerja yang Anda ucapkan; periksa apakah tense-nya sudah tepat."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-GRAM-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the best option: \"I'm exhausted. I ____ for the exam since early this morning.\"" },
+      "options": [
+        { "id": "A", "text": "study" },
+        { "id": "B", "text": "studied" },
+        { "id": "C", "text": "have been studying" },
+        { "id": "D", "text": "was studying" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Since early this morning' + efek yang terasa sekarang (exhausted) → present perfect continuous untuk menekankan durasi.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the best option: \"So far this year, the company ____ 40 new staff.\"" },
+      "options": [
+        { "id": "A", "text": "has hired" },
+        { "id": "B", "text": "has been hiring" },
+        { "id": "C", "text": "hired" },
+        { "id": "D", "text": "is hiring" }
+      ],
+      "answerKey": "A",
+      "explanation": "'So far this year' (periode belum selesai) + jumlah hasil (40 new staff) → present perfect 'has hired'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I have finished my bachelor's degree in 2020.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I finished my bachelor's degree in 2020.",
+      "acceptedAnswers": ["I finished my bachelor's degree in 2020", "I completed my bachelor's degree in 2020."],
+      "explanation": "'In 2020' adalah waktu lampau spesifik yang sudah selesai, jadi memakai past simple 'finished', bukan present perfect.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "By the time the teacher arrived, the students ____ (already / leave) the classroom.",
+        "instructions": "Tulis bentuk kata kerja yang tepat (termasuk 'already')."
+      },
+      "answerKey": "had already left",
+      "acceptedAnswers": ["had already left the classroom"],
+      "explanation": "Kejadian 'leave' terjadi sebelum kejadian lampau lain (the teacher arrived) → past perfect 'had already left'.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-001-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"We have been knowing each other since primary school.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "We have known each other since primary school.",
+      "acceptedAnswers": ["We have known each other since primary school"],
+      "explanation": "'Know' adalah stative verb sehingga tidak dipakai dalam bentuk continuous; gunakan present perfect 'have known'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-001-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using 'for': \"I started working at this bank three years ago. I still work here.\"",
+        "instructions": "Mulai dengan 'I have been...'."
+      },
+      "answerKey": "I have been working at this bank for three years.",
+      "acceptedAnswers": ["I have been working at this bank for three years", "I've been working at this bank for three years."],
+      "explanation": "Aktivitas dimulai di masa lalu dan masih berlangsung → present perfect continuous + 'for' + durasi.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-GRAM-001-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": { "text": "Which tense best matches this sentence: \"At 9 p.m. tomorrow, I ____ on the train to Yogyakarta.\"" },
+      "options": [
+        { "id": "A", "text": "will be travelling (future continuous)" },
+        { "id": "B", "text": "will have travelled (future perfect)" },
+        { "id": "C", "text": "travelled (past simple)" },
+        { "id": "D", "text": "have travelled (present perfect)" }
+      ],
+      "answerKey": "A",
+      "explanation": "Aktivitas yang sedang berlangsung pada titik waktu tertentu di masa depan (at 9 p.m. tomorrow) → future continuous.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "code": "B2-VOCAB-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-VOCABULARY",
+  "title": "Hedging Dasar, Stance Verbs, dan Phrasal Verbs untuk Speaking",
+  "level": "B2",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B2-VOCAB-001"],
+  "topics": ["academic-discussion", "society-culture", "media"],
+  "objectives": [
+    "Menggunakan hedging dasar (tend to, may, might, it appears that, to some extent) untuk menghindari klaim berlebihan",
+    "Memilih stance verbs (argue, claim, suggest, maintain, acknowledge) yang sesuai tingkat keyakinan dan sikap penulis",
+    "Menggunakan 10-15 phrasal verbs umum secara alami di Speaking",
+    "Membedakan phrasal verbs (lebih cocok untuk Speaking) dan padanan satu kata (lebih cocok untuk Writing)"
+  ],
+  "content": {
+    "explanationId": "Penulis akademik jarang berkata 'Video games make children violent' karena klaim mutlak seperti itu mudah dibantah. Mereka menulis 'Violent video games **may contribute to** aggressive behaviour in **some** children.' Teknik melunakkan klaim ini disebut **hedging**. Di IELTS, hedging menunjukkan kematangan berpikir dan membantu Task Response — posisi Anda tetap jelas tetapi tidak berlebihan. Bahasa Indonesia punya 'cenderung', 'mungkin', 'tampaknya', tetapi pelajar sering lupa memindahkannya ke bahasa Inggris dan malah memakai 'always', 'all', 'never' terlalu sering.\n\nAlat hedging dasar:\n- Modal: may, might, could ('This could lead to…')\n- Kata kerja: tend to, appear to, seem to ('Older people tend to prefer…')\n- Frasa impersonal: it appears that, it seems likely that\n- Kuantifier/adverb: some, many, in most cases, generally, to some extent, arguably\n\n**Stance verbs** (reporting verbs) memperlihatkan bagaimana sebuah sumber atau kelompok orang memandang ide. 'Some people **argue** that…' (memberikan alasan), '…**claim** that…' (menyatakan, mungkin tanpa bukti kuat — ada jarak dari penulis), '…**suggest** that…' (mengajukan dengan hati-hati), '…**acknowledge** that…' (mengakui sesuatu yang kurang menguntungkan), '…**maintain** that…' (tetap bersikukuh). Memilih verb yang tepat sudah menunjukkan sikap Anda tanpa perlu kata 'I think' berulang.\n\nSebaliknya, di Speaking, **phrasal verbs** membuat Anda terdengar alami dan lancar: 'I **grew up** in a small town', 'I **came across** this app by chance', 'I had to **give up** sugar'. Deskriptor Lexical Resource band 7 menyebut 'uses some less common and idiomatic vocabulary' — phrasal verbs yang tepat adalah cara aman memenuhinya. Di Writing, phrasal verb netral (carry out, set up) boleh, tetapi yang sangat informal (put up with, get by) lebih baik diganti padanan satu kata (tolerate, survive).",
+    "coreConcept": "Hedging: soften claims to sound balanced and accurate.\n- Modal: may / might / could + verb\n- Verb: tend to / appear to / seem to + verb\n- Phrase: It appears that… / It is likely that… / to some extent / in many cases\nStance verbs: argue (with reasons), claim (doubtful), suggest (tentative), acknowledge (concede), maintain (insist), point out (draw attention to a fact).\nPhrasal verbs for Speaking: grow up, come across, give up, take up, look forward to, put off, end up, figure out, catch up with, cut down on.",
+    "examples": [
+      {
+        "correct": "Students who work part-time tend to manage their time more effectively.",
+        "incorrect": "All students who work part-time always manage their time better.",
+        "reason": "Klaim mutlak ('all', 'always') mudah dibantah. 'Tend to' membuat klaim lebih akurat dan akademik."
+      },
+      {
+        "correct": "Some critics claim that online news is less reliable, although there is little evidence for this.",
+        "incorrect": "Some critics proof that online news is less reliable, although there is little evidence for this.",
+        "reason": "'Claim' menunjukkan jarak dari klaim yang belum terbukti; 'proof' adalah kata benda dan maknanya bertentangan dengan 'little evidence'."
+      },
+      {
+        "correct": "I came across a fascinating documentary about coral reefs last month.",
+        "incorrect": "I came cross a fascinating documentary about coral reefs last month.",
+        "reason": "Phrasal verb harus lengkap: 'come across' (menemukan secara kebetulan)."
+      },
+      {
+        "correct": "Opponents acknowledge that the policy has some benefits, but they maintain that it is too expensive.",
+        "incorrect": "Opponents acknowledge that the policy is too expensive.",
+        "reason": "'Acknowledge' dipakai untuk mengakui hal yang berlawanan dengan posisi sendiri; untuk posisi utama pakai 'maintain/argue'."
+      }
+    ],
+    "realWorldExample": "Laporan kesehatan berbunyi: 'Regular exercise appears to reduce the risk of depression, and researchers suggest that even short daily walks may have a positive effect.' Penulis memakai tiga hedge (appears to, suggest, may) karena penelitian belum 100% membuktikan hubungan sebab-akibat.",
+    "ieltsExample": "Task 2 body paragraph: 'Supporters of homeschooling argue that it allows children to learn at their own pace. However, critics point out that home-educated children may have fewer opportunities to socialise.' Speaking Part 1 — 'Do you like cooking?' 'Yes, I took it up during the pandemic, and I've ended up cooking most of the family meals since then.'",
+    "tables": [
+      {
+        "title": "Stance Verbs: Makna dan Sikap",
+        "headers": ["Verb", "Makna", "Sikap penulis", "Contoh"],
+        "rows": [
+          ["argue", "berargumen dengan alasan", "netral", "Some argue that fees should be abolished."],
+          ["claim", "mengklaim", "ragu/berjarak", "The company claims its product is eco-friendly."],
+          ["suggest", "mengisyaratkan/mengusulkan", "hati-hati", "The data suggests that prices will stabilise."],
+          ["acknowledge", "mengakui", "menerima poin lawan", "I acknowledge that cars are convenient."],
+          ["maintain", "bersikukuh", "netral, posisi kuat", "She maintains that the law is unfair."],
+          ["point out", "menunjukkan fakta", "setuju/netral", "Experts point out that obesity is rising."]
+        ]
+      },
+      {
+        "title": "Phrasal Verbs untuk Speaking dan Padanan Formal",
+        "headers": ["Phrasal verb", "Arti", "Padanan formal (Writing)", "Contoh Speaking"],
+        "rows": [
+          ["grow up", "tumbuh besar", "be raised", "I grew up near the coast."],
+          ["come across", "menemukan tak sengaja", "encounter / discover", "I came across it on YouTube."],
+          ["give up", "berhenti/menyerah", "quit / abandon", "I gave up fizzy drinks last year."],
+          ["take up", "mulai hobi", "begin / start", "I've just taken up badminton."],
+          ["cut down on", "mengurangi", "reduce", "I'm trying to cut down on sugar."],
+          ["put off", "menunda", "postpone", "I kept putting off my revision."],
+          ["end up", "akhirnya (tak terencana)", "eventually", "We ended up staying an extra night."],
+          ["figure out", "memahami/memecahkan", "understand / solve", "It took me ages to figure out the bus system."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Everyone knows that technology always makes people lazy.",
+        "correction": "Technology may, in some cases, encourage people to be less physically active.",
+        "note": "Generalisasi berlebihan sering terjadi saat ingin terdengar yakin. Pemeriksa menganggapnya argumen lemah."
+      },
+      {
+        "mistake": "Some people argue technology is good. Some people argue technology is bad. I argue…",
+        "correction": "Some people argue that… whereas others claim that… I would suggest that…",
+        "note": "Variasikan stance verbs dan jangan lupa 'that'. Pengulangan satu verb terlihat seperti kosakata terbatas."
+      },
+      {
+        "mistake": "I want to give up from smoking.",
+        "correction": "I want to give up smoking.",
+        "note": "Penutur Indonesia menambahkan preposisi ('berhenti DARI'). 'Give up' langsung diikuti objek atau -ing."
+      },
+      {
+        "mistake": "Memakai 'may' berlebihan: 'It may possibly perhaps be likely that…'",
+        "correction": "It is likely that… / This may…",
+        "note": "Satu hedge per klaim sudah cukup. Hedging bertumpuk membuat posisi Anda terdengar tidak jelas."
+      }
+    ],
+    "strategy": "1. Saat menulis klaim di Task 2, tanyakan: apakah ini benar untuk SEMUA orang/kasus? Jika tidak, tambahkan satu hedge.\n2. Untuk menyajikan pendapat orang lain, pilih stance verb sesuai sikap Anda: argue (netral), claim (ragu), acknowledge (mengakui).\n3. Posisi Anda sendiri tetap harus jelas: hedge detail, bukan thesis. ('I strongly believe that…, although this may not apply in rural areas.')\n4. Di Speaking, siapkan 2-3 phrasal verbs untuk topik umum Part 1 (hobbies, hometown, study, food).\n5. Ucapkan phrasal verb dengan tekanan pada partikel: give UP, come aCROSS.",
+    "guidedPractice": [
+      {
+        "prompt": "Lunakkan klaim ini: 'Online learning is worse than classroom learning.'",
+        "hint": "Online learning may be less effective than classroom learning for some students."
+      },
+      {
+        "prompt": "Pilih stance verb: 'The manufacturer ____ that the phone battery lasts a week, but users report otherwise.'",
+        "hint": "Penulis meragukan klaim itu → claims."
+      },
+      {
+        "prompt": "Ganti dengan phrasal verb: 'I postponed my driving test twice.'",
+        "hint": "put off → I put off my driving test twice."
+      },
+      {
+        "prompt": "Ganti phrasal verb informal dengan padanan formal untuk esai: 'Governments should cut down on plastic waste.'",
+        "hint": "reduce."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 kalimat tentang kebiasaan generasi muda dengan 'tend to', 'may', 'it appears that', dan 'to some extent'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 80-100 kata yang menyajikan dua pandangan tentang larangan ponsel di sekolah dengan minimal tiga stance verbs berbeda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban Part 1 untuk 'Do you have any hobbies?' dan 'Did you enjoy school?' dengan minimal 4 phrasal verbs berbeda yang terdengar alami.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Hedging (tend to, may, it appears that, to some extent) membuat klaim lebih akurat; stance verbs (argue, claim, suggest, acknowledge, maintain) menunjukkan sikap terhadap pendapat; dan phrasal verbs (grow up, come across, give up) membuat Speaking terdengar alami. Gunakan hedging secukupnya, pastikan posisi utama tetap jelas, dan sesuaikan phrasal verb dengan register.",
+    "checklist": [
+      "Saya bisa melunakkan klaim mutlak dengan satu hedge yang tepat",
+      "Saya bisa memilih argue/claim/suggest/acknowledge sesuai sikap saya",
+      "Saya bisa memakai minimal 8 phrasal verbs umum dengan benar di Speaking",
+      "Saya tahu padanan formal phrasal verbs untuk Writing"
+    ],
+    "applicationTask": "Ambil satu esai Task 2 lama Anda. Lingkari semua kata 'all, always, never, everyone' dan revisi dengan hedging. Lalu ganti setiap 'people think' dengan stance verb yang lebih tepat. Terakhir, siapkan daftar 10 phrasal verbs pribadi untuk Speaking Part 1 lengkap dengan contoh kalimat tentang hidup Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-VOCAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is the most appropriately hedged for an academic essay?" },
+      "options": [
+        { "id": "A", "text": "All teenagers are addicted to social media." },
+        { "id": "B", "text": "Many teenagers appear to spend excessive time on social media." },
+        { "id": "C", "text": "Teenagers always spend too much time on social media." },
+        { "id": "D", "text": "It may possibly perhaps be that teenagers might use social media." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai hedge yang cukup ('many', 'appear to') tanpa berlebihan. A dan C generalisasi mutlak; D hedge bertumpuk sehingga tidak jelas.",
+      "topics": ["media", "technology"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "People who live in cities ____ to walk less than those in rural areas, although there are exceptions.",
+        "instructions": "Isi dengan satu kata kerja hedging."
+      },
+      "answerKey": "tend",
+      "acceptedAnswers": ["seem", "appear"],
+      "wordLimit": 1,
+      "explanation": "'Tend to + verb' menyatakan kecenderungan umum, cocok dengan 'although there are exceptions'.",
+      "topics": ["cities-housing", "health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "\"The advertisement ____ that the cream removes wrinkles in three days, but no scientific study supports this.\" Which verb shows the writer's doubt?" },
+      "options": [
+        { "id": "A", "text": "proves" },
+        { "id": "B", "text": "acknowledges" },
+        { "id": "C", "text": "claims" },
+        { "id": "D", "text": "points out" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Claims' menunjukkan penulis menjaga jarak/meragukan pernyataan. 'Proves' dan 'points out' menyiratkan hal itu benar.",
+      "topics": ["media", "economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Last year I gave up from eating fast food.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Last year I gave up eating fast food.",
+      "acceptedAnswers": ["Last year I gave up eating fast food", "Last year, I gave up eating fast food."],
+      "explanation": "'Give up' langsung diikuti -ing atau objek, tanpa 'from' (interferensi 'berhenti dari').",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Replace 'discovered by chance' with a phrasal verb: \"I discovered this café by chance while walking home.\"",
+        "instructions": "Tulis phrasal verb dalam bentuk past (2 kata)."
+      },
+      "answerKey": "came across",
+      "acceptedAnswers": ["stumbled upon", "stumbled across"],
+      "wordLimit": 2,
+      "explanation": "'Come across' = menemukan secara tidak sengaja; bentuk lampaunya 'came across'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which formal verb best replaces the phrasal verb in an essay: \"Governments should cut down on spending on the military.\"",
+        "instructions": "Pilih satu."
+      },
+      "options": [
+        { "id": "A", "text": "reduce" },
+        { "id": "B", "text": "remove" },
+        { "id": "C", "text": "postpone" },
+        { "id": "D", "text": "abandon" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Cut down on' = mengurangi → padanan formal 'reduce'. 'Remove/abandon' bermakna menghapus sama sekali.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Although I disagree with the ban, I ____ that it has reduced litter in the park.",
+        "instructions": "Isi dengan satu stance verb yang berarti 'mengakui'."
+      },
+      "answerKey": "acknowledge",
+      "acceptedAnswers": ["admit", "accept", "concede", "recognise", "recognize"],
+      "wordLimit": 1,
+      "explanation": "Penulis mengakui satu poin dari pihak lawan → 'acknowledge' (atau admit/concede).",
+      "topics": ["environment", "government-law"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "code": "C1-GRAM-003",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-GRAMMAR",
+  "title": "Hedging, Concession, Parallelism & Non-Mechanical Cohesion",
+  "level": "C1_ENRICHMENT",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 2,
+  "prerequisites": ["C1-GRAM-001"],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Menggunakan hedging (modal, verba epistemik, adverbia) untuk mengkalibrasi tingkat keyakinan klaim",
+    "Menyusun konsesi dan kontras dengan Although/Whereas/While/Admittedly/Granted/Even so secara gramatikal tepat",
+    "Membangun parallelism dalam daftar dan perbandingan",
+    "Menciptakan kohesi melalui referencing, substitusi, dan rantai leksikal — bukan hanya linking words di awal kalimat"
+  ],
+  "content": {
+    "explanationId": "Penulis akademik yang matang jarang membuat klaim absolut. Kalimat seperti 'Social media destroys young people's mental health' mudah dibantah; versi 'Heavy social media use may contribute to anxiety among some adolescents' jauh lebih sulit diserang. Inilah **hedging**: mengkalibrasi seberapa yakin Anda terhadap sebuah klaim. Alatnya beragam:\n- Modal: may, might, could, would, tend to\n- Verba epistemik: suggest, indicate, appear, seem\n- Adverbia/adjektiva: arguably, largely, to some extent, in many cases, it is likely that\n- Kuantifier yang jujur: some, many, a significant proportion of — bukan 'all' atau 'everyone'\nHedging bukan berarti ragu-ragu; hedging berarti presisi. Penguji menghargai klaim yang akurat skalanya.\n\n**Concession** adalah mengakui kekuatan pandangan lawan sebelum mempertahankan posisi sendiri. Strukturnya penting karena tiap penghubung punya aturan gramatikal berbeda:\n- Although / Even though / While / Whereas + klausa (subject + verb)\n- Despite / In spite of + noun phrase atau V-ing\n- Admittedly, … ; Granted, … ; It is true that … — diikuti 'However/Nevertheless/Even so' di kalimat berikutnya\n'Whereas' khusus untuk kontras dua hal yang paralel (A demikian, B sebaliknya), bukan untuk konsesi murni. 'While' bisa keduanya.\n\n**Parallelism** berarti unsur-unsur yang setara dalam daftar atau perbandingan harus punya bentuk gramatikal yang sama: 'to reduce costs, to improve access, and to raise standards' — bukan 'to reduce costs, improving access, and higher standards'. Pasangan korelatif (not only…but also, either…or, both…and, rather than) juga menuntut bentuk yang sejajar di kedua sisinya.\n\nTerakhir, **kohesi tanpa mekanis**. Banyak esai band 6 penuh dengan 'Firstly, Secondly, Moreover, Furthermore, In addition' di awal setiap kalimat. Penguji menyebut ini 'mechanical' atau overuse. Kohesi band 7+ lebih banyak dibangun lewat:\n- Referencing: this trend, such measures, the former/the latter, these concerns\n- Substitusi dan ellipsis: 'Some cities have banned cars; others have yet to do so.'\n- Rantai leksikal: urbanisation → rapid city growth → this expansion\n- Pola given-new: memulai kalimat dengan informasi yang sudah disebut, mengakhiri dengan informasi baru.\nLinking words tetap boleh dipakai, tetapi sebagai bumbu, bukan fondasi.",
+    "coreConcept": "Hedging: modal (may/might/could) | epistemic verbs (suggest/indicate/appear) | adverbs (arguably, largely, to some extent) | honest quantifiers (many, a substantial minority)\nConcession grammar:\n- Although/Even though/While/Whereas + S + V\n- Despite/In spite of + NP / V-ing / the fact that + clause\n- Admittedly/Granted, + clause. However/Even so, + clause.\nParallelism: equal ideas → equal forms (to V, to V, and to V | V-ing, V-ing, and V-ing)\nNon-mechanical cohesion: this/these/such + summarising noun | the former/the latter | do so / one(s) | lexical chains | given → new information order",
+    "examples": [
+      {
+        "correct": "The findings suggest that flexible working may improve retention, at least in knowledge-based industries.",
+        "incorrect": "The findings prove that flexible working improves retention in all industries.",
+        "reason": "Satu studi jarang 'membuktikan' sesuatu untuk 'semua' konteks. 'Suggest', 'may', dan pembatasan ruang lingkup membuat klaim akurat dan sulit dibantah."
+      },
+      {
+        "correct": "Despite rising investment in renewables, coal still accounts for a large share of electricity generation.",
+        "incorrect": "Despite investment in renewables is rising, coal still accounts for a large share of electricity generation.",
+        "reason": "'Despite' adalah preposisi sehingga harus diikuti frasa nominal, bukan klausa. Untuk klausa gunakan 'Although' atau 'Despite the fact that'."
+      },
+      {
+        "correct": "Urban residents tend to rely on public transport, whereas rural residents depend largely on private vehicles.",
+        "incorrect": "Whereas public transport is important, I believe it should be free.",
+        "reason": "'Whereas' membandingkan dua hal yang sejajar dan kontras (urban vs rural). Untuk konsesi ('memang penting, tetapi…') gunakan 'Although/While'."
+      },
+      {
+        "correct": "The policy aims to reduce emissions, to create green jobs, and to lower household energy bills.",
+        "incorrect": "The policy aims to reduce emissions, creating green jobs, and lower bills for households is also a goal.",
+        "reason": "Tiga tujuan setara harus berbentuk sama (to + V). Bentuk campuran merusak parallelism dan membuat kalimat sulit diikuti."
+      },
+      {
+        "correct": "Several countries have introduced a sugar tax. Such measures appear to have reduced consumption of soft drinks.",
+        "incorrect": "Several countries have introduced a sugar tax. Moreover, furthermore, the sugar tax reduced consumption of soft drinks.",
+        "reason": "'Such measures' merujuk balik ke kalimat sebelumnya (referencing) sehingga kohesi tercipta tanpa linking word mekanis."
+      }
+    ],
+    "realWorldExample": "Laporan riset kebijakan biasanya berbunyi: 'Admittedly, the sample was limited to urban schools. Even so, the results indicate that reduced class sizes are associated with modest gains in literacy, particularly among younger pupils.' Penulis mengakui keterbatasan (konsesi), lalu memberi klaim yang dibatasi (hedging) — persis pola yang membuat argumen terasa kredibel.",
+    "ieltsExample": "Task 2 (Agree/Disagree: 'Zoos should be abolished'): 'Granted, some zoos have historically kept animals in poor conditions. However, well-managed facilities arguably play a vital role in conservation, particularly for species whose natural habitats are disappearing. Abolishing them outright would therefore risk undermining breeding programmes that wild populations may come to depend on.' Konsesi + hedging + referencing ('them', 'breeding programmes') tanpa satu pun 'Firstly/Moreover'.",
+    "tables": [
+      {
+        "title": "Penghubung konsesi & kontras: makna dan pola gramatikal",
+        "headers": ["Penghubung", "Diikuti oleh", "Fungsi utama", "Contoh"],
+        "rows": [
+          ["Although / Even though", "klausa", "Konsesi", "Although the scheme is costly, it is justified."],
+          ["While", "klausa", "Konsesi atau kontras", "While some benefit, others lose out."],
+          ["Whereas", "klausa", "Kontras dua hal sejajar", "Men tend to…, whereas women tend to…"],
+          ["Despite / In spite of", "NP / V-ing", "Konsesi", "Despite its cost, the scheme…"],
+          ["Admittedly / Granted", "klausa (awal kalimat)", "Mengakui poin lawan", "Admittedly, the data are limited."],
+          ["Even so / Nonetheless", "klausa (kalimat berikutnya)", "Kembali ke posisi sendiri", "Even so, the trend is clear."]
+        ]
+      },
+      {
+        "title": "Skala hedging: dari kuat ke lemah",
+        "headers": ["Tingkat keyakinan", "Ungkapan", "Kapan dipakai"],
+        "rows": [
+          ["Sangat tinggi", "clearly, undoubtedly, it is evident that", "Fakta yang tak terbantahkan dari data"],
+          ["Tinggi", "is likely to, largely, in most cases", "Tren kuat dengan sedikit pengecualian"],
+          ["Sedang", "may, tends to, appears to, arguably", "Klaim yang masuk akal tapi bisa diperdebatkan"],
+          ["Rendah", "might, could conceivably, it is possible that", "Spekulasi atau prediksi jangka panjang"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Although technology is useful, but it also has disadvantages.",
+        "correction": "Although technology is useful, it also has disadvantages. / Technology is useful, but it also has disadvantages.",
+        "note": "Interferensi dari 'Walaupun…, tetapi…'. Dalam Bahasa Inggris, 'although' dan 'but' tidak dipakai bersamaan dalam satu kalimat."
+      },
+      {
+        "mistake": "Despite of the high cost, many people buy electric cars.",
+        "correction": "Despite the high cost, … / In spite of the high cost, …",
+        "note": "'Despite' tidak diikuti 'of'. Kesalahan ini muncul karena mencampur 'despite' dan 'in spite of'."
+      },
+      {
+        "mistake": "Firstly, … Secondly, … Moreover, … Furthermore, … In addition, … (di awal hampir setiap kalimat)",
+        "correction": "Gunakan referencing (this shift, such policies), substitusi, dan pola given-new; sisakan linking word hanya untuk pergeseran logika yang penting.",
+        "note": "Banyak materi persiapan di Indonesia mengajarkan daftar linking words untuk dihafal, sehingga tulisan menjadi mekanis — penguji menandainya sebagai overuse."
+      },
+      {
+        "mistake": "Everyone agrees that online learning is always worse than face-to-face learning.",
+        "correction": "Many educators would argue that online learning is, in some respects, less effective than face-to-face teaching.",
+        "note": "Generalisasi absolut ('everyone', 'always', 'never') melemahkan argumen. Gunakan kuantifier dan modal yang jujur."
+      }
+    ],
+    "strategy": "1. Setelah menulis klaim, tanyakan: 'Apakah ini benar untuk SEMUA kasus?' Jika tidak, tambahkan hedge yang sesuai (lihat tabel skala).\n2. Di setiap body paragraph Task 2 yang argumentatif, sisipkan satu konsesi: Admittedly/Granted + poin lawan → Even so/However + posisi Anda.\n3. Sebelum memakai 'whereas', pastikan ada dua subjek sejajar yang dikontraskan.\n4. Untuk setiap daftar tiga unsur, periksa bentuk gramatikalnya: semuanya to + V, atau semuanya V-ing, atau semuanya NP.\n5. Coret setengah dari linking word di awal kalimat dalam draf Anda. Ganti dengan 'This + noun' yang merangkum kalimat sebelumnya, lalu baca ulang — apakah alurnya tetap jelas? Biasanya justru lebih lancar.",
+    "guidedPractice": [
+      {
+        "prompt": "Tambahkan hedging: 'Video games cause violent behaviour in teenagers.'",
+        "hint": "Gunakan verba epistemik + kuantifier: 'Some research suggests that excessive exposure to violent video games may…'"
+      },
+      {
+        "prompt": "Perbaiki: 'Despite the government spends billions on roads, congestion continues to worsen.'",
+        "hint": "Ganti 'Despite' dengan 'Although', atau ubah menjadi 'Despite the billions spent on roads…'"
+      },
+      {
+        "prompt": "Perbaiki parallelism: 'Remote work offers flexibility, saving time on commuting, and people can live where they want.'",
+        "hint": "Jadikan ketiganya frasa nominal: flexibility, savings in commuting time, and freedom to…"
+      },
+      {
+        "prompt": "Hubungkan tanpa linking word: 'Many cities have introduced congestion charges. Congestion charges have reduced traffic in central areas.'",
+        "hint": "Ganti pengulangan dengan 'Such charges' atau 'These schemes'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis tiga kalimat tentang dampak AI terhadap pekerjaan dengan tingkat keyakinan berbeda (tinggi, sedang, rendah).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu pasangan kalimat konsesi (Admittedly… Even so…) tentang larangan plastik sekali pakai.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf body 150-170 kata yang berargumen bahwa pendidikan universitas seharusnya tidak gratis. Gunakan minimal dua hedge, satu konsesi, satu 'whereas', satu daftar paralel, dan maksimal dua linking word di awal kalimat.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Hedging mengkalibrasi klaim, konsesi menunjukkan kemampuan menimbang pandangan lawan, parallelism menjaga kejernihan struktur, dan kohesi berbasis referencing serta rantai leksikal menggantikan linking words yang mekanis. Keempatnya bersama-sama membentuk gaya tulisan akademik band 7+.",
+    "checklist": [
+      "Saya bisa memilih hedge yang sesuai dengan tingkat keyakinan klaim",
+      "Saya tahu perbedaan gramatikal Although (klausa) dan Despite (frasa nominal)",
+      "Saya bisa membedakan 'whereas' (kontras sejajar) dari konsesi",
+      "Saya bisa menjaga parallelism dalam daftar dan struktur korelatif",
+      "Saya bisa membangun kohesi dengan referencing dan substitusi, bukan hanya linking words"
+    ],
+    "applicationTask": "Ambil esai Task 2 terakhir Anda. Tandai semua linking word di awal kalimat dengan stabilo, dan semua klaim absolut (all, always, never, prove) dengan warna lain. Revisi: kurangi linking word minimal 50% dengan referencing, dan beri hedge pada setiap klaim absolut yang tidak didukung data."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-GRAM-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the most appropriately hedged academic claim?" },
+      "options": [
+        { "id": "A", "text": "Studying abroad always makes students more independent." },
+        { "id": "B", "text": "Studying abroad may make students more independent, I think maybe." },
+        { "id": "C", "text": "Studying abroad appears to foster greater independence in many students." },
+        { "id": "D", "text": "It is a proven fact that every student who studies abroad becomes independent." }
+      ],
+      "answerKey": "C",
+      "explanation": "C memakai verba epistemik ('appears to') dan kuantifier jujur ('many students'). A dan D terlalu absolut; B menumpuk hedge secara informal ('may…I think maybe') sehingga terdengar ragu, bukan presisi.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-GRAM-003-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Although the city has expanded its metro network, but traffic congestion remains severe.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Although the city has expanded its metro network, traffic congestion remains severe.",
+      "acceptedAnswers": [
+        "Although the city has expanded its metro network traffic congestion remains severe.",
+        "The city has expanded its metro network, but traffic congestion remains severe."
+      ],
+      "explanation": "'Although' dan 'but' tidak boleh dipakai bersamaan. Hapus salah satunya.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-GRAM-003-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "____ its modest budget, the campaign reached over two million viewers.",
+        "instructions": "Isi dengan satu kata penghubung konsesi yang diikuti frasa nominal."
+      },
+      "answerKey": "Despite",
+      "acceptedAnswers": ["despite", "Notwithstanding", "notwithstanding"],
+      "explanation": "'Its modest budget' adalah frasa nominal, jadi dibutuhkan preposisi konsesi 'Despite' (bukan 'Although' yang butuh klausa).",
+      "topics": ["media"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-GRAM-003-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "In which sentence is 'whereas' used correctly?" },
+      "options": [
+        { "id": "A", "text": "Whereas recycling is important, I believe reducing consumption matters more." },
+        { "id": "B", "text": "Older employees tend to value job security, whereas younger ones often prioritise flexibility." },
+        { "id": "C", "text": "Whereas the high cost, many families still choose private schools." },
+        { "id": "D", "text": "The plan failed, whereas it was well funded." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Whereas' mengontraskan dua hal sejajar (older vs younger employees). A adalah konsesi (pakai 'Although/While'), C diikuti frasa nominal (pakai 'Despite'), D bermakna konsesi juga.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-GRAM-003-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the parallelism error: \"The new curriculum aims to develop critical thinking, encouraging collaboration, and that students become more creative.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki dengan tiga unsur sejajar."
+      },
+      "answerKey": "The new curriculum aims to develop critical thinking, to encourage collaboration, and to foster creativity.",
+      "acceptedAnswers": [
+        "The new curriculum aims to develop critical thinking, encourage collaboration, and foster creativity.",
+        "The new curriculum aims to develop critical thinking, to encourage collaboration, and to make students more creative.",
+        "The new curriculum aims to develop critical thinking, encourage collaboration, and make students more creative.",
+        "The new curriculum aims to develop critical thinking, encourage collaboration and foster creativity."
+      ],
+      "explanation": "Ketiga tujuan harus berbentuk sama setelah 'aims to': (to) develop…, (to) encourage…, (to) foster/make…",
+      "topics": ["education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-003-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the most cohesive, least mechanical second sentence.",
+        "context": "Sentence 1: Several governments have begun taxing sugary drinks."
+      },
+      "options": [
+        { "id": "A", "text": "Furthermore, moreover, governments have begun taxing sugary drinks to reduce obesity." },
+        { "id": "B", "text": "In addition, sugary drinks are taxed by governments." },
+        { "id": "C", "text": "Such levies appear to have curbed consumption, particularly among younger buyers." },
+        { "id": "D", "text": "Firstly, the sugary drinks tax is good." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Such levies' merujuk kembali ke pajak pada kalimat 1 (referencing + sinonim) lalu menambah informasi baru dengan hedge ('appear to'). Pilihan lain mengulang ide atau bergantung pada linking word mekanis.",
+      "topics": ["health"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-GRAM-003-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Although public libraries are expensive to maintain, they remain essential community spaces.\nBegin: Despite …",
+        "instructions": "Tulis ulang kalimat lengkap dengan makna yang sama."
+      },
+      "answerKey": "Despite being expensive to maintain, public libraries remain essential community spaces.",
+      "acceptedAnswers": [
+        "Despite the cost of maintaining them, public libraries remain essential community spaces.",
+        "Despite the fact that public libraries are expensive to maintain, they remain essential community spaces.",
+        "Despite the high cost of maintaining them, public libraries remain essential community spaces.",
+        "Despite their maintenance costs, public libraries remain essential community spaces."
+      ],
+      "explanation": "'Despite' butuh frasa nominal atau V-ing: 'Despite being expensive…', 'Despite the cost of…', atau 'Despite the fact that + klausa'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 60
+    }
+  ]
+}

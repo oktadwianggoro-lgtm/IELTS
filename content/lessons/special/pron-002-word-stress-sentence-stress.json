@@ -1,0 +1,236 @@
+{
+  "code": "PRON-002",
+  "coursePathCode": "PATH-PRONUNCIATION",
+  "moduleCode": "PRONUNCIATION-FLUENCY",
+  "title": "Word Stress dan Sentence Stress",
+  "level": "A1",
+  "skill": "PRONUNCIATION",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["PRON-001"],
+  "topics": ["pronunciation"],
+  "objectives": [
+    "Memahami bahwa setiap kata bahasa Inggris dengan dua suku kata atau lebih punya satu suku kata yang ditekan",
+    "Menerapkan pola word stress umum (noun/verb, akhiran -tion, -ity, -ic)",
+    "Menekan content words dan melemahkan function words dalam kalimat",
+    "Memakai stress untuk menonjolkan informasi penting"
+  ],
+  "content": {
+    "explanationId": "Dalam bahasa Inggris, setiap kata yang punya dua suku kata atau lebih memiliki **satu suku kata yang ditekan (stressed)**: diucapkan lebih keras, lebih panjang, dan nadanya lebih tinggi. Contoh: **TEACH**-er, ho-**TEL**, pho-**TO**-gra-phy. Bahasa Indonesia cenderung memberi tekanan yang hampir rata atau di suku kata kedua dari akhir, sehingga penutur Indonesia sering memberi tekanan di tempat yang salah. Salah tekanan bisa membuat kata yang diucapkan dengan bunyi benar tetap sulit dikenali pendengar.\n\nTidak ada aturan yang berlaku 100%, tetapi beberapa pola sangat membantu:\n- Banyak **noun dan adjective dua suku kata** ditekan di suku pertama: **TA**-ble, **HAP**-py, **STU**-dent.\n- Banyak **verb dua suku kata** ditekan di suku kedua: re-**LAX**, de-**CIDE**, be-**GIN**.\n- Beberapa kata berubah tekanan sesuai jenis katanya: a **RE**-cord (noun) vs to re-**CORD** (verb); a **PRE**-sent vs to pre-**SENT**; an **IN**-crease vs to in-**CREASE**.\n- Akhiran **-tion, -sion, -ic, -ical, -ity** menarik tekanan ke suku kata tepat sebelumnya: e-du-**CA**-tion, e-co-**NO**-mic, u-ni-**VER**-si-ty.\n- Kata dengan tekanan yang sering salah: de-**VE**-lop (bukan de-ve-**LOP**), **COM**-for-ta-ble, **VE**-ge-ta-ble, ho-**TEL**, ca-**REER**.\n\n**Sentence stress** adalah tekanan pada tingkat kalimat. Bahasa Inggris memiliki ritme yang disebut *stress-timed*: kata-kata penting ditekan secara teratur, sedangkan kata-kata kecil di antaranya diucapkan cepat dan lemah. **Content words** (noun, main verb, adjective, adverb, kata tanya, kata negatif) biasanya ditekan. **Function words** (a, the, to, of, and, is, are, can, for) biasanya lemah dan sering diucapkan dengan vokal /ə/ (schwa). Contoh: 'I **WANT** to **GO** to the **BEACH** on **SUN**day.' — 'to' dibaca /tə/, bukan /tuː/.\n\nTekanan juga bisa dipakai untuk **menonjolkan informasi** (contrastive stress). 'I said **TUES**day, not Thursday.' 'She's **MY** sister, not his.' Di IELTS Speaking, sentence stress yang alami membuat Anda terdengar lebih jelas dan lebih lancar, dan merupakan bagian dari kriteria Pronunciation (yang menilai juga ritme dan intonasi, bukan hanya bunyi individual).",
+    "coreConcept": "Word stress: one syllable is louder, longer and higher.\n- 2-syllable nouns/adjectives → usually 1st syllable: STUdent, HAPpy.\n- 2-syllable verbs → usually 2nd syllable: reLAX, deCIDE.\n- Noun/verb pairs: a REcord / to reCORD, an INcrease / to inCREASE.\n- -tion, -ic, -ity → stress just before: eduCAtion, ecoNOmic, uniVERsity.\nSentence stress: stress content words (nouns, main verbs, adjectives, adverbs, negatives); reduce function words (a, the, to, of, and) to schwa /ə/.",
+    "examples": [
+      {
+        "correct": "deVElop /dɪˈveləp/",
+        "incorrect": "deveLOP",
+        "reason": "Tekanan 'develop' ada di suku kedua. Tekanan di akhir adalah kebiasaan umum penutur Indonesia."
+      },
+      {
+        "correct": "The government will inCREASE taxes. (verb) / There was an INcrease in taxes. (noun)",
+        "incorrect": "There was an inCREASE in taxes. (noun dengan tekanan verb)",
+        "reason": "Pasangan noun/verb ini membedakan jenis kata melalui tekanan."
+      },
+      {
+        "correct": "ecoNOmic, phoTOgraphy, uniVERsity",
+        "incorrect": "Economic, PHOtography, UNIversity",
+        "reason": "Akhiran -ic, -y setelah -graph-, dan -ity menarik tekanan ke suku kata sebelumnya."
+      },
+      {
+        "correct": "I'd LIKE a CUP of TEA. (to, a, of lemah)",
+        "incorrect": "I WOULD LIKE A CUP OF TEA. (semua kata ditekan sama)",
+        "reason": "Menekan semua kata membuat ucapan terdengar seperti robot dan informasi penting tidak menonjol."
+      }
+    ],
+    "realWorldExample": "Saat memesan di kafe di luar negeri, Anda bilang 'a VEgetable SANDwich, please'. Jika diucapkan 've-ge-TA-ble', pelayan mungkin perlu mengulang. Tekanan kata yang benar membuat pendengar langsung mengenali kata tersebut.",
+    "ieltsExample": "Speaking Part 3 (orisinal): 'Do you think technology has improved education?' Jawaban dengan sentence stress alami: 'I THINK it has, ESpecially in RURal AREas, because STUdents can now ACcess ONline COURses.' Kata kunci (think, especially, rural, students, access, online, courses) ditekan; 'it', 'in', 'because', 'can' lemah.",
+    "tables": [
+      {
+        "title": "Pola word stress yang berguna",
+        "headers": ["Pola", "Contoh", "Catatan"],
+        "rows": [
+          ["Noun/adjective 2 suku kata", "STUdent, MOdern, OFfice", "Umumnya suku pertama"],
+          ["Verb 2 suku kata", "reLAX, arRIVE, deCIDE", "Umumnya suku kedua"],
+          ["Noun vs verb", "PROgress / proGRESS, OBject / obJECT", "Noun depan, verb belakang"],
+          ["-tion / -sion", "inforMAtion, deCIsion", "Tekanan sebelum akhiran"],
+          ["-ic / -ical", "scienTIfic, poLItical", "Tekanan sebelum akhiran"],
+          ["-ity", "aBIlity, comMUnity", "Tekanan sebelum akhiran"],
+          ["Sering salah", "deVElop, COMfortable, hoTEL, caREER", "Cek kamus jika ragu"]
+        ]
+      },
+      {
+        "title": "Content words vs function words",
+        "headers": ["Content words (ditekan)", "Function words (lemah)"],
+        "rows": [
+          ["Noun: city, money, people", "Articles: a, an, the"],
+          ["Main verb: study, travel, build", "Prepositions: to, of, for, at"],
+          ["Adjective: expensive, important", "Auxiliaries: is, are, can, was, have"],
+          ["Adverb: quickly, really", "Pronouns: I, you, it, them"],
+          ["Negative: not, never, can't", "Conjunctions: and, but, or"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menekan suku terakhir: 'deveLOP', 'compuTER', 'imporTANT'.",
+        "correction": "deVElop, comPUter, imPORtant",
+        "note": "Pengaruh pola tekanan Bahasa Indonesia yang cenderung di bagian akhir kata."
+      },
+      {
+        "mistake": "Mengucapkan setiap function word dengan penuh: 'I want TOO go TOO THE market'.",
+        "correction": "I WANT tə GO tə thə MARket.",
+        "note": "Membaca kata per kata dengan bunyi penuh membuat ritme tidak alami dan memperlambat bicara."
+      },
+      {
+        "mistake": "Memakai tekanan verb untuk noun: 'the reCORD of the meeting'.",
+        "correction": "the REcord of the meeting",
+        "note": "Pasangan noun/verb ini sering muncul di IELTS (increase, decrease, record, present, export)."
+      }
+    ],
+    "strategy": "1. Saat belajar kata baru, catat juga tekanannya (misalnya tulis dengan huruf kapital: deVElop).\n2. Gunakan kamus online yang menampilkan tanda tekanan (ˈ) dan audio.\n3. Untuk kata turunan, cek akhiran (-tion, -ic, -ity) dan geser tekanan sesuai pola.\n4. Untuk kalimat, garis bawahi content words, lalu baca dengan menekan kata-kata itu saja.\n5. Ketuk meja pada setiap suku kata yang ditekan untuk merasakan ritme.\n6. Saat menyampaikan kontras atau informasi baru, beri tekanan ekstra pada kata kuncinya.",
+    "guidedPractice": [
+      {
+        "prompt": "Tandai tekanan: photograph, photographer, photographic.",
+        "hint": "PHOtograph, phoTOgrapher, photoGRAphic — tekanan berpindah sesuai akhiran."
+      },
+      {
+        "prompt": "Baca dengan dua tekanan berbeda: 'export' sebagai noun dan sebagai verb.",
+        "hint": "an EXport (noun), to exPORT (verb)."
+      },
+      {
+        "prompt": "Garis bawahi content words: 'My brother is studying engineering at a university in Surabaya.'",
+        "hint": "brother, studying, engineering, university, Surabaya."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 10 kata dari pelajaran Anda (misalnya education, economy, environment) dan tandai tekanannya. Cek dengan kamus.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Baca keras 5 kalimat dengan menekan hanya content words. Rekam dan dengarkan ritmenya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab pertanyaan Part 3 'Why are cities becoming more expensive?' selama 1 menit. Tulis transkripnya, tandai sentence stress, lalu rekam ulang dengan tekanan yang lebih jelas.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Setiap kata bahasa Inggris dua suku kata atau lebih punya satu suku kata yang ditekan. Pola umum: noun/adjective di depan, verb di belakang, dan tekanan sebelum akhiran -tion/-ic/-ity. Dalam kalimat, tekan content words dan lemahkan function words agar ritme alami. Gunakan tekanan ekstra untuk menonjolkan informasi penting.",
+    "checklist": [
+      "Saya bisa menandai suku kata yang ditekan pada kata baru",
+      "Saya tahu perbedaan tekanan pada pasangan noun/verb",
+      "Saya bisa menekan content words dan melemahkan function words",
+      "Saya memakai tekanan untuk menonjolkan informasi penting"
+    ],
+    "applicationTask": "Buat daftar 20 kata akademik yang sering Anda pakai di Speaking (misalnya technology, environment, economy). Tandai tekanannya, latih setiap hari selama seminggu, lalu gunakan minimal 5 kata itu dalam rekaman jawaban Speaking Part 3."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "PRON-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Where is the stress in 'teacher'?" },
+      "options": [
+        { "id": "A", "text": "TEA-cher (first syllable)" },
+        { "id": "B", "text": "tea-CHER (second syllable)" },
+        { "id": "C", "text": "Both syllables equally" },
+        { "id": "D", "text": "No stress" }
+      ],
+      "answerKey": "A",
+      "explanation": "Noun dua suku kata umumnya ditekan di suku pertama: TEAcher.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which is correct? 'Prices will ___ next year.' (verb)" },
+      "options": [
+        { "id": "A", "text": "INcrease" },
+        { "id": "B", "text": "inCREASE" },
+        { "id": "C", "text": "IN-CREASE (equal stress)" },
+        { "id": "D", "text": "increASE" }
+      ],
+      "answerKey": "B",
+      "explanation": "Sebagai verb, 'increase' ditekan di suku kedua: inCREASE.",
+      "topics": ["pronunciation", "economy-business"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which word is stressed on the third syllable?" },
+      "options": [
+        { "id": "A", "text": "education" },
+        { "id": "B", "text": "comfortable" },
+        { "id": "C", "text": "vegetable" },
+        { "id": "D", "text": "develop" }
+      ],
+      "answerKey": "A",
+      "explanation": "Akhiran -tion menarik tekanan ke suku kata sebelumnya: e-du-CA-tion (suku ketiga).",
+      "topics": ["pronunciation", "education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-002-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Function words such as 'to', 'of' and 'the' are usually stressed in natural English sentences.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Function words biasanya lemah dan sering diucapkan dengan schwa /ə/.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Write the stressed syllable of 'develop' in capital letters (e.g. HAPpy).",
+        "instructions": "Tulis kata lengkap dengan suku kata yang ditekan dalam huruf kapital."
+      },
+      "answerKey": "deVElop",
+      "acceptedAnswers": ["deVELop", "de-VE-lop", "VE", "de-VEL-op"],
+      "explanation": "'Develop' ditekan di suku kedua: deVElop.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In 'I said I'd meet you on MONDAY, not Tuesday', why is 'Monday' stressed?" },
+      "options": [
+        { "id": "A", "text": "It is a function word." },
+        { "id": "B", "text": "It shows contrast with another piece of information." },
+        { "id": "C", "text": "Days of the week are always stressed more than other words." },
+        { "id": "D", "text": "It is the last word of the clause." }
+      ],
+      "answerKey": "B",
+      "explanation": "Ini contrastive stress: menonjolkan informasi yang dikontraskan (Monday vs Tuesday).",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-002-Q7",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": { "text": "Which word follows the same stress rule as 'uniVERsity' (stress just before the ending)?" },
+      "options": [
+        { "id": "A", "text": "PHOtograph" },
+        { "id": "B", "text": "comMUnity" },
+        { "id": "C", "text": "VEgetable" },
+        { "id": "D", "text": "hoTEL" }
+      ],
+      "answerKey": "B",
+      "explanation": "Keduanya berakhiran -ity dan ditekan tepat sebelum akhiran: uni-VER-sity, com-MU-nity.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

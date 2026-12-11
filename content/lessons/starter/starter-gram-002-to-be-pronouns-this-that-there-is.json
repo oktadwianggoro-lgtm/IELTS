@@ -1,0 +1,253 @@
+{
+  "code": "STARTER-GRAM-002",
+  "coursePathCode": "PATH-STARTER",
+  "moduleCode": "STARTER-FOUNDATIONS",
+  "title": "Verb 'to be', Kata Ganti Subjek, This/That, There is/There are",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["STARTER-GRAM-001"],
+  "topics": ["personal-information", "cities-housing"],
+  "objectives": [
+    "Memakai am/is/are dengan kata ganti subjek yang tepat (I, you, he, she, it, we, they)",
+    "Membuat kalimat positif, negatif, dan pertanyaan dengan verb 'to be'",
+    "Membedakan this/that/these/those berdasarkan jarak dan jumlah",
+    "Memakai there is/there are untuk menyebut sesuatu yang ada di suatu tempat"
+  ],
+  "content": {
+    "explanationId": "Dalam Bahasa Indonesia kita bisa berkata 'Saya guru' atau 'Rumahnya besar' tanpa kata kerja. Dalam Bahasa Inggris, kalimat seperti itu **wajib** punya kata kerja. Untuk kalimat yang menjelaskan siapa, apa, di mana, atau bagaimana sesuatu, kata kerjanya adalah verb **'to be'**: am, is, atau are. Jadi 'Saya guru' menjadi 'I am a teacher', dan 'Rumahnya besar' menjadi 'The house is big'.\n\nBentuk 'to be' bergantung pada subjeknya. Subjek biasanya berupa kata ganti (pronoun):\n- I → am\n- he, she, it (satu orang/benda) → is\n- you, we, they (banyak, atau 'you') → are\nBentuk pendek (contraction) sangat umum dalam percakapan: I'm, you're, he's, she's, it's, we're, they're. Untuk negatif, tambahkan **not** setelah am/is/are (I'm not, she isn't, they aren't). Untuk pertanyaan, pindahkan am/is/are ke depan: 'Are you a student?' 'Is she at home?'\n\nUntuk menunjuk benda, kita memakai **this/that/these/those**. Bedanya ada pada dua hal: jarak (dekat atau jauh) dan jumlah (satu atau banyak). This (ini, satu, dekat), that (itu, satu, jauh), these (ini, banyak, dekat), those (itu, banyak, jauh). Bahasa Indonesia tidak membedakan jumlah di sini, jadi perhatikan baik-baik: 'these book' salah, yang benar 'these books'.\n\nTerakhir, **there is/there are** berarti 'ada' (sesuatu ada di suatu tempat). Pakai **there is** untuk satu benda atau benda tak terhitung, dan **there are** untuk banyak benda: 'There is a bed in my room.' 'There are two windows.' Jangan pakai 'have' untuk arti ini: 'In my room have a bed' adalah terjemahan langsung dari Bahasa Indonesia dan salah.\n\nTopik ini sangat penting untuk IELTS. Di Speaking Part 1 Anda akan menjelaskan diri, rumah, dan kota Anda. Di Writing, kesalahan kecil seperti 'she are' atau hilangnya 'is' langsung menurunkan nilai Grammatical Range and Accuracy.",
+    "coreConcept": "Subject + be + noun/adjective/place:\n- I am (I'm) / He, She, It is (he's) / You, We, They are (we're)\n- Negative: am not, is not (isn't), are not (aren't)\n- Question: Am I...? Is she...? Are they...?\nDemonstratives: this (one, near), that (one, far), these (many, near), those (many, far).\nExistence: There is + singular/uncountable noun; There are + plural noun.",
+    "examples": [
+      {
+        "correct": "I am a student. I'm 19 years old.",
+        "incorrect": "I student. I 19 years old.",
+        "reason": "Bahasa Inggris wajib punya kata kerja. Untuk menyebut status dan umur, pakai 'am' setelah 'I'."
+      },
+      {
+        "correct": "My sister is a nurse, and my parents are farmers.",
+        "incorrect": "My sister are a nurse, and my parents is farmers.",
+        "reason": "Satu orang (my sister) memakai 'is'; banyak orang (my parents) memakai 'are'."
+      },
+      {
+        "correct": "These shoes are new.",
+        "incorrect": "This shoes is new.",
+        "reason": "'Shoes' jamak, jadi pakai 'these' dan 'are'."
+      },
+      {
+        "correct": "There are three bedrooms in my house.",
+        "incorrect": "In my house have three bedrooms.",
+        "reason": "Untuk arti 'ada', pakai 'there is/there are', bukan 'have'. 'Three bedrooms' jamak → 'there are'."
+      },
+      {
+        "correct": "Is he your brother? Yes, he is.",
+        "incorrect": "He is your brother? Yes, he's.",
+        "reason": "Pertanyaan: 'is' pindah ke depan. Jawaban pendek tidak boleh disingkat di akhir: 'Yes, he is', bukan 'Yes, he's'."
+      }
+    ],
+    "realWorldExample": "Saat check-in hotel, resepsionis bertanya: 'Are you Mr. Hasan?' Anda menjawab: 'Yes, I am. These are my bags.' Lalu ia menjelaskan: 'Your room is on the third floor. There is a lift on the left, and there are two restaurants on the ground floor.'",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'Do you live in a house or an apartment?' Kandidat: 'I live in a small house. It's near the city centre. There are two bedrooms, and there's a little garden at the front.' Kalimat sederhana dengan 'it's' dan 'there are' membuat jawaban jelas dan akurat.",
+    "tables": [
+      {
+        "title": "Verb 'to be' (present)",
+        "headers": ["Subjek", "Positif", "Negatif", "Pertanyaan"],
+        "rows": [
+          ["I", "I am / I'm", "I am not / I'm not", "Am I...?"],
+          ["You", "You are / You're", "You aren't", "Are you...?"],
+          ["He / She / It", "He is / He's", "She isn't", "Is it...?"],
+          ["We", "We are / We're", "We aren't", "Are we...?"],
+          ["They", "They are / They're", "They aren't", "Are they...?"]
+        ]
+      },
+      {
+        "title": "This / That / These / Those",
+        "headers": ["Jumlah", "Dekat (near)", "Jauh (far)"],
+        "rows": [
+          ["Satu (singular)", "this book (buku ini)", "that car (mobil itu)"],
+          ["Banyak (plural)", "these books (buku-buku ini)", "those cars (mobil-mobil itu)"]
+        ]
+      },
+      {
+        "title": "There is / There are",
+        "headers": ["Bentuk", "Dipakai untuk", "Contoh"],
+        "rows": [
+          ["There is (there's)", "satu benda / benda tak terhitung", "There is a table. There is some water."],
+          ["There are", "banyak benda", "There are four chairs."],
+          ["There isn't / There aren't", "negatif", "There isn't a TV. There aren't any shops."],
+          ["Is there...? / Are there...?", "pertanyaan", "Is there a bank near here?"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menghilangkan 'to be': 'She very kind.' / 'My house near the market.'",
+        "correction": "She is very kind. / My house is near the market.",
+        "note": "Bahasa Indonesia tidak punya padanan 'is/am/are', jadi kata ini sering terlupa. Setiap kalimat Bahasa Inggris butuh kata kerja."
+      },
+      {
+        "mistake": "Memakai 'have' untuk arti 'ada': 'In my city have many parks.'",
+        "correction": "There are many parks in my city.",
+        "note": "Ini terjemahan langsung dari 'Di kota saya ada banyak taman'. Arti 'ada' = there is/there are."
+      },
+      {
+        "mistake": "Mencampur 'is' dan kata kerja lain: 'I am live in Bandung.' / 'She is work in a bank.'",
+        "correction": "I live in Bandung. / She works in a bank.",
+        "note": "Jangan pakai am/is/are bersama kata kerja biasa dalam present simple. Pilih salah satu."
+      },
+      {
+        "mistake": "Tidak menyesuaikan jumlah: 'This students are smart.' / 'There is many cars.'",
+        "correction": "These students are smart. / There are many cars.",
+        "note": "Kata benda jamak butuh 'these/those' dan 'are'."
+      }
+    ],
+    "strategy": "Cara cepat memilih bentuk yang benar:\n1. Temukan subjeknya. Apakah 'I', satu orang/benda, atau banyak?\n2. I → am; satu → is; banyak atau 'you' → are.\n3. Untuk menunjuk benda: tanya 'dekat atau jauh?' lalu 'satu atau banyak?'.\n4. Untuk arti 'ada': lihat kata benda setelahnya. Satu/tak terhitung → there is; jamak → there are.\n5. Baca ulang kalimat Anda: apakah ada kata kerjanya? Jika tidak, tambahkan am/is/are.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'My brother ___ a driver. My sisters ___ students.'",
+        "hint": "'My brother' = satu orang; 'my sisters' = banyak orang."
+      },
+      {
+        "prompt": "Ubah menjadi pertanyaan: 'They are from Surabaya.'",
+        "hint": "Pindahkan 'are' ke depan kalimat."
+      },
+      {
+        "prompt": "Pilih: '(This/These) apples are sweet.'",
+        "hint": "'Apples' jamak dan dekat."
+      },
+      {
+        "prompt": "Lengkapi: 'There ___ a park near my house, and there ___ two schools.'",
+        "hint": "Satu park, dua schools."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang anggota keluarga Anda memakai is/are (mis. 'My father is a teacher.').",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Lihat sekeliling Anda. Tulis 4 kalimat dengan this, that, these, dan those.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jelaskan kamar atau rumah Anda dalam 5 kalimat memakai there is/there are, termasuk 1 kalimat negatif (there isn't/there aren't).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 4 pertanyaan dengan 'Is there...?' atau 'Are there...?' tentang kota Anda, lalu jawab dengan jawaban pendek (Yes, there is / No, there aren't).",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kalimat Bahasa Inggris selalu butuh kata kerja. Untuk menjelaskan identitas, sifat, dan tempat, pakai am/is/are sesuai subjek. This/that untuk satu benda, these/those untuk banyak benda. Untuk arti 'ada', pakai there is (satu) dan there are (banyak), bukan 'have'.",
+    "checklist": [
+      "Saya bisa memilih am/is/are sesuai subjek",
+      "Saya bisa membuat kalimat negatif dan pertanyaan dengan 'to be'",
+      "Saya bisa membedakan this/that/these/those",
+      "Saya bisa memakai there is/there are, bukan 'have', untuk arti 'ada'"
+    ],
+    "applicationTask": "Rekam diri Anda (30 detik) menjawab: 'Describe your home.' Gunakan minimal 2 kalimat dengan 'it is', 2 kalimat dengan 'there is/there are', dan 1 kalimat dengan 'this' atau 'these'. Dengarkan lagi dan periksa apakah setiap kalimat punya kata kerja."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STARTER-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "My parents ____ teachers." },
+      "options": [
+        { "id": "A", "text": "am" },
+        { "id": "B", "text": "is" },
+        { "id": "C", "text": "are" },
+        { "id": "D", "text": "be" }
+      ],
+      "answerKey": "C",
+      "explanation": "'My parents' adalah dua orang (jamak), jadi memakai 'are'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-GRAM-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "There ____ two bedrooms in my apartment.",
+        "instructions": "Isi dengan satu kata: is atau are."
+      },
+      "answerKey": "are",
+      "explanation": "'Two bedrooms' jamak, jadi 'there are'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-GRAM-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"My sister very tall.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My sister is very tall.",
+      "acceptedAnswers": ["My sister is very tall", "My sister's very tall.", "My sister's very tall"],
+      "explanation": "Kalimat ini tidak punya kata kerja. Tambahkan 'is' karena 'my sister' satu orang.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-GRAM-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "You point to some shoes far away in a shop window. What do you say?" },
+      "options": [
+        { "id": "A", "text": "This shoes are nice." },
+        { "id": "B", "text": "Those shoes are nice." },
+        { "id": "C", "text": "That shoes is nice." },
+        { "id": "D", "text": "These shoe are nice." }
+      ],
+      "answerKey": "B",
+      "explanation": "Banyak benda (shoes) dan jauh → 'those', dengan kata kerja 'are'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-GRAM-002-Q5",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Make a question: \"He is from Medan.\"",
+        "instructions": "Ubah menjadi pertanyaan Yes/No."
+      },
+      "answerKey": "Is he from Medan?",
+      "acceptedAnswers": ["Is he from Medan"],
+      "explanation": "Untuk pertanyaan dengan 'to be', pindahkan 'is' ke depan subjek.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-GRAM-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"In my city have a big market.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "There is a big market in my city.",
+      "acceptedAnswers": ["There is a big market in my city", "There's a big market in my city.", "In my city there is a big market.", "In my city, there is a big market."],
+      "explanation": "Arti 'ada' dalam Bahasa Inggris memakai 'there is/there are', bukan 'have'. Satu market → 'there is'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-GRAM-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Answer with a short answer (No): \"Are you a teacher?\"",
+        "instructions": "Tulis jawaban pendek negatif."
+      },
+      "answerKey": "No, I'm not.",
+      "acceptedAnswers": ["No, I'm not", "No, I am not.", "No, I am not"],
+      "explanation": "Jawaban pendek untuk 'Are you...?' memakai 'I am': 'No, I'm not.'",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

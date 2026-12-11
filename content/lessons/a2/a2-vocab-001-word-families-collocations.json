@@ -1,0 +1,253 @@
+{
+  "code": "A2-VOCAB-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-VOCABULARY",
+  "title": "Word Families dan Collocation Dasar (make/do/take/have)",
+  "level": "A2",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "personal-information"],
+  "objectives": [
+    "Mengenali bentuk noun, verb, adjective, dan adverb dari satu kata dasar (word family)",
+    "Memakai akhiran umum (-tion, -ment, -al, -ful, -ly) untuk mengubah jenis kata",
+    "Memakai collocation yang benar dengan make, do, take, dan have",
+    "Memilih bentuk kata yang tepat dalam soal gap-fill"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar menghafal kosakata satu per satu: 'educate = mendidik'. Cara yang jauh lebih efisien adalah menghafal **word family** — keluarga kata dari satu akar. Dari 'educate' kita mendapat **education** (noun), **educational** (adjective), dan **educated** (adjective). Dengan satu kali belajar, Anda mendapat empat kata. Ini penting karena di IELTS Listening dan Reading, jawaban yang benar harus berbentuk kata yang tepat secara grammar. Menulis 'educate' di tempat yang membutuhkan 'education' akan dinilai salah.\n\n**Akhiran (suffix)** memberi petunjuk jenis kata:\n- Noun: -tion/-sion (information), -ment (development), -ness (happiness), -ity (activity), -er/-or (teacher, visitor)\n- Adjective: -al (natural), -ful (useful), -less (useless), -ive (active), -ous (dangerous), -able (comfortable)\n- Adverb: biasanya -ly (quickly, carefully)\n- Verb: -ise/-ize (modernise), -en (widen), -ify (simplify)\n\n**Collocation** adalah pasangan kata yang 'biasa bersama' menurut penutur asli. Dalam bahasa Indonesia kita berkata 'membuat PR' dan 'mengambil keputusan', tetapi dalam bahasa Inggris yang benar adalah **do homework** dan **make a decision**. Collocation tidak selalu logis — harus dipelajari sebagai satu paket. Empat kata kerja yang paling sering salah adalah make, do, take, dan have.\n\nAturan kasar yang membantu:\n- **make** → menciptakan/menghasilkan sesuatu: make a cake, make a mistake, make a decision, make money, make friends, make a noise\n- **do** → kegiatan, tugas, pekerjaan: do homework, do the housework, do exercise, do research, do business, do your best\n- **take** → mengambil/menjalani: take a photo, take a test, take a break, take medicine, take a bus, take care of\n- **have** → mengalami/makan/minum: have breakfast, have a shower, have a good time, have a problem, have an idea\nMemakai collocation yang benar adalah salah satu tanda **Lexical Resource** yang baik dalam Speaking dan Writing.",
+    "coreConcept": "Word family = one root, several word classes: educate (v) → education (n) → educational (adj) → educationally (adv).\n- Noun suffixes: -tion, -ment, -ness, -ity, -er/-or\n- Adjective suffixes: -al, -ful, -less, -ive, -ous, -able\n- Adverb suffix: -ly\n- Collocations: make a decision/mistake/money; do homework/exercise/research; take a test/photo/break; have breakfast/a shower/a good time.",
+    "examples": [
+      {
+        "correct": "Education is very important for children.",
+        "incorrect": "Educate is very important for children.",
+        "reason": "Posisi subjek membutuhkan noun (education), bukan verb (educate)."
+      },
+      {
+        "correct": "I need to make a decision about my university.",
+        "incorrect": "I need to take a decision about my university.",
+        "reason": "Dalam bahasa Inggris standar internasional, collocation yang umum adalah 'make a decision' (padanan 'mengambil keputusan')."
+      },
+      {
+        "correct": "She does exercise every morning.",
+        "incorrect": "She makes exercise every morning.",
+        "reason": "Kegiatan fisik rutin memakai 'do exercise'."
+      },
+      {
+        "correct": "This app is really useful for learning vocabulary.",
+        "incorrect": "This app is really use for learning vocabulary.",
+        "reason": "Setelah 'is really' dibutuhkan adjective: use → useful."
+      },
+      {
+        "correct": "I'm going to take the IELTS test next month.",
+        "incorrect": "I'm going to do the IELTS test next month.",
+        "reason": "Untuk mengikuti ujian, collocation yang paling umum adalah 'take a test/an exam'."
+      }
+    ],
+    "realWorldExample": "Menceritakan rutinitas pagi: 'I usually have breakfast at 6, then I do some exercise and take a quick shower. Sometimes I make a mistake and forget my keys!' — empat collocation dalam dua kalimat.",
+    "ieltsExample": "Listening form completion: 'Reason for visit: ____ (NO MORE THAN TWO WORDS)'. Jika Anda mendengar 'I'm here for some educational advice', jawabannya harus 'educational advice' — bukan 'education advise'. Speaking Part 1: 'How do you usually spend your weekends?' — 'I often do the housework on Saturday morning and then I have lunch with my family.'",
+    "tables": [
+      {
+        "title": "Word families yang sering muncul di IELTS",
+        "headers": ["Verb", "Noun", "Adjective", "Adverb"],
+        "rows": [
+          ["educate", "education", "educational", "educationally"],
+          ["develop", "development", "developing / developed", "-"],
+          ["pollute", "pollution", "polluted", "-"],
+          ["succeed", "success", "successful", "successfully"],
+          ["create", "creation / creativity", "creative", "creatively"],
+          ["communicate", "communication", "communicative", "-"],
+          ["employ", "employment / employee / employer", "employed / unemployed", "-"],
+          ["help", "help", "helpful / helpless", "helpfully"]
+        ]
+      },
+      {
+        "title": "Collocation make / do / take / have",
+        "headers": ["make", "do", "take", "have"],
+        "rows": [
+          ["a decision", "homework", "a test / an exam", "breakfast / lunch"],
+          ["a mistake", "the housework", "a photo", "a shower"],
+          ["money", "exercise", "a break", "a good time"],
+          ["friends", "research", "medicine", "a problem"],
+          ["a phone call", "business", "the bus / a taxi", "an idea"],
+          ["progress", "your best", "care of", "a conversation"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I make my homework every night.",
+        "correction": "I do my homework every night.",
+        "note": "Kata 'membuat' dalam 'membuat PR' diterjemahkan langsung menjadi 'make'. Untuk tugas, gunakan 'do'."
+      },
+      {
+        "mistake": "I want to be success.",
+        "correction": "I want to be successful.",
+        "note": "Bahasa Indonesia sering memakai satu bentuk kata ('sukses') untuk noun dan adjective. Setelah 'be' dibutuhkan adjective: successful."
+      },
+      {
+        "mistake": "He drives very careful.",
+        "correction": "He drives very carefully.",
+        "note": "Untuk menjelaskan bagaimana sebuah kata kerja dilakukan, gunakan adverb (-ly)."
+      },
+      {
+        "mistake": "The pollute in Jakarta is very bad.",
+        "correction": "The pollution in Jakarta is very bad.",
+        "note": "Setelah 'the' dan sebagai subjek, dibutuhkan noun."
+      }
+    ],
+    "strategy": "1. Catat kosakata baru dalam bentuk tabel word family (verb – noun – adjective – adverb), bukan satu kata saja.\n2. Saat mengisi gap, lihat kata di sekitarnya: setelah a/an/the → noun; setelah be/very → adjective; setelah verb → sering adverb.\n3. Catat collocation sebagai frasa lengkap ('make a decision'), bukan kata kerja tunggal.\n4. Jika ragu antara make dan do: make = menghasilkan sesuatu baru; do = melakukan kegiatan/tugas.\n5. Latih 5 collocation baru setiap hari dengan membuat kalimat tentang hidup Anda sendiri.",
+    "guidedPractice": [
+      {
+        "prompt": "Isi dengan bentuk 'develop' yang tepat: 'The ____ of the city has been very fast.'",
+        "hint": "Setelah 'the' dan sebelum 'of' → noun: development."
+      },
+      {
+        "prompt": "make atau do? 'I always ____ a lot of mistakes when I speak fast.'",
+        "hint": "Mistake adalah collocation tetap dengan 'make'."
+      },
+      {
+        "prompt": "Isi dengan bentuk 'help': 'The staff at the hotel were very ____.'",
+        "hint": "Setelah 'were very' → adjective: helpful."
+      },
+      {
+        "prompt": "take atau have? 'Let's ____ a break and ____ some coffee.'",
+        "hint": "take a break; have coffee (makan/minum = have)."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat tabel word family untuk 5 kata ini: inform, protect, compete, decide, beauty.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 8 kalimat tentang minggu Anda, memakai masing-masing dua collocation dari make, do, take, dan have.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 4 kalimat tentang pendidikan di Indonesia memakai educate, education, educational, dan educated.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab secara lisan (1 menit): 'Do you prefer to study alone or with others?' Gunakan minimal 4 collocation dan 2 kata dengan suffix -al/-ful/-ive.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Belajar word family membuat Anda bisa memakai bentuk kata yang tepat sesuai posisi dalam kalimat; akhiran seperti -tion, -ment, -al, -ful, -ly memberi petunjuk jenis kata. Collocation make/do/take/have harus dihafal sebagai frasa: make a decision, do homework, take a test, have breakfast.",
+    "checklist": [
+      "Saya bisa menyebutkan bentuk noun, verb, dan adjective dari kata-kata umum",
+      "Saya bisa memakai suffix untuk menebak jenis kata",
+      "Saya bisa memilih make, do, take, atau have dengan benar",
+      "Saya mencatat kosakata baru sebagai word family dan collocation"
+    ],
+    "applicationTask": "Buat 'kartu kosakata' digital untuk 10 kata baru minggu ini. Setiap kartu berisi: word family lengkap, satu collocation, dan satu kalimat contoh tentang hidup Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "I always ____ my homework after dinner." },
+      "options": [
+        { "id": "A", "text": "make" },
+        { "id": "B", "text": "do" },
+        { "id": "C", "text": "take" },
+        { "id": "D", "text": "have" }
+      ],
+      "answerKey": "B",
+      "explanation": "Collocation yang benar adalah 'do homework'. Tugas dan pekerjaan memakai 'do'.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-VOCAB-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The museum offers many ____ (educate) programmes for children.",
+        "instructions": "Tulis bentuk kata yang tepat."
+      },
+      "answerKey": "educational",
+      "explanation": "Sebelum noun 'programmes' dibutuhkan adjective: educational.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Air ____ (pollute) is a serious problem in big cities.",
+        "instructions": "Tulis bentuk kata yang tepat."
+      },
+      "answerKey": "pollution",
+      "explanation": "'Air ____' berfungsi sebagai subjek, sehingga butuh noun: pollution.",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I made a lot of exercise last weekend.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I did a lot of exercise last weekend.",
+      "acceptedAnswers": ["I did a lot of exercise last weekend"],
+      "explanation": "Collocation yang benar adalah 'do exercise'. Bentuk lampau dari do adalah did.",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-VOCAB-001-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which verb goes with ALL of these: '____ a photo', '____ a break', '____ medicine'?"
+      },
+      "options": [
+        { "id": "A", "text": "make" },
+        { "id": "B", "text": "do" },
+        { "id": "C", "text": "take" },
+        { "id": "D", "text": "have" }
+      ],
+      "answerKey": "C",
+      "explanation": "Ketiganya adalah collocation dengan 'take': take a photo, take a break, take medicine.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "She finished the project ____ (success) and got a promotion.",
+        "instructions": "Tulis bentuk kata yang tepat."
+      },
+      "answerKey": "successfully",
+      "explanation": "Kata yang menjelaskan cara menyelesaikan (kata kerja 'finished') harus adverb: successfully.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-VOCAB-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence uses the correct collocation?" },
+      "options": [
+        { "id": "A", "text": "We had a great time at the beach." },
+        { "id": "B", "text": "We made a great time at the beach." },
+        { "id": "C", "text": "We did a great time at the beach." },
+        { "id": "D", "text": "We took a great time at the beach." }
+      ],
+      "answerKey": "A",
+      "explanation": "Pengalaman menyenangkan memakai 'have a good/great time'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

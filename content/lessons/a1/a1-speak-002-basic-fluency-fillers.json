@@ -1,0 +1,251 @@
+{
+  "code": "A1-SPEAK-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-SPEAKING",
+  "title": "Kelancaran Dasar: Filler Alami dan Menghindari Jeda Panjang",
+  "level": "A1",
+  "skill": "SPEAKING",
+  "estimatedMinutes": 25,
+  "order": 1,
+  "prerequisites": ["A1-SPEAK-001"],
+  "topics": ["personal-information", "test-strategy"],
+  "objectives": [
+    "Memahami arti fluency (kelancaran) dalam IELTS Speaking",
+    "Memakai 5-6 frasa filler alami untuk mendapat waktu berpikir",
+    "Mengganti filler bahasa Indonesia (eee, apa ya, gitu) dengan filler bahasa Inggris",
+    "Melanjutkan berbicara saat lupa kata dengan cara menjelaskan (paraphrase sederhana)"
+  ],
+  "content": {
+    "explanationId": "**Fluency** (kelancaran) adalah kemampuan berbicara terus tanpa banyak berhenti lama. Kelancaran tidak sama dengan berbicara cepat. Penutur asli pun sering berhenti sebentar untuk berpikir. Bedanya, mereka mengisi jeda itu dengan frasa alami, bukan dengan diam lima detik atau bunyi 'eee…' yang panjang.\n\nFrasa pengisi jeda ini disebut **fillers** atau **thinking phrases**. Untuk level A1, cukup kuasai beberapa saja:\n- Well, … (untuk memulai jawaban)\n- Let me think… (saat butuh waktu berpikir)\n- That's a good question. (untuk pertanyaan yang sulit)\n- I mean, … (untuk menjelaskan ulang)\n- Actually, … (untuk memberi informasi yang sedikit mengejutkan)\n- You know, … (dipakai sesekali saja)\n\nMasalah khas penutur Indonesia adalah memakai filler bahasa Indonesia saat berbicara bahasa Inggris: 'eee', 'apa ya', 'gitu', 'kayak', atau 'hmm' yang sangat panjang. Ini membuat jawaban terdengar terputus. Latih diri Anda untuk langsung mengucapkan 'Well…' atau 'Let me think…' setiap kali butuh waktu.\n\nTetapi hati-hati: **filler yang terlalu banyak juga buruk**. Jika setiap kalimat dimulai 'Well, you know, actually, I mean…', jawaban terdengar kosong dan dibuat-buat. Aturan sederhana: pakai maksimal satu filler di awal jawaban, dan sesekali di tengah jika benar-benar perlu.\n\nTeknik kedua untuk menghindari jeda panjang adalah **menjelaskan kata yang lupa**. Jika Anda lupa kata 'umbrella', jangan berhenti. Katakan: 'the thing you use when it rains'. Frasa berguna: 'the thing you use for…', 'a kind of…', 'a place where…', 'a person who…'. Penguji lebih menghargai Anda terus berbicara daripada diam mencari satu kata yang tepat.",
+    "coreConcept": "Fluency = speaking without long pauses (not speaking fast).\nNatural fillers (thinking phrases):\n- Well, … / Let me think… / That's a good question. / I mean, … / Actually, …\nForgot a word? Explain it:\n- the thing you use for… / a kind of… / a place where… / a person who…\nRules:\n- Use English fillers, not 'eee', 'apa ya', 'gitu'.\n- One filler at the start is enough; too many sounds unnatural.",
+    "examples": [
+      {
+        "correct": "Q: What's your favourite season? A: Well, let me think… I think I like the rainy season, because the weather is cool.",
+        "incorrect": "Q: What's your favourite season? A: Eee… (5 detik diam)… apa ya… rainy season.",
+        "reason": "Filler bahasa Inggris ('Well, let me think') mengisi jeda dengan alami, sedangkan 'eee… apa ya' dan diam lama merusak kelancaran."
+      },
+      {
+        "correct": "I usually bring, um, the thing you use when it rains… an umbrella.",
+        "incorrect": "I usually bring… (diam)… sorry, I forget the word.",
+        "reason": "Menjelaskan kata yang lupa membuat Anda tetap berbicara, sementara berhenti dan meminta maaf memutus kelancaran."
+      },
+      {
+        "correct": "Well, I don't cook very often. Actually, my mother does most of the cooking at home.",
+        "incorrect": "Well, you know, actually, I mean, I don't, you know, cook very often, actually.",
+        "reason": "Satu atau dua filler terdengar alami. Terlalu banyak filler membuat jawaban terdengar kosong dan tidak jelas."
+      },
+      {
+        "correct": "That's a good question. I don't really have a favourite app, but I use WhatsApp every day.",
+        "incorrect": "I don't know.",
+        "reason": "'I don't know' menghentikan jawaban. 'That's a good question' memberi waktu berpikir, lalu Anda tetap bisa menjawab."
+      }
+    ],
+    "realWorldExample": "Saat menelepon layanan pelanggan berbahasa Inggris dan ditanya nomor pesanan, Anda bisa berkata 'Just a moment, let me check… OK, it's 4-7-2-9.' Frasa ini sopan dan membuat lawan bicara tahu Anda masih di telepon, bukan diam tanpa penjelasan.",
+    "ieltsExample": "Penguji: 'Do you often use public transport?' Kandidat: 'Well, not really. I mean, I usually ride my motorbike because it's faster. But actually, last week I took the train to Bogor, and it was quite comfortable.' Ada filler alami di awal dan tengah, tanpa jeda panjang, sehingga terdengar lancar walaupun kosakatanya sederhana.",
+    "tables": [
+      {
+        "title": "Filler alami dan kapan memakainya",
+        "headers": ["Filler", "Kapan dipakai", "Contoh"],
+        "rows": [
+          ["Well, …", "Memulai jawaban dengan santai", "Well, I live in a small town."],
+          ["Let me think…", "Butuh 1-2 detik untuk berpikir", "Let me think… maybe pizza."],
+          ["That's a good question.", "Pertanyaan tak terduga/sulit", "That's a good question. I've never thought about it."],
+          ["I mean, …", "Menjelaskan ulang ide", "It's far. I mean, it takes an hour by bus."],
+          ["Actually, …", "Info yang sedikit berbeda/mengejutkan", "Actually, I don't drink coffee."],
+          ["Just a moment…", "Situasi nyata (telepon, toko)", "Just a moment, let me check."]
+        ]
+      },
+      {
+        "title": "Ganti kebiasaan Indonesia dengan frasa bahasa Inggris",
+        "headers": ["Hindari", "Ganti dengan"],
+        "rows": [
+          ["eee… / hmm… (panjang)", "Well… / Let me think…"],
+          ["apa ya…", "What's the word… / How can I say it…"],
+          ["gitu / kayak gitu", "…and things like that."],
+          ["Diam saat lupa kata", "It's a kind of… / the thing you use for…"],
+          ["I don't know. (lalu berhenti)", "That's a good question. I think…"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memakai filler bahasa Indonesia: 'Eee… apa ya… I like, gitu, football.'",
+        "correction": "Well, let me think… I like football and things like that.",
+        "note": "Kebiasaan bahasa ibu muncul otomatis saat gugup. Latih filler bahasa Inggris sampai menjadi kebiasaan baru."
+      },
+      {
+        "mistake": "Diam lama (lebih dari 3 detik) saat lupa satu kata.",
+        "correction": "Jelaskan kata itu: 'It's a kind of…', 'the thing you use for…', 'a place where…'.",
+        "note": "Jeda panjang paling merusak nilai fluency. Menjelaskan dengan kata sederhana jauh lebih baik."
+      },
+      {
+        "mistake": "Memakai filler di setiap kalimat: 'You know, actually, I mean…' terus-menerus.",
+        "correction": "Pakai satu filler di awal jawaban, lalu langsung isi jawaban.",
+        "note": "Filler berlebihan terdengar dibuat-buat dan tidak menambah isi jawaban."
+      },
+      {
+        "mistake": "Berhenti untuk memperbaiki setiap kesalahan kecil: 'I go… no, sorry, I went… sorry…'",
+        "correction": "Perbaiki sekali dengan cepat ('I go, I mean, I went…') lalu lanjutkan.",
+        "note": "Terlalu sering meminta maaf dan mengulang membuat jawaban terputus-putus. Sedikit kesalahan lebih baik daripada banyak berhenti."
+      }
+    ],
+    "strategy": "1. Pilih 3 filler favorit (mis. Well, Let me think, Actually) dan hafalkan sampai otomatis.\n2. Mulai setiap latihan jawaban dengan satu filler, lalu langsung jawab.\n3. Jika lupa kata, jangan diam: jelaskan dengan 'a kind of / the thing you use for / a place where'.\n4. Jika salah, perbaiki cepat dengan 'I mean…' lalu lanjutkan, jangan meminta maaf berulang kali.\n5. Rekam diri Anda 1 menit setiap hari. Hitung berapa kali Anda diam lebih dari 3 detik atau berkata 'eee/apa ya', lalu coba kurangi besok.",
+    "guidedPractice": [
+      {
+        "prompt": "Ganti bagian bahasa Indonesia dengan filler bahasa Inggris: 'Eee… apa ya… my favourite food is rendang.'",
+        "hint": "Mulai dengan 'Well, let me think…'."
+      },
+      {
+        "prompt": "Anda lupa kata 'fridge'. Jelaskan benda itu dalam satu kalimat tanpa memakai kata 'fridge'.",
+        "hint": "Pakai 'the thing you use to keep food cold'."
+      },
+      {
+        "prompt": "Kurangi filler yang berlebihan: 'Well, you know, actually, I mean, I like, you know, reading.'",
+        "hint": "Sisakan satu filler di awal saja: 'Well, I like reading.'"
+      },
+      {
+        "prompt": "Jawab secara lisan dengan 'That's a good question' di awal: 'What would you like to learn in the future?'",
+        "hint": "Setelah filler, langsung beri jawaban sederhana + alasan."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ucapkan 5 jawaban singkat untuk pertanyaan tentang makanan, rumah, dan hobi, masing-masing dimulai dengan filler berbeda.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Pilih 5 benda di rumah (mis. kettle, broom, charger). Jelaskan masing-masing dengan 'the thing you use for…' tanpa menyebut namanya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam diri Anda berbicara 1 menit tentang 'my last weekend'. Hitung jeda lebih dari 3 detik dan filler bahasa Indonesia. Ulangi sampai jumlahnya berkurang setengah.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman memberi 6 pertanyaan tak terduga (mis. 'Do you like the colour green?'). Jawab masing-masing 2-3 kalimat tanpa diam lebih dari 2 detik.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Fluency berarti berbicara tanpa jeda panjang, bukan berbicara cepat. Pakai filler bahasa Inggris yang alami (Well, Let me think, Actually, I mean) secukupnya, ganti 'eee/apa ya/gitu', dan jelaskan kata yang lupa dengan 'a kind of…' atau 'the thing you use for…' supaya Anda tetap berbicara.",
+    "checklist": [
+      "Saya bisa memakai minimal 3 filler bahasa Inggris dengan alami",
+      "Saya bisa mengganti 'eee', 'apa ya', dan 'gitu' dengan frasa bahasa Inggris",
+      "Saya bisa menjelaskan kata yang lupa tanpa berhenti lama",
+      "Saya bisa memperbaiki kesalahan kecil dengan cepat lalu melanjutkan berbicara"
+    ],
+    "applicationTask": "Selama 5 hari, rekam diri Anda menjawab 3 pertanyaan Part 1 setiap hari. Catat di tabel: jumlah jeda lebih dari 3 detik, jumlah filler bahasa Indonesia, dan filler bahasa Inggris yang Anda pakai. Di hari kelima, bandingkan dengan hari pertama."
+  },
+  "sourceNotes": "Materi dan contoh pertanyaan orisinal tim Success IELTS, terinspirasi dari format umum IELTS Speaking Part 1 (bukan kutipan soal resmi apa pun).",
+  "questions": [
+    {
+      "code": "A1-SPEAK-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "In IELTS Speaking, what does 'fluency' mainly mean?" },
+      "options": [
+        { "id": "A", "text": "Speaking very fast" },
+        { "id": "B", "text": "Speaking without long pauses" },
+        { "id": "C", "text": "Using very difficult words" },
+        { "id": "D", "text": "Never making any mistakes" }
+      ],
+      "answerKey": "B",
+      "explanation": "Fluency adalah kemampuan berbicara terus tanpa jeda panjang, bukan berbicara cepat atau tanpa kesalahan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-SPEAK-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "You need two seconds to think before answering. What is the best thing to say?" },
+      "options": [
+        { "id": "A", "text": "Eee… apa ya…" },
+        { "id": "B", "text": "(Stay silent for 6 seconds)" },
+        { "id": "C", "text": "Let me think…" },
+        { "id": "D", "text": "I don't know." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Let me think…' adalah filler bahasa Inggris yang alami untuk mendapat waktu berpikir.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-SPEAK-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "You forgot the word 'umbrella'. Complete: \"It's the thing you ____ when it rains.\"",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "use",
+      "acceptedAnswers": ["need", "carry", "bring"],
+      "explanation": "Frasa 'the thing you use when/for…' membantu menjelaskan benda yang namanya Anda lupa.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-SPEAK-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which filler is best for this situation: \"You want to give information that is a little surprising or different.\""
+      },
+      "options": [
+        { "id": "A", "text": "Actually, …" },
+        { "id": "B", "text": "Let me think…" },
+        { "id": "C", "text": "Just a moment…" },
+        { "id": "D", "text": "That's a good question." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Actually' dipakai untuk memberi informasi yang sedikit berbeda atau mengejutkan, mis. 'Actually, I don't drink coffee.'",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-SPEAK-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: Using a filler in every sentence makes your answer sound more fluent.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Filler yang berlebihan terdengar dibuat-buat dan kosong. Satu filler di awal jawaban biasanya sudah cukup.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-SPEAK-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Improve this answer by removing the extra fillers: \"Well, you know, actually, I mean, I like swimming.\"",
+        "instructions": "Tulis jawaban dengan hanya satu filler di awal."
+      },
+      "answerKey": "Well, I like swimming.",
+      "acceptedAnswers": ["Well, I like swimming", "Actually, I like swimming.", "Actually, I like swimming"],
+      "explanation": "Cukup satu filler di awal, lalu langsung isi jawaban. Filler yang menumpuk tidak menambah makna.",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-SPEAK-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "You forgot the word 'library'. Explain it using \"a place where…\".",
+        "instructions": "Tulis satu frasa atau kalimat pendek."
+      },
+      "answerKey": "a place where you can borrow books",
+      "acceptedAnswers": [
+        "a place where you can read books",
+        "a place where people borrow books",
+        "a place where you borrow books",
+        "It's a place where you can borrow books."
+      ],
+      "explanation": "Menjelaskan dengan 'a place where…' membuat Anda tetap berbicara tanpa jeda panjang saat lupa kata.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

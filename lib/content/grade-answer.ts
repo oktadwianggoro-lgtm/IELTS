@@ -27,9 +27,20 @@ function arrayMatchesByOptionText(
   if (submitted.length !== answerKeyIds.length) return false;
   const idToText = new Map(options.map((o) => [o.id, o.text]));
   return submitted.every((s, i) => {
-    const expectedText = idToText.get(answerKeyIds[i]) ?? answerKeyIds[i];
-    return normalize(s) === normalize(expectedText);
+    const id = answerKeyIds[i];
+    const expectedText = idToText.get(id) ?? id;
+    // The MATCHING UI is a radio group whose value is the option *id*, while
+    // older free-text callers send the option *text* — accept either.
+    return normalize(s) === normalize(expectedText) || normalize(s) === normalize(id);
   });
+}
+
+/** Letters/digits only, lowercased: "B-D-A-C", "B, D, A, C", "bdac" and
+ * "B → D → A → C" all compact to "bdac"; a sentence key ignores spacing and
+ * punctuation the same way. Content authors write string ORDERING keys in
+ * all of these shapes. */
+function compact(s: string): string {
+  return s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
 }
 
 /**
@@ -48,7 +59,9 @@ export function describeExpectedAnswer(question: {
   const idToText = new Map(options.map((o) => [o.id, o.text]));
 
   if (question.type === "ORDERING" || question.type === "MATCHING") {
-    const key = Array.isArray(question.answerKey) ? (question.answerKey as string[]) : [];
+    const key = Array.isArray(question.answerKey)
+      ? (question.answerKey as string[])
+      : [String(question.answerKey ?? "")];
     return key.map((id) => idToText.get(id) ?? id).join(", ");
   }
   if (question.type === "MULTIPLE_CHOICE") {
@@ -78,11 +91,26 @@ export function gradeAnswer(
   const options = Array.isArray(question.options) ? (question.options as QuestionOption[]) : [];
 
   switch (question.type) {
-    case "ORDERING":
     case "MATCHING": {
-      const key = Array.isArray(question.answerKey) ? (question.answerKey as string[]) : [];
+      // A single-answer MATCHING item may store its key as a plain string.
+      const key = Array.isArray(question.answerKey)
+        ? (question.answerKey as string[])
+        : [String(question.answerKey ?? "")];
       const sub = Array.isArray(submitted) ? submitted : [submitted];
       return arrayMatchesByOptionText(sub, key, options);
+    }
+    case "ORDERING": {
+      const sub = Array.isArray(submitted) ? submitted : [submitted];
+      if (Array.isArray(question.answerKey)) {
+        return arrayMatchesByOptionText(sub, question.answerKey as string[], options);
+      }
+      // String key ("B-D-A-C", "BDAC", or a full reordered sentence): the UI
+      // splits the typed answer on commas, so rejoin and compare compactly.
+      const joined = compact(sub.join(","));
+      if (!joined) return false;
+      return [String(question.answerKey ?? ""), ...(acceptedAnswers ?? [])].some(
+        (k) => compact(k) === joined,
+      );
     }
     default: {
       const key = Array.isArray(question.answerKey)

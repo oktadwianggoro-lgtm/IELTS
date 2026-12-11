@@ -1,0 +1,258 @@
+{
+  "code": "C1-VOCAB-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-VOCABULARY",
+  "title": "Connotation, Register, Paragraph-Level Paraphrasing & Natural Idioms",
+  "level": "C1_ENRICHMENT",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["C1-VOCAB-001"],
+  "topics": ["academic-discussion", "media"],
+  "objectives": [
+    "Membedakan konotasi positif, netral, dan negatif dari kata-kata yang tampak bersinonim (thrifty vs stingy, assertive vs aggressive)",
+    "Menyesuaikan register: formal-akademik untuk Writing, semi-formal dan natural untuk Speaking",
+    "Melakukan paraphrase tingkat paragraf dengan mengubah struktur, sudut pandang, dan urutan informasi — bukan sekadar mengganti sinonim",
+    "Memakai idiom dan phrasal verb secara alami di Speaking serta tahu mana yang harus dihindari di Writing"
+  ],
+  "content": {
+    "explanationId": "Dua kata bisa merujuk pada hal yang sama tetapi membawa **sikap** yang berbeda. 'Thrifty' (hemat — pujian) dan 'stingy' (pelit — kritik) sama-sama berarti tidak suka mengeluarkan uang. 'A determined campaigner' dan 'a stubborn campaigner' bisa menggambarkan orang yang sama. Inilah **konotasi**. Di IELTS, salah konotasi dapat mengubah arah argumen Anda: menulis 'The government's notorious reforms' padahal Anda ingin memuji reformasi itu akan membingungkan pembaca. Di Reading dan Listening, kepekaan konotasi membantu Anda menangkap sikap penulis atau pembicara.\n\n**Register** adalah tingkat formalitas bahasa. Writing Task 2 menuntut register akademik: hindari kontraksi (don't, can't), phrasal verb kasual (get rid of → eliminate; look into → investigate; put up with → tolerate), kata vague (things, stuff, a lot of), dan pertanyaan retoris berlebihan. Sebaliknya, Speaking yang terlalu formal ('Furthermore, I would posit that…') terdengar seperti esai yang dihafal. Penguji Speaking mencari bahasa yang natural dan fleksibel, termasuk phrasal verb dan idiom yang dipakai dengan tepat.\n\n**Paraphrase tingkat paragraf** adalah keterampilan C1 sejati. Mengganti setiap kata dengan sinonim ('The number of tourists increased' → 'The amount of travellers grew') sering menghasilkan kolokasi aneh dan makna yang bergeser. Paraphrase yang matang memakai beberapa teknik sekaligus:\n1. Mengubah kelas kata (verb → noun): 'Tourism grew rapidly' → 'The rapid growth of tourism'\n2. Mengubah struktur kalimat (aktif → pasif, klausa → frasa)\n3. Mengubah sudut pandang atau subjek: 'Cities attract migrants' → 'Migrants are drawn to cities'\n4. Mengubah urutan sebab-akibat: 'X led to Y' → 'Y was largely a result of X'\n5. Merangkum: dua kalimat menjadi satu dengan nominalisation\nDi pendahuluan Task 2, Anda wajib memparafrase pertanyaan; di Reading, soal hampir selalu memparafrase teks.\n\n**Idiom dan bahasa idiomatik** adalah pedang bermata dua. Di Speaking, ungkapan seperti 'a double-edged sword', 'it's a bit of a grey area', 'in the long run', 'to strike a balance', atau phrasal verb 'come up with', 'phase out' membuat Anda terdengar natural — deskriptor band 7 menyebut 'some less common and idiomatic vocabulary'. Namun idiom klise yang dihafal ('It's raining cats and dogs', 'Every cloud has a silver lining') sering dipakai tidak pada tempatnya dan terdengar janggal. Aturannya: gunakan idiom yang Anda dengar dipakai penutur asli dalam konteks serupa, dan di Writing akademik batasi pada ungkapan semi-idiomatik yang netral ('strike a balance', 'a double-edged sword', 'at the expense of').",
+    "coreConcept": "Connotation: same reference, different attitude\n- positive: thrifty, assertive, curious, confident, slim, inexpensive\n- negative: stingy, aggressive, nosy, arrogant, skinny, cheap\nRegister shift (Speaking → Writing):\n- get rid of → eliminate | look into → investigate | cut down on → reduce | a lot of → a substantial number of | kids → children | big → considerable\nParagraph-level paraphrase toolkit:\n- change word class | change voice/structure | change subject/viewpoint | reverse cause-effect | summarise via nominalisation\nIdioms: natural in Speaking (a double-edged sword, in the long run, the tip of the iceberg); in Writing keep only neutral semi-idioms (strike a balance, at the expense of).",
+    "examples": [
+      {
+        "correct": "Critics argue that the minister was stubborn in refusing to revise the plan.",
+        "incorrect": "Critics argue that the minister was determined in refusing to revise the plan.",
+        "reason": "Kalimat bernada kritik ('Critics argue'), sehingga kata berkonotasi negatif 'stubborn' lebih konsisten daripada 'determined' yang bernada pujian."
+      },
+      {
+        "correct": "Governments should take steps to eliminate single-use plastics.",
+        "incorrect": "Governments should do stuff to get rid of single-use plastics.",
+        "reason": "Untuk Writing, 'do stuff' terlalu vague dan 'get rid of' terlalu kasual. 'Take steps to eliminate' sesuai register akademik."
+      },
+      {
+        "correct": "Original: 'More people are moving to cities because rural areas offer few jobs.' Paraphrase: 'A scarcity of employment in the countryside is driving large-scale migration to urban centres.'",
+        "incorrect": "Original: 'More people are moving to cities because rural areas offer few jobs.' Paraphrase: 'More persons are relocating to towns because village areas give little jobs.'",
+        "reason": "Paraphrase yang baik mengubah struktur (sebab menjadi subjek), kelas kata (few jobs → a scarcity of employment), dan tetap alami. Versi salah hanya mengganti kata satu per satu sehingga kolokasinya rusak ('give little jobs')."
+      },
+      {
+        "correct": "(Speaking) Social media is a bit of a double-edged sword, really — it keeps us connected, but it can also be quite isolating.",
+        "incorrect": "(Speaking) Social media is a double-edged sword, and every cloud has a silver lining, so it is raining cats and dogs of information.",
+        "reason": "Satu idiom yang relevan terdengar natural; menumpuk idiom klise yang tidak cocok konteks terdengar dihafal dan menurunkan skor."
+      },
+      {
+        "correct": "(Writing) Policymakers must strike a balance between economic growth and environmental protection.",
+        "incorrect": "(Writing) Policymakers must have their cake and eat it when it comes to growth and the environment.",
+        "reason": "'Strike a balance' cukup netral untuk Writing akademik. Idiom yang kental gaya percakapan seperti 'have their cake and eat it' lebih cocok untuk Speaking."
+      }
+    ],
+    "realWorldExample": "Bandingkan dua judul berita tentang peristiwa yang sama: 'Activists stage peaceful demonstration outside parliament' vs 'Agitators cause disruption outside parliament'. Faktanya sama, tetapi pilihan kata (activists/agitators, demonstration/disruption) mengungkap sikap media. Pembaca kritis — dan peserta IELTS yang menjawab soal tentang sikap penulis — harus peka terhadap sinyal seperti ini.",
+    "ieltsExample": "Task 2 prompt: 'Some people believe that children should start school at a very young age.' Parafrase pendahuluan: 'It is sometimes argued that formal education ought to begin in early childhood.' (subjek berubah, 'start school' → 'formal education ought to begin', 'very young age' → 'early childhood'). Speaking Part 3: 'Well, I think starting school too early can be a bit of a double-edged sword — kids pick up social skills, but they might miss out on unstructured play.'",
+    "tables": [
+      {
+        "title": "Pasangan kata dengan konotasi berbeda",
+        "headers": ["Positif / netral", "Negatif", "Makna dasar"],
+        "rows": [
+          ["thrifty / economical", "stingy / tight-fisted", "tidak suka mengeluarkan uang"],
+          ["assertive", "aggressive / pushy", "tegas menyatakan keinginan"],
+          ["curious / inquisitive", "nosy", "ingin tahu"],
+          ["confident", "arrogant", "yakin pada diri sendiri"],
+          ["inexpensive / affordable", "cheap (berkualitas rendah)", "harga rendah"],
+          ["traditional / time-honoured", "old-fashioned / outdated", "berasal dari masa lalu"],
+          ["reform / modernise", "tamper with / meddle with", "mengubah sesuatu"]
+        ]
+      },
+      {
+        "title": "Register: Speaking vs Writing",
+        "headers": ["Natural di Speaking", "Pilihan untuk Writing akademik"],
+        "rows": [
+          ["get rid of", "eliminate / abolish"],
+          ["look into", "investigate / examine"],
+          ["cut down on", "reduce / curb"],
+          ["a lot of / loads of", "a substantial number of / a great deal of"],
+          ["kids", "children / young people"],
+          ["I reckon", "It could be argued that"],
+          ["pretty bad", "fairly detrimental / largely negative"],
+          ["the tip of the iceberg", "only a small part of a much larger problem"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The government should give a cheap price for public transport.",
+        "correction": "Public transport should be made affordable / inexpensive.",
+        "note": "'Cheap' bisa bernada 'murahan'. Dalam konteks kebijakan, 'affordable' membawa konotasi positif. Juga, 'give a price' adalah terjemahan langsung dari 'memberi harga'."
+      },
+      {
+        "mistake": "Nowadays, many youngsters are addicted with gadget and it's a big problem, isn't it?",
+        "correction": "Excessive smartphone use among young people has become a growing concern.",
+        "note": "Pencampuran register: kontraksi, question tag, dan kata kasual tidak cocok di Writing. 'Gadget' juga dipakai secara luas di Indonesia dengan makna 'smartphone', padahal dalam Bahasa Inggris 'gadget' berarti alat kecil apa saja."
+      },
+      {
+        "mistake": "Paraphrase dengan sinonim kata per kata: 'Many people think' → 'Much persons consider'.",
+        "correction": "'It is widely believed that…' / 'A common view is that…'",
+        "note": "Sinonim tidak selalu bisa saling menggantikan secara gramatikal (people/persons, many/much). Ubah struktur, bukan hanya kata."
+      },
+      {
+        "mistake": "(Writing) To sum up, the government must kill two birds with one stone.",
+        "correction": "In conclusion, a single, well-designed policy could address both problems simultaneously.",
+        "note": "Idiom kasual di kesimpulan esai terdengar tidak akademik. Banyak pelajar menghafal idiom dari daftar dan memasukkannya ke Writing agar 'terlihat pintar'."
+      }
+    ],
+    "strategy": "1. Untuk setiap kata deskriptif dalam tulisan Anda, tanyakan: 'Apakah konotasinya sesuai dengan sikap yang ingin saya tunjukkan?'\n2. Sebelum mengirim esai, lakukan 'register sweep': cari kontraksi, phrasal verb kasual, kata vague (thing, stuff, nice, a lot), dan ganti.\n3. Paraphrase pertanyaan Task 2 dengan minimal DUA teknik struktural (mis. ubah subjek + nominalisation), bukan hanya sinonim.\n4. Di Speaking, siapkan 8-10 ungkapan idiomatik serbaguna (a double-edged sword, in the long run, a grey area, to some extent, strike a balance, come up with, phase out, the bottom line is) dan latih dalam jawaban nyata sampai terasa natural.\n5. Hindari idiom tentang cuaca, hewan, atau makanan yang dihafal dari daftar kecuali Anda yakin konteksnya pas.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih kata dengan konotasi positif: 'She is a(n) ____ negotiator who always secures a fair deal.' (aggressive / assertive / pushy)",
+        "hint": "Kalimat bernada pujian ('fair deal') → assertive."
+      },
+      {
+        "prompt": "Ubah ke register Writing: 'We need to cut down on the amount of junk food kids eat.'",
+        "hint": "cut down on → reduce/curb; kids → children; junk food → processed food high in sugar and fat."
+      },
+      {
+        "prompt": "Paraphrase dengan mengubah subjek: 'Governments spend billions on space exploration every year.'",
+        "hint": "Mulai dengan 'Billions…' (pasif) atau 'Space exploration absorbs…'."
+      },
+      {
+        "prompt": "Mana yang lebih cocok untuk Writing: 'a double-edged sword' atau 'a piece of cake'? Jelaskan.",
+        "hint": "Satu cukup netral dan bermakna analitis; satu sangat kasual."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis tiga pasangan kalimat yang menggambarkan orang yang sama dengan konotasi positif dan negatif.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Paraphrase pertanyaan Task 2 ini dengan dua teknik struktural: 'Many young people today spend too much time on social media rather than socialising face to face.'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil satu paragraf (±100 kata) dari artikel berita berbahasa Inggris. Tulis ulang seluruh paragraf dengan makna yang sama tetapi struktur berbeda, tanpa mengulang lebih dari tiga kata kunci berturut-turut. Lalu rekam jawaban Speaking Part 3 tentang topik yang sama dengan dua idiom yang natural.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Konotasi menentukan sikap yang Anda sampaikan, register menentukan kecocokan dengan tugas (akademik untuk Writing, natural untuk Speaking), paraphrase tingkat paragraf mengandalkan perubahan struktur, dan idiom harus dipakai selektif — alami di Speaking, sangat terbatas di Writing.",
+    "checklist": [
+      "Saya bisa membedakan konotasi positif dan negatif pada kata-kata bersinonim",
+      "Saya bisa mengubah bahasa kasual menjadi register akademik untuk Writing",
+      "Saya bisa memparafrase kalimat dan paragraf dengan mengubah struktur, bukan hanya sinonim",
+      "Saya punya beberapa ungkapan idiomatik yang saya pakai dengan natural di Speaking",
+      "Saya tahu idiom mana yang harus dihindari di Writing akademik"
+    ],
+    "applicationTask": "Pilih satu topik (mis. pariwisata massal). (1) Tulis paragraf Task 2 berregister akademik tentangnya. (2) Rekam jawaban Speaking Part 3 berdurasi 1 menit tentang topik yang sama. (3) Bandingkan transkrip rekaman dengan paragraf tertulis: daftar minimal lima perbedaan register yang Anda lakukan dengan sengaja."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-VOCAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which word best expresses the writer's disapproval? 'The council's ____ attempts to regulate street food have alienated local vendors.'" },
+      "options": [
+        { "id": "A", "text": "diligent" },
+        { "id": "B", "text": "heavy-handed" },
+        { "id": "C", "text": "thorough" },
+        { "id": "D", "text": "systematic" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Heavy-handed' berkonotasi negatif (berlebihan, kasar) dan konsisten dengan akibat negatif 'alienated'. Pilihan lain bernada positif atau netral.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-VOCAB-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is most appropriate for an academic essay?" },
+      "options": [
+        { "id": "A", "text": "Loads of cities are trying to get rid of cars in the centre." },
+        { "id": "B", "text": "A growing number of cities are seeking to restrict private vehicles in central areas." },
+        { "id": "C", "text": "Lots of cities wanna kick cars out of downtown, right?" },
+        { "id": "D", "text": "Cities are doing stuff about cars in the centre." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai register akademik ('a growing number of', 'seeking to restrict'). Pilihan lain mengandung bahasa kasual (loads of, get rid of, wanna, stuff).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-VOCAB-002-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Replace the informal phrasal verb with one formal verb: \"The ministry will look into the causes of the outbreak.\"",
+        "instructions": "Tulis satu kata kerja formal saja."
+      },
+      "answerKey": "investigate",
+      "acceptedAnswers": ["examine", "investigate into"],
+      "explanation": "'Look into' (menyelidiki) setara dengan 'investigate' atau 'examine' dalam register formal.",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-VOCAB-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the best paragraph-level paraphrase of the original.",
+        "context": "Original: Because housing in city centres has become so expensive, many young professionals now live in the suburbs and commute long distances."
+      },
+      "options": [
+        { "id": "A", "text": "Because houses in town centres have become so costly, much young professionals now reside in suburbs and travel long distances." },
+        { "id": "B", "text": "Soaring inner-city property prices have pushed a large proportion of young professionals out to the suburbs, resulting in lengthy daily commutes." },
+        { "id": "C", "text": "Young professionals like the suburbs because they enjoy commuting long distances." },
+        { "id": "D", "text": "Housing in city centres is expensive. Young professionals live in the suburbs. They commute." }
+      ],
+      "answerKey": "B",
+      "explanation": "B mengubah struktur (sebab menjadi subjek), kelas kata, dan menambahkan hubungan akibat tanpa mengubah makna. A hanya mengganti sinonim dan salah gramatika ('much'), C mengubah makna, D memecah tanpa menunjukkan hubungan sebab-akibat.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-VOCAB-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which word is the positive-connotation counterpart of 'nosy'?" },
+      "options": [
+        { "id": "A", "text": "inquisitive" },
+        { "id": "B", "text": "intrusive" },
+        { "id": "C", "text": "meddlesome" },
+        { "id": "D", "text": "prying" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Inquisitive' berarti ingin tahu dalam arti positif (suka belajar/bertanya). 'Intrusive', 'meddlesome', dan 'prying' tetap bernada negatif seperti 'nosy'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-VOCAB-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which idiomatic expression is acceptable in an IELTS Writing Task 2 essay?" },
+      "options": [
+        { "id": "A", "text": "Banning cars is a piece of cake for most governments." },
+        { "id": "B", "text": "Tourism can be something of a double-edged sword for small island economies." },
+        { "id": "C", "text": "Raising taxes is like opening a can of worms, you know." },
+        { "id": "D", "text": "The new law is the bee's knees." }
+      ],
+      "answerKey": "B",
+      "explanation": "'A double-edged sword' cukup netral dan analitis untuk tulisan akademik. Idiom lainnya sangat kasual atau disertai filler lisan ('you know').",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-VOCAB-002-Q7",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The writer approves of the developers' plans.",
+        "context": "Developers have unveiled their latest scheme to bulldoze the town's historic market and replace it with yet another soulless shopping complex."
+      },
+      "answerKey": "NO",
+      "explanation": "Kata-kata berkonotasi negatif ('bulldoze', 'yet another', 'soulless') menunjukkan penulis TIDAK setuju. Pernyataan bertentangan dengan pendapat penulis → NO (soal tentang opini penulis memakai YES/NO/NOT GIVEN).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

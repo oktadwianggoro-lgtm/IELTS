@@ -1,0 +1,244 @@
+{
+  "code": "A2-SPEAK-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-SPEAKING",
+  "title": "Pengantar IELTS Speaking Part 1: Struktur Answer + Reason + Example",
+  "level": "A2",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["personal-information", "test-strategy"],
+  "objectives": [
+    "Memahami format dan topik umum IELTS Speaking Part 1",
+    "Menjawab pertanyaan Part 1 dengan struktur Answer + Reason + Example (2-4 kalimat)",
+    "Menghindari jawaban yang terlalu pendek ('Yes.') atau terlalu panjang dan keluar topik",
+    "Memakai frasa sederhana untuk memberi alasan dan contoh secara alami"
+  ],
+  "content": {
+    "explanationId": "**IELTS Speaking Part 1** berlangsung sekitar 4-5 menit. Penguji akan menanyakan hal-hal sehari-hari tentang diri Anda: pekerjaan atau studi, tempat tinggal, hobi, makanan, cuaca, transportasi, dan sebagainya. Pertanyaannya sederhana, misalnya 'Do you like reading?' atau 'What do you usually do at weekends?'. Justru karena sederhana, banyak peserta menjawab terlalu pendek — 'Yes, I do.' — dan kehilangan kesempatan menunjukkan kemampuan bahasa mereka.\n\nPenguji menilai empat kriteria: **Fluency and Coherence** (kelancaran dan keteraturan), **Lexical Resource** (kosakata), **Grammatical Range and Accuracy** (grammar), dan **Pronunciation**. Jawaban satu kata tidak memberi cukup bukti untuk keempatnya. Sebaliknya, jawaban yang terlalu panjang (lebih dari 30 detik) juga tidak dianjurkan di Part 1 karena penguji punya banyak pertanyaan yang harus diselesaikan dan mungkin akan memotong Anda.\n\nSolusinya adalah struktur **A + R + E**:\n1. **Answer** — jawab langsung pertanyaannya: 'Yes, I really enjoy reading.'\n2. **Reason** — beri satu alasan: 'because it helps me relax after work.'\n3. **Example** — beri contoh atau detail konkret: 'For example, I'm reading a detective novel at the moment, and I usually read a chapter before bed.'\nHasilnya adalah jawaban 2-4 kalimat (sekitar 15-25 detik) yang terdengar alami dan lengkap.\n\nVariasikan frasanya agar tidak terdengar seperti hafalan. Untuk alasan: 'because…', 'The main reason is that…', 'I think it's because…'. Untuk contoh: 'For example,…', 'For instance,…', 'Like, last weekend I…', 'Actually, …'. Jika pertanyaannya tentang kebiasaan, gunakan present simple; jika contoh Anda tentang kejadian tertentu, gunakan past simple. Dan yang tak kalah penting: **jawablah dengan jujur dan alami**. Penguji tidak menilai apakah cerita Anda benar, tetapi bahasa yang Anda pakai — jadi jika Anda tidak punya hobi menarik, Anda boleh 'menyederhanakan' kenyataan agar bisa menjawab dengan lancar.",
+    "coreConcept": "Part 1 = 4-5 minutes of questions about familiar topics.\n- Ideal answer: 2-4 sentences (about 15-25 seconds).\n- A + R + E: Answer directly → give a Reason → add an Example/detail.\n- Reason phrases: because…, the main reason is that…, mainly because…\n- Example phrases: for example…, for instance…, actually…, like last week…\n- Avoid one-word answers and long, memorised speeches.",
+    "examples": [
+      {
+        "correct": "Q: Do you like cooking? A: Yes, I do, actually. I find it relaxing because I can forget about my work. For example, on Sundays I usually cook fried rice for my family.",
+        "incorrect": "Q: Do you like cooking? A: Yes.",
+        "reason": "Jawaban satu kata tidak menunjukkan kosakata, grammar, atau kelancaran. Versi benar memakai A + R + E."
+      },
+      {
+        "correct": "Q: Where do you live? A: I live in Depok, which is just south of Jakarta. I like it because it's quieter than the capital, and there are lots of good places to eat near my house.",
+        "incorrect": "Q: Where do you live? A: I live in Depok. Depok is a city. Depok has many people. Depok was founded… (berbicara 2 menit tentang sejarah Depok)",
+        "reason": "Jawaban terlalu panjang dan seperti presentasi. Part 1 membutuhkan jawaban singkat, personal, dan relevan."
+      },
+      {
+        "correct": "Q: Do you prefer tea or coffee? A: I prefer coffee, mainly because it keeps me awake in the morning. I usually have a cup before my first class.",
+        "incorrect": "Q: Do you prefer tea or coffee? A: I prefer coffee because coffee is coffee and I like coffee.",
+        "reason": "Alasan harus memberi informasi baru, bukan mengulang kata yang sama."
+      },
+      {
+        "correct": "Q: Do you enjoy watching films? A: Not really, to be honest. I find it hard to sit still for two hours, so I prefer short videos or series.",
+        "incorrect": "Q: Do you enjoy watching films? A: No. (diam)",
+        "reason": "Jawaban negatif juga boleh — asalkan tetap diberi alasan dan detail."
+      }
+    ],
+    "realWorldExample": "Saat berkenalan dengan rekan kerja baru dari luar negeri, mereka akan bertanya 'So, what do you do in your free time?'. Jawaban seperti 'I play badminton, mostly because it's popular here and it's a good way to stay fit. Actually, I'm playing with some friends this Saturday.' membuat percakapan berlanjut dengan alami — persis yang diharapkan di Part 1.",
+    "ieltsExample": "Contoh topik Part 1 (orisinal): Topic 'Weekends' — 'What do you usually do at weekends?', 'Did you do anything special last weekend?', 'Do you prefer to stay at home or go out at weekends?'. Jawaban A+R+E untuk pertanyaan ketiga: 'I usually prefer staying at home, because my weekdays are really busy. For example, last Saturday I just watched a series and slept a lot — it was perfect!'",
+    "tables": [
+      {
+        "title": "Struktur A + R + E",
+        "headers": ["Bagian", "Fungsi", "Frasa berguna", "Contoh (Q: Do you like music?)"],
+        "rows": [
+          ["Answer", "Jawab langsung", "Yes, definitely. / Not really. / It depends.", "Yes, definitely."],
+          ["Reason", "Beri alasan", "because… / mainly because… / the main reason is that…", "It helps me concentrate when I study."],
+          ["Example", "Beri detail konkret", "For example,… / For instance,… / Actually,…", "For example, I always listen to lo-fi music when I do my assignments."]
+        ]
+      },
+      {
+        "title": "Topik Part 1 yang sering muncul + kosakata kunci",
+        "headers": ["Topik", "Kosakata kunci"],
+        "rows": [
+          ["Work / Study", "major in, part-time, colleague, assignment, deadline"],
+          ["Hometown", "located in, crowded, peaceful, famous for, traditional"],
+          ["Free time / Hobbies", "relax, keen on, spend time, hang out, get into"],
+          ["Food", "spicy, home-cooked, street food, healthy, dish"],
+          ["Transport", "commute, traffic jam, public transport, convenient"],
+          ["Weather", "humid, rainy season, dry season, mild"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab 'Yes' atau 'No' saja, lalu diam.",
+        "correction": "Tambahkan minimal satu alasan dan satu detail.",
+        "note": "Banyak pelajar Indonesia terbiasa menjawab singkat agar sopan atau takut salah. Di IELTS, jawaban singkat justru merugikan."
+      },
+      {
+        "mistake": "I am study at university. / I am work in a bank.",
+        "correction": "I study at university. / I work in a bank. / I'm studying… (sementara)",
+        "note": "Bahasa Indonesia 'saya sedang kuliah' diterjemahkan menjadi 'I am study'. Pilih present simple (study) atau present continuous (am studying), jangan dicampur."
+      },
+      {
+        "mistake": "Menghafal jawaban panjang dan mengucapkannya seperti membaca.",
+        "correction": "Siapkan ide dan kosakata, bukan kalimat hafalan; ucapkan dengan alami.",
+        "note": "Penguji terlatih mengenali jawaban hafalan; nilai bisa diturunkan karena dianggap tidak spontan."
+      },
+      {
+        "mistake": "Mengulang pertanyaan secara penuh: 'Do I like reading? Yes, I like reading because I like reading books.'",
+        "correction": "Mulai langsung: 'Yes, quite a lot, actually. I find it relaxing…'",
+        "note": "Mengulang pertanyaan membuang waktu dan menunjukkan kosakata terbatas."
+      }
+    ],
+    "strategy": "1. Dengarkan kata kunci dan tense pertanyaan (Do you…? = kebiasaan; Did you…? = masa lalu).\n2. Jawab langsung di kalimat pertama (Yes/No/It depends + pendapat).\n3. Tambahkan satu alasan dengan 'because/mainly because'.\n4. Tambahkan satu contoh pribadi atau detail dengan 'For example/Actually'.\n5. Berhenti setelah 2-4 kalimat (15-25 detik) — biarkan penguji bertanya lagi.\n6. Jika tidak mendengar pertanyaan, katakan 'Sorry, could you repeat the question, please?' (boleh di Part 1).\n7. Latih setiap hari 5 pertanyaan dari topik berbeda sambil merekam suara Anda.",
+    "guidedPractice": [
+      {
+        "prompt": "Jawab dengan A + R + E: 'Do you like your hometown?'",
+        "hint": "A: Yes, I do. R: because it's peaceful / the food is great. E: For example, there's a night market near my house…"
+      },
+      {
+        "prompt": "Jawab dengan A + R + E: 'Do you work or are you a student?'",
+        "hint": "A: I'm a student. R: I'm studying accounting because… E: Right now I'm working on…"
+      },
+      {
+        "prompt": "Ubah jawaban pendek ini menjadi jawaban lengkap: 'Q: Do you like rainy days? A: No.'",
+        "hint": "Not really, because… For example, last week the traffic was terrible when…"
+      },
+      {
+        "prompt": "Beri jawaban 'It depends' untuk: 'Do you prefer to study in the morning or at night?'",
+        "hint": "It depends. If I have class, I study at night because… but at weekends I prefer…"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis jawaban A + R + E untuk 5 pertanyaan: hometown, food, weekends, music, transport.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam diri Anda menjawab 6 pertanyaan Part 1 tanpa persiapan. Hitung durasi setiap jawaban; targetkan 15-25 detik.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Untuk setiap jawaban yang direkam, tuliskan transkripnya dan tandai A, R, E. Perbaiki bagian yang hilang dan rekam ulang.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Latihan berpasangan: teman mengajukan 10 pertanyaan Part 1 acak dari 4 topik berbeda. Jawab semuanya tanpa jeda panjang, lalu minta teman menilai apakah setiap jawaban punya alasan dan contoh.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Speaking Part 1 berisi pertanyaan sederhana tentang kehidupan sehari-hari. Jawablah dengan struktur Answer + Reason + Example dalam 2-4 kalimat (15-25 detik), gunakan frasa alasan dan contoh yang bervariasi, dan hindari jawaban satu kata maupun jawaban hafalan yang panjang.",
+    "checklist": [
+      "Saya tahu topik-topik umum Speaking Part 1",
+      "Saya bisa menjawab dengan Answer + Reason + Example",
+      "Jawaban saya berdurasi sekitar 15-25 detik",
+      "Saya bisa menjawab negatif atau 'it depends' dengan alasan yang jelas"
+    ],
+    "applicationTask": "Selama 7 hari, rekam satu topik Part 1 setiap hari (3 pertanyaan per topik) dengan struktur A + R + E. Di hari ke-7, dengarkan rekaman hari pertama dan terakhir, lalu catat perbedaan kelancaran dan panjang jawaban Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-SPEAK-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Question: 'Do you like walking?' Which is the best Part 1 answer?" },
+      "options": [
+        { "id": "A", "text": "Yes." },
+        { "id": "B", "text": "Yes, quite a lot, because it helps me clear my head. For example, I often walk around the park near my house after dinner." },
+        { "id": "C", "text": "Walking is an activity that humans have done for thousands of years, and in history…" },
+        { "id": "D", "text": "Do I like walking? Yes, I like walking because I like walking." }
+      ],
+      "answerKey": "B",
+      "explanation": "Opsi B memakai A + R + E dengan panjang yang pas. A terlalu pendek, C keluar topik dan seperti presentasi, D mengulang kata tanpa informasi baru.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-SPEAK-001-Q2",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the parts in A + R + E order: (A) For instance, I always buy fresh vegetables at the morning market. (B) Yes, I do. (C) because home-cooked food is healthier and cheaper.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C."
+      },
+      "answerKey": "B-C-A",
+      "acceptedAnswers": ["BCA", "B, C, A", "B C A"],
+      "explanation": "Answer (B: Yes, I do) → Reason (C: because…) → Example (A: For instance…).",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-SPEAK-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "About how long should a typical Speaking Part 1 answer be?" },
+      "options": [
+        { "id": "A", "text": "1-2 seconds" },
+        { "id": "B", "text": "About 15-25 seconds" },
+        { "id": "C", "text": "About 2 minutes" },
+        { "id": "D", "text": "As long as possible" }
+      ],
+      "answerKey": "B",
+      "explanation": "Jawaban Part 1 idealnya 2-4 kalimat, sekitar 15-25 detik: cukup untuk menunjukkan kemampuan, tetapi tidak terlalu panjang.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-SPEAK-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I am study English at a language centre.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I study English at a language centre.",
+      "acceptedAnswers": ["I am studying English at a language centre.", "I'm studying English at a language centre.", "I study English at a language centre"],
+      "explanation": "'Am' tidak boleh diikuti kata kerja bentuk dasar. Pilih present simple 'I study' atau present continuous 'I am studying'.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-SPEAK-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Q: 'Do you like shopping?' A: 'Not really. The main reason is ____ I don't like crowded places.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "that",
+      "explanation": "Frasa alasan yang benar: 'The main reason is that + clause'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-SPEAK-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Answer: 'Yes, I love it. I go every weekend.' Which part of A + R + E is missing?"
+      },
+      "options": [
+        { "id": "A", "text": "Answer" },
+        { "id": "B", "text": "Reason" },
+        { "id": "C", "text": "Example/detail" },
+        { "id": "D", "text": "Nothing is missing" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Yes, I love it' adalah Answer dan 'I go every weekend' adalah detail. Tidak ada alasan (because…) mengapa ia menyukainya.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-SPEAK-001-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "You didn't hear the examiner's question clearly. Complete the polite request: 'Sorry, could you ____ the question, please?'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "repeat",
+      "explanation": "Di Part 1 Anda boleh meminta penguji mengulang pertanyaan: 'Could you repeat the question, please?'",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

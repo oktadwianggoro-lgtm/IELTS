@@ -1,0 +1,243 @@
+{
+  "code": "C1-SPEAK-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-SPEAKING",
+  "title": "Part 3 Mastery: Analysing, Evaluating & Speculating on Abstract Questions",
+  "level": "C1_ENRICHMENT",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Mengenali tiga fungsi utama pertanyaan Part 3: analisis (why/how), evaluasi (is it good/fair/effective), dan spekulasi (what will/might happen)",
+    "Mengembangkan jawaban 4-6 kalimat dengan struktur fleksibel, bukan template kaku",
+    "Menyajikan pandangan berimbang dan bergeser dari level personal ke level masyarakat",
+    "Menggunakan bahasa hipotetis dan spekulatif secara akurat (would, might well, it's conceivable that, if… were to…)"
+  ],
+  "content": {
+    "explanationId": "Part 3 adalah bagian Speaking yang paling menentukan untuk band 7 ke atas. Setelah Part 2 tentang pengalaman pribadi, penguji mengajak Anda berdiskusi tentang **isu yang lebih abstrak dan umum** terkait topik yang sama. Misalnya, setelah 'Describe a book you enjoyed', Part 3 bisa bertanya 'Why do you think fewer young people read for pleasure?' atau 'Will printed books disappear in the future?'. Penguji menilai apakah Anda bisa berpikir dan berbicara secara analitis, bukan sekadar bercerita.\n\nPertanyaan Part 3 biasanya memiliki salah satu dari tiga fungsi:\n- **Analisis** (Why…? How does…? What factors…?): jelaskan sebab, mekanisme, atau perbedaan. Kunci: beri lebih dari satu faktor dan tunjukkan hubungan antar faktor.\n- **Evaluasi** (Is it a good thing…? Do you think it's fair…? How effective…?): timbang kelebihan dan kekurangan, lalu ambil sikap. Kunci: 'It depends' boleh, asalkan Anda menjelaskan bergantung pada APA, lalu tetap memberikan penilaian.\n- **Spekulasi** (What will happen…? How might… change? What would happen if…?): bayangkan masa depan atau situasi hipotetis. Kunci: bahasa modal dan conditional yang tepat, serta alasan di balik prediksi.\n\n**Pergeseran level** adalah ciri jawaban band 7+. Jawaban Part 3 sebaiknya tidak terjebak pada pengalaman pribadi ('I like reading because…'). Bergeraklah ke level umum: 'people in general', 'younger generations', 'in many societies', 'from the government's perspective'. Contoh pribadi boleh dipakai sebagai ilustrasi singkat, tetapi bukan inti jawaban.\n\nStruktur yang fleksibel (bukan template kaku) bisa dirangkum sebagai: **Answer → Reason/Analysis → Example or Contrast → Wrap-up/Nuance.** Misalnya: (1) jawaban langsung; (2) satu-dua alasan dengan penjelasan; (3) contoh konkret atau sudut pandang lain ('Having said that…'); (4) penutup yang bernuansa ('So on balance, I'd say…'). Hindari menghafal frasa pembuka yang sama untuk setiap jawaban ('That's a very interesting question…') — penguji langsung mengenali hafalan.\n\n**Bahasa spekulatif dan hipotetis** sangat dihargai karena menunjukkan range gramatikal: 'It's quite likely that…', 'I'd imagine that…', 'There's a good chance that…', 'If governments were to…, we might see…', 'Had social media not existed, I suspect…'. Pastikan tense-nya konsisten: second conditional (were/past + would) untuk situasi hipotetis sekarang/masa depan, third conditional untuk masa lalu yang tidak terjadi.",
+    "coreConcept": "Part 3 question functions:\n- ANALYSE (Why/How/What factors) → causes, mechanisms, connections between factors\n- EVALUATE (Is it good/fair/effective?) → weigh both sides → take a stance ('It depends on X, but on balance…')\n- SPECULATE (What will/might/would…?) → modals + conditionals + reasoning\nFlexible answer shape: Answer → Reason/Analysis → Example or Contrast → Nuanced wrap-up\nShift level: personal → general (people in general, many societies, from a policy perspective)\nSpeculative language: I'd imagine | there's a good chance | it's conceivable that | might well | if X were to…, Y would…",
+    "examples": [
+      {
+        "correct": "Q: Why do fewer young people read books for pleasure? A: 'I think it's largely about competition for attention. Short videos and social feeds are designed to reward you instantly, whereas a novel asks you to invest time before it pays off. On top of that, schools often present reading as a test-driven chore, so it becomes associated with pressure rather than enjoyment. That said, I'm not sure the decline is as dramatic as people claim — audiobooks and e-readers have arguably changed how young people read, not whether they read.'",
+        "incorrect": "A: 'Because they like phone. I also like phone. I read book sometimes but not often because I am busy.'",
+        "reason": "Jawaban baik menganalisis dua sebab yang saling terkait, berpindah ke level umum, dan menambahkan nuansa. Jawaban lemah terlalu pendek, personal, dan tanpa analisis."
+      },
+      {
+        "correct": "Q: Is it fair that famous athletes earn so much more than nurses? A: 'It depends on how you define fair. In market terms, athletes generate huge revenues, so their pay reflects that. But if we're talking about social value, it's hard to justify — a nurse's work arguably matters far more to everyday life. So on balance I'd say it's economically logical but morally questionable.'",
+        "incorrect": "A: 'It depends. Some people think it is fair, some people think it is not fair. Everyone has different opinions.'",
+        "reason": "'It depends' harus diikuti penjelasan bergantung pada apa, dan diakhiri dengan penilaian. Jawaban lemah menghindari mengambil sikap."
+      },
+      {
+        "correct": "Q: How might cities change in the next fifty years? A: 'I'd imagine they'll become far more vertical, given how scarce land is. There's also a good chance that private car ownership will decline if autonomous public vehicles become reliable. If that were to happen, a lot of space currently used for parking could be turned into green areas.'",
+        "incorrect": "A: 'Cities will have more buildings. If cars will be automatic, there will be more parks.'",
+        "reason": "Spekulasi baik memakai modal yang bervariasi dan conditional yang benar ('If that were to happen… could'). Versi lemah memakai 'will' di klausa 'if' dan tanpa alasan."
+      }
+    ],
+    "realWorldExample": "Dalam seminar universitas atau wawancara kerja, Anda sering ditanya 'What do you think are the main challenges facing this industry?' atau 'Where do you see this field in ten years?'. Kemampuan menganalisis, mengevaluasi, dan berspekulasi secara terstruktur — sambil tetap terdengar spontan — adalah keterampilan yang sama yang diuji di Part 3.",
+    "ieltsExample": "Part 2: 'Describe a time you used technology to solve a problem.' Part 3: (1) 'Why are some older people reluctant to adopt new technology?' (analisis) (2) 'Do you think governments should make all public services available online?' (evaluasi) (3) 'What kinds of jobs might disappear because of artificial intelligence?' (spekulasi). Setiap jawaban idealnya 30-60 detik.",
+    "tables": [
+      {
+        "title": "Fungsi pertanyaan Part 3 dan bahasa yang cocok",
+        "headers": ["Fungsi", "Bentuk pertanyaan", "Bahasa berguna"],
+        "rows": [
+          ["Analisis", "Why…? How does…? What factors…?", "One key factor is… / This is partly because… / Another reason, which ties in with that, is…"],
+          ["Perbandingan", "How is X different from Y? Compared with the past…?", "Whereas in the past…, nowadays… / The main distinction lies in…"],
+          ["Evaluasi", "Is it good…? Is it fair…? How effective…?", "On the one hand… but… / It depends on… / On balance, I'd say…"],
+          ["Spekulasi", "What will…? How might…? What would happen if…?", "I'd imagine… / There's a good chance… / If X were to…, Y would…"],
+          ["Solusi", "What could be done…? How can…?", "One possible approach would be… / It might be worth…"]
+        ]
+      },
+      {
+        "title": "Dari level personal ke level umum",
+        "headers": ["Personal (hindari sebagai inti)", "Umum (band 7+)"],
+        "rows": [
+          ["I don't read much.", "Reading habits among younger people seem to have shifted."],
+          ["My parents can't use apps.", "Older generations often lack the confidence to experiment with new technology."],
+          ["I think it's expensive for me.", "For many low-income households, the cost is prohibitive."],
+          ["In my city there is traffic.", "Most rapidly growing cities struggle with congestion."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memulai setiap jawaban dengan 'That's a very interesting question' atau 'Well, in my opinion, I think…'.",
+        "correction": "Langsung jawab, atau gunakan pembuka yang bervariasi dan relevan ('I'd say it's mainly…', 'It's hard to say, but…').",
+        "note": "Banyak kursus mengajarkan frasa pembuka hafalan; penguji mengenalinya dan itu tidak menambah skor."
+      },
+      {
+        "mistake": "If people will use AI more, many jobs will disappear.",
+        "correction": "If people use AI more, many jobs will disappear. / If AI were to become more widespread, many jobs would disappear.",
+        "note": "Jangan pakai 'will' di klausa 'if'. Pelajar Indonesia menerjemahkan 'Jika orang akan…' secara langsung."
+      },
+      {
+        "mistake": "Menjawab Part 3 hanya dengan pengalaman pribadi seperti di Part 1.",
+        "correction": "Gunakan pengalaman pribadi hanya sebagai contoh singkat; fokus pada analisis umum.",
+        "note": "Kebiasaan dari Part 1-2 terbawa; penguji ingin melihat kemampuan berpikir abstrak."
+      },
+      {
+        "mistake": "Menjawab 'It depends' lalu berhenti, atau tidak pernah mengambil sikap.",
+        "correction": "Sebutkan bergantung pada apa, jelaskan kedua kondisi, lalu beri penilaian akhir ('On balance…').",
+        "note": "Budaya menghindari konflik membuat pelajar enggan mengambil posisi, padahal Part 3 menghargai opini yang beralasan."
+      }
+    ],
+    "strategy": "1. Dengarkan kata tanya dan identifikasi fungsi: analisis, evaluasi, atau spekulasi (2 detik dalam kepala).\n2. Beri jawaban langsung di kalimat pertama — penguji ingin tahu posisi Anda.\n3. Kembangkan dengan satu-dua alasan yang DIJELASKAN, bukan hanya disebut.\n4. Tambahkan contoh konkret atau sudut pandang lain ('That said…', 'Admittedly…').\n5. Tutup dengan penilaian bernuansa ('So overall…', 'I suppose it comes down to…').\n6. Jika tidak tahu banyak tentang topik, jangan diam: berspekulasi secara logis ('I've never really thought about it, but I'd guess that…').\n7. Latihan: rekam jawaban 45 detik untuk 3 pertanyaan per hari (satu per fungsi), dengarkan, dan catat apakah Anda berpindah ke level umum.",
+    "guidedPractice": [
+      {
+        "prompt": "Identifikasi fungsi pertanyaan: 'Do you think it's right that children are given homework at weekends?'",
+        "hint": "'Is it right' → evaluasi. Timbang dua sisi lalu ambil sikap."
+      },
+      {
+        "prompt": "Ubah jawaban personal ke level umum: 'I don't cook because I'm busy and food delivery is easy.'",
+        "hint": "'Many young urban professionals…', 'The convenience of delivery apps…'."
+      },
+      {
+        "prompt": "Perbaiki kalimat spekulasi: 'If the government will ban cars in the city centre, the air will be more clean.'",
+        "hint": "If the government banned/were to ban…, the air would be cleaner."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis lima kalimat spekulasi tentang masa depan pendidikan dengan lima ungkapan berbeda (I'd imagine, there's a good chance, might well, it's conceivable that, if… were to…).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban 45-60 detik untuk: 'Why do people in cities often feel lonely despite being surrounded by others?' Dengarkan dan cek: apakah ada minimal dua sebab yang dijelaskan dan satu nuansa?",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman bertindak sebagai penguji dan ajukan enam pertanyaan Part 3 acak (dua analisis, dua evaluasi, dua spekulasi) tentang topik 'work and technology'. Rekam, lalu nilai diri Anda: berapa jawaban yang mengambil sikap jelas, berpindah ke level umum, dan memakai bahasa spekulatif dengan benar?",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Part 3 menguji kemampuan analisis (why/how), evaluasi (good/fair/effective), dan spekulasi (future/hypothetical). Jawaban band 7+ langsung, dikembangkan dengan alasan yang dijelaskan, berpindah dari level personal ke level umum, menyertakan nuansa atau sudut pandang lain, dan memakai bahasa spekulatif serta conditional dengan akurat.",
+    "checklist": [
+      "Saya bisa mengenali apakah pertanyaan Part 3 meminta analisis, evaluasi, atau spekulasi",
+      "Saya memberi jawaban langsung lalu mengembangkannya dengan alasan dan contoh",
+      "Saya bisa berpindah dari pengalaman pribadi ke pernyataan umum",
+      "Saya bisa memakai 'It depends' secara produktif dan tetap mengambil sikap",
+      "Saya bisa berspekulasi dengan modal dan conditional yang benar"
+    ],
+    "applicationTask": "Pilih tiga topik Part 2 yang umum (buku, teknologi, perjalanan). Untuk masing-masing, tulis tiga pertanyaan Part 3 (analisis, evaluasi, spekulasi) dan rekam jawaban Anda. Transkripsikan satu jawaban dan tandai: kalimat jawaban langsung, alasan, contoh, nuansa, dan bahasa spekulatif."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-SPEAK-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "'What would happen if all university courses were taught online?' What function does this question mainly test?" },
+      "options": [
+        { "id": "A", "text": "Describing a personal experience" },
+        { "id": "B", "text": "Speculating about a hypothetical situation" },
+        { "id": "C", "text": "Comparing the past and present" },
+        { "id": "D", "text": "Giving factual information" }
+      ],
+      "answerKey": "B",
+      "explanation": "'What would happen if…were…' adalah pertanyaan hipotetis yang menuntut spekulasi dengan second conditional.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-SPEAK-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Q: 'Is it a good idea for companies to let employees work from home permanently?' Which answer is most likely to score Band 7+?" },
+      "options": [
+        { "id": "A", "text": "Yes, it is good. I like working from home because I can sleep more." },
+        { "id": "B", "text": "It depends. Some people like it and some people don't like it." },
+        { "id": "C", "text": "Largely, yes — it cuts commuting time and gives people more control over their day. The catch is that junior staff can miss out on informal learning from colleagues, so I'd say a hybrid model is probably the most sensible compromise." },
+        { "id": "D", "text": "That's a very interesting question. Working from home is a very interesting topic nowadays." }
+      ],
+      "answerKey": "C",
+      "explanation": "C mengambil sikap, menjelaskan alasan, mengakui kelemahan dengan sudut pandang lain, dan menutup dengan penilaian bernuansa. A terlalu personal, B menghindar, D hanya filler.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-SPEAK-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"If governments will invest more in public transport, fewer people would drive.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki (gunakan second conditional)."
+      },
+      "answerKey": "If governments invested more in public transport, fewer people would drive.",
+      "acceptedAnswers": [
+        "If governments were to invest more in public transport, fewer people would drive.",
+        "If governments invested more in public transport fewer people would drive.",
+        "Were governments to invest more in public transport, fewer people would drive."
+      ],
+      "explanation": "Second conditional: If + past simple (invested) / were to + V, … would + V. 'Will' tidak dipakai di klausa 'if'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-SPEAK-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence best moves an answer from the personal to the general level?" },
+      "options": [
+        { "id": "A", "text": "I never watch the news because it's boring." },
+        { "id": "B", "text": "My father watches the news every night." },
+        { "id": "C", "text": "Younger audiences increasingly get their news from social media rather than traditional broadcasts." },
+        { "id": "D", "text": "I sometimes read news on my phone." }
+      ],
+      "answerKey": "C",
+      "explanation": "C membahas pola di masyarakat ('younger audiences', 'increasingly'), sesuai tuntutan analitis Part 3. Pilihan lain bersifat pengalaman pribadi.",
+      "topics": ["media"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-SPEAK-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "I'd say the price is the main barrier. That ____, I suspect cultural habits also play a part.",
+        "instructions": "Isi dengan satu kata untuk menambahkan nuansa/kontras."
+      },
+      "answerKey": "said",
+      "explanation": "'That said,' adalah penanda kontras alami di Speaking untuk menambahkan sudut pandang lain setelah poin utama.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-SPEAK-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Q: 'Why do some people distrust scientists?' Which response shows the strongest ANALYSIS?" },
+      "options": [
+        { "id": "A", "text": "Because some people are not smart." },
+        { "id": "B", "text": "Partly because scientific advice sometimes changes as new evidence emerges, which can look like inconsistency to the public; and partly because complex findings are often oversimplified in the media." },
+        { "id": "C", "text": "I trust scientists. My cousin is a scientist and she is very nice." },
+        { "id": "D", "text": "Scientists are people who do science in laboratories." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memberi dua sebab dan menjelaskan mekanismenya (perubahan saran → tampak tidak konsisten; penyederhanaan media). A menghakimi tanpa analisis, C personal, D tidak menjawab.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-SPEAK-001-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Make this prediction more tentative and natural: \"Robots will replace all teachers.\"\nBegin: There's a chance that …",
+        "instructions": "Tulis kalimat lengkap dengan hedging yang membuatnya lebih realistis."
+      },
+      "answerKey": "There's a chance that robots might take over some aspects of teaching.",
+      "acceptedAnswers": [
+        "There's a chance that robots might replace some teachers.",
+        "There's a chance that robots could replace some teachers.",
+        "There's a chance that robots will replace some teachers.",
+        "There's a chance that robots could take over some aspects of teaching.",
+        "There's a chance that robots might replace some teaching roles."
+      ],
+      "explanation": "Spekulasi yang baik menghindari klaim absolut ('all') dan memakai hedging ('there's a chance', 'might/could', 'some'). Jawaban lain dengan makna serupa juga dapat diterima oleh pengajar.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

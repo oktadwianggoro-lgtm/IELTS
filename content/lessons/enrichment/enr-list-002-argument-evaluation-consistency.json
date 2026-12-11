@@ -1,0 +1,245 @@
+{
+  "code": "ENR-LIST-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-LISTENING",
+  "title": "Evaluasi Argumen & Implikasi + Strategi Konsistensi 38-40/40",
+  "level": "C1_ENRICHMENT",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["ENR-LIST-001"],
+  "topics": ["academic-discussion", "test-strategy"],
+  "objectives": [
+    "Menangkap sikap, evaluasi, dan implikasi pembicara yang tidak dinyatakan secara langsung",
+    "Membedakan fakta, opini, dan saran dalam diskusi dan kuliah akademik",
+    "Menerapkan sistem pengecekan akhir (ejaan, plural, word limit, transfer) untuk menghilangkan kehilangan poin yang tidak perlu"
+  ],
+  "content": {
+    "explanationId": "Untuk band 8.5-9 di Listening, Anda perlu sekitar 37-40 jawaban benar dari 40 (konversi pastinya bisa sedikit berbeda antarversi tes). Artinya, margin kesalahan hanya 1-3 soal. Pada level ini, kandidat jarang salah karena tidak mengerti audio; mereka kehilangan poin karena dua hal: **(1) soal yang menguji sikap atau implikasi**, dan **(2) kesalahan teknis** seperti ejaan, plural, atau melebihi batas kata.\n\nSoal sikap dan implikasi muncul terutama di Section 3 dan 4: 'What is the lecturer's view of...?', 'What does the tutor imply about...?', 'Why does the speaker mention...?'. Jawabannya jarang diucapkan secara eksplisit. Anda harus menangkap **evaluasi tersirat** melalui:\n- **Hedging dan intensitas** — 'It's a promising start' (positif tapi hati-hati) berbeda dari 'It's a breakthrough' (sangat positif).\n- **Concession** — 'The method is cheap, admittedly, but the results are hard to replicate' → sikap akhir negatif.\n- **Fungsi contoh** — 'Why does the speaker mention the Dutch case?' Biasanya untuk mendukung, membantah, atau mengilustrasikan poin tertentu; tanyakan 'poin apa yang dibuktikan contoh ini?'.\n- **Nada dan intonasi** — 'Well... it's certainly ambitious' dengan jeda dan nada turun sering menyiratkan keraguan.\n\nBagian kedua lesson ini adalah **konsistensi teknis**. Pada skor 38-40, satu huruf yang salah sama berharganya dengan satu soal sulit yang terjawab benar. Kesalahan teknis yang paling umum:\n- **Ejaan** — kata yang dieja oleh pembicara di Section 1 jarang salah, tetapi kata biasa seperti 'accommodation', 'environment', 'government', 'necessary' sering salah karena terburu-buru.\n- **Plural** — 'two bedroom' vs 'two bedrooms'; jika audio dan tata bahasa menunjukkan jamak, 's' wajib.\n- **Word limit** — 'NO MORE THAN TWO WORDS' berarti 'the main library' (3 kata) salah meskipun isinya benar.\n- **Transfer** — di tes kertas, salah baris saat menyalin ke answer sheet bisa menggeser banyak jawaban sekaligus. Di tes komputer, pastikan setiap kotak terisi.\n\nKandidat yang konsisten di 39-40 tidak lebih 'pintar' dari kandidat 36-37; mereka punya **rutinitas pengecekan** yang dijalankan setiap kali tanpa berpikir. Rutinitas ini yang akan Anda bangun di lesson ini.",
+    "coreConcept": "Two routes to lost marks at band 8+: inferred attitude/implication questions and technical slips.\n- Attitude: listen for hedging (promising, encouraging, somewhat), concession (admittedly..., but), and the PURPOSE of examples (support / challenge / illustrate).\n- Technical routine for every gap answer: (1) word limit, (2) spelling, (3) singular/plural agrees with the gap's grammar, (4) number/date format, (5) correct question number.\n- Never leave a blank: an educated guess costs nothing.",
+    "examples": [
+      {
+        "correct": "Lecturer: 'The pilot scheme was, admittedly, inexpensive to run, but the drop-out rate makes me question whether it's worth expanding.' Lecturer's view: doubtful about expansion",
+        "incorrect": "Lecturer's view: enthusiastic because it is cheap",
+        "reason": "'Admittedly' memperkenalkan concession; sikap utama ada setelah 'but'. Pembicara meragukan perluasan program."
+      },
+      {
+        "correct": "Gap: 'The students need to bring two ____.' Audio: 'You'll need a couple of reference letters.' Answer: reference letters",
+        "incorrect": "Answer: reference letter",
+        "reason": "'Two' dan 'a couple of' menuntut bentuk jamak. Tanpa 's', jawaban dianggap salah."
+      },
+      {
+        "correct": "Instruction: NO MORE THAN TWO WORDS. Audio: 'It's held in the old library building.' Answer: old library",
+        "incorrect": "Answer: the old library building",
+        "reason": "Jawaban empat kata melebihi batas. Pilih inti informasi yang sesuai dengan kalimat soal."
+      },
+      {
+        "correct": "Tutor: 'Your literature review is thorough — perhaps a little too thorough for a 3,000-word paper.' Implication: it should be shortened",
+        "incorrect": "Implication: it is excellent and needs no change",
+        "reason": "Pujian diikuti 'perhaps a little too...' adalah kritik halus. Implikasinya, bagian itu perlu dipersingkat."
+      }
+    ],
+    "realWorldExample": "Dalam rapat penelitian, profesor berkata: 'It's an interesting idea. I wonder whether the sample is big enough.' Mahasiswa yang hanya mendengar 'interesting idea' akan merasa ide itu disetujui, padahal profesor sebenarnya meminta ukuran sampel yang lebih besar. Kemampuan menangkap implikasi ini penting untuk studi lanjut di luar negeri.",
+    "ieltsExample": "Section 4 soal multiple choice: 'Why does the lecturer mention the city of Curitiba?' Opsi: (A) to show a failed policy, (B) to illustrate a low-cost transport solution, (C) to compare climates. Audio: 'Curitiba is often cited — and rightly so — because it achieved rapid transit without the expense of an underground system.' Jawaban: B. Frasa 'and rightly so' menunjukkan evaluasi positif, dan 'without the expense' menjelaskan fungsi contoh.",
+    "tables": [
+      {
+        "title": "Bahasa evaluasi: kekuatan sikap pembicara",
+        "headers": ["Sikap", "Frasa yang sering dipakai", "Interpretasi"],
+        "rows": [
+          ["Sangat positif", "a real breakthrough, compelling, convincingly", "Mendukung penuh"],
+          ["Positif hati-hati", "promising, encouraging, a step in the right direction", "Mendukung dengan reservasi"],
+          ["Netral/ragu", "it remains to be seen, I'm not entirely convinced, it's debatable", "Belum yakin"],
+          ["Kritik halus", "somewhat limited, a little too..., I wonder whether...", "Ada masalah yang perlu diperbaiki"],
+          ["Negatif", "flawed, misleading, hard to justify", "Menolak"]
+        ]
+      },
+      {
+        "title": "Rutinitas pengecekan teknis per jawaban isian",
+        "headers": ["Cek", "Pertanyaan", "Contoh kesalahan"],
+        "rows": [
+          ["Word limit", "Apakah jumlah kata ≤ batas? (angka dihitung sesuai instruksi)", "'the city centre' untuk ONE WORD"],
+          ["Ejaan", "Apakah kata umum dieja benar?", "acommodation, enviroment, goverment"],
+          ["Plural", "Apakah kalimat soal menuntut jamak?", "'several workshop'"],
+          ["Format", "Apakah tanggal/angka/waktu jelas?", "'3' vs '3 pm' saat soal menanyakan waktu"],
+          ["Nomor soal", "Apakah jawaban berada di nomor yang benar?", "Jawaban 23 ditulis di baris 24"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menganggap pujian di awal kalimat sebagai sikap akhir pembicara.",
+        "correction": "Dengarkan sampai akhir: 'It's well-written, but...' atau 'perhaps a little too...' mengubah evaluasi.",
+        "note": "Dalam budaya komunikasi Indonesia, kritik sering disampaikan tidak langsung juga, tetapi pelajar cenderung fokus pada kata positif pertama dalam bahasa asing."
+      },
+      {
+        "mistake": "Menghilangkan 's' karena Bahasa Indonesia tidak menandai jamak secara morfologis: 'three main factor'.",
+        "correction": "three main factors",
+        "note": "Di level band 8+, kesalahan plural adalah sumber kehilangan poin teknis yang paling sering bagi penutur Indonesia."
+      },
+      {
+        "mistake": "Menulis lebih dari batas kata karena ingin 'lengkap': 'a very large car park' untuk NO MORE THAN TWO WORDS.",
+        "correction": "car park (atau 'large car park' jika batasnya tiga kata)",
+        "note": "Jawaban yang lebih lengkap tidak memberi poin tambahan; melebihi batas justru membuat jawaban salah."
+      },
+      {
+        "mistake": "Mengosongkan soal yang terlewat.",
+        "correction": "Selalu isi dengan tebakan terbaik berdasarkan konteks dan tata bahasa soal.",
+        "note": "Tidak ada pengurangan nilai untuk jawaban salah di IELTS."
+      }
+    ],
+    "strategy": "1. Saat preview soal evaluasi ('view', 'opinion', 'imply', 'why mention'), tandai dengan simbol khusus agar Anda fokus pada nada dan concession.\n2. Untuk 'Why does the speaker mention X?', tanyakan: poin apa yang sedang dibahas sebelum dan sesudah X?\n3. Untuk setiap gap-fill, prediksi bentuk kata (noun tunggal/jamak, angka, adjective) sebelum audio dimulai.\n4. Setelah setiap section, jalankan rutinitas 5 cek: word limit, ejaan, plural, format, nomor soal.\n5. Di akhir tes, gunakan waktu sisa untuk memeriksa ejaan kata-kata umum yang Anda tahu sering salah (simpan daftar pribadi).\n6. Isi semua soal kosong dengan tebakan yang masuk akal secara tata bahasa.",
+    "guidedPractice": [
+      {
+        "prompt": "Audio: 'The new timetable is, on the whole, an improvement, though I'd question the decision to cut the Friday tutorials.' Apa sikap pembicara terhadap timetable baru?",
+        "hint": "Ada dua bagian: penilaian umum dan satu keberatan spesifik."
+      },
+      {
+        "prompt": "Soal: 'Visitors should leave their ____ at the reception.' (ONE WORD). Audio: 'Please drop off any bags or rucksacks at reception.' Tulis jawaban yang benar dan jelaskan pilihan bentuknya.",
+        "hint": "Satu kata, dan 'any bags' menunjukkan jamak."
+      },
+      {
+        "prompt": "Audio: 'Researchers in Norway tried a similar approach in the 1990s, and it failed for exactly the reasons I've just outlined.' Mengapa pembicara menyebut Norwegia?",
+        "hint": "Contoh ini mendukung atau membantah poin sebelumnya?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat daftar 20 kata umum IELTS Listening yang sering Anda eja salah, lalu uji diri dengan dikte dari aplikasi text-to-speech.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Dengarkan kuliah daring 10 menit dan catat setiap frasa evaluasi (positif, hati-hati, kritik halus). Tentukan sikap akhir pembicara terhadap topik utama.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan dua tes Listening penuh. Klasifikasikan setiap kesalahan sebagai 'pemahaman', 'sikap/implikasi', atau 'teknis'. Hitung berapa poin yang hilang karena kesalahan teknis.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pada skor 38-40, poin hilang karena soal sikap/implikasi dan kesalahan teknis. Dengarkan hedging, concession, dan fungsi contoh untuk menangkap evaluasi tersirat. Bangun rutinitas lima cek (word limit, ejaan, plural, format, nomor soal) dan jangan pernah mengosongkan jawaban.",
+    "checklist": [
+      "Saya bisa menentukan sikap pembicara dari hedging dan concession",
+      "Saya bisa menjawab 'Why does the speaker mention...?' dengan melihat fungsi contoh",
+      "Saya menjalankan rutinitas lima cek setelah setiap section",
+      "Saya punya daftar pribadi kata yang sering saya eja salah",
+      "Saya tidak pernah meninggalkan jawaban kosong"
+    ],
+    "applicationTask": "Kerjakan satu tes Listening penuh dalam kondisi ujian. Setelah dinilai, buat tabel analisis: nomor soal, jenis soal, penyebab kesalahan (pemahaman/sikap/teknis), dan tindakan pencegahan. Tetapkan target: berapa poin yang bisa diselamatkan hanya dengan rutinitas pengecekan teknis?"
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-LIST-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the lecturer's attitude towards the new vaccine trial?",
+        "context": "Lecturer: The early results are certainly encouraging, and the team deserves credit for recruiting so quickly. That said, with fewer than two hundred participants, it would be premature to talk about a cure."
+      },
+      "options": [
+        { "id": "A", "text": "She believes it has already produced a cure." },
+        { "id": "B", "text": "She is cautiously positive but warns against overstating the results." },
+        { "id": "C", "text": "She thinks the trial was badly organised." },
+        { "id": "D", "text": "She has no clear opinion about it." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Encouraging' adalah evaluasi positif yang hati-hati, dan 'That said... premature' memperingatkan agar hasilnya tidak dilebih-lebihkan.",
+      "topics": ["health", "science"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-LIST-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Why does the speaker mention the city of Freiburg?",
+        "context": "Speaker: Critics argue that car-free neighbourhoods drive away families. Freiburg's Vauban district, however, has one of the highest proportions of children in Germany."
+      },
+      "options": [
+        { "id": "A", "text": "to support the critics' argument" },
+        { "id": "B", "text": "to provide evidence against a common criticism" },
+        { "id": "C", "text": "to describe the history of German cities" },
+        { "id": "D", "text": "to show that car-free areas are expensive" }
+      ],
+      "answerKey": "B",
+      "explanation": "'However' menunjukkan bahwa contoh Freiburg dipakai untuk membantah kritik bahwa lingkungan tanpa mobil membuat keluarga pergi.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-LIST-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Participants must submit three ____ before the interview.",
+        "instructions": "Write ONE WORD ONLY.",
+        "context": "Coordinator: Before we can interview you, we'll need a few references — three, to be exact."
+      },
+      "answerKey": "references",
+      "explanation": "'Three' menuntut bentuk jamak. 'Reference' tanpa 's' dianggap salah.",
+      "wordLimit": 1,
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-LIST-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Instruction: NO MORE THAN TWO WORDS. Audio: 'The samples are stored in the basement freezer room.' Which answer is acceptable for 'Samples are kept in the ____.'?"
+      },
+      "options": [
+        { "id": "A", "text": "basement freezer room" },
+        { "id": "B", "text": "the basement freezer" },
+        { "id": "C", "text": "freezer room" },
+        { "id": "D", "text": "basement freezer room area" }
+      ],
+      "answerKey": "C",
+      "explanation": "Hanya 'freezer room' yang memenuhi batas dua kata dan tetap menjawab inti informasi. Opsi lain tiga kata atau lebih.",
+      "topics": ["science", "test-strategy"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-LIST-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A candidate wrote this answer: \"acommodation\". Correct the spelling.",
+        "instructions": "Tulis ejaan yang benar."
+      },
+      "answerKey": "accommodation",
+      "explanation": "'Accommodation' memiliki dua 'c' dan dua 'm'. Kata umum seperti ini sering salah eja karena terburu-buru.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "ENR-LIST-002-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What does the tutor imply the student should do with the introduction?",
+        "instructions": "Write ONE WORD ONLY.",
+        "context": "Tutor: Your introduction is very detailed — it covers almost everything. I just wonder whether the reader needs all of that before reaching your research question."
+      },
+      "answerKey": "shorten",
+      "acceptedAnswers": ["cut", "reduce", "condense", "trim"],
+      "explanation": "Kritik halus ('I just wonder whether the reader needs all of that') menyiratkan bahwa pendahuluan perlu dipersingkat.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-LIST-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: In IELTS Listening, a wrong answer is penalised more heavily than a blank answer.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menjelaskan bahwa tidak ada pengurangan nilai untuk jawaban salah, sehingga semua soal sebaiknya diisi.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

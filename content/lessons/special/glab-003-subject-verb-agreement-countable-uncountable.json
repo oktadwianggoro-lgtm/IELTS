@@ -1,0 +1,244 @@
+{
+  "code": "GLAB-003",
+  "coursePathCode": "PATH-GRAMMAR-LAB",
+  "moduleCode": "GRAMMAR-LAB",
+  "title": "Subject-Verb Agreement dan Countable/Uncountable Nouns",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 35,
+  "order": 2,
+  "prerequisites": ["GLAB-002"],
+  "topics": ["education", "economy-business"],
+  "objectives": [
+    "Mencocokkan kata kerja dengan subjek tunggal atau jamak",
+    "Mengenali subjek yang menjebak (subjek panjang, each/every, there is/are)",
+    "Membedakan countable dan uncountable nouns serta quantifier yang tepat"
+  ],
+  "content": {
+    "explanationId": "**Subject-verb agreement** berarti kata kerja harus 'cocok' dengan subjeknya. Subjek tunggal memakai kata kerja tunggal, subjek jamak memakai kata kerja jamak. Dalam present simple, subjek he/she/it atau noun tunggal mendapat **-s/-es**: 'She works', 'The city grows'. Subjek jamak tidak: 'They work', 'Cities grow'. Hal yang sama berlaku untuk 'be' (is/are, was/were) dan 'have' (has/have). Bahasa Indonesia tidak mengubah kata kerja ('Dia bekerja', 'Mereka bekerja'), sehingga penutur Indonesia sering lupa -s.\n\nAda beberapa subjek yang menjebak:\n- **Subjek panjang**: 'The number of cars in big cities **is** increasing.' Inti subjeknya 'the number' (tunggal), bukan 'cities'.\n- **Each/every/everyone/nobody** selalu tunggal: 'Every student **has** a laptop.'\n- **There is/are** mengikuti noun sesudahnya: 'There **is** a problem' vs 'There **are** many problems'.\n- **Gerund sebagai subjek** dianggap tunggal: 'Reading books **improves** vocabulary.'\n- **A number of** + jamak (= banyak) → kata kerja jamak: 'A number of students **are** absent.'\n\nTopik kedua adalah **countable vs uncountable nouns**. Countable nouns bisa dihitung dan punya bentuk jamak: a book → two books. Uncountable nouns tidak bisa dihitung langsung dan **tidak punya bentuk jamak**: information, advice, equipment, furniture, research, evidence, traffic, homework, money, water. Banyak kata yang di Bahasa Indonesia terasa 'bisa dihitung' ternyata uncountable di bahasa Inggris. Kita bisa berkata 'dua informasi', tetapi dalam bahasa Inggris harus 'two pieces of information'.\n\nUncountable nouns memakai **kata kerja tunggal** ('The information **is** useful') dan quantifier khusus: **much, little, a little, an amount of**. Countable nouns memakai **many, few, a few, a number of**. Kata 'some', 'any', 'a lot of', dan 'lots of' bisa dipakai untuk keduanya. Untuk IELTS Writing Task 1, kesalahan seperti 'the amount of tourists' sangat umum; yang benar adalah 'the **number** of tourists' (countable) dan 'the **amount** of water' (uncountable).",
+    "coreConcept": "Subject-verb agreement:\n- Singular subject → verb+s / is / has / was: The government spends...\n- Plural subject → base verb / are / have / were: Governments spend...\n- Find the head noun: The number of students IS rising.\n- each / every / everyone / gerund subject → singular.\nCountable vs uncountable:\n- Countable: many, few, a number of + plural noun.\n- Uncountable (information, advice, research, equipment, traffic): much, little, an amount of + singular verb, no -s.",
+    "examples": [
+      {
+        "correct": "The price of houses in Jakarta is very high.",
+        "incorrect": "The price of houses in Jakarta are very high.",
+        "reason": "Inti subjek adalah 'the price' (tunggal), bukan 'houses'. Kata kerja mengikuti inti subjek → 'is'."
+      },
+      {
+        "correct": "Every child needs a safe place to play.",
+        "incorrect": "Every child need a safe place to play.",
+        "reason": "'Every' + noun tunggal → kata kerja tunggal 'needs'."
+      },
+      {
+        "correct": "My teacher gave me some useful advice.",
+        "incorrect": "My teacher gave me some useful advices.",
+        "reason": "'Advice' uncountable, tidak punya bentuk jamak. Untuk menghitung: 'two pieces of advice'."
+      },
+      {
+        "correct": "The number of tourists increased in 2024.",
+        "incorrect": "The amount of tourists increased in 2024.",
+        "reason": "'Tourists' countable → 'number'. 'Amount' untuk uncountable (amount of water, amount of money)."
+      },
+      {
+        "correct": "There are many reasons for this problem.",
+        "incorrect": "There is many reason for this problem.",
+        "reason": "'Many reasons' jamak → 'there are'; 'many' diikuti noun jamak."
+      }
+    ],
+    "realWorldExample": "Di kantor atau kampus Anda mungkin menulis email: 'The information you sent is very helpful. Each team member has received a copy, and there are a few questions we would like to discuss.' Satu kalimat ini memakai uncountable noun (information + is), 'each' + tunggal, dan 'there are' + jamak.",
+    "ieltsExample": "Writing Task 1 (orisinal): 'The chart shows the number of international students and the amount of money they spent in three cities.' Kalimat deskripsi: 'The number of students in City A was higher than in City B, while the amount of money spent was similar.'",
+    "tables": [
+      {
+        "title": "Uncountable nouns yang sering dikira countable",
+        "headers": ["Uncountable (tanpa -s)", "Cara menghitung", "Contoh kalimat"],
+        "rows": [
+          ["information", "a piece of information", "This information is out of date."],
+          ["advice", "a piece of advice", "She gave me good advice."],
+          ["research", "a study / a research project", "Research shows that sleep matters."],
+          ["equipment", "a piece of equipment", "The equipment is expensive."],
+          ["furniture", "a piece of furniture", "The furniture was delivered today."],
+          ["traffic", "a traffic jam", "Traffic is heavy in the morning."],
+          ["homework", "a homework task", "My homework is difficult."],
+          ["evidence", "a piece of evidence", "There is little evidence for this."]
+        ]
+      },
+      {
+        "title": "Quantifier untuk countable dan uncountable",
+        "headers": ["Countable (books, people)", "Uncountable (water, money)", "Keduanya"],
+        "rows": [
+          ["many", "much", "a lot of / lots of"],
+          ["a few / few", "a little / little", "some / any"],
+          ["a number of", "an amount of", "plenty of"],
+          ["fewer", "less", "more"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "My mother cook every morning.",
+        "correction": "My mother cooks every morning.",
+        "note": "Bahasa Indonesia tidak mengubah kata kerja sesuai subjek, sehingga -s sering terlupa."
+      },
+      {
+        "mistake": "I need some informations about the course.",
+        "correction": "I need some information about the course.",
+        "note": "Dalam Bahasa Indonesia 'informasi-informasi' bisa jamak, tetapi 'information' dalam bahasa Inggris uncountable."
+      },
+      {
+        "mistake": "The people is friendly.",
+        "correction": "The people are friendly.",
+        "note": "'People' adalah bentuk jamak (dari 'person'), sehingga kata kerjanya jamak."
+      },
+      {
+        "mistake": "There is less cars on the road at night.",
+        "correction": "There are fewer cars on the road at night.",
+        "note": "'Cars' countable dan jamak → 'there are' dan 'fewer'."
+      }
+    ],
+    "strategy": "1. Temukan inti subjek (head noun) dengan mengabaikan frasa 'of ...', 'with ...', atau 'in ...'.\n2. Tentukan tunggal atau jamak, lalu pilih kata kerja yang cocok.\n3. Untuk 'there is/are', lihat noun yang datang sesudahnya.\n4. Sebelum menambah -s pada noun, tanyakan: apakah kata ini uncountable?\n5. Cocokkan quantifier: many/few/number untuk countable; much/little/amount untuk uncountable.\n6. Saat mengecek Writing, garis bawahi setiap subjek dan kata kerjanya.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih: 'The quality of public schools (is/are) improving.'",
+        "hint": "Inti subjek: 'the quality' (tunggal) → is."
+      },
+      {
+        "prompt": "Pilih: 'There (is/are) a lot of traffic in the city centre.'",
+        "hint": "'Traffic' uncountable → is."
+      },
+      {
+        "prompt": "Pilih: '(Much/Many) students prefer online classes.'",
+        "hint": "'Students' countable jamak → many."
+      },
+      {
+        "prompt": "Perbaiki: 'Watching movies in English help me learn.'",
+        "hint": "Gerund 'watching' sebagai subjek dianggap tunggal → helps."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang anggota keluarga Anda memakai present simple (perhatikan -s).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat 6 kalimat memakai: information, advice, equipment, research, traffic, money — semuanya dengan kata kerja yang benar.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf Writing Task 1 (80 kata) tentang data buatan Anda yang memakai 'the number of' dan 'the amount of' masing-masing minimal dua kali.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kata kerja harus cocok dengan inti subjek: tunggal → -s/is/has, jamak → bentuk dasar/are/have. Each/every dan gerund subjek dianggap tunggal; 'there is/are' mengikuti noun sesudahnya. Uncountable nouns (information, advice, research, equipment) tidak punya bentuk jamak, memakai kata kerja tunggal, dan quantifier much/little/amount.",
+    "checklist": [
+      "Saya bisa menemukan inti subjek dalam kalimat panjang",
+      "Saya selalu menambah -s untuk subjek he/she/it di present simple",
+      "Saya tahu uncountable nouns yang umum dan tidak menambahkan -s",
+      "Saya bisa memakai number/amount, many/much, fewer/less dengan benar"
+    ],
+    "applicationTask": "Tulis 120 kata tentang 'Masalah transportasi di kota saya'. Setelah selesai, garis bawahi setiap subjek dan kata kerjanya, dan lingkari setiap uncountable noun. Perbaiki semua ketidakcocokan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "GLAB-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct verb: 'My brother ___ in a factory.'" },
+      "options": [
+        { "id": "A", "text": "work" },
+        { "id": "B", "text": "works" },
+        { "id": "C", "text": "working" },
+        { "id": "D", "text": "are work" }
+      ],
+      "answerKey": "B",
+      "explanation": "Subjek tunggal orang ketiga ('my brother') di present simple → 'works'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-003-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct verb: 'The number of people living in cities ___ growing.'" },
+      "options": [
+        { "id": "A", "text": "is" },
+        { "id": "B", "text": "are" },
+        { "id": "C", "text": "be" },
+        { "id": "D", "text": "were" }
+      ],
+      "answerKey": "A",
+      "explanation": "Inti subjek adalah 'the number' (tunggal) → 'is'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-003-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The library has many useful informations.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The library has a lot of useful information.",
+      "acceptedAnswers": ["The library has a lot of useful information", "The library has much useful information.", "The library has much useful information", "The library has lots of useful information.", "The library has lots of useful information"],
+      "explanation": "'Information' uncountable: tidak memakai -s dan tidak memakai 'many'. Gunakan 'a lot of' atau 'much'.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-003-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The graph shows the ____ of rice exported by three countries.",
+        "instructions": "Tulis 'number' atau 'amount'."
+      },
+      "answerKey": "amount",
+      "explanation": "'Rice' uncountable → 'amount'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-003-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Every student ____ (have) to wear a uniform.",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat (present simple)."
+      },
+      "answerKey": "has",
+      "explanation": "'Every student' dianggap tunggal → 'has'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-003-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is correct?" },
+      "options": [
+        { "id": "A", "text": "There is fewer jobs in rural areas." },
+        { "id": "B", "text": "There are less jobs in rural areas." },
+        { "id": "C", "text": "There are fewer jobs in rural areas." },
+        { "id": "D", "text": "There is less jobs in rural areas." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Jobs' countable jamak → 'there are' dan 'fewer'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-003-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite with 'a piece of': \"He gave me an advice.\"",
+        "instructions": "Tulis kalimat lengkap yang benar."
+      },
+      "answerKey": "He gave me a piece of advice.",
+      "acceptedAnswers": ["He gave me a piece of advice"],
+      "explanation": "'Advice' uncountable; untuk menghitungnya gunakan 'a piece of advice'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

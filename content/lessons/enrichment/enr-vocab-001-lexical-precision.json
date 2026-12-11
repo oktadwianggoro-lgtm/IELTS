@@ -1,0 +1,255 @@
+{
+  "code": "ENR-VOCAB-001",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-VOCABULARY",
+  "title": "Presisi Leksikal: Less Common Words yang Tepat, Bukan 'Thesaurus English'",
+  "level": "C1_ENRICHMENT",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Memahami perbedaan antara kosakata 'jarang' yang tepat dan kosakata 'pamer' yang tidak alami",
+    "Memilih collocation yang alami untuk konteks akademik dan percakapan",
+    "Memeriksa connotation, register, dan kekuatan makna sebelum mengganti kata umum dengan sinonim"
+  ],
+  "content": {
+    "explanationId": "Pelajar band 7 biasanya sudah tahu banyak kata 'less common' — tetapi menggunakannya kurang tepat. Mereka mengganti 'big' dengan 'gargantuan', 'problem' dengan 'conundrum', dan 'show' dengan 'elucidate', sering kali hanya karena sinonim itu muncul di thesaurus. Pembaca penutur asli langsung merasakan ada yang janggal. Gejala ini sering disebut **'thesaurus English'**: kata-katanya benar secara kamus, tetapi tidak cocok dengan konteks, register, atau kata di sekitarnya.\n\nYang membedakan band 8-9 adalah **presisi**: kata yang dipilih menyampaikan nuansa yang tepat. 'A significant increase' dan 'a dramatic increase' bukan sinonim bebas — yang kedua menyiratkan perubahan yang mengejutkan dan cepat. 'Exacerbate' bukan sekadar 'make worse'; kata itu dipakai untuk masalah yang sudah ada sebelumnya. Penulis band 9 memakai kata yang jarang hanya ketika kata itu memang paling tepat, dan memakai kata umum ketika kata umum yang paling jelas.\n\nTiga filter untuk setiap kata 'canggih':\n- **Collocation** — Kata apa yang biasanya muncul bersamanya? Kita bilang 'pose a threat', 'conduct research', 'bridge the gap', bukan 'make a threat', 'do a research', 'close the gap' (yang terakhir ada, tetapi maknanya sedikit berbeda).\n- **Register** — Apakah kata ini cocok untuk esai akademik, percakapan Speaking, atau surat informal? 'Kids' terlalu santai untuk Task 2; 'progeny' terlalu kaku untuk hampir semua konteks.\n- **Connotation dan kekuatan** — Apakah kata ini positif, negatif, atau netral? Apakah terlalu kuat ('catastrophic') untuk situasi yang sebenarnya sedang ('problematic')?\n\nKosakata 'less common' yang paling efektif di IELTS justru sering berupa **collocation dan frasa** yang terdengar alami, bukan kata tunggal yang langka: 'a disproportionate burden', 'erode public trust', 'a double-edged sword' (dipakai sekali, bukan setiap esai), 'in the long run', 'at the expense of'. Frasa seperti ini menunjukkan bahwa Anda memahami bagaimana kata bekerja bersama, dan itu adalah tanda penguasaan yang sebenarnya.\n\nTerakhir, hindari **hafalan frasa siap pakai** yang tidak terkait topik ('In this day and age', 'It is a well-known fact that', 'a hot-button issue'). Penguji sangat terbiasa mengenalinya, dan frasa semacam ini memberi kesan bahwa bahasa Anda tidak fleksibel.",
+    "coreConcept": "Precision > rarity.\n- Use a less common word only when it is the most accurate choice.\n- Check three filters: collocation (what words go with it?), register (formal/neutral/informal), connotation and strength (positive/negative; mild/strong).\n- Prefer natural collocations: 'pose a risk', 'mitigate the impact', 'a marked decline', 'widen the gap', 'meet demand'.\n- Avoid 'thesaurus English' (e.g., 'gargantuan problems', 'elucidate the graph') and memorised fillers ('In this day and age').",
+    "examples": [
+      {
+        "correct": "Rising rents have placed a disproportionate burden on low-income households.",
+        "incorrect": "Rising rents have placed a gargantuan burden on low-income households.",
+        "reason": "'Disproportionate' tepat karena menekankan ketidakadilan pembagian beban; 'gargantuan' terlalu dramatis dan jarang berkolokasi dengan 'burden'."
+      },
+      {
+        "correct": "The graph shows a marked decline in coal consumption after 2010.",
+        "incorrect": "The graph elucidates a marked decline in coal consumption after 2010.",
+        "reason": "'Elucidate' berarti menjelaskan sesuatu yang rumit; grafik tidak 'menjelaskan', hanya 'shows/illustrates'."
+      },
+      {
+        "correct": "Poor drainage has exacerbated flooding in the northern districts.",
+        "incorrect": "Poor drainage has exacerbated the new park in the northern districts.",
+        "reason": "'Exacerbate' hanya dipakai untuk masalah atau kondisi negatif yang sudah ada, bukan hal netral atau positif."
+      },
+      {
+        "correct": "Many researchers conduct fieldwork in remote villages.",
+        "incorrect": "Many researchers make fieldworks in remote villages.",
+        "reason": "Collocation yang alami adalah 'conduct/carry out fieldwork', dan 'fieldwork' uncountable."
+      },
+      {
+        "correct": "Social media can erode trust in traditional news outlets.",
+        "incorrect": "Social media can demolish trust in traditional news outlets.",
+        "reason": "'Erode' menggambarkan penurunan bertahap dan berkolokasi kuat dengan 'trust'; 'demolish' dipakai untuk bangunan atau argumen, terlalu keras di sini."
+      }
+    ],
+    "realWorldExample": "Seorang manajer menulis email: 'We need to ameliorate our customer service paradigm.' Rekan kerjanya bingung. Versi yang lebih profesional adalah 'We need to improve how we handle customer complaints.' Dalam dunia kerja internasional, kejelasan dihargai lebih tinggi daripada kata yang 'mengesankan'.",
+    "ieltsExample": "Dalam Speaking Part 3, kandidat yang berkata 'Technology is a double-edged sword, a panacea and a Pandora's box' dalam satu jawaban terdengar seperti menghafal. Kandidat band 8-9 lebih mungkin berkata: 'Technology has made it far easier to stay in touch, but I think it's also eroded some of the patience we used to have for face-to-face conversation.' Kata 'eroded' tepat, alami, dan tidak berlebihan.",
+    "tables": [
+      {
+        "title": "Kata umum → pilihan presisi (dengan nuansa)",
+        "headers": ["Kata umum", "Alternatif presisi", "Nuansa / collocation", "Hindari (thesaurus English)"],
+        "rows": [
+          ["big problem", "a pressing / serious / persistent problem", "pressing = mendesak; persistent = terus ada", "a colossal conundrum"],
+          ["make worse", "exacerbate, compound, aggravate", "untuk masalah yang sudah ada", "deteriorate something (transitif salah)"],
+          ["increase a lot", "rise sharply, surge, a marked increase", "surge = cepat dan tiba-tiba", "skyrocket astronomically"],
+          ["reduce", "mitigate (dampak), curb (perilaku), alleviate (penderitaan)", "objeknya menentukan pilihan", "minimise down the pollution"],
+          ["important", "crucial, pivotal, of paramount importance", "pivotal = titik penentu; paramount = paling utama", "quintessentially vital"],
+          ["show", "show, indicate, suggest, reveal", "suggest = bukti belum pasti", "elucidate, explicate (untuk grafik)"]
+        ]
+      },
+      {
+        "title": "Collocation akademik yang alami",
+        "headers": ["Kata kerja", "Kata benda", "Contoh"],
+        "rows": [
+          ["pose", "a threat / a risk / a challenge", "Rising sea levels pose a threat to coastal cities."],
+          ["address", "an issue / a concern / inequality", "Policymakers must address regional inequality."],
+          ["bridge", "the gap / the divide", "Scholarships can help bridge the gap between rich and poor."],
+          ["draw", "a conclusion / a distinction / attention to", "It is difficult to draw firm conclusions from one study."],
+          ["meet", "demand / a need / a target", "Supply has failed to meet demand."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memakai kata dari kamus sinonim tanpa memeriksa contoh kalimat: 'The chart depicts a plethora of upsurges.'",
+        "correction": "The chart shows several sharp increases.",
+        "note": "Banyak pelajar Indonesia belajar kosakata dari daftar kata tanpa konteks. Selalu cek kata baru dalam 3-5 contoh kalimat nyata sebelum memakainya."
+      },
+      {
+        "mistake": "Terjemahan langsung collocation Indonesia: 'make a research' (membuat penelitian), 'open the door for' (membuka pintu bagi) dalam arti 'opportunity'.",
+        "correction": "conduct/carry out research; open the door to / pave the way for",
+        "note": "Kata kerja pendamping dalam Bahasa Indonesia ('membuat', 'melakukan') sering tidak sama dengan collocation Inggris."
+      },
+      {
+        "mistake": "Register campur aduk: 'The government should provide more dough for public schools, thereby ameliorating outcomes.'",
+        "correction": "The government should provide more funding for public schools, which would improve outcomes.",
+        "note": "Slang ('dough') dan kata yang terlalu formal ('ameliorating') dalam satu kalimat terasa tidak terkontrol."
+      },
+      {
+        "mistake": "Kata terlalu kuat untuk data biasa: 'Sales plummeted catastrophically from 52% to 49%.'",
+        "correction": "Sales fell slightly from 52% to 49%.",
+        "note": "Presisi termasuk menyesuaikan kekuatan kata dengan besar perubahan. Penguji Task 1 memperhatikan ini."
+      }
+    ],
+    "strategy": "1. Untuk setiap kata 'canggih' yang ingin Anda pakai, cari minimal tiga contoh kalimat di kamus learner (mis. Oxford Learner's, Cambridge, Longman) dan catat collocation-nya.\n2. Catat kosakata dalam bentuk frasa, bukan kata tunggal: 'pose a threat to', bukan hanya 'pose'.\n3. Saat menulis, tanya: 'Apakah kata yang lebih sederhana akan lebih jelas?' Jika ya, pakai yang sederhana.\n4. Saat merevisi, garis bawahi semua kata yang 'jarang'. Jika lebih dari 3-4 per paragraf, kemungkinan Anda sedang 'pamer'.\n5. Variasikan dengan parafrase (mengubah struktur), bukan hanya mengganti sinonim satu per satu.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih kata yang paling tepat: 'The new law aims to (curb / alleviate / mitigate) the sale of sugary drinks to children.'",
+        "hint": "Mana yang berkolokasi dengan perilaku atau aktivitas yang ingin dibatasi?"
+      },
+      {
+        "prompt": "Perbaiki 'thesaurus English' ini: 'The bar chart elucidates that the populace's predilection for public transport augmented.'",
+        "hint": "Tulis ulang dengan kata yang lebih alami: shows, people, preference/use, increased."
+      },
+      {
+        "prompt": "Lengkapi collocation: 'Scholarships can help ____ the gap between urban and rural students.'",
+        "hint": "Kata kerja yang berarti 'menjembatani'."
+      },
+      {
+        "prompt": "Tentukan mana yang lebih tepat dan jelaskan: 'The evidence (proves / suggests) that screen time affects sleep.'",
+        "hint": "Seberapa pasti bukti ilmiah biasanya dalam isu seperti ini?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat 5 kalimat tentang lingkungan menggunakan collocation: pose a threat, address, mitigate the impact, a marked decline, meet demand.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil satu esai lama Anda, garis bawahi 8 kata yang paling 'canggih', lalu cek masing-masing dengan tiga filter (collocation, register, connotation). Ganti yang tidak lolos.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis dua versi paragraf 100 kata tentang kesehatan mental remaja: versi 'thesaurus English' yang sengaja berlebihan dan versi presisi. Bandingkan dan jelaskan perbedaannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kosakata band 8-9 ditandai oleh presisi, bukan kelangkaan. Pakai kata less common hanya bila paling tepat, periksa collocation, register, dan connotation, dan belajar kosakata dalam bentuk frasa. Hindari sinonim dari thesaurus yang tidak alami dan frasa hafalan yang generik.",
+    "checklist": [
+      "Saya bisa menjelaskan mengapa 'thesaurus English' menurunkan kesan kualitas tulisan",
+      "Saya selalu memeriksa collocation kata baru sebelum memakainya",
+      "Saya bisa menyesuaikan kekuatan kata (mild vs strong) dengan situasi atau data",
+      "Saya mencatat kosakata dalam bentuk frasa, bukan kata tunggal",
+      "Saya bisa memilih kata sederhana ketika itu yang paling jelas"
+    ],
+    "applicationTask": "Tulis jawaban Task 2 (250 kata) tentang apakah media sosial lebih banyak memberi manfaat atau kerugian bagi demokrasi. Gunakan minimal 6 collocation akademik dari lesson ini. Setelah selesai, buat daftar setiap kata less common yang Anda pakai dan tulis satu kalimat pembenaran untuk masing-masing: mengapa kata itu lebih tepat daripada kata yang lebih umum?"
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence shows the most precise and natural word choice?" },
+      "options": [
+        { "id": "A", "text": "The line graph elucidates a colossal upsurge in online sales." },
+        { "id": "B", "text": "The line graph shows a sharp rise in online sales." },
+        { "id": "C", "text": "The line graph explicates a big growing of online sales." },
+        { "id": "D", "text": "The line graph depicts a gargantuan increment in online sales." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Shows a sharp rise' adalah collocation alami untuk Task 1. Opsi lain memakai kata yang terlalu formal, tidak tepat, atau salah collocation.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-VOCAB-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Antibiotic resistance ____ a serious threat to global health.",
+        "instructions": "Isi dengan satu kata kerja yang berkolokasi alami dengan 'threat'."
+      },
+      "answerKey": "poses",
+      "acceptedAnswers": ["pose", "represents"],
+      "explanation": "'Pose a threat' adalah collocation baku. 'Represents' juga diterima, tetapi 'poses' paling alami.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-VOCAB-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Choose the best word: 'Painkillers can ____ the symptoms, but they do not treat the underlying cause.'" },
+      "options": [
+        { "id": "A", "text": "curb" },
+        { "id": "B", "text": "alleviate" },
+        { "id": "C", "text": "exacerbate" },
+        { "id": "D", "text": "abolish" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Alleviate' berarti meringankan penderitaan atau gejala — paling tepat untuk 'symptoms'. 'Curb' untuk perilaku, 'exacerbate' berarti memperburuk, 'abolish' untuk hukum/sistem.",
+      "topics": ["health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-VOCAB-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the collocation error: \"Scientists made a research on coral bleaching.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Scientists conducted research on coral bleaching.",
+      "acceptedAnswers": [
+        "Scientists conducted research on coral bleaching",
+        "Scientists carried out research on coral bleaching.",
+        "Scientists did research on coral bleaching."
+      ],
+      "explanation": "Collocation yang benar: 'conduct/carry out research'. 'Research' juga uncountable, jadi tanpa 'a'.",
+      "topics": ["science", "environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-VOCAB-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "The unemployment rate moved from 5.1% to 4.9%. Which description is most precise?" },
+      "options": [
+        { "id": "A", "text": "Unemployment plummeted." },
+        { "id": "B", "text": "Unemployment dipped slightly." },
+        { "id": "C", "text": "Unemployment collapsed dramatically." },
+        { "id": "D", "text": "Unemployment surged downward." }
+      ],
+      "answerKey": "B",
+      "explanation": "Perubahan 0,2 poin kecil, sehingga 'dipped slightly' paling presisi. Kata kuat seperti 'plummeted' atau 'collapsed' tidak sesuai dengan data.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-VOCAB-001-Q6",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Match the verb that collocates most naturally with 'the gap between rich and poor students' when the meaning is 'reduce the difference'.",
+        "instructions": "Pilih satu."
+      },
+      "options": [
+        { "id": "A", "text": "bridge" },
+        { "id": "B", "text": "fix" },
+        { "id": "C", "text": "repair" },
+        { "id": "D", "text": "solve" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Bridge the gap' adalah collocation baku yang berarti mengurangi kesenjangan. 'Narrow the gap' juga alami.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-VOCAB-001-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: The lesson recommends using as many rare words as possible in each paragraph to impress the examiner.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menekankan presisi di atas kelangkaan dan memperingatkan bahwa terlalu banyak kata 'canggih' per paragraf menandakan 'pamer'.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

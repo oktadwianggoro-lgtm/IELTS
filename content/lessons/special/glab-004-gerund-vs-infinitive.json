@@ -1,0 +1,246 @@
+{
+  "code": "GLAB-004",
+  "coursePathCode": "PATH-GRAMMAR-LAB",
+  "moduleCode": "GRAMMAR-LAB",
+  "title": "Gerund vs Infinitive",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 35,
+  "order": 3,
+  "prerequisites": ["GLAB-003"],
+  "topics": ["personal-information", "workplace"],
+  "objectives": [
+    "Membedakan gerund (verb-ing) dan infinitive (to + verb)",
+    "Mengetahui kata kerja yang diikuti gerund, infinitive, atau keduanya",
+    "Memakai gerund setelah preposisi dan sebagai subjek kalimat",
+    "Memahami perubahan makna pada stop, remember, forget, try"
+  ],
+  "content": {
+    "explanationId": "Ketika dua kata kerja berurutan dalam bahasa Inggris, kata kerja kedua harus berbentuk **gerund** (verb-ing: swimming, reading) atau **infinitive** (to + verb: to swim, to read). Bahasa Indonesia cukup berkata 'Saya suka berenang' atau 'Saya ingin berenang' tanpa perubahan bentuk, sehingga penutur Indonesia sering menulis 'I want go' atau 'I enjoy to swim'. Keduanya salah.\n\nBentuk mana yang dipakai ditentukan oleh **kata kerja pertama**. Beberapa kata kerja selalu diikuti gerund, misalnya **enjoy, finish, avoid, mind, suggest, consider, keep, practise, admit, deny**: 'I enjoy cooking.' 'She avoided answering.' Kata kerja lain selalu diikuti infinitive, misalnya **want, need, decide, plan, hope, agree, refuse, promise, learn, expect, afford**: 'I decided to study abroad.' 'They can't afford to buy a house.' Ada juga yang bisa diikuti keduanya dengan makna hampir sama: **like, love, hate, prefer, start, begin, continue**: 'It started raining / to rain.'\n\nDua aturan penting lain:\n- **Setelah preposisi** (in, on, at, about, of, for, without, before, after) selalu gunakan gerund: 'I'm interested **in learning** Japanese.' 'Thank you **for helping** me.' Termasuk frasa 'look forward to' — di sini 'to' adalah preposisi: 'I look forward to **hearing** from you.'\n- **Sebagai subjek kalimat**, gerund lebih umum: '**Learning** a language takes time.'\n- Untuk menyatakan **tujuan** (untuk/agar), gunakan infinitive: 'I went to the library **to borrow** a book.' (bukan 'for borrow').\n\nBeberapa kata kerja **berubah makna**:\n- **stop doing** = berhenti melakukan; **stop to do** = berhenti (dari kegiatan lain) untuk melakukan. 'He stopped smoking' (tidak merokok lagi) vs 'He stopped to smoke' (berhenti sejenak untuk merokok).\n- **remember/forget doing** = ingat/lupa sesuatu yang sudah terjadi; **remember/forget to do** = ingat/lupa melakukan tugas. 'Remember to lock the door.'\n- **try doing** = mencoba sebagai eksperimen; **try to do** = berusaha keras melakukan sesuatu yang sulit.\nDi IELTS Speaking, pola ini sangat sering muncul saat membicarakan hobi dan rencana ('I enjoy...', 'I'm planning to...', 'I'm thinking about...').",
+    "coreConcept": "Verb + gerund (-ing): enjoy, finish, avoid, mind, suggest, consider, keep, practise.\nVerb + infinitive (to + verb): want, need, decide, plan, hope, agree, refuse, afford, learn.\nVerb + both (similar meaning): like, love, hate, prefer, start, begin, continue.\n- Preposition + gerund: interested in learning, look forward to meeting.\n- Gerund as subject: Swimming is good exercise.\n- Purpose = to + verb: I came here to study (NOT for study).\n- Meaning changes: stop / remember / forget / try + -ing vs + to.",
+    "examples": [
+      {
+        "correct": "I enjoy reading detective novels.",
+        "incorrect": "I enjoy to read detective novels.",
+        "reason": "'Enjoy' selalu diikuti gerund."
+      },
+      {
+        "correct": "She decided to apply for a scholarship.",
+        "incorrect": "She decided applying for a scholarship.",
+        "reason": "'Decide' selalu diikuti infinitive."
+      },
+      {
+        "correct": "I'm looking forward to meeting you.",
+        "incorrect": "I'm looking forward to meet you.",
+        "reason": "'To' dalam 'look forward to' adalah preposisi, jadi diikuti gerund."
+      },
+      {
+        "correct": "He moved to Jakarta to find a better job.",
+        "incorrect": "He moved to Jakarta for find a better job.",
+        "reason": "Untuk menyatakan tujuan, gunakan 'to + verb', bukan 'for + verb'."
+      },
+      {
+        "correct": "I'll never forget visiting Bali for the first time.",
+        "incorrect": "I'll never forget to visit Bali for the first time.",
+        "reason": "Untuk kenangan yang sudah terjadi gunakan 'forget + -ing'. 'Forget to do' berarti lupa melakukan tugas."
+      }
+    ],
+    "realWorldExample": "Penutup email formal yang sangat umum: 'Thank you for considering my application. I look forward to hearing from you.' Dua frasa ini memakai preposisi + gerund. Banyak pelamar kerja menulis 'I look forward to hear from you' — kesalahan kecil yang langsung terlihat oleh perekrut.",
+    "ieltsExample": "Speaking Part 1 (orisinal): 'What do you like doing in your free time?' Jawaban yang baik: 'I really enjoy cycling around my neighbourhood. Recently I've also started learning to cook, and I'm planning to try some Japanese recipes next month.'",
+    "tables": [
+      {
+        "title": "Kata kerja + gerund / infinitive",
+        "headers": ["+ gerund (-ing)", "+ infinitive (to + verb)", "+ keduanya (makna mirip)"],
+        "rows": [
+          ["enjoy", "want", "like"],
+          ["finish", "need", "love"],
+          ["avoid", "decide", "hate"],
+          ["mind", "plan", "prefer"],
+          ["suggest", "hope", "start / begin"],
+          ["consider", "agree / refuse", "continue"],
+          ["keep", "afford", "—"],
+          ["practise", "learn / promise", "—"]
+        ]
+      },
+      {
+        "title": "Kata kerja yang berubah makna",
+        "headers": ["Kata kerja", "+ -ing", "+ to + verb"],
+        "rows": [
+          ["stop", "He stopped smoking. (tidak merokok lagi)", "He stopped to smoke. (berhenti sejenak untuk merokok)"],
+          ["remember", "I remember meeting her. (ingat kejadian lalu)", "Remember to call her. (ingat tugas)"],
+          ["forget", "I'll never forget seeing the sea. (kenangan)", "Don't forget to bring your passport. (tugas)"],
+          ["try", "Try drinking warm water. (coba sebagai eksperimen)", "I tried to open the door. (berusaha, tetapi sulit)"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I want go to London.",
+        "correction": "I want to go to London.",
+        "note": "Bahasa Indonesia 'Saya mau pergi' tanpa kata penghubung. Dalam bahasa Inggris 'want' wajib diikuti 'to'."
+      },
+      {
+        "mistake": "I came here for study English.",
+        "correction": "I came here to study English.",
+        "note": "'Untuk' diterjemahkan langsung menjadi 'for'. Untuk tujuan + kata kerja, gunakan 'to'."
+      },
+      {
+        "mistake": "I'm interested in learn about history.",
+        "correction": "I'm interested in learning about history.",
+        "note": "Setelah preposisi (in, on, about, of) selalu gunakan -ing."
+      },
+      {
+        "mistake": "Thank you for help me.",
+        "correction": "Thank you for helping me.",
+        "note": "'For' adalah preposisi → gerund."
+      }
+    ],
+    "strategy": "1. Saat dua kata kerja berurutan, lihat kata kerja pertama.\n2. Cek apakah kata kerja itu ada di daftar 'gerund' atau 'infinitive'; hafalkan daftar inti dengan kalimat contoh, bukan kata lepas.\n3. Jika ada preposisi sebelum kata kerja → -ing.\n4. Jika maksudnya 'untuk/agar' → to + verb.\n5. Untuk stop/remember/forget/try, tanyakan: kejadian lalu/kebiasaan (-ing) atau tugas/tujuan (to)?",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih: 'Would you mind (to open / opening) the window?'",
+        "hint": "'Mind' diikuti gerund → opening."
+      },
+      {
+        "prompt": "Pilih: 'We can't afford (to buy / buying) a new car.'",
+        "hint": "'Afford' diikuti infinitive → to buy."
+      },
+      {
+        "prompt": "Isi: 'She is good at ____ (draw).'",
+        "hint": "'At' adalah preposisi → drawing."
+      },
+      {
+        "prompt": "Jelaskan perbedaan: 'I stopped to buy coffee' dan 'I stopped buying coffee'.",
+        "hint": "Yang pertama: berhenti sejenak untuk membeli. Yang kedua: tidak membeli kopi lagi."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 kalimat tentang hobi Anda memakai enjoy, like, love, dan hate.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 5 kalimat tentang rencana masa depan memakai want, plan, hope, decide, dan look forward to.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab pertanyaan Speaking Part 3 secara tertulis (80-100 kata): 'Why do some people avoid learning new skills as adults?' Gunakan minimal 6 pola gerund/infinitive yang berbeda.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kata kerja kedua berbentuk gerund atau infinitive tergantung kata kerja pertama: enjoy/avoid/finish + -ing; want/decide/plan + to. Setelah preposisi selalu -ing (termasuk 'look forward to'). Gerund umum sebagai subjek, dan infinitive dipakai untuk tujuan. Stop, remember, forget, dan try berubah makna.",
+    "checklist": [
+      "Saya tahu 8 kata kerja yang diikuti gerund dan 8 yang diikuti infinitive",
+      "Saya selalu memakai -ing setelah preposisi",
+      "Saya memakai 'to + verb', bukan 'for + verb', untuk menyatakan tujuan",
+      "Saya bisa menjelaskan perbedaan makna stop/remember/forget/try"
+    ],
+    "applicationTask": "Rekam jawaban Anda (1 menit) untuk pertanyaan: 'What do you enjoy doing at weekends, and what are you planning to do next weekend?' Tulis transkripnya dan cek setiap gerund dan infinitive."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "GLAB-004-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct option: 'I need ___ more vocabulary.'" },
+      "options": [
+        { "id": "A", "text": "learn" },
+        { "id": "B", "text": "learning" },
+        { "id": "C", "text": "to learn" },
+        { "id": "D", "text": "for learn" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Need' diikuti infinitive: 'need to learn'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-004-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct option: 'Have you finished ___ your essay?'" },
+      "options": [
+        { "id": "A", "text": "to write" },
+        { "id": "B", "text": "writing" },
+        { "id": "C", "text": "write" },
+        { "id": "D", "text": "wrote" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Finish' diikuti gerund: 'finished writing'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-004-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I look forward to hear from you.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I look forward to hearing from you.",
+      "acceptedAnswers": ["I look forward to hearing from you"],
+      "explanation": "'To' dalam 'look forward to' adalah preposisi, sehingga diikuti gerund 'hearing'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "____ (exercise) regularly can reduce stress.",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "Exercising",
+      "acceptedAnswers": ["exercising"],
+      "explanation": "Kata kerja sebagai subjek kalimat memakai bentuk gerund: 'Exercising'.",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-004-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Many students go abroad for get a better education.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Many students go abroad to get a better education.",
+      "acceptedAnswers": ["Many students go abroad to get a better education"],
+      "explanation": "Untuk menyatakan tujuan, gunakan 'to + verb', bukan 'for + verb'.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence means 'He no longer drinks coffee'?" },
+      "options": [
+        { "id": "A", "text": "He stopped to drink coffee." },
+        { "id": "B", "text": "He stopped drinking coffee." },
+        { "id": "C", "text": "He stopped drink coffee." },
+        { "id": "D", "text": "He stopped for drinking coffee." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Stop + -ing' berarti berhenti melakukan kebiasaan. 'Stop to drink' berarti berhenti sejenak untuk minum.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the second sentence so it means the same: \"Don't forget that you must bring your ID.\" → \"Remember ____ your ID.\"",
+        "instructions": "Tulis dua kata."
+      },
+      "answerKey": "to bring",
+      "explanation": "'Remember to do' dipakai untuk tugas yang harus dilakukan di masa depan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

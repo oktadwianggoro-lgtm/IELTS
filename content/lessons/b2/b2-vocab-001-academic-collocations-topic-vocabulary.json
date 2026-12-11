@@ -1,0 +1,252 @@
+{
+  "code": "B2-VOCAB-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-VOCABULARY",
+  "title": "Academic Collocations dan Topic Vocabulary: Education, Technology, Environment",
+  "level": "B2",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "technology", "environment"],
+  "objectives": [
+    "Menguasai collocation akademik yang sering dipakai di Writing dan Speaking (mis. pose a threat, raise awareness, bridge the gap)",
+    "Membangun topic vocabulary untuk education, technology, dan environment beserta word family-nya",
+    "Membedakan register formal (Writing) dan semi-formal/informal (Speaking)",
+    "Menghindari kesalahan collocation akibat terjemahan langsung dari Bahasa Indonesia"
+  ],
+  "content": {
+    "explanationId": "Kriteria Lexical Resource menilai bukan hanya jumlah kata 'sulit' yang Anda tahu, tetapi apakah Anda memakai kata yang **tepat, alami, dan sesuai konteks**. Deskriptor band 6 menyebut 'attempts to use less common vocabulary', dan band 7 menyebut 'awareness of style and collocation'. Artinya, menulis 'make a big damage' (salah collocation) lebih merugikan daripada menulis 'cause serious damage' yang sederhana tetapi tepat.\n\n**Collocation** adalah pasangan kata yang secara alami muncul bersama. Bahasa Inggris berkata 'make a decision', bukan 'do a decision'; 'heavy traffic', bukan 'thick traffic'; 'conduct research', bukan 'make research'. Penutur Indonesia sering menerjemahkan langsung: 'membuat keputusan' → 'make decision' (benar), tetapi 'melakukan penelitian' → 'do a research' (salah: 'research' uncountable dan lebih alami dengan 'conduct/carry out'). Karena itu, belajarlah kosakata dalam **potongan (chunks)**, bukan kata tunggal.\n\nTiga topik yang paling sering muncul di Task 2 dan Speaking Part 3 adalah education, technology, dan environment. Untuk setiap topik, kuasai: (a) 8-10 collocation inti, (b) word family (mis. sustain – sustainable – sustainability – sustainably), dan (c) satu-dua sinonim untuk parafrase. Dengan begitu Anda bisa memparafrase soal tanpa mengulang kata yang sama.\n\n**Register** adalah tingkat formalitas. Di Writing Task 2, pakai 'children', 'a significant number of', 'obtain', 'harmful'. Di Speaking, 'kids', 'loads of', 'get', 'bad for' masih bisa diterima dan justru terdengar alami — tetapi hindari slang berat. Kesalahan umum adalah membawa bahasa lisan ke esai ('a lot of kids get stuff online') atau sebaliknya, terdengar seperti robot di Speaking ('I obtain my breakfast at 7 a.m.').",
+    "coreConcept": "Learn vocabulary as chunks: verb + noun, adjective + noun, noun + preposition.\n- Education: acquire skills, pursue higher education, tuition fees, rote learning, a well-rounded education\n- Technology: rely heavily on, have access to, a technological breakthrough, pose a risk to privacy\n- Environment: tackle climate change, reduce carbon emissions, renewable energy, raise awareness of\nWord family: sustain -> sustainable -> sustainability -> sustainably.\nRegister: formal (Writing) vs neutral/informal (Speaking) — choose consistently.",
+    "examples": [
+      {
+        "correct": "Governments should take measures to reduce carbon emissions.",
+        "incorrect": "Governments should do measures to decrease carbon emissions.",
+        "reason": "Collocation alami adalah 'take measures' dan 'reduce emissions'. 'Do measures' tidak dipakai penutur asli."
+      },
+      {
+        "correct": "Many universities conduct research into renewable energy.",
+        "incorrect": "Many universities make researches about renewable energy.",
+        "reason": "'Research' uncountable, berpasangan dengan 'conduct/carry out' dan preposisi 'into/on'."
+      },
+      {
+        "correct": "Smartphones have had a profound impact on how teenagers socialise.",
+        "incorrect": "Smartphones have given a deep effect to how teenagers socialise.",
+        "reason": "Collocation yang benar: 'have a profound impact on' atau 'have a significant effect on'."
+      },
+      {
+        "correct": "Students should be encouraged to acquire practical skills.",
+        "incorrect": "Students should be encouraged to get many practical skill.",
+        "reason": "'Acquire skills' lebih akademik dan 'skills' harus jamak setelah 'many'."
+      }
+    ],
+    "realWorldExample": "Sebuah kampus di Bandung mengumumkan program baru: 'The initiative aims to raise awareness of plastic pollution and encourage students to adopt a more sustainable lifestyle.' Kalimat ini memuat tiga collocation akademik sekaligus (aims to, raise awareness of, adopt a lifestyle).",
+    "ieltsExample": "Task 2 — 'Some people believe that technology has made students lazier.' Parafrase band 6.5: 'It is sometimes argued that students' heavy reliance on digital devices has reduced their willingness to think independently.' Speaking Part 3 — 'Well, I think kids these days rely on their phones a lot, but to be fair, they also have access to loads of useful learning apps.' Isi sama, register berbeda.",
+    "tables": [
+      {
+        "title": "Collocation Inti per Topik",
+        "headers": ["Topik", "Collocation", "Arti", "Contoh kalimat"],
+        "rows": [
+          ["Education", "pursue higher education", "melanjutkan pendidikan tinggi", "More women now pursue higher education."],
+          ["Education", "rote learning", "belajar hafalan", "Rote learning discourages creativity."],
+          ["Education", "a well-rounded education", "pendidikan yang menyeluruh", "Sport is part of a well-rounded education."],
+          ["Education", "bridge the gap between", "menjembatani kesenjangan", "Scholarships help bridge the gap between rich and poor."],
+          ["Technology", "rely heavily on", "sangat bergantung pada", "Many firms rely heavily on cloud services."],
+          ["Technology", "pose a threat/risk to", "menimbulkan ancaman bagi", "Data leaks pose a threat to privacy."],
+          ["Technology", "keep pace with", "mengikuti perkembangan", "Laws struggle to keep pace with technology."],
+          ["Environment", "tackle climate change", "menangani perubahan iklim", "Cities must tackle climate change locally."],
+          ["Environment", "raise awareness of", "meningkatkan kesadaran", "Campaigns raise awareness of recycling."],
+          ["Environment", "deplete natural resources", "menghabiskan sumber daya alam", "Overfishing depletes natural resources."]
+        ]
+      },
+      {
+        "title": "Register: Speaking vs Writing",
+        "headers": ["Netral/informal (Speaking)", "Formal (Writing)"],
+        "rows": [
+          ["a lot of / loads of", "a significant number of / a great deal of"],
+          ["kids", "children / young people"],
+          ["get", "obtain / acquire / receive"],
+          ["bad for", "detrimental to / harmful to"],
+          ["think about", "consider"],
+          ["go up / go down", "increase / decline"],
+          ["stuff", "materials / items / content"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "make a research / do a research",
+        "correction": "conduct research / carry out research",
+        "note": "Terjemahan 'melakukan sebuah penelitian'. 'Research' tidak memakai 'a' dan tidak berbentuk jamak dalam penggunaan umum."
+      },
+      {
+        "mistake": "The pollution gives bad effect to our health.",
+        "correction": "Pollution has a harmful effect on our health.",
+        "note": "Pola yang benar: have an effect ON, bukan give effect TO."
+      },
+      {
+        "mistake": "Students can get knowledge from internet easily.",
+        "correction": "Students can easily access information online. / Students can acquire knowledge online.",
+        "note": "'Get knowledge' terdengar kaku; pakai 'acquire/gain knowledge' atau 'access information'. Perhatikan juga 'the internet' atau 'online'."
+      },
+      {
+        "mistake": "Global warming is a big problem nowadays, it makes the earth hot.",
+        "correction": "Global warming poses a serious threat, as it causes average temperatures to rise.",
+        "note": "Hindari adjective umum ('big', 'bad', 'good') berulang; ganti dengan collocation spesifik ('serious threat', 'significant impact')."
+      }
+    ],
+    "strategy": "1. Simpan kosakata dalam buku catatan per topik dengan format: collocation – arti – contoh kalimat – register (F/N/I).\n2. Untuk setiap kata kunci baru, cari word family-nya (noun, verb, adjective, adverb).\n3. Saat membaca artikel, tandai kata kerja + kata benda yang muncul bersama; jangan hanya kata bendanya.\n4. Sebelum menulis Task 2, tulis cepat 5-6 collocation topik di kertas draft.\n5. Saat ragu, pilih collocation sederhana yang pasti benar ketimbang kata 'canggih' yang tidak yakin.\n6. Cek register: tidak ada 'kids/stuff/a lot of' di esai; tidak ada 'thereby/furthermore' berlebihan saat Speaking.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi collocation: '____ awareness of mental health issues.'",
+        "hint": "Kata kerja yang berarti 'meningkatkan kesadaran': raise."
+      },
+      {
+        "prompt": "Ganti kata informal dengan versi formal: 'Lots of kids get bad grades because of phones.'",
+        "hint": "A significant number of children receive poor grades due to…"
+      },
+      {
+        "prompt": "Tulis word family dari 'environment'.",
+        "hint": "environment – environmental – environmentally – environmentalist."
+      },
+      {
+        "prompt": "Perbaiki collocation: 'Technology gives a big influence to young people.'",
+        "hint": "Technology has a strong/considerable influence ON young people."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat 6 kalimat (2 per topik: education, technology, environment) memakai collocation dari tabel.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Parafrase pernyataan Task 2 ini dengan collocation akademik: 'Many people think that schools should teach children how to protect the environment.'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab pertanyaan Speaking Part 3 'How has technology changed education in your country?' dua kali: versi lisan semi-formal dan versi tertulis formal (masing-masing 60-80 kata).",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pelajari kosakata sebagai collocation dan word family, bukan kata tunggal. Untuk education, technology, dan environment, kuasai pasangan seperti pursue higher education, rely heavily on, dan tackle climate change. Sesuaikan register: formal di Writing, netral di Speaking, dan hindari terjemahan langsung dari Bahasa Indonesia.",
+    "checklist": [
+      "Saya bisa memakai minimal 8 collocation akademik untuk tiap topik inti",
+      "Saya tahu word family dari kata kunci seperti sustain, rely, dan access",
+      "Saya bisa mengganti kata informal dengan padanan formal di esai",
+      "Saya menghindari kesalahan seperti 'make a research' dan 'give effect to'"
+    ],
+    "applicationTask": "Buat 'vocabulary bank' tiga kolom (Education, Technology, Environment) berisi masing-masing 10 collocation dengan contoh kalimat Anda sendiri. Lalu tulis satu paragraf Task 2 (100-120 kata) yang memakai minimal 5 collocation dari bank tersebut."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the most natural collocation: \"Scientists ____ research into coral reef damage.\"" },
+      "options": [
+        { "id": "A", "text": "make" },
+        { "id": "B", "text": "do a" },
+        { "id": "C", "text": "conduct" },
+        { "id": "D", "text": "create" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Conduct research' adalah collocation akademik yang benar. 'Research' uncountable sehingga tidak memakai 'a'.",
+      "topics": ["science", "environment"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Social media campaigns can help ____ awareness of plastic pollution.",
+        "instructions": "Isi dengan satu kata kerja."
+      },
+      "answerKey": "raise",
+      "wordLimit": 1,
+      "explanation": "Collocation: raise awareness of something (meningkatkan kesadaran).",
+      "topics": ["environment", "media"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the collocation error: \"Excessive screen time gives a negative effect to children's sleep.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Excessive screen time has a negative effect on children's sleep.",
+      "acceptedAnswers": ["Excessive screen time has a negative effect on children's sleep", "Excessive screen time has a negative impact on children's sleep."],
+      "explanation": "Pola yang benar: have an effect/impact ON something, bukan 'give an effect to'.",
+      "topics": ["technology", "health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-VOCAB-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the most appropriate for an IELTS Writing Task 2 essay?" },
+      "options": [
+        { "id": "A", "text": "Loads of kids get tons of stuff from the internet." },
+        { "id": "B", "text": "A significant number of young people obtain information online." },
+        { "id": "C", "text": "Many kids get much informations from internet." },
+        { "id": "D", "text": "Young people, they get a lot of stuff online, you know." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai register formal dan tata bahasa yang benar. A dan D terlalu informal; C memiliki kesalahan ('informations', tanpa 'the').",
+      "topics": ["technology", "education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Many countries are investing in solar and wind power in order to reduce their ____ on fossil fuels.",
+        "instructions": "Isi dengan bentuk kata benda dari 'rely'."
+      },
+      "answerKey": "reliance",
+      "acceptedAnswers": ["dependence"],
+      "wordLimit": 1,
+      "explanation": "Word family: rely (verb) → reliance (noun) → reliable (adj). Collocation: reliance on something.",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-001-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which word best completes the collocation: \"Laws often struggle to keep ____ with new technology.\"",
+        "instructions": "Pilih satu kata."
+      },
+      "options": [
+        { "id": "A", "text": "speed" },
+        { "id": "B", "text": "pace" },
+        { "id": "C", "text": "step" },
+        { "id": "D", "text": "rhythm" }
+      ],
+      "answerKey": "B",
+      "explanation": "Collocation tetap: keep pace with (mengikuti perkembangan).",
+      "topics": ["technology", "government-law"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-001-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the adjective form of 'sustainability' to complete: \"We need more ____ ways of producing food.\"",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "sustainable",
+      "wordLimit": 1,
+      "explanation": "Word family: sustain → sustainable (adj) → sustainability (noun) → sustainably (adv). Sebelum 'ways' (noun) butuh adjective.",
+      "topics": ["environment"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

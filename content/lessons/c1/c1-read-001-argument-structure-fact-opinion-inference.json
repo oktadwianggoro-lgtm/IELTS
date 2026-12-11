@@ -1,0 +1,251 @@
+{
+  "code": "C1-READ-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-READING",
+  "title": "Argument Structure: Claims, Counterclaims, Fact vs Opinion vs Inference",
+  "level": "C1_ENRICHMENT",
+  "skill": "READING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Memetakan struktur argumen teks akademik: klaim utama, alasan, bukti, counterclaim, dan rebuttal",
+    "Membedakan fakta (dapat diverifikasi), opini (penilaian), dan inferensi (kesimpulan yang ditarik dari bukti)",
+    "Melacak suara siapa yang berbicara: penulis atau pihak yang dikutip",
+    "Menerapkan pemetaan argumen untuk soal Yes/No/Not Given, pilihan ganda sikap penulis, dan matching"
+  ],
+  "content": {
+    "explanationId": "Passage 3 IELTS Academic Reading sering berupa teks argumentatif: penulis tidak hanya menyampaikan informasi, tetapi juga **berargumen** — mengajukan klaim, menyajikan pandangan lawan, lalu menilai keduanya. Soal Yes/No/Not Given, 'What is the writer's main point in paragraph C?', atau 'Which statement best reflects the writer's view?' hanya bisa dijawab dengan akurat jika Anda bisa memetakan struktur argumen ini.\n\nKomponen argumen yang perlu dikenali:\n- **Claim** (klaim): posisi yang dibela penulis. Sering muncul di awal atau akhir paragraf, ditandai 'I would argue', 'it seems clear that', 'the evidence points to'.\n- **Reason & evidence**: alasan dan data pendukung ('A 2019 survey found…', 'For example…').\n- **Counterclaim**: pandangan yang berlawanan, sering dikaitkan dengan pihak lain ('Critics contend…', 'It is often assumed that…', 'Some economists maintain…').\n- **Rebuttal**: tanggapan penulis terhadap counterclaim ('Yet this overlooks…', 'However, such reasoning fails to account for…').\n- **Concession**: pengakuan sebagian terhadap pihak lain ('Admittedly…', 'It is true that… but…').\n\nMembedakan **fakta, opini, dan inferensi** adalah keterampilan berikutnya:\n- Fakta: dapat diverifikasi, biasanya disertai data/sumber. 'Global wheat yields rose by 1.2% annually between 2000 and 2015.'\n- Opini: penilaian atau sikap, ditandai kata evaluatif (unfortunately, misguided, remarkable, should). 'This reliance on a single crop is dangerously short-sighted.'\n- Inferensi: kesimpulan yang ditarik dari fakta, bisa oleh penulis ('This suggests that…') atau oleh Anda sebagai pembaca. Inferensi yang sah harus didukung teks; inferensi yang melompat terlalu jauh adalah jawaban 'Not Given'.\n\nJebakan paling umum adalah **voice confusion**: menganggap pendapat pihak yang dikutip sebagai pendapat penulis. Kalimat 'Proponents claim that the scheme will pay for itself within a decade' TIDAK berarti penulis setuju. Jika soal YES/NO bertanya 'The scheme will pay for itself within a decade', Anda harus mencari apakah penulis sendiri mendukung atau membantah klaim itu. Jika penulis tidak berkomentar, jawabannya NOT GIVEN.\n\nPraktiknya, saat membaca teks argumentatif, beri label di margin: C (claim penulis), CC (counterclaim/pihak lain), E (evidence), R (rebuttal). Label ini membuat soal sikap penulis jauh lebih cepat dijawab dan mengurangi kesalahan karena terkecoh kutipan.",
+    "coreConcept": "Argument map: CLAIM → REASON → EVIDENCE | COUNTERCLAIM → REBUTTAL (± CONCESSION)\nSignals:\n- Writer's claim: I would argue, it seems clear, the evidence points to, what is needed is\n- Counterclaim: critics contend, it is often assumed, some maintain, proponents claim\n- Rebuttal: yet this overlooks, however, such reasoning fails to, this argument is undermined by\n- Concession: admittedly, granted, it is true that…but\nFact = verifiable | Opinion = evaluative (should, misguided, remarkable) | Inference = conclusion drawn from evidence (suggests, implies, indicates)\nYES/NO/NOT GIVEN tests the WRITER's view only — not views the writer merely reports.",
+    "examples": [
+      {
+        "correct": "Text: 'Supporters argue that congestion charges reduce traffic. Yet the evidence from several cities suggests that any reduction tends to be temporary.' → The writer doubts the long-term effectiveness of congestion charges.",
+        "incorrect": "→ The writer believes congestion charges reduce traffic.",
+        "reason": "Klaim 'reduce traffic' milik 'Supporters' (counterclaim). Penulis membantah dengan 'Yet…temporary'. Jangan mengambil pendapat pihak yang dikutip sebagai pendapat penulis."
+      },
+      {
+        "correct": "'Only 14% of the region's land is suitable for agriculture.' → FACT",
+        "incorrect": "→ OPINION",
+        "reason": "Kalimat berisi data yang dapat diverifikasi; tidak ada kata evaluatif."
+      },
+      {
+        "correct": "'It would be naïve to expect technology alone to solve the crisis.' → OPINION",
+        "incorrect": "→ FACT",
+        "reason": "'Naïve' adalah penilaian. Ini sikap penulis, bukan fakta yang dapat diverifikasi."
+      },
+      {
+        "correct": "Text: 'Enrolment fell by a third in the two years after fees were introduced.' Statement: 'Fees may have discouraged some students from enrolling.' → reasonable inference",
+        "incorrect": "Statement: 'Fees were the only reason enrolment fell.' → reasonable inference",
+        "reason": "Teks mendukung kemungkinan hubungan, tetapi tidak menyatakan fees sebagai SATU-SATUNYA penyebab. Inferensi yang terlalu kuat tidak didukung teks."
+      }
+    ],
+    "realWorldExample": "Saat membaca artikel opini tentang kebijakan energi, pembaca kritis bertanya: 'Ini data atau penilaian? Siapa yang mengatakan ini — penulis atau orang yang dikutip? Apakah kesimpulannya benar-benar mengikuti dari datanya?' Keterampilan yang sama diperlukan untuk menulis literature review di universitas, di mana Anda harus melaporkan argumen orang lain secara akurat sebelum menilainya.",
+    "ieltsExample": "Teks: 'It has become fashionable to claim that handwriting is obsolete in a digital age. This view, however, ignores a growing body of research indicating that writing by hand aids memory.' Soal YES/NO/NOT GIVEN: 'Handwriting is no longer necessary.' → NO (penulis membantah pandangan itu). 'Most schools have stopped teaching handwriting.' → NOT GIVEN (tidak dibahas). 'Writing by hand may help people remember information.' → YES (penulis menerima riset itu).",
+    "tables": [
+      {
+        "title": "Peta sinyal argumen",
+        "headers": ["Komponen", "Fungsi", "Sinyal khas"],
+        "rows": [
+          ["Claim", "Posisi penulis", "I would argue, it is clear that, what is needed, the real issue is"],
+          ["Evidence", "Data/contoh pendukung", "a study found, figures show, for instance, in 2018"],
+          ["Counterclaim", "Pandangan berlawanan", "critics argue, it is often assumed, some maintain, according to"],
+          ["Concession", "Mengakui sebagian", "admittedly, granted, to be fair, it is true that"],
+          ["Rebuttal", "Membantah counterclaim", "yet, however, this overlooks, fails to account for, is undermined by"]
+        ]
+      },
+      {
+        "title": "Fakta vs opini vs inferensi",
+        "headers": ["Jenis", "Ciri", "Contoh"],
+        "rows": [
+          ["Fakta", "Dapat diverifikasi, angka, tanggal, sumber", "The dam was completed in 1984."],
+          ["Opini", "Kata evaluatif/modal preskriptif", "The dam was a costly mistake."],
+          ["Inferensi penulis", "suggests, implies, indicates, it follows that", "The decline in fish stocks suggests the dam disrupted migration."],
+          ["Inferensi berlebihan (NOT GIVEN)", "Melompat melampaui bukti", "The dam destroyed the entire river ecosystem."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab YES karena kalimat di teks mendukung pernyataan, padahal kalimat itu adalah kutipan pendapat pihak lain.",
+        "correction": "Cek siapa pemilik pendapat. Jika hanya dilaporkan ('critics claim…') dan penulis tidak menilai, jawabannya NOT GIVEN; jika penulis membantah, NO.",
+        "note": "Pelajar Indonesia sering terbiasa membaca teks informatif, bukan argumentatif, sehingga semua kalimat dianggap 'benar menurut teks'."
+      },
+      {
+        "mistake": "Menganggap angka dan statistik selalu mendukung klaim penulis.",
+        "correction": "Statistik bisa dipakai pihak lawan lalu dibantah. Baca kalimat setelahnya untuk melihat bagaimana penulis memaknai data itu.",
+        "note": "Data sering muncul di bagian counterclaim sebelum 'However…'."
+      },
+      {
+        "mistake": "Memilih jawaban yang 'logis menurut pengetahuan umum' padahal tidak ada di teks.",
+        "correction": "Inferensi harus didukung teks. Jika hanya masuk akal menurut pengetahuan Anda, jawabannya NOT GIVEN.",
+        "note": "Kesalahan ini sering terjadi pada topik yang familiar bagi pembaca."
+      }
+    ],
+    "strategy": "1. Baca paragraf pertama dan terakhir untuk menemukan klaim utama penulis.\n2. Saat membaca setiap paragraf, beri label di margin: C, CC, E, R, atau Con (concession).\n3. Lingkari kata evaluatif (misguided, remarkable, regrettably, should) — itu sinyal opini penulis.\n4. Untuk soal YES/NO/NOT GIVEN: (a) temukan lokasi; (b) tentukan siapa pemilik pendapat; (c) apakah penulis menyetujui, membantah, atau tidak berkomentar?\n5. Untuk soal 'writer's main purpose/point', pilih jawaban yang mencakup klaim + arah argumen, bukan detail evidence.\n6. Untuk soal inferensi, tanyakan: 'Apakah ada kalimat di teks yang membuat pernyataan ini harus benar?' Jika hanya 'mungkin benar', berhati-hatilah.",
+    "guidedPractice": [
+      {
+        "prompt": "Beri label C/CC/E/R: (1) 'Many assume that remote work harms productivity.' (2) 'However, a two-year study of 16,000 employees found the opposite.' (3) 'The real challenge, I would argue, lies in maintaining team cohesion.'",
+        "hint": "(1) pandangan umum, (2) data + bantahan, (3) klaim penulis."
+      },
+      {
+        "prompt": "Fakta, opini, atau inferensi? 'The fall in bird numbers after the pesticide was introduced suggests a link between the two.'",
+        "hint": "Perhatikan kata 'suggests'."
+      },
+      {
+        "prompt": "Teks: 'Some educators insist that homework is essential for discipline. There is, however, little evidence to support this.' YES/NO/NOT GIVEN: 'Homework helps to develop discipline.'",
+        "hint": "Penulis menyatakan buktinya lemah — apakah itu setuju, membantah, atau tidak berkomentar?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil satu editorial berbahasa Inggris dan garis bawahi tiga fakta dan tiga opini.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Gambar peta argumen (diagram kotak) untuk satu Reading Passage 3 latihan: klaim utama, dua counterclaim, dan rebuttal penulis untuk masing-masing.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf argumentatif 150 kata dengan satu claim, satu counterclaim, satu concession, dan satu rebuttal. Lalu buat empat soal YES/NO/NOT GIVEN dari paragraf Anda, termasuk satu jebakan voice confusion.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Teks argumentatif terdiri dari claim, evidence, counterclaim, concession, dan rebuttal. Bedakan fakta (dapat diverifikasi), opini (penilaian), dan inferensi (kesimpulan dari bukti). Untuk soal sikap penulis, selalu tanyakan siapa pemilik pendapat — pendapat yang hanya dilaporkan bukan pendapat penulis.",
+    "checklist": [
+      "Saya bisa menemukan klaim utama penulis dan membedakannya dari counterclaim",
+      "Saya bisa mengenali sinyal concession dan rebuttal",
+      "Saya bisa membedakan fakta, opini, dan inferensi",
+      "Saya tidak terkecoh pendapat pihak yang hanya dikutip penulis",
+      "Saya bisa menilai apakah sebuah inferensi didukung teks atau berlebihan"
+    ],
+    "applicationTask": "Kerjakan satu Reading Passage 3 berjenis argumentatif dengan teknik pelabelan C/CC/E/R/Con di margin. Setelah mengecek jawaban, tulis untuk setiap soal YES/NO/NOT GIVEN yang salah: apakah kesalahannya karena voice confusion, inferensi berlebihan, atau salah lokasi?"
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-READ-001-Q1",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: Rewilding schemes are likely to benefit rural economies through tourism.",
+        "context": "Rewilding — the large-scale restoration of ecosystems by reintroducing species and allowing natural processes to resume — has attracted fierce debate. Its advocates maintain that it will revitalise struggling rural economies through nature tourism. Such optimism, however, rests on a handful of high-profile cases. In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid. None of this means rewilding lacks value; its ecological case is, in my view, compelling. But its economic promise has been oversold, and policymakers would do well to treat the two arguments separately.",
+        "instructions": "YES jika sesuai pendapat penulis, NO jika bertentangan, NOT GIVEN jika penulis tidak berpendapat."
+      },
+      "answerKey": "NO",
+      "evidence": "'Such optimism, however, rests on a handful of high-profile cases… its economic promise has been oversold.'",
+      "explanation": "Klaim manfaat ekonomi lewat pariwisata milik 'advocates'. Penulis membantahnya ('optimism… rests on a handful of cases', 'economic promise has been oversold') → NO.",
+      "topics": ["environment"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "C1-READ-001-Q2",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The ecological arguments for rewilding are persuasive.",
+        "context": "Rewilding — the large-scale restoration of ecosystems by reintroducing species and allowing natural processes to resume — has attracted fierce debate. Its advocates maintain that it will revitalise struggling rural economies through nature tourism. Such optimism, however, rests on a handful of high-profile cases. In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid. None of this means rewilding lacks value; its ecological case is, in my view, compelling. But its economic promise has been oversold, and policymakers would do well to treat the two arguments separately.",
+        "instructions": "YES / NO / NOT GIVEN"
+      },
+      "answerKey": "YES",
+      "evidence": "'its ecological case is, in my view, compelling'",
+      "explanation": "'Compelling' (meyakinkan) = 'persuasive', dan 'in my view' menegaskan ini pendapat penulis → YES.",
+      "topics": ["environment"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-001-Q3",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Statement: Rewilding has been more successful in Europe than in other continents.",
+        "context": "Rewilding — the large-scale restoration of ecosystems by reintroducing species and allowing natural processes to resume — has attracted fierce debate. Its advocates maintain that it will revitalise struggling rural economies through nature tourism. Such optimism, however, rests on a handful of high-profile cases. In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid. None of this means rewilding lacks value; its ecological case is, in my view, compelling. But its economic promise has been oversold, and policymakers would do well to treat the two arguments separately.",
+        "instructions": "YES / NO / NOT GIVEN"
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks tidak menyebut benua atau perbandingan antarwilayah geografis. 'In most regions' tidak membandingkan Eropa dengan benua lain → NOT GIVEN.",
+      "topics": ["environment"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the writer's main purpose in the paragraph?",
+        "context": "Rewilding — the large-scale restoration of ecosystems by reintroducing species and allowing natural processes to resume — has attracted fierce debate. Its advocates maintain that it will revitalise struggling rural economies through nature tourism. Such optimism, however, rests on a handful of high-profile cases. In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid. None of this means rewilding lacks value; its ecological case is, in my view, compelling. But its economic promise has been oversold, and policymakers would do well to treat the two arguments separately."
+      },
+      "options": [
+        { "id": "A", "text": "To argue that rewilding should be abandoned." },
+        { "id": "B", "text": "To distinguish between the ecological and economic cases for rewilding." },
+        { "id": "C", "text": "To describe successful rewilding projects." },
+        { "id": "D", "text": "To show that nature tourism creates well-paid jobs." }
+      ],
+      "answerKey": "B",
+      "explanation": "Penulis menerima argumen ekologis tetapi membantah janji ekonomi, lalu menyarankan keduanya dipisahkan ('treat the two arguments separately'). A terlalu ekstrem, C dan D bertentangan dengan teks.",
+      "topics": ["environment"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Classify this sentence from the text: 'In most regions, visitor numbers have proved modest, and the jobs created are frequently seasonal and poorly paid.'"
+      },
+      "options": [
+        { "id": "A", "text": "The writer's main claim" },
+        { "id": "B", "text": "A counterclaim from another group" },
+        { "id": "C", "text": "Evidence supporting the writer's rebuttal" },
+        { "id": "D", "text": "A concession to the advocates" }
+      ],
+      "answerKey": "C",
+      "explanation": "Kalimat ini berisi data/observasi yang mendukung bantahan penulis terhadap optimisme ekonomi para advocates — fungsinya sebagai evidence untuk rebuttal.",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-READ-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence expresses an OPINION rather than a fact?" },
+      "options": [
+        { "id": "A", "text": "The study surveyed 4,200 secondary school pupils in 2021." },
+        { "id": "B", "text": "Average screen time among the participants was 5.3 hours per day." },
+        { "id": "C", "text": "Schools have been far too slow to respond to this alarming trend." },
+        { "id": "D", "text": "Participants who slept less than seven hours reported lower concentration." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Far too slow' dan 'alarming' adalah penilaian evaluatif. Pilihan lain menyampaikan data yang dapat diverifikasi.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-READ-001-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The museum's visitor numbers rose after admission charges were abolished.",
+        "context": "When the city's main museum abolished admission charges in 2015, annual attendance climbed from 310,000 to nearly 540,000 within three years. Whether the new visitors came from the low-income groups the policy was designed to reach is, however, far less clear."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Fakta di teks: attendance naik dari 310.000 menjadi hampir 540.000 setelah biaya masuk dihapus → TRUE. Bagian kedua (siapa pengunjungnya) adalah ketidakpastian, tetapi tidak memengaruhi pernyataan ini.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-READ-001-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Statement: The policy succeeded in attracting more low-income visitors.",
+        "context": "When the city's main museum abolished admission charges in 2015, annual attendance climbed from 310,000 to nearly 540,000 within three years. Whether the new visitors came from the low-income groups the policy was designed to reach is, however, far less clear."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks secara eksplisit menyatakan hal ini 'far less clear'. Menyimpulkan bahwa kebijakan berhasil menjangkau kelompok berpenghasilan rendah adalah inferensi berlebihan → NOT GIVEN.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    }
+  ]
+}

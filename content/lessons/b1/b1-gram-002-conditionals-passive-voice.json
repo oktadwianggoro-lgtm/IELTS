@@ -1,0 +1,246 @@
+{
+  "code": "B1-GRAM-002",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-GRAMMAR",
+  "title": "Conditionals 0-2 & Passive Voice untuk Writing",
+  "level": "B1",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B1-GRAM-001"],
+  "topics": ["environment", "government-law", "science"],
+  "objectives": [
+    "Membentuk dan memakai zero, first, dan second conditional dengan tepat",
+    "Membentuk passive voice di semua tense utama (be + past participle)",
+    "Memakai conditionals untuk argumen dan passive voice untuk deskripsi proses di IELTS Writing",
+    "Memperbaiki kesalahan khas: will di klausa if, dan passive tanpa 'be'"
+  ],
+  "content": {
+    "explanationId": "Conditional (kalimat pengandaian) adalah alat penting untuk IELTS Writing Task 2. Saat Anda mengusulkan solusi atau memprediksi akibat, Anda hampir pasti membutuhkan kalimat 'if'. Misalnya: 'If the government invests in public transport, traffic congestion will decrease.' Kalimat seperti ini menunjukkan hubungan sebab-akibat yang jelas dan dihargai sebagai bagian dari grammatical range.\n\nAda tiga conditional dasar yang wajib dikuasai di level B1:\n- **Zero conditional** (If + present simple, present simple): untuk fakta ilmiah dan kebenaran umum. 'If you heat ice, it melts.'\n- **First conditional** (If + present simple, will + V1): untuk kemungkinan nyata di masa depan. 'If students sleep well, they will perform better in exams.'\n- **Second conditional** (If + past simple, would + V1): untuk situasi hipotetis atau tidak nyata saat ini. 'If I were the mayor, I would ban cars from the city centre.'\nAturan emas: jangan pernah memakai 'will' atau 'would' di dalam klausa 'if' (untuk ketiga tipe ini).\n\n**Passive voice** dipakai ketika pelaku tidak penting, tidak diketahui, atau ketika kita ingin fokus pada objek atau proses. Rumusnya selalu: **be (dalam tense yang sesuai) + past participle (V3)**. Yang berubah hanya bentuk 'be': is/are made, was/were made, has/have been made, will be made, is being made, had been made. Dalam IELTS Writing Task 1, passive sangat penting untuk menggambarkan proses (process diagram): 'The leaves are picked, then they are dried in the sun.' Dalam Task 2, passive membuat tulisan terdengar lebih objektif: 'It is often argued that...' atau 'More money should be spent on...'.\n\nPenutur Indonesia sebenarnya akrab dengan pasif (di-), tetapi sering lupa menulis 'be' sehingga muncul 'The rice harvested in May' alih-alih 'The rice is harvested in May'. Kesalahan lain adalah memakai past participle yang salah ('was builded'). Hafalkan V3 kata kerja tidak beraturan yang sering muncul di Writing: built, made, grown, taken, given, chosen, shown, sold, known.\n\nGabungan keduanya sangat kuat di Task 2: 'If stricter laws were introduced, fewer trees would be cut down.' Kalimat ini memakai second conditional sekaligus passive voice. Anda tidak perlu memaksakan struktur rumit di setiap kalimat; cukup 2-3 kalimat conditional dan beberapa passive yang tepat untuk menunjukkan variasi."
+,
+    "coreConcept": "Conditionals:\n- Zero: If + present simple, present simple (general truths).\n- First: If + present simple, will/can/may + base verb (real future possibility).\n- Second: If + past simple, would/could/might + base verb (unreal or hypothetical present/future). Use 'were' for all persons in formal writing: 'If I were...'.\n- Never put will/would in the if-clause.\nPassive voice: object + be (in the correct tense) + past participle (+ by agent, only if important).\n- Present simple: is/are + V3; Past simple: was/were + V3; Present perfect: has/have been + V3; Future: will be + V3; Continuous: is/was being + V3; Modal: should/can/must be + V3.",
+    "examples": [
+      {
+        "correct": "If the city builds more bike lanes, more people will cycle to work.",
+        "incorrect": "If the city will build more bike lanes, more people will cycle to work.",
+        "reason": "Pada first conditional, klausa 'if' memakai present simple, bukan 'will'."
+      },
+      {
+        "correct": "If governments taxed plastic bags, people would bring their own bags.",
+        "incorrect": "If governments tax plastic bags, people would bring their own bags.",
+        "reason": "Second conditional memerlukan past simple di klausa 'if' agar cocok dengan 'would'."
+      },
+      {
+        "correct": "Thousands of new homes have been built in the area since 2010.",
+        "incorrect": "Thousands of new homes have built in the area since 2010.",
+        "reason": "Rumah tidak membangun dirinya sendiri; harus passive present perfect: have been + V3."
+      },
+      {
+        "correct": "The coffee beans are roasted at a high temperature.",
+        "incorrect": "The coffee beans roasted at a high temperature.",
+        "reason": "Tanpa 'are', kalimat menjadi aktif dan maknanya salah (biji kopi yang memanggang). Passive butuh be + V3."
+      },
+      {
+        "correct": "If water reaches 100°C at sea level, it boils.",
+        "incorrect": "If water will reach 100°C at sea level, it will boil.",
+        "reason": "Fakta ilmiah memakai zero conditional: present simple di kedua klausa."
+      }
+    ],
+    "realWorldExample": "Pengumuman resmi di kampus: 'If you submit your assignment late, 10% will be deducted from your score. Late submissions are not accepted after 48 hours.' Satu pengumuman pendek memakai first conditional dan dua kalimat passive karena fokusnya pada aturan, bukan pada siapa yang memotong nilai.",
+    "ieltsExample": "Writing Task 2 (problem-solution): 'If public transport were cheaper and more reliable, fewer people would drive private cars. In addition, more trees should be planted along major roads so that air pollution is reduced.' Writing Task 1 (process): 'First, the raw materials are collected. They are then transported to the factory, where they are crushed and mixed with water.'",
+    "tables": [
+      {
+        "title": "Conditionals 0-2",
+        "headers": ["Tipe", "Klausa if", "Klausa utama", "Fungsi", "Contoh IELTS"],
+        "rows": [
+          ["Zero", "present simple", "present simple", "Fakta umum, ilmiah", "If plants do not get sunlight, they die."],
+          ["First", "present simple", "will / can / may + V1", "Kemungkinan nyata", "If the tax rises, sales will fall."],
+          ["Second", "past simple (were)", "would / could / might + V1", "Hipotesis, tidak nyata", "If cars were banned, the air would be cleaner."]
+        ]
+      },
+      {
+        "title": "Passive Voice di Semua Tense (kata kerja: build)",
+        "headers": ["Tense", "Rumus passive", "Contoh"],
+        "rows": [
+          ["Present simple", "am/is/are + V3", "Bridges are built every year."],
+          ["Present continuous", "am/is/are being + V3", "A new bridge is being built."],
+          ["Present perfect", "has/have been + V3", "Two bridges have been built."],
+          ["Past simple", "was/were + V3", "The bridge was built in 1990."],
+          ["Past continuous", "was/were being + V3", "The bridge was being built when the flood came."],
+          ["Past perfect", "had been + V3", "The bridge had been built before the war."],
+          ["Future simple", "will be + V3", "A bridge will be built next year."],
+          ["Future perfect", "will have been + V3", "The bridge will have been built by 2030."],
+          ["Modal", "should/can/must be + V3", "More bridges should be built."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "If people will recycle more, the environment will improve.",
+        "correction": "If people recycle more, the environment will improve.",
+        "note": "Karena dalam Bahasa Indonesia 'jika orang akan...' terdengar wajar, banyak pelajar memasukkan 'will' ke klausa if. Dalam bahasa Inggris itu salah."
+      },
+      {
+        "mistake": "The data collected from 500 students.",
+        "correction": "The data was collected from 500 students. / The data were collected from 500 students.",
+        "note": "Awalan 'di-' dalam Bahasa Indonesia sudah cukup menandai pasif, tetapi bahasa Inggris wajib memakai 'be' + V3."
+      },
+      {
+        "mistake": "The factory was builded in 1998.",
+        "correction": "The factory was built in 1998.",
+        "note": "Kata kerja tak beraturan harus memakai V3 yang benar. Hafalkan daftar V3 yang sering dipakai dalam Writing."
+      },
+      {
+        "mistake": "If I am a president, I would make education free.",
+        "correction": "If I were the president, I would make education free.",
+        "note": "Situasi hipotetis (second conditional) memakai past simple; dalam tulisan formal gunakan 'were' untuk semua subjek."
+      }
+    ],
+    "strategy": "1. Tentukan apakah situasinya fakta (zero), mungkin terjadi (first), atau hipotesis (second).\n2. Tulis klausa 'if' terlebih dahulu dengan tense yang benar, baru klausa utama; periksa bahwa tidak ada will/would di klausa if.\n3. Untuk passive, tanyakan: apakah pelakunya penting? Jika tidak, ubah objek menjadi subjek lalu tulis be + V3.\n4. Sesuaikan bentuk 'be' dengan tense kalimat dan dengan subjek tunggal/jamak.\n5. Di Task 1 proses, gunakan passive present simple + penanda urutan (first, then, after that, finally).\n6. Di Task 2, gunakan 1-2 conditional untuk solusi/akibat dan passive untuk rekomendasi ('should be introduced').",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'If the government (raise) fuel prices, people (use) public transport more.' (first conditional)",
+        "hint": "Klausa if: present simple (raises); klausa utama: will + V1."
+      },
+      {
+        "prompt": "Lengkapi: 'If I (have) more free time, I (volunteer) at an animal shelter.' (second conditional)",
+        "hint": "Klausa if: past simple (had); klausa utama: would + V1."
+      },
+      {
+        "prompt": "Ubah ke passive: 'Farmers grow rice in this region.'",
+        "hint": "Objek 'rice' menjadi subjek; present simple passive: is + V3."
+      },
+      {
+        "prompt": "Ubah ke passive: 'The council has closed three libraries.'",
+        "hint": "Present perfect passive: have been + V3. Pelaku boleh dihilangkan atau ditulis 'by the council'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat zero conditional tentang kesehatan (misalnya tentang tidur, air, olahraga).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Deskripsikan proses membuat teh dalam 5 kalimat passive present simple dengan penanda urutan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 100 kata menjawab: 'What can be done to reduce plastic waste?' Gunakan minimal 2 first/second conditional dan 3 passive.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Zero conditional untuk fakta, first untuk kemungkinan nyata, second untuk hipotesis; tidak ada will/would di klausa if. Passive voice selalu be + V3, dengan bentuk 'be' mengikuti tense. Di IELTS Writing, conditional berguna untuk argumen sebab-akibat, sedangkan passive berguna untuk proses dan nada objektif.",
+    "checklist": [
+      "Saya bisa membedakan zero, first, dan second conditional",
+      "Saya tidak menaruh will/would di klausa if",
+      "Saya bisa membentuk passive voice di tense present, past, perfect, future, dan modal",
+      "Saya bisa memakai passive untuk menggambarkan proses di Writing Task 1"
+    ],
+    "applicationTask": "Tulis jawaban singkat (120-150 kata) untuk prompt: 'Traffic congestion is a serious problem in many cities. What solutions can you suggest?' Tandai setiap kalimat conditional dengan [C] dan setiap passive dengan [P]. Targetkan minimal 2 [C] dan 3 [P]."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "If more parks are built, children will play outside more." },
+        { "id": "B", "text": "If more parks will be built, children will play outside more." },
+        { "id": "C", "text": "If more parks built, children will play outside more." },
+        { "id": "D", "text": "If more parks would be built, children play outside more." }
+      ],
+      "answerKey": "A",
+      "explanation": "First conditional passive: klausa if memakai present simple passive (are built), klausa utama memakai will + V1.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "If I ____ (be) a teacher, I would give students less homework.",
+        "instructions": "Tulis satu kata kerja dalam bentuk yang tepat."
+      },
+      "answerKey": "were",
+      "acceptedAnswers": ["was"],
+      "explanation": "Second conditional memakai past simple di klausa if. Bentuk formal yang dianjurkan untuk semua subjek adalah 'were'.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-GRAM-002-Q3",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in the passive: \"Engineers are testing the new train system.\"",
+        "instructions": "Mulai dengan 'The new train system...'. Pelaku boleh dihilangkan."
+      },
+      "answerKey": "The new train system is being tested.",
+      "acceptedAnswers": ["The new train system is being tested by engineers.", "The new train system is being tested", "The new train system is being tested by engineers"],
+      "explanation": "Present continuous passive: is/are being + V3. 'System' tunggal → 'is being tested'.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-GRAM-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The samples collected from three rivers last year.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The samples were collected from three rivers last year.",
+      "acceptedAnswers": ["The samples were collected from three rivers last year"],
+      "explanation": "Sampel tidak mengumpulkan dirinya sendiri; dibutuhkan past simple passive 'were collected' (be + V3).",
+      "topics": ["science"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is a correct zero conditional?" },
+      "options": [
+        { "id": "A", "text": "If you mix blue and yellow, you will have got green." },
+        { "id": "B", "text": "If you mix blue and yellow, you get green." },
+        { "id": "C", "text": "If you mixed blue and yellow, you get green." },
+        { "id": "D", "text": "If you will mix blue and yellow, you get green." }
+      ],
+      "answerKey": "B",
+      "explanation": "Zero conditional untuk fakta umum: present simple di kedua klausa ('mix' ... 'get').",
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Stricter penalties for littering should ____ (introduce) in every city.",
+        "instructions": "Tulis bentuk passive yang tepat setelah modal."
+      },
+      "answerKey": "be introduced",
+      "explanation": "Modal passive: should + be + V3 → 'should be introduced'. Pola ini sangat berguna untuk rekomendasi di Task 2.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-002-Q7",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the words in order to make a second conditional sentence: [would / if / cleaner / were / the air / be / cars / banned]",
+        "instructions": "Tulis kalimat lengkap, diawali 'If'."
+      },
+      "answerKey": "If cars were banned, the air would be cleaner.",
+      "acceptedAnswers": ["If cars were banned the air would be cleaner.", "If cars were banned, the air would be cleaner", "The air would be cleaner if cars were banned."],
+      "explanation": "Second conditional passive: If + were + V3 (were banned), klausa utama would + V1 (would be cleaner).",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

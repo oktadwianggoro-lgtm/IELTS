@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { gradeAnswer } from "@/lib/content/grade-answer";
+import { describeExpectedAnswer, gradeAnswer } from "@/lib/content/grade-answer";
 
 describe("gradeAnswer", () => {
   it("matches a short-answer question case-insensitively and trims whitespace", () => {
@@ -61,5 +61,42 @@ describe("gradeAnswer", () => {
     };
     expect(gradeAnswer(q, "Paris")).toBe(true);
     expect(gradeAnswer(q, "Tokyo")).toBe(false);
+  });
+});
+
+describe("gradeAnswer — string answer keys from lesson content", () => {
+  const options = [
+    { id: "A", text: "first option" },
+    { id: "B", text: "second option" },
+  ];
+
+  it("grades a single-answer MATCHING item by the option id the radio UI submits", () => {
+    const q = { type: "MATCHING", options, answerKey: "B" };
+    expect(gradeAnswer(q, "B")).toBe(true);
+    expect(gradeAnswer(q, "second option")).toBe(true);
+    expect(gradeAnswer(q, "A")).toBe(false);
+  });
+
+  it("grades ORDERING letter keys regardless of separator or case", () => {
+    const q = { type: "ORDERING", answerKey: "B-D-A-C" };
+    expect(gradeAnswer(q, ["B", "D", "A", "C"])).toBe(true);
+    expect(gradeAnswer(q, ["bdac"])).toBe(true);
+    expect(gradeAnswer(q, ["B", "A", "D", "C"])).toBe(false);
+    expect(gradeAnswer(q, [""])).toBe(false);
+  });
+
+  it("grades ORDERING sentence keys ignoring punctuation and spacing", () => {
+    const q = {
+      type: "ORDERING",
+      answerKey: "My friend reads books in the library on Saturday.",
+    };
+    expect(gradeAnswer(q, ["my friend reads books in the library on Saturday"])).toBe(true);
+    expect(gradeAnswer(q, ["My friend reads books on Saturday in the library"])).toBe(false);
+  });
+
+  it("describes a string MATCHING key as the option text", () => {
+    expect(describeExpectedAnswer({ type: "MATCHING", options, answerKey: "B" })).toBe(
+      "second option",
+    );
   });
 });

@@ -1,0 +1,258 @@
+{
+  "code": "C1-WRIT-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-WRITING",
+  "title": "Task 1: Selecting Key Data, Complex Trend Grammar & Cross-Paragraph Cohesion",
+  "level": "C1_ENRICHMENT",
+  "skill": "WRITING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["C1-WRIT-001"],
+  "topics": ["academic-discussion", "economy-business"],
+  "objectives": [
+    "Memilih fitur utama (main features) dan data pembanding yang paling signifikan, bukan menyebut semua angka",
+    "Menulis overview yang merangkum tren besar tanpa angka spesifik",
+    "Menguasai grammar tren kompleks: multiples (a threefold increase, doubled), peaked at, accounted for, bottomed out, outstripped",
+    "Mengelompokkan data secara logis dan menghubungkan paragraf dengan referencing dan perbandingan"
+  ],
+  "content": {
+    "explanationId": "Kriteria Task Achievement di Task 1 menuntut Anda menyajikan 'a clear overview of main trends, differences or stages' dan 'clearly presents and highlights key features'. Kata kuncinya adalah **seleksi**. Grafik IELTS sering memuat 20-40 titik data; esai 150-200 kata tidak mungkin (dan tidak boleh) menyebut semuanya. Esai yang mendeskripsikan setiap angka secara berurutan biasanya tertahan di band 5-6 karena tidak menunjukkan kemampuan membedakan yang penting dari yang tidak.\n\n**Apa yang termasuk fitur utama?**\n- Tren keseluruhan (naik/turun/stabil) setiap kategori dari awal ke akhir periode.\n- Nilai tertinggi dan terendah, serta titik puncak (peak) dan titik terendah (trough).\n- Perubahan peringkat: kategori yang menyalip (overtook) kategori lain.\n- Perubahan yang paling dramatis (mis. naik tiga kali lipat) dan anomali (satu kategori bergerak berlawanan).\n- Proporsi besar (pie chart): kategori yang mendominasi atau mencapai lebih dari separuh.\n**Overview** (1-2 kalimat, tanpa angka spesifik) merangkum dua-tiga fitur terbesar ini dan sebaiknya diletakkan setelah pendahuluan agar penguji langsung menemukannya.\n\n**Grammar tren kompleks** membedakan band 7 dari band 6. Selain 'increased/decreased', gunakan:\n- Multiples: doubled, tripled, a threefold/fourfold increase, almost five times as high as, half as many as.\n- Puncak dan dasar: peaked at, reached a peak of, hit a low of, bottomed out at, levelled off at.\n- Proporsi: accounted for, made up, comprised (tanpa 'of'), represented, the lion's share.\n- Perbandingan: outstripped, overtook, surpassed, lagged behind, was matched by.\n- Pola noun phrase: 'a sharp rise in X', 'a threefold increase in Y', 'X saw/experienced a decline'.\nPerhatikan preposisi: rose TO 40% (nilai akhir), rose BY 10 points (besarnya perubahan), from X to Y, at its peak OF 60%.\n\n**Kohesi antarparagraf.** Kelompokkan data secara logis — misalnya Body 1 untuk kategori yang naik, Body 2 untuk yang turun; atau Body 1 untuk periode sebelum titik balik, Body 2 sesudahnya. Hubungkan dengan referencing ('By contrast, the remaining two sectors…', 'This upward trend was not shared by…', 'Over the same period…') dan perbandingan langsung ('…whereas the figure for X fell by half'). Hindari paragraf yang terdengar seperti daftar terpisah tanpa hubungan.",
+    "coreConcept": "Select, don't list: overall trends | highest/lowest | peaks/troughs | rank changes (overtook) | most dramatic change | exceptions\nOverview: 1-2 sentences, NO specific numbers, after the introduction\nComplex trend language:\n- multiples: doubled, tripled, a threefold increase, X times as high as\n- peaks/lows: peaked at, reached a peak of, bottomed out at, levelled off at\n- proportion: accounted for, made up, comprised, represented\n- comparison: overtook, outstripped, surpassed, lagged behind\nPrepositions: rose to (end value) | rose by (amount of change) | from…to… | a rise in + noun\nCohesion: logical grouping + 'By contrast', 'Over the same period', 'This trend', 'the former/the latter'",
+    "examples": [
+      {
+        "correct": "Overview: 'Overall, online sales grew substantially, overtaking in-store sales by the end of the period, while catalogue sales declined steadily throughout.'",
+        "incorrect": "Overview: 'Overall, online sales were 12% in 2010 and 58% in 2022, in-store sales were 80% and 38%, and catalogue sales were 8% and 4%.'",
+        "reason": "Overview harus merangkum tren besar tanpa angka spesifik. Versi salah hanya menyalin data dan tidak menunjukkan fitur utama (perubahan peringkat)."
+      },
+      {
+        "correct": "The number of electric cars registered rose from 20,000 to 60,000, a threefold increase.",
+        "incorrect": "The number of electric cars registered rose three times from 20,000 to 60,000.",
+        "reason": "'Rose three times' ambigu (bisa berarti naik tiga kali kejadian). Gunakan 'tripled' atau 'a threefold increase'."
+      },
+      {
+        "correct": "Residential use accounted for 45% of total water consumption.",
+        "incorrect": "Residential use accounted 45% of total water consumption. / Residential use was accounted for 45%.",
+        "reason": "'Account for' selalu dengan 'for' dan dalam bentuk aktif ketika subjeknya kategori."
+      },
+      {
+        "correct": "Unemployment peaked at 11% in 2013 before falling back to 6% by 2020.",
+        "incorrect": "Unemployment peaked to 11% in 2013 and then it was falling to 6% in 2020.",
+        "reason": "'Peak AT' (bukan 'to'); 'by 2020' menunjukkan titik akhir; past simple lebih tepat daripada past continuous untuk tren yang selesai."
+      },
+      {
+        "correct": "Body 2 opener: 'By contrast, the two remaining energy sources followed a downward trajectory over the same period.'",
+        "incorrect": "Body 2 opener: 'Coal. Coal was 50% in 2000. Oil was 30% in 2000.'",
+        "reason": "Pembuka yang baik menghubungkan dengan paragraf sebelumnya ('By contrast', 'over the same period') dan mengelompokkan data secara logis."
+      }
+    ],
+    "realWorldExample": "Analis di perusahaan atau lembaga pemerintah menulis 'executive summary' dari laporan data: tiga kalimat pertama harus memberi tahu pembaca apa yang paling penting ('Online revenue overtook store revenue for the first time; catalogue sales continued their long decline'). Detail angka menyusul. Struktur Task 1 yang baik meniru pola ini.",
+    "ieltsExample": "Tabel: persentase rumah tangga dengan internet broadband di empat negara (2005, 2010, 2015, 2020). Pendekatan band 7+: Intro — parafrase. Overview — semua negara naik; negara A memimpin sepanjang periode; negara D naik paling dramatis dan hampir menyamai A pada 2020. Body 1 — A dan B (pemimpin; kenaikan moderat, A levelled off sekitar 90%). Body 2 — C dan D (mulai rendah; D mengalami kenaikan hampir enam kali lipat, overtaking C pada 2015). Bukan: membahas tiap negara per tahun secara berurutan.",
+    "tables": [
+      {
+        "title": "Bahasa tren kompleks dan polanya",
+        "headers": ["Fungsi", "Verb pattern", "Noun pattern"],
+        "rows": [
+          ["Kelipatan", "X doubled / tripled / quadrupled", "a twofold / threefold increase in X"],
+          ["Puncak", "X peaked at 70%", "X reached a peak of 70%"],
+          ["Titik terendah", "X bottomed out at 5%", "X hit a low of 5%"],
+          ["Stabil setelah berubah", "X levelled off / plateaued at 40%", "X reached a plateau at 40%"],
+          ["Proporsi", "X accounted for / made up a third", "X represented the largest share"],
+          ["Menyalip", "X overtook / surpassed Y in 2015", "X's overtaking of Y"],
+          ["Perbandingan kelipatan", "X was three times as high as Y", "X was triple the figure for Y"]
+        ]
+      },
+      {
+        "title": "Checklist seleksi data",
+        "headers": ["Pertanyaan", "Jika ya → masukkan"],
+        "rows": [
+          ["Apa tren keseluruhan tiap kategori?", "Overview + body"],
+          ["Siapa tertinggi/terendah di awal dan akhir?", "Body (dengan angka)"],
+          ["Ada perubahan peringkat?", "Overview (fitur utama)"],
+          ["Ada puncak/dasar yang mencolok?", "Body (peaked at/bottomed out)"],
+          ["Ada kategori yang bergerak berlawanan?", "Overview atau body sebagai kontras"],
+          ["Perubahan kecil di tahun tengah tanpa arti?", "Lewati"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The percentage of students increased from 20% to 40%, it increased 20%.",
+        "correction": "The percentage of students doubled, rising from 20% to 40% (an increase of 20 percentage points).",
+        "note": "Kenaikan dari 20% ke 40% adalah 20 percentage points, bukan 20%. Pelajar sering mencampur 'percent' dan 'percentage points'."
+      },
+      {
+        "mistake": "Menulis kesimpulan 'In conclusion, this chart is very useful for understanding the data.'",
+        "correction": "Task 1 tidak butuh opini atau kesimpulan; tulis overview yang merangkum tren utama.",
+        "note": "Kebiasaan dari esai sekolah di Indonesia yang selalu ditutup dengan kesimpulan bernilai."
+      },
+      {
+        "mistake": "The sales was increase significantly in 2015.",
+        "correction": "Sales increased significantly in 2015.",
+        "note": "Mencampur 'was' dengan verb (interferensi 'penjualan telah meningkat'); juga 'sales' jamak, sehingga tidak memakai 'was'."
+      },
+      {
+        "mistake": "Comprised of 30%.",
+        "correction": "comprised 30% / was made up of / made up 30%",
+        "note": "'Comprise' tidak diikuti 'of' dalam register formal; kesalahan ini juga sering terjadi pada penutur asli, tetapi sebaiknya dihindari di IELTS."
+      }
+    ],
+    "strategy": "1. (2-3 menit) Analisis visual: apa yang diukur, satuan, periode, kategori. Tandai tiga-empat fitur utama di kertas soal (lingkari puncak, panah untuk tren, tanda bintang untuk perubahan peringkat).\n2. Tulis intro satu kalimat: parafrase apa yang ditunjukkan grafik (jangan salin judul).\n3. Tulis overview 1-2 kalimat tanpa angka: tren umum + fitur paling mencolok.\n4. Rencanakan pengelompokan: berdasarkan arah tren, besaran, atau periode. Dua paragraf body biasanya cukup.\n5. Di body, dukung setiap fitur dengan angka yang dipilih (awal, akhir, puncak), dan gunakan minimal dua struktur tren kompleks (multiples, peaked at, accounted for, overtook).\n6. Hubungkan paragraf dengan 'By contrast', 'Over the same period', 'This pattern was reversed for…'.\n7. Cek: satuan benar (% vs percentage points, thousands, million), preposisi to/by/at/of, dan jumlah kata 160-190.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah menjadi struktur kelipatan: 'Exports went from 15 million to 45 million tonnes.'",
+        "hint": "45/15 = 3 → tripled / a threefold increase."
+      },
+      {
+        "prompt": "Lengkapi dengan preposisi: 'Car ownership peaked ___ 65% in 2008 and then fell ___ 10 percentage points ___ 55% in 2020.'",
+        "hint": "peaked at; fell by (besarnya); to (nilai akhir)."
+      },
+      {
+        "prompt": "Tulis overview tanpa angka untuk data ini: Coal 60% → 25%; Gas 20% → 35%; Renewables 5% → 35%; Nuclear 15% → 5% (2000-2020).",
+        "hint": "Siapa yang turun drastis? Siapa yang naik dan menyamai? Ada perubahan peringkat?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis lima kalimat menggunakan: doubled, peaked at, accounted for, overtook, levelled off — masing-masing tentang data fiktif yang Anda buat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Dari line graph latihan apa pun, buat daftar semua fitur yang bisa Anda sebut, lalu coret hingga tersisa lima yang paling penting. Jelaskan alasan pemilihan Anda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis jawaban Task 1 lengkap (170-190 kata, 20 menit) untuk data energi di guided practice nomor 3. Gunakan minimal tiga struktur tren kompleks dan dua penghubung antarparagraf.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Task 1 band 7+ adalah soal seleksi: pilih fitur utama (tren besar, puncak, perubahan peringkat, perubahan paling dramatis), tulis overview tanpa angka, kelompokkan data secara logis, dan gunakan grammar tren kompleks (multiples, peaked at, accounted for, overtook) dengan preposisi yang tepat, dihubungkan dengan penanda kohesi antarparagraf.",
+    "checklist": [
+      "Saya bisa memilih 4-5 fitur utama dari grafik yang kompleks",
+      "Saya bisa menulis overview yang jelas tanpa angka spesifik",
+      "Saya bisa memakai doubled/threefold, peaked at, accounted for, overtook dengan benar",
+      "Saya bisa membedakan rose to dan rose by, serta percent dan percentage points",
+      "Saya bisa mengelompokkan data dan menghubungkan paragraf secara kohesif"
+    ],
+    "applicationTask": "Ambil satu jawaban Task 1 lama Anda. Stabilo setiap angka yang Anda sebut. Jika lebih dari 12-15 angka, kemungkinan Anda belum menyeleksi. Tulis ulang dengan maksimal 10 angka yang paling penting, tambahkan overview yang lebih tajam, dan ganti minimal tiga 'increased/decreased' dengan struktur tren kompleks."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-WRIT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which is the best overview for this data?",
+        "context": "Share of commuters by transport mode in a city, 2000 → 2020:\nCar: 62% → 41%\nBus: 25% → 22%\nBicycle: 5% → 24%\nWalking: 8% → 13%"
+      },
+      "options": [
+        { "id": "A", "text": "Overall, car use was 62% in 2000 and 41% in 2020, while cycling was 5% and 24%." },
+        { "id": "B", "text": "Overall, although the car remained the most common mode, its dominance declined markedly, while cycling saw the most dramatic growth, overtaking the bus by 2020." },
+        { "id": "C", "text": "Overall, I think cycling is the best way to travel because it is healthy." },
+        { "id": "D", "text": "Overall, the bus decreased a little and walking increased a little." }
+      ],
+      "answerKey": "B",
+      "explanation": "B merangkum fitur utama tanpa angka: mobil tetap tertinggi tetapi turun, sepeda naik paling dramatis dan menyalip bus. A hanya menyalin angka, C beropini, D menyebut perubahan kecil dan melewatkan fitur utama.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-WRIT-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The proportion of cyclists rose from 5% to 24%, almost a ____ increase.",
+        "instructions": "Isi dengan satu kata kelipatan (mis. twofold/threefold/…)."
+      },
+      "answerKey": "fivefold",
+      "acceptedAnswers": ["five-fold"],
+      "explanation": "24 ÷ 5 ≈ 4,8 → hampir lima kali lipat = 'almost a fivefold increase'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-WRIT-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "Imports peaked to 8 billion dollars in 2014." },
+        { "id": "B", "text": "Imports peaked at 8 billion dollars in 2014." },
+        { "id": "C", "text": "Imports were peaked at 8 billion dollars in 2014." },
+        { "id": "D", "text": "Imports peaked on 8 billion dollars in 2014." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Peak' adalah intransitive verb yang diikuti 'at' + nilai puncak, dalam bentuk aktif.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-WRIT-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"Industrial use accounted 38% of total electricity consumption in 2020.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Industrial use accounted for 38% of total electricity consumption in 2020.",
+      "acceptedAnswers": ["Industrial use accounted for 38% of total electricity consumption in 2020"],
+      "explanation": "'Account' dalam makna proporsi selalu memakai 'for': accounted for 38%.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-WRIT-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Unemployment rose from 4% to 7%. Which description is accurate?" },
+      "options": [
+        { "id": "A", "text": "Unemployment rose by 3%." },
+        { "id": "B", "text": "Unemployment rose by 3 percentage points, to 7%." },
+        { "id": "C", "text": "Unemployment rose to 3 percentage points." },
+        { "id": "D", "text": "Unemployment tripled." }
+      ],
+      "answerKey": "B",
+      "explanation": "Selisih antara dua persentase dinyatakan dalam 'percentage points'; 'rose by' = besarnya perubahan, 'to' = nilai akhir. A ambigu/kurang tepat, C salah preposisi, D salah hitung (4 → 7 bukan tiga kali lipat).",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-WRIT-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Body paragraph 1 described the two categories that grew. Which opener for Body paragraph 2 creates the best cohesion?"
+      },
+      "options": [
+        { "id": "A", "text": "Bus. The bus was 25% and then 22%." },
+        { "id": "B", "text": "Secondly, the bus and the car." },
+        { "id": "C", "text": "By contrast, the two traditional modes of transport lost ground over the same period." },
+        { "id": "D", "text": "In conclusion, buses and cars decreased." }
+      ],
+      "answerKey": "C",
+      "explanation": "'By contrast' menandai kontras dengan paragraf sebelumnya, 'the two traditional modes' mengelompokkan kategori, dan 'over the same period' menjaga kesinambungan waktu.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-WRIT-002-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Sales of tablets rose sharply between 2012 and 2016.\nRewrite starting with: There was …",
+        "instructions": "Ubah menjadi pola noun phrase (a + adjective + noun + in)."
+      },
+      "answerKey": "There was a sharp rise in sales of tablets between 2012 and 2016.",
+      "acceptedAnswers": [
+        "There was a sharp rise in tablet sales between 2012 and 2016.",
+        "There was a sharp increase in sales of tablets between 2012 and 2016.",
+        "There was a sharp increase in tablet sales between 2012 and 2016.",
+        "There was a sharp rise in the sales of tablets between 2012 and 2016."
+      ],
+      "explanation": "Verb + adverb (rose sharply) → adjective + noun (a sharp rise) + preposisi 'in'.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

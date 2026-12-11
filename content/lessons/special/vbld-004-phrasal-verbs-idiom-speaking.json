@@ -1,0 +1,261 @@
+{
+  "code": "VBLD-004",
+  "coursePathCode": "PATH-VOCAB-BUILDER",
+  "moduleCode": "VOCAB-BUILDER",
+  "title": "Phrasal Verbs dan Idiom yang Aman untuk Speaking",
+  "level": "STARTER",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 35,
+  "order": 3,
+  "prerequisites": ["VBLD-003"],
+  "topics": ["personal-information", "society-culture"],
+  "objectives": [
+    "Memahami apa itu phrasal verb dan bagaimana maknanya bisa berbeda dari kata kerja dasarnya",
+    "Menguasai phrasal verbs yang paling berguna untuk topik Speaking IELTS",
+    "Memakai idiom umum yang alami dan menghindari idiom kuno atau berlebihan",
+    "Memilih register yang tepat: phrasal verbs di Speaking, padanan formal di Writing"
+  ],
+  "content": {
+    "explanationId": "**Phrasal verb** adalah gabungan kata kerja dengan partikel (preposisi atau adverb) yang sering memiliki makna baru. Contoh: *give* (memberi) + *up* = *give up* (menyerah/berhenti). *Look* (melihat) + *after* = *look after* (merawat). Penutur asli memakai phrasal verbs terus-menerus dalam percakapan, sehingga menggunakannya dengan tepat membuat Speaking Anda terdengar lebih alami. Di kriteria Lexical Resource, kemampuan memakai 'less common and idiomatic vocabulary' dengan tepat adalah salah satu ciri band yang lebih tinggi.\n\nAda dua hal penting tentang grammar phrasal verbs. Pertama, beberapa phrasal verb **bisa dipisah** dengan objeknya: 'turn off the light' = 'turn the light off', dan jika objeknya pronoun, **wajib** dipisah: 'turn **it** off' (bukan 'turn off it'). Kedua, beberapa **tidak bisa dipisah**: 'look after my sister' → 'look after her' (bukan 'look her after'). Jika ragu, cek kamus dan pelajari contoh kalimatnya.\n\n**Idiom** adalah ungkapan yang maknanya tidak bisa ditebak dari kata-katanya, misalnya *a piece of cake* (sangat mudah). Banyak pelajar menghafal idiom yang kuno atau terlalu dramatis seperti *'it's raining cats and dogs'*, lalu memaksakannya ke dalam jawaban. Penguji bisa mendengar bahwa idiom itu dipaksakan, dan ini tidak membantu nilai Anda. Gunakan hanya idiom yang **umum, netral, dan cocok dengan konteks**, misalnya *once in a blue moon* (sangat jarang), *on the go* (sibuk bergerak terus), *keep in touch* (tetap berhubungan), *a breath of fresh air* (sesuatu yang menyegarkan/berbeda).\n\nAturan register: phrasal verbs dan idiom sangat cocok untuk **Speaking** (terutama Part 1 dan 2). Di **Writing Task 2** yang formal, lebih baik memakai padanan satu kata yang formal: *find out* → *discover*, *cut down on* → *reduce*, *put off* → *postpone*, *go up* → *increase*. Idiom sebaiknya dihindari di Writing akademik. Prinsip utamanya: **lebih baik satu idiom yang tepat daripada lima idiom yang dipaksakan**.",
+    "coreConcept": "Phrasal verb = verb + particle with a new meaning: give up (stop), look after (take care of), come up with (think of an idea).\n- Separable: turn the TV off / turn it off (pronoun goes in the middle).\n- Inseparable: look after her (NOT look her after).\nIdioms: use common, natural ones (once in a blue moon, keep in touch, on the go); avoid old-fashioned or forced idioms.\nRegister: phrasal verbs/idioms → Speaking; formal one-word verbs → Writing (find out → discover, cut down on → reduce).",
+    "examples": [
+      {
+        "correct": "I grew up in a small town near Semarang.",
+        "incorrect": "I was growing big in a small town near Semarang.",
+        "reason": "'Grow up' adalah phrasal verb alami untuk 'tumbuh besar/dibesarkan'."
+      },
+      {
+        "correct": "My phone was too loud, so I turned it down.",
+        "incorrect": "My phone was too loud, so I turned down it.",
+        "reason": "Phrasal verb yang bisa dipisah wajib menaruh pronoun di tengah: 'turn it down'."
+      },
+      {
+        "correct": "I only go to the cinema once in a blue moon because I'm usually on the go.",
+        "incorrect": "When it rains cats and dogs, I am over the moon like a fish out of water.",
+        "reason": "Idiom yang tepat dan alami membantu; menumpuk idiom tanpa makna yang jelas terdengar dipaksakan."
+      },
+      {
+        "correct": "Writing: 'Governments should reduce spending on defence.'",
+        "incorrect": "Writing: 'Governments should cut down on spending on defence, which is a piece of cake.'",
+        "reason": "Writing akademik memakai kata formal ('reduce'); idiom santai tidak cocok di sana."
+      }
+    ],
+    "realWorldExample": "Dalam percakapan sehari-hari dengan rekan kerja internasional, Anda akan sering mendengar: 'Let's catch up next week', 'Can you look into this problem?', 'I'll get back to you tomorrow'. Memahami dan memakai phrasal verbs seperti ini membuat komunikasi di tempat kerja jauh lebih lancar.",
+    "ieltsExample": "Speaking Part 1 (contoh orisinal): 'Do you like cooking?' Jawaban alami: 'Yes, I do. I picked it up from my mother when I was a teenager. These days I'm always on the go, so I only cook big meals once in a blue moon, usually at weekends.'",
+    "tables": [
+      {
+        "title": "Phrasal verbs yang berguna untuk Speaking",
+        "headers": ["Phrasal verb", "Arti", "Padanan formal", "Contoh"],
+        "rows": [
+          ["grow up", "tumbuh besar", "be raised", "I grew up in Medan."],
+          ["look after", "merawat", "take care of", "I look after my younger brother."],
+          ["take up", "mulai (hobi)", "start", "I took up yoga last year."],
+          ["give up", "berhenti/menyerah", "quit / stop", "My father gave up smoking."],
+          ["pick up", "mempelajari tanpa sengaja", "learn informally", "I picked up some Korean from TV dramas."],
+          ["find out", "mencari tahu", "discover", "I found out about the course online."],
+          ["cut down on", "mengurangi", "reduce", "I'm trying to cut down on sugar."],
+          ["put off", "menunda", "postpone", "I often put off my homework."],
+          ["catch up with", "bertemu/mengobrol lagi", "meet again", "I catch up with my friends on Sundays."],
+          ["come up with", "menemukan (ide)", "think of / devise", "We came up with a great plan."],
+          ["get on (well) with", "akur dengan", "have a good relationship with", "I get on well with my colleagues."],
+          ["look forward to", "menantikan", "anticipate", "I'm looking forward to the holidays."]
+        ]
+      },
+      {
+        "title": "Idiom yang aman dan alami untuk Speaking",
+        "headers": ["Idiom", "Arti", "Contoh"],
+        "rows": [
+          ["once in a blue moon", "sangat jarang", "I eat fast food once in a blue moon."],
+          ["on the go", "sibuk bergerak terus", "As a nurse, I'm always on the go."],
+          ["keep in touch", "tetap berhubungan", "I keep in touch with old friends online."],
+          ["a breath of fresh air", "sesuatu yang menyegarkan/berbeda", "The new teacher was a breath of fresh air."],
+          ["a piece of cake", "sangat mudah", "The first test was a piece of cake."],
+          ["hit the books", "belajar keras", "I need to hit the books before my exam."],
+          ["take it easy", "bersantai", "At weekends I like to take it easy."],
+          ["have a lot on my plate", "punya banyak urusan", "I have a lot on my plate at work this month."]
+        ]
+      },
+      {
+        "title": "Idiom yang sebaiknya dihindari",
+        "headers": ["Idiom", "Alasan"],
+        "rows": [
+          ["It's raining cats and dogs", "Terdengar kuno dan jarang dipakai penutur asli sekarang"],
+          ["Every cloud has a silver lining (dipaksakan di setiap jawaban)", "Klise; terdengar hafalan jika tidak relevan"],
+          ["Kick the bucket", "Tidak sopan untuk membicarakan kematian dalam tes"],
+          ["Menumpuk 3-4 idiom dalam satu kalimat", "Terdengar tidak alami dan membingungkan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I look forward to meet you.",
+        "correction": "I look forward to meeting you.",
+        "note": "'To' dalam 'look forward to' adalah preposisi → gerund."
+      },
+      {
+        "mistake": "Turn off it, please.",
+        "correction": "Turn it off, please.",
+        "note": "Pronoun harus diletakkan di antara verb dan partikel pada phrasal verb yang bisa dipisah."
+      },
+      {
+        "mistake": "My hobby is a piece of cake and I am over the moon about the weather raining cats and dogs.",
+        "correction": "I really enjoy my hobby because it's relaxing.",
+        "note": "Menghafal idiom dari buku lama lalu memaksakannya — kebiasaan yang sering terlihat pada peserta yang belajar dari daftar idiom."
+      },
+      {
+        "mistake": "I always delay my homework. (Speaking, terdengar kaku) / Writing: 'Many people put off their tasks.'",
+        "correction": "Speaking: 'I always put off my homework.' Writing: 'Many people postpone their tasks.'",
+        "note": "Phrasal verbs lebih alami di Speaking; kata formal lebih tepat di Writing."
+      }
+    ],
+    "strategy": "1. Pelajari phrasal verbs per topik (hobi, keluarga, pekerjaan, kesehatan), bukan per partikel.\n2. Untuk setiap phrasal verb, catat: arti, apakah bisa dipisah, satu contoh kalimat tentang hidup Anda.\n3. Pilih 3-5 idiom yang benar-benar Anda sukai dan pahami; latih sampai terasa alami.\n4. Pakai idiom hanya ketika maknanya pas dengan jawaban Anda.\n5. Di Speaking, gunakan phrasal verbs; di Writing, ganti dengan padanan formal.\n6. Rekam jawaban Part 1 dan cek apakah phrasal verbs dan idiom terdengar alami atau dipaksakan.",
+    "guidedPractice": [
+      {
+        "prompt": "Ganti kata yang digarisbawahi dengan phrasal verb: 'I started playing badminton last year.'",
+        "hint": "I took up badminton last year."
+      },
+      {
+        "prompt": "Susun dengan benar: 'I / it / turned / off'.",
+        "hint": "I turned it off."
+      },
+      {
+        "prompt": "Jawab dengan satu idiom yang tepat: 'How often do you go to concerts?'",
+        "hint": "Contoh: 'Only once in a blue moon, because tickets are expensive.'"
+      },
+      {
+        "prompt": "Ubah ke gaya Writing formal: 'We need to cut down on plastic.'",
+        "hint": "We need to reduce our use of plastic."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 6 kalimat tentang hidup Anda memakai grow up, take up, look after, give up, find out, dan get on with.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban Speaking Part 1 untuk 3 pertanyaan (hobi, keluarga, akhir pekan). Gunakan minimal 4 phrasal verbs dan 1-2 idiom secara alami.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis jawaban Part 2 (± 150 kata) tentang 'a skill you learned' dengan 5 phrasal verbs, lalu tulis ulang satu paragraf dalam gaya Writing formal tanpa phrasal verbs.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Phrasal verbs (grow up, take up, look after, cut down on) membuat Speaking lebih alami; perhatikan apakah bisa dipisah (turn it off) atau tidak (look after her). Pakai idiom yang umum dan tepat konteks, hindari idiom kuno atau yang dipaksakan. Di Writing formal, ganti phrasal verbs dengan padanan satu kata yang formal.",
+    "checklist": [
+      "Saya bisa memakai 10 phrasal verbs umum dalam kalimat tentang hidup saya",
+      "Saya tahu cara menaruh pronoun pada phrasal verb yang bisa dipisah",
+      "Saya punya 3-5 idiom yang saya pahami dan bisa pakai secara alami",
+      "Saya memakai padanan formal di Writing"
+    ],
+    "applicationTask": "Siapkan 'kartu Speaking pribadi' berisi 10 phrasal verbs dan 4 idiom yang relevan dengan hidup Anda (hobi, pekerjaan, keluarga, kota). Latih setiap hari selama seminggu dengan menjawab pertanyaan Part 1 secara lisan, lalu rekam jawaban akhir."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "VBLD-004-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "What does 'look after' mean?" },
+      "options": [
+        { "id": "A", "text": "search for" },
+        { "id": "B", "text": "take care of" },
+        { "id": "C", "text": "look behind" },
+        { "id": "D", "text": "forget" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Look after' berarti merawat (take care of).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-004-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The music is too loud. Please turn down it.\"",
+        "instructions": "Tulis kalimat kedua yang sudah diperbaiki."
+      },
+      "answerKey": "Please turn it down.",
+      "acceptedAnswers": ["Please turn it down", "The music is too loud. Please turn it down."],
+      "explanation": "Pronoun 'it' harus diletakkan di antara verb dan partikel: 'turn it down'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-004-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "I've decided to ____ up swimming to stay fit.",
+        "instructions": "Tulis satu kata kerja (bentuk dasar)."
+      },
+      "answerKey": "take",
+      "explanation": "'Take up' berarti mulai melakukan hobi atau aktivitas baru.",
+      "topics": ["health"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-004-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which idiom means 'very rarely'?" },
+      "options": [
+        { "id": "A", "text": "on the go" },
+        { "id": "B", "text": "once in a blue moon" },
+        { "id": "C", "text": "a piece of cake" },
+        { "id": "D", "text": "keep in touch" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Once in a blue moon' berarti sangat jarang.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-004-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which formal verb is the best replacement for 'find out' in Writing?" },
+      "options": [
+        { "id": "A", "text": "discover" },
+        { "id": "B", "text": "postpone" },
+        { "id": "C", "text": "reduce" },
+        { "id": "D", "text": "quit" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Find out' = 'discover'. 'Postpone' = put off, 'reduce' = cut down on, 'quit' = give up.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-004-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in formal Writing style using 'reduce': \"People should cut down on sugar.\"",
+        "instructions": "Tulis kalimat lengkap."
+      },
+      "answerKey": "People should reduce their sugar intake.",
+      "acceptedAnswers": ["People should reduce their sugar intake", "People should reduce their consumption of sugar.", "People should reduce sugar consumption.", "People should reduce their intake of sugar.", "People should reduce the amount of sugar they eat."],
+      "explanation": "'Cut down on' diganti dengan 'reduce' yang lebih formal untuk Writing.",
+      "topics": ["health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-004-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which answer to 'Do you get on well with your neighbours?' sounds the most natural?" },
+      "options": [
+        { "id": "A", "text": "Yes, we are like two peas in a pod and over the moon, raining cats and dogs." },
+        { "id": "B", "text": "Yes, I get on really well with them. We often catch up at the weekend." },
+        { "id": "C", "text": "Yes, I have a positive relationship with my neighbours in my residence." },
+        { "id": "D", "text": "Yes, neighbours good, we together often." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai phrasal verbs (get on with, catch up) secara alami. A menumpuk idiom secara dipaksakan, C terlalu formal untuk Part 1, D tidak gramatikal.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

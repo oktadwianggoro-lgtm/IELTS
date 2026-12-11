@@ -1,0 +1,261 @@
+{
+  "code": "B1-GRAM-003",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-GRAMMAR",
+  "title": "Relative Clauses, Word Forms & Preposition Collocations",
+  "level": "B1",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 40,
+  "order": 2,
+  "prerequisites": ["B1-GRAM-001"],
+  "topics": ["education", "society-culture", "workplace"],
+  "objectives": [
+    "Membedakan defining dan non-defining relative clauses beserta aturan koma",
+    "Memilih who/which/that/whose/where/when dengan tepat",
+    "Mengenali dan memakai word forms (noun/verb/adjective/adverb) yang tepat",
+    "Menguasai preposition collocations yang sering salah dipakai pelajar Indonesia"
+  ],
+  "content": {
+    "explanationId": "Relative clause adalah anak kalimat yang memberi informasi tambahan tentang sebuah noun, mirip fungsi kata 'yang' dalam Bahasa Indonesia. Dengan relative clause, dua kalimat pendek bisa digabung menjadi satu kalimat kompleks yang lebih matang: 'My teacher is from Bali. She speaks four languages.' → 'My teacher, who is from Bali, speaks four languages.' Kalimat kompleks seperti ini adalah salah satu ciri yang dicari penguji untuk grammatical range band 5.5 ke atas.\n\nAda dua jenis relative clause:\n- **Defining** (tanpa koma): informasi yang WAJIB untuk mengenali noun yang dimaksud. 'Students who submit late lose marks.' Tanpa 'who submit late', kita tidak tahu mahasiswa mana. Di sini 'that' boleh menggantikan who/which.\n- **Non-defining** (dengan koma): informasi TAMBAHAN; noun-nya sudah jelas. 'Jakarta, which is the capital of Indonesia, has severe traffic.' Di sini 'that' TIDAK BOLEH dipakai, dan koma wajib di kedua sisi.\nPilih kata penghubung sesuai noun-nya: who (orang), which (benda/hewan), whose (kepemilikan), where (tempat), when (waktu).\n\n**Word forms** adalah bentuk kata dalam satu keluarga: economy (noun), economic (adjective), economical (adjective, hemat), economically (adverb), economist (orang). Bahasa Indonesia sering memakai satu bentuk untuk banyak fungsi, sehingga pelajar menulis 'The pollution is very danger' (seharusnya dangerous) atau 'It is importance' (seharusnya important). Di IELTS, kesalahan word form memengaruhi Lexical Resource sekaligus Grammar, dan di Listening/Reading jawaban dengan bentuk kata yang salah dianggap salah.\n\n**Preposition collocations** adalah pasangan tetap antara kata dan preposisi: interested in, depend on, responsible for, different from, focus on, the reason for. Preposisi tidak bisa diterjemahkan langsung dari Bahasa Indonesia. Contoh: 'tergantung pada' bisa memancing 'depend of' (salah), 'diskusi tentang' memancing 'discuss about' (salah, karena 'discuss' tidak memakai preposisi). Cara terbaik adalah menghafal collocation sebagai satu unit, bukan kata per kata.\n\nKetiga topik ini sering dianggap kecil, tetapi justru inilah yang membedakan tulisan band 5 dan band 6. Penguji melihat apakah Anda bisa menulis kalimat kompleks tanpa kesalahan kecil yang berulang. Biasakan memeriksa tiga hal ini saat proofreading: koma pada relative clause, bentuk kata setelah 'be'/'very'/'the', dan preposisi setelah kata kerja atau adjective."
+,
+    "coreConcept": "Relative clauses:\n- who = people; which = things; that = people/things (defining only); whose = possession; where = place; when = time.\n- Defining: no commas, essential information. 'The book that I borrowed is overdue.'\n- Non-defining: commas, extra information, never 'that'. 'My brother, who lives in Medan, is a nurse.'\n- In defining clauses, the relative pronoun can be omitted when it is the object: 'The book (that) I borrowed...'.\nWord forms: noun after articles/possessives; adjective after be/very and before nouns; adverb to describe verbs or adjectives.\nPreposition collocations must be learned as chunks: interested in, depend on, responsible for, consist of, result in, focus on, discuss (no preposition).",
+    "examples": [
+      {
+        "correct": "The students who passed the exam received a certificate.",
+        "incorrect": "The students, who passed the exam, received a certificate.",
+        "reason": "Hanya siswa yang lulus yang menerima sertifikat; informasinya membatasi (defining), jadi tidak memakai koma."
+      },
+      {
+        "correct": "Bali, which attracts millions of tourists, depends heavily on tourism.",
+        "incorrect": "Bali, that attracts millions of tourists, depends heavily on tourism.",
+        "reason": "Non-defining clause (ada koma) tidak boleh memakai 'that'; gunakan 'which'."
+      },
+      {
+        "correct": "Air pollution is extremely dangerous for children.",
+        "incorrect": "Air pollution is extremely danger for children.",
+        "reason": "Setelah 'is' dan adverb 'extremely' dibutuhkan adjective (dangerous), bukan noun (danger)."
+      },
+      {
+        "correct": "We discussed the problem in class.",
+        "incorrect": "We discussed about the problem in class.",
+        "reason": "'Discuss' adalah kata kerja transitif yang langsung diikuti objek, tanpa 'about'."
+      },
+      {
+        "correct": "Success depends on hard work and good planning.",
+        "incorrect": "Success depends of hard work and good planning.",
+        "reason": "Collocation yang benar adalah 'depend on'."
+      }
+    ],
+    "realWorldExample": "Email ke dosen: 'I am writing about the assignment which you set last week. I am particularly interested in the section that focuses on renewable energy, but I am not sure how to approach it.' Relative clause membuat kalimat lebih ringkas, dan collocation yang tepat (interested in, focuses on) membuat email terdengar natural.",
+    "ieltsExample": "Writing Task 2: 'Young people who spend too much time online may suffer from poor sleep. Social media, which was originally designed to connect people, can actually result in loneliness.' Kalimat pertama memakai defining clause, kalimat kedua non-defining clause, plus collocations 'suffer from' dan 'result in'. Listening: jika jawabannya 'economic growth', menulis 'economy growth' dianggap salah.",
+    "tables": [
+      {
+        "title": "Relative Pronouns",
+        "headers": ["Kata", "Untuk", "Defining?", "Non-defining?", "Contoh"],
+        "rows": [
+          ["who", "orang", "Ya", "Ya", "The man who called you is my uncle."],
+          ["which", "benda/hewan", "Ya", "Ya", "The laptop which I bought is fast."],
+          ["that", "orang/benda", "Ya", "TIDAK", "The course that I took was useful."],
+          ["whose", "kepemilikan", "Ya", "Ya", "The student whose bag was lost is here."],
+          ["where", "tempat", "Ya", "Ya", "This is the town where I grew up."],
+          ["when", "waktu", "Ya", "Ya", "2020 was the year when schools closed."]
+        ]
+      },
+      {
+        "title": "Word Families yang Sering Dipakai di IELTS",
+        "headers": ["Noun", "Verb", "Adjective", "Adverb"],
+        "rows": [
+          ["success", "succeed", "successful", "successfully"],
+          ["importance", "-", "important", "importantly"],
+          ["danger", "endanger", "dangerous", "dangerously"],
+          ["economy", "economise", "economic / economical", "economically"],
+          ["benefit", "benefit", "beneficial", "beneficially"],
+          ["decision", "decide", "decisive", "decisively"],
+          ["environment", "-", "environmental", "environmentally"]
+        ]
+      },
+      {
+        "title": "Preposition Collocations yang Sering Salah",
+        "headers": ["Benar", "Salah (khas pelajar Indonesia)", "Contoh"],
+        "rows": [
+          ["depend on", "depend of", "It depends on the weather."],
+          ["interested in", "interested on / with", "She is interested in medicine."],
+          ["responsible for", "responsible of", "Parents are responsible for their children."],
+          ["discuss (tanpa preposisi)", "discuss about", "Let's discuss the plan."],
+          ["different from", "different with", "City life is different from village life."],
+          ["consist of", "consist from", "The team consists of five people."],
+          ["result in / result from", "result to", "Pollution results in health problems."],
+          ["married to", "married with", "He is married to a doctor."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "My father, that works in a hospital, is very busy.",
+        "correction": "My father, who works in a hospital, is very busy.",
+        "note": "'That' tidak boleh dipakai dalam non-defining clause (yang memakai koma). Pelajar sering menganggap 'that' setara dengan 'yang' di semua situasi."
+      },
+      {
+        "mistake": "This is the school which I studied there.",
+        "correction": "This is the school where I studied. / This is the school which I studied at.",
+        "note": "Jangan mengulang kata ganti (there/it) di dalam relative clause. Bahasa Indonesia lisan kadang mengulang ('sekolah yang saya belajar di sana'), tetapi bahasa Inggris tidak."
+      },
+      {
+        "mistake": "Technology is very benefit for students.",
+        "correction": "Technology is very beneficial for students.",
+        "note": "Setelah 'very' dibutuhkan adjective. Banyak pelajar memakai noun karena Bahasa Indonesia tidak membedakan 'manfaat' dan 'bermanfaat' secara gramatikal di posisi ini."
+      },
+      {
+        "mistake": "Teenagers are different with their parents.",
+        "correction": "Teenagers are different from their parents.",
+        "note": "'Berbeda dengan' diterjemahkan langsung menjadi 'different with'. Collocation standar adalah 'different from'."
+      }
+    ],
+    "strategy": "1. Untuk relative clause, tanyakan: apakah info ini membatasi noun (defining, tanpa koma) atau hanya tambahan (non-defining, dengan koma)?\n2. Pilih kata penghubung berdasarkan noun: orang (who), benda (which/that), kepemilikan (whose), tempat (where), waktu (when).\n3. Untuk word form, lihat posisi kata: setelah a/the/my → noun; setelah be/very atau sebelum noun → adjective; menjelaskan verb → adverb.\n4. Buat daftar pribadi collocation yang pernah Anda salahkan dan tinjau sebelum menulis.\n5. Saat proofreading, lakukan tiga 'scan' terpisah: koma relative clause, word forms, preposisi.",
+    "guidedPractice": [
+      {
+        "prompt": "Gabungkan: 'Surabaya is a large port city. It is in East Java.' (gunakan non-defining clause)",
+        "hint": "Surabaya sudah jelas → koma + which: 'Surabaya, which is in East Java, is a large port city.'"
+      },
+      {
+        "prompt": "Pilih: 'The scientist (who / whose) research won the award is from Indonesia.'",
+        "hint": "Ada kepemilikan (research milik scientist) → whose."
+      },
+      {
+        "prompt": "Pilih bentuk kata: 'The new policy was (success / successful / successfully) introduced.'",
+        "hint": "Kata ini menjelaskan kata kerja 'introduced' → adverb."
+      },
+      {
+        "prompt": "Lengkapi preposisi: 'The project consists ____ three stages.'",
+        "hint": "Consist + of."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 kalimat tentang kota Anda memakai who, which, where, dan when masing-masing sekali.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat tabel word family untuk 5 kata: pollute, educate, compete, create, protect (noun, verb, adjective, adverb).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 100 kata tentang 'the role of teachers' dengan minimal 2 relative clauses (satu defining, satu non-defining) dan 4 preposition collocations dari tabel.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Defining relative clause membatasi noun dan tidak memakai koma; non-defining menambah info, memakai koma, dan tidak boleh memakai 'that'. Pilih word form berdasarkan posisi kata dalam kalimat. Preposition collocations harus dihafal sebagai satu unit karena sering tidak sama dengan terjemahan Bahasa Indonesia.",
+    "checklist": [
+      "Saya bisa membedakan defining dan non-defining relative clause serta aturan komanya",
+      "Saya tahu kapan tidak boleh memakai 'that'",
+      "Saya bisa memilih noun/adjective/adverb berdasarkan posisinya",
+      "Saya hafal minimal 8 preposition collocations yang sering salah"
+    ],
+    "applicationTask": "Ambil satu tulisan bahasa Inggris Anda yang lama (essay, email, atau caption). Lakukan tiga kali pemeriksaan: (1) gabungkan dua pasang kalimat pendek dengan relative clause, (2) periksa semua word form, (3) periksa semua preposisi setelah verb/adjective. Catat setiap perbaikan di buku kesalahan pribadi Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-GRAM-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "My sister, that is a nurse, works night shifts." },
+        { "id": "B", "text": "My sister, who is a nurse, works night shifts." },
+        { "id": "C", "text": "My sister who she is a nurse works night shifts." },
+        { "id": "D", "text": "My sister, which is a nurse, works night shifts." }
+      ],
+      "answerKey": "B",
+      "explanation": "Non-defining clause untuk orang memakai 'who' dengan koma; 'that' tidak boleh dipakai dengan koma, dan 'which' tidak untuk orang.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-003-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "This is the village ____ my grandparents were born.",
+        "instructions": "Tulis satu relative pronoun."
+      },
+      "answerKey": "where",
+      "acceptedAnswers": ["in which"],
+      "explanation": "Noun-nya tempat (village) dan klausa tidak punya objek preposisi → 'where'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-GRAM-003-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Regular exercise has many health ____ (BENEFICIAL).",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "benefits",
+      "explanation": "Setelah 'many health' dibutuhkan noun jamak → 'benefits'.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-003-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"In the meeting, we discussed about the new timetable.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "In the meeting, we discussed the new timetable.",
+      "acceptedAnswers": ["In the meeting we discussed the new timetable.", "In the meeting, we discussed the new timetable"],
+      "explanation": "'Discuss' langsung diikuti objek tanpa 'about'.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-003-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct preposition: \"Rising sea levels may result ____ the loss of coastal homes.\"" },
+      "options": [
+        { "id": "A", "text": "to" },
+        { "id": "B", "text": "of" },
+        { "id": "C", "text": "in" },
+        { "id": "D", "text": "with" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Result in' = menyebabkan/berakibat. 'Result from' = disebabkan oleh. 'Result to' tidak benar.",
+      "topics": ["environment"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-GRAM-003-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Combine into one sentence using 'whose': \"I met a student. Her essay won the national competition.\"",
+        "instructions": "Mulai dengan 'I met a student...'."
+      },
+      "answerKey": "I met a student whose essay won the national competition.",
+      "acceptedAnswers": ["I met a student whose essay won the national competition"],
+      "explanation": "'Whose' menggantikan kata ganti kepemilikan 'her' dan menghubungkan dua kalimat menjadi defining clause.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-GRAM-003-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the word form error: \"Many families face serious economy problems after losing their jobs.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Many families face serious economic problems after losing their jobs.",
+      "acceptedAnswers": ["Many families face serious economic problems after losing their jobs", "Many families face serious financial problems after losing their jobs."],
+      "explanation": "Sebelum noun 'problems' dibutuhkan adjective: 'economic', bukan noun 'economy'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
+    }
+  ]
+}

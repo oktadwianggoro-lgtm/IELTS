@@ -1,0 +1,250 @@
+{
+  "code": "A2-VOCAB-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-VOCABULARY",
+  "title": "Kosakata Tema IELTS: Pendidikan, Lingkungan, Transportasi, Kesehatan, Uang, Media",
+  "level": "A2",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["A2-VOCAB-001"],
+  "topics": ["education", "environment", "travel-tourism", "health", "economy-business", "media"],
+  "objectives": [
+    "Menguasai sekitar 60 kata dan frasa inti untuk enam tema yang paling sering muncul di IELTS",
+    "Memakai kosakata tema dalam kalimat sederhana tentang pengalaman sendiri",
+    "Mengenali sinonim sederhana antar kata dalam satu tema",
+    "Menghindari false friends dan terjemahan langsung dari bahasa Indonesia"
+  ],
+  "content": {
+    "explanationId": "IELTS tidak menguji kosakata secara acak. Soal Listening, Reading, Writing, dan Speaking hampir selalu berputar di sekitar tema kehidupan sehari-hari dan isu sosial. Enam tema dalam lesson ini — **pendidikan, lingkungan, transportasi, kesehatan, uang, dan media** — muncul sangat sering di semua bagian tes. Jika Anda menguasai kata-kata inti setiap tema, Anda akan lebih cepat memahami teks dan lebih lancar menjawab pertanyaan.\n\nCara belajar yang efektif adalah mengelompokkan kata berdasarkan tema, bukan alfabet. Otak lebih mudah mengingat kata yang saling berhubungan. Untuk setiap tema, pelajari:\n- **kata benda inti** (mis. tuition fees, public transport, pollution)\n- **kata kerja yang biasa dipakai** (mis. enrol, commute, recycle, save)\n- **adjective untuk berpendapat** (mis. crowded, affordable, harmful, reliable)\n\nPerhatikan juga **sinonim sederhana**, karena IELTS sering memakai kata berbeda di soal dan di teks/rekaman. Contoh: 'cost' bisa diparafrasekan menjadi 'price' atau 'fee'; 'car' menjadi 'vehicle'; 'doctor' menjadi 'GP'; 'news' menjadi 'current affairs'. Semakin banyak sinonim yang Anda kenal, semakin mudah menemukan jawaban.\n\nWaspadai **terjemahan langsung**. 'Uang sekolah' bukan 'school money' tetapi **tuition fees** atau **school fees**. 'Macet' bukan 'traffic is stuck' tetapi **traffic jam** atau **heavy traffic**. 'Sakit kepala' adalah **headache**, bukan 'head sick'. Belajarlah frasa utuh seperti yang dipakai penutur asli.",
+    "coreConcept": "Learn vocabulary by topic, in chunks:\n- Education: tuition fees, enrol, degree, assignment, attend lectures\n- Environment: pollution, recycle, waste, renewable energy, climate change\n- Transport: commute, public transport, traffic jam, fare, rush hour\n- Health: balanced diet, symptoms, prescription, get some exercise, stay healthy\n- Money: save money, earn a salary, afford, budget, spend money on\n- Media: the news, social media, advertisement, journalist, broadcast",
+    "examples": [
+      {
+        "correct": "University tuition fees are very high in some countries.",
+        "incorrect": "University school money is very high in some countries.",
+        "reason": "Biaya kuliah dalam bahasa Inggris adalah 'tuition fees', bukan terjemahan langsung 'school money'."
+      },
+      {
+        "correct": "I commute to work by train every day.",
+        "incorrect": "I go and back to work by train every day.",
+        "reason": "'Commute' adalah kata kerja yang tepat untuk perjalanan pulang-pergi rutin ke kantor/kampus."
+      },
+      {
+        "correct": "I can't afford a new phone right now.",
+        "incorrect": "I don't have afford a new phone right now.",
+        "reason": "'Afford' adalah kata kerja: can/can't afford + noun."
+      },
+      {
+        "correct": "There was a traffic jam on the toll road this morning.",
+        "incorrect": "The traffic was stuck very macet this morning.",
+        "reason": "Gunakan frasa standar 'traffic jam' atau 'heavy traffic'."
+      },
+      {
+        "correct": "My doctor gave me a prescription for some medicine.",
+        "incorrect": "My doctor gave me a recipe for some medicine.",
+        "reason": "'Resep obat' adalah 'prescription'; 'recipe' adalah resep masakan (false friend)."
+      }
+    ],
+    "realWorldExample": "Menceritakan hidup sebagai mahasiswa: 'I enrolled at a university in Semarang last year. I commute by bus because it's affordable, but during rush hour it's very crowded. I try to save money by cooking at home, and I follow the news on social media.'",
+    "ieltsExample": "Speaking Part 1 — 'How do you usually travel to work or school?' Jawaban: 'I usually take public transport, mostly the TransJakarta bus, because the fare is cheap. The only problem is the traffic jams during rush hour.' Listening Section 1 sering berisi formulir pendaftaran kursus (education), pemesanan tiket (transport), atau klinik (health).",
+    "tables": [
+      {
+        "title": "Kosakata inti per tema",
+        "headers": ["Tema", "Noun", "Verb", "Adjective", "Arti singkat"],
+        "rows": [
+          ["Education", "tuition fees, degree, assignment, lecturer", "enrol, attend, graduate", "compulsory, academic", "biaya kuliah, gelar, tugas, dosen; mendaftar, hadir, lulus; wajib"],
+          ["Environment", "pollution, waste, renewable energy, climate change", "recycle, reduce, protect", "harmful, eco-friendly", "polusi, sampah, energi terbarukan; mendaur ulang; berbahaya, ramah lingkungan"],
+          ["Transport", "public transport, fare, rush hour, traffic jam", "commute, catch (a bus), get stuck", "crowded, convenient, reliable", "transportasi umum, ongkos, jam sibuk, macet; pulang-pergi; padat, praktis, andal"],
+          ["Health", "balanced diet, symptom, prescription, illness", "recover, prevent, exercise", "healthy, unhealthy, fit", "pola makan seimbang, gejala, resep obat; sembuh, mencegah; bugar"],
+          ["Money", "salary, budget, cost, savings", "earn, save, spend, afford", "expensive, affordable, cheap", "gaji, anggaran, biaya, tabungan; menghasilkan, menabung, membelanjakan, mampu membeli; terjangkau"],
+          ["Media", "news, advertisement, journalist, social media", "broadcast, post, share", "reliable, popular, fake", "berita, iklan, wartawan; menyiarkan, mengunggah, membagikan; palsu"]
+        ]
+      },
+      {
+        "title": "Sinonim yang sering dipakai untuk parafrase",
+        "headers": ["Kata", "Sinonim / parafrase"],
+        "rows": [
+          ["cost / price", "fee, fare (transport), charge"],
+          ["car", "vehicle, private transport"],
+          ["doctor", "GP, physician, medical staff"],
+          ["rubbish", "waste, litter, garbage"],
+          ["cheap", "affordable, inexpensive, low-cost"],
+          ["news", "current affairs, headlines"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The doctor gave me a recipe.",
+        "correction": "The doctor gave me a prescription.",
+        "note": "'Resep' dalam bahasa Indonesia berarti resep masakan dan resep obat. Dalam bahasa Inggris keduanya berbeda: recipe vs prescription."
+      },
+      {
+        "mistake": "I go to campus by walk.",
+        "correction": "I walk to campus. / I go to campus on foot.",
+        "note": "Terjemahan langsung dari 'jalan kaki'. Untuk kendaraan pakai 'by' (by bus, by train), tetapi untuk berjalan kaki pakai 'on foot' atau kata kerja 'walk'."
+      },
+      {
+        "mistake": "Many people use the handphone to read news.",
+        "correction": "Many people use their mobile phones / smartphones to read the news.",
+        "note": "'Handphone/HP' adalah istilah lokal. Dalam bahasa Inggris: mobile phone, cell phone, atau smartphone. Ingat juga 'the news'."
+      },
+      {
+        "mistake": "The news are very bad today.",
+        "correction": "The news is very bad today.",
+        "note": "'News' adalah uncountable noun walaupun berakhiran -s, jadi memakai 'is'."
+      }
+    ],
+    "strategy": "1. Buat satu halaman catatan per tema dengan tiga kolom: noun, verb, adjective.\n2. Setiap kata baru langsung dipakai dalam satu kalimat tentang hidup Anda sendiri.\n3. Saat membaca/mendengar, garis bawahi sinonim yang memparafrasekan kata yang Anda kenal.\n4. Untuk Speaking Part 1, siapkan 2-3 kalimat jawaban untuk tiap tema (bagaimana Anda pergi ke kampus, kebiasaan sehat, cara mengikuti berita).\n5. Ulangi kosakata dengan jeda: hari ke-1, ke-3, ke-7, dan ke-14.",
+    "guidedPractice": [
+      {
+        "prompt": "Isi: 'I take the train because it's cheaper and more ____ than driving.' (andal, selalu tepat waktu)",
+        "hint": "Adjective tema transport untuk 'andal': reliable."
+      },
+      {
+        "prompt": "Isi: 'We should ____ plastic bottles instead of throwing them away.'",
+        "hint": "Kata kerja tema lingkungan: recycle."
+      },
+      {
+        "prompt": "Isi: 'Students have to pay ____ ____ at the start of each semester.'",
+        "hint": "Biaya kuliah = tuition fees."
+      },
+      {
+        "prompt": "Parafrasekan 'cheap' dengan satu kata yang lebih formal.",
+        "hint": "Contoh: affordable atau inexpensive."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Pilih 10 kata dari tabel dan tulis satu kalimat tentang hidup Anda untuk masing-masing.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Jawab secara tertulis (3-4 kalimat masing-masing): 'How do you get to work/school?' dan 'What do you do to stay healthy?'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 80 kata: 'Is public transport in your city good?' Gunakan minimal 6 kata dari tema transport dan money.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban 1 menit: 'Where do you usually get the news?' Gunakan minimal 5 kata tema media dan satu sinonim untuk 'news'.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Enam tema inti IELTS — pendidikan, lingkungan, transportasi, kesehatan, uang, dan media — paling efektif dipelajari dalam kelompok noun/verb/adjective beserta sinonimnya. Hindari terjemahan langsung dan false friends seperti recipe/prescription dan school money/tuition fees.",
+    "checklist": [
+      "Saya bisa menyebutkan minimal 8 kata untuk setiap tema",
+      "Saya bisa memakai kosakata tema untuk menjawab pertanyaan Speaking Part 1",
+      "Saya bisa mengenali sinonim sederhana seperti cost/fee/fare",
+      "Saya menghindari false friends seperti recipe untuk resep obat"
+    ],
+    "applicationTask": "Selama satu minggu, pilih satu tema per hari. Baca satu artikel berita berbahasa Inggris pendek tentang tema tersebut, catat 5 kata baru, lalu rekam diri Anda berbicara 1 menit memakai kata-kata itu."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-VOCAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "The bus ____ has gone up to 5,000 rupiah." },
+      "options": [
+        { "id": "A", "text": "salary" },
+        { "id": "B", "text": "fare" },
+        { "id": "C", "text": "fee school" },
+        { "id": "D", "text": "budget" }
+      ],
+      "answerKey": "B",
+      "explanation": "Ongkos naik kendaraan umum disebut 'fare'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-VOCAB-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "The doctor wrote a ____ so I could buy the medicine at the pharmacy." },
+      "options": [
+        { "id": "A", "text": "recipe" },
+        { "id": "B", "text": "receipt" },
+        { "id": "C", "text": "prescription" },
+        { "id": "D", "text": "symptom" }
+      ],
+      "answerKey": "C",
+      "explanation": "Resep obat dari dokter adalah 'prescription'. 'Recipe' = resep masakan, 'receipt' = struk/kuitansi.",
+      "topics": ["health"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Solar and wind power are types of ____ energy.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "renewable",
+      "explanation": "Energi matahari dan angin adalah 'renewable energy' (energi terbarukan).",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The news are on TV at seven o'clock.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The news is on TV at seven o'clock.",
+      "acceptedAnswers": ["The news is on TV at seven o'clock", "The news is on TV at 7 o'clock."],
+      "explanation": "'News' adalah uncountable noun, sehingga memakai kata kerja tunggal 'is'.",
+      "topics": ["media"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-VOCAB-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which word is the best synonym for 'affordable'?" },
+      "options": [
+        { "id": "A", "text": "expensive" },
+        { "id": "B", "text": "inexpensive" },
+        { "id": "C", "text": "reliable" },
+        { "id": "D", "text": "crowded" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Affordable' berarti harganya terjangkau, sinonimnya 'inexpensive'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-VOCAB-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Many students work part-time because they cannot ____ to pay the high rent.",
+        "instructions": "Tulis satu kata kerja."
+      },
+      "answerKey": "afford",
+      "explanation": "'Cannot afford to + V1' berarti tidak mampu membayar/membeli.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which verb means 'to officially register for a course or at a university'?",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "enrol",
+      "acceptedAnswers": ["enroll"],
+      "explanation": "'Enrol' (British) atau 'enroll' (American) berarti mendaftar secara resmi pada kursus atau universitas.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

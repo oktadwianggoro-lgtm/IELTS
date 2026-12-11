@@ -1,0 +1,246 @@
+{
+  "code": "A2-SPEAK-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-SPEAKING",
+  "title": "Menceritakan Pengalaman Masa Lalu dengan Sequencing (First, Then, After That, Finally)",
+  "level": "A2",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["A2-SPEAK-001"],
+  "topics": ["travel-tourism", "personal-information"],
+  "objectives": [
+    "Menyusun cerita pengalaman masa lalu dengan urutan yang jelas",
+    "Memakai kata penanda urutan: first, then, after that, next, later, finally, in the end",
+    "Memakai past simple dan past continuous secara konsisten saat bercerita",
+    "Menambahkan perasaan atau pendapat di akhir cerita sebagai persiapan Part 2"
+  ],
+  "content": {
+    "explanationId": "Di IELTS Speaking, Anda sering diminta bercerita tentang masa lalu: 'Did you do anything special last weekend?' di Part 1, dan terutama di **Part 2**, misalnya 'Describe a trip you enjoyed' atau 'Describe a time you helped someone'. Penguji ingin melihat apakah Anda bisa menyampaikan cerita secara **teratur dan mudah diikuti** (Fluency and Coherence) dan apakah Anda menguasai **past tense** (Grammatical Range and Accuracy).\n\nKunci cerita yang mudah diikuti adalah **sequencing** — memakai kata penanda urutan:\n- Membuka: **First,** / **At first,** / **To begin with,**\n- Melanjutkan: **Then,** / **Next,** / **After that,** / **Later,** / **A few minutes later,**\n- Kejadian tiba-tiba: **Suddenly,** / **All of a sudden,**\n- Menutup: **Finally,** / **In the end,** / **Eventually,**\nPerhatikan beda **finally** dan **in the end**: 'finally' adalah langkah terakhir dalam rangkaian; 'in the end' menekankan hasil akhir setelah ada masalah ('We got lost, but in the end we found the hotel.').\n\nStruktur cerita sederhana yang bisa Anda pakai berulang kali:\n1. **Setting** — kapan, di mana, dengan siapa: 'Last December, I went to Lake Toba with my cousins.'\n2. **Events** — 3-4 kejadian berurutan dengan sequencing words.\n3. **Problem/highlight** (opsional) — sesuatu yang tak terduga, sering memakai past continuous: 'While we were crossing the lake, it started to rain heavily.'\n4. **Ending + feeling** — bagaimana cerita berakhir dan apa perasaan Anda: 'In the end, it was one of the best trips I've ever had.'\n\nKesalahan terbesar penutur Indonesia saat bercerita adalah **lupa mengubah kata kerja ke bentuk lampau**, terutama setelah beberapa kalimat. Cerita dimulai dengan 'I went', lalu tiba-tiba berubah menjadi 'then we go to the hotel and we eat…'. Latih diri Anda untuk mempertahankan past simple dari awal sampai akhir, dan hafalkan kata kerja tidak beraturan yang paling sering dipakai saat bercerita: went, came, saw, took, ate, got, made, felt, had, left, found, bought.",
+    "coreConcept": "Story structure: Setting (when/where/who) → Events in order → Problem/highlight → Ending + feeling.\n- Sequencers: First, / Then, / Next, / After that, / Later, / Suddenly, / Finally, / In the end,\n- 'Finally' = the last step; 'In the end' = the final result after difficulties.\n- Keep the story in the past: past simple for main events, past continuous for background ('While we were walking…').\n- Finish with a feeling: It was…, I felt…, I'll never forget…",
+    "examples": [
+      {
+        "correct": "First, we went to the beach. Then, we had lunch at a small warung. After that, we visited a temple.",
+        "incorrect": "First, we went to the beach. Then, we have lunch at a small warung. After that, we visit a temple.",
+        "reason": "Semua kejadian di masa lalu harus tetap memakai past simple sampai akhir cerita (had, visited)."
+      },
+      {
+        "correct": "We missed the last bus, but in the end a kind driver gave us a lift.",
+        "incorrect": "We missed the last bus, but at the end a kind driver gave us a lift.",
+        "reason": "Untuk hasil akhir setelah masalah, gunakan 'in the end'. 'At the end' dipakai dengan 'of' (at the end of the day/film)."
+      },
+      {
+        "correct": "While we were walking to the hotel, it suddenly started to rain.",
+        "incorrect": "While we walked to the hotel, it suddenly was starting to rain.",
+        "reason": "Kegiatan latar yang panjang memakai past continuous; kejadian singkat yang tiba-tiba memakai past simple."
+      },
+      {
+        "correct": "Last year I went to Yogyakarta with my friends. ... Overall, I felt really happy, and I'd love to go back.",
+        "incorrect": "I went to Yogyakarta. I saw temples. I ate gudeg. I came home.",
+        "reason": "Cerita yang baik punya setting (kapan, dengan siapa), kata penghubung, dan penutup dengan perasaan, bukan daftar kalimat pendek."
+      }
+    ],
+    "realWorldExample": "Saat kembali bekerja setelah cuti, rekan kerja bertanya 'How was your holiday?'. Jawaban seperti 'It was great! First, we flew to Lombok, then we took a boat to the Gili Islands. While we were snorkelling, we saw a huge turtle. In the end, we didn't want to come home!' membuat cerita hidup dan mudah diikuti.",
+    "ieltsExample": "Part 2 (cue card orisinal): 'Describe a day out that you enjoyed. You should say: where you went, who you went with, what you did, and explain why you enjoyed it.' Kerangka 1 menit persiapan: Setting — 'last month, Kebun Raya Bogor, my family' → Events — 'first: arrived early; then: picnic; after that: rented bikes' → Problem — 'while cycling, my little brother fell off' → Ending — 'in the end he was fine; we laughed a lot; felt relaxed'.",
+    "tables": [
+      {
+        "title": "Kata penanda urutan",
+        "headers": ["Fungsi", "Kata/frasa", "Contoh"],
+        "rows": [
+          ["Awal", "First, / At first, / To begin with,", "First, we bought our tickets online."],
+          ["Lanjutan", "Then, / Next, / After that, / Afterwards,", "After that, we caught a taxi to the station."],
+          ["Waktu", "Later, / A few hours later, / The next day,", "The next day, we climbed the mountain."],
+          ["Tiba-tiba", "Suddenly, / All of a sudden,", "Suddenly, the lights went out."],
+          ["Langkah terakhir", "Finally, / Lastly,", "Finally, we went back to the hotel."],
+          ["Hasil akhir", "In the end, / Eventually,", "In the end, we found my lost phone."]
+        ]
+      },
+      {
+        "title": "Kata kerja tidak beraturan untuk bercerita",
+        "headers": ["V1", "V2", "Contoh"],
+        "rows": [
+          ["go", "went", "We went to the market."],
+          ["take", "took", "I took lots of photos."],
+          ["get", "got", "We got lost."],
+          ["feel", "felt", "I felt nervous."],
+          ["leave", "left", "We left at 6 a.m."],
+          ["find", "found", "We found a great café."],
+          ["catch", "caught", "We caught the last train."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Yesterday I go to the mall and I buy new shoes.",
+        "correction": "Yesterday I went to the mall and bought new shoes.",
+        "note": "Bahasa Indonesia tidak mengubah kata kerja untuk masa lalu, sehingga pelajar sering kembali ke present tense di tengah cerita."
+      },
+      {
+        "mistake": "Memakai 'and then… and then… and then…' di setiap kalimat.",
+        "correction": "Variasikan: First,… Then,… After that,… Later,… Finally,…",
+        "note": "Pengulangan 'terus… terus…' (kebiasaan dalam bercerita lisan di Indonesia) membuat cerita terdengar monoton dan menurunkan nilai Coherence."
+      },
+      {
+        "mistake": "At the end, we were very happy.",
+        "correction": "In the end, we were very happy.",
+        "note": "'Akhirnya' diterjemahkan menjadi 'at the end'. Untuk hasil akhir cerita gunakan 'in the end' atau 'finally'."
+      },
+      {
+        "mistake": "I was very enjoy the trip.",
+        "correction": "I really enjoyed the trip. / The trip was very enjoyable.",
+        "note": "Pengaruh pola 'saya sangat menikmati'. 'Enjoy' adalah kata kerja: I enjoyed…, bukan 'I was enjoy'."
+      }
+    ],
+    "strategy": "1. Dalam persiapan (Part 2: 1 menit), tulis kerangka: Setting – 3 events – problem – feeling. Hanya kata kunci, bukan kalimat.\n2. Mulai cerita dengan kapan, di mana, dan dengan siapa.\n3. Pakai minimal 4 kata penanda urutan yang berbeda.\n4. Pertahankan past simple; pakai past continuous untuk latar ('While we were…').\n5. Tambahkan satu detail menarik atau masalah agar cerita hidup.\n6. Tutup dengan perasaan atau pelajaran: 'It was…', 'I learned that…', 'I'll never forget…'.\n7. Setelah berlatih, dengarkan rekaman dan hitung berapa kata kerja yang lupa diubah ke past.",
+    "guidedPractice": [
+      {
+        "prompt": "Urutkan dan sambungkan dengan sequencing words: (wake up early) (take the train) (arrive at the beach) (swim all afternoon).",
+        "hint": "First, I woke up early. Then, I took the train. After that, I arrived… Finally, I swam…"
+      },
+      {
+        "prompt": "Tambahkan latar dengan past continuous: '____, my phone rang.' (kegiatan: walk to campus)",
+        "hint": "While I was walking to campus, my phone rang."
+      },
+      {
+        "prompt": "Pilih: 'We lost our map, but (finally / in the end) a local guide helped us.'",
+        "hint": "Hasil akhir setelah masalah → in the end."
+      },
+      {
+        "prompt": "Tulis kalimat penutup dengan perasaan untuk cerita tentang hari pertama kerja.",
+        "hint": "Contoh: 'Overall, I felt nervous at first, but in the end it was a really positive day.'"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang apa yang Anda lakukan kemarin, memakai 5 sequencing words berbeda.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ceritakan (rekam 1 menit) bagaimana akhir pekan terakhir Anda. Gunakan struktur Setting – Events – Ending.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis transkrip dari rekaman Anda. Garis bawahi semua kata kerja dan perbaiki yang tidak dalam bentuk past.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Latihan Part 2: 'Describe a time when something went wrong during a trip.' Persiapan 1 menit, bicara 1,5-2 menit. Gunakan past continuous minimal sekali dan 'in the end'.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Cerita pengalaman yang baik memiliki setting, kejadian berurutan, satu detail atau masalah, dan penutup dengan perasaan. Gunakan kata penanda urutan yang bervariasi (first, then, after that, finally, in the end), pertahankan past simple dari awal sampai akhir, dan pakai past continuous untuk latar kejadian.",
+    "checklist": [
+      "Saya bisa membuka cerita dengan kapan, di mana, dan dengan siapa",
+      "Saya memakai minimal 4 kata penanda urutan yang berbeda",
+      "Saya mempertahankan past simple sepanjang cerita",
+      "Saya bisa membedakan 'finally' dan 'in the end'",
+      "Saya menutup cerita dengan perasaan atau pendapat"
+    ],
+    "applicationTask": "Pilih satu foto liburan atau acara keluarga di ponsel Anda. Rekam cerita 1,5 menit tentang hari itu dengan struktur Setting – Events – Problem – Ending + feeling. Dengarkan kembali, hitung kata penanda urutan dan kesalahan tense, lalu rekam versi kedua yang lebih baik."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-SPEAK-002-Q1",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the story in order: (A) After that, we had dinner at a seafood restaurant. (B) Last summer, I went to Makassar with my parents. (C) In the end, it was one of the best holidays I've ever had. (D) First, we visited Fort Rotterdam.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-D-A-C",
+      "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
+      "explanation": "Setting (B) → First (D) → After that (A) → In the end + feeling (C).",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-SPEAK-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Last Sunday we ____ (go) to the zoo and ____ (see) a baby elephant.",
+        "instructions": "Tulis kedua kata kerja dipisahkan koma, mis. 'went, saw'."
+      },
+      "answerKey": "went, saw",
+      "acceptedAnswers": ["went,saw", "went saw", "went and saw"],
+      "explanation": "Cerita masa lalu ('Last Sunday') memakai past simple: go → went, see → saw.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-SPEAK-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "'We got lost twice, but ____ we found the hotel.' Choose the best option." },
+      "options": [
+        { "id": "A", "text": "at the end" },
+        { "id": "B", "text": "in the end" },
+        { "id": "C", "text": "first" },
+        { "id": "D", "text": "while" }
+      ],
+      "answerKey": "B",
+      "explanation": "'In the end' dipakai untuk hasil akhir setelah ada kesulitan. 'At the end' harus diikuti 'of…'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-SPEAK-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"First we arrived at the airport, then we check in our bags.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "First we arrived at the airport, then we checked in our bags.",
+      "acceptedAnswers": ["First, we arrived at the airport, then we checked in our bags.", "First we arrived at the airport, then we checked in our bags"],
+      "explanation": "Cerita tetap di masa lalu: 'check' harus menjadi 'checked'. Jangan kembali ke present tense di tengah cerita.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-SPEAK-002-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "While we ____ (have) a picnic, it suddenly started to rain.",
+        "instructions": "Tulis bentuk kata kerja yang tepat (2 kata)."
+      },
+      "answerKey": "were having",
+      "explanation": "Kegiatan latar yang sedang berlangsung saat sesuatu terjadi tiba-tiba → past continuous: were having.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-SPEAK-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"I was very enjoy the concert last night.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I really enjoyed the concert last night.",
+      "acceptedAnswers": ["I enjoyed the concert last night.", "I enjoyed the concert very much last night.", "I really enjoyed the concert last night"],
+      "explanation": "'Enjoy' adalah kata kerja; bentuk lampaunya 'enjoyed'. Tidak memakai 'was' dan 'very' diganti 'really' atau 'very much'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-SPEAK-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which is the best way to END a Part 2 story about a trip?" },
+      "options": [
+        { "id": "A", "text": "And then… that's all." },
+        { "id": "B", "text": "Overall, it was a really memorable trip, and I'd love to go back one day." },
+        { "id": "C", "text": "Then we go home." },
+        { "id": "D", "text": "I don't know what else to say." }
+      ],
+      "answerKey": "B",
+      "explanation": "Penutup yang baik merangkum perasaan atau pendapat dan memakai tense yang benar. C memakai present tense, A dan D tidak memberi penutup yang bermakna.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

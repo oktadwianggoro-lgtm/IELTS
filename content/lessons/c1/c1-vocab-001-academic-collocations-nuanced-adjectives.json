@@ -1,0 +1,258 @@
+{
+  "code": "C1-VOCAB-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-VOCABULARY",
+  "title": "Precise Academic Collocations & Nuanced Adjectives/Adverbs",
+  "level": "C1_ENRICHMENT",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Memakai kolokasi akademik verb + noun dan adjective + noun yang presisi (conduct research, pose a threat, draw a conclusion)",
+    "Membedakan nuansa adjektiva yang mirip: significant vs substantial vs considerable vs marked vs notable",
+    "Memilih adverbia penguat/pelemah yang berkolokasi alami (deeply concerned, highly unlikely, widely accepted)",
+    "Menghindari kolokasi hasil terjemahan langsung dari Bahasa Indonesia"
+  ],
+  "content": {
+    "explanationId": "Pada kriteria Lexical Resource, deskriptor band 7 menyebut 'awareness of style and collocation', dan band 8 menyebut 'skilful use of uncommon lexical items'. Artinya, yang membedakan level C1 bukan jumlah kata sulit, melainkan **ketepatan kombinasi kata**. Kalimat 'The government should make research about pollution' tidak memuat kata sulit tetapi langsung terdengar non-native; 'The government should commission research into pollution' terdengar presisi.\n\n**Kolokasi** adalah pasangan kata yang 'biasa bersama' di mata penutur asli. Tidak ada aturan logis mengapa kita mengatakan 'conduct research' tetapi 'do homework', atau 'pose a threat' tetapi 'raise a concern'. Karena itu kolokasi harus dipelajari sebagai satu unit (chunk), bukan kata per kata. Kategori paling produktif untuk IELTS:\n- Verb + noun: conduct/carry out research, draw a conclusion, pose a threat, address an issue, exert pressure, bridge the gap\n- Adjective + noun: a heated debate, a viable alternative, a pressing concern, a sweeping reform\n- Adverb + adjective: widely recognised, highly controversial, deeply rooted, inextricably linked\n- Noun + preposition: an increase in, a solution to, the impact on, demand for\n\n**Nuanced adjectives** adalah kunci presisi berikutnya. Kata significant, substantial, considerable, marked, dan notable sering dianggap sinonim 'besar', padahal nuansanya berbeda:\n- significant: penting atau bermakna (bisa secara statistik); fokus pada dampak/arti, bukan hanya ukuran.\n- substantial: besar secara jumlah/ukuran dan nyata (a substantial sum, substantial evidence).\n- considerable: cukup besar, sering untuk usaha, waktu, biaya (considerable effort, at considerable cost).\n- marked: jelas terlihat/mencolok, sering untuk perubahan atau kontras (a marked improvement, in marked contrast).\n- notable: layak dicatat, sering karena istimewa (a notable exception).\nDi Writing Task 1, 'a marked decline' atau 'a substantial rise' jauh lebih informatif daripada 'a big change'.\n\n**Adverbia** juga berkolokasi. Penutur asli mengatakan 'highly unlikely' tetapi tidak 'highly impossible'; 'deeply concerned' tetapi tidak 'strongly concerned'; 'bitterly disappointed', 'utterly unacceptable', 'vastly different'. Adjektiva yang sudah absolut (impossible, unique, essential, perfect) tidak diberi penguat bertingkat seperti 'very' — gunakan 'absolutely' atau 'virtually'.\n\nCara terbaik membangun kosakata ini adalah membaca secara aktif: setiap kali menemukan kata benda penting dalam artikel, catat verb dan adjective yang mendampinginya. Kamus kolokasi daring juga sangat membantu untuk memeriksa apakah kombinasi Anda alami.",
+    "coreConcept": "Collocation = words that habitually co-occur; learn as chunks.\n- V + N: conduct research | draw a conclusion | pose a threat | address an issue | exert pressure\n- Adj + N: a pressing concern | a viable alternative | a sweeping reform | a heated debate\n- Adv + Adj: widely accepted | highly unlikely | deeply rooted | inextricably linked | vastly different\nNuance of 'big/important':\n- significant = meaningful/important (impact, statistical)\n- substantial = large and real in amount (sum, evidence, proportion)\n- considerable = fairly large (effort, time, cost, debate)\n- marked = clearly noticeable (improvement, contrast, decline)\n- notable = worth noting, often exceptional (exception, achievement)",
+    "examples": [
+      {
+        "correct": "Researchers conducted a longitudinal study of 3,000 households.",
+        "incorrect": "Researchers made a longitudinal study of 3,000 households.",
+        "reason": "Kolokasi baku untuk riset adalah 'conduct/carry out a study/research'. 'Make' adalah terjemahan langsung dari 'membuat penelitian'."
+      },
+      {
+        "correct": "There was a marked contrast between urban and rural voting patterns.",
+        "incorrect": "There was a substantial contrast between urban and rural voting patterns.",
+        "reason": "'In marked contrast' adalah kolokasi tetap; 'marked' menekankan kontras yang jelas terlihat, bukan besarnya jumlah."
+      },
+      {
+        "correct": "A substantial proportion of the budget is allocated to defence.",
+        "incorrect": "A significant proportion of the budget is spent for defence.",
+        "reason": "Keduanya mungkin, tetapi 'substantial' lebih tepat untuk menekankan besarnya porsi; dan kolokasi yang benar adalah 'allocated to' / 'spent on', bukan 'spent for'."
+      },
+      {
+        "correct": "It is highly unlikely that the target will be met by 2030.",
+        "incorrect": "It is very impossible that the target will be met by 2030.",
+        "reason": "'Impossible' adalah adjektiva absolut dan tidak bisa diberi 'very'. Untuk kemungkinan kecil, gunakan 'highly unlikely'."
+      },
+      {
+        "correct": "Poverty and poor health are inextricably linked.",
+        "incorrect": "Poverty and poor health are strongly connected each other.",
+        "reason": "'Inextricably linked' adalah kolokasi akademik kuat; 'connected each other' juga salah karena butuh 'to/with each other'."
+      }
+    ],
+    "realWorldExample": "Ringkasan laporan kesehatan masyarakat: 'The programme achieved a marked reduction in childhood obesity, although at considerable cost. Critics argue that a substantial share of the funding went to administration rather than frontline services, which raises a pressing concern about accountability.' Setiap adjektiva dipilih karena nuansanya, bukan sekadar variasi.",
+    "ieltsExample": "Writing Task 1: 'Coal consumption fell markedly after 2010, while renewables accounted for a substantial share of generation by 2020.' Task 2: 'Climate change poses a significant threat to food security, and governments must address the issue before it becomes irreversible.' Speaking Part 3: 'It's widely accepted that education is deeply rooted in culture.'",
+    "tables": [
+      {
+        "title": "Nuansa adjektiva 'besar/penting'",
+        "headers": ["Adjektiva", "Nuansa inti", "Kolokasi khas", "Hindari"],
+        "rows": [
+          ["significant", "bermakna, berdampak; statistik", "significant impact / difference / role", "untuk ukuran fisik semata"],
+          ["substantial", "besar dan nyata dalam jumlah", "substantial sum / evidence / proportion", "untuk kontras"],
+          ["considerable", "cukup besar (usaha, waktu, biaya)", "considerable effort / cost / debate", "considerable exception"],
+          ["marked", "jelas terlihat, mencolok", "marked improvement / decline / contrast", "marked amount of money"],
+          ["notable", "patut dicatat, istimewa", "notable exception / achievement / feature", "notable increase of numbers (terlalu lemah untuk data)"]
+        ]
+      },
+      {
+        "title": "Kolokasi verb + noun akademik",
+        "headers": ["Noun", "Verb yang tepat", "Hindari (terjemahan)"],
+        "rows": [
+          ["research / a study", "conduct, carry out, commission", "make, do a research"],
+          ["a conclusion", "draw, reach, arrive at", "make a conclusion, take a conclusion"],
+          ["a threat / a risk", "pose", "give a threat, make a risk"],
+          ["an issue / a problem", "address, tackle, resolve", "solve an issue (kurang tepat), handle an issue (informal)"],
+          ["pressure", "exert, put … on", "give pressure"],
+          ["a gap", "bridge, narrow, close", "reduce the gap of"],
+          ["a role", "play", "take a role (berbeda makna)"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The government should give more attention to rural health.",
+        "correction": "The government should pay more attention to / devote more attention to rural health.",
+        "note": "Terjemahan dari 'memberi perhatian'. Kolokasinya adalah 'pay attention to' atau 'devote attention to'."
+      },
+      {
+        "mistake": "This policy has a big influence for the economy.",
+        "correction": "This policy has a significant/profound influence on the economy.",
+        "note": "'Big' terlalu umum untuk Writing akademik, dan preposisinya adalah 'influence on', bukan 'for' (dari 'pengaruh bagi/untuk')."
+      },
+      {
+        "mistake": "We can take a conclusion that…",
+        "correction": "We can draw/reach the conclusion that…",
+        "note": "'Mengambil kesimpulan' diterjemahkan langsung menjadi 'take a conclusion' — kolokasi yang tidak ada dalam Bahasa Inggris."
+      },
+      {
+        "mistake": "Pollution is a very crucial problem.",
+        "correction": "Pollution is a crucial/pressing problem.",
+        "note": "'Crucial' sudah bermakna sangat penting; 'very crucial' terdengar berlebihan. Pakai adjektiva kuat tanpa 'very', atau 'absolutely crucial' di Speaking."
+      }
+    ],
+    "strategy": "1. Saat membaca artikel akademik, catat kata benda kunci beserta verb, adjective, dan preposisi yang mengiringinya (catat dalam bentuk chunk lengkap, mis. 'pose a serious threat to').\n2. Sebelum memakai 'big/very/important/make/do' di Writing, berhenti dan tanyakan: apakah ada kolokasi yang lebih spesifik?\n3. Untuk data Task 1, pilih adjektiva berdasarkan apa yang ingin Anda tonjolkan: ukuran (substantial), kejelasan perubahan (marked), arti (significant).\n4. Jangan memakai kolokasi yang Anda tidak yakin. Kolokasi salah ('make a conclusion') lebih merugikan daripada kolokasi sederhana yang benar ('reach a conclusion').\n5. Ulangi chunk baru di Speaking dan Writing dalam 7 hari pertama agar menjadi kosakata aktif.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih verb yang tepat: '____ a threat' (make / pose / give).",
+        "hint": "Ancaman 'dihadirkan', bukan 'dibuat' — kolokasi baku: pose."
+      },
+      {
+        "prompt": "Pilih adjektiva: 'The new drug produced a ____ improvement in patients' mobility within two weeks.' (marked / notable / considerable)",
+        "hint": "Perubahan yang jelas terlihat → marked. 'Considerable' juga mungkin, tetapi 'marked improvement' adalah kolokasi paling khas."
+      },
+      {
+        "prompt": "Perbaiki kolokasi: 'Scientists made a research on coral reefs and took a conclusion that they are dying.'",
+        "hint": "conducted research into/on… and drew the conclusion that…"
+      },
+      {
+        "prompt": "Pilih adverbia: 'The theory is ____ accepted among economists.' (widely / strongly / deeply)",
+        "hint": "Penerimaan oleh banyak orang → widely accepted."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Untuk kata benda 'impact', tulis tiga adjektiva dan dua verb yang berkolokasi, lalu buat satu kalimat untuk masing-masing.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis lima kalimat tentang perubahan iklim, masing-masing memakai salah satu dari significant/substantial/considerable/marked/notable sesuai nuansanya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil paragraf esai Anda dan ganti minimal lima kombinasi kata umum (big problem, make research, give attention, very important, solve issue) dengan kolokasi akademik yang presisi. Jelaskan dalam satu kalimat mengapa tiap pengganti lebih tepat.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Lexical Resource level C1 bergantung pada kolokasi yang tepat dan pilihan kata bernuansa, bukan kata langka. Pelajari kata dalam chunk (verb + noun + preposisi), bedakan significant/substantial/considerable/marked/notable berdasarkan fokusnya, dan hindari kolokasi hasil terjemahan langsung.",
+    "checklist": [
+      "Saya bisa memakai kolokasi verb + noun akademik seperti conduct research, draw a conclusion, pose a threat",
+      "Saya bisa memilih antara significant, substantial, considerable, marked, dan notable sesuai nuansa",
+      "Saya tahu adverbia yang berkolokasi alami (highly unlikely, widely accepted, deeply rooted)",
+      "Saya bisa mengenali kolokasi hasil terjemahan dari Bahasa Indonesia dan menggantinya"
+    ],
+    "applicationTask": "Buat 'collocation log' digital: selama satu minggu, baca satu artikel sains/ekonomi per hari dan catat minimal lima chunk kolokasi beserta kalimat aslinya. Di akhir minggu, tulis satu esai Task 2 yang menggunakan minimal sepuluh chunk dari log tersebut."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the most natural collocation: 'Rising sea levels ____ a serious threat to low-lying coastal cities.'" },
+      "options": [
+        { "id": "A", "text": "make" },
+        { "id": "B", "text": "pose" },
+        { "id": "C", "text": "give" },
+        { "id": "D", "text": "raise" }
+      ],
+      "answerKey": "B",
+      "explanation": "Kolokasi baku: 'pose a threat (to)'. 'Raise' berkolokasi dengan 'concern/question', bukan 'threat'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-VOCAB-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which adjective best fits? 'In ____ contrast to the previous decade, the 2010s saw rapid growth in renewable capacity.'" },
+      "options": [
+        { "id": "A", "text": "substantial" },
+        { "id": "B", "text": "considerable" },
+        { "id": "C", "text": "marked" },
+        { "id": "D", "text": "significant" }
+      ],
+      "answerKey": "C",
+      "explanation": "'In marked contrast (to)' adalah kolokasi tetap. 'Marked' menekankan perbedaan yang jelas terlihat.",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-VOCAB-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "After examining the evidence, the committee ____ the conclusion that the policy had been ineffective.",
+        "instructions": "Isi dengan satu kata kerja (bentuk lampau)."
+      },
+      "answerKey": "reached",
+      "acceptedAnswers": ["drew", "came to"],
+      "explanation": "Kolokasi untuk kesimpulan: draw/reach/come to a conclusion. 'Made' atau 'took' tidak alami.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-VOCAB-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the collocation error: \"The university made a research about the effects of sleep on memory.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The university conducted research into the effects of sleep on memory.",
+      "acceptedAnswers": [
+        "The university conducted research on the effects of sleep on memory.",
+        "The university carried out research into the effects of sleep on memory.",
+        "The university carried out research on the effects of sleep on memory.",
+        "The university conducted a study of the effects of sleep on memory.",
+        "The university conducted a study on the effects of sleep on memory."
+      ],
+      "explanation": "'Research' tidak berkolokasi dengan 'make' dan biasanya uncountable (tanpa 'a'). Preposisi yang alami: research into/on.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-VOCAB-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which adverb collocates most naturally with 'linked' in: 'Economic development and access to education are ____ linked.'"
+      },
+      "options": [
+        { "id": "A", "text": "inextricably" },
+        { "id": "B", "text": "bitterly" },
+        { "id": "C", "text": "utterly" },
+        { "id": "D", "text": "highly" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Inextricably linked' (tak terpisahkan) adalah kolokasi akademik kuat. 'Bitterly' berkolokasi dengan disappointed/opposed, 'utterly' dengan unacceptable/ridiculous.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-VOCAB-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence uses 'considerable' most appropriately?" },
+      "options": [
+        { "id": "A", "text": "The project was completed at considerable cost to taxpayers." },
+        { "id": "B", "text": "Iceland is a considerable exception to the European trend." },
+        { "id": "C", "text": "The results were considerable at the 5% level." },
+        { "id": "D", "text": "There was a considerable contrast between the two regions." }
+      ],
+      "answerKey": "A",
+      "explanation": "'At considerable cost' adalah kolokasi alami. Pengecualian → 'notable exception'; signifikansi statistik → 'significant'; kontras → 'marked contrast'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-VOCAB-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Given current funding levels, it is ____ unlikely that the target will be met before 2035.",
+        "instructions": "Isi dengan satu adverbia penguat yang berkolokasi dengan 'unlikely'."
+      },
+      "answerKey": "highly",
+      "acceptedAnswers": ["extremely"],
+      "explanation": "'Highly unlikely' adalah kolokasi paling alami di register akademik. 'Extremely unlikely' juga dapat diterima.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

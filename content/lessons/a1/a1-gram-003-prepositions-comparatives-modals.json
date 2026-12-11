@@ -1,0 +1,268 @@
+{
+  "code": "A1-GRAM-003",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-GRAMMAR",
+  "title": "Preposisi In/On/At, Comparative & Superlative, Modal Can/Must",
+  "level": "A1",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 40,
+  "order": 2,
+  "prerequisites": ["A1-GRAM-002"],
+  "topics": ["cities-housing", "travel-tourism", "everyday-services"],
+  "objectives": [
+    "Memakai in/on/at untuk waktu dan tempat dengan tepat",
+    "Membentuk comparative (-er/more) dan superlative (-est/most), termasuk bentuk irregular",
+    "Memakai can/can't untuk kemampuan dan izin",
+    "Memakai must/mustn't untuk kewajiban dan larangan"
+  ],
+  "content": {
+    "explanationId": "Lesson ini menggabungkan tiga alat grammar yang sangat sering dipakai untuk menjelaskan kota, rutinitas, dan aturan: **preposisi in/on/at**, **perbandingan**, dan **modal can/must**. Ketiganya muncul terus-menerus di IELTS Speaking Part 1 ('Where do you live?', 'Is your city bigger than before?', 'Can you cook?').\n\n**In/on/at.** Bahasa Indonesia memakai 'di' dan 'pada' untuk hampir semua situasi, sedangkan Bahasa Inggris membedakan tiga tingkat, dari yang luas ke yang spesifik:\n- **in** → ruang/periode besar: in Indonesia, in Jakarta, in the kitchen; in July, in 2024, in the morning\n- **on** → permukaan/jalan dan hari/tanggal: on the table, on Sudirman Street; on Monday, on 17 August\n- **at** → titik/alamat tepat dan jam: at home, at school, at 25 Park Road; at 7 o'clock, at night, at the weekend (British)\n\n**Comparative & superlative.** Untuk membandingkan dua hal, pakai **comparative + than**: 'Bandung is cooler than Jakarta.' Untuk menyebut yang paling dari sebuah kelompok, pakai **the + superlative**: 'Jakarta is the biggest city in Indonesia.' Kata sifat pendek (1 suku kata) memakai -er/-est (cheap → cheaper → the cheapest). Kata sifat panjang (2+ suku kata, kecuali yang berakhiran -y) memakai more/most (expensive → more expensive → the most expensive). Kata sifat berakhiran -y: busy → busier → the busiest. Hafalkan juga bentuk irregular: good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest.\n\n**Can/must.** **Can** menunjukkan kemampuan ('I can swim') atau izin ('You can park here'). **Can't** = tidak bisa/tidak boleh. **Must** menunjukkan kewajiban yang kuat ('You must wear a helmet'), dan **mustn't** berarti dilarang ('You mustn't smoke here'). Setelah can dan must, kata kerja selalu bentuk dasar tanpa 'to' dan tanpa -s: 'She can drive', bukan 'She can drives' atau 'She can to drive'.",
+    "coreConcept": "Prepositions (big → small): IN (countries, cities, rooms; months, years, parts of the day) → ON (streets, surfaces; days, dates) → AT (exact places, addresses; clock times, night).\nComparison:\n- short adj: -er than / the -est (cheap, cheaper, the cheapest)\n- long adj: more ... than / the most ... (modern, more modern, the most modern)\n- -y: busier / the busiest; irregular: good-better-best, bad-worse-worst\nModals + base verb: can/can't (ability, permission); must (obligation) / mustn't (prohibition).",
+    "examples": [
+      {
+        "correct": "I was born in 2003, on 5 May, at 6 a.m.",
+        "incorrect": "I was born at 2003, in 5 May, on 6 a.m.",
+        "reason": "Tahun → in; tanggal → on; jam → at."
+      },
+      {
+        "correct": "My office is on Gajah Mada Street, in the city centre.",
+        "incorrect": "My office is in Gajah Mada Street, at the city centre.",
+        "reason": "Nama jalan memakai 'on' (American & umum), area besar seperti 'city centre' memakai 'in'."
+      },
+      {
+        "correct": "The train is faster than the bus, but it is more expensive.",
+        "incorrect": "The train is more fast than the bus, but it is expensiver.",
+        "reason": "'Fast' pendek → faster; 'expensive' panjang → more expensive."
+      },
+      {
+        "correct": "This is the best restaurant in my town.",
+        "incorrect": "This is the most good restaurant in my town.",
+        "reason": "'Good' irregular: good → better → the best."
+      },
+      {
+        "correct": "You must show your ticket, and you can't eat on the train.",
+        "incorrect": "You must to show your ticket, and you can't to eat on the train.",
+        "reason": "Setelah must/can't langsung kata kerja dasar, tanpa 'to'."
+      }
+    ],
+    "realWorldExample": "Petugas hotel menjelaskan: 'Breakfast is in the restaurant on the ground floor, from 6 to 10 a.m. You can use the pool at any time, but you must wear a swimming cap. The rooms on the top floor are bigger and quieter than the rooms near the lift.'",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'Is your hometown a good place for young people?' Kandidat: 'Yes, I think so. It's smaller than Jakarta, but it's cheaper and less crowded. You can find good cafés on the main street, and the biggest park is in the centre.' Di Writing Task 1, comparative dan superlative juga wajib: 'Country A had the highest number of visitors.'",
+    "tables": [
+      {
+        "title": "In / On / At",
+        "headers": ["Preposisi", "Waktu", "Tempat"],
+        "rows": [
+          ["in", "in July, in 2025, in the morning/afternoon/evening, in summer", "in Indonesia, in Surabaya, in the kitchen, in a car"],
+          ["on", "on Monday, on 17 August, on my birthday, on the weekend (US)", "on the table, on the wall, on Jalan Merdeka, on the bus, on the second floor"],
+          ["at", "at 7 a.m., at noon, at night, at the weekend (UK)", "at home, at school, at work, at the station, at 12 Rose Street"]
+        ]
+      },
+      {
+        "title": "Comparative & superlative",
+        "headers": ["Jenis kata sifat", "Base", "Comparative", "Superlative"],
+        "rows": [
+          ["1 suku kata", "cheap", "cheaper", "the cheapest"],
+          ["1 suku kata, berakhiran -e", "large", "larger", "the largest"],
+          ["KVK (konsonan-vokal-konsonan)", "big", "bigger", "the biggest"],
+          ["2 suku kata berakhiran -y", "busy", "busier", "the busiest"],
+          ["2+ suku kata", "modern", "more modern", "the most modern"],
+          ["Irregular", "good", "better", "the best"],
+          ["Irregular", "bad", "worse", "the worst"]
+        ]
+      },
+      {
+        "title": "Can / Must",
+        "headers": ["Modal", "Fungsi", "Contoh"],
+        "rows": [
+          ["can", "kemampuan / izin", "I can speak two languages. You can sit here."],
+          ["can't", "tidak mampu / tidak boleh", "I can't drive. You can't park here."],
+          ["must", "kewajiban kuat", "Students must wear a uniform."],
+          ["mustn't", "larangan", "You mustn't use your phone in the exam."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "'In Monday', 'at 2020', 'in 8 o'clock'.",
+        "correction": "on Monday, in 2020, at 8 o'clock",
+        "note": "Karena Bahasa Indonesia hanya punya 'pada/di', pelajar sering memilih acak. Ingat urutan: in (besar) → on (hari) → at (jam)."
+      },
+      {
+        "mistake": "Double comparative: 'more cheaper', 'more better', 'the most biggest'.",
+        "correction": "cheaper, better, the biggest",
+        "note": "Pilih salah satu: -er ATAU more, jangan keduanya. Mirip 'lebih' + 'paling' yang dobel."
+      },
+      {
+        "mistake": "Memakai 'to' atau -s setelah modal: 'He can to swim', 'She musts go', 'He cans cook'.",
+        "correction": "He can swim. She must go. He can cook.",
+        "note": "Modal tidak pernah berubah dan selalu diikuti kata kerja dasar."
+      },
+      {
+        "mistake": "Memakai 'than' untuk superlative atau lupa 'the': 'Jakarta is biggest than Bandung.' / 'It is most beautiful place.'",
+        "correction": "Jakarta is bigger than Bandung. / It is the most beautiful place.",
+        "note": "Comparative (dua hal) + than; superlative (paling) + the."
+      }
+    ],
+    "strategy": "Langkah memilih bentuk yang benar:\n1. Preposisi: tanyakan 'besar/periode panjang (in), hari/permukaan (on), atau titik/jam tepat (at)?'\n2. Perbandingan: dua hal → comparative + than; lebih dari dua, 'paling' → the + superlative.\n3. Hitung suku kata kata sifat: 1 → -er/-est; 2+ → more/most (kecuali -y).\n4. Modal: kemampuan/izin → can; aturan wajib → must; larangan → mustn't. Setelahnya langsung kata kerja dasar.\n5. Di Speaking, siapkan 3 kalimat perbandingan tentang kota Anda agar siap dipakai.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'My English class is ___ Tuesday ___ 4 p.m. ___ Room 12.'",
+        "hint": "Hari → on; jam → at; ruangan (di dalam) → in."
+      },
+      {
+        "prompt": "Buat comparative: 'A motorbike is (cheap) than a car.'",
+        "hint": "Kata sifat 1 suku kata → -er."
+      },
+      {
+        "prompt": "Buat superlative: 'Bali is (popular) island in Indonesia for tourists.'",
+        "hint": "'Popular' panjang → the most ..."
+      },
+      {
+        "prompt": "Pilih: 'You (can/must) wear a seatbelt in the car. It's the law.'",
+        "hint": "Aturan wajib."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 6 kalimat tentang jadwal minggu Anda dengan in, on, dan at (masing-masing 2 kali).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Bandingkan dua kota yang Anda kenal dalam 5 kalimat (minimal 2 comparative dan 1 superlative).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 5 aturan untuk sekolah, kantor, atau rumah Anda dengan must, mustn't, can, dan can't.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab secara lisan (1 menit): 'Describe your hometown. Is it better than other places nearby?' Pakai in/on/at, comparative/superlative, dan can.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "In untuk tempat/periode besar, on untuk jalan, permukaan, hari, dan tanggal, at untuk titik tepat dan jam. Comparative (-er/more + than) membandingkan dua hal; superlative (the -est/the most) menyebut yang paling. Can untuk kemampuan dan izin, must untuk kewajiban, mustn't untuk larangan, selalu diikuti kata kerja dasar.",
+    "checklist": [
+      "Saya bisa memilih in/on/at untuk waktu dan tempat",
+      "Saya bisa membentuk comparative dan superlative, termasuk good/bad",
+      "Saya tidak memakai bentuk dobel seperti 'more cheaper'",
+      "Saya bisa memakai can/can't dan must/mustn't dengan kata kerja dasar"
+    ],
+    "applicationTask": "Buat 'mini guide' kota Anda untuk turis (6-8 kalimat): di mana tempat menarik (in/on/at), kapan buka, tempat mana yang paling populer atau termurah, dan apa yang boleh/tidak boleh dilakukan (can/must/mustn't)."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-GRAM-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "The meeting is ____ Friday ____ 10 a.m." },
+      "options": [
+        { "id": "A", "text": "in / on" },
+        { "id": "B", "text": "on / at" },
+        { "id": "C", "text": "at / in" },
+        { "id": "D", "text": "on / in" }
+      ],
+      "answerKey": "B",
+      "explanation": "Hari → on (on Friday); jam → at (at 10 a.m.).",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "My cousin lives ____ Canada.",
+        "instructions": "Isi dengan in, on, atau at."
+      },
+      "answerKey": "in",
+      "explanation": "Negara adalah tempat besar → in.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-GRAM-003-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "This hotel is ____ (cheap) than the hotel near the beach.",
+        "instructions": "Tulis bentuk comparative."
+      },
+      "answerKey": "cheaper",
+      "explanation": "Kata sifat 1 suku kata + -er: cheap → cheaper.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The train is more faster than the bus.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The train is faster than the bus.",
+      "acceptedAnswers": ["The train is faster than the bus"],
+      "explanation": "Jangan memakai 'more' dan '-er' bersamaan. 'Fast' → 'faster'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "That was ____ (good) meal of my holiday.",
+        "instructions": "Tulis bentuk superlative lengkap dengan 'the'."
+      },
+      "answerKey": "the best",
+      "explanation": "'Good' irregular: good → better → the best.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "A sign in a library says: 'No food or drinks.' Which sentence has the same meaning?" },
+      "options": [
+        { "id": "A", "text": "You can eat in the library." },
+        { "id": "B", "text": "You must eat in the library." },
+        { "id": "C", "text": "You mustn't eat in the library." },
+        { "id": "D", "text": "You can to eat in the library." }
+      ],
+      "answerKey": "C",
+      "explanation": "Larangan = mustn't. 'Can to' juga salah secara grammar.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"My sister can to speak Japanese.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My sister can speak Japanese.",
+      "acceptedAnswers": ["My sister can speak Japanese"],
+      "explanation": "Setelah 'can' langsung kata kerja dasar, tanpa 'to'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-003-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using a superlative: \"No city in Indonesia is bigger than Jakarta.\"",
+        "instructions": "Mulai dengan: Jakarta is ..."
+      },
+      "answerKey": "Jakarta is the biggest city in Indonesia.",
+      "acceptedAnswers": ["Jakarta is the biggest city in Indonesia", "Jakarta is the largest city in Indonesia."],
+      "explanation": "Jika tidak ada yang lebih besar, berarti Jakarta 'the biggest'. Big (KVK) → bigger → the biggest.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

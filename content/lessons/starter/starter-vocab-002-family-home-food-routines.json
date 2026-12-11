@@ -1,0 +1,261 @@
+{
+  "code": "STARTER-VOCAB-002",
+  "coursePathCode": "PATH-STARTER",
+  "moduleCode": "STARTER-VOCABULARY",
+  "title": "Kosakata Keluarga, Rumah, Makanan, dan Rutinitas Harian",
+  "level": "STARTER",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["STARTER-VOCAB-001"],
+  "topics": ["personal-information", "cities-housing", "health"],
+  "objectives": [
+    "Menyebut anggota keluarga dengan kata yang tepat (parents, siblings, grandparents, dll.)",
+    "Menyebut ruangan dan benda di rumah",
+    "Menyebut makanan, minuman, dan waktu makan sehari-hari",
+    "Menjelaskan rutinitas harian dengan kata kerja frasa umum (get up, have breakfast, go to bed)"
+  ],
+  "content": {
+    "explanationId": "Keluarga, rumah, makanan, dan rutinitas harian adalah topik yang paling sering ditanyakan di IELTS Speaking Part 1 dan muncul juga di Listening Section 1. Kosakatanya sederhana, tetapi pelajar Indonesia sering memakai kata yang 'hampir benar', misalnya 'my brother' untuk kakak perempuan, atau 'eat rice' padahal maksudnya 'have lunch'. Di lesson ini Anda akan belajar kata-kata inti dan cara memakainya dalam kalimat.\n\n**Keluarga.** Bahasa Inggris tidak membedakan kakak dan adik. 'Brother' bisa berarti kakak atau adik laki-laki; 'sister' kakak atau adik perempuan. Untuk menjelaskan, tambahkan 'older' (kakak) atau 'younger' (adik): 'my older sister' = kakak perempuan saya. Kata umum: parents (orang tua), siblings (saudara kandung), grandparents (kakek-nenek), uncle/aunt (paman/bibi), cousin (sepupu).\n\n**Rumah.** Pelajari nama ruangan: living room (ruang tamu/keluarga), bedroom, kitchen, bathroom, dining room, garden. Kata 'home' berarti tempat tinggal (rasa), sedangkan 'house' berarti bangunannya. Ingat: 'go home' tanpa 'to' (bukan 'go to home').\n\n**Makanan dan rutinitas.** Dalam Bahasa Inggris, waktu makan biasanya memakai kata kerja **have**: have breakfast, have lunch, have dinner. Rutinitas harian banyak memakai frasa: get up, take a shower, go to work/school, come home, do homework, go to bed. Frasa-frasa ini harus dihafal sebagai satu kesatuan (chunk), bukan kata per kata.\n\nCara belajar terbaik: kelompokkan kata per topik, buat kalimat tentang hidup Anda sendiri, dan ucapkan dengan keras. Kalimat pribadi lebih mudah diingat dan langsung bisa dipakai di ujian.",
+    "coreConcept": "Learn words in topic groups and in chunks:\n- Family: parents, siblings, older/younger brother/sister, grandparents, uncle, aunt, cousin\n- Home: living room, bedroom, kitchen, bathroom, garden; go home (no 'to')\n- Food: have breakfast/lunch/dinner; rice, noodles, vegetables, fruit, chicken, fish, tea, coffee\n- Routine: get up, take a shower, go to school/work, come home, do homework, go to bed",
+    "examples": [
+      {
+        "correct": "I have one older sister and two younger brothers.",
+        "incorrect": "I have one big sister and two small brothers.",
+        "reason": "Untuk kakak/adik, pakai 'older/younger'. 'Big/small' menggambarkan ukuran badan."
+      },
+      {
+        "correct": "I usually have breakfast at 6 a.m.",
+        "incorrect": "I usually eat morning at 6 a.m.",
+        "reason": "Waktu makan memakai 'have + breakfast/lunch/dinner'."
+      },
+      {
+        "correct": "After school, I go home and do my homework.",
+        "incorrect": "After school, I go to home and make my homework.",
+        "reason": "'Go home' tanpa 'to'. Pekerjaan rumah memakai 'do homework', bukan 'make'."
+      },
+      {
+        "correct": "My grandparents live with us. Our house has three bedrooms.",
+        "incorrect": "My grandfather and grandmother live with us. Our house has three bed rooms.",
+        "reason": "'Grandparents' lebih singkat dan natural. 'Bedroom' ditulis satu kata."
+      }
+    ],
+    "realWorldExample": "Teman baru dari luar negeri bertanya tentang hidup Anda. Anda bisa menjawab: 'I live with my parents and my younger brother. Our house is small, but it has a nice kitchen. I usually get up at 5:30, have breakfast with my family, and go to school at 6:30.'",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'Do you usually have breakfast?' Kandidat: 'Yes, I always have breakfast at home. I usually have rice and eggs, and a cup of tea.' Di Listening Section 1, Anda mungkin perlu menulis kata seperti 'kitchen', 'cousin', atau 'vegetables' dengan ejaan benar.",
+    "tables": [
+      {
+        "title": "Keluarga (Family)",
+        "headers": ["English", "Bahasa Indonesia", "Contoh kalimat"],
+        "rows": [
+          ["parents", "orang tua", "My parents are farmers."],
+          ["siblings", "saudara kandung", "I have two siblings."],
+          ["older sister / younger brother", "kakak perempuan / adik laki-laki", "My older sister is 25."],
+          ["grandparents", "kakek dan nenek", "My grandparents live in a village."],
+          ["uncle / aunt", "paman / bibi", "My aunt is a nurse."],
+          ["cousin", "sepupu", "My cousin lives in Bali."]
+        ]
+      },
+      {
+        "title": "Rutinitas harian (Daily routine)",
+        "headers": ["Frasa", "Arti", "Contoh"],
+        "rows": [
+          ["get up", "bangun (dari tempat tidur)", "I get up at 5 a.m."],
+          ["take a shower", "mandi", "I take a shower after breakfast."],
+          ["have breakfast/lunch/dinner", "sarapan / makan siang / makan malam", "We have dinner at 7."],
+          ["go to school / go to work", "pergi ke sekolah / kerja", "I go to work by motorbike."],
+          ["come home / go home", "pulang", "I come home at 4 p.m."],
+          ["do homework / do the housework", "mengerjakan PR / pekerjaan rumah tangga", "I do my homework in the evening."],
+          ["go to bed", "pergi tidur", "I go to bed at 10 p.m."]
+        ]
+      },
+      {
+        "title": "Rumah dan makanan",
+        "headers": ["Rumah (Home)", "Makanan (Food)", "Minuman (Drinks)"],
+        "rows": [
+          ["living room", "rice", "water"],
+          ["bedroom", "noodles", "tea"],
+          ["kitchen", "chicken / fish", "coffee"],
+          ["bathroom", "vegetables", "milk"],
+          ["garden", "fruit", "juice"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "'My brother' untuk semua saudara, atau 'big brother/small sister' untuk kakak/adik.",
+        "correction": "My older brother / my younger sister",
+        "note": "Bahasa Indonesia membedakan kakak/adik tetapi tidak gender; Bahasa Inggris sebaliknya. Pakai older/younger + brother/sister."
+      },
+      {
+        "mistake": "'I go to home at 5.'",
+        "correction": "I go home at 5.",
+        "note": "'Home' setelah go/come tidak memakai 'to'. Tetapi tetap 'go to school', 'go to work'."
+      },
+      {
+        "mistake": "'I eat rice in the morning' untuk arti sarapan; 'I take breakfast'.",
+        "correction": "I have breakfast. I usually have rice for breakfast.",
+        "note": "Kata kerja paling natural untuk waktu makan adalah 'have'."
+      },
+      {
+        "mistake": "'I wake up at 5 and take a bath every morning' dipakai untuk 'mandi' sehari-hari.",
+        "correction": "I get up at 5 and take a shower.",
+        "note": "'Take a bath' berarti berendam di bak. Kebanyakan orang Indonesia mandi dengan gayung/shower, jadi 'take a shower' atau 'have a shower' lebih tepat."
+      }
+    ],
+    "strategy": "Cara menghafal kosakata topik ini:\n1. Buat 'peta kata' untuk tiap topik: keluarga, rumah, makanan, rutinitas.\n2. Tulis setiap kata dalam kalimat tentang hidup Anda sendiri.\n3. Hafalkan frasa sebagai satu kesatuan: 'have breakfast', 'go home', 'do homework'.\n4. Ucapkan kalimat dengan keras setiap hari selama 5 menit.\n5. Ulangi kata-kata ini setelah 1 hari, 3 hari, dan 7 hari.",
+    "guidedPractice": [
+      {
+        "prompt": "Terjemahkan: 'Kakak laki-laki saya bekerja di Jakarta.'",
+        "hint": "Kakak laki-laki = older brother."
+      },
+      {
+        "prompt": "Lengkapi: 'I ___ dinner with my family at 7 p.m.'",
+        "hint": "Kata kerja untuk waktu makan."
+      },
+      {
+        "prompt": "Sebutkan 4 ruangan di rumah Anda dalam Bahasa Inggris.",
+        "hint": "Contoh: bedroom, kitchen..."
+      },
+      {
+        "prompt": "Urutkan rutinitas ini: go to bed / get up / have lunch / have breakfast.",
+        "hint": "Mulai dari pagi hari."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang anggota keluarga Anda (siapa mereka, umur, pekerjaan).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Jelaskan rutinitas harian Anda dari pagi sampai malam dalam 6 kalimat, memakai minimal 5 frasa dari tabel.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jelaskan makanan favorit Anda dan kapan Anda biasanya memakannya (3-4 kalimat).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Jawab secara lisan tanpa catatan: 'Tell me about your family and your home.' Bicara selama 45 detik.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pakai older/younger untuk kakak/adik, 'go home' tanpa 'to', dan 'have' untuk waktu makan. Hafalkan rutinitas harian sebagai frasa (get up, take a shower, go to bed). Kata-kata ini adalah fondasi jawaban Speaking Part 1.",
+    "checklist": [
+      "Saya bisa menyebut anggota keluarga dengan tepat, termasuk kakak/adik",
+      "Saya bisa menyebut ruangan di rumah",
+      "Saya bisa memakai 'have breakfast/lunch/dinner'",
+      "Saya bisa menjelaskan rutinitas harian dengan 5 frasa atau lebih"
+    ],
+    "applicationTask": "Buat 'My Day' card: tulis 6 kalimat tentang hari biasa Anda (bangun, makan, sekolah/kerja, pulang, malam). Baca dengan keras 3 kali, lalu coba ucapkan tanpa melihat kartu."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STARTER-VOCAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Your mother's brother is your ____." },
+      "options": [
+        { "id": "A", "text": "cousin" },
+        { "id": "B", "text": "uncle" },
+        { "id": "C", "text": "aunt" },
+        { "id": "D", "text": "grandfather" }
+      ],
+      "answerKey": "B",
+      "explanation": "Saudara laki-laki ibu atau ayah adalah 'uncle' (paman).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "I usually ____ breakfast at 6:30.",
+        "instructions": "Isi dengan satu kata kerja."
+      },
+      "answerKey": "have",
+      "acceptedAnswers": ["eat"],
+      "explanation": "Frasa paling natural adalah 'have breakfast'. 'Eat breakfast' juga diterima, tetapi 'have' lebih umum.",
+      "topics": ["health"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"After work, I go to home.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "After work, I go home.",
+      "acceptedAnswers": ["After work, I go home", "After work I go home.", "After work I go home"],
+      "explanation": "'Go home' tidak memakai 'to'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Where do you usually cook food?",
+        "instructions": "Pilih ruangan yang tepat."
+      },
+      "options": [
+        { "id": "A", "text": "bedroom" },
+        { "id": "B", "text": "bathroom" },
+        { "id": "C", "text": "kitchen" },
+        { "id": "D", "text": "garden" }
+      ],
+      "answerKey": "C",
+      "explanation": "Kita memasak di 'kitchen' (dapur).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Translate into English: \"adik perempuan saya\"",
+        "instructions": "Tulis dalam Bahasa Inggris (3 kata)."
+      },
+      "answerKey": "my younger sister",
+      "acceptedAnswers": ["My younger sister", "my little sister"],
+      "explanation": "Adik = younger; perempuan = sister. 'My younger sister' (atau informal 'my little sister').",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q6",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the routine in a logical order: (A) go to bed (B) get up (C) have lunch (D) take a shower",
+        "instructions": "Tulis urutan huruf, mis. B, D, C, A."
+      },
+      "answerKey": "B, D, C, A",
+      "acceptedAnswers": ["BDCA", "B D C A", "B,D,C,A", "B-D-C-A"],
+      "explanation": "Urutan hari biasa: bangun (get up) → mandi (take a shower) → makan siang (have lunch) → tidur (go to bed).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the most natural?" },
+      "options": [
+        { "id": "A", "text": "I make my homework every evening." },
+        { "id": "B", "text": "I do my homework every evening." },
+        { "id": "C", "text": "I work my homework every evening." },
+        { "id": "D", "text": "I take my homework every evening." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kolokasi yang benar adalah 'do homework'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

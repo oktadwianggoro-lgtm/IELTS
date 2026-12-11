@@ -1,0 +1,246 @@
+{
+  "code": "B2-LIST-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-LISTENING",
+  "title": "Signposting dalam Kuliah (Part 4), Note Completion Akademik, dan Distractor Lanjut",
+  "level": "B2",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B2-LIST-001"],
+  "topics": ["academic-discussion", "science", "test-strategy"],
+  "objectives": [
+    "Mengenali signposting language yang menandai struktur kuliah (introducing, adding, contrasting, giving examples, concluding)",
+    "Memprediksi jenis kata (noun, adjective, number) dan bentuknya pada soal note completion",
+    "Menghindari distractor tingkat lanjut: koreksi diri, contoh vs definisi, dan informasi yang ditolak",
+    "Mengikuti monolog akademik 8-10 menit tanpa jeda di tengah"
+  ],
+  "content": {
+    "explanationId": "Listening Part 4 adalah monolog akademik — mirip kuliah singkat — tentang topik seperti biologi laut, sejarah arsitektur, atau psikologi konsumen. Tidak ada jeda di tengah rekaman, dan soalnya hampir selalu berupa **note completion** atau summary completion. Tantangan utamanya bukan kosakata sulit, melainkan **mengikuti alur** ketika pembicara terus berbicara. Untungnya, dosen yang baik selalu memberi 'rambu jalan' yang disebut **signposting**.\n\nSignposting memberi tahu Anda ke mana kuliah akan bergerak:\n- Memulai topik baru: 'Let's now turn to…', 'Moving on to…'\n- Menambah poin: 'Another factor is…', 'In addition…'\n- Kontras: 'However…', 'On the other hand…', 'Contrary to popular belief…'\n- Contoh: 'Take, for example…', 'A case in point is…'\n- Menekankan: 'What's crucial here is…', 'The key point is…'\n- Menyimpulkan: 'To sum up…', 'So, what this tells us is…'\nKarena judul/subjudul pada lembar soal biasanya mengikuti urutan signposting ini, Anda bisa tahu kapan harus pindah ke bagian catatan berikutnya.\n\n**Note completion** menuntut ejaan tepat dan bentuk kata yang sesuai tata bahasa catatan. Sebelum audio dimulai, tentukan untuk setiap gap: kata benda tunggal/jamak? adjective? angka/satuan? Baca juga batas kata (NO MORE THAN TWO WORDS AND/OR A NUMBER). Jawaban hampir selalu kata yang benar-benar diucapkan, tetapi kalimat di soal adalah parafrase dari ucapan dosen.\n\n**Distractor tingkat lanjut** di Part 4 lebih halus daripada di Part 1:\n1. **Self-correction**: 'This was first recorded in 1850 — sorry, 1805.'\n2. **Rejected idea**: 'Many people assume it's caused by temperature, but in fact salinity is the main factor.'\n3. **Example vs. category**: soal meminta kategori ('a type of ____'), audio menyebut kategori dan beberapa contoh.\n4. **Two candidates**: dua kata benda muncul berdekatan; hanya satu yang cocok secara makna dengan catatan.",
+    "coreConcept": "Signposting structure of a lecture:\n- Introduce: Today I'd like to look at… / Let's begin with…\n- Move on: Turning now to… / Moving on to…\n- Add: Another key factor… / Furthermore…\n- Contrast: However… / Contrary to what many believe…\n- Example: Take… for instance / A case in point is…\n- Emphasise: What's crucial is… / The key thing to remember is…\n- Conclude: To sum up… / What this shows is…\nNote completion: predict word class and form; respect word limit; spell correctly; answer = word heard.\nAdvanced distractors: self-correction, rejected idea, example vs category, two candidates.",
+    "examples": [
+      {
+        "correct": "Note: 'Main cause of erosion: ________' Audio: 'It's often blamed on wind, but our data show the main cause is actually rainfall.' → rainfall",
+        "incorrect": "wind",
+        "reason": "Gagasan 'wind' disebut lalu ditolak ('but… actually'). Jawabannya informasi setelah koreksi."
+      },
+      {
+        "correct": "Note: 'Settlement founded in ________' Audio: 'The town was established in 1620 — no, I beg your pardon, 1602.' → 1602",
+        "incorrect": "1620",
+        "reason": "Self-correction: angka setelah 'I beg your pardon' adalah jawaban."
+      },
+      {
+        "correct": "Note: 'Bees are attracted by flowers' ________' Audio: '…it's not so much the colour as the scent that draws bees in.' → scent",
+        "incorrect": "colour",
+        "reason": "Struktur 'not so much X as Y' berarti Y yang benar. 'Colour' adalah distractor."
+      },
+      {
+        "correct": "Note: 'Mangroves protect coasts from ________' (ONE WORD) Audio: '…they act as a natural barrier against storms.' → storms",
+        "incorrect": "a natural barrier against storms",
+        "reason": "Melanggar batas kata, dan 'natural barrier' adalah fungsi mangrove, bukan ancaman yang ditanyakan."
+      }
+    ],
+    "realWorldExample": "Mahasiswa internasional di Inggris mencatat kuliah dengan mengikuti signposting: saat dosen berkata 'Let's turn now to the economic impact', mereka membuat subjudul baru di catatan. Kebiasaan ini membuat catatan rapi dan memudahkan revisi ujian.",
+    "ieltsExample": "Part 4 gaya IELTS — topik 'Urban heat islands'. Soal: 'Dark surfaces such as ______ absorb heat.' Audio: 'Surfaces like glass actually reflect some heat, but dark materials — asphalt is the obvious example — absorb most of it.' Jawaban: asphalt. 'Glass' adalah distractor dua kandidat.",
+    "tables": [
+      {
+        "title": "Signposting Language dan Tindakan Anda",
+        "headers": ["Fungsi", "Contoh ucapan", "Yang harus Anda lakukan"],
+        "rows": [
+          ["Topik baru", "Turning now to… / Let's move on to…", "Pindah ke subjudul berikutnya di lembar soal"],
+          ["Tambahan", "Another factor… / A further point…", "Siapkan gap berikutnya dalam daftar yang sama"],
+          ["Kontras", "However… / In fact… / Contrary to…", "Waspada: jawaban mungkin setelah kontras"],
+          ["Contoh", "Take X, for instance… / such as…", "Cek apakah soal meminta contoh atau kategori"],
+          ["Penekanan", "What's crucial here is… / Remember that…", "Informasi penting — sering jadi jawaban"],
+          ["Kesimpulan", "To sum up… / So what this means is…", "Biasanya mencakup 1-2 gap terakhir"]
+        ]
+      },
+      {
+        "title": "Prediksi Jenis Kata pada Note Completion",
+        "headers": ["Petunjuk di catatan", "Prediksi", "Contoh"],
+        "rows": [
+          ["a / an + ____", "Kata benda tunggal (atau adjective + noun)", "an ____ diet → an unbalanced diet"],
+          ["many / several + ____", "Kata benda jamak", "several ____ → several species"],
+          ["in ____ (tahun/abad)", "Angka/tahun", "in ____ → in 1902"],
+          ["became more ____", "Adjective", "more ____ → more efficient"],
+          ["% / km / kg", "Angka", "about ____ km → about 40 km"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis kata yang pertama kali terdengar dan berhenti mendengarkan.",
+        "correction": "Dengarkan sampai akhir kalimat; koreksi diri dan penolakan biasanya datang setelahnya.",
+        "note": "Pelajar sering panik mencatat dan melewatkan kata 'actually' atau 'sorry, I mean'."
+      },
+      {
+        "mistake": "Menulis bentuk tunggal padahal catatan membutuhkan jamak ('several specie' / 'species').",
+        "correction": "Periksa determiner (a, several, many) dan perhatikan bunyi -s di akhir kata.",
+        "note": "Bahasa Indonesia tidak menandai jamak dengan akhiran, sehingga bunyi -s sering terlewat."
+      },
+      {
+        "mistake": "Ejaan salah untuk kata akademik umum (enviroment, goverment, temprature).",
+        "correction": "environment, government, temperature",
+        "note": "Satu huruf salah = jawaban salah. Hafalkan ejaan 50 kata akademik yang sering keluar."
+      },
+      {
+        "mistake": "Kehilangan posisi setelah satu gap terlewat lalu panik.",
+        "correction": "Ikuti signposting; begitu dosen berkata 'moving on to…', lompat ke subjudul berikutnya.",
+        "note": "Part 4 tidak memiliki jeda; terpaku pada satu gap bisa membuat Anda kehilangan 3-4 soal."
+      }
+    ],
+    "strategy": "1. Dalam 30-45 detik persiapan, baca judul dan subjudul catatan untuk memahami struktur kuliah.\n2. Untuk setiap gap, tulis kecil prediksi jenis kata (N, N-pl, adj, #).\n3. Garis bawahi kata sebelum dan sesudah gap — itu 'jangkar' yang akan diparafrase dosen.\n4. Saat audio, ikuti signposting untuk tahu bagian mana yang sedang dibahas.\n5. Waspada kata kontras/koreksi: however, actually, in fact, not so much… as, I mean.\n6. Setelah selesai, cek batas kata, ejaan, dan bentuk jamak.",
+    "guidedPractice": [
+      {
+        "prompt": "Prediksi jenis kata: 'The researchers used a ______ to measure wind speed.'",
+        "hint": "Setelah 'a' → kata benda tunggal (alat), mis. 'device', 'sensor'."
+      },
+      {
+        "prompt": "Audio: 'People tend to think sharks are attracted by noise. In reality, it's the smell of blood that matters.' Catatan: 'Sharks are attracted mainly by ______.' Apa jawabannya?",
+        "hint": "Gagasan 'noise' ditolak ('In reality') → smell (of blood)."
+      },
+      {
+        "prompt": "Ungkapan 'A case in point is the city of Curitiba' berfungsi sebagai apa?",
+        "hint": "Signposting untuk memberi contoh."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tonton kuliah daring 10 menit dan tulis semua signposting language yang Anda dengar beserta fungsinya.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil transkrip kuliah pendek, buat catatan berisi 6 gap (maksimal dua kata), lalu minta teman membacakannya untuk Anda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu Listening Part 4 penuh; untuk setiap kesalahan, klasifikasikan apakah karena distractor, ejaan, bentuk kata, atau kehilangan posisi.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Part 4 adalah kuliah tanpa jeda; signposting language membantu Anda mengikuti struktur dan berpindah antarsubjudul. Untuk note completion, prediksi jenis kata, patuhi batas kata, dan eja dengan tepat. Waspadai distractor lanjut: koreksi diri, gagasan yang ditolak, contoh vs kategori, serta dua kandidat jawaban.",
+    "checklist": [
+      "Saya bisa mengenali signposting untuk topik baru, kontras, contoh, dan kesimpulan",
+      "Saya memprediksi jenis kata sebelum audio diputar",
+      "Saya menunggu koreksi atau penolakan sebelum menulis jawaban",
+      "Saya memeriksa ejaan, bentuk jamak, dan batas kata"
+    ],
+    "applicationTask": "Pilih satu topik sains populer dan tulis 'mini-lecture' 200 kata yang memuat minimal enam signposting berbeda, satu self-correction, dan satu rejected idea. Bacakan untuk teman sambil ia mengisi catatan 5 gap yang Anda siapkan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-LIST-002-Q1",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What is the function of this signpost: \"Let's now turn to the social consequences.\"",
+        "instructions": "Pilih fungsi yang tepat."
+      },
+      "options": [
+        { "id": "A", "text": "giving an example" },
+        { "id": "B", "text": "moving to a new section" },
+        { "id": "C", "text": "concluding the lecture" },
+        { "id": "D", "text": "contrasting two ideas" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Let's now turn to…' menandakan perpindahan ke bagian/topik baru.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-LIST-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Note: The observatory was completed in ______.",
+        "context": "Lecturer: \"Construction finished in 1874 — sorry, let me correct that — 1847, which makes it one of the oldest in the region.\"",
+        "instructions": "Write ONE NUMBER."
+      },
+      "answerKey": "1847",
+      "wordLimit": 1,
+      "explanation": "Dosen mengoreksi dirinya sendiri ('sorry, let me correct that'). Angka setelah koreksi, 1847, adalah jawaban.",
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-LIST-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Note: Coral bleaching is mainly triggered by rising ______.",
+        "context": "Lecturer: \"Pollution certainly doesn't help, but the real driver of bleaching, according to almost every study, is the rise in water temperature.\"",
+        "instructions": "Write NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "water temperature",
+      "acceptedAnswers": ["water temperatures", "temperature", "temperatures", "sea temperature", "sea temperatures"],
+      "wordLimit": 2,
+      "explanation": "'Pollution' adalah distractor ('doesn't help, but…'). Penanda 'the real driver' menunjuk ke water temperature.",
+      "topics": ["environment", "science"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B2-LIST-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Note: Early settlers built houses mainly from ______. What should you write?",
+        "context": "Lecturer: \"You might expect them to have used stone, given how much of it was nearby. But stone was hard to cut, so it was timber that most families relied on.\""
+      },
+      "options": [
+        { "id": "A", "text": "stone" },
+        { "id": "B", "text": "timber" },
+        { "id": "C", "text": "families" },
+        { "id": "D", "text": "stone and timber" }
+      ],
+      "answerKey": "B",
+      "explanation": "Stone disebut lalu ditolak ('But stone was hard to cut'). Kayu (timber) yang paling banyak dipakai.",
+      "topics": ["society-culture", "cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B2-LIST-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Predict the type of word for this gap: \"The study involved several ______ from different universities.\"",
+        "instructions": "Jawab dengan: singular noun / plural noun / adjective / number."
+      },
+      "answerKey": "plural noun",
+      "acceptedAnswers": ["a plural noun", "plural"],
+      "explanation": "'Several' selalu diikuti kata benda jamak (mis. researchers, teams).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-LIST-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Note: Bats locate insects mainly through ______.",
+        "context": "Lecturer: \"It's a common misconception that bats are blind. They can see, but when hunting it's not so much their eyesight as their hearing — echolocation, to be precise — that does the work.\"",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "echolocation",
+      "acceptedAnswers": ["hearing"],
+      "wordLimit": 1,
+      "explanation": "Struktur 'not so much X as Y' → Y (hearing/echolocation) yang benar; 'eyesight' adalah distractor.",
+      "topics": ["science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-LIST-002-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A student wrote 'goverment policy' in a note completion answer. Write the correct spelling.",
+        "instructions": "Tulis dua kata dengan ejaan benar."
+      },
+      "answerKey": "government policy",
+      "explanation": "Ejaan benar: 'government' (ada huruf n sebelum m). Di IELTS Listening, ejaan salah = jawaban salah.",
+      "topics": ["government-law", "test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "code": "A1-READ-001",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-READING",
+  "title": "Skimming vs Scanning pada Teks Pendek",
+  "level": "A1",
+  "skill": "READING",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": ["STARTER-READING-002"],
+  "topics": ["test-strategy", "everyday-services"],
+  "objectives": [
+    "Membedakan skimming (membaca cepat untuk ide utama) dan scanning (mencari informasi spesifik)",
+    "Melakukan skimming dengan membaca judul, kalimat pertama, dan kata kunci",
+    "Melakukan scanning untuk nama, angka, tanggal, dan kata yang dicetak berbeda",
+    "Memilih teknik yang tepat sesuai jenis pertanyaan"
+  ],
+  "content": {
+    "explanationId": "Di IELTS Reading, Anda harus membaca tiga teks panjang dan menjawab 40 soal dalam 60 menit. Tidak ada waktu untuk membaca setiap kata dengan pelan. Karena itu, pembaca yang baik memakai dua teknik cepat: **skimming** dan **scanning**. Di level A1, kita melatih keduanya pada teks pendek dulu (pengumuman, pesan, paragraf pendek) supaya kebiasaannya terbentuk sejak awal.\n\n**Skimming** artinya membaca cepat untuk mengetahui GAMBARAN UMUM: teks ini tentang apa? Untuk siapa? Apa tujuannya? Anda tidak membaca semua kata. Caranya:\n1. Baca judul dan subjudul.\n2. Baca kalimat pertama setiap paragraf (biasanya berisi ide utama).\n3. Lihat kata yang diulang-ulang atau dicetak tebal.\nSkimming cocok untuk pertanyaan seperti 'What is the text mainly about?' atau 'Choose the best title'.\n\n**Scanning** artinya mencari SATU informasi spesifik dengan cepat, seperti mencari nama di daftar kontak. Mata Anda bergerak cepat di atas teks sampai menemukan kata kunci, lalu berhenti dan membaca kalimat di sekitarnya dengan teliti. Scanning paling mudah untuk informasi yang 'terlihat beda': angka (15, £20), tanggal (Monday, 3 May), nama orang/tempat (huruf kapital), dan simbol (%, @). Scanning cocok untuk pertanyaan seperti 'What time does the shop close?' atau 'How much is the ticket?'\n\nKunci utamanya: **baca pertanyaan dulu, lalu pilih teknik**. Jika pertanyaan meminta ide umum → skim. Jika pertanyaan meminta detail (siapa, kapan, berapa, di mana) → garis bawahi kata kunci di pertanyaan, lalu scan teks untuk kata itu atau sinonimnya. Ingat bahwa teks kadang memakai kata yang berbeda dari soal: soal menulis 'cost', teks menulis 'price' atau '£'.\n\nKesalahan khas pembaca pemula adalah membaca teks kata per kata dari awal sambil menerjemahkan ke bahasa Indonesia. Cara ini lambat dan melelahkan. Latih diri Anda untuk percaya bahwa Anda tidak perlu memahami setiap kata untuk menjawab sebuah soal.",
+    "coreConcept": "Skimming = read quickly for the MAIN IDEA (title, first sentences, repeated words). Use it for: 'What is the text about?', 'Choose a title'.\nScanning = look quickly for ONE SPECIFIC detail (numbers, dates, names, capital letters). Use it for: who? when? where? how much? what time?\nProcess: read the question first → underline the keyword → choose skim or scan → find the place → read that sentence carefully.\nRemember: the text may use a synonym (cost → price, begin → start).",
+    "examples": [
+      {
+        "correct": "Pertanyaan: 'What time does the pool open on Sunday?' → scan untuk kata 'Sunday' lalu baca jam di sebelahnya.",
+        "incorrect": "Membaca seluruh pengumuman kolam renang dari kalimat pertama sampai akhir dengan pelan.",
+        "reason": "Pertanyaan meminta detail spesifik (jam). Scanning jauh lebih cepat daripada membaca semua kata."
+      },
+      {
+        "correct": "Pertanyaan: 'What is the email mainly about?' → skim subjek email dan kalimat pertama setiap paragraf.",
+        "incorrect": "Scan mencari angka dan nama di email.",
+        "reason": "Pertanyaan ide utama memerlukan skimming. Angka dan nama adalah detail, bukan topik utama."
+      },
+      {
+        "correct": "Soal menulis 'How much does it cost?', teks menulis 'Price: £8'. → Jawaban £8.",
+        "incorrect": "Mencari kata 'cost' di teks dan menyimpulkan jawabannya tidak ada.",
+        "reason": "Teks sering memakai sinonim. Cari makna yang sama (cost = price), bukan hanya kata yang persis sama."
+      }
+    ],
+    "realWorldExample": "Di bandara, Anda melihat papan keberangkatan berisi 30 penerbangan. Anda tidak membaca semuanya — Anda langsung mencari 'Bali' atau nomor penerbangan Anda (scanning). Sebaliknya, saat melihat brosur hotel, Anda membaca cepat judul dan foto untuk tahu apakah hotel itu cocok untuk keluarga (skimming). Kita sebenarnya sudah melakukan dua teknik ini dalam bahasa Indonesia setiap hari.",
+    "ieltsExample": "IELTS General Training Reading Section 1 sering memakai teks pendek seperti iklan, jadwal, dan pengumuman — sangat cocok untuk scanning ('When does the course start?'). Di IELTS Academic, soal 'Matching headings' memerlukan skimming (menemukan ide utama tiap paragraf), sedangkan soal 'Sentence completion' biasanya memerlukan scanning untuk menemukan lokasi jawaban.",
+    "tables": [
+      {
+        "title": "Skimming vs Scanning",
+        "headers": ["Aspek", "Skimming", "Scanning"],
+        "rows": [
+          ["Tujuan", "Memahami gambaran umum / ide utama", "Menemukan satu informasi spesifik"],
+          ["Yang dibaca", "Judul, kalimat pertama paragraf, kata yang diulang", "Hanya bagian di sekitar kata kunci"],
+          ["Yang dicari mata", "Topik, tujuan, nada teks", "Angka, tanggal, nama, huruf kapital, simbol"],
+          ["Jenis pertanyaan", "What is the text about? Best title? Purpose?", "Who? When? Where? How much? What time?"],
+          ["Kecepatan", "Cepat, sekitar 1 menit untuk teks pendek", "Sangat cepat, beberapa detik per soal"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Membaca setiap kata dan menerjemahkannya ke bahasa Indonesia sebelum melihat soal.",
+        "correction": "Baca soal dulu, tentukan kata kunci, baru cari di teks.",
+        "note": "Kebiasaan menerjemahkan kata per kata membuat waktu habis sebelum semua soal terjawab."
+      },
+      {
+        "mistake": "Berhenti dan membuka kamus untuk setiap kata yang tidak dikenal.",
+        "correction": "Lewati kata sulit jika tidak berhubungan dengan pertanyaan.",
+        "note": "Di tes tidak ada kamus. Banyak kata tidak penting untuk menjawab soal."
+      },
+      {
+        "mistake": "Hanya mencari kata yang persis sama dengan kata di soal.",
+        "correction": "Cari juga sinonim dan bentuk lain: start/begin/open, cost/price, children/kids.",
+        "note": "IELTS sengaja memakai parafrase. Jika kata persis tidak ada, pikirkan sinonimnya."
+      },
+      {
+        "mistake": "Memilih jawaban begitu menemukan kata kunci tanpa membaca kalimat di sekitarnya.",
+        "correction": "Setelah scanning menemukan lokasi, baca kalimat lengkapnya dengan teliti.",
+        "note": "Kalimat di sekitarnya bisa berisi kata seperti 'except', 'not', atau 'only' yang mengubah makna."
+      }
+    ],
+    "strategy": "1. Baca pertanyaan terlebih dahulu, bukan teksnya.\n2. Tentukan jenis pertanyaan: ide umum (skim) atau detail spesifik (scan).\n3. Garis bawahi kata kunci di pertanyaan, terutama nama, angka, tanggal, atau kata benda penting.\n4. Untuk scanning: gerakkan mata cepat mencari kata kunci atau sinonimnya; berhenti saat menemukannya.\n5. Baca kalimat di lokasi itu dengan teliti, lalu tulis jawaban.\n6. Untuk skimming: baca judul + kalimat pertama paragraf, lalu putuskan ide utamanya dalam satu kalimat.",
+    "guidedPractice": [
+      {
+        "prompt": "Tentukan teknik (skim atau scan): 'What is the phone number of the dentist?'",
+        "hint": "Pertanyaan meminta satu detail berupa angka."
+      },
+      {
+        "prompt": "Tentukan teknik (skim atau scan): 'What is the purpose of this notice?'",
+        "hint": "Tujuan teks = gambaran umum."
+      },
+      {
+        "prompt": "Pertanyaan: 'When does the course begin?' Kata apa saja yang mungkin muncul di teks sebagai pengganti 'begin'?",
+        "hint": "Pikirkan sinonim: st..., op..., the first day is..."
+      },
+      {
+        "prompt": "Ambil satu artikel berita pendek berbahasa Inggris. Baca hanya judul dan kalimat pertama tiap paragraf selama 1 menit. Tulis ide utamanya dalam satu kalimat.",
+        "hint": "Jangan berhenti pada kata yang tidak Anda ketahui."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Cari jadwal bioskop atau kereta online. Dalam 30 detik, temukan jam film/kereta tertentu (scanning). Catat berapa detik yang Anda butuhkan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Baca 3 pengumuman pendek berbahasa Inggris (dari internet atau buku). Untuk masing-masing, tulis satu kalimat ide utama dalam waktu kurang dari 1 menit.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat 5 pertanyaan detail (who/when/where/how much) untuk sebuah iklan pendek, lalu tukar dengan teman dan jawab dengan scanning sambil menghitung waktu.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil teks 200 kata. Tulis 3 pertanyaan yang jawabannya memakai sinonim (bukan kata yang sama persis). Latih teman atau diri Anda menemukannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Skimming untuk ide utama (judul, kalimat pertama, kata yang diulang); scanning untuk detail spesifik (angka, tanggal, nama). Selalu baca pertanyaan dulu, pilih teknik, cari kata kunci atau sinonimnya, lalu baca kalimat di lokasi itu dengan teliti.",
+    "checklist": [
+      "Saya bisa menjelaskan perbedaan skimming dan scanning",
+      "Saya bisa menemukan ide utama teks pendek dalam waktu sekitar 1 menit",
+      "Saya bisa menemukan angka, tanggal, dan nama dengan cepat tanpa membaca semua kata",
+      "Saya bisa mencari sinonim dari kata kunci di pertanyaan"
+    ],
+    "applicationTask": "Setiap hari selama seminggu, baca satu teks pendek berbahasa Inggris (berita, iklan, atau pengumuman). Pertama, skim selama 1 menit dan tulis ide utamanya. Kedua, buat 2 pertanyaan detail dan temukan jawabannya dengan scanning. Catat waktu Anda dan lihat apakah semakin cepat."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-READ-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which question needs SCANNING?" },
+      "options": [
+        { "id": "A", "text": "What is the text mainly about?" },
+        { "id": "B", "text": "Choose the best title for the text." },
+        { "id": "C", "text": "What time does the library close on Friday?" },
+        { "id": "D", "text": "What is the purpose of the text?" }
+      ],
+      "answerKey": "C",
+      "explanation": "Jam tutup perpustakaan adalah detail spesifik (angka/waktu), jadi memerlukan scanning. Pilihan lain menanyakan ide umum (skimming).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-READ-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Skim the text. What is it mainly about?",
+        "context": "CITY SWIMMING POOL — NEW OPENING HOURS\nFrom 1 June, the pool opens earlier on weekdays. Monday to Friday: 6 am – 9 pm. Saturday: 8 am – 6 pm. Sunday: 9 am – 4 pm. The café opens at 10 am every day. Children under 8 must swim with an adult."
+      },
+      "options": [
+        { "id": "A", "text": "Swimming lessons for children" },
+        { "id": "B", "text": "New times when the pool is open" },
+        { "id": "C", "text": "The menu of the pool café" },
+        { "id": "D", "text": "Ticket prices at the pool" }
+      ],
+      "answerKey": "B",
+      "explanation": "Judul 'NEW OPENING HOURS' dan kalimat pertama ('the pool opens earlier') menunjukkan ide utamanya: jam buka yang baru.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-READ-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Scan the text. What time does the pool close on Sunday?",
+        "context": "CITY SWIMMING POOL — NEW OPENING HOURS\nFrom 1 June, the pool opens earlier on weekdays. Monday to Friday: 6 am – 9 pm. Saturday: 8 am – 6 pm. Sunday: 9 am – 4 pm. The café opens at 10 am every day. Children under 8 must swim with an adult.",
+        "instructions": "Tulis waktu saja."
+      },
+      "answerKey": "4 pm",
+      "acceptedAnswers": ["4pm", "4 p.m.", "4", "16:00", "4:00 pm", "four pm", "4.00 pm"],
+      "explanation": "Scan kata 'Sunday': '9 am – 4 pm'. Waktu tutup adalah angka kedua: 4 pm.",
+      "evidence": "Sunday: 9 am – 4 pm.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-READ-001-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: A 6-year-old child can swim alone.",
+        "context": "CITY SWIMMING POOL — NEW OPENING HOURS\nFrom 1 June, the pool opens earlier on weekdays. Monday to Friday: 6 am – 9 pm. Saturday: 8 am – 6 pm. Sunday: 9 am – 4 pm. The café opens at 10 am every day. Children under 8 must swim with an adult.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyatakan anak di bawah 8 tahun harus berenang dengan orang dewasa. Anak 6 tahun tidak boleh berenang sendiri, jadi pernyataan ini FALSE.",
+      "evidence": "Children under 8 must swim with an adult.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The café sells cheap food.",
+        "context": "CITY SWIMMING POOL — NEW OPENING HOURS\nFrom 1 June, the pool opens earlier on weekdays. Monday to Friday: 6 am – 9 pm. Saturday: 8 am – 6 pm. Sunday: 9 am – 4 pm. The café opens at 10 am every day. Children under 8 must swim with an adult.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks hanya menyebut jam buka café (10 am), tidak ada informasi tentang harga makanan. Jadi NOT GIVEN.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-001-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "The question says \"When does the course BEGIN?\" Which word in a text has the same meaning as \"begin\"?" },
+      "options": [
+        { "id": "A", "text": "finish" },
+        { "id": "B", "text": "start" },
+        { "id": "C", "text": "close" },
+        { "id": "D", "text": "cost" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Begin' dan 'start' bersinonim. Saat scanning, cari juga sinonim kata kunci, bukan hanya kata yang sama persis.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-READ-001-Q7",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the scanning steps in the correct order: A) read the sentence carefully  B) read the question  C) find the keyword in the text  D) underline the keyword",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-D-C-A",
+      "acceptedAnswers": ["BDCA", "B, D, C, A", "B D C A", "b-d-c-a"],
+      "explanation": "Urutan scanning: baca pertanyaan → garis bawahi kata kunci → temukan kata kunci di teks → baca kalimat itu dengan teliti.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

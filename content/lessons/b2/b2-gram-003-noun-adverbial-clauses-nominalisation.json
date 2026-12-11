@@ -1,0 +1,249 @@
+{
+  "code": "B2-GRAM-003",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-GRAMMAR",
+  "title": "Noun Clauses, Adverbial Clauses, dan Pengantar Nominalisation",
+  "level": "B2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 45,
+  "order": 2,
+  "prerequisites": ["B2-GRAM-001"],
+  "topics": ["academic-discussion", "education", "technology"],
+  "objectives": [
+    "Membentuk noun clause dengan that, whether/if, dan wh-words (what, why, how) sebagai subjek atau objek",
+    "Menggunakan adverbial clauses untuk sebab, kontras, tujuan, waktu, dan syarat (because, although, so that, once, unless)",
+    "Mengubah kata kerja/adjektiva menjadi kata benda (nominalisation) untuk gaya akademik",
+    "Menyusun complex sentence yang akurat sebagai syarat band 6+"
+  ],
+  "content": {
+    "explanationId": "Deskriptor band 6 untuk Grammatical Range and Accuracy menyebut 'a mix of simple and complex sentence forms', sedangkan band 7 menyebut 'a variety of complex structures'. Complex sentence berarti kalimat yang memiliki klausa utama dan setidaknya satu klausa bawahan. Pelajaran ini fokus pada dua jenis klausa bawahan yang paling produktif — **noun clause** dan **adverbial clause** — serta satu teknik gaya akademik: **nominalisation**.\n\n**Noun clause** berfungsi seperti kata benda: bisa menjadi subjek atau objek. Contoh: 'What surprised me was the price.' (subjek), 'Researchers have found that sleep improves memory.' (objek), 'It is unclear whether the policy will work.' Kesalahan yang sangat sering terjadi adalah memakai susunan pertanyaan di dalam noun clause: 'I don't know where is the station' — seharusnya 'where the station is'. Di dalam noun clause, susunannya kembali ke **subjek + kata kerja**.\n\n**Adverbial clause** memberi informasi tambahan tentang sebab (because, since, as), kontras (although, even though, while, whereas), tujuan (so that, in order that), waktu (when, once, as soon as, until) dan syarat (if, unless, provided that, as long as). Kunci akurasinya: satu kalimat cukup satu penghubung. Bahasa Indonesia sering memakai pasangan 'Walaupun… tetapi…' atau 'Karena… maka…', tetapi bahasa Inggris tidak memakai 'although… but…' atau 'because… so…' bersamaan.\n\n**Nominalisation** adalah mengubah kata kerja atau adjektiva menjadi kata benda agar informasi lebih padat dan objektif. 'Prices increased rapidly, so many families struggled' → 'The rapid increase in prices caused hardship for many families.' Perhatikan bahwa adverb (rapidly) berubah menjadi adjective (rapid), dan pelaku sering berpindah ke frasa 'of/in'. Di band 5.5-6.5, cukup gunakan nominalisation secara selektif — 2-3 kali per esai — terutama di topic sentence dan kesimpulan.",
+    "coreConcept": "Noun clause: that / whether (if) / wh-word + subject + verb (statement word order).\n- Subject: What matters most is consistency. / Whether it works remains unclear.\n- Object: Studies show that… / I wonder why prices are rising.\nAdverbial clause: subordinator + subject + verb, joined to a main clause.\n- Cause: because, since, as | Contrast: although, even though, while, whereas\n- Purpose: so that | Time: once, as soon as, until | Condition: unless, provided that\nNominalisation: verb/adjective -> noun (+ of/in phrase); adverb -> adjective.\n- Pollution increased sharply -> a sharp increase in pollution.",
+    "examples": [
+      {
+        "correct": "Many parents do not understand why teenagers spend so much time online.",
+        "incorrect": "Many parents do not understand why do teenagers spend so much time online.",
+        "reason": "Dalam noun clause, tidak ada inversi atau 'do'. Susunannya subjek + verb: 'why teenagers spend'."
+      },
+      {
+        "correct": "Although online courses are flexible, they require strong self-discipline.",
+        "incorrect": "Although online courses are flexible, but they require strong self-discipline.",
+        "reason": "'Although' sudah menjadi penghubung; menambahkan 'but' membuat dua penghubung untuk satu hubungan (interferensi 'walaupun… tetapi')."
+      },
+      {
+        "correct": "The government's failure to invest in rail led to severe congestion.",
+        "incorrect": "The government failed to invest in rail, so it made the traffic very jammed.",
+        "reason": "Versi benar memakai nominalisation (failure, congestion) sehingga lebih padat dan akademik. Versi salah juga mengandung pilihan kata informal ('very jammed')."
+      },
+      {
+        "correct": "Unless students receive feedback, they rarely improve their writing.",
+        "incorrect": "Unless students do not receive feedback, they rarely improve their writing.",
+        "reason": "'Unless' sudah bermakna 'if… not'; menambahkan 'not' membuat makna terbalik."
+      }
+    ],
+    "realWorldExample": "Laporan tahunan sebuah perusahaan berbunyi: 'What our customers value most is reliability. Although revenue fell slightly, the expansion of our online service resulted in a significant improvement in customer satisfaction.' Satu paragraf ini memakai noun clause sebagai subjek, adverbial clause kontras, dan dua nominalisation (expansion, improvement).",
+    "ieltsExample": "Writing Task 2 — topic sentence band 6.5: 'The growing reliance on smartphones has changed how young people communicate.' ('reliance' = nominalisation, 'how young people communicate' = noun clause.) Kalimat pendukung: 'While this allows instant contact, it may reduce the quality of face-to-face interaction, since users are frequently distracted by notifications.'",
+    "tables": [
+      {
+        "title": "Adverbial Clauses: Penghubung dan Fungsinya",
+        "headers": ["Fungsi", "Penghubung", "Contoh"],
+        "rows": [
+          ["Sebab", "because, since, as", "Since fees have risen, fewer students apply."],
+          ["Kontras", "although, even though, while, whereas", "Whereas cities offer jobs, villages offer space."],
+          ["Tujuan", "so that, in order that", "Schools close early so that staff can train."],
+          ["Waktu", "when, once, as soon as, until", "Once the data is analysed, results are published."],
+          ["Syarat", "if, unless, provided that, as long as", "Provided that funding continues, the scheme will expand."],
+          ["Akibat", "so … that, such … that", "The demand was so high that tickets sold out."]
+        ]
+      },
+      {
+        "title": "Nominalisation: Kata Kerja/Adjektiva → Kata Benda",
+        "headers": ["Kata kerja/adjektiva", "Kata benda", "Contoh akademik"],
+        "rows": [
+          ["increase / decrease", "an increase in / a decrease in", "a steady increase in tuition fees"],
+          ["develop", "development", "the development of renewable energy"],
+          ["rely on", "reliance on", "excessive reliance on cars"],
+          ["fail", "failure", "the failure to regulate advertising"],
+          ["available", "availability", "the availability of cheap flights"],
+          ["able", "ability", "the ability to think critically"],
+          ["protect", "protection", "the protection of endangered species"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I don't know what is the answer.",
+        "correction": "I don't know what the answer is.",
+        "note": "Pengaruh pola pertanyaan. Di dalam noun clause, subjek ('the answer') mendahului verb ('is')."
+      },
+      {
+        "mistake": "Because the price is high, so many people cannot afford it.",
+        "correction": "Because the price is high, many people cannot afford it. / The price is high, so many people cannot afford it.",
+        "note": "Interferensi 'Karena… maka/jadi…'. Pakai satu penghubung saja."
+      },
+      {
+        "mistake": "Although he studied hard. He failed the exam.",
+        "correction": "Although he studied hard, he failed the exam.",
+        "note": "Adverbial clause tidak bisa berdiri sendiri sebagai kalimat (sentence fragment). Gabungkan dengan klausa utama memakai koma."
+      },
+      {
+        "mistake": "The increasing of pollution is dangerous.",
+        "correction": "The increase in pollution is dangerous. / Increasing pollution is dangerous.",
+        "note": "Pakai bentuk kata benda yang sebenarnya ('increase'), dan preposisi yang tepat ('in', bukan 'of')."
+      }
+    ],
+    "strategy": "1. Setelah menulis draft, cari kalimat pendek berurutan yang berhubungan logis; gabungkan dengan adverbial clause yang sesuai fungsi (sebab, kontras, syarat).\n2. Saat memakai what/why/how/whether di tengah kalimat, cek susunan: subjek dulu, lalu verb.\n3. Ubah satu ide penting di topic sentence menjadi nominalisation (X increased → the increase in X).\n4. Jangan menggabungkan lebih dari 2-3 klausa dalam satu kalimat — akurasi lebih penting daripada panjang.\n5. Periksa tanda baca: adverbial clause di awal kalimat diikuti koma; di akhir kalimat biasanya tanpa koma (kecuali whereas/although untuk kontras kuat).",
+    "guidedPractice": [
+      {
+        "prompt": "Gabungkan dengan noun clause: 'Why do some students drop out? Nobody knows exactly.'",
+        "hint": "Nobody knows exactly why some students drop out."
+      },
+      {
+        "prompt": "Gabungkan dengan 'whereas': 'Older people prefer newspapers. Younger people prefer social media.'",
+        "hint": "Whereas older people prefer newspapers, younger people…"
+      },
+      {
+        "prompt": "Ubah dengan nominalisation: 'Cities expanded rapidly, and this destroyed farmland.'",
+        "hint": "The rapid expansion of cities led to the destruction of farmland."
+      },
+      {
+        "prompt": "Perbaiki: 'Unless you don't book early, you won't get a seat.'",
+        "hint": "Unless = if not; hapus 'don't'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat yang dimulai dengan 'What…' sebagai subjek (mis. 'What I enjoy most about my job is…').",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 5 kalimat tentang teknologi di sekolah, masing-masing dengan adverbial clause berfungsi berbeda (sebab, kontras, tujuan, waktu, syarat).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil satu paragraf tulisan Anda sendiri, lalu tulis ulang dengan minimal dua nominalisation dan satu noun clause tanpa mengubah makna.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Noun clause (that/whether/wh-word + subjek + verb) berfungsi sebagai subjek atau objek; adverbial clause (because, although, so that, once, unless) menambahkan hubungan logis; nominalisation (increase → an increase in) membuat gaya lebih akademik. Hindari susunan pertanyaan di noun clause dan pasangan penghubung ganda seperti 'although… but'.",
+    "checklist": [
+      "Saya memakai susunan subjek + verb di dalam noun clause",
+      "Saya bisa memilih penghubung adverbial clause sesuai fungsi logisnya",
+      "Saya tidak memakai dua penghubung untuk satu hubungan (although… but)",
+      "Saya bisa mengubah kata kerja menjadi kata benda akademik dengan preposisi yang tepat"
+    ],
+    "applicationTask": "Tulis paragraf body Task 2 (120-150 kata) dengan topik 'The growing use of artificial intelligence in education'. Wajib memuat: satu noun clause sebagai subjek, dua adverbial clause berbeda fungsi, dan dua nominalisation. Tandai masing-masing struktur dengan warna berbeda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-GRAM-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "Could you tell me where is the library?" },
+        { "id": "B", "text": "Could you tell me where the library is?" },
+        { "id": "C", "text": "Could you tell me where does the library?" },
+        { "id": "D", "text": "Could you tell me the library where is?" }
+      ],
+      "answerKey": "B",
+      "explanation": "Noun clause setelah 'tell me' memakai susunan pernyataan: where + subjek (the library) + verb (is).",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-003-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Although the course was expensive, but it was worth every rupiah.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Although the course was expensive, it was worth every rupiah.",
+      "acceptedAnswers": ["Although the course was expensive, it was worth every rupiah", "The course was expensive, but it was worth every rupiah."],
+      "explanation": "'Although' dan 'but' tidak dipakai bersamaan. Hapus salah satunya.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-003-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "____ the government provides more funding, the research project will have to close.",
+        "instructions": "Isi dengan satu kata penghubung syarat."
+      },
+      "answerKey": "Unless",
+      "acceptedAnswers": ["unless"],
+      "wordLimit": 1,
+      "explanation": "Maknanya 'jika pemerintah TIDAK memberi dana, proyek akan tutup' → 'Unless'.",
+      "topics": ["science", "government-law"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-003-Q4",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using nominalisation: \"Unemployment rose sharply, which worried economists.\"",
+        "instructions": "Mulai dengan 'The sharp…'"
+      },
+      "answerKey": "The sharp rise in unemployment worried economists.",
+      "acceptedAnswers": ["The sharp rise in unemployment worried economists", "The sharp increase in unemployment worried economists."],
+      "explanation": "Kata kerja 'rose' menjadi kata benda 'rise', adverb 'sharply' menjadi adjective 'sharp', dan subjek lama menjadi frasa 'in unemployment'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-GRAM-003-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence uses a noun clause as the SUBJECT?" },
+      "options": [
+        { "id": "A", "text": "Experts say that the climate is changing." },
+        { "id": "B", "text": "What concerns experts most is the speed of climate change." },
+        { "id": "C", "text": "The climate is changing because emissions are rising." },
+        { "id": "D", "text": "When emissions rise, temperatures increase." }
+      ],
+      "answerKey": "B",
+      "explanation": "'What concerns experts most' adalah subjek dari verb 'is'. A = noun clause sebagai objek; C dan D = adverbial clauses.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-003-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Match the function to the subordinator in: \"Schools should start later so that teenagers get enough sleep.\"",
+        "instructions": "Pilih fungsi klausa yang dimulai dengan 'so that'."
+      },
+      "options": [
+        { "id": "A", "text": "Contrast" },
+        { "id": "B", "text": "Purpose" },
+        { "id": "C", "text": "Condition" },
+        { "id": "D", "text": "Time" }
+      ],
+      "answerKey": "B",
+      "explanation": "'So that' menyatakan tujuan (agar remaja cukup tidur).",
+      "topics": ["education", "health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-GRAM-003-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "It is still not clear ____ the new law will reduce crime or simply move it elsewhere.",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "whether",
+      "acceptedAnswers": ["if"],
+      "wordLimit": 1,
+      "explanation": "Ada dua alternatif ('or simply…'), jadi noun clause dimulai dengan 'whether' (formal) atau 'if'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

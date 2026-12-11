@@ -1,0 +1,259 @@
+{
+  "code": "C1-LIST-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-LISTENING",
+  "title": "Inferring Attitude, Implicit Meaning & Speaker Tone",
+  "level": "C1_ENRICHMENT",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education"],
+  "objectives": [
+    "Mengenali sikap pembicara (setuju, ragu, kritis, terkejut, kecewa) dari pilihan kata, hedging, dan struktur kontras",
+    "Menangkap maksud implisit: saran tidak langsung, penolakan halus, dan evaluasi tersirat",
+    "Memanfaatkan petunjuk prosodi (stress, intonasi naik-turun, jeda) untuk membaca nada",
+    "Menghindari jebakan distractor: kata yang terdengar di audio tetapi bukan pendapat akhir pembicara"
+  ],
+  "content": {
+    "explanationId": "Pada Listening Part 3 (diskusi akademik antara dua-tiga orang) dan sebagian Part 4, banyak soal pilihan ganda menanyakan **apa yang dipikirkan atau dirasakan** pembicara, bukan apa yang mereka katakan secara harfiah. Soal seperti 'What is the tutor's opinion of the students' methodology?' atau 'How does Maya feel about the group's progress?' jarang dijawab dengan kata yang sama persis dengan opsi. Anda harus **menyimpulkan** dari cara pembicara menyampaikan sesuatu.\n\nPenutur bahasa Inggris, terutama dalam konteks akademik dan budaya Inggris, sering menyampaikan kritik secara tidak langsung. Beberapa pola yang perlu dikenali:\n- Pujian + 'but/although' = kritik: 'It's an interesting idea, but I wonder whether…' → sebenarnya ragu/tidak setuju.\n- Pertanyaan sebagai saran: 'Have you thought about narrowing the scope?' → saran untuk mempersempit cakupan.\n- Understatement: 'That wasn't exactly ideal' → itu buruk. 'I'm not entirely convinced' → saya tidak setuju.\n- Hedging berlapis menandakan ketidakpastian: 'I suppose it might work, in theory…'\n- Kata evaluatif: 'surprisingly', 'admittedly', 'frankly', 'to be fair' adalah sinyal sikap.\n\n**Prosodi** juga membawa makna. Penekanan kontras ('I liked the INTRODUCTION' → implikasinya bagian lain kurang baik), intonasi naik pada pernyataan (ragu atau meminta konfirmasi), jeda panjang sebelum menjawab (ragu), dan nada datar setelah kata positif ('Yes… it's fine') sering menandakan kurang antusias. Meskipun Anda tidak dapat mendengar audio di sini, latihan dengan transkrip akan melatih Anda mencari sinyal leksikal; setelah itu terapkan pada audio nyata.\n\n**Jebakan terbesar** adalah 'perubahan pikiran' dan 'pendapat orang lain'. Pembicara sering mengutip pendapat orang lain ('My supervisor thinks…') atau memulai dengan satu pandangan lalu merevisinya ('At first I thought the survey was too long, but actually…'). Jawaban yang benar adalah pendapat AKHIR pembicara yang ditanyakan. Selain itu, opsi distractor biasanya memuat kata yang benar-benar terdengar di audio; opsi yang benar biasanya berupa parafrase.\n\nStrategi kuncinya adalah membaca soal sebelum audio dan menggarisbawahi **siapa** yang ditanya dan **jenis** jawaban (opinion, feeling, reason, suggestion). Lalu saat mendengar, fokus pada kata sikap dan penghubung kontras, bukan pada fakta.",
+    "coreConcept": "Attitude signals in academic talk:\n- Praise + contrast (but/although/having said that) → reservation or criticism\n- Question form ('Have you considered…?', 'Wouldn't it be better to…?') → suggestion\n- Understatement ('not exactly ideal', 'not entirely convinced', 'a bit of a stretch') → negative judgement\n- Stance adverbs: frankly, admittedly, surprisingly, understandably, to be fair\n- Final position wins: listen past 'At first I thought…', 'I used to…', 'X believes…'\n- Correct option = paraphrase; distractor = word-for-word echo",
+    "examples": [
+      {
+        "correct": "Transcript: 'Your literature review is thorough, but I'm not sure the case studies really support your main argument.' → The tutor has doubts about the relevance of the case studies.",
+        "incorrect": "→ The tutor thinks the literature review is the weakest part.",
+        "reason": "Pujian ('thorough') diikuti 'but' — kritiknya ada setelah 'but', yaitu pada case studies, bukan literature review."
+      },
+      {
+        "correct": "Transcript: 'Have you thought about interviewing the staff as well as the students?' → The tutor suggests widening the group of participants.",
+        "incorrect": "→ The tutor asks whether the student has already interviewed staff.",
+        "reason": "Bentuk pertanyaan 'Have you thought about…?' dalam konteks bimbingan adalah saran tidak langsung, bukan permintaan informasi."
+      },
+      {
+        "correct": "Transcript: 'Initially I assumed the low response rate was due to the timing, but actually it seems people found the questions too personal.' → The speaker now believes the questions discouraged responses.",
+        "incorrect": "→ The speaker blames the timing of the survey.",
+        "reason": "Pendapat awal ('Initially I assumed…') direvisi. Jawaban yang benar adalah pendapat akhir setelah 'but actually'."
+      },
+      {
+        "correct": "Transcript: 'Well, the results weren't exactly what we'd hoped for.' → The speaker is disappointed with the results.",
+        "incorrect": "→ The speaker is satisfied because the results were unexpected.",
+        "reason": "'Not exactly what we'd hoped for' adalah understatement untuk kekecewaan."
+      }
+    ],
+    "realWorldExample": "Dalam rapat kerja, ketika atasan berkata 'That's certainly one way of looking at it — perhaps we could explore a few alternatives before we commit?', dia sebenarnya menolak usulan Anda secara sopan. Penutur Indonesia yang terbiasa menangkap makna harfiah bisa mengira usulannya diterima. Kepekaan semacam ini juga penting untuk kuliah dan diskusi tutorial di luar negeri.",
+    "ieltsExample": "Part 3, soal: 'What does the tutor think about the students' choice of topic?' A. It is too broad. B. It is original. C. It has been researched extensively. Audio: 'Well, urban gardening is certainly popular at the moment — you'll find no shortage of sources. My only concern is whether you'll be able to say anything new.' Kata 'popular' dan 'no shortage of sources' memparafrasekan C; 'say anything new' menunjukkan topiknya kurang original (menyingkirkan B). Jawaban: C.",
+    "tables": [
+      {
+        "title": "Ungkapan tidak langsung dan makna sebenarnya",
+        "headers": ["Ungkapan", "Makna tersirat", "Sikap"],
+        "rows": [
+          ["I'm not entirely convinced.", "Saya tidak setuju.", "Kritis"],
+          ["That's an interesting choice.", "Saya ragu itu pilihan yang baik (tergantung nada).", "Ragu"],
+          ["It might be worth looking at…", "Sebaiknya Anda melihat…", "Saran"],
+          ["It's not quite what I expected.", "Saya kecewa / terkejut negatif.", "Kecewa"],
+          ["To be fair, they did have limited time.", "Saya memaklumi kekurangan mereka.", "Memaklumi"],
+          ["I'd be wary of relying on that.", "Jangan terlalu bergantung pada itu.", "Peringatan"],
+          ["Frankly, I was amazed it worked at all.", "Saya tidak menyangka; ekspektasi rendah.", "Terkejut"]
+        ]
+      },
+      {
+        "title": "Sinyal 'perubahan pikiran' yang harus diwaspadai",
+        "headers": ["Sinyal", "Apa yang harus dilakukan"],
+        "rows": [
+          ["At first I thought… / Initially…", "Tunggu revisi; jangan pilih jawaban dari bagian ini."],
+          ["I used to believe…", "Pendapat lama; cari pendapat sekarang."],
+          ["My supervisor/Some people think…", "Ini pendapat orang lain, bukan pembicara."],
+          ["…but actually / …but in fact / …though now I'd say", "Jawaban biasanya muncul di sini."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memilih opsi yang memuat kata yang persis sama dengan yang terdengar di audio.",
+        "correction": "Pilih opsi yang memparafrase MAKNA; waspadai kata yang sama karena sering menjadi distractor.",
+        "note": "Pelajar sering merasa aman saat 'mendengar' kata yang ada di opsi, padahal penyusun soal sengaja memakai kata tersebut sebagai jebakan."
+      },
+      {
+        "mistake": "Menganggap 'That's interesting' selalu pujian.",
+        "correction": "Perhatikan apa yang mengikuti: 'That's interesting, but…' atau nada datar biasanya menandakan keraguan.",
+        "note": "Dalam budaya Indonesia kritik juga sering halus, tetapi bentuk linguistiknya berbeda; pelajar cenderung memaknai kata positif secara harfiah dalam Bahasa Inggris."
+      },
+      {
+        "mistake": "Menjawab berdasarkan pendapat pembicara lain yang dikutip.",
+        "correction": "Cek siapa yang ditanyakan di soal, lalu lacak hanya pendapat orang tersebut.",
+        "note": "Dalam diskusi tiga orang, pendapat sering saling dikutip ('As Tom said…')."
+      },
+      {
+        "mistake": "Berhenti mendengarkan setelah menemukan 'jawaban' pertama.",
+        "correction": "Dengarkan sampai pembicara selesai menyampaikan poin itu; revisi sering muncul satu-dua kalimat kemudian.",
+        "note": "Terburu-buru menulis jawaban adalah kebiasaan dari soal fakta sederhana di Part 1."
+      }
+    ],
+    "strategy": "1. Sebelum audio: garis bawahi SIAPA yang ditanya dan JENIS jawaban (opinion/feeling/reason/suggestion).\n2. Parafrasekan setiap opsi di kepala menjadi kata sederhana (A = 'terlalu luas', B = 'original', C = 'sudah banyak diteliti').\n3. Saat mendengar, fokus pada sinyal sikap: but/although/actually, understatement, pertanyaan saran, dan adverbia sikap.\n4. Tandai opsi yang 'terdengar' sebagai calon distractor; konfirmasi hanya jika maknanya juga cocok.\n5. Tunggu sampai poin selesai sebelum mengunci jawaban — terutama setelah 'At first…' atau 'Initially…'.\n6. Saat berlatih dengan transkrip, garis bawahi kata-kata yang membuktikan sikap; lalu dengarkan ulang audio dan perhatikan stress/intonasi di kata-kata itu.",
+    "guidedPractice": [
+      {
+        "prompt": "Transcript: 'The presentation was well organised, though I felt the conclusion rather rushed.' Apa pendapat pembicara tentang kesimpulan presentasi?",
+        "hint": "Lihat apa yang muncul setelah 'though' dan makna 'rather rushed'."
+      },
+      {
+        "prompt": "Transcript: 'Wouldn't it make more sense to pilot the questionnaire first?' Apa yang sebenarnya disarankan?",
+        "hint": "Pertanyaan negatif 'Wouldn't it…?' = saran."
+      },
+      {
+        "prompt": "Transcript: 'Dr Lee reckons the sample is big enough, but I'm a little uneasy about it.' Bagaimana pendapat pembicara tentang ukuran sampel?",
+        "hint": "Bedakan pendapat Dr Lee dan pendapat pembicara."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis lima understatement dalam Bahasa Inggris dan makna sebenarnya (mis. 'not the best idea' = bad idea).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Dengarkan satu podcast akademik/diskusi berdurasi 5 menit. Catat setiap kali pembicara menyatakan sikap secara tidak langsung, beserta kata sinyalnya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis dialog tutorial 150 kata antara tutor dan mahasiswa yang memuat tiga sikap tersirat (saran, keraguan, kekecewaan) tanpa menyatakannya secara langsung. Buat tiga soal pilihan ganda dengan distractor 'kata yang sama' untuk dialog Anda.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Soal sikap dan maksud implisit menuntut Anda membaca 'di balik kata': pujian + 'but' biasanya kritik, pertanyaan sering berupa saran, understatement menyembunyikan penilaian negatif, dan pendapat akhir pembicara yang ditanya adalah jawabannya. Opsi yang benar biasanya parafrase; kata yang sama persis sering menjadi jebakan.",
+    "checklist": [
+      "Saya bisa mengenali kritik yang disampaikan dengan pujian + kontras",
+      "Saya bisa memaknai pertanyaan sebagai saran dalam konteks akademik",
+      "Saya bisa membaca understatement dan adverbia sikap",
+      "Saya bisa membedakan pendapat awal vs akhir, dan pendapat pembicara vs orang lain",
+      "Saya waspada terhadap distractor yang memakai kata yang sama dengan audio"
+    ],
+    "applicationTask": "Kerjakan satu Listening Part 3 latihan. Untuk setiap soal sikap/pendapat, tulis kutipan dari transkrip yang membuktikan jawaban, dan jelaskan mengapa masing-masing distractor salah (kata sama tetapi makna beda, pendapat orang lain, atau pendapat awal yang direvisi)."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-LIST-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the tutor's opinion of the students' data analysis?",
+        "context": "Tutor: I can see you've put a great deal of work into the charts, and they're very clear. Having said that, I'm not entirely convinced the statistical test you chose suits such a small sample."
+      },
+      "options": [
+        { "id": "A", "text": "The charts are difficult to interpret." },
+        { "id": "B", "text": "The method may be inappropriate for the data." },
+        { "id": "C", "text": "The students did not work hard enough." },
+        { "id": "D", "text": "The sample was too large." }
+      ],
+      "answerKey": "B",
+      "explanation": "Setelah pujian, 'Having said that, I'm not entirely convinced the statistical test … suits such a small sample' = metode mungkin tidak cocok. A dan C bertentangan dengan pujian; D terbalik ('small sample').",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-LIST-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What does the tutor suggest?",
+        "context": "Tutor: Your interviews are fascinating. Have you thought about comparing them with what the official reports say? It might give your argument a bit more weight."
+      },
+      "options": [
+        { "id": "A", "text": "Conducting more interviews." },
+        { "id": "B", "text": "Removing the interviews from the project." },
+        { "id": "C", "text": "Supporting the interview findings with documentary evidence." },
+        { "id": "D", "text": "Asking officials for an interview." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Have you thought about comparing them with … official reports?' adalah saran tidak langsung untuk memperkuat temuan wawancara dengan dokumen. D adalah distractor karena memakai kata 'official' dan 'interview'.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-LIST-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is Priya's current view of the field trip location?",
+        "context": "Priya: To begin with, I was all for the coastal site — it seemed obvious. But after reading the access restrictions, I've come round to Leo's suggestion of the river estuary. It's less dramatic, admittedly, but far more practical."
+      },
+      "options": [
+        { "id": "A", "text": "The coastal site is the most obvious choice." },
+        { "id": "B", "text": "The estuary is the more realistic option." },
+        { "id": "C", "text": "Leo's suggestion is too dramatic." },
+        { "id": "D", "text": "Neither site meets the requirements." }
+      ],
+      "answerKey": "B",
+      "explanation": "'To begin with…' adalah pendapat awal yang direvisi; 'I've come round to … the river estuary … far more practical' = estuary lebih realistis. A adalah pendapat lama.",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-LIST-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "How does the speaker feel about the outcome of the experiment?",
+        "context": "Speaker: Well, let's just say the results weren't quite what the funding body had been led to expect. We'll have some explaining to do."
+      },
+      "options": [
+        { "id": "A", "text": "Relieved" },
+        { "id": "B", "text": "Uneasy" },
+        { "id": "C", "text": "Indifferent" },
+        { "id": "D", "text": "Delighted" }
+      ],
+      "answerKey": "B",
+      "explanation": "Understatement 'weren't quite what … had been led to expect' dan 'We'll have some explaining to do' menunjukkan kekhawatiran/rasa tidak nyaman.",
+      "topics": ["science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-LIST-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The second speaker agrees with the supervisor's view of the timetable.",
+        "context": "Speaker 1: Dr Hart thinks we can finish the fieldwork by March.\nSpeaker 2: Hmm. I'd love to share her optimism, but given how long the ethics approval took last time…"
+      },
+      "answerKey": "FALSE",
+      "explanation": "'I'd love to share her optimism, but…' berarti pembicara kedua TIDAK sependapat; ia meragukan jadwal itu. Pernyataan bertentangan dengan transkrip → FALSE.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-LIST-001-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which part of the report does the tutor implicitly criticise?",
+        "context": "Tutor: The methodology section is exemplary, and the discussion is very perceptive. I just wish the recommendations had been given the same level of care.",
+        "instructions": "Jawab dengan SATU KATA dari transkrip."
+      },
+      "answerKey": "recommendations",
+      "acceptedAnswers": ["the recommendations", "Recommendations"],
+      "wordLimit": 1,
+      "explanation": "'I just wish the recommendations had been given the same level of care' = bagian rekomendasi kurang dikerjakan dengan cermat. Bagian lain dipuji.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-LIST-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "What is the lecturer's attitude towards the 'ten-thousand-hour rule'?",
+        "context": "Lecturer: The so-called ten-thousand-hour rule has proved remarkably popular in self-help books. Whether it survives contact with the actual research is, shall we say, another matter."
+      },
+      "options": [
+        { "id": "A", "text": "She endorses it as well supported." },
+        { "id": "B", "text": "She is sceptical about its scientific basis." },
+        { "id": "C", "text": "She thinks it is too complex for the public." },
+        { "id": "D", "text": "She is unaware of the research on it." }
+      ],
+      "answerKey": "B",
+      "explanation": "'So-called' menandakan jarak/skeptis, dan 'Whether it survives contact with the actual research is … another matter' menyiratkan dasar ilmiahnya lemah. 'Popular' (A) adalah jebakan karena popularitas bukan dukungan ilmiah.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
+    }
+  ]
+}

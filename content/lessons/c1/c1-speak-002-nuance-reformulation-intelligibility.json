@@ -1,0 +1,255 @@
+{
+  "code": "C1-SPEAK-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-SPEAKING",
+  "title": "Nuance, Reformulation & Paraphrasing on the Spot + Pronunciation for Intelligibility",
+  "level": "C1_ENRICHMENT",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["C1-SPEAK-001"],
+  "topics": ["pronunciation", "academic-discussion"],
+  "objectives": [
+    "Mengekspresikan nuansa dengan qualifier dan softener (to some extent, not necessarily, more or less, in a sense)",
+    "Melakukan reformulasi dan self-correction secara alami tanpa kehilangan kelancaran",
+    "Memparafrase atau mendeskripsikan kata yang lupa (circumlocution) agar komunikasi tetap berjalan",
+    "Meningkatkan intelligibility melalui word stress, sentence stress, intonasi, dan chunking"
+  ],
+  "content": {
+    "explanationId": "Di band 7+, penguji Speaking tidak mengharapkan Anda berbicara tanpa cela. Yang mereka cari adalah kemampuan **mengelola** bahasa secara fleksibel: menyampaikan nuansa, memperbaiki diri dengan luwes, dan tetap lancar ketika lupa kata. Deskriptor Lexical Resource band 7 menyebut 'uses paraphrase effectively', dan Fluency and Coherence band 7 menerima 'some language-related hesitation' asalkan tidak mengganggu.\n\n**Nuansa.** Penutur C1 jarang mengatakan sesuatu secara hitam-putih. Mereka memakai qualifier seperti 'to some extent', 'in a sense', 'not necessarily', 'more or less', 'by and large', 'up to a point', serta softener seperti 'a bit', 'somewhat', 'fairly'. Bandingkan: 'Social media is bad' dengan 'Social media isn't necessarily harmful in itself — it's more the way it's designed to keep us scrolling that worries me.' Versi kedua menunjukkan pemikiran yang lebih tajam.\n\n**Reformulasi dan self-correction.** Ketika Anda menyadari kesalahan atau ingin memperjelas, lakukan secara singkat dan alami: 'He go— he went there last year', 'It's quite expensive — well, expensive for students, anyway', 'What I mean is…', 'Or rather…', 'Let me put it another way…'. Koreksi diri yang cepat justru menunjukkan kesadaran gramatikal. Yang merugikan adalah berhenti lama, mengulang dari awal berkali-kali, atau berkata 'Sorry, sorry, my English is bad'.\n\n**Paraphrase saat lupa kata (circumlocution).** Jangan diam dan jangan beralih ke Bahasa Indonesia. Deskripsikan:\n- Kategori + fungsi: 'It's a kind of tool you use to…', 'It's the person who…'\n- Lawan kata atau perbandingan: 'It's the opposite of…', 'It's similar to… but…'\n- Contoh: 'things like… and…'\n- Akui dengan santai: 'I can't think of the exact word, but it's basically…'\nKemampuan ini dihargai di Lexical Resource karena menunjukkan fleksibilitas.\n\n**Pronunciation untuk intelligibility.** Tujuan bukan aksen native, tetapi **mudah dipahami**. Empat area dengan dampak terbesar bagi penutur Indonesia:\n1. **Word stress**: Bahasa Indonesia cenderung memberi tekanan merata atau di suku kata kedua terakhir, sehingga kata seperti deVElopment, eCOnomy, PHOtograph vs phoTOgraphy sering salah tekanan. Pola tekanan yang salah membuat kata sulit dikenali.\n2. **Sentence stress**: tekan kata isi (noun, main verb, adjective, adverb) dan lemahkan kata fungsi (a, the, of, to, can → /kən/). Ini menciptakan ritme stress-timed bahasa Inggris.\n3. **Intonasi**: nada turun untuk pernyataan dan wh-questions; nada naik untuk yes/no questions dan daftar yang belum selesai; nada turun-naik (fall-rise) untuk menyiratkan keraguan atau 'tetapi…' ('It's GOOD… ↗' = baik, tapi ada masalah).\n4. **Chunking**: berbicara dalam kelompok makna dengan jeda di batas frasa ('In my view | the main problem | is the cost of housing'), bukan jeda acak di tengah frasa. Chunking yang baik membuat Anda terdengar lancar meskipun kecepatan bicara sedang.",
+    "coreConcept": "Nuance: to some extent | up to a point | not necessarily | in a sense | by and large | more or less | somewhat\nReformulation: What I mean is… | Or rather… | Let me put it another way… | Well, [narrower claim], anyway\nCircumlocution (forgotten word): It's a kind of… used for… | the person who… | the opposite of… | similar to… but… | I can't think of the word, but basically…\nIntelligibility:\n- word stress: deVElopment, eCOnomy, PHOtograph / phoTOgraphy / photoGRAphic\n- sentence stress: stress content words, weaken function words (to → /tə/, can → /kən/)\n- intonation: fall = complete/certain; rise = yes/no or unfinished list; fall-rise = reservation\n- chunking: pause at thought-group boundaries",
+    "examples": [
+      {
+        "correct": "'Tourism isn't necessarily a bad thing for small towns — it's more that unplanned growth can overwhelm local services.'",
+        "incorrect": "'Tourism is bad for small towns.'",
+        "reason": "Qualifier 'not necessarily' dan 'it's more that' menunjukkan pemikiran bernuansa yang menempatkan masalah secara tepat."
+      },
+      {
+        "correct": "'My grandmother uses — I can't think of the exact word — that thing you put on your arm to measure blood pressure.'",
+        "incorrect": "'My grandmother uses… uh… tensimeter… uh… I don't know.'",
+        "reason": "Circumlocution (fungsi + cara pakai) menjaga komunikasi. Beralih ke kata Bahasa Indonesia atau berhenti merusak fluency."
+      },
+      {
+        "correct": "'The government should invest in— or rather, it should encourage private firms to invest in renewable energy.'",
+        "incorrect": "'The government should invest in… sorry, sorry, wrong, sorry, I start again. The government…'",
+        "reason": "'Or rather' adalah reformulasi singkat dan alami. Permintaan maaf berulang dan memulai ulang mengganggu kelancaran."
+      },
+      {
+        "correct": "Stress: 'eCOnomy' — 'ecoNOmic' — 'eCOnomist'",
+        "incorrect": "Stress: 'ekoNOmi' pattern applied to all: 'ecoNOmy'",
+        "reason": "Pola tekanan berpindah dalam satu keluarga kata. Mentransfer pola Bahasa Indonesia ('ekonomi') membuat kata sulit dikenali."
+      },
+      {
+        "correct": "Chunking: 'What worries me most | is that young people | rarely question | what they read online.'",
+        "incorrect": "Chunking: 'What worries | me most is that | young | people rarely question what | they read online.'",
+        "reason": "Jeda di batas kelompok makna membantu pendengar memproses informasi; jeda acak membuat kalimat terdengar terputus-putus."
+      }
+    ],
+    "realWorldExample": "Dalam rapat internasional atau presentasi kuliah, penutur non-native yang paling efektif bukan yang beraksen sempurna, tetapi yang ritme dan tekanan katanya jelas, bisa menjelaskan ulang ketika pendengar bingung ('Let me put that another way…'), dan tetap tenang ketika lupa istilah teknis. Kemampuan ini adalah bagian inti dari komunikasi profesional dalam English as a lingua franca.",
+    "ieltsExample": "Part 3, Q: 'Do you think people rely too much on technology?' Jawaban band 7+: 'To some extent, yes. I mean, most of us can't even navigate a city without — what's it called — the map app on our phones. That said, I wouldn't say it's reliance exactly; it's more that we've outsourced certain skills. Whether that's a problem really depends on what happens when the technology fails.' Perhatikan qualifier, circumlocution singkat, reformulasi ('I wouldn't say… exactly; it's more that…'), dan penutup bernuansa.",
+    "tables": [
+      {
+        "title": "Ungkapan nuansa dan reformulasi",
+        "headers": ["Fungsi", "Ungkapan", "Contoh"],
+        "rows": [
+          ["Membatasi klaim", "to some extent, up to a point", "Up to a point, I agree, but…"],
+          ["Menolak generalisasi", "not necessarily, not always the case", "Expensive doesn't necessarily mean better."],
+          ["Memperjelas", "What I mean is…, In other words…", "What I mean is, it's affordable for some, not all."],
+          ["Mengoreksi diri", "Or rather…, Well, actually…", "It's the biggest— or rather, one of the biggest…"],
+          ["Mengganti kata yang lupa", "It's a kind of…, the thing you use to…", "It's the person who checks tickets on a train."],
+          ["Mendekati makna", "more or less, sort of, in a sense", "It's more or less a hobby that became a job."]
+        ]
+      },
+      {
+        "title": "Word stress yang sering salah pada penutur Indonesia",
+        "headers": ["Kata", "Tekanan benar", "Catatan"],
+        "rows": [
+          ["development", "de-VEL-op-ment", "Bukan 'de-ve-LOP-ment'"],
+          ["economy / economic", "e-CON-o-my / e-co-NOM-ic", "Tekanan berpindah"],
+          ["photograph / photography", "PHO-to-graph / pho-TOG-ra-phy", "Tekanan berpindah"],
+          ["comfortable", "COMF-ta-ble (3 suku kata)", "Bukan 'com-for-TA-ble'"],
+          ["determine", "de-TER-mine", "Bukan 'de-ter-MINE' (bunyi akhir /ɪn/)"],
+          ["record (noun) / record (verb)", "REC-ord / re-CORD", "Noun vs verb"],
+          ["environment", "en-VI-ron-ment", "Bukan 'en-vi-ron-MENT'"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Beralih ke kata Bahasa Indonesia atau diam ketika lupa kata ('…uh… apa ya… sorry').",
+        "correction": "Gunakan circumlocution: 'It's a kind of… that you use for…'.",
+        "note": "Kebiasaan ini muncul dari rasa takut salah; padahal penguji menghargai strategi paraphrase."
+      },
+      {
+        "mistake": "Memberi tekanan pada suku kata kedua terakhir untuk semua kata panjang (deveLOPment, enviRONment).",
+        "correction": "Pelajari pola tekanan per kata, terutama kata akademik bersufiks (-tion, -ic, -ity, -graphy).",
+        "note": "Transfer pola tekanan Bahasa Indonesia adalah penyebab utama kata-kata panjang sulit dipahami."
+      },
+      {
+        "mistake": "Mengucapkan setiap kata dengan tekanan sama ('I. WANT. TO. GO. TO. THE. MAR.KET').",
+        "correction": "Tekan kata isi, lemahkan kata fungsi: 'I WANT tə GO tə thə MARket'.",
+        "note": "Bahasa Indonesia syllable-timed; bahasa Inggris stress-timed. Tanpa reduksi kata fungsi, bicara terdengar kaku dan lambat."
+      },
+      {
+        "mistake": "Meminta maaf berulang kali atas kesalahan ('Sorry, my English is not good').",
+        "correction": "Koreksi singkat lalu lanjutkan, atau abaikan kesalahan kecil.",
+        "note": "Permintaan maaf menarik perhatian pada kesalahan dan memutus fluency."
+      }
+    ],
+    "strategy": "1. Siapkan 'toolkit' 6-8 ungkapan nuansa dan reformulasi; latih sampai otomatis.\n2. Latihan circumlocution: ambil 10 kata benda konkret acak (mis. stapler, landlord, drought) dan deskripsikan masing-masing dalam 10 detik tanpa menyebut katanya.\n3. Buat daftar 20 kata akademik yang sering Anda pakai di Speaking; cek tekanannya di kamus daring (ikon audio) dan tandai suku kata yang ditekan.\n4. Shadowing: putar audio penutur asli 30 detik (podcast/kuliah), ulangi bersamaan dengan meniru ritme, tekanan, dan jeda. Lakukan 5 menit per hari.\n5. Chunking: tulis jawaban Part 3 Anda, beri tanda '|' di batas kelompok makna, lalu baca keras dengan jeda hanya di tanda itu.\n6. Rekam jawaban dan dengarkan khusus untuk satu aspek tiap kali (tekanan kata, lalu intonasi, lalu chunking).",
+    "guidedPractice": [
+      {
+        "prompt": "Tambahkan nuansa: 'Online shopping is better than going to shops.'",
+        "hint": "Gunakan 'not necessarily', 'in some ways', atau 'up to a point' dan sebutkan dalam hal apa."
+      },
+      {
+        "prompt": "Deskripsikan tanpa menyebut kata: 'landlord'.",
+        "hint": "It's the person who…"
+      },
+      {
+        "prompt": "Tandai suku kata yang ditekan: photography, economic, comfortable, development.",
+        "hint": "pho-TOG-ra-phy, e-co-NOM-ic, COMF-ta-ble, de-VEL-op-ment."
+      },
+      {
+        "prompt": "Beri tanda chunking '|': 'One of the main reasons people move to cities is the hope of finding better paid work.'",
+        "hint": "Jeda setelah subjek panjang dan sebelum frasa pelengkap."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Deskripsikan lima benda di sekitar Anda dalam Bahasa Inggris tanpa menyebut namanya, masing-masing maksimal dua kalimat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban 1 menit untuk 'Is it important to protect traditional crafts?' dengan minimal dua qualifier dan satu reformulasi. Dengarkan dan tandai di mana tekanan kalimat Anda jatuh.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Lakukan shadowing 5 menit per hari selama satu minggu dengan audio yang sama. Rekam diri Anda di hari pertama dan ketujuh, bandingkan ritme, tekanan, dan chunking, lalu tulis tiga perubahan yang Anda dengar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Speaking band 7+ menuntut fleksibilitas: nuansa melalui qualifier, reformulasi singkat dan alami, circumlocution saat lupa kata, serta pronunciation yang mudah dipahami lewat word stress yang tepat, sentence stress dengan kata fungsi yang dilemahkan, intonasi bermakna, dan chunking di batas kelompok makna.",
+    "checklist": [
+      "Saya bisa membatasi dan menajamkan klaim dengan qualifier seperti 'not necessarily' dan 'to some extent'",
+      "Saya bisa mengoreksi diri dengan singkat tanpa memulai ulang atau meminta maaf",
+      "Saya bisa mendeskripsikan kata yang lupa agar komunikasi tetap berjalan",
+      "Saya tahu pola tekanan kata akademik yang sering saya pakai",
+      "Saya berbicara dalam chunk bermakna dan melemahkan kata fungsi"
+    ],
+    "applicationTask": "Rekam tiga jawaban Part 3 (masing-masing ±45 detik). Transkripsikan satu jawaban dan tandai: (1) qualifier/nuansa, (2) reformulasi, (3) kata panjang yang tekanannya Anda cek di kamus, (4) batas chunk. Rekam ulang jawaban yang sama setelah perbaikan dan bandingkan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-SPEAK-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "You forget the word 'umbrella' during the test. Which strategy is best?" },
+      "options": [
+        { "id": "A", "text": "Stop speaking and wait for the examiner to help." },
+        { "id": "B", "text": "Say the Indonesian word 'payung'." },
+        { "id": "C", "text": "Say 'the thing you hold over your head to keep dry when it rains'." },
+        { "id": "D", "text": "Apologise and change the topic." }
+      ],
+      "answerKey": "C",
+      "explanation": "Circumlocution (deskripsi fungsi) menjaga kelancaran dan menunjukkan kemampuan paraphrase yang dinilai di Lexical Resource.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-SPEAK-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which response expresses the most nuanced view?" },
+      "options": [
+        { "id": "A", "text": "Exams are bad." },
+        { "id": "B", "text": "Exams are very, very bad for all students." },
+        { "id": "C", "text": "Exams aren't necessarily a poor measure of ability, but they do tend to reward memorisation over deeper understanding." },
+        { "id": "D", "text": "Exams are good and bad." }
+      ],
+      "answerKey": "C",
+      "explanation": "C memakai 'not necessarily' dan 'tend to' untuk membatasi klaim dan menunjukkan di mana tepatnya kelemahan ujian. Pilihan lain hitam-putih atau kabur.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-SPEAK-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which syllable is stressed in 'photography'?" },
+      "options": [
+        { "id": "A", "text": "PHO-to-gra-phy" },
+        { "id": "B", "text": "pho-TOG-ra-phy" },
+        { "id": "C", "text": "pho-to-GRA-phy" },
+        { "id": "D", "text": "pho-to-gra-PHY" }
+      ],
+      "answerKey": "B",
+      "explanation": "Kata berakhiran -graphy memberi tekanan pada suku kata sebelum akhiran: pho-TOG-ra-phy. Bandingkan PHO-to-graph dan pho-to-GRAPH-ic.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-SPEAK-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which division into thought groups (chunks) is the most natural?" },
+      "options": [
+        { "id": "A", "text": "The main | problem with | public transport in | my city is | that it's unreliable." },
+        { "id": "B", "text": "The main problem | with public transport in my city | is that it's unreliable." },
+        { "id": "C", "text": "The | main | problem | with | public | transport | in my city is that it's unreliable." },
+        { "id": "D", "text": "The main problem with public transport in my city is that | it's | unreliable." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memberi jeda di batas kelompok makna (subjek inti | frasa keterangan | predikat). Pilihan lain memotong frasa di tengah atau berjeda acak.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-SPEAK-002-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "It's the most popular sport in my country — or ____, it's the most watched one; not many people actually play it.",
+        "instructions": "Isi dengan satu kata untuk reformulasi."
+      },
+      "answerKey": "rather",
+      "explanation": "'Or rather' dipakai untuk memperbaiki atau mempersempit pernyataan sebelumnya secara alami.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-SPEAK-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "A speaker says 'The food was GOOD…' with a fall-rise intonation. What is most likely implied?" },
+      "options": [
+        { "id": "A", "text": "The speaker is completely satisfied." },
+        { "id": "B", "text": "The speaker is asking a question." },
+        { "id": "C", "text": "The food was good, but something else was disappointing." },
+        { "id": "D", "text": "The speaker has finished talking about the topic." }
+      ],
+      "answerKey": "C",
+      "explanation": "Intonasi fall-rise pada pernyataan positif menyiratkan reservasi ('…tapi ada hal lain yang kurang'). Nada turun penuh berarti pernyataan selesai dan yakin.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-SPEAK-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "A candidate makes a tense error mid-sentence. Which self-correction sounds most natural and fluent?" },
+      "options": [
+        { "id": "A", "text": "He go to London— sorry, sorry, I am wrong, sorry, I start again. He went to London last year." },
+        { "id": "B", "text": "He go— he went to London last year, and…" },
+        { "id": "C", "text": "He go to London last year. (no correction, then a long silence)" },
+        { "id": "D", "text": "Sorry, my English is very bad. Can I start again?" }
+      ],
+      "answerKey": "B",
+      "explanation": "Koreksi diri yang efektif singkat dan langsung, tanpa permintaan maaf berulang atau memulai ulang. Ini menunjukkan kesadaran gramatikal tanpa merusak fluency.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

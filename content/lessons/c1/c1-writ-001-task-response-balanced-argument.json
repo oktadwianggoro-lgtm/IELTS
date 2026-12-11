@@ -1,0 +1,237 @@
+{
+  "code": "C1-WRIT-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-WRITING",
+  "title": "Sharp Task Response: Balanced Argument, Depth over Breadth & a Consistent Conclusion",
+  "level": "C1_ENRICHMENT",
+  "skill": "WRITING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education"],
+  "objectives": [
+    "Menganalisis prompt Task 2 secara presisi: topik, fokus (angle), dan semua bagian pertanyaan",
+    "Membangun posisi yang jelas dan konsisten dari pendahuluan sampai kesimpulan",
+    "Mengembangkan ide secara mendalam (claim → explanation → example → implication) alih-alih mendaftar banyak ide dangkal",
+    "Menyajikan argumen berimbang tanpa kehilangan posisi, dan menulis kesimpulan yang tidak memperkenalkan ide baru"
+  ],
+  "content": {
+    "explanationId": "Task Response (TR) menilai seberapa baik Anda **menjawab pertanyaan yang sebenarnya ditanyakan**. Banyak esai band 6 fasih secara bahasa tetapi tertahan di TR 6 karena salah satu dari empat masalah: (1) hanya membahas topik umum, bukan fokus spesifik pertanyaan; (2) tidak menjawab semua bagian pertanyaan; (3) posisi tidak jelas atau berubah-ubah; (4) ide disebut tetapi tidak dikembangkan. Deskriptor band 7 menuntut 'a clear position throughout' dan ide utama yang 'extended and supported'.\n\n**Analisis prompt** adalah langkah pertama yang sering dilewati. Pisahkan: topik (mis. public transport), fokus/angle (mis. 'should be free of charge'), dan instruksi (To what extent do you agree? / Discuss both views and give your opinion / What are the causes and solutions?). Jika prompt bertanya 'Should governments make public transport free?', esai yang membahas 'keuntungan transportasi umum' secara umum hanya menyentuh topik, bukan fokus. Untuk prompt dua bagian ('Why is this happening? Is it positive or negative?'), kedua bagian harus dijawab dengan bobot yang memadai.\n\n**Depth vs breadth.** Pelajar sering mencoba memasukkan 3-4 alasan per paragraf karena merasa 'lebih banyak = lebih baik'. Hasilnya, tiap alasan hanya satu kalimat dan tidak ada yang dikembangkan. Esai band 7+ biasanya memiliki satu ide sentral per paragraf body yang dikembangkan melalui rantai:\n1. Claim — pernyataan tegas yang menjawab pertanyaan.\n2. Explanation — mengapa/bagaimana claim itu benar (mekanisme).\n3. Example/evidence — contoh spesifik yang realistis (tidak perlu statistik palsu).\n4. Implication — apa artinya bagi pertanyaan; kaitkan kembali ke posisi Anda.\nSatu ide yang dikembangkan dengan baik lebih meyakinkan daripada tiga ide yang hanya disebut.\n\n**Argumen berimbang ≠ tidak punya posisi.** Untuk prompt 'To what extent…', posisi bernuansa ('largely agree, with one important reservation') sangat bagus, asalkan dinyatakan jelas di pendahuluan dan dipertahankan. Teknik yang efektif: akui kekuatan pandangan lawan (concession), lalu tunjukkan mengapa pandangan Anda tetap lebih kuat (rebuttal). Untuk 'Discuss both views', beri ruang yang adil untuk kedua pandangan, lalu nyatakan pendapat Anda — idealnya sudah diisyaratkan di pendahuluan.\n\n**Kesimpulan yang konsisten** merangkum posisi dan alasan utama dengan kata-kata baru, tanpa memperkenalkan argumen baru, dan TIDAK boleh bertentangan dengan pendahuluan. Kesalahan klasik: pendahuluan 'I completely agree', body membahas kedua sisi secara seimbang, kesimpulan 'In conclusion, both sides have merits'. Penguji membaca ini sebagai posisi yang tidak jelas.",
+    "coreConcept": "Prompt analysis: TOPIC + FOCUS/ANGLE + INSTRUCTION (all parts!)\nPosition: stated in intro → maintained in every body paragraph → restated in conclusion (no contradictions)\nBody paragraph development (depth > breadth):\n- Claim → Explanation (mechanism) → Example (specific, realistic) → Implication (link back to question)\nBalanced but decisive:\n- Concede the strongest opposing point → rebut with reasoning → return to your position\nConclusion: summarise position + main reasons; no new ideas; consistent with introduction",
+    "examples": [
+      {
+        "correct": "Prompt: 'Some argue that university education should be free for all. To what extent do you agree?' Thesis: 'While free tuition would widen access, I believe it should be targeted at low-income students rather than offered universally, since blanket provision diverts funds from other public priorities.'",
+        "incorrect": "Thesis: 'University education is very important and there are many advantages and disadvantages to discuss in this essay.'",
+        "reason": "Thesis yang baik menyatakan posisi bernuansa yang jelas beserta alasan inti. Versi salah tidak menjawab 'to what extent' dan hanya mengumumkan topik."
+      },
+      {
+        "correct": "Body: 'Universal free tuition disproportionately benefits wealthier families. Because students from affluent backgrounds are already more likely to attend university, removing fees transfers public money largely to those who could afford to pay. In several countries that abolished fees, the participation gap between rich and poor barely narrowed. Targeted grants would therefore achieve the goal of wider access at a fraction of the cost.'",
+        "incorrect": "Body: 'Free university has many problems. Firstly, it is expensive. Secondly, students may not study hard. Thirdly, the quality may decrease. Finally, taxes will increase.'",
+        "reason": "Versi benar mengembangkan satu ide (claim → explanation → example → implication). Versi salah mendaftar empat ide tanpa penjelasan — breadth tanpa depth."
+      },
+      {
+        "correct": "Conclusion: 'In conclusion, although making higher education free for everyone appears equitable, a targeted system of grants would expand opportunity more effectively and at lower public cost.'",
+        "incorrect": "Conclusion: 'In conclusion, there are good points on both sides, and also the government should build more schools in rural areas.'",
+        "reason": "Kesimpulan benar konsisten dengan thesis. Versi salah membuat posisi kabur dan memperkenalkan ide baru (sekolah di pedesaan)."
+      },
+      {
+        "correct": "Prompt asks: 'Why do many people prefer to live in cities, and is this a positive or negative development?' → Body 1: reasons; Body 2: evaluation (positive/negative + your view).",
+        "incorrect": "Essay discusses only the advantages and disadvantages of city life.",
+        "reason": "Prompt dua bagian menuntut 'why' DAN evaluasi. Mengabaikan 'why' membuat TR tertahan karena satu bagian pertanyaan tidak dijawab."
+      }
+    ],
+    "realWorldExample": "Dalam laporan kebijakan atau memo bisnis, pembuat keputusan ingin tahu: 'Apa rekomendasi Anda, dan mengapa?' Laporan yang mendaftar sepuluh pertimbangan tanpa kesimpulan tegas tidak berguna; laporan yang mengakui risiko tetapi tetap memberi rekomendasi yang beralasan dihargai. Prinsip yang sama berlaku untuk esai IELTS.",
+    "ieltsExample": "Prompt: 'In many countries, the number of people working from home is increasing. Do the advantages of this development outweigh the disadvantages?' Rencana band 7+: Intro — parafrase + posisi ('the benefits outweigh the drawbacks, provided employers address isolation'). Body 1 — satu keuntungan utama (hilangnya waktu komuter → produktivitas & kesejahteraan) dikembangkan penuh. Body 2 — kerugian terkuat (isolasi, kolaborasi informal hilang) diakui, lalu ditunjukkan bahwa bisa dimitigasi (hybrid arrangements). Conclusion — tegaskan kembali: advantages outweigh, dengan syarat yang sama.",
+    "tables": [
+      {
+        "title": "Jenis prompt Task 2 dan tuntutan posisinya",
+        "headers": ["Instruksi", "Apa yang harus dilakukan", "Posisi di intro?"],
+        "rows": [
+          ["To what extent do you agree or disagree?", "Nyatakan tingkat persetujuan (fully/largely/partly) dan pertahankan", "Wajib"],
+          ["Discuss both views and give your opinion", "Bahas kedua pandangan secara adil + opini Anda", "Sangat disarankan"],
+          ["Do the advantages outweigh the disadvantages?", "Timbang, lalu putuskan mana yang lebih berat", "Wajib"],
+          ["What are the causes/problems and solutions?", "Jawab kedua bagian dengan bobot memadai", "Garis besar jawaban"],
+          ["Two-part question (Why…? Is it positive or negative?)", "Jawab setiap pertanyaan secara eksplisit", "Garis besar jawaban kedua bagian"]
+        ]
+      },
+      {
+        "title": "Rantai pengembangan paragraf (contoh topik: pajak gula)",
+        "headers": ["Langkah", "Fungsi", "Contoh kalimat"],
+        "rows": [
+          ["Claim", "Menjawab pertanyaan", "A tax on sugary drinks is one of the most cost-effective tools for tackling obesity."],
+          ["Explanation", "Mekanisme", "Higher prices nudge consumers towards cheaper alternatives and push manufacturers to reformulate products."],
+          ["Example", "Bukti realistis", "Where such levies have been introduced, many producers cut sugar content before the tax even took effect."],
+          ["Implication", "Kaitkan ke posisi", "This suggests the policy works partly by changing industry behaviour, not merely individual choices."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Pendahuluan berisi kalimat umum panjang ('Nowadays, technology is developing rapidly and has many effects on our lives…') tanpa posisi.",
+        "correction": "Intro dua-tiga kalimat: parafrase prompt + thesis dengan posisi jelas (dan, jika perlu, garis besar alasan).",
+        "note": "Banyak template di Indonesia mengajarkan 'hook' panjang yang tidak menjawab apa-apa."
+      },
+      {
+        "mistake": "Menulis 3-4 alasan per paragraf masing-masing satu kalimat.",
+        "correction": "Pilih satu alasan terkuat per paragraf dan kembangkan dengan explanation, example, dan implication.",
+        "note": "Keyakinan bahwa 'semakin banyak poin semakin tinggi skor' berasal dari kebiasaan ujian berbasis hafalan."
+      },
+      {
+        "mistake": "Pendahuluan 'I strongly agree', kesimpulan 'both sides have merits'.",
+        "correction": "Tentukan posisi sebelum menulis; jika bernuansa, nyatakan nuansanya sejak awal ('I largely agree, although…') dan ulangi di kesimpulan.",
+        "note": "Keinginan untuk terdengar 'sopan dan netral' membuat pelajar melunakkan posisi di akhir — yang justru dibaca sebagai inkonsistensi."
+      },
+      {
+        "mistake": "Memakai contoh pribadi atau statistik karangan yang tidak meyakinkan ('According to research, 87.5% of people…').",
+        "correction": "Gunakan contoh umum yang realistis ('In many large cities…', 'Countries that have introduced X have often seen…').",
+        "note": "Statistik palsu yang terlalu presisi merusak kredibilitas; contoh yang masuk akal lebih efektif."
+      }
+    ],
+    "strategy": "1. (3 menit) Analisis prompt: lingkari topik, garis bawahi fokus, kotak instruksi. Hitung berapa bagian pertanyaan.\n2. (2 menit) Tentukan posisi Anda dan dua ide sentral terkuat. Uji: 'Apakah setiap ide langsung menjawab fokus pertanyaan?'\n3. (2 menit) Untuk setiap ide, tulis rantai singkat: claim → why → example → so what.\n4. Tulis intro: parafrase + thesis yang memuat posisi.\n5. Tulis body: satu ide sentral per paragraf, dikembangkan 5-7 kalimat. Masukkan satu concession + rebuttal di salah satu paragraf.\n6. Tulis conclusion: ulangi posisi dan dua alasan dengan kata baru; tanpa ide baru.\n7. (3 menit) Cek konsistensi: baca HANYA kalimat thesis dan kalimat kesimpulan — apakah keduanya menyatakan posisi yang sama?",
+    "guidedPractice": [
+      {
+        "prompt": "Pisahkan topik, fokus, dan instruksi: 'Some people think that governments should spend money on railways rather than roads. To what extent do you agree or disagree?'",
+        "hint": "Topik: transport infrastructure. Fokus: railways RATHER THAN roads (perbandingan prioritas). Instruksi: to what extent."
+      },
+      {
+        "prompt": "Ubah thesis lemah ini menjadi tegas dan bernuansa: 'There are advantages and disadvantages of children using smartphones.'",
+        "hint": "Gunakan pola: 'Although X, I believe Y because Z.'"
+      },
+      {
+        "prompt": "Kembangkan claim ini dengan explanation, example, dan implication: 'Online learning can widen access to education.'",
+        "hint": "Mekanisme: tanpa biaya perjalanan/akomodasi; contoh: pelajar di daerah terpencil; implikasi: mengurangi kesenjangan geografis."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Untuk lima prompt Task 2 berbeda, tulis hanya thesis statement dengan posisi yang jelas.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu paragraf body 150 kata untuk prompt 'Should zoos be banned?' dengan satu ide sentral yang dikembangkan penuh dan satu concession + rebuttal.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis esai lengkap (280-320 kata, 40 menit) untuk: 'Some believe that international tourism brings more problems than benefits to host countries. To what extent do you agree?' Setelah itu, beri label C/E/Ex/I pada setiap kalimat body dan cek konsistensi thesis-kesimpulan.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Task Response band 7+ menuntut analisis prompt yang presisi, posisi yang jelas dan konsisten, pengembangan ide secara mendalam (claim → explanation → example → implication), argumen berimbang yang tetap tegas melalui concession + rebuttal, dan kesimpulan yang merangkum tanpa ide baru.",
+    "checklist": [
+      "Saya bisa memisahkan topik, fokus, dan instruksi dalam prompt Task 2",
+      "Saya selalu menjawab semua bagian pertanyaan",
+      "Saya menulis thesis dengan posisi yang jelas, termasuk posisi bernuansa",
+      "Saya mengembangkan satu ide sentral per paragraf secara mendalam",
+      "Kesimpulan saya konsisten dengan thesis dan tidak memuat ide baru"
+    ],
+    "applicationTask": "Ambil dua esai Task 2 lama Anda. Untuk masing-masing: (1) salin thesis dan kalimat kesimpulan berdampingan — apakah konsisten? (2) hitung jumlah ide per paragraf body — apakah ada yang tidak dikembangkan? Tulis ulang satu paragraf body dengan prinsip depth over breadth."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which thesis statement best responds to the prompt?",
+        "context": "Prompt: Some people believe that all young people should be required to do a period of community service. To what extent do you agree or disagree?"
+      },
+      "options": [
+        { "id": "A", "text": "Community service is an important topic that has many advantages and disadvantages." },
+        { "id": "B", "text": "While compulsory service could foster civic responsibility, I largely disagree with making it mandatory, as coerced volunteering tends to breed resentment rather than commitment." },
+        { "id": "C", "text": "Young people today use social media too much and do not care about society." },
+        { "id": "D", "text": "This essay will discuss community service and then give a conclusion." }
+      ],
+      "answerKey": "B",
+      "explanation": "B menyatakan tingkat persetujuan yang jelas ('largely disagree'), mengakui sisi lain, dan memberi alasan inti. A dan D hanya mengumumkan topik; C keluar dari fokus.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-WRIT-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which essay plan fully addresses the task?",
+        "context": "Prompt: More and more people are choosing to live alone. Why is this happening? Is it a positive or negative development?"
+      },
+      "options": [
+        { "id": "A", "text": "Body 1: advantages of living alone; Body 2: disadvantages of living alone." },
+        { "id": "B", "text": "Body 1: causes (e.g. later marriage, financial independence); Body 2: evaluation with a clear view on whether it is positive or negative." },
+        { "id": "C", "text": "Body 1: history of family structures; Body 2: housing prices in big cities." },
+        { "id": "D", "text": "Body 1: causes; Body 2: more causes; Conclusion: it is positive." }
+      ],
+      "answerKey": "B",
+      "explanation": "Prompt dua bagian menuntut penjelasan sebab DAN evaluasi. A melewatkan 'why', C tidak menjawab keduanya, D hanya menyebut evaluasi di kesimpulan tanpa pengembangan.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-WRIT-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Put the sentences of this body paragraph in the most logical order (claim → explanation → example → implication). Write the letters in order, e.g. B, A, D, C.",
+        "context": "A. In cities that have expanded cycle lanes, short car journeys have often fallen noticeably within a few years.\nB. Investing in cycling infrastructure is one of the most effective ways to reduce urban congestion.\nC. This suggests that the supply of safe routes, rather than people's attitudes, is the main barrier to cycling.\nD. When people feel safe on a bike, many choose it for trips under five kilometres, which make up a large share of city traffic."
+      },
+      "answerKey": "B, D, A, C",
+      "acceptedAnswers": ["B,D,A,C", "BDAC", "B D A C", "B-D-A-C"],
+      "explanation": "B = claim; D = explanation (mekanisme: rasa aman → beralih ke sepeda untuk perjalanan pendek); A = example (kota yang memperluas jalur sepeda); C = implication (kaitan ke argumen).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "C1-WRIT-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The introduction says: 'I strongly believe that advertising aimed at children should be banned.' Which conclusion is most consistent?"
+      },
+      "options": [
+        { "id": "A", "text": "In conclusion, advertising has both benefits and drawbacks, and each country should decide for itself." },
+        { "id": "B", "text": "In conclusion, given children's limited ability to recognise persuasive intent, a ban on child-targeted advertising is both justified and necessary." },
+        { "id": "C", "text": "In conclusion, parents should also limit screen time and encourage outdoor activities." },
+        { "id": "D", "text": "In conclusion, advertising is a very big industry in the modern world." }
+      ],
+      "answerKey": "B",
+      "explanation": "B menegaskan kembali posisi yang sama dengan alasan inti dalam kata-kata baru. A melunakkan posisi (inkonsisten), C memperkenalkan ide baru, D tidak menyatakan posisi.",
+      "topics": ["media"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-WRIT-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which body paragraph opening best shows DEPTH rather than breadth?" },
+      "options": [
+        { "id": "A", "text": "Tourism creates jobs, earns foreign currency, promotes culture, improves infrastructure and reduces poverty." },
+        { "id": "B", "text": "Tourism's most significant benefit is employment, particularly in regions with few alternative industries, because hotels, guides and local suppliers all depend on a steady flow of visitors." },
+        { "id": "C", "text": "There are many benefits of tourism, which I will now list." },
+        { "id": "D", "text": "Tourism is good and bad for many reasons in many countries." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memilih satu ide sentral (employment) dan langsung mulai menjelaskan mekanisme serta konteksnya. A hanya mendaftar lima ide tanpa pengembangan; C dan D tidak substantif.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-WRIT-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Prompt: 'Some people think governments should invest in renewable energy rather than nuclear power. Discuss both views and give your opinion.' What is the FOCUS the essay must address?"
+      },
+      "options": [
+        { "id": "A", "text": "The general benefits of renewable energy" },
+        { "id": "B", "text": "Whether investment should prioritise renewables over nuclear power" },
+        { "id": "C", "text": "The causes of climate change" },
+        { "id": "D", "text": "The dangers of fossil fuels" }
+      ],
+      "answerKey": "B",
+      "explanation": "Fokusnya adalah perbandingan prioritas investasi energi terbarukan VERSUS nuklir — bukan sekadar 'manfaat energi terbarukan'. Esai yang hanya membahas renewable tanpa menyinggung nuklir tidak menjawab fokus pertanyaan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

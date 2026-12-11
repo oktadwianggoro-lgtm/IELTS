@@ -1,0 +1,238 @@
+{
+  "code": "GLAB-005",
+  "coursePathCode": "PATH-GRAMMAR-LAB",
+  "moduleCode": "GRAMMAR-LAB",
+  "title": "Punctuation dan Menghindari Run-on Sentence serta Comma Splice",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 35,
+  "order": 4,
+  "prerequisites": ["GLAB-004"],
+  "topics": ["education", "society-culture"],
+  "objectives": [
+    "Memakai tanda baca utama (titik, koma, titik koma, apostrof, huruf kapital) dengan benar",
+    "Mengenali run-on sentence dan comma splice",
+    "Memperbaiki kalimat dengan empat cara: titik, konjungsi, titik koma, atau subordinate clause"
+  ],
+  "content": {
+    "explanationId": "Tanda baca (**punctuation**) sering dianggap sepele, padahal di IELTS Writing tanda baca memengaruhi kejelasan dan nilai Grammatical Range and Accuracy. Penguji membaca esai Anda tanpa bisa bertanya maksudnya, jadi kalimat harus jelas batasnya. Tanda baca yang paling penting adalah **titik (.)**, **koma (,)**, **titik koma (;)**, **apostrof (')**, dan **huruf kapital**.\n\nMasalah terbesar penutur Indonesia adalah **comma splice**: menyambung dua kalimat lengkap (independent clauses) hanya dengan koma. Contoh: 'Many people live in cities, they want better jobs.' Bagian sebelum dan sesudah koma masing-masing adalah kalimat lengkap (punya subjek dan kata kerja), sehingga koma saja tidak cukup. Dalam Bahasa Indonesia, gaya ini sering diterima di tulisan santai, sehingga terbawa ke bahasa Inggris. Masalah serupa adalah **run-on sentence**: dua kalimat lengkap atau lebih ditempel tanpa tanda baca sama sekali, atau kalimat yang sangat panjang dengan banyak 'and' sehingga sulit diikuti.\n\nAda empat cara memperbaikinya:\n1. **Titik**: 'Many people live in cities. They want better jobs.'\n2. **Koma + FANBOYS** (for, and, nor, but, or, yet, so): 'Many people move to cities, so the cities become crowded.'\n3. **Titik koma** untuk dua kalimat yang sangat berkaitan: 'Some people prefer cities; others prefer villages.'\n4. **Subordinate clause** dengan because, although, when, while, if: 'Many people move to cities because they want better jobs.'\nPerhatikan juga kata seperti **however, therefore, moreover**. Kata ini BUKAN konjungsi penyambung, jadi tidak boleh hanya didahului koma. Salah: 'It is expensive, however many people buy it.' Benar: 'It is expensive. However, many people buy it.' atau '...expensive; however, many people buy it.'\n\nAturan lain yang perlu diingat:\n- **Koma setelah frasa/klausa pembuka**: 'In my opinion, ...', 'Although it is expensive, ...'\n- **Huruf kapital** untuk awal kalimat, nama orang/tempat, negara, bahasa, hari, bulan, dan kata 'I': 'I speak Indonesian and English on Mondays.'\n- **Apostrof** untuk kepemilikan dan singkatan: 'my father's car', 'the students' books', 'it's (= it is)'. Jangan pakai apostrof untuk jamak biasa ('two book's' salah). Ingat: 'its' (miliknya) tanpa apostrof.\n- Di Writing IELTS, **hindari singkatan** seperti don't atau can't; tulis do not, cannot agar lebih formal.",
+    "coreConcept": "Independent clause = subject + verb, can stand alone.\nTwo independent clauses CANNOT be joined by a comma alone (comma splice) or by nothing (run-on).\nFix with:\n1. Full stop: A. B.\n2. Comma + FANBOYS (for, and, nor, but, or, yet, so): A, but B.\n3. Semicolon: A; B.\n4. Subordinator: A because B. / Although A, B.\n- however / therefore / moreover → '. However,' or '; however,'\n- Comma after an introductory phrase: In addition, ...",
+    "examples": [
+      {
+        "correct": "Online learning is flexible. However, it requires strong self-discipline.",
+        "incorrect": "Online learning is flexible, however it requires strong self-discipline.",
+        "reason": "'However' bukan konjungsi penyambung. Gunakan titik (atau titik koma) sebelumnya dan koma sesudahnya."
+      },
+      {
+        "correct": "Public transport is cheap, so many students use it.",
+        "incorrect": "Public transport is cheap, many students use it.",
+        "reason": "Comma splice: dua kalimat lengkap dihubungkan hanya dengan koma. Tambahkan konjungsi 'so'."
+      },
+      {
+        "correct": "Because the city is crowded, the air is polluted.",
+        "incorrect": "The city is crowded the air is polluted.",
+        "reason": "Run-on sentence tanpa tanda baca. Ubah salah satu menjadi subordinate clause dengan 'because' dan beri koma."
+      },
+      {
+        "correct": "Some people enjoy living in big cities; others prefer the countryside.",
+        "incorrect": "Some people enjoy living in big cities, others prefer the countryside.",
+        "reason": "Dua kalimat lengkap yang berkontras bisa dihubungkan dengan titik koma."
+      },
+      {
+        "correct": "The company changed its policy last year.",
+        "incorrect": "The company changed it's policy last year.",
+        "reason": "'Its' (milik) tidak memakai apostrof. 'It's' = 'it is'."
+      }
+    ],
+    "realWorldExample": "Pesan WhatsApp sering ditulis seperti ini: 'aku udah sampai, nanti aku telpon ya, macet banget tadi.' Gaya ini wajar dalam chat Bahasa Indonesia, tetapi jika dibawa ke email profesional bahasa Inggris ('I have arrived, I will call you later, the traffic was terrible') hasilnya adalah rangkaian comma splice yang terlihat tidak rapi.",
+    "ieltsExample": "Kalimat Writing Task 2 (orisinal) yang bermasalah: 'Technology has many advantages, it helps people communicate, it also makes work faster.' Versi yang diperbaiki: 'Technology has many advantages. For example, it helps people communicate, and it also makes work faster.'",
+    "tables": [
+      {
+        "title": "Empat cara memperbaiki comma splice",
+        "headers": ["Cara", "Pola", "Contoh"],
+        "rows": [
+          ["Titik", "Kalimat A. Kalimat B.", "Prices are rising. Many families are worried."],
+          ["Koma + FANBOYS", "Kalimat A, so/but/and Kalimat B.", "Prices are rising, so many families are worried."],
+          ["Titik koma", "Kalimat A; Kalimat B.", "Prices are rising; wages are not."],
+          ["Subordinate clause", "Because/Although A, B. / B because A.", "Because prices are rising, many families are worried."]
+        ]
+      },
+      {
+        "title": "Tanda baca utama",
+        "headers": ["Tanda", "Fungsi", "Contoh"],
+        "rows": [
+          ["Titik (.)", "Mengakhiri kalimat", "Education is important."],
+          ["Koma (,)", "Setelah frasa pembuka; sebelum FANBOYS; daftar", "In addition, it is cheap, fast, and safe."],
+          ["Titik koma (;)", "Menghubungkan dua kalimat yang berkaitan", "Some agree; others disagree."],
+          ["Apostrof (')", "Kepemilikan / singkatan", "Indonesia's capital; it's raining"],
+          ["Huruf kapital", "Awal kalimat, nama, negara, bahasa, hari, bulan, 'I'", "On Monday, I met Dr Sari in Bandung."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I like Bandung, the weather is cool.",
+        "correction": "I like Bandung because the weather is cool.",
+        "note": "Comma splice yang sangat umum karena dalam Bahasa Indonesia koma sering dipakai untuk menyambung dua kalimat."
+      },
+      {
+        "mistake": "It is useful, therefore many schools use it.",
+        "correction": "It is useful; therefore, many schools use it.",
+        "note": "Therefore/however/moreover adalah adverb penghubung, bukan konjungsi. Butuh titik atau titik koma."
+      },
+      {
+        "mistake": "i study english every monday.",
+        "correction": "I study English every Monday.",
+        "note": "Dalam Bahasa Indonesia nama bahasa dan hari tidak selalu kapital, tetapi dalam bahasa Inggris wajib, begitu juga 'I'."
+      },
+      {
+        "mistake": "Many student's use smartphones.",
+        "correction": "Many students use smartphones.",
+        "note": "Jamak biasa tidak memakai apostrof."
+      }
+    ],
+    "strategy": "1. Setelah menulis paragraf, baca kalimat per kalimat dan hitung jumlah subjek + kata kerja utama.\n2. Jika ada dua kalimat lengkap yang hanya dipisah koma → pilih salah satu dari empat perbaikan.\n3. Jika kalimat lebih dari ± 35 kata atau memakai 'and' lebih dari dua kali → pecah menjadi dua kalimat.\n4. Cek setiap however/therefore/moreover: harus diawali titik atau titik koma dan diikuti koma.\n5. Cek huruf kapital dan apostrof di akhir.\n6. Variasikan: gabungkan kalimat pendek dan kalimat kompleks agar tulisan mengalir.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki: 'The exam was difficult, I passed it.'",
+        "hint": "Dua kalimat lengkap yang berkontras → 'The exam was difficult, but I passed it.' atau 'Although the exam was difficult, I passed it.'"
+      },
+      {
+        "prompt": "Perbaiki: 'Cars cause pollution moreover they cause traffic jams.'",
+        "hint": "'Cars cause pollution. Moreover, they cause traffic jams.'"
+      },
+      {
+        "prompt": "Tambahkan tanda baca dan huruf kapital: 'last july my sister moved to australia she works in a hospital'",
+        "hint": "Ada dua kalimat; 'July' dan 'Australia' kapital."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 pasang kalimat lengkap, lalu gabungkan setiap pasang dengan cara yang berbeda (titik, FANBOYS, titik koma, subordinate clause).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil satu chat atau catatan bahasa Inggris Anda sendiri dan perbaiki semua comma splice yang Anda temukan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis body paragraph Writing Task 2 (100-120 kata) tentang manfaat transportasi umum. Gunakan minimal satu titik koma, satu 'However,', satu 'because' clause, dan tanpa comma splice.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Dua kalimat lengkap tidak boleh dihubungkan hanya dengan koma (comma splice) atau tanpa tanda baca (run-on). Perbaiki dengan titik, koma + FANBOYS, titik koma, atau subordinate clause. However/therefore/moreover butuh titik atau titik koma sebelumnya. Perhatikan juga huruf kapital dan apostrof.",
+    "checklist": [
+      "Saya bisa mengenali comma splice dan run-on sentence",
+      "Saya bisa memperbaiki kalimat dengan empat cara berbeda",
+      "Saya memakai however/therefore dengan tanda baca yang benar",
+      "Saya memakai huruf kapital dan apostrof dengan tepat"
+    ],
+    "applicationTask": "Ambil esai atau paragraf bahasa Inggris terakhir yang Anda tulis. Tandai setiap koma dengan warna, lalu periksa apakah koma itu menghubungkan dua kalimat lengkap. Perbaiki semuanya dan bandingkan versi lama dengan versi baru."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "GLAB-005-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which sentence is a comma splice?" },
+      "options": [
+        { "id": "A", "text": "I was tired, so I went to bed early." },
+        { "id": "B", "text": "I was tired, I went to bed early." },
+        { "id": "C", "text": "Because I was tired, I went to bed early." },
+        { "id": "D", "text": "I was tired. I went to bed early." }
+      ],
+      "answerKey": "B",
+      "explanation": "B menghubungkan dua kalimat lengkap hanya dengan koma, tanpa konjungsi.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-005-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correctly punctuated sentence." },
+      "options": [
+        { "id": "A", "text": "The plan is cheap, however it is slow." },
+        { "id": "B", "text": "The plan is cheap however, it is slow." },
+        { "id": "C", "text": "The plan is cheap. However, it is slow." },
+        { "id": "D", "text": "The plan is cheap, however, it is slow." }
+      ],
+      "answerKey": "C",
+      "explanation": "'However' butuh titik (atau titik koma) sebelumnya dan koma sesudahnya.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-005-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Fix the comma splice by adding a conjunction: \"The museum was closed, we visited the park instead.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The museum was closed, so we visited the park instead.",
+      "acceptedAnswers": ["The museum was closed, so we visited the park instead", "Because the museum was closed, we visited the park instead.", "The museum was closed so we visited the park instead.", "As the museum was closed, we visited the park instead."],
+      "explanation": "Tambahkan 'so' setelah koma atau ubah klausa pertama menjadi 'Because ...'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-005-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Some students study best in the morning__ others prefer the evening.",
+        "instructions": "Tulis tanda baca yang paling tepat (satu karakter)."
+      },
+      "answerKey": ";",
+      "explanation": "Dua kalimat lengkap yang berkontras dan berkaitan erat bisa dihubungkan dengan titik koma.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-005-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Fix the capital letters: \"my cousin speaks japanese and lives in osaka.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My cousin speaks Japanese and lives in Osaka.",
+      "acceptedAnswers": ["My cousin speaks Japanese and lives in Osaka"],
+      "explanation": "Awal kalimat, nama bahasa (Japanese), dan nama kota (Osaka) ditulis dengan huruf kapital.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-005-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "The government announced it's new policy." },
+        { "id": "B", "text": "The government announced its new policy." },
+        { "id": "C", "text": "The government announced its' new policy." },
+        { "id": "D", "text": "The government announced it is new policy." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Its' (milik) tidak memakai apostrof; 'it's' berarti 'it is'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-005-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Combine into one sentence starting with 'Although': \"Living in the city is expensive. Many young people move there.\"",
+        "instructions": "Tulis satu kalimat lengkap."
+      },
+      "answerKey": "Although living in the city is expensive, many young people move there.",
+      "acceptedAnswers": ["Although living in the city is expensive, many young people move there"],
+      "explanation": "Klausa 'Although ...' di awal kalimat diikuti koma sebelum klausa utama.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "code": "A2-READ-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-READING",
+  "title": "Pengantar True/False/Not Given: Membedakan FALSE dan NOT GIVEN",
+  "level": "A2",
+  "skill": "READING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["environment", "test-strategy"],
+  "objectives": [
+    "Memahami arti TRUE, FALSE, dan NOT GIVEN dalam IELTS Reading",
+    "Membedakan informasi yang bertentangan (FALSE) dan informasi yang tidak disebutkan (NOT GIVEN)",
+    "Mencari bagian teks yang relevan dengan kata kunci dan sinonimnya",
+    "Menghindari menjawab berdasarkan pengetahuan umum atau asumsi pribadi"
+  ],
+  "content": {
+    "explanationId": "Soal **True/False/Not Given (TFNG)** adalah salah satu tipe yang paling ditakuti pelajar IELTS, terutama karena sulit membedakan FALSE dan NOT GIVEN. Kabar baiknya: ada logika yang jelas, dan setelah dipahami, tipe soal ini bisa menjadi sumber nilai yang stabil. Anda diberi beberapa pernyataan, lalu harus memutuskan apakah setiap pernyataan sesuai dengan informasi dalam teks.\n\nArti ketiga jawaban:\n- **TRUE** — teks mengatakan hal yang sama dengan pernyataan (biasanya dengan kata berbeda/paraphrase).\n- **FALSE** — teks mengatakan hal yang **berlawanan** dengan pernyataan. Teks memberikan informasi tentang topik itu, dan informasinya bertentangan.\n- **NOT GIVEN** — teks **tidak memberi cukup informasi** untuk memutuskan benar atau salah. Topiknya mungkin disebut, tetapi detail yang ditanyakan tidak ada.\n\nUjian sederhana untuk membedakan FALSE dan NOT GIVEN: tanyakan pada diri sendiri, **'Bisakah saya menunjuk kalimat di teks yang membuktikan pernyataan ini salah?'** Jika bisa → FALSE. Jika Anda hanya bisa berkata 'teks tidak menyebutkannya' → NOT GIVEN. Contoh: teks berkata 'The park opened in 2015.' Pernyataan 'The park opened in 2010' → FALSE (ada bukti tahun berbeda). Pernyataan 'The park is the largest in the city' → NOT GIVEN (ukuran taman tidak dibahas sama sekali).\n\nPerhatikan **kata-kata yang mengubah makna**: all/some/most, always/sometimes/never, only, more/less, increase/decrease. Jika teks berkata 'Some students walk to school' dan pernyataan berkata 'All students walk to school', jawabannya FALSE. Selain itu, **jangan pernah memakai pengetahuan umum**. Jika teks tidak menyebut bahwa plastik mencemari laut, jawabannya tetap NOT GIVEN walaupun di dunia nyata hal itu benar. Penguji hanya menilai apa yang tertulis di teks.\n\nKabar baik lainnya: jawaban TFNG **berurutan** sesuai urutan teks. Jika soal 1 ada di paragraf pertama dan soal 3 ada di paragraf kedua, maka soal 2 kemungkinan besar ada di antara keduanya.",
+    "coreConcept": "TRUE = the text agrees with the statement (often paraphrased).\n- FALSE = the text says the opposite; you can point to contradicting words.\n- NOT GIVEN = the text gives no information about this specific point.\n- Test: 'Can I underline words that prove it wrong?' Yes → FALSE. No information → NOT GIVEN.\n- Watch qualifiers: all/some, always/sometimes, only, more/less.\n- Never use outside knowledge. Answers follow the order of the text.",
+    "examples": [
+      {
+        "correct": "Text: 'The library is open every day except Sunday.' Statement: 'You can visit the library on Sunday.' → FALSE",
+        "incorrect": "→ NOT GIVEN",
+        "reason": "Teks dengan jelas mengatakan perpustakaan tutup hari Minggu ('except Sunday'), jadi pernyataan bertentangan dengan teks."
+      },
+      {
+        "correct": "Text: 'The library is open every day except Sunday.' Statement: 'The library has a café.' → NOT GIVEN",
+        "incorrect": "→ FALSE",
+        "reason": "Teks tidak membahas kafe sama sekali, sehingga kita tidak bisa membuktikan benar atau salah."
+      },
+      {
+        "correct": "Text: 'Most visitors arrive by bus.' Statement: 'The majority of visitors travel by bus.' → TRUE",
+        "incorrect": "→ NOT GIVEN (karena kata 'majority' tidak ada di teks)",
+        "reason": "'Most' = 'the majority'; 'arrive by bus' = 'travel by bus'. Ini paraphrase, jadi TRUE."
+      },
+      {
+        "correct": "Text: 'Some farmers in the village grow organic vegetables.' Statement: 'All farmers in the village grow organic vegetables.' → FALSE",
+        "incorrect": "→ TRUE",
+        "reason": "'Some' tidak sama dengan 'all'. Kata penentu jumlah mengubah makna."
+      }
+    ],
+    "realWorldExample": "Saat membaca berita di media sosial, kita sering harus membedakan 'berita ini membantah klaim itu' (FALSE) dan 'berita ini tidak membahasnya sama sekali' (NOT GIVEN). Kebiasaan ini melatih kita untuk tidak menyimpulkan lebih dari yang tertulis — keterampilan penting untuk menghindari hoaks.",
+    "ieltsExample": "Teks latihan (orisinal) yang dipakai di soal lesson ini:\n'The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods.'",
+    "tables": [
+      {
+        "title": "Membedakan TRUE, FALSE, NOT GIVEN",
+        "headers": ["Jawaban", "Pertanyaan untuk diri sendiri", "Contoh teks", "Contoh pernyataan"],
+        "rows": [
+          ["TRUE", "Apakah teks mengatakan hal yang sama?", "Prices rose by 10%.", "Prices went up."],
+          ["FALSE", "Bisakah saya menunjuk kata yang membantah?", "Prices rose by 10%.", "Prices fell."],
+          ["NOT GIVEN", "Apakah informasi ini sama sekali tidak ada?", "Prices rose by 10%.", "Prices will rise again next year."]
+        ]
+      },
+      {
+        "title": "Kata penentu yang sering mengubah jawaban",
+        "headers": ["Di teks", "Di pernyataan", "Jawaban biasanya"],
+        "rows": [
+          ["some / many", "all / every", "FALSE"],
+          ["sometimes", "always / never", "FALSE"],
+          ["one of the…", "the only…", "FALSE"],
+          ["(tidak ada perbandingan)", "more / the most / the biggest", "NOT GIVEN"],
+          ["(tidak ada alasan)", "because…", "NOT GIVEN"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab FALSE hanya karena kata dalam pernyataan tidak ditemukan di teks.",
+        "correction": "Jika tidak ada informasi yang bertentangan, jawabannya NOT GIVEN.",
+        "note": "Dalam bahasa sehari-hari, 'tidak disebutkan' sering dianggap 'salah'. Di IELTS keduanya berbeda."
+      },
+      {
+        "mistake": "Menjawab TRUE berdasarkan pengetahuan umum ('Semua orang tahu plastik berbahaya').",
+        "correction": "Jawab hanya berdasarkan apa yang tertulis di teks.",
+        "note": "Pelajar yang pintar kadang menambahkan logika sendiri. Penguji hanya menilai isi teks."
+      },
+      {
+        "mistake": "Mengabaikan kata 'only', 'all', atau 'always' dalam pernyataan.",
+        "correction": "Garis bawahi kata penentu dan bandingkan dengan teks.",
+        "note": "Bahasa Indonesia sering tidak menegaskan jumlah secara eksplisit, sehingga pelajar kurang peka terhadap perbedaan some/all."
+      },
+      {
+        "mistake": "Menulis 'T', 'F', 'NG' atau 'Yes/No' untuk soal TFNG.",
+        "correction": "Tulis TRUE, FALSE, atau NOT GIVEN sesuai instruksi.",
+        "note": "Soal YES/NO/NOT GIVEN (pendapat penulis) dan TRUE/FALSE/NOT GIVEN (fakta) memakai label berbeda; ikuti label di instruksi."
+      }
+    ],
+    "strategy": "1. Baca pernyataan dan garis bawahi kata kunci (nama, angka, tahun) serta kata penentu (all, only, always, more).\n2. Cari bagian teks yang relevan dengan kata kunci yang mudah dicari (nama, angka) atau sinonimnya.\n3. Baca 1-2 kalimat di sekitar lokasi itu dengan cermat.\n4. Bandingkan: sama → TRUE; bertentangan → FALSE; tidak ada informasi → NOT GIVEN.\n5. Jika ragu antara FALSE dan NOT GIVEN, coba garis bawahi kata yang membantah. Tidak bisa? Pilih NOT GIVEN.\n6. Ingat urutan: jawaban mengikuti urutan teks. Jangan habiskan lebih dari 1,5 menit per soal.",
+    "guidedPractice": [
+      {
+        "prompt": "Teks: 'The café opens at 7 a.m. on weekdays.' Pernyataan: 'The café opens at 7 a.m. on Saturdays.'",
+        "hint": "Teks hanya membahas weekdays (Senin-Jumat). Tidak ada info Sabtu → NOT GIVEN."
+      },
+      {
+        "prompt": "Teks: 'Tickets cost 50,000 rupiah for adults and are free for children.' Pernyataan: 'Children must pay for tickets.'",
+        "hint": "Teks berkata 'free for children' → bertentangan → FALSE."
+      },
+      {
+        "prompt": "Teks: 'The bridge was completed in 2019 after four years of work.' Pernyataan: 'Construction of the bridge began in 2015.'",
+        "hint": "2019 dikurangi empat tahun = 2015 → TRUE (informasi dapat disimpulkan langsung dari teks)."
+      },
+      {
+        "prompt": "Teks: 'Many residents use the new bus service.' Pernyataan: 'Every resident uses the new bus service.'",
+        "hint": "Many ≠ every → FALSE."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 pernyataan (TRUE, FALSE, NOT GIVEN) untuk kalimat: 'The museum, which opened in 2005, has over 2,000 paintings.'",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil satu paragraf berita berbahasa Inggris. Buat 5 pernyataan TFNG dan minta teman menjawab; diskusikan alasan setiap jawaban.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Untuk setiap soal TFNG yang Anda kerjakan minggu ini, tuliskan bukti dari teks (untuk TRUE/FALSE) atau alasan mengapa informasinya tidak ada (NOT GIVEN).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu set 7 soal TFNG dari teks 300 kata dalam 10 menit. Analisis setiap kesalahan: apakah Anda bingung FALSE vs NOT GIVEN, atau tidak menemukan lokasi?",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "TRUE berarti teks setuju dengan pernyataan, FALSE berarti teks mengatakan sebaliknya, NOT GIVEN berarti teks tidak memberi informasi. Kunci membedakan FALSE dan NOT GIVEN: carilah kata yang membantah. Perhatikan kata penentu seperti all/some/only, jangan memakai pengetahuan umum, dan ingat jawaban mengikuti urutan teks.",
+    "checklist": [
+      "Saya bisa menjelaskan perbedaan FALSE dan NOT GIVEN",
+      "Saya memeriksa kata penentu seperti all, some, only, always",
+      "Saya menjawab hanya berdasarkan teks, bukan pengetahuan umum",
+      "Saya bisa menemukan lokasi jawaban dengan kata kunci dan sinonim"
+    ],
+    "applicationTask": "Pilih satu artikel pendek (200-300 kata) tentang lingkungan dari situs berita berbahasa Inggris. Tulis 6 pernyataan TFNG (2 TRUE, 2 FALSE, 2 NOT GIVEN) beserta bukti/alasannya, lalu tukar dengan teman belajar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-READ-001-Q1",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The Green School Project began in 2018.",
+        "instructions": "Do the following statements agree with the information in the text? Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Teks: 'The Green School Project started in 2018' — 'began' adalah sinonim dari 'started'.",
+      "evidence": "Kalimat 1: 'The Green School Project started in 2018…'",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-READ-001-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "At the beginning, the project involved five schools.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyebut 'three primary schools' di awal proyek, bukan lima. Ada informasi yang bertentangan → FALSE.",
+      "evidence": "Kalimat 2: 'Students at three primary schools began collecting…'",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-READ-001-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Students exchanged bottles for food.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyebut botol ditukar dengan 'books and stationery', bukan makanan. Informasi tentang apa yang ditukar ada dan berbeda → FALSE.",
+      "evidence": "Kalimat 2: '…exchanging them for books and stationery.'",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-READ-001-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The local company also paid the teachers' salaries.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks hanya menyebut perusahaan memberikan tempat sampah daur ulang gratis. Tidak ada informasi tentang gaji guru, baik membenarkan maupun membantah → NOT GIVEN.",
+      "evidence": "Kalimat 4 hanya menyebut 'free recycling bins'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-READ-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "All teachers find it easy to make time for the project.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks berkata 'some teachers say it is difficult to find time'. Jika sebagian guru merasa sulit, maka pernyataan 'all teachers find it easy' bertentangan → FALSE.",
+      "evidence": "Kalimat terakhir: '…some teachers say it is difficult to find time…'",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-READ-001-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The Green School Project is the most successful recycling project in Indonesia.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "The Green School Project started in 2018 in a small town in Central Java. Students at three primary schools began collecting plastic bottles and exchanging them for books and stationery. In the first year, the schools collected around 20,000 bottles. The project was so successful that a local company offered to provide free recycling bins. Today, more than ten schools in the area take part, although some teachers say it is difficult to find time for the project during exam periods."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks berkata proyek ini 'so successful', tetapi tidak membandingkannya dengan proyek lain di Indonesia. Perbandingan 'the most successful' tidak dapat dibuktikan → NOT GIVEN.",
+      "evidence": "Kalimat 4: 'The project was so successful…' — tanpa perbandingan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-READ-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which question best helps you decide between FALSE and NOT GIVEN?"
+      },
+      "options": [
+        { "id": "A", "text": "Is the statement true in real life?" },
+        { "id": "B", "text": "Can I find words in the text that contradict the statement?" },
+        { "id": "C", "text": "Does the statement use the same words as the text?" },
+        { "id": "D", "text": "Is the statement long or short?" }
+      ],
+      "answerKey": "B",
+      "explanation": "Jika ada kata di teks yang membantah pernyataan → FALSE; jika tidak ada informasi → NOT GIVEN. Pengetahuan umum (A) dan kesamaan kata (C) tidak boleh dipakai sebagai dasar.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

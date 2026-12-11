@@ -1,0 +1,242 @@
+{
+  "code": "PRON-001",
+  "coursePathCode": "PATH-PRONUNCIATION",
+  "moduleCode": "PRONUNCIATION-FLUENCY",
+  "title": "Bunyi Sulit bagi Penutur Indonesia dan Minimal Pairs",
+  "level": "A1",
+  "skill": "PRONUNCIATION",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["pronunciation"],
+  "objectives": [
+    "Mengucapkan bunyi /θ/, /ð/, /v/, /ʃ/ yang tidak ada atau jarang dalam Bahasa Indonesia",
+    "Membedakan vokal panjang dan pendek (ship/sheep, full/fool)",
+    "Mengucapkan akhiran -s dan -ed dengan benar",
+    "Berlatih dengan minimal pairs untuk mempertajam pendengaran dan ucapan"
+  ],
+  "content": {
+    "explanationId": "Bahasa Indonesia dan bahasa Inggris punya sistem bunyi yang berbeda. Beberapa bunyi bahasa Inggris tidak ada dalam Bahasa Indonesia, sehingga kita cenderung menggantinya dengan bunyi yang mirip. Akibatnya, 'think' terdengar seperti 'tink', 'very' seperti 'fery', dan 'ship' sama dengan 'sheep'. Di IELTS Speaking, aksen Indonesia **tidak** menjadi masalah — penguji menilai seberapa **mudah Anda dipahami**. Namun kesalahan bunyi yang mengubah makna kata bisa membuat pendengar bingung.\n\nEmpat konsonan yang paling sering bermasalah:\n- **/θ/** (think, three, health): ujung lidah diletakkan ringan di antara gigi atas dan bawah, lalu udara dihembuskan tanpa getaran suara. Jangan diganti /t/ atau /s/.\n- **/ð/** (this, the, mother): posisi lidah sama dengan /θ/, tetapi pita suara bergetar. Jangan diganti /d/.\n- **/v/** (very, village, live): gigi atas menyentuh bibir bawah dengan getaran suara. Jangan diganti /f/ atau /p/ — 'very' bukan 'fery'.\n- **/ʃ/** (she, ship, nation): bibir sedikit dimajukan seperti 'sy' panjang. Jangan diganti /s/ — 'she' bukan 'see'.\n\nMasalah kedua adalah **vokal panjang dan pendek**. Bahasa Indonesia tidak membedakan panjang vokal, tetapi bahasa Inggris iya. 'Ship' /ɪ/ pendek dan rileks, 'sheep' /iː/ panjang dan tegang (bibir tersenyum). Pasangan lain: full/fool, live/leave, sit/seat, cot/caught. Latihan **minimal pairs** — dua kata yang hanya berbeda satu bunyi — adalah cara terbaik untuk melatih telinga dan mulut sekaligus.\n\nMasalah ketiga adalah **akhiran -s dan -ed**. Penutur Indonesia sering menghilangkan bunyi akhir karena kata Bahasa Indonesia jarang berakhir dengan gugus konsonan. Padahal akhiran ini membawa informasi grammar (jamak, orang ketiga, lampau). Akhiran **-s** dibaca /s/ (books, works), /z/ (dogs, plays), atau /ɪz/ (buses, watches). Akhiran **-ed** dibaca /t/ (worked, watched), /d/ (played, lived), atau /ɪd/ hanya setelah bunyi t/d (wanted, needed). Jangan membaca 'worked' sebagai 'work-ed' dengan dua suku kata!",
+    "coreConcept": "Difficult sounds for Indonesian speakers:\n- /θ/ think (tongue between teeth, no voice) ≠ /t/ tink\n- /ð/ this (tongue between teeth, voice) ≠ /d/ dis\n- /v/ very (top teeth on lower lip, voice) ≠ /f/ fery\n- /ʃ/ she (lips forward) ≠ /s/ see\n- Long vs short vowels: ship /ɪ/ vs sheep /iː/, full /ʊ/ vs fool /uː/\n- -s endings: /s/ books, /z/ dogs, /ɪz/ buses\n- -ed endings: /t/ worked, /d/ played, /ɪd/ wanted (only after t/d)",
+    "examples": [
+      {
+        "correct": "I think it's three o'clock. /θɪŋk/ /θriː/",
+        "incorrect": "I tink it's tree o'clock.",
+        "reason": "/θ/ diganti /t/ mengubah 'three' (tiga) menjadi 'tree' (pohon) — makna berubah."
+      },
+      {
+        "correct": "I live in a village. /lɪv/ /ˈvɪlɪdʒ/",
+        "incorrect": "I lif in a fillage.",
+        "reason": "/v/ harus bergetar dengan gigi atas menyentuh bibir bawah; mengganti dengan /f/ membuat kata sulit dikenali."
+      },
+      {
+        "correct": "She watched a film yesterday. /wɒtʃt/",
+        "incorrect": "She watch-ed a film yesterday. /wɒtʃɪd/",
+        "reason": "-ed setelah bunyi /tʃ/ dibaca /t/, satu suku kata. /ɪd/ hanya setelah t atau d."
+      },
+      {
+        "correct": "Can you leave the room? /liːv/",
+        "incorrect": "Can you live the room? /lɪv/",
+        "reason": "Vokal panjang /iː/ (leave = pergi) berbeda makna dengan vokal pendek /ɪ/ (live = tinggal)."
+      }
+    ],
+    "realWorldExample": "Saat menelepon layanan pelanggan di luar negeri dan menyebut nomor pesanan '3-3-0', pengucapan /t/ untuk 'three' bisa terdengar seperti 'tree' sehingga petugas meminta Anda mengulang. Bunyi yang jelas menghemat waktu dan mengurangi salah paham.",
+    "ieltsExample": "Di Speaking Part 1 (orisinal): 'Where do you live?' Jawaban: 'I live in a small village near Malang. I've lived there for three years, and I really like it because the weather is cool.' Kalimat ini memuat /v/, /θ/, /ð/, dan akhiran -ed — kesempatan bagus untuk menunjukkan pelafalan yang jelas.",
+    "tables": [
+      {
+        "title": "Minimal pairs untuk latihan",
+        "headers": ["Bunyi", "Kata 1", "Kata 2", "Contoh kalimat"],
+        "rows": [
+          ["/θ/ vs /t/", "three", "tree", "There are three trees in the garden."],
+          ["/ð/ vs /d/", "they", "day", "They came on the same day."],
+          ["/v/ vs /f/", "van", "fan", "The van carried a big fan."],
+          ["/ʃ/ vs /s/", "ship", "sip", "Take a sip on the ship."],
+          ["/ɪ/ vs /iː/", "ship", "sheep", "The sheep is on the ship."],
+          ["/ʊ/ vs /uː/", "full", "fool", "Don't be a fool; the bus is full."],
+          ["/ɪ/ vs /iː/", "live", "leave", "I live here, but I'll leave soon."]
+        ]
+      },
+      {
+        "title": "Cara membaca akhiran -s dan -ed",
+        "headers": ["Akhiran", "Dibaca", "Setelah bunyi", "Contoh"],
+        "rows": [
+          ["-s/-es", "/s/", "p, t, k, f (tak bersuara)", "books, works, laughs"],
+          ["-s/-es", "/z/", "vokal & konsonan bersuara", "dogs, plays, lives"],
+          ["-s/-es", "/ɪz/", "s, z, ʃ, tʃ, dʒ", "buses, watches, changes"],
+          ["-ed", "/t/", "p, k, s, ʃ, tʃ, f (tak bersuara)", "stopped, worked, watched"],
+          ["-ed", "/d/", "vokal & konsonan bersuara", "played, lived, cleaned"],
+          ["-ed", "/ɪd/", "t, d", "wanted, needed, visited"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mengucapkan 'the' sebagai /də/ dan 'think' sebagai /tɪŋk/.",
+        "correction": "the /ðə/, think /θɪŋk/ — ujung lidah di antara gigi.",
+        "note": "Bahasa Indonesia tidak punya bunyi 'th', sehingga diganti /d/ atau /t/."
+      },
+      {
+        "mistake": "Mengucapkan 'very' sebagai 'fery' atau 'pery'.",
+        "correction": "very /ˈveri/ — gigi atas menyentuh bibir bawah dan pita suara bergetar.",
+        "note": "Dalam banyak daerah di Indonesia, huruf v dibaca seperti f."
+      },
+      {
+        "mistake": "Menghilangkan akhiran: 'Yesterday I walk to school' (terdengar), 'She like it'.",
+        "correction": "Yesterday I walked /wɔːkt/ to school. She likes /laɪks/ it.",
+        "note": "Kata Bahasa Indonesia jarang berakhir dengan gugus konsonan, sehingga bunyi akhir sering 'tertelan'."
+      },
+      {
+        "mistake": "Membaca semua -ed sebagai /ed/: 'play-ed', 'stop-ed'.",
+        "correction": "played /pleɪd/, stopped /stɒpt/ — satu suku kata.",
+        "note": "Pengaruh membaca sesuai tulisan, seperti dalam Bahasa Indonesia."
+      }
+    ],
+    "strategy": "1. Pilih satu bunyi sulit per hari (misalnya /θ/).\n2. Lihat posisi mulut Anda di cermin saat mengucapkan.\n3. Latih minimal pairs secara bergantian: three-tree, three-tree, lalu dalam kalimat.\n4. Rekam suara Anda dan bandingkan dengan contoh penutur asli (kamus online punya audio).\n5. Untuk -s dan -ed, baca keras-keras teks pendek dan lebih-lebihkan bunyi akhir di awal latihan.\n6. Jangan menghafal aksen; fokus pada kejelasan.",
+    "guidedPractice": [
+      {
+        "prompt": "Ucapkan 5 kali dengan cermin: 'think — thank — three — health — month'.",
+        "hint": "Ujung lidah terlihat sedikit di antara gigi. Tidak ada getaran suara."
+      },
+      {
+        "prompt": "Bagaimana membaca -ed pada: worked, played, wanted?",
+        "hint": "worked /t/, played /d/, wanted /ɪd/."
+      },
+      {
+        "prompt": "Ucapkan pasangan ini dan minta teman menebak mana yang Anda ucapkan: ship / sheep, full / fool.",
+        "hint": "Vokal panjang: bibir lebih tegang dan bunyi lebih lama."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Baca keras kalimat: 'They thought the weather was very fine on Thursday.' Rekam dan dengarkan ulang.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 10 kata kerja beraturan dan kelompokkan menurut bunyi -ed (/t/, /d/, /ɪd/). Ucapkan semuanya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban 1 menit untuk 'Describe your hometown'. Dengarkan ulang dan catat setiap kata dengan /θ/, /ð/, /v/, /ʃ/, -s, atau -ed yang kurang jelas. Rekam ulang.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Bunyi /θ/, /ð/, /v/, dan /ʃ/ sering diganti /t/, /d/, /f/, dan /s/ oleh penutur Indonesia. Bedakan juga vokal panjang dan pendek (ship/sheep). Akhiran -s dibaca /s/, /z/, atau /ɪz/, dan -ed dibaca /t/, /d/, atau /ɪd/. Latihan minimal pairs melatih telinga dan mulut sekaligus. Tujuannya kejelasan, bukan aksen asli.",
+    "checklist": [
+      "Saya bisa mengucapkan /θ/ dan /ð/ dengan lidah di antara gigi",
+      "Saya bisa membedakan /v/ dan /f/",
+      "Saya bisa membedakan vokal panjang dan pendek dalam minimal pairs",
+      "Saya bisa membaca akhiran -s dan -ed dengan benar"
+    ],
+    "applicationTask": "Selama 7 hari, latih satu minimal pair per hari (5 menit). Hari ke-7, rekam diri Anda membaca semua contoh kalimat dari tabel minimal pairs dan bandingkan dengan rekaman hari pertama."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "PRON-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which word begins with the sound /θ/?" },
+      "options": [
+        { "id": "A", "text": "this" },
+        { "id": "B", "text": "think" },
+        { "id": "C", "text": "tank" },
+        { "id": "D", "text": "sink" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Think' diawali /θ/ (tanpa getaran). 'This' diawali /ð/ (bergetar).",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "How is the '-ed' in 'wanted' pronounced?" },
+      "options": [
+        { "id": "A", "text": "/t/" },
+        { "id": "B", "text": "/d/" },
+        { "id": "C", "text": "/ɪd/" },
+        { "id": "D", "text": "It is silent." }
+      ],
+      "answerKey": "C",
+      "explanation": "-ed dibaca /ɪd/ hanya setelah bunyi t atau d: wanted, needed.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-001-Q3",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which word has the same '-ed' sound as 'watched' (/t/)?" },
+      "options": [
+        { "id": "A", "text": "played" },
+        { "id": "B", "text": "visited" },
+        { "id": "C", "text": "stopped" },
+        { "id": "D", "text": "cleaned" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Stopped' berakhir bunyi tak bersuara /p/ → -ed dibaca /t/, sama seperti 'watched'.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which pair is a minimal pair with a long/short vowel difference?" },
+      "options": [
+        { "id": "A", "text": "sit / seat" },
+        { "id": "B", "text": "sit / sat" },
+        { "id": "C", "text": "sit / sits" },
+        { "id": "D", "text": "sit / sitting" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Sit' /ɪ/ pendek dan 'seat' /iː/ panjang hanya berbeda panjang vokal.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "In IELTS Speaking, you must have a British or American accent to get a good score.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Penguji menilai seberapa mudah Anda dipahami, bukan aksen tertentu.",
+      "topics": ["pronunciation", "test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-001-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "How is the '-es' in 'watches' pronounced? Write the sound in IPA.",
+        "instructions": "Tulis simbol bunyi, misalnya /s/."
+      },
+      "answerKey": "/ɪz/",
+      "acceptedAnswers": ["ɪz", "/iz/", "iz", "/əz/"],
+      "explanation": "Setelah bunyi /tʃ/, akhiran -es dibaca /ɪz/ dan menambah satu suku kata.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "How do you make the /v/ sound in 'very'?" },
+      "options": [
+        { "id": "A", "text": "Both lips close together, no voice" },
+        { "id": "B", "text": "Top teeth touch the lower lip, with voice" },
+        { "id": "C", "text": "Tongue between the teeth, no voice" },
+        { "id": "D", "text": "Tongue touches the roof of the mouth" }
+      ],
+      "answerKey": "B",
+      "explanation": "/v/ dibuat dengan gigi atas menyentuh bibir bawah dan pita suara bergetar.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

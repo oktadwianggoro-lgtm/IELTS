@@ -1,0 +1,242 @@
+{
+  "code": "STARTER-WRITING-002",
+  "coursePathCode": "PATH-STARTER",
+  "moduleCode": "STARTER-WRITING",
+  "title": "Menulis Paragraf Pendek tentang Diri Sendiri",
+  "level": "STARTER",
+  "skill": "WRITING",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["STARTER-WRITING-001"],
+  "topics": ["personal-information"],
+  "objectives": [
+    "Menulis paragraf 3-5 kalimat tentang diri sendiri",
+    "Memakai huruf kapital dan titik dengan benar",
+    "Menggabungkan dua ide dengan 'and' dan 'but'",
+    "Memeriksa paragraf sendiri dengan checklist sederhana"
+  ],
+  "content": {
+    "explanationId": "Paragraf adalah sekelompok kalimat yang membahas **satu topik**. Di level ini, Anda akan menulis paragraf 3-5 kalimat tentang diri sendiri: nama, asal, pekerjaan atau sekolah, keluarga, dan hobi. Paragraf pendek yang rapi dan benar jauh lebih baik daripada paragraf panjang yang penuh kesalahan.\n\n**Huruf kapital (capital letters)** wajib dipakai di:\n- awal setiap kalimat: My name is...\n- kata 'I' (selalu kapital, di mana pun posisinya)\n- nama orang, kota, negara, bahasa, dan kebangsaan: Rina, Surabaya, Indonesia, English, Indonesian\n- nama hari dan bulan: Monday, July\nSetiap kalimat diakhiri dengan **titik (.)**. Jangan menulis semua kalimat dalam satu baris panjang tanpa titik.\n\n**And dan but** membantu kalimat Anda terdengar lebih alami. **And** menambahkan informasi yang sejalan: 'I like music, and I play the guitar.' **But** menunjukkan perbedaan atau kontras: 'I like football, but I don't play it.' Jangan menggabungkan terlalu banyak ide dengan 'and' dalam satu kalimat; dua ide per kalimat sudah cukup.\n\nStruktur sederhana untuk paragraf tentang diri sendiri:\n1. Kalimat pembuka: nama dan asal.\n2. Pekerjaan atau sekolah.\n3. Keluarga atau tempat tinggal.\n4. Hobi (gunakan and/but).\n5. Kalimat penutup singkat (opsional).\n\nKeterampilan ini adalah dasar untuk IELTS Writing. Penguji menilai apakah kalimat Anda lengkap, tanda baca benar, dan ide terhubung. Kebiasaan menulis kapital dan titik yang benar sejak awal akan sangat membantu nanti.",
+    "coreConcept": "A short paragraph = 3-5 sentences about ONE topic.\n- Start every sentence with a capital letter; end it with a full stop (.)\n- Always capitalise: I, names, cities, countries, languages, days, months\n- and = add a similar idea: I live in Bogor, and I study at a high school.\n- but = show a contrast: I like cooking, but I am not very good at it.\nPattern: name/origin → job/school → family/home → hobby (and/but) → short ending.",
+    "examples": [
+      {
+        "correct": "My name is Andi. I am from Makassar.",
+        "incorrect": "my name is andi i am from makassar",
+        "reason": "Awal kalimat, 'I', nama orang, dan nama kota harus kapital. Setiap kalimat diakhiri titik."
+      },
+      {
+        "correct": "I speak Indonesian and English.",
+        "incorrect": "I speak indonesian and english.",
+        "reason": "Nama bahasa selalu ditulis dengan huruf kapital dalam Bahasa Inggris."
+      },
+      {
+        "correct": "I like swimming, but I don't swim very often.",
+        "incorrect": "I like swimming, and I don't swim very often.",
+        "reason": "Dua ide ini berlawanan (suka tetapi jarang), jadi pakai 'but'."
+      },
+      {
+        "correct": "I have two brothers. They are students.",
+        "incorrect": "I have two brothers they are students and they live in Jakarta and they like games.",
+        "reason": "Kalimat yang terlalu panjang tanpa titik sulit dibaca. Pisahkan menjadi kalimat pendek."
+      },
+      {
+        "correct": "On Sundays, I play badminton with my friends.",
+        "incorrect": "On sundays, i play badminton with my friends.",
+        "reason": "Nama hari dan kata 'I' selalu kapital."
+      }
+    ],
+    "realWorldExample": "Saat mendaftar program pertukaran pelajar atau membuat profil di situs kerja, Anda sering diminta menulis 'About me' singkat: 'My name is Dewi. I am 22 years old, and I live in Yogyakarta. I work in a small hotel. I like reading, but I don't have much free time.'",
+    "ieltsExample": "Di IELTS General Training Writing Task 1 (surat), Anda sering perlu memperkenalkan diri dalam 1-2 kalimat: 'My name is Budi Santoso, and I am a student in your evening English class.' Kalimat yang lengkap dengan kapital dan titik yang benar menunjukkan kontrol grammar yang baik.",
+    "tables": [
+      {
+        "title": "Kapan memakai huruf kapital",
+        "headers": ["Jenis kata", "Contoh benar", "Contoh salah"],
+        "rows": [
+          ["Awal kalimat", "My sister is a nurse.", "my sister is a nurse."],
+          ["Kata 'I'", "Yesterday I was busy.", "Yesterday i was busy."],
+          ["Nama orang", "Rudi, Siti", "rudi, siti"],
+          ["Kota dan negara", "Medan, Indonesia", "medan, indonesia"],
+          ["Bahasa dan kebangsaan", "English, Indonesian", "english, indonesian"],
+          ["Hari dan bulan", "Monday, August", "monday, august"]
+        ]
+      },
+      {
+        "title": "Kerangka paragraf 'About me'",
+        "headers": ["Kalimat", "Isi", "Contoh"],
+        "rows": [
+          ["1", "Nama dan asal", "My name is Fitri, and I am from Padang."],
+          ["2", "Sekolah/pekerjaan", "I am a student at a university in Jakarta."],
+          ["3", "Keluarga/tempat tinggal", "I live with my aunt and my cousin."],
+          ["4", "Hobi (and/but)", "I love cooking, but I don't cook every day."],
+          ["5", "Penutup", "I want to study in Australia next year."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'i' kecil: 'Every day i go to school.'",
+        "correction": "Every day I go to school.",
+        "note": "Dalam Bahasa Indonesia 'saya' tidak selalu kapital, tetapi 'I' dalam Bahasa Inggris SELALU kapital."
+      },
+      {
+        "mistake": "Menulis nama bahasa/kebangsaan dengan huruf kecil: 'I speak english.'",
+        "correction": "I speak English.",
+        "note": "Dalam Bahasa Indonesia 'bahasa inggris' kadang ditulis kecil, tetapi dalam Bahasa Inggris wajib kapital."
+      },
+      {
+        "mistake": "Kalimat sangat panjang dengan banyak koma dan tanpa titik (run-on): 'I am Rina, I live in Bali, I like music, I am a student.'",
+        "correction": "I am Rina, and I live in Bali. I am a student, and I like music.",
+        "note": "Koma tidak boleh menggabungkan dua kalimat lengkap. Pakai titik atau 'and/but'."
+      },
+      {
+        "mistake": "Memakai 'but' tanpa ada kontras: 'I like tea, but I like coffee.'",
+        "correction": "I like tea, and I like coffee. / I like tea, but I don't like coffee.",
+        "note": "'But' hanya untuk ide yang berlawanan."
+      }
+    ],
+    "strategy": "Langkah menulis paragraf 'About me':\n1. Tulis 5 kata kunci dulu: nama, kota, pekerjaan/sekolah, keluarga, hobi.\n2. Ubah setiap kata kunci menjadi satu kalimat pendek.\n3. Gabungkan dua kalimat yang cocok dengan 'and' atau 'but' (minimal satu kali masing-masing).\n4. Baca ulang dan cek: kapital di awal kalimat, 'I', nama; titik di akhir setiap kalimat.\n5. Hitung kalimat: 3-5 kalimat sudah cukup.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki kapital dan titik: 'my name is joko i live in semarang'",
+        "hint": "Ada 2 kalimat. Perhatikan 'my', 'joko', 'i', 'semarang'."
+      },
+      {
+        "prompt": "Gabungkan dengan 'and' atau 'but': 'I like football.' + 'I play every Saturday.'",
+        "hint": "Apakah kedua ide sejalan atau berlawanan?"
+      },
+      {
+        "prompt": "Gabungkan dengan 'and' atau 'but': 'My house is small.' + 'It is very comfortable.'",
+        "hint": "Kecil vs nyaman: ada kontras."
+      },
+      {
+        "prompt": "Tulis kalimat pertama paragraf Anda: nama dan asal dalam satu kalimat dengan 'and'.",
+        "hint": "My name is ..., and I am from ...."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis paragraf 3 kalimat tentang diri Anda (nama, asal, sekolah/pekerjaan).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 5 kalimat tentang diri Anda dengan minimal satu 'and' dan satu 'but'.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 5 kalimat tentang seorang teman atau anggota keluarga (pakai he/she). Periksa akhiran -s pada kata kerja.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Paragraf pendek berisi 3-5 kalimat tentang satu topik. Setiap kalimat dimulai dengan huruf kapital dan diakhiri titik. Kata 'I', nama, kota, negara, bahasa, hari, dan bulan selalu kapital. Gunakan 'and' untuk menambah ide yang sejalan dan 'but' untuk ide yang berlawanan.",
+    "checklist": [
+      "Saya bisa menulis paragraf 3-5 kalimat tentang diri saya",
+      "Saya selalu memakai huruf kapital di awal kalimat, untuk 'I', dan untuk nama",
+      "Saya mengakhiri setiap kalimat dengan titik",
+      "Saya bisa memakai 'and' dan 'but' dengan tepat"
+    ],
+    "applicationTask": "Tulis paragraf 'About me' (4-5 kalimat) seolah-olah untuk profil kelas online. Lalu tukar dengan teman atau periksa sendiri memakai checklist: kapital, titik, and, but. Tulis ulang versi yang sudah diperbaiki."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STARTER-WRITING-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which sentence uses capital letters correctly?" },
+      "options": [
+        { "id": "A", "text": "i live in bandung, indonesia." },
+        { "id": "B", "text": "I live in bandung, Indonesia." },
+        { "id": "C", "text": "I live in Bandung, Indonesia." },
+        { "id": "D", "text": "I Live In Bandung, Indonesia." }
+      ],
+      "answerKey": "C",
+      "explanation": "'I', nama kota (Bandung), dan nama negara (Indonesia) harus kapital. Kata biasa seperti 'live' tidak kapital.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-WRITING-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "I like dancing, ____ I am not very good at it.",
+        "instructions": "Isi dengan 'and' atau 'but'."
+      },
+      "answerKey": "but",
+      "explanation": "Suka menari tetapi tidak pandai: dua ide berlawanan → 'but'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-WRITING-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "I am a teacher, ____ I work in a primary school.",
+        "instructions": "Isi dengan 'and' atau 'but'."
+      },
+      "answerKey": "and",
+      "explanation": "Informasi kedua menambah informasi pertama (sejalan) → 'and'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-WRITING-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Correct the capital letters: \"my friend speaks english and japanese.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My friend speaks English and Japanese.",
+      "acceptedAnswers": ["My friend speaks English and Japanese"],
+      "explanation": "Awal kalimat (My) dan nama bahasa (English, Japanese) harus kapital.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-WRITING-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix this run-on sentence by making TWO sentences: \"I am Rudi I am 20 years old.\"",
+        "instructions": "Tambahkan tanda baca yang benar."
+      },
+      "answerKey": "I am Rudi. I am 20 years old.",
+      "acceptedAnswers": ["I am Rudi. I am 20 years old", "I'm Rudi. I'm 20 years old.", "I am Rudi. I'm 20 years old."],
+      "explanation": "Dua kalimat lengkap harus dipisah dengan titik, dan kalimat kedua dimulai dengan huruf kapital.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-WRITING-002-Q6",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the sentences in a logical order to make a paragraph: (A) In my free time, I play the guitar. (B) My name is Tono, and I am from Malang. (C) I am a student at a vocational school.",
+        "instructions": "Tulis urutan huruf, mis. A, B, C."
+      },
+      "answerKey": "B, C, A",
+      "acceptedAnswers": ["BCA", "B C A", "B,C,A", "B-C-A"],
+      "explanation": "Mulai dengan nama dan asal (B), lalu sekolah (C), lalu hobi (A).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-WRITING-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence uses 'but' correctly?" },
+      "options": [
+        { "id": "A", "text": "I like rice, but I eat it every day." },
+        { "id": "B", "text": "My room is small, but it is clean." },
+        { "id": "C", "text": "I have a cat, but it is black." },
+        { "id": "D", "text": "I live in Solo, but I study in Solo." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Small' dan 'clean' membuat kontras (kecil, tetapi bersih). Pilihan lain tidak memiliki ide yang berlawanan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "code": "A2-LIST-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-LISTENING",
+  "title": "Form, Note, dan Table Completion: Ejaan, Angka, dan Batas Kata",
+  "level": "A2",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["everyday-services", "test-strategy"],
+  "objectives": [
+    "Memahami format soal form, note, dan table completion di IELTS Listening",
+    "Menuliskan nama yang dieja, nomor telepon, tanggal, harga, dan kode pos dengan akurat",
+    "Mematuhi instruksi batas kata seperti 'NO MORE THAN TWO WORDS AND/OR A NUMBER'",
+    "Memprediksi jenis jawaban (angka, nama, kata benda) sebelum rekaman diputar"
+  ],
+  "content": {
+    "explanationId": "Section 1 IELTS Listening hampir selalu berupa percakapan sehari-hari — misalnya seseorang menelepon untuk memesan hotel, mendaftar kursus, atau melaporkan barang hilang — dan soalnya biasanya **form completion** (mengisi formulir), **note completion** (melengkapi catatan), atau **table completion** (melengkapi tabel). Ini adalah bagian yang paling 'mudah' sehingga Anda harus mengincar nilai hampir sempurna di sini. Kesalahan yang paling sering bukan karena tidak paham, tetapi karena **ejaan salah, angka salah, atau melanggar batas kata**.\n\n**Batas kata (word limit)** wajib dipatuhi. Jika instruksinya 'NO MORE THAN TWO WORDS', jawaban tiga kata otomatis salah walaupun isinya benar. Contoh:\n- 'ONE WORD ONLY' → hanya satu kata.\n- 'NO MORE THAN TWO WORDS' → satu atau dua kata.\n- 'NO MORE THAN TWO WORDS AND/OR A NUMBER' → misalnya 'Green Street', '25', 'Flat 25', dan '25 Green Street' (dua kata + satu angka) semuanya boleh; tetapi '25 Green Street North' (tiga kata) tidak boleh.\nAngka ditulis dengan digit dihitung sebagai 'a number', bukan kata. Kata yang ditulis dengan tanda hubung (mis. 'part-time') dihitung satu kata.\n\n**Ejaan dan angka** adalah jebakan klasik:\n- Nama sering dieja huruf per huruf. Waspadai huruf yang mirip bunyinya: A/E/I, G/J, B/V, M/N, dan 'double' ('double L' = LL).\n- Angka nol bisa diucapkan 'oh' ('oh-seven-seven' = 077).\n- Angka 13 vs 30, 14 vs 40, 15 vs 50 dibedakan dari tekanan suku kata: thir-TEEN vs THIR-ty.\n- Pembicara sering **mengoreksi diri**: 'It's on the 15th… sorry, no, the 16th.' Jawaban yang benar adalah informasi terakhir.\n\n**Prediksi** adalah kunci. Sebelum rekaman dimulai, Anda diberi waktu membaca soal. Gunakan untuk menebak jenis jawaban: apakah setelah 'Postcode:' pasti kombinasi huruf dan angka? Apakah setelah 'Cost: £' pasti angka? Apakah setelah 'a' dibutuhkan kata benda tunggal? Dengan prediksi, telinga Anda sudah siap menangkap informasi yang tepat.",
+    "coreConcept": "Before listening: read the instructions and underline the word limit; predict the answer type (number, name, noun, date).\n- While listening: answers usually come in the same order as the questions.\n- Watch for spelling (double letters, A/E/I, G/J), numbers (13 vs 30), and self-corrections ('sorry, I mean…').\n- After listening: check spelling, singular/plural, and the word limit. A number in digits does not count as a word.",
+    "examples": [
+      {
+        "correct": "Instruction: NO MORE THAN TWO WORDS. Answer: 'leather bag'",
+        "incorrect": "Answer: 'a black leather bag'",
+        "reason": "Jawaban empat kata melanggar batas dua kata sehingga dinilai salah walaupun informasinya benar."
+      },
+      {
+        "correct": "Speaker: 'My surname is Harrison — H-A-double R-I-S-O-N.' Answer: Harrison",
+        "incorrect": "Answer: Harison",
+        "reason": "'Double R' berarti huruf R ditulis dua kali. Satu huruf yang hilang membuat jawaban salah."
+      },
+      {
+        "correct": "Speaker: 'The class starts on the fourteenth… oh no, sorry, the fifteenth of May.' Answer: 15 May",
+        "incorrect": "Answer: 14 May",
+        "reason": "Pembicara mengoreksi informasinya. Selalu tulis informasi yang terakhir dikonfirmasi."
+      },
+      {
+        "correct": "Speaker: 'It costs thirty pounds.' Answer: 30",
+        "incorrect": "Answer: 13",
+        "reason": "Tekanan pada suku kata pertama (THIR-ty) menandakan 30; thir-TEEN (13) bertekanan di belakang."
+      }
+    ],
+    "realWorldExample": "Saat menelepon bengkel atau klinik di luar negeri, resepsionis akan menanyakan nama, nomor telepon, dan alamat, lalu mengejanya kembali. Kemampuan menangkap ejaan dan angka dengan tepat adalah keterampilan sehari-hari yang sama yang diuji di Section 1.",
+    "ieltsExample": "Contoh formulir (orisinal): 'SPORTS CENTRE MEMBERSHIP — Name: Daniel (1) ____ ; Phone: (2) ____ ; Type of membership: (3) ____ ; Preferred activity: (4) ____ classes'. Instruksi: 'Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.' Prediksi: (1) nama keluarga yang kemungkinan dieja, (2) angka, (3) kata sifat/kata benda seperti 'family' atau 'student', (4) nama aktivitas seperti 'yoga'.",
+    "tables": [
+      {
+        "title": "Membaca instruksi batas kata",
+        "headers": ["Instruksi", "Boleh", "Tidak boleh"],
+        "rows": [
+          ["ONE WORD ONLY", "library", "public library"],
+          ["NO MORE THAN TWO WORDS", "public library", "the public library"],
+          ["ONE WORD AND/OR A NUMBER", "7 / Tuesday / Tuesday 7", "next Tuesday at 7"],
+          ["NO MORE THAN TWO WORDS AND/OR A NUMBER", "Flat 12 / Park Road / 12 Park Road", "12 Park Road North"]
+        ]
+      },
+      {
+        "title": "Jebakan bunyi yang sering muncul",
+        "headers": ["Jenis", "Contoh bunyi", "Cara menulis"],
+        "rows": [
+          ["Huruf ganda", "'double S'", "SS"],
+          ["Nol", "'oh-eight-one'", "081"],
+          ["13 vs 30", "thir-TEEN / THIR-ty", "13 / 30"],
+          ["Tanggal", "'the third of June'", "3 June / June 3"],
+          ["Harga", "'twelve fifty'", "12.50"],
+          ["Huruf mirip", "G (ji) vs J (jei), E (i) vs I (ai)", "dengarkan bunyi vokal dengan cermat"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'E' ketika pembicara menyebut huruf 'I' (bunyi /ai/).",
+        "correction": "Huruf I dibaca /ai/, huruf E dibaca /i:/, huruf A dibaca /ei/.",
+        "note": "Pelajar Indonesia terbiasa dengan nama huruf versi Indonesia (a, e, i). Dalam bahasa Inggris bunyinya berbeda dan sering tertukar."
+      },
+      {
+        "mistake": "Menulis jawaban tiga kata untuk instruksi 'NO MORE THAN TWO WORDS'.",
+        "correction": "Hapus artikel atau kata yang tidak perlu: 'the city museum' → 'city museum'.",
+        "note": "Pelajar ingin menulis 'selengkap mungkin', padahal kelebihan kata membuat jawaban salah."
+      },
+      {
+        "mistake": "Menulis 'appointment' padahal formulir membutuhkan bentuk jamak 'appointments' (mis. 'Number of ____: 2').",
+        "correction": "Periksa apakah kata benda harus tunggal atau jamak dari konteks dan rekaman.",
+        "note": "Bahasa Indonesia tidak menandai jamak dengan -s, sehingga akhiran -s sering terlewat saat mendengar maupun menulis."
+      },
+      {
+        "mistake": "Menuliskan informasi pertama yang didengar walaupun pembicara kemudian mengoreksinya.",
+        "correction": "Tunggu sampai informasi dikonfirmasi ('Yes, that's right', 'So that's…').",
+        "note": "Penulis soal sengaja memasang distractor berupa koreksi diri."
+      }
+    ],
+    "strategy": "1. Baca instruksi dan lingkari batas kata.\n2. Baca semua soal dalam satu bagian; beri label prediksi di samping setiap gap (N = angka, Nm = nama, n = kata benda, d = tanggal).\n3. Perhatikan kata sebelum gap (a/an → tunggal; '£' → angka; 'on' → hari/tanggal).\n4. Saat mendengar, tulis cepat tanpa takut salah ejaan dulu; jawaban muncul berurutan.\n5. Waspadai kata 'sorry', 'actually', 'no, wait' — tanda koreksi.\n6. Setelah bagian selesai, periksa ejaan, jamak/tunggal, dan jumlah kata.\n7. Jangan pernah mengosongkan jawaban — tebakan tidak dikurangi nilai.",
+    "guidedPractice": [
+      {
+        "prompt": "Instruksi: NO MORE THAN TWO WORDS. Anda mendengar 'I'd like a room with a sea view, please.' Formulir: 'Room preference: ____'. Apa jawaban Anda?",
+        "hint": "Dua kata saja: 'sea view'."
+      },
+      {
+        "prompt": "Prediksi jenis jawaban untuk: 'Date of arrival: ____' dan 'Total cost: $____'.",
+        "hint": "Yang pertama tanggal (angka + bulan), yang kedua angka (harga)."
+      },
+      {
+        "prompt": "Anda mendengar: 'My postcode is B-S-seven, three-D-W.' Tuliskan.",
+        "hint": "Gabungkan huruf dan angka: BS7 3DW."
+      },
+      {
+        "prompt": "Anda mendengar: 'The tour leaves at half past nine — no, sorry, quarter to ten.' Waktu yang benar?",
+        "hint": "Koreksi terakhir yang dipakai: 9.45 / 9:45."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Minta teman mengeja 5 nama Inggris (mis. Hughes, Phillips, Matthews) huruf per huruf, lalu tulis tanpa melihat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Latih membedakan 13/30, 14/40, 15/50, 16/60, 17/70, 18/80, 19/90 dengan aplikasi text-to-speech, lalu tulis angka yang Anda dengar.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat formulir sederhana (nama, telepon, alamat, tanggal, alasan kunjungan). Dengarkan video role-play telepon berbahasa Inggris dan isi formulir tersebut dengan batas dua kata per gap.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu latihan Section 1 dengan waktu sebenarnya. Setelah itu, kategorikan setiap kesalahan: ejaan, angka, batas kata, atau tidak mendengar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Form, note, dan table completion menuntut akurasi, bukan pemahaman yang rumit. Baca dan patuhi batas kata, prediksi jenis jawaban, waspadai huruf ganda, angka 13/30, dan koreksi diri pembicara, lalu periksa ejaan serta bentuk tunggal/jamak.",
+    "checklist": [
+      "Saya selalu menandai batas kata sebelum mendengarkan",
+      "Saya bisa memprediksi apakah jawaban berupa angka, nama, atau kata benda",
+      "Saya bisa membedakan bunyi huruf A/E/I dan angka 13/30",
+      "Saya memeriksa ejaan dan bentuk jamak sebelum pindah ke soal berikutnya"
+    ],
+    "applicationTask": "Telepon atau minta teman bermain peran sebagai resepsionis hotel dalam bahasa Inggris. Teman membacakan nama, nomor telepon, tanggal, dan harga; Anda mengisi formulir dengan batas dua kata per gap. Hitung akurasi Anda dan ulangi sampai 100%."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-LIST-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": {
+        "text": "The instructions say 'NO MORE THAN TWO WORDS'. Which answer is acceptable?"
+      },
+      "options": [
+        { "id": "A", "text": "the main entrance" },
+        { "id": "B", "text": "main entrance" },
+        { "id": "C", "text": "at the main entrance" },
+        { "id": "D", "text": "the main front entrance" }
+      ],
+      "answerKey": "B",
+      "explanation": "Hanya 'main entrance' yang terdiri dari dua kata. Opsi lain melebihi batas kata sehingga otomatis salah.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-LIST-001-Q2",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Transcript: 'My family name is Fennell. That's F-E-double N-E-double L.' Write the family name.",
+        "instructions": "Tulis SATU KATA saja."
+      },
+      "answerKey": "Fennell",
+      "acceptedAnswers": ["FENNELL", "fennell"],
+      "explanation": "'Double N' dan 'double L' berarti huruf N dan L masing-masing ditulis dua kali: F-E-N-N-E-L-L.",
+      "topics": ["personal-information"],
+      "wordLimit": 1,
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Transcript: 'The course starts on Monday the twelfth — actually, no, it's been moved to Wednesday the fourteenth.' Complete the form: Start date: ____",
+        "instructions": "Tulis NO MORE THAN TWO WORDS AND/OR A NUMBER."
+      },
+      "answerKey": "Wednesday 14",
+      "acceptedAnswers": ["14", "14th", "Wednesday 14th", "the 14th", "Wednesday the 14th"],
+      "explanation": "Pembicara mengoreksi informasinya ('actually, no'). Tanggal yang benar adalah yang terakhir: Wednesday the 14th.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-001-Q4",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Transcript: 'You can reach me on oh-seven-seven, double four, five-one-six-two.' Write the phone number.",
+        "instructions": "Tulis angka saja."
+      },
+      "answerKey": "07744 5162",
+      "acceptedAnswers": ["077445162", "0774 45162", "07744-5162"],
+      "explanation": "'Oh' = 0, 'double four' = 44. Hasilnya 0-7-7-4-4-5-1-6-2.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Form: 'Ticket price: £____'. What type of answer should you predict?"
+      },
+      "options": [
+        { "id": "A", "text": "A person's name" },
+        { "id": "B", "text": "A day of the week" },
+        { "id": "C", "text": "A number" },
+        { "id": "D", "text": "An adjective" }
+      ],
+      "answerKey": "C",
+      "explanation": "Simbol £ sebelum gap menunjukkan jawabannya pasti angka (harga).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-LIST-001-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: 'For the instruction NO MORE THAN TWO WORDS AND/OR A NUMBER, the answer \"Flat 6\" is acceptable.'",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan aturan batas kata di lesson ini."
+      },
+      "answerKey": "TRUE",
+      "explanation": "'Flat' adalah satu kata dan '6' adalah angka, sehingga masih memenuhi batas 'two words and/or a number'.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-LIST-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Transcript: 'Can I book two tickets for the boat tour? We'd also like to hire some bicycles.' Notes: 'Wants to hire: ____'",
+        "instructions": "Tulis ONE WORD ONLY."
+      },
+      "answerKey": "bicycles",
+      "acceptedAnswers": ["bikes"],
+      "explanation": "Pembicara menyebut 'some bicycles' (jamak). Bentuk jamak harus ditulis lengkap dengan -s dan hanya satu kata.",
+      "topics": ["travel-tourism"],
+      "wordLimit": 1,
+      "estimatedSeconds": 25
+    }
+  ]
+}

@@ -1,8 +1,27 @@
+import {
+  AlertTriangle,
+  BookOpen,
+  CheckCircle2,
+  ClipboardCheck,
+  Clock,
+  Compass,
+  ExternalLink,
+  Globe2,
+  GraduationCap,
+  Lightbulb,
+  ListChecks,
+  PenLine,
+  Sparkles,
+  Table2,
+  Target,
+  XCircle,
+  type LucideIcon,
+} from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
+import { RichText, renderInline } from "@/components/content/rich-text";
 import type { LessonContent } from "@/lib/content/schema";
 import { PEDAGOGICAL_LEVEL_LABEL, SKILL_AREA_LABEL } from "@/lib/content/labels";
+import { cn } from "@/lib/utils";
 import type { PedagogicalLevel, SkillArea } from "@prisma/client";
 
 export type LessonViewData = {
@@ -15,192 +34,376 @@ export type LessonViewData = {
   content: LessonContent;
 };
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+type Tone = "navy" | "teal" | "amber" | "rose" | "green";
+
+const TONE_ICON: Record<Tone, string> = {
+  navy: "bg-brand-navy/10 text-brand-navy",
+  teal: "bg-brand-teal/10 text-brand-teal",
+  amber: "bg-brand-amber/15 text-link-accent",
+  rose: "bg-destructive/10 text-destructive",
+  green: "bg-success/10 text-success",
+};
+
+function Section({
+  id,
+  icon: Icon,
+  title,
+  tone = "navy",
+  children,
+}: {
+  id: string;
+  icon: LucideIcon;
+  title: string;
+  tone?: Tone;
+  children: React.ReactNode;
+}) {
   return (
-    <section className="space-y-2">
-      <h2 className="text-muted-foreground text-sm font-semibold tracking-wide uppercase">
+    <section id={id} aria-labelledby={`${id}-h`} className="scroll-mt-20 space-y-3">
+      <h2 id={`${id}-h`} className="flex items-center gap-2.5 text-base font-semibold">
+        <span
+          className={cn(
+            "flex h-8 w-8 shrink-0 items-center justify-center rounded-lg",
+            TONE_ICON[tone],
+          )}
+        >
+          <Icon className="h-4 w-4" aria-hidden />
+        </span>
         {title}
       </h2>
-      <div className="space-y-2 text-sm">{children}</div>
+      <div className="text-foreground/90 space-y-3 text-[15px] leading-relaxed">{children}</div>
     </section>
   );
 }
 
+function Callout({
+  icon: Icon,
+  label,
+  tone,
+  children,
+}: {
+  icon: LucideIcon;
+  label: string;
+  tone: Tone;
+  children: React.ReactNode;
+}) {
+  const border: Record<Tone, string> = {
+    navy: "border-l-brand-navy bg-brand-navy/5",
+    teal: "border-l-brand-teal bg-brand-teal/5",
+    amber: "border-l-brand-amber bg-brand-amber/10",
+    rose: "border-l-destructive bg-destructive/5",
+    green: "border-l-success bg-success/5",
+  };
+  return (
+    <div className={cn("rounded-r-lg border-l-4 p-4", border[tone])}>
+      <p className="mb-1.5 flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase">
+        <Icon className="h-3.5 w-3.5" aria-hidden /> {label}
+      </p>
+      {children}
+    </div>
+  );
+}
+
+function Lettered({ items }: { items: React.ReactNode[] }) {
+  return (
+    <ol className="space-y-2.5">
+      {items.map((item, i) => (
+        <li key={i} className="flex gap-3">
+          <span
+            aria-hidden
+            className="bg-muted text-muted-foreground mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-xs font-semibold"
+          >
+            {String.fromCharCode(97 + i)}
+          </span>
+          <div className="min-w-0 flex-1">{item}</div>
+        </li>
+      ))}
+    </ol>
+  );
+}
+
+const DIFFICULTY_LABEL = { easy: "Mudah", medium: "Sedang", hard: "Sulit" } as const;
+const DIFFICULTY_CLASS = {
+  easy: "border-success/40 text-success",
+  medium: "border-brand-amber/60 text-link-accent",
+  hard: "border-destructive/40 text-destructive",
+} as const;
+
+function domainOf(url: string) {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return url;
+  }
+}
+
 export function LessonView({ lesson }: { lesson: LessonViewData }) {
   const c = lesson.content;
+
+  const toc = [
+    { id: "penjelasan", label: "Penjelasan" },
+    { id: "konsep", label: "Konsep inti" },
+    { id: "contoh", label: "Contoh" },
+    ...(c.tables?.length ? [{ id: "tabel", label: "Tabel" }] : []),
+    { id: "kesalahan", label: "Kesalahan umum" },
+    { id: "strategi", label: "Strategi" },
+    { id: "latihan", label: "Latihan" },
+    { id: "ringkasan", label: "Ringkasan" },
+    ...(c.references?.length ? [{ id: "referensi", label: "Referensi" }] : []),
+  ];
+
   return (
-    <article className="space-y-6">
-      <header className="space-y-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <Badge variant="secondary">{PEDAGOGICAL_LEVEL_LABEL[lesson.level]}</Badge>
-          <Badge variant="secondary">{SKILL_AREA_LABEL[lesson.skill]}</Badge>
-          {lesson.targetBandRange ? (
-            <Badge variant="outline">{lesson.targetBandRange}</Badge>
-          ) : null}
-          <Badge variant="outline">{lesson.estimatedMinutes} menit</Badge>
+    <article className="space-y-8">
+      {/* Hero */}
+      <header className="relative overflow-hidden rounded-2xl bg-linear-to-br from-[#1e3a6b] to-[#0b756c] p-6 text-white shadow-sm sm:p-8">
+        <div
+          aria-hidden
+          className="pointer-events-none absolute -top-10 -right-10 h-40 w-40 rounded-full bg-white/10"
+        />
+        <div className="relative space-y-3">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <span className="rounded-full bg-white/15 px-2.5 py-1 font-medium">
+              {PEDAGOGICAL_LEVEL_LABEL[lesson.level]}
+            </span>
+            <span className="rounded-full bg-white/15 px-2.5 py-1 font-medium">
+              {SKILL_AREA_LABEL[lesson.skill]}
+            </span>
+            {lesson.targetBandRange ? (
+              <span className="rounded-full bg-white/15 px-2.5 py-1 font-medium">
+                {lesson.targetBandRange}
+              </span>
+            ) : null}
+            <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 font-medium">
+              <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes} menit
+            </span>
+          </div>
+          <h1 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl">
+            {lesson.title}
+          </h1>
         </div>
-        <h1 className="text-2xl font-semibold tracking-tight">{lesson.title}</h1>
       </header>
 
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-base">Learning objectives</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <ul className="list-disc space-y-1 pl-5 text-sm">
-            {lesson.objectives.map((o) => (
-              <li key={o}>{o}</li>
-            ))}
-          </ul>
-        </CardContent>
-      </Card>
+      {/* Objectives */}
+      <div className="bg-card rounded-xl border p-5">
+        <p className="mb-3 flex items-center gap-2 text-sm font-semibold">
+          <Target className="text-brand-teal h-4 w-4" aria-hidden /> Setelah lesson ini, Anda bisa:
+        </p>
+        <ul className="grid gap-2 text-sm sm:grid-cols-1">
+          {lesson.objectives.map((o) => (
+            <li key={o} className="flex items-start gap-2">
+              <CheckCircle2 className="text-success mt-0.5 h-4 w-4 shrink-0" aria-hidden />
+              <span>{o}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
 
-      <Section title="Penjelasan">
-        <p>{c.explanationId}</p>
+      {/* Table of contents */}
+      <nav aria-label="Daftar isi lesson" className="flex flex-wrap gap-2">
+        {toc.map((t, i) => (
+          <a
+            key={t.id}
+            href={`#${t.id}`}
+            className="bg-muted hover:bg-accent text-muted-foreground hover:text-accent-foreground rounded-full px-3 py-1 text-xs font-medium transition-colors"
+          >
+            {i + 1}. {t.label}
+          </a>
+        ))}
+      </nav>
+
+      <Section id="penjelasan" icon={BookOpen} title="Penjelasan">
+        <RichText text={c.explanationId} />
       </Section>
 
-      <Section title="Core concept">
-        <p className="italic">{c.coreConcept}</p>
+      <Section id="konsep" icon={Lightbulb} title="Konsep inti" tone="amber">
+        <Callout icon={Sparkles} label="Core concept" tone="amber">
+          <RichText text={c.coreConcept} />
+        </Callout>
       </Section>
 
-      <Section title="Contoh">
+      <Section id="contoh" icon={PenLine} title="Contoh" tone="teal">
         <div className="space-y-3">
           {c.examples.map((ex, i) => (
-            <div key={i} className="border-border rounded-md border p-3">
-              <p>
-                <span className="text-success font-medium">✓ Benar:</span> {ex.correct}
-              </p>
+            <div key={i} className="overflow-hidden rounded-xl border">
+              <div className="bg-success/5 flex gap-2 px-4 py-2.5">
+                <CheckCircle2 className="text-success mt-0.5 h-4 w-4 shrink-0" aria-label="Benar" />
+                <p className="font-medium">{renderInline(ex.correct, `ex${i}c`)}</p>
+              </div>
               {ex.incorrect ? (
-                <p>
-                  <span className="text-destructive font-medium">✗ Salah:</span> {ex.incorrect}
-                </p>
+                <div className="bg-destructive/5 flex gap-2 border-t px-4 py-2.5">
+                  <XCircle
+                    className="text-destructive mt-0.5 h-4 w-4 shrink-0"
+                    aria-label="Salah"
+                  />
+                  <p className="line-through decoration-1 opacity-80">
+                    {renderInline(ex.incorrect, `ex${i}i`)}
+                  </p>
+                </div>
               ) : null}
-              <p className="text-muted-foreground mt-1">{ex.reason}</p>
+              <p className="text-muted-foreground border-t px-4 py-2.5 text-sm">
+                {renderInline(ex.reason, `ex${i}r`)}
+              </p>
             </div>
           ))}
         </div>
+        {c.realWorldExample ? (
+          <Callout icon={Globe2} label="Dalam kehidupan nyata" tone="teal">
+            <RichText text={c.realWorldExample} />
+          </Callout>
+        ) : null}
+        {c.ieltsExample ? (
+          <Callout icon={GraduationCap} label="Di ujian IELTS" tone="navy">
+            <RichText text={c.ieltsExample} />
+          </Callout>
+        ) : null}
       </Section>
 
       {c.tables?.length ? (
-        <Section title="Tabel">
+        <Section id="tabel" icon={Table2} title="Tabel" tone="navy">
           {c.tables.map((t, i) => (
-            <div key={i} className="overflow-x-auto">
-              <p className="mb-1 font-medium">{t.title}</p>
-              <table className="w-full border-collapse text-xs">
-                <thead>
-                  <tr>
-                    {t.headers.map((h) => (
-                      <th key={h} className="border-border bg-muted border p-1.5 text-left">
-                        {h}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {t.rows.map((row, ri) => (
-                    <tr key={ri}>
-                      {row.map((cell, ci) => (
-                        <td key={ci} className="border-border border p-1.5">
-                          {cell}
-                        </td>
+            <figure key={i} className="space-y-2">
+              <figcaption className="text-sm font-semibold">{t.title}</figcaption>
+              <div className="overflow-x-auto rounded-xl border">
+                <table className="w-full border-collapse text-sm">
+                  <thead>
+                    <tr className="bg-brand-navy text-brand-navy-foreground">
+                      {t.headers.map((h) => (
+                        <th key={h} scope="col" className="px-3 py-2 text-left font-semibold">
+                          {h}
+                        </th>
                       ))}
                     </tr>
-                  ))}
-                </tbody>
-              </table>
+                  </thead>
+                  <tbody>
+                    {t.rows.map((row, ri) => (
+                      <tr key={ri} className="even:bg-muted/50 border-t">
+                        {row.map((cell, ci) => (
+                          <td
+                            key={ci}
+                            className={cn("px-3 py-2 align-top", ci === 0 && "font-medium")}
+                          >
+                            {renderInline(cell, `t${i}-${ri}-${ci}`)}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </figure>
+          ))}
+        </Section>
+      ) : null}
+
+      <Section
+        id="kesalahan"
+        icon={AlertTriangle}
+        title="Kesalahan umum penutur Indonesia"
+        tone="rose"
+      >
+        <Lettered
+          items={c.commonMistakes.map((m, i) => (
+            <div key={i} className="space-y-1">
+              <p className="text-destructive">
+                <span className="font-semibold">✗</span> {renderInline(m.mistake, `m${i}a`)}
+              </p>
+              <p className="text-success">
+                <span className="font-semibold">✓</span> {renderInline(m.correction, `m${i}b`)}
+              </p>
+              {m.note ? (
+                <p className="text-muted-foreground text-sm">{renderInline(m.note, `m${i}c`)}</p>
+              ) : null}
             </div>
           ))}
-        </Section>
-      ) : null}
-
-      <Section title="Kesalahan umum penutur Indonesia">
-        <ul className="space-y-2">
-          {c.commonMistakes.map((m, i) => (
-            <li key={i} className="border-border rounded-md border p-3">
-              <p>
-                <span className="text-destructive font-medium">✗</span> {m.mistake}
-              </p>
-              <p>
-                <span className="text-success font-medium">✓</span> {m.correction}
-              </p>
-              {m.note ? <p className="text-muted-foreground mt-1">{m.note}</p> : null}
-            </li>
-          ))}
-        </ul>
+        />
       </Section>
 
-      <Section title="Strategi">
-        <p>{c.strategy}</p>
+      <Section id="strategi" icon={Compass} title="Strategi" tone="teal">
+        <Callout icon={Compass} label="Langkah praktis" tone="teal">
+          <RichText text={c.strategy} />
+        </Callout>
       </Section>
 
-      <Section title="Guided practice">
-        <ol className="list-decimal space-y-2 pl-5">
-          {c.guidedPractice.map((p, i) => (
-            <li key={i}>
-              {p.prompt}
-              {p.hint ? (
-                <span className="text-muted-foreground block text-xs">Hint: {p.hint}</span>
-              ) : null}
-            </li>
-          ))}
-        </ol>
+      <Section id="latihan" icon={ListChecks} title="Latihan" tone="navy">
+        <div className="grid gap-4 md:grid-cols-2">
+          <div className="space-y-3 rounded-xl border p-4">
+            <p className="text-sm font-semibold">Guided practice (dengan petunjuk)</p>
+            <Lettered
+              items={c.guidedPractice.map((p, i) => (
+                <div key={i}>
+                  <p>{renderInline(p.prompt, `g${i}`)}</p>
+                  {p.hint ? (
+                    <details className="mt-1 text-sm">
+                      <summary className="text-link-accent cursor-pointer font-medium">
+                        Lihat petunjuk
+                      </summary>
+                      <p className="text-muted-foreground mt-1">{renderInline(p.hint, `gh${i}`)}</p>
+                    </details>
+                  ) : null}
+                </div>
+              ))}
+            />
+          </div>
+          <div className="space-y-3 rounded-xl border p-4">
+            <p className="text-sm font-semibold">Independent practice (mandiri)</p>
+            <Lettered
+              items={c.independentPractice.map((p, i) => (
+                <div key={i} className="space-y-1">
+                  <p>{renderInline(p.prompt, `ip${i}`)}</p>
+                  {p.difficulty ? (
+                    <Badge variant="outline" className={DIFFICULTY_CLASS[p.difficulty]}>
+                      {DIFFICULTY_LABEL[p.difficulty]}
+                    </Badge>
+                  ) : null}
+                </div>
+              ))}
+            />
+          </div>
+        </div>
       </Section>
 
-      <Section title="Independent practice">
-        <ol className="list-decimal space-y-2 pl-5">
-          {c.independentPractice.map((p, i) => (
-            <li key={i}>
-              {p.prompt}
-              {p.difficulty ? (
-                <Badge variant="outline" className="ml-2">
-                  {p.difficulty}
-                </Badge>
-              ) : null}
-            </li>
-          ))}
-        </ol>
+      <Section id="ringkasan" icon={ClipboardCheck} title="Ringkasan" tone="green">
+        <div className="bg-success/5 border-success/20 space-y-4 rounded-xl border p-5">
+          <RichText text={c.summary} />
+          <div>
+            <p className="mb-2 text-sm font-semibold">Checklist — Saya sudah bisa…</p>
+            <ul className="space-y-1.5 text-sm">
+              {c.checklist.map((item) => (
+                <li key={item} className="flex items-start gap-2">
+                  <span
+                    aria-hidden
+                    className="border-success/50 mt-0.5 h-4 w-4 shrink-0 rounded border"
+                  />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        {c.applicationTask ? (
+          <Callout icon={PenLine} label="Tugas penerapan" tone="amber">
+            <RichText text={c.applicationTask} />
+          </Callout>
+        ) : null}
       </Section>
-
-      <Separator />
-
-      <Section title="Ringkasan">
-        <p>{c.summary}</p>
-      </Section>
-
-      <Section title="Checklist — Saya sudah bisa…">
-        <ul className="space-y-1">
-          {c.checklist.map((item) => (
-            <li key={item} className="flex items-start gap-2">
-              <span aria-hidden>☐</span>
-              <span>{item}</span>
-            </li>
-          ))}
-        </ul>
-      </Section>
-
-      {c.applicationTask ? (
-        <Section title="Tugas penerapan">
-          <p>{c.applicationTask}</p>
-        </Section>
-      ) : null}
 
       {c.references?.length ? (
-        <Section title="Referensi">
-          <ul className="space-y-1">
+        <Section id="referensi" icon={ExternalLink} title="Referensi resmi" tone="amber">
+          <ol className="marker:text-muted-foreground list-[lower-alpha] space-y-1.5 pl-6">
             {c.references.map((r) => (
-              <li key={r.url} className="text-muted-foreground">
+              <li key={r.url} className="pl-1">
+                {r.label} (
                 <a
                   href={r.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="underline underline-offset-2"
+                  className="text-link-accent font-medium underline-offset-2 hover:underline"
                 >
-                  {r.label}
-                </a>{" "}
-                — diverifikasi {r.verifiedAt}
+                  {domainOf(r.url)}
+                </a>
+                )<span className="text-muted-foreground text-xs"> · dicek {r.verifiedAt}</span>
               </li>
             ))}
-          </ul>
+          </ol>
         </Section>
       ) : null}
     </article>

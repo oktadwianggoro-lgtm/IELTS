@@ -1,0 +1,248 @@
+{
+  "code": "STARTER-SPEAKING-002",
+  "coursePathCode": "PATH-STARTER",
+  "moduleCode": "STARTER-SPEAKING",
+  "title": "Bertanya dan Menjawab Pertanyaan Sederhana (Wh-questions, Do/Does)",
+  "level": "STARTER",
+  "skill": "SPEAKING",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["STARTER-SPEAKING-001"],
+  "topics": ["personal-information"],
+  "objectives": [
+    "Memahami arti kata tanya what, where, when, who, why, how, dan how often",
+    "Membuat pertanyaan present simple dengan do/does",
+    "Menjawab Yes/No questions dengan jawaban pendek yang benar (Yes, I do / No, she doesn't)",
+    "Menjawab Wh-questions dengan kalimat lengkap"
+  ],
+  "content": {
+    "explanationId": "Dalam percakapan, kita tidak hanya menjawab, tetapi juga bertanya. Di IELTS Speaking, examiner yang bertanya, jadi Anda harus **cepat memahami pertanyaan** dan tahu jenis jawaban yang diharapkan. Kata tanya di awal kalimat adalah petunjuk utama: 'Where...?' meminta tempat, 'When...?' meminta waktu, 'Why...?' meminta alasan.\n\nDalam Bahasa Indonesia, kita cukup menambah nada tanya: 'Kamu tinggal di Jakarta?' Dalam Bahasa Inggris, pertanyaan present simple dengan kata kerja biasa **wajib memakai do/does**:\n- I/you/we/they → **do**: 'Do you live in Jakarta?'\n- he/she/it → **does**: 'Does she live in Jakarta?'\nSetelah 'does', kata kerja kembali ke bentuk dasar (tanpa -s): 'Does she **work**?' bukan 'Does she works?'\n\nUntuk Wh-questions, susunannya: **Wh-word + do/does + subject + verb**. Contoh: 'Where do you work?' 'What does your father do?' 'How often do you exercise?' Jika kata kerjanya 'be', tidak perlu do/does: 'Where are you from?' 'What is your name?'\n\nCara menjawab juga penting. Untuk Yes/No questions, jawaban pendek yang benar memakai kata bantu yang sama: 'Do you like tea?' → 'Yes, I do.' / 'No, I don't.' Tetapi di IELTS Speaking, jangan berhenti di jawaban pendek. Tambahkan satu kalimat: 'Yes, I do. I drink it every morning.' Untuk Wh-questions, jawab dengan kalimat lengkap yang memakai kata kerja dari pertanyaan: 'Where do you live?' → 'I live in Depok.'",
+    "coreConcept": "Questions with do/does (present simple):\n- Yes/No: Do/Does + subject + base verb? → Do you like music? Does he work here?\n- Wh-: Wh-word + do/does + subject + base verb? → Where do you study? What does she do?\n- With 'be': no do/does → Where are you from? Is he a doctor?\nShort answers: Yes, I do. / No, I don't. / Yes, she does. / No, she doesn't.\nIn IELTS: short answer + one extra sentence.",
+    "examples": [
+      {
+        "correct": "Do you live with your family?",
+        "incorrect": "You live with your family?",
+        "reason": "Pertanyaan present simple dengan kata kerja biasa perlu 'do' di depan. Hanya mengubah nada adalah gaya Bahasa Indonesia."
+      },
+      {
+        "correct": "Does your sister work in a bank?",
+        "incorrect": "Does your sister works in a bank?",
+        "reason": "Setelah 'does', kata kerja kembali ke bentuk dasar: 'work', bukan 'works'."
+      },
+      {
+        "correct": "Where do you study?",
+        "incorrect": "Where you study?",
+        "reason": "Wh-question tetap butuh 'do/does' setelah kata tanya."
+      },
+      {
+        "correct": "Q: Do you like cooking? A: Yes, I do. I cook dinner on weekends.",
+        "incorrect": "Q: Do you like cooking? A: Yes, I like.",
+        "reason": "Jawaban pendek memakai kata bantu: 'Yes, I do.' Lalu tambahkan satu kalimat detail."
+      },
+      {
+        "correct": "Where are you from?",
+        "incorrect": "Where do you from?",
+        "reason": "Untuk 'be from', tidak memakai 'do'. Pakai 'are'."
+      }
+    ],
+    "realWorldExample": "Di acara perkenalan dengan mahasiswa asing, Anda bisa memulai percakapan: 'Where are you from?' 'What do you study?' 'Do you like Indonesian food?' Lalu menjawab ketika ditanya balik: 'I study accounting. Yes, I do — I love satay!'",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'How often do you use public transport?' Kandidat: 'I use it almost every day. I take the commuter train to my office.' Kata 'how often' meminta frekuensi, jadi jawaban memakai 'every day', 'twice a week', atau 'sometimes'.",
+    "tables": [
+      {
+        "title": "Kata tanya (Wh-words)",
+        "headers": ["Kata tanya", "Meminta", "Contoh pertanyaan", "Contoh jawaban"],
+        "rows": [
+          ["What", "benda/kegiatan", "What do you do in your free time?", "I play football."],
+          ["Where", "tempat", "Where do you live?", "I live in Bekasi."],
+          ["When", "waktu", "When do you get up?", "I get up at 5."],
+          ["Who", "orang", "Who do you live with?", "I live with my parents."],
+          ["Why", "alasan", "Why do you like it?", "Because it's relaxing."],
+          ["How", "cara", "How do you go to work?", "I go by motorbike."],
+          ["How often", "frekuensi", "How often do you read?", "Twice a week."]
+        ]
+      },
+      {
+        "title": "Do / Does: pertanyaan dan jawaban pendek",
+        "headers": ["Subjek", "Pertanyaan", "Yes", "No"],
+        "rows": [
+          ["I / you / we / they", "Do you like tea?", "Yes, I do.", "No, I don't."],
+          ["he / she / it", "Does she like tea?", "Yes, she does.", "No, she doesn't."],
+          ["(be) I", "Are you a student?", "Yes, I am.", "No, I'm not."],
+          ["(be) he / she / it", "Is he your brother?", "Yes, he is.", "No, he isn't."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Bertanya tanpa do/does: 'You like coffee?' / 'Where you work?'",
+        "correction": "Do you like coffee? / Where do you work?",
+        "note": "Bahasa Indonesia hanya memakai intonasi untuk bertanya. Bahasa Inggris butuh kata bantu."
+      },
+      {
+        "mistake": "Menambah -s setelah does: 'Does he likes football?'",
+        "correction": "Does he like football?",
+        "note": "Tanda orang ketiga (-s) sudah 'pindah' ke 'does', jadi kata kerjanya kembali ke bentuk dasar."
+      },
+      {
+        "mistake": "Jawaban pendek dengan kata kerja utama: 'Yes, I like.' / 'No, I not.'",
+        "correction": "Yes, I do. / No, I don't.",
+        "note": "Jawaban pendek mengulang kata bantu (do/does/am/is), bukan kata kerja utama."
+      },
+      {
+        "mistake": "Salah memahami 'What do you do?' sebagai 'Apa yang sedang kamu lakukan?'",
+        "correction": "'What do you do?' = 'Apa pekerjaanmu?' → 'I'm a nurse.' / 'I'm a student.'",
+        "note": "Pertanyaan ini sangat umum di Speaking Part 1 dan menanyakan pekerjaan/studi."
+      }
+    ],
+    "strategy": "Saat mendengar pertanyaan:\n1. Dengarkan kata pertama: Wh-word (minta informasi) atau Do/Does/Are/Is (Yes/No).\n2. Tentukan jenis informasi: tempat, waktu, alasan, frekuensi, orang.\n3. Jawab memakai kata kerja yang sama dengan pertanyaan: 'Where do you work?' → 'I work...'.\n4. Untuk Yes/No: jawaban pendek + satu kalimat detail.\n5. Jika tidak paham, minta diulang: 'Sorry, could you repeat the question, please?'\nSaat membuat pertanyaan: Wh-word → do/does → subject → base verb.",
+    "guidedPractice": [
+      {
+        "prompt": "Buat pertanyaan untuk jawaban ini: 'I live in Bogor.'",
+        "hint": "Jawaban berupa tempat → Where + do + you + live?"
+      },
+      {
+        "prompt": "Buat pertanyaan Yes/No tentang kakak Anda: '(she) play badminton'.",
+        "hint": "She → does; kata kerja tanpa -s."
+      },
+      {
+        "prompt": "Jawab dengan jawaban pendek + 1 kalimat: 'Do you like rainy days?'",
+        "hint": "Yes, I do. / No, I don't. + alasan atau detail."
+      },
+      {
+        "prompt": "Apa jenis informasi yang diminta oleh 'How often do you go to the cinema?'",
+        "hint": "Frekuensi: never, sometimes, once a month..."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 7 pertanyaan untuk teman baru, masing-masing dengan kata tanya berbeda dari tabel.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Jawab 7 pertanyaan itu sendiri secara lisan. Setiap jawaban minimal 1 kalimat lengkap + 1 detail.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Wawancarai satu orang (teman/keluarga) dalam Bahasa Inggris tentang rutinitasnya. Lalu ceritakan kembali dengan he/she: 'She gets up at 6. She doesn't drink coffee.'",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pertanyaan present simple dengan kata kerja biasa memakai do (I/you/we/they) atau does (he/she/it), lalu kata kerja bentuk dasar. Kata tanya menunjukkan jenis informasi yang diminta. Jawab Yes/No dengan jawaban pendek yang benar, lalu tambahkan satu kalimat detail.",
+    "checklist": [
+      "Saya memahami arti what, where, when, who, why, how, dan how often",
+      "Saya bisa membuat pertanyaan dengan do/does dengan urutan yang benar",
+      "Saya tidak menambahkan -s setelah 'does'",
+      "Saya bisa menjawab dengan 'Yes, I do / No, she doesn't' lalu menambah detail"
+    ],
+    "applicationTask": "Mainkan 'interview game' dengan teman atau rekam diri Anda: buat 6 pertanyaan Speaking Part 1 (nama, asal, pekerjaan/studi, rumah, hobi, makanan), tanyakan, lalu jawab masing-masing dengan 2 kalimat. Dengarkan rekaman dan periksa penggunaan do/does."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STARTER-SPEAKING-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct question." },
+      "options": [
+        { "id": "A", "text": "Where you live?" },
+        { "id": "B", "text": "Where do you live?" },
+        { "id": "C", "text": "Where does you live?" },
+        { "id": "D", "text": "Where you do live?" }
+      ],
+      "answerKey": "B",
+      "explanation": "Urutan Wh-question: Where + do + you + live?",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "____ your brother play football?",
+        "instructions": "Isi dengan 'Do' atau 'Does'."
+      },
+      "answerKey": "Does",
+      "acceptedAnswers": ["does"],
+      "explanation": "'Your brother' = he (orang ketiga tunggal) → 'Does'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Does she likes cooking?\"",
+        "instructions": "Tulis pertanyaan yang sudah diperbaiki."
+      },
+      "answerKey": "Does she like cooking?",
+      "acceptedAnswers": ["Does she like cooking"],
+      "explanation": "Setelah 'does', kata kerja memakai bentuk dasar: 'like', bukan 'likes'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "\"Do you like spicy food?\" What is the best short answer?" },
+      "options": [
+        { "id": "A", "text": "Yes, I like." },
+        { "id": "B", "text": "Yes, I do." },
+        { "id": "C", "text": "Yes, I am." },
+        { "id": "D", "text": "Yes, I does." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pertanyaan dengan 'Do you...?' dijawab 'Yes, I do.'",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which answer matches the question \"How often do you go swimming?\"" },
+      "options": [
+        { "id": "A", "text": "At the sports centre." },
+        { "id": "B", "text": "With my cousin." },
+        { "id": "C", "text": "Once a week." },
+        { "id": "D", "text": "Because it's healthy." }
+      ],
+      "answerKey": "C",
+      "explanation": "'How often' meminta frekuensi → 'Once a week'.",
+      "topics": ["health"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the question for this answer: \"She works in a hospital.\" (Use 'Where')",
+        "instructions": "Tulis pertanyaan lengkap."
+      },
+      "answerKey": "Where does she work?",
+      "acceptedAnswers": ["Where does she work"],
+      "explanation": "Subjek 'she' → 'does'; kata kerja kembali ke bentuk dasar 'work'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "The examiner asks: \"What do you do?\" What is the examiner asking about?" },
+      "options": [
+        { "id": "A", "text": "What you are doing right now" },
+        { "id": "B", "text": "Your job or studies" },
+        { "id": "C", "text": "Your hobbies" },
+        { "id": "D", "text": "Your daily routine" }
+      ],
+      "answerKey": "B",
+      "explanation": "'What do you do?' adalah pertanyaan umum tentang pekerjaan atau studi. Jawab: 'I'm a student...' atau 'I work as...'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

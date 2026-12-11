@@ -1,0 +1,254 @@
+{
+  "code": "C1-GRAM-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-GRAMMAR",
+  "title": "Participle Clauses & Advanced Nominalisation for Dense Academic Writing",
+  "level": "C1_ENRICHMENT",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["C1-GRAM-001"],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Mereduksi klausa relatif dan adverbial menjadi participle clauses (-ing, -ed, having + V3) secara akurat",
+    "Menghindari dangling participle (subjek participle tidak sama dengan subjek klausa utama)",
+    "Mengubah rangkaian klausa verbal menjadi frasa nominal (nominalisation) untuk tulisan yang padat dan objektif",
+    "Menyeimbangkan kepadatan dengan keterbacaan agar tulisan tidak berubah menjadi 'noun soup'"
+  ],
+  "content": {
+    "explanationId": "Tulisan akademik bernilai tinggi cenderung **padat informasi**: banyak ide dikemas dalam sedikit kata tanpa kehilangan kejelasan. Dua teknik gramatikal yang paling bertanggung jawab atas kepadatan ini adalah participle clauses dan nominalisation. Keduanya membantu Anda menulis kalimat kompleks yang terasa ringkas — ciri khas band 7 ke atas pada kriteria Grammatical Range and Accuracy.\n\n**Participle clauses** adalah klausa tanpa subjek dan tanpa tense penuh, dibentuk dengan -ing (present participle), -ed/V3 (past participle), atau having + V3 (perfect participle). Fungsinya:\n- Mereduksi relative clause: 'Students who live in dormitories…' → 'Students living in dormitories…'; 'Data which were collected in 2020…' → 'Data collected in 2020…'.\n- Mengganti klausa adverbial (sebab, waktu, cara, hasil): 'Because it lacked funding, the project stalled.' → 'Lacking funding, the project stalled.'\n- Menunjukkan urutan: 'Having reviewed the evidence, the panel recommended…' (review terjadi lebih dulu).\n- Menyatakan hasil/konsekuensi di akhir kalimat: '…prices rose sharply, forcing many families to relocate.'\n\nAturan emas participle clause: **subjek tersirat dari participle harus sama dengan subjek klausa utama**. 'Walking into the lab, the smell of chemicals was overwhelming' salah (dangling participle) karena yang berjalan bukan 'the smell'. Perbaikan: 'Walking into the lab, I noticed an overwhelming smell of chemicals.' Pengecualian terbatas pada ungkapan baku seperti 'Generally speaking', 'Considering…', 'Given…', 'Judging by…'.\n\n**Nominalisation** mengubah kata kerja atau adjektiva menjadi kata benda: decide → decision, fail → failure, available → availability, rise → a rise in. Efeknya: (1) kalimat menjadi lebih objektif karena pelaku bisa disembunyikan; (2) ide yang panjang bisa menjadi subjek kalimat berikutnya, sehingga kohesi meningkat; (3) jumlah klausa berkurang. Bandingkan: 'Because the government cut funding, universities raised fees, and so fewer poor students enrolled.' → 'Government funding cuts led to higher fees and, consequently, lower enrolment among low-income students.'\n\nNamun kepadatan punya batas. Rangkaian kata benda yang terlalu panjang ('the government university funding allocation reduction policy') sulit dibaca dan justru menurunkan skor Coherence. Target yang sehat: campurkan kalimat nominal yang padat dengan kalimat verbal yang lebih ringan, dan pastikan setiap frasa nominal masih bisa diurai oleh pembaca dalam sekali baca.",
+    "coreConcept": "Participle clauses (implied subject = main clause subject):\n- Active, simultaneous: V-ing → 'Facing rising costs, many firms automated.'\n- Passive: V3 → 'Designed for urban use, the vehicle performs poorly off-road.'\n- Prior action: Having + V3 → 'Having analysed the data, the team revised its model.'\n- Result: main clause, + V-ing → 'Wages stagnated, widening inequality.'\nNominalisation:\n- verb → noun: reduce → reduction, expand → expansion, rely → reliance\n- adjective → noun: accessible → accessibility, scarce → scarcity\n- Pattern: The + NOUN + of + NP + VERB (cause/lead to/result in/contribute to) + NP",
+    "examples": [
+      {
+        "correct": "Having secured international funding, the consortium expanded its trials to three continents.",
+        "incorrect": "Having secured international funding, the trials were expanded to three continents.",
+        "reason": "Yang mendapatkan dana adalah 'the consortium', bukan 'the trials'. Subjek klausa utama harus sama dengan pelaku participle — jika tidak, terjadi dangling participle."
+      },
+      {
+        "correct": "Researchers working in remote regions often face logistical constraints.",
+        "incorrect": "Researchers are working in remote regions often face logistical constraints.",
+        "reason": "Reduced relative clause menghapus 'who are', bukan hanya 'who'. Bentuk yang benar: 'Researchers (who are) working…' → 'Researchers working…'."
+      },
+      {
+        "correct": "Many coastal towns rely heavily on tourism, leaving them vulnerable to economic shocks.",
+        "incorrect": "Many coastal towns rely heavily on tourism, it leaves them vulnerable to economic shocks.",
+        "reason": "Dua klausa independen tidak boleh disambung koma saja (comma splice). Participle '-ing' di akhir kalimat adalah cara ringkas menyatakan akibat."
+      },
+      {
+        "correct": "The rapid expansion of private healthcare has raised concerns about equity of access.",
+        "incorrect": "Private healthcare expanded rapidly and this makes people concerned because access might not be equal.",
+        "reason": "Nominalisation ('expansion', 'equity of access') memadatkan dua klausa sebab-akibat menjadi satu kalimat yang objektif dan akademik."
+      },
+      {
+        "correct": "A decline in public trust followed the disclosure of the data breach.",
+        "incorrect": "The public trust declining disclosure breach data followed.",
+        "reason": "Nominalisation tetap butuh struktur yang jelas (the + noun + of + NP). Menumpuk kata benda tanpa preposisi menghasilkan 'noun soup' yang tidak terbaca."
+      }
+    ],
+    "realWorldExample": "Abstrak jurnal ilmiah hampir selalu memakai kedua teknik ini: 'Drawing on survey data from 2,000 households, this study examines the relationship between broadband availability and rural employment. The findings suggest that improved connectivity contributes to a modest increase in self-employment.' Perhatikan participle pembuka ('Drawing on…') dan nominalisation ('availability', 'connectivity', 'increase').",
+    "ieltsExample": "Writing Task 2, paragraf body tentang urbanisasi: 'Attracted by higher wages, millions of young people migrate to cities each year, placing considerable strain on housing and transport. The resulting overcrowding, combined with a scarcity of affordable accommodation, has pushed many into informal settlements.' Dua participle clause dan tiga nominalisation menghasilkan paragraf padat yang tetap mudah diikuti.",
+    "tables": [
+      {
+        "title": "Dari klausa penuh ke participle clause",
+        "headers": ["Klausa penuh", "Participle clause", "Fungsi"],
+        "rows": [
+          ["Because the city lacked green space, it…", "Lacking green space, the city…", "Sebab (aktif)"],
+          ["The policy, which was introduced in 2019, …", "The policy, introduced in 2019, …", "Relative clause pasif"],
+          ["After the panel had reviewed the bids, it…", "Having reviewed the bids, the panel…", "Urutan waktu"],
+          ["…prices rose, and this forced families to move.", "…prices rose, forcing families to move.", "Akibat"],
+          ["Although it was criticised, the plan…", "Although criticised, the plan…", "Konsesi (dengan konjungsi)"]
+        ]
+      },
+      {
+        "title": "Nominalisation yang sering dibutuhkan di IELTS",
+        "headers": ["Verb/Adjective", "Noun", "Frasa contoh"],
+        "rows": [
+          ["rely", "reliance", "an over-reliance on fossil fuels"],
+          ["deteriorate", "deterioration", "the deterioration of air quality"],
+          ["available", "availability", "the availability of affordable housing"],
+          ["implement", "implementation", "the implementation of stricter regulations"],
+          ["vulnerable", "vulnerability", "the vulnerability of low-income groups"],
+          ["emerge", "emergence", "the emergence of remote work"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "After finished the experiment, the students wrote a report.",
+        "correction": "After finishing the experiment, the students wrote a report. / Having finished the experiment, the students…",
+        "note": "Setelah preposisi 'after/before/since', gunakan V-ing. Pelajar Indonesia sering memakai V3 karena 'setelah selesai' terasa lampau."
+      },
+      {
+        "mistake": "Being a developing country, the government of Indonesia must prioritise infrastructure.",
+        "correction": "As Indonesia is a developing country, its government must prioritise infrastructure.",
+        "note": "Dangling participle: yang 'a developing country' adalah Indonesia, bukan 'the government'. Jika subjeknya berbeda, gunakan klausa penuh."
+      },
+      {
+        "mistake": "The increasing of crime rate is caused by the decreasing of police number.",
+        "correction": "The rise in crime is attributable to the reduction in police numbers.",
+        "note": "Hindari 'the + V-ing + of' jika ada noun yang lebih alami (increase → rise/increase in). Perhatikan preposisi: an increase IN, a reduction IN, the effect OF."
+      },
+      {
+        "mistake": "Government education policy implementation evaluation results show…",
+        "correction": "An evaluation of how the government's education policy has been implemented shows…",
+        "note": "Menumpuk kata benda tanpa preposisi (noun soup) mirip struktur Bahasa Indonesia ('hasil evaluasi implementasi kebijakan…') tetapi sangat sulit dibaca dalam Bahasa Inggris."
+      }
+    ],
+    "strategy": "1. Setelah menulis draf paragraf, cari kalimat yang dihubungkan 'and this', 'which was/were', 'because it', 'after it had'. Itu kandidat participle clause.\n2. Sebelum mereduksi, tanyakan: 'Siapa pelaku participle ini?' Jika berbeda dengan subjek klausa utama, JANGAN reduksi.\n3. Cari pasangan kalimat sebab-akibat. Ubah klausa sebab menjadi frasa nominal yang bisa menjadi subjek ('The closure of local factories led to…').\n4. Pakai nominalisation sebagai 'jembatan' antar kalimat: akhiri kalimat dengan sebuah proses, mulai kalimat berikutnya dengan nominal dari proses itu ('…wages fell. This decline…').\n5. Baca ulang keras-keras. Jika satu frasa nominal lebih dari 6-7 kata tanpa preposisi, uraikan kembali.",
+    "guidedPractice": [
+      {
+        "prompt": "Reduksi: 'Students who are enrolled in part-time courses often struggle to access support services.'",
+        "hint": "Hapus 'who are' → Students enrolled in…"
+      },
+      {
+        "prompt": "Gabungkan dengan perfect participle: 'The government consulted experts. Then it revised the curriculum.'",
+        "hint": "Having consulted experts, the government…"
+      },
+      {
+        "prompt": "Nominalisasikan: 'Because people consume more meat, forests are cleared faster.'",
+        "hint": "Rising meat consumption has accelerated…/has led to faster…"
+      },
+      {
+        "prompt": "Perbaiki dangling participle: 'Built in the 1960s, residents complain that the flats are poorly insulated.'",
+        "hint": "Yang dibangun adalah 'the flats', jadi jadikan itu subjek klausa utama."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ubah tiga relative clause dari esai Anda menjadi reduced participle clauses.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis ulang paragraf berikut dengan minimal tiga nominalisation: 'Cities grew quickly. Because of this, traffic got worse and the air became dirtier. People became ill more often.'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 150 kata tentang dampak otomasi terhadap lapangan kerja. Gunakan dua participle clause dengan fungsi berbeda dan minimal empat nominalisation, lalu periksa sendiri apakah ada dangling participle.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Participle clauses (-ing, V3, having + V3) dan nominalisation membuat tulisan akademik padat dan objektif. Pastikan subjek participle sama dengan subjek klausa utama, gunakan preposisi yang benar setelah noun hasil nominalisasi, dan jaga keseimbangan agar kepadatan tidak mengorbankan keterbacaan.",
+    "checklist": [
+      "Saya bisa mereduksi relative clause aktif dan pasif menjadi participle clause",
+      "Saya bisa memakai having + V3 untuk tindakan yang terjadi lebih dulu",
+      "Saya bisa mendeteksi dan memperbaiki dangling participle",
+      "Saya bisa mengubah klausa sebab-akibat menjadi frasa nominal dengan preposisi yang tepat",
+      "Saya bisa menghindari 'noun soup' yang sulit dibaca"
+    ],
+    "applicationTask": "Pilih satu paragraf body dari esai Task 2 Anda (minimal 120 kata). Hitung jumlah klausa. Tulis ulang dengan participle clauses dan nominalisation sehingga jumlah kata berkurang 15-20% tanpa kehilangan satu ide pun. Lalu cek: apakah ada dangling participle? apakah ada frasa nominal lebih dari 7 kata?"
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence contains a dangling participle?" },
+      "options": [
+        { "id": "A", "text": "Having reviewed the literature, the authors identified three research gaps." },
+        { "id": "B", "text": "Funded by a private donor, the study raised questions about independence." },
+        { "id": "C", "text": "Having reviewed the literature, three research gaps became apparent." },
+        { "id": "D", "text": "Lacking reliable data, the ministry postponed its decision." }
+      ],
+      "answerKey": "C",
+      "explanation": "Pada C, 'three research gaps' tidak mungkin 'reviewed the literature'. Subjek klausa utama tidak sama dengan pelaku participle → dangling participle.",
+      "topics": ["science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-GRAM-002-Q2",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The vaccines, which were developed in record time, saved millions of lives.\nRewrite using a reduced participle clause.",
+        "instructions": "Tulis ulang kalimat lengkap."
+      },
+      "answerKey": "The vaccines, developed in record time, saved millions of lives.",
+      "acceptedAnswers": [
+        "The vaccines developed in record time saved millions of lives.",
+        "Developed in record time, the vaccines saved millions of lives."
+      ],
+      "explanation": "Relative clause pasif 'which were developed' direduksi menjadi past participle 'developed'.",
+      "topics": ["health"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-GRAM-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Average rents doubled over the decade, ____ (force) many key workers to commute long distances.",
+        "instructions": "Isi dengan bentuk yang tepat dari kata dalam kurung."
+      },
+      "answerKey": "forcing",
+      "explanation": "Participle '-ing' di akhir kalimat menyatakan akibat dari klausa utama dengan subjek tersirat yang sama (kenaikan sewa).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-GRAM-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the best nominalised version of: 'Because farmers rely too much on pesticides, soil quality has declined.'" },
+      "options": [
+        { "id": "A", "text": "The relying of farmers too much on pesticides has made soil quality declining." },
+        { "id": "B", "text": "Farmers' over-reliance on pesticides has contributed to a decline in soil quality." },
+        { "id": "C", "text": "Farmer pesticide reliance soil quality decline has occurred." },
+        { "id": "D", "text": "Because of farmers rely too much on pesticides, soil quality declined." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai nominal yang tepat ('over-reliance on', 'a decline in') dengan verb penghubung sebab-akibat. A tidak alami, C 'noun soup' tanpa struktur, D salah karena 'because of' harus diikuti frasa nominal, bukan klausa.",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-GRAM-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"After analysed the survey results, the researchers revised their hypothesis.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "After analysing the survey results, the researchers revised their hypothesis.",
+      "acceptedAnswers": [
+        "Having analysed the survey results, the researchers revised their hypothesis.",
+        "After analyzing the survey results, the researchers revised their hypothesis.",
+        "Having analyzed the survey results, the researchers revised their hypothesis.",
+        "After having analysed the survey results, the researchers revised their hypothesis."
+      ],
+      "explanation": "Setelah preposisi 'after' dibutuhkan V-ing ('analysing'), atau ganti dengan perfect participle 'Having analysed'.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-GRAM-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The sudden ____ (scarce) of skilled nurses has placed enormous pressure on rural clinics.",
+        "instructions": "Isi dengan bentuk kata benda dari kata dalam kurung."
+      },
+      "answerKey": "scarcity",
+      "explanation": "Adjektiva 'scarce' dinominalisasi menjadi 'scarcity' sehingga bisa menjadi inti frasa nominal subjek.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-GRAM-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence is the clearest and most academically appropriate?" },
+      "options": [
+        { "id": "A", "text": "The national youth unemployment reduction programme funding cut announcement worried economists." },
+        { "id": "B", "text": "The announcement that funding for the national programme to reduce youth unemployment would be cut worried economists." },
+        { "id": "C", "text": "They announced they will cut the money and economists are worried about it." },
+        { "id": "D", "text": "Announcing the funding cut, economists were worried about youth unemployment." }
+      ],
+      "answerKey": "B",
+      "explanation": "B padat namun terurai jelas dengan klausa dan preposisi. A adalah 'noun soup', C terlalu informal dan vague, D mengandung dangling participle (ekonom tidak mengumumkan pemotongan dana).",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 50
+    }
+  ]
+}

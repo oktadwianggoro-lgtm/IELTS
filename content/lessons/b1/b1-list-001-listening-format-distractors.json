@@ -1,0 +1,254 @@
+{
+  "code": "B1-LIST-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-LISTENING",
+  "title": "Format 4 Part IELTS Listening & Mengenali Distractor",
+  "level": "B1",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["test-strategy", "everyday-services", "academic-discussion"],
+  "objectives": [
+    "Memahami format IELTS Listening: 4 part, 40 soal, durasi, dan waktu transfer jawaban",
+    "Mengenali konteks khas setiap part (sosial vs akademik, dialog vs monolog)",
+    "Mengenali jenis-jenis distractor: koreksi, informasi yang ditolak, dan kata yang sama tetapi makna berbeda",
+    "Menerapkan strategi sebelum, selama, dan sesudah audio diputar"
+  ],
+  "content": {
+    "explanationId": "IELTS Listening sama untuk peserta Academic maupun General Training. Tes ini terdiri dari **4 part** dengan total **40 soal** (biasanya 10 soal per part) dan berlangsung sekitar **30 menit**. Audio hanya diputar **satu kali**, jadi Anda harus membaca soal lebih dulu dan mendengar dengan fokus. Setiap jawaban benar bernilai satu poin, lalu skor mentah dari 40 dikonversi menjadi band.\n\nSetiap part memiliki konteks yang khas, dan tingkat kesulitannya cenderung naik:\n1. **Part 1**: percakapan dua orang dalam situasi sehari-hari, misalnya menelepon untuk memesan tempat, mendaftar kursus, atau melaporkan barang hilang. Biasanya berisi nama, angka, tanggal, dan alamat.\n2. **Part 2**: monolog dalam konteks sosial sehari-hari, misalnya pemandu wisata menjelaskan fasilitas taman, atau pengumuman tentang acara komunitas.\n3. **Part 3**: percakapan hingga empat orang dalam konteks pendidikan atau pelatihan, misalnya mahasiswa berdiskusi dengan dosen tentang tugas. Fokusnya pada pendapat, persetujuan, dan ketidaksetujuan.\n4. **Part 4**: monolog akademik seperti kuliah singkat tentang topik ilmiah. Biasanya tidak ada jeda di tengah, sehingga paling menantang.\n\nSoal tentang **waktu transfer** sering membingungkan. Pada tes berbasis kertas (paper-based), Anda menulis jawaban di lembar soal selama audio diputar, lalu mendapat sekitar **10 menit tambahan** di akhir untuk memindahkan jawaban ke answer sheet. Pada tes berbasis komputer (computer-delivered), Anda mengetik jawaban langsung, sehingga hanya ada sekitar **2 menit** di akhir untuk memeriksa jawaban. Di kedua format, ejaan dan grammar jawaban harus benar; jawaban yang salah eja dianggap salah.\n\nTantangan terbesar di level B1 adalah **distractor**, yaitu informasi pengecoh yang sengaja dimasukkan dalam audio. Penutur sering menyebut satu jawaban, lalu mengoreksinya: 'The meeting is on Tuesday... oh no, sorry, it's been moved to Thursday.' Ada juga pilihan yang disebut tetapi ditolak ('We thought about the museum, but it's closed on Mondays'), dan kata yang sama persis dengan pilihan jawaban tetapi dalam konteks berbeda. Pelajar yang langsung menulis kata pertama yang mereka dengar akan sering salah.\n\nKunci menghadapi distractor adalah mendengarkan sampai ide selesai. Waspadai kata sinyal seperti **but, actually, however, sorry, I mean, in fact, no wait, instead, originally**. Setelah kata-kata ini, biasanya informasi berubah. Ingat juga bahwa soal hampir selalu memakai paraphrase dari audio, jadi dengarkan makna, bukan hanya kata yang sama."
+,
+    "coreConcept": "IELTS Listening: 4 parts, 40 questions, about 30 minutes, audio played ONCE.\n- Part 1: conversation, everyday social context (bookings, registrations).\n- Part 2: monologue, everyday social context (tours, announcements).\n- Part 3: conversation (up to 4 speakers), education/training context.\n- Part 4: monologue, academic lecture.\nTransfer time: paper-based ≈ 10 extra minutes to copy answers; computer-delivered ≈ 2 minutes to check.\nDistractors: corrections (Tuesday → Thursday), rejected options, repeated words used with a different meaning, numbers changed. Signal words: but, actually, however, sorry, I mean, instead, originally.",
+    "examples": [
+      {
+        "correct": "Audio: 'My number is 0412 557 830... sorry, the last part is 803.' → Answer: 0412 557 803",
+        "incorrect": "Answer: 0412 557 830",
+        "reason": "Penutur mengoreksi angkanya setelah kata 'sorry'. Jawaban yang benar adalah versi terakhir yang dikonfirmasi."
+      },
+      {
+        "correct": "Audio: 'We considered the beach hotel, but it was fully booked, so we chose the lake lodge.' → Answer: lake lodge",
+        "incorrect": "Answer: beach hotel",
+        "reason": "Pilihan pertama disebut lalu ditolak setelah kata 'but'. Pilihan akhir adalah 'lake lodge'."
+      },
+      {
+        "correct": "Question: 'The course starts in ____.' Audio: 'Originally it was going to start in March, but now it begins in April.' → Answer: April",
+        "incorrect": "Answer: March",
+        "reason": "'Originally' adalah sinyal bahwa informasi lama akan diganti dengan informasi baru."
+      },
+      {
+        "correct": "Answer sheet (paper-based): 'accommodation' (ejaan benar)",
+        "incorrect": "Answer sheet: 'acomodation'",
+        "reason": "Ejaan yang salah dianggap jawaban salah, walaupun Anda mendengar kata dengan benar."
+      }
+    ],
+    "realWorldExample": "Saat menelepon klinik untuk membuat janji, petugas berkata: 'Dr Lee is available at 10... oh, actually, she's just been booked. How about 11:30 with Dr Patel?' Jika Anda hanya mendengar bagian awal, Anda akan datang di jam dan dokter yang salah. Kemampuan menangkap koreksi adalah keterampilan sehari-hari, bukan hanya trik tes.",
+    "ieltsExample": "Part 1 (form completion): 'Name of the tour: ____'. Audio: 'There's the Old Town Walk, which is very popular, but it's not running this week. I'd recommend the River Heritage Tour instead.' Jawabannya River Heritage Tour, bukan Old Town Walk. Part 3 (multiple choice): satu mahasiswa mengusulkan ide, mahasiswa lain berkata 'That might take too long', lalu mereka sepakat pada ide lain; pilihan yang hanya diusulkan lalu ditolak adalah distractor.",
+    "tables": [
+      {
+        "title": "Format IELTS Listening",
+        "headers": ["Part", "Jumlah pembicara", "Konteks", "Contoh situasi", "Tipe soal umum"],
+        "rows": [
+          ["Part 1", "2 (dialog)", "Sosial sehari-hari", "Memesan kamar, mendaftar gym", "Form/note completion"],
+          ["Part 2", "1 (monolog)", "Sosial sehari-hari", "Tur museum, info fasilitas kota", "Multiple choice, map labelling"],
+          ["Part 3", "2-4 (dialog)", "Pendidikan/pelatihan", "Diskusi tugas kelompok dengan tutor", "Multiple choice, matching"],
+          ["Part 4", "1 (monolog)", "Akademik", "Kuliah tentang ekologi laut", "Note/summary completion"]
+        ]
+      },
+      {
+        "title": "Waktu dan Penyerahan Jawaban",
+        "headers": ["Aspek", "Paper-based", "Computer-delivered"],
+        "rows": [
+          ["Total soal", "40", "40"],
+          ["Durasi audio", "± 30 menit", "± 30 menit"],
+          ["Waktu ekstra di akhir", "± 10 menit untuk transfer ke answer sheet", "± 2 menit untuk memeriksa jawaban"],
+          ["Audio diputar", "Satu kali", "Satu kali"],
+          ["Ejaan", "Harus benar", "Harus benar"]
+        ]
+      },
+      {
+        "title": "Jenis Distractor dan Kata Sinyalnya",
+        "headers": ["Jenis", "Contoh audio", "Kata sinyal"],
+        "rows": [
+          ["Koreksi", "'It's £25... no, sorry, £22.'", "sorry, no, I mean, actually"],
+          ["Pilihan ditolak", "'The café was an option, but it's too noisy.'", "but, however, unfortunately"],
+          ["Perubahan rencana", "'Originally on Friday, now it's Monday.'", "originally, it used to be, has been changed"],
+          ["Kata sama, makna lain", "Pilihan: 'cheap'. Audio: 'It's not as cheap as people think.'", "not, not as... as, hardly"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Langsung menulis kata pertama yang cocok dengan soal.",
+        "correction": "Tunggu sampai penutur menyelesaikan ide; dengarkan koreksi setelah 'but', 'sorry', atau 'actually'.",
+        "note": "Banyak pelajar Indonesia terbiasa dengan tes pilihan ganda yang tidak memakai pengecoh lisan, sehingga cepat menulis dan tertipu."
+      },
+      {
+        "mistake": "Panik saat tertinggal satu soal dan terus memikirkannya.",
+        "correction": "Lewati soal itu, fokus ke soal berikutnya, dan tebak di akhir.",
+        "note": "Audio tidak akan diulang. Memikirkan soal yang lewat membuat Anda kehilangan 2-3 soal berikutnya."
+      },
+      {
+        "mistake": "Tidak memakai waktu transfer (paper-based) untuk memeriksa ejaan dan bentuk jamak.",
+        "correction": "Saat transfer, cek ejaan, akhiran -s, dan batas jumlah kata.",
+        "note": "Bahasa Indonesia tidak menandai jamak dengan -s, sehingga 'three ticket' sering tertulis tanpa -s."
+      },
+      {
+        "mistake": "Berharap mendengar kata yang sama persis dengan soal.",
+        "correction": "Antisipasi paraphrase: soal 'cost' bisa muncul sebagai 'fee', 'price', atau 'you'll pay'.",
+        "note": "Soal IELTS hampir selalu memparafrasekan audio."
+      }
+    ],
+    "strategy": "Sebelum audio:\n1. Baca instruksi dan batas kata (misalnya NO MORE THAN TWO WORDS AND/OR A NUMBER).\n2. Garis bawahi kata kunci dan tebak jenis jawaban (nama, angka, tanggal, noun, adjective).\n3. Pikirkan kemungkinan paraphrase kata kunci.\nSelama audio:\n4. Ikuti urutan soal; jawaban biasanya muncul berurutan.\n5. Waspadai kata sinyal koreksi; tulis jawaban sementara dan ubah jika ada koreksi.\n6. Jika tertinggal, lepaskan dan lanjut ke soal berikutnya.\nSesudah audio:\n7. Periksa ejaan, jamak/tunggal, dan batas kata. Isi semua jawaban; tidak ada pengurangan nilai untuk jawaban salah.",
+    "guidedPractice": [
+      {
+        "prompt": "Audio (bayangkan): 'The library opens at 8... well, it used to, but since January it opens at 9.' Kapan perpustakaan buka sekarang?",
+        "hint": "Perhatikan 'it used to, but since January'."
+      },
+      {
+        "prompt": "Part mana yang paling mungkin berisi kuliah tentang sejarah arsitektur Romawi?",
+        "hint": "Monolog akademik."
+      },
+      {
+        "prompt": "Soal: 'Price of a single ticket: £____'. Audio: 'A return is £18, and a single is half of that.' Apa jawabannya?",
+        "hint": "Angka yang disebut (18) adalah untuk tiket pulang-pergi. Hitung setengahnya."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis tabel ringkas format Listening (part, konteks, jumlah pembicara) dari ingatan Anda, lalu cocokkan dengan tabel di lesson.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat 4 kalimat audio buatan sendiri yang mengandung distractor (koreksi, pilihan ditolak, perubahan rencana, angka berubah), lalu minta teman menebak jawabannya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Dengarkan satu podcast pendek berbahasa Inggris (5 menit). Catat setiap kali penutur memakai kata 'actually', 'but', atau 'I mean' dan tulis informasi apa yang berubah sesudahnya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "IELTS Listening terdiri dari 4 part dan 40 soal dalam sekitar 30 menit, dengan audio diputar sekali. Part 1-2 bersifat sosial, Part 3-4 bersifat pendidikan/akademik. Tes kertas memberi sekitar 10 menit untuk transfer jawaban, tes komputer sekitar 2 menit untuk memeriksa. Distractor dikenali melalui kata sinyal seperti but, actually, sorry, dan originally.",
+    "checklist": [
+      "Saya bisa menjelaskan konteks dan jumlah pembicara di setiap part",
+      "Saya tahu perbedaan waktu transfer di tes kertas dan komputer",
+      "Saya bisa mengenali kata sinyal koreksi dan pilihan yang ditolak",
+      "Saya memeriksa ejaan, bentuk jamak, dan batas kata sebelum menyerahkan jawaban"
+    ],
+    "applicationTask": "Kerjakan satu set latihan Listening Part 1 di aplikasi ini. Setelah selesai, untuk setiap jawaban yang salah, tentukan penyebabnya: (a) distractor, (b) ejaan/jamak, (c) tidak mengenali paraphrase, atau (d) tertinggal. Catat pola kesalahan Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-LIST-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "How many questions are there in the IELTS Listening test?" },
+      "options": [
+        { "id": "A", "text": "30" },
+        { "id": "B", "text": "40" },
+        { "id": "C", "text": "50" },
+        { "id": "D", "text": "60" }
+      ],
+      "answerKey": "B",
+      "explanation": "IELTS Listening memiliki 40 soal yang terbagi dalam 4 part.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "B1-LIST-001-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which part of the test is most likely to be a lecture about the history of coffee farming?" },
+      "options": [
+        { "id": "A", "text": "Part 1" },
+        { "id": "B", "text": "Part 2" },
+        { "id": "C", "text": "Part 3" },
+        { "id": "D", "text": "Part 4" }
+      ],
+      "answerKey": "D",
+      "explanation": "Part 4 adalah monolog akademik, biasanya berbentuk kuliah tentang topik ilmiah atau sejarah.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-LIST-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Read the transcript and answer: On which day will the class take place?",
+        "context": "Receptionist: The beginner class is usually on Wednesdays. But this month the teacher is away, so we've moved it to Fridays.",
+        "instructions": "Tulis SATU kata."
+      },
+      "answerKey": "Friday",
+      "acceptedAnswers": ["Fridays", "friday", "fridays"],
+      "explanation": "'Wednesdays' adalah informasi lama. Setelah 'But ... we've moved it to', jawabannya berubah menjadi Friday.",
+      "wordLimit": 1,
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-LIST-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript and complete: Phone number: 07781 ____",
+        "context": "Caller: My mobile is 07781 462 590. Oh, hang on, no, that's my old number. The new one ends in 462 950.",
+        "instructions": "Tulis enam angka terakhir."
+      },
+      "answerKey": "462950",
+      "acceptedAnswers": ["462 950"],
+      "explanation": "Penutur mengoreksi nomornya ('no, that's my old number'). Enam angka terakhir yang benar adalah 462 950.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-LIST-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: In the computer-delivered test, candidates get 10 extra minutes to transfer their answers.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Sekitar 10 menit transfer hanya ada di tes kertas. Di tes komputer, jawaban diketik langsung dan hanya ada sekitar 2 menit untuk memeriksa.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-LIST-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript. Where will the students hold their meeting?",
+        "context": "Student A: Shall we meet in the library? Student B: It's always so crowded on Mondays. What about the café? Student A: Too noisy. Let's just book one of the study rooms on the second floor. Student B: Good idea."
+      },
+      "options": [
+        { "id": "A", "text": "in the library" },
+        { "id": "B", "text": "in the café" },
+        { "id": "C", "text": "in a study room" },
+        { "id": "D", "text": "in a classroom" }
+      ],
+      "answerKey": "C",
+      "explanation": "Library dan café disebut tetapi ditolak (crowded, too noisy). Mereka sepakat pada study room. A dan B adalah distractor.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-LIST-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which word most often signals that the speaker is about to CORRECT information?" },
+      "options": [
+        { "id": "A", "text": "also" },
+        { "id": "B", "text": "actually" },
+        { "id": "C", "text": "and" },
+        { "id": "D", "text": "for example" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Actually' sering menandakan koreksi atau informasi yang berbeda dari sebelumnya. 'Also', 'and', dan 'for example' menambahkan informasi.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

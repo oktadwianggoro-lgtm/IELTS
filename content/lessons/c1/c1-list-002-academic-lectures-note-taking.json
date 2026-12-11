@@ -1,0 +1,261 @@
+{
+  "code": "C1-LIST-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-LISTENING",
+  "title": "Long Academic Lectures (Part 4): Prediction, Rapid Note-Taking & Spelling Accuracy",
+  "level": "C1_ENRICHMENT",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["C1-LIST-001"],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Memprediksi jenis kata dan isi jawaban dari judul, subjudul, dan struktur gramatikal catatan Part 4",
+    "Mengenali signposting kuliah (moving on, a key factor, to illustrate, the main drawback) untuk tetap pada posisi yang benar",
+    "Mencatat cepat dengan singkatan dan simbol tanpa kehilangan jawaban berikutnya",
+    "Menulis jawaban dengan ejaan akurat, bentuk tunggal/jamak yang tepat, dan sesuai batas kata"
+  ],
+  "content": {
+    "explanationId": "Listening Part 4 adalah monolog akademik sekitar 4-5 menit tanpa jeda di tengahnya — biasanya berupa kuliah atau presentasi tentang topik seperti ekologi, sejarah teknologi, psikologi, atau arsitektur. Sebagian besar soalnya berupa **note completion**: Anda melengkapi catatan kuliah yang sudah tersusun dengan subjudul. Tantangannya ada tiga: kecepatan (10 soal dalam satu aliran panjang), kosakata akademik spesifik, dan akurasi ejaan. Banyak peserta band 6 kehilangan 2-3 poin di Part 4 bukan karena tidak paham, tetapi karena tertinggal satu soal lalu panik, atau salah eja kata yang sebenarnya mereka dengar.\n\n**Prediksi** adalah separuh pekerjaan. Dalam waktu baca (sekitar 30-45 detik), lakukan:\n- Baca judul dan subjudul untuk membangun gambaran struktur kuliah (biasanya kronologis atau per kategori).\n- Untuk setiap celah, tentukan jenis kata dari gramatika di sekitarnya: setelah 'a/an' → noun tunggal; setelah 'the use of' → noun; setelah 'were' + celah + 'by' → past participle; sebelum noun → adjective.\n- Tebak isi yang masuk akal: '… made from ______' → material; 'increased by ______' → angka/persentase.\n\n**Signposting** adalah peta Anda selama kuliah. Dosen hampir selalu menandai perpindahan bagian: 'Let's turn now to…', 'The second factor I want to highlight is…', 'Perhaps the most significant consequence was…', 'To give you an example…'. Jika Anda mendengar subjudul berikutnya disebut, artinya Anda sudah melewati bagian sebelumnya — segera pindah ke celah berikutnya dan kembali nanti jika sempat. Jangan pernah membiarkan satu celah yang hilang membuat Anda kehilangan tiga celah berikutnya.\n\n**Note-taking cepat** hanya diperlukan saat Anda ragu: tulis apa yang terdengar dengan singkatan (govt, env, ↑ untuk naik, ∴ untuk oleh karena itu, b/c untuk because) di samping celah, lalu tulis bentuk lengkapnya di lembar jawaban saat waktu transfer (di tes kertas) atau segera setelah bagian selesai (di tes komputer, tidak ada waktu transfer — Anda mengetik langsung). Jangan menyalin kalimat panjang; catat kata kunci saja.\n\n**Akurasi** menentukan skor akhir. Jawaban yang salah eja dianggap salah. Perhatikan:\n- Ejaan kata akademik yang sering muncul: environment, government, temperature, necessary, accommodation, Mediterranean, laboratory, phenomenon/phenomena.\n- Bentuk jamak: jika gramatika menuntut jamak ('several ______'), tulis -s.\n- Batas kata: 'NO MORE THAN TWO WORDS' — 'a wooden box' tiga kata; tulis 'wooden box'.\n- Ejaan Inggris maupun Amerika diterima (colour/color), tetapi konsistenlah.\n- Kata yang terdengar mirip: affect/effect, accept/except, weather/whether — gramatika di catatan membantu Anda memilih.",
+    "coreConcept": "Part 4 = ~4-5 min academic monologue, 10 questions, usually note completion.\nBefore listening (prediction):\n- read title/subheadings → map the lecture's structure\n- grammar around each gap → word class (noun/adj/verb form/number)\n- meaning around each gap → likely category (material, date, process, person, place)\nWhile listening:\n- follow signposts: 'turning to…', 'another factor…', 'for instance…', 'the main drawback…'\n- if you hear the NEXT subheading, move on immediately\n- jot shorthand only when unsure\nAccuracy:\n- spelling counts; singular/plural must fit grammar\n- obey word limit (articles count as words)\n- answers usually follow the order of the notes",
+    "examples": [
+      {
+        "correct": "Notes: 'Early bridges were made from ______.' Prediction: material noun (e.g. timber, stone, rope).",
+        "incorrect": "Prediction: any word, wait and see.",
+        "reason": "Struktur 'made from' hampir pasti diikuti noun bahan. Prediksi ini membuat telinga Anda siap menangkap kata yang tepat di antara banyak informasi."
+      },
+      {
+        "correct": "Notes: 'The species relies on ______ for nesting (NO MORE THAN TWO WORDS).' Answer: 'hollow trees'",
+        "incorrect": "Answer: 'old hollow trees' / 'hollow tree'",
+        "reason": "'Old hollow trees' melanggar batas dua kata; 'hollow tree' mungkin salah jika audio jamak dan konteks umum (spesies bersarang di banyak pohon)."
+      },
+      {
+        "correct": "Answer: 'accommodation'",
+        "incorrect": "Answer: 'acommodation' / 'accomodation'",
+        "reason": "Kesalahan ejaan membuat jawaban dinilai salah walaupun Anda mendengar kata yang benar. 'Accommodation' punya double c dan double m."
+      },
+      {
+        "correct": "Hearing 'So that covers the causes. Turning now to the consequences…' → immediately move to the 'Consequences' subheading.",
+        "incorrect": "Continuing to wait for the answer to the last 'Causes' gap.",
+        "reason": "Signposting menandakan bagian sebelumnya sudah selesai. Bertahan di celah lama akan membuat Anda kehilangan beberapa jawaban berikutnya."
+      }
+    ],
+    "realWorldExample": "Mahasiswa internasional di universitas berbahasa Inggris harus mengikuti kuliah 50-90 menit dengan dosen yang berbicara cepat, sering tanpa slide yang lengkap. Kemampuan memprediksi struktur dari judul, mengikuti signposting, dan mencatat dengan singkatan adalah keterampilan bertahan hidup akademik — bukan sekadar teknik tes.",
+    "ieltsExample": "Contoh catatan Part 4 (topik: urban heat islands): 'Causes: replacement of vegetation with ______ surfaces; waste heat from ______ and air conditioners. Effects: higher night-time ______; increased demand for electricity. Solutions: 'cool roofs' painted in ______ colours; planting street trees, which provide ______ and release moisture.' Prediksi: adjective (hard/paved), noun jamak (vehicles), noun (temperatures), adjective (light/pale), noun (shade).",
+    "tables": [
+      {
+        "title": "Signposting kuliah dan fungsinya",
+        "headers": ["Ungkapan dosen", "Fungsi", "Tindakan Anda"],
+        "rows": [
+          ["Today I'm going to look at… / I'll be focusing on…", "Pengantar struktur", "Cocokkan dengan subjudul catatan"],
+          ["The first/second/final aspect is…", "Urutan bagian", "Cari subjudul yang sesuai"],
+          ["Let's turn now to… / Moving on to…", "Pindah bagian", "Tinggalkan celah lama, pindah"],
+          ["Perhaps the most crucial point is…", "Penekanan", "Jawaban sering muncul di sini"],
+          ["To illustrate… / A case in point is…", "Contoh", "Celah 'e.g.' biasanya di sini"],
+          ["The main drawback / limitation is…", "Kelemahan", "Cocokkan dengan 'Problems/Disadvantages'"],
+          ["To sum up… / So, in short…", "Rangkuman", "Celah terakhir sering di sini"]
+        ]
+      },
+      {
+        "title": "Singkatan cepat untuk catatan",
+        "headers": ["Simbol/singkatan", "Arti"],
+        "rows": [
+          ["↑ / ↓", "increase / decrease"],
+          ["→", "leads to / causes"],
+          ["∴ / b/c", "therefore / because"],
+          ["govt, env, dev, info", "government, environment, development, information"],
+          ["e.g. / vs / w/o", "for example / compared with / without"],
+          ["C19, 1st half C20", "19th century, first half of the 20th century"]
+        ]
+      },
+      {
+        "title": "Kata akademik yang sering salah eja",
+        "headers": ["Ejaan benar", "Kesalahan umum"],
+        "rows": [
+          ["environment", "enviroment"],
+          ["government", "goverment"],
+          ["necessary", "neccessary / necesary"],
+          ["temperature", "temperatur / tempreature"],
+          ["phenomenon (tunggal) / phenomena (jamak)", "phenomenons"],
+          ["equipment (uncountable)", "equipments"],
+          ["research (uncountable)", "researches (dalam arti umum)"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'temperatur', 'goverment', 'enviroment'.",
+        "correction": "temperature, government, environment",
+        "note": "Pengaruh ejaan Bahasa Indonesia (temperatur, lingkungan) dan pengucapan cepat yang menelan bunyi 'n' atau '-ure'."
+      },
+      {
+        "mistake": "Mengabaikan bentuk jamak: 'Farmers planted several new crop.'",
+        "correction": "crops",
+        "note": "Bahasa Indonesia tidak menandai jamak dengan akhiran, sehingga pelajar sering lupa '-s' padahal gramatika catatan jelas menuntutnya."
+      },
+      {
+        "mistake": "Tertinggal satu celah lalu terus menunggu, sehingga kehilangan 3-4 jawaban.",
+        "correction": "Begitu subjudul berikutnya atau kata kunci celah berikutnya terdengar, langsung pindah. Kembali ke celah kosong di akhir dengan tebakan terbaik.",
+        "note": "Rasa 'sayang' terhadap satu jawaban adalah penyebab utama skor Part 4 anjlok."
+      },
+      {
+        "mistake": "Menulis 'the wooden frame' untuk soal NO MORE THAN TWO WORDS.",
+        "correction": "wooden frame",
+        "note": "Artikel 'the/a' dihitung sebagai kata. Jika melebihi batas, jawaban dinilai salah."
+      }
+    ],
+    "strategy": "1. Waktu baca: baca judul + semua subjudul dulu (10 detik) untuk memetakan struktur.\n2. Untuk tiap celah, tulis kecil di samping: n/adj/v-ed/angka dan kategori tebakan (material? tempat? proses?).\n3. Garis bawahi kata kunci SEBELUM dan SESUDAH celah — dosen akan memparafrasekan, jadi pikirkan sinonimnya.\n4. Saat mendengarkan, satu mata pada celah sekarang, satu mata pada celah berikutnya.\n5. Ragu? Tulis apa yang terdengar dalam singkatan, lanjutkan. Jangan berhenti.\n6. Setelah audio: cek gramatika (tunggal/jamak, bentuk verb), ejaan, dan batas kata untuk SETIAP jawaban. Tidak ada celah yang dibiarkan kosong.\n7. Latihan harian: dengarkan kuliah daring 5 menit, catat dengan singkatan, lalu tulis ringkasan 5 poin tanpa melihat transkrip. Baru setelah itu cek transkrip.",
+    "guidedPractice": [
+      {
+        "prompt": "Prediksi jenis kata: 'The first settlers relied mainly on ______ for fuel.'",
+        "hint": "Setelah 'relied on' → noun; kategori: bahan bakar (wood, peat, coal)."
+      },
+      {
+        "prompt": "Prediksi jenis kata: 'The prototype was ______ by a team of engineers in 1962.'",
+        "hint": "was + ___ + by → past participle (designed/developed/tested)."
+      },
+      {
+        "prompt": "Anda mendengar: 'That's really all I want to say about the history. So, what about the design itself?' Apa yang harus Anda lakukan?",
+        "hint": "Ini signposting perpindahan bagian."
+      },
+      {
+        "prompt": "Batas: NO MORE THAN TWO WORDS. Anda mendengar 'a thin layer of volcanic ash'. Celah: 'The fossils were preserved under ______.' Apa jawabannya?",
+        "hint": "Pilih inti frasa yang muat dua kata dan cocok gramatika."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis ejaan yang benar tanpa melihat: lingkungan, pemerintah, suhu, akomodasi, laboratorium, fenomena (jamak). Cek dengan kamus.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil satu set soal Part 4 latihan. Sebelum mendengar, tulis prediksi jenis kata dan kategori untuk semua 10 celah. Setelah mendengar, hitung berapa prediksi yang tepat.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Dengarkan kuliah akademik daring 8-10 menit tanpa transkrip. Buat catatan berstruktur (subjudul + poin) dengan singkatan, lalu buat sendiri 10 soal note completion dari catatan Anda. Setelah itu cek transkrip untuk akurasi ejaan.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kunci Part 4: prediksi jenis kata dan isi dari gramatika catatan, ikuti signposting untuk selalu tahu posisi Anda, jangan terpaku pada satu celah, catat dengan singkatan saat ragu, dan periksa ejaan, bentuk jamak, serta batas kata untuk setiap jawaban.",
+    "checklist": [
+      "Saya bisa memprediksi jenis kata untuk setiap celah dari gramatika sekitarnya",
+      "Saya bisa mengenali signposting perpindahan bagian dalam kuliah",
+      "Saya bisa melanjutkan ke celah berikutnya ketika tertinggal satu jawaban",
+      "Saya bisa mencatat cepat dengan singkatan dan simbol",
+      "Saya selalu memeriksa ejaan, jamak/tunggal, dan batas kata"
+    ],
+    "applicationTask": "Buat 'spelling bank' Part 4 pribadi: setiap kali Anda salah eja jawaban dalam latihan, tambahkan kata itu ke daftar beserta ejaan benar dan satu kalimat contoh. Uji diri Anda dengan dikte (minta teman membacakan atau gunakan text-to-speech) dua kali seminggu."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-LIST-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In the note 'The bacteria were ______ in samples taken from deep-sea vents', what type of word is most likely missing?" },
+      "options": [
+        { "id": "A", "text": "A plural noun" },
+        { "id": "B", "text": "A past participle (e.g. detected)" },
+        { "id": "C", "text": "An adverb" },
+        { "id": "D", "text": "A number" }
+      ],
+      "answerKey": "B",
+      "explanation": "'were + ___ + in samples' membentuk kalimat pasif, sehingga yang hilang adalah past participle seperti 'detected/discovered/identified'.",
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-LIST-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Early weather stations measured air ______ using mercury thermometers.",
+        "context": "Lecture extract: 'The earliest weather stations were fairly primitive. Their main task was to record the air temperature, and they did this using mercury thermometers mounted in wooden boxes.'",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "temperature",
+      "acceptedAnswers": ["temperatures"],
+      "wordLimit": 1,
+      "explanation": "Thermometer mengukur 'temperature'. Perhatikan ejaan: t-e-m-p-e-r-a-t-u-r-e (bukan 'temperatur').",
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-LIST-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Notes: Coral reefs — main threat: rising sea temperatures cause ______.",
+        "context": "Lecture extract: 'Now, pollution and overfishing are certainly serious, but by far the greatest danger to reefs today comes from warming seas, which trigger what's known as coral bleaching.'",
+        "instructions": "Write NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "coral bleaching",
+      "acceptedAnswers": ["bleaching"],
+      "wordLimit": 2,
+      "explanation": "'By far the greatest danger … comes from warming seas, which trigger … coral bleaching'. Pollution dan overfishing adalah distractor yang disebut lebih dulu.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-LIST-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Notes: Roman roads — upper layer made of flat ______.",
+        "context": "Lecture extract: 'Beneath the surface there were several layers of sand and gravel, but what travellers actually walked on was a layer of large, flat paving stones, carefully fitted together.'",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "stones",
+      "wordLimit": 1,
+      "explanation": "Lapisan atas adalah 'flat paving stones'. Karena batas satu kata dan 'flat' sudah ada, jawabannya 'stones' (jamak). Sand dan gravel adalah lapisan bawah (distractor).",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-LIST-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "The lecturer says: 'So much for the advantages of vertical farming. Let's now consider what stands in its way.' Which subheading in your notes should you move to?" },
+      "options": [
+        { "id": "A", "text": "History of vertical farming" },
+        { "id": "B", "text": "Benefits" },
+        { "id": "C", "text": "Obstacles / Challenges" },
+        { "id": "D", "text": "Conclusion" }
+      ],
+      "answerKey": "C",
+      "explanation": "'So much for the advantages' menutup bagian Benefits; 'what stands in its way' = hambatan/tantangan. Segera pindah ke subjudul Obstacles.",
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-LIST-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "A student wrote these answers in a Part 4 test. Correct the misspelt word: \"goverment\"",
+        "instructions": "Tulis ejaan yang benar."
+      },
+      "answerKey": "government",
+      "explanation": "Ejaan yang benar: g-o-v-e-r-n-m-e-n-t. Huruf 'n' sebelum '-ment' sering hilang karena tidak jelas terdengar saat diucapkan cepat.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "C1-LIST-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Notes: Honeybee communication — the 'waggle dance' indicates both the direction and the ______ of a food source.",
+        "context": "Lecture extract: 'The angle of the dance relative to vertical tells the other bees which way to fly. And the length of time the bee spends waggling? That corresponds to how far away the flowers are.'",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "distance",
+      "wordLimit": 1,
+      "explanation": "'How far away the flowers are' diparafrasekan menjadi 'distance'. Jawaban tidak diucapkan secara harfiah — Anda harus menyimpulkan noun yang cocok dengan pasangan 'direction and ______'.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "code": "PRON-004",
+  "coursePathCode": "PATH-PRONUNCIATION",
+  "moduleCode": "PRONUNCIATION-FLUENCY",
+  "title": "Shadowing dan Read-Aloud untuk Kelancaran",
+  "level": "A1",
+  "skill": "PRONUNCIATION",
+  "estimatedMinutes": 30,
+  "order": 3,
+  "prerequisites": ["PRON-003"],
+  "topics": ["pronunciation"],
+  "objectives": [
+    "Memahami teknik shadowing dan read-aloud serta manfaatnya",
+    "Menjalankan rutinitas latihan shadowing 10-15 menit secara bertahap",
+    "Memakai rekaman diri untuk mengevaluasi pelafalan dan kelancaran",
+    "Membedakan fluency (kelancaran) dari berbicara cepat"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar Indonesia tahu banyak grammar dan kosakata, tetapi saat berbicara terasa kaku dan sering berhenti. Masalahnya bukan pengetahuan, melainkan **otot bicara** yang belum terlatih. Mulut, lidah, dan napas perlu dilatih untuk mengucapkan bahasa Inggris dengan ritme yang alami. Dua teknik yang sangat efektif dan bisa dilakukan sendiri di rumah adalah **shadowing** dan **read-aloud**.\n\n**Shadowing** berarti mendengarkan audio penutur asli (atau penutur yang jelas) dan **menirukannya hampir bersamaan**, seperti bayangan yang mengikuti pemiliknya, dengan jeda sekitar setengah detik di belakang. Anda meniru tidak hanya kata, tetapi juga tekanan, linking, intonasi, dan jeda. Mulailah dengan audio pendek (15-30 detik), lambat, dan sudah ada transkripnya. Tahapan yang disarankan:\n1. Dengarkan audio 2-3 kali tanpa berbicara; pahami maknanya.\n2. Baca transkrip dan tandai tekanan, linking, dan jeda.\n3. Ucapkan bersama audio sambil melihat transkrip (*script shadowing*).\n4. Ucapkan bersama audio tanpa melihat transkrip (*blind shadowing*).\n5. Rekam diri Anda dan bandingkan dengan audio asli.\n\n**Read-aloud** berarti membaca teks keras-keras dengan sengaja, memperhatikan bunyi, tekanan, dan chunking. Berbeda dengan membaca dalam hati, read-aloud memaksa Anda mengucapkan setiap bunyi, termasuk akhiran -s dan -ed yang sering 'tertelan'. Pilih teks yang sedikit di bawah level Anda agar fokus pada pelafalan, bukan pada memahami kata sulit. Jangan membaca terlalu cepat; tujuannya jelas dan alami.\n\nPenting untuk memahami bahwa **fluency tidak sama dengan berbicara cepat**. Di IELTS, kelancaran (Fluency and Coherence) berarti Anda bisa berbicara panjang tanpa banyak berhenti yang tidak perlu, tanpa banyak mengulang atau memperbaiki diri, dan dengan ide yang tersambung. Berbicara terlalu cepat justru bisa mengurangi kejelasan. Tempo sedang dengan jeda di batas makna (chunking) jauh lebih baik daripada cepat tetapi terputus-putus. Kunci keberhasilan shadowing dan read-aloud adalah **konsistensi**: 10-15 menit setiap hari jauh lebih efektif daripada 2 jam seminggu sekali.",
+    "coreConcept": "Shadowing: listen and repeat almost at the same time (about half a second behind), copying stress, linking, intonation and pauses.\nSteps: listen → read & mark the script → shadow with script → shadow without script → record & compare.\nRead-aloud: read a text aloud slowly and clearly, focusing on sounds, endings, stress and chunks.\n- Fluency ≠ speed: speak at a steady pace, pause at chunk boundaries, avoid unnecessary repetition.\n- Little and often: 10-15 minutes every day.",
+    "examples": [
+      {
+        "correct": "Shadowing audio 20 detik, diulang 5-10 kali sampai lancar, lalu direkam.",
+        "incorrect": "Shadowing film 2 jam sekaligus tanpa transkrip dan tanpa evaluasi.",
+        "reason": "Shadowing efektif bila potongan audio pendek, diulang, dan dibandingkan dengan rekaman diri."
+      },
+      {
+        "correct": "Read-aloud teks level A2-B1 dengan pelan, menandai tekanan dan jeda lebih dulu.",
+        "incorrect": "Read-aloud teks akademik C1 secepat mungkin.",
+        "reason": "Teks yang terlalu sulit membuat Anda fokus pada makna kata, bukan pelafalan; membaca terlalu cepat menghilangkan kejelasan."
+      },
+      {
+        "correct": "'Well, I'd say the main reason is… | that people want better jobs.' (jeda alami di batas chunk)",
+        "incorrect": "'The-main-reason-is-people-want-better-jobs-and-also-money-and-also…' (cepat tanpa jeda)",
+        "reason": "Fluency berarti tempo stabil dan jeda yang wajar, bukan kecepatan maksimal."
+      }
+    ],
+    "realWorldExample": "Banyak penyiar radio dan presenter belajar dengan cara membaca naskah keras-keras berulang kali dan meniru rekaman presenter senior. Pelajar bahasa juga bisa melakukan hal yang sama dengan podcast belajar bahasa Inggris yang menyediakan transkrip.",
+    "ieltsExample": "Speaking Part 2 meminta Anda berbicara 1-2 menit tanpa disela. Pelajar yang rutin shadowing biasanya lebih mudah mempertahankan ritme selama dua menit karena sudah terbiasa mengucapkan kalimat panjang dengan linking dan jeda yang alami. Contoh latihan orisinal: rekam jawaban 'Describe a skill you learned recently', lalu bandingkan rekaman minggu pertama dan minggu keempat.",
+    "tables": [
+      {
+        "title": "Rutinitas latihan harian 15 menit",
+        "headers": ["Menit", "Kegiatan", "Tujuan"],
+        "rows": [
+          ["0-2", "Dengarkan audio 20-30 detik 2-3 kali", "Memahami makna dan ritme"],
+          ["2-5", "Tandai tekanan, linking, dan jeda di transkrip", "Menyadari pola bunyi"],
+          ["5-9", "Script shadowing (dengan transkrip) 4-5 kali", "Melatih otot bicara"],
+          ["9-12", "Blind shadowing (tanpa transkrip) 3 kali", "Membangun otomatisasi"],
+          ["12-15", "Rekam diri, bandingkan, catat 1-2 hal untuk diperbaiki", "Evaluasi dan target berikutnya"]
+        ]
+      },
+      {
+        "title": "Rencana 4 minggu (bertahap)",
+        "headers": ["Minggu", "Materi", "Target"],
+        "rows": [
+          ["1", "Dialog sehari-hari yang lambat (A1-A2)", "Bunyi akhir -s/-ed terdengar jelas"],
+          ["2", "Monolog pendek, misalnya cerita pribadi", "Linking dan sentence stress"],
+          ["3", "Podcast/berita sederhana (B1)", "Intonasi dan chunking"],
+          ["4", "Jawaban contoh Speaking Part 2/3 orisinal", "Berbicara 2 menit dengan ritme stabil"]
+        ]
+      },
+      {
+        "title": "Checklist evaluasi rekaman",
+        "headers": ["Aspek", "Pertanyaan untuk diri sendiri"],
+        "rows": [
+          ["Bunyi", "Apakah /θ/, /v/, -s, -ed terdengar jelas?"],
+          ["Tekanan", "Apakah kata penting ditekan?"],
+          ["Linking", "Apakah kata-kata tersambung, bukan terputus?"],
+          ["Intonasi", "Apakah nada naik/turun sesuai jenis kalimat?"],
+          ["Tempo", "Apakah tempo stabil, tidak terlalu cepat atau lambat?"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Hanya mendengarkan audio tanpa ikut berbicara, lalu menganggapnya latihan Speaking.",
+        "correction": "Ucapkan keras-keras dan rekam; latihan Speaking harus melibatkan mulut.",
+        "note": "Banyak pelajar Indonesia terbiasa belajar pasif (mendengar/membaca) karena budaya kelas yang jarang meminta siswa berbicara."
+      },
+      {
+        "mistake": "Memilih materi yang terlalu cepat atau terlalu sulit sehingga frustrasi.",
+        "correction": "Mulai dari audio lambat dengan transkrip, lalu naik bertahap.",
+        "note": "Kemajuan datang dari pengulangan yang berhasil, bukan dari materi yang paling sulit."
+      },
+      {
+        "mistake": "Mengira lancar berarti berbicara secepat mungkin.",
+        "correction": "Bicara dengan tempo sedang dan jeda di batas makna.",
+        "note": "Bicara terlalu cepat sering menimbulkan lebih banyak kesalahan bunyi dan grammar."
+      },
+      {
+        "mistake": "Berlatih sesekali dalam durasi panjang.",
+        "correction": "Latihan 10-15 menit setiap hari.",
+        "note": "Otot bicara, seperti otot olahraga, berkembang lewat latihan rutin."
+      }
+    ],
+    "strategy": "1. Pilih audio pendek (15-30 detik) dengan transkrip, sedikit di bawah atau sesuai level Anda.\n2. Ikuti rutinitas 15 menit: dengar → tandai → script shadowing → blind shadowing → rekam.\n3. Fokus pada 1-2 aspek per minggu (misalnya minggu ini -s/-ed dan linking).\n4. Simpan rekaman pertama dan bandingkan setiap minggu untuk melihat kemajuan.\n5. Untuk read-aloud, tandai chunk (|) dan tekanan sebelum membaca.\n6. Setelah shadowing, latih 'transfer': jawab pertanyaan Speaking tentang topik yang sama dengan kata-kata Anda sendiri.",
+    "guidedPractice": [
+      {
+        "prompt": "Tandai chunk dan tekanan, lalu baca keras: 'Last year I decided to learn how to cook, because I wanted to eat more healthily.'",
+        "hint": "Last YEAR | I deCIDed to learn how to COOK | because I WANted | to eat more HEALthily."
+      },
+      {
+        "prompt": "Pilih satu audio 20 detik dari pelajaran Listening di aplikasi ini. Lakukan script shadowing 3 kali.",
+        "hint": "Ikuti setengah detik di belakang audio; tiru juga jeda dan nada."
+      },
+      {
+        "prompt": "Rekam diri Anda membaca 3 kalimat dan nilai dengan checklist evaluasi (bunyi, tekanan, linking, intonasi, tempo).",
+        "hint": "Pilih satu aspek yang paling lemah sebagai fokus minggu ini."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Lakukan rutinitas 15 menit selama 5 hari berturut-turut dengan audio yang sama. Catat perubahan yang Anda rasakan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Read-aloud satu paragraf (100-120 kata) dari artikel berita sederhana. Rekam di hari ke-1 dan hari ke-7, lalu bandingkan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Setelah shadowing jawaban contoh tentang 'a memorable trip', rekam jawaban Anda sendiri selama 2 menit tentang perjalanan Anda tanpa membaca catatan. Evaluasi dengan checklist.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Shadowing (meniru audio hampir bersamaan) dan read-aloud (membaca keras dengan sengaja) melatih otot bicara, ritme, dan pelafalan. Gunakan audio pendek dengan transkrip, ikuti langkah bertahap, rekam diri, dan bandingkan. Fluency berarti tempo stabil dengan jeda alami, bukan kecepatan. Kunci utamanya adalah latihan singkat setiap hari.",
+    "checklist": [
+      "Saya bisa menjelaskan langkah-langkah shadowing",
+      "Saya punya rutinitas latihan harian 10-15 menit",
+      "Saya merekam dan mengevaluasi diri dengan checklist",
+      "Saya memahami bahwa fluency bukan berarti berbicara cepat"
+    ],
+    "applicationTask": "Mulai 'Tantangan Shadowing 21 Hari': setiap hari 15 menit dengan rutinitas di tabel. Simpan rekaman hari ke-1, ke-7, ke-14, dan ke-21, lalu tulis tiga perubahan terbesar yang Anda dengar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "PRON-004-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "What is shadowing?" },
+      "options": [
+        { "id": "A", "text": "Reading a text silently" },
+        { "id": "B", "text": "Repeating audio almost at the same time as the speaker" },
+        { "id": "C", "text": "Writing down every word you hear" },
+        { "id": "D", "text": "Translating audio into Indonesian" }
+      ],
+      "answerKey": "B",
+      "explanation": "Shadowing berarti meniru audio hampir bersamaan, sekitar setengah detik di belakang pembicara.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-004-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "In IELTS, fluency means speaking as fast as possible.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Fluency berarti berbicara panjang dengan tempo stabil dan jeda wajar, bukan kecepatan maksimal.",
+      "topics": ["pronunciation", "test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-004-Q3",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the shadowing steps in order: (A) shadow without the script, (B) listen 2-3 times, (C) record and compare, (D) mark stress and pauses on the script, (E) shadow with the script.",
+        "instructions": "Tulis urutan huruf tanpa spasi."
+      },
+      "answerKey": "BDEAC",
+      "acceptedAnswers": ["B D E A C", "B,D,E,A,C", "B-D-E-A-C"],
+      "explanation": "Dengar → tandai transkrip → shadowing dengan transkrip → tanpa transkrip → rekam dan bandingkan.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "PRON-004-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which practice plan is the most effective?" },
+      "options": [
+        { "id": "A", "text": "2 hours of shadowing once a week" },
+        { "id": "B", "text": "10-15 minutes of shadowing every day" },
+        { "id": "C", "text": "Only listening to podcasts while sleeping" },
+        { "id": "D", "text": "Shadowing a 2-hour film without a script" }
+      ],
+      "answerKey": "B",
+      "explanation": "Latihan singkat dan rutin setiap hari lebih efektif untuk melatih otot bicara.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-004-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "What kind of text is best for read-aloud practice focusing on pronunciation?" },
+      "options": [
+        { "id": "A", "text": "A very difficult academic text full of new words" },
+        { "id": "B", "text": "A text slightly below or at your level" },
+        { "id": "C", "text": "A text in Indonesian" },
+        { "id": "D", "text": "A list of random words" }
+      ],
+      "answerKey": "B",
+      "explanation": "Teks yang tidak terlalu sulit membuat Anda bisa fokus pada bunyi, tekanan, dan chunking.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-004-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Shadowing without looking at the transcript is called ____ shadowing.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "blind",
+      "explanation": "Blind shadowing = meniru audio tanpa melihat transkrip.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-004-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Name ONE thing you should check when you compare your recording with the original audio.",
+        "instructions": "Jawab dengan satu kata dalam Bahasa Inggris."
+      },
+      "answerKey": "stress",
+      "acceptedAnswers": ["sounds", "sound", "linking", "intonation", "pace", "tempo", "pauses", "rhythm", "endings", "pronunciation"],
+      "explanation": "Aspek yang dicek: bunyi, tekanan (stress), linking, intonasi, dan tempo.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

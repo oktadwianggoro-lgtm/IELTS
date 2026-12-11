@@ -1,0 +1,256 @@
+{
+  "code": "B1-WRIT-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-WRITING",
+  "title": "Format Writing Task 1 & 2, Paragraf T-E-E, dan 4 Tipe Essay Task 2",
+  "level": "B1",
+  "skill": "WRITING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["test-strategy", "education", "society-culture"],
+  "objectives": [
+    "Memahami format IELTS Writing: dua task, durasi, jumlah kata minimal, dan bobot nilai",
+    "Menulis paragraf body dengan struktur Topic sentence - Explanation - Evidence/Example",
+    "Mengenali 4 tipe essay Task 2 dari kalimat perintahnya",
+    "Menyusun kerangka essay yang sesuai untuk setiap tipe"
+  ],
+  "content": {
+    "explanationId": "IELTS Writing berlangsung **60 menit** dan terdiri dari dua task. **Task 1** minimal **150 kata** (disarankan sekitar 20 menit). Pada versi Academic, Anda mendeskripsikan grafik, tabel, diagram, peta, atau proses; pada versi General Training, Anda menulis surat. **Task 2** adalah essay minimal **250 kata** (disarankan sekitar 40 menit) dan sama untuk Academic maupun General Training, walaupun topiknya bisa sedikit berbeda. Task 2 bernilai **dua kali lipat** Task 1, sehingga jangan pernah menghabiskan waktu terlalu lama di Task 1.\n\nKedua task dinilai dengan empat kriteria berbobot sama: **Task Achievement** (Task 1) atau **Task Response** (Task 2), yaitu seberapa lengkap dan tepat Anda menjawab tugas; **Coherence and Cohesion**, yaitu keteraturan ide dan penggunaan penghubung; **Lexical Resource**, yaitu variasi dan ketepatan kosakata; serta **Grammatical Range and Accuracy**, yaitu variasi dan ketepatan struktur kalimat. Menulis di bawah jumlah kata minimal akan menurunkan skor Task Achievement/Response.\n\nFondasi essay yang baik adalah paragraf yang baik. Gunakan struktur **T-E-E**:\n- **Topic sentence**: satu kalimat yang menyatakan ide utama paragraf. 'One major advantage of online learning is its flexibility.'\n- **Explanation**: 1-2 kalimat yang menjelaskan mengapa atau bagaimana. 'Students can watch lectures at any time, which allows them to combine study with work or family responsibilities.'\n- **Evidence/Example**: contoh konkret (boleh dari pengalaman umum, bukan data palsu). 'For instance, a working parent can complete a course in the evening after their children are asleep.'\nTambahkan kalimat penutup singkat jika perlu. Satu paragraf = satu ide utama. Pelajar Indonesia sering memasukkan tiga atau empat ide dalam satu paragraf tanpa penjelasan; penguji lebih menghargai satu ide yang dikembangkan dengan jelas.\n\nTask 2 memiliki **empat tipe essay utama**, dan tipe ditentukan oleh kalimat perintah di akhir soal:\n1. **Opinion** (To what extent do you agree or disagree? / Do you agree?): nyatakan posisi Anda dengan jelas dan konsisten.\n2. **Discussion** (Discuss both views and give your own opinion.): bahas dua pandangan secara seimbang, lalu nyatakan pendapat Anda.\n3. **Advantages-disadvantages** (What are the advantages and disadvantages? / Do the advantages outweigh the disadvantages?): bahas keduanya; jika ditanya 'outweigh', nyatakan mana yang lebih besar.\n4. **Problem-solution** (What problems does this cause? What solutions can you suggest? / What are the causes...?): identifikasi masalah atau penyebab, lalu tawarkan solusi yang relevan.\nBeberapa soal adalah tipe gabungan (two-part question) dengan dua pertanyaan langsung; jawab keduanya.\n\nKesalahan paling mahal di Task 2 adalah **tidak menjawab pertanyaan yang sebenarnya**. Jika soal meminta solusi dan Anda hanya menulis masalah, skor Task Response terbatas. Jika soal 'Discuss both views and give your opinion' dan Anda tidak memberi opini, itu juga kehilangan poin. Biasakan menggarisbawahi kalimat perintah dan merencanakan 3-5 menit sebelum menulis."
+,
+    "coreConcept": "IELTS Writing: 60 minutes, two tasks.\n- Task 1: at least 150 words, about 20 minutes (Academic = describe visual data; GT = letter).\n- Task 2: at least 250 words, about 40 minutes, worth twice as much as Task 1.\n- Criteria: Task Achievement/Response, Coherence and Cohesion, Lexical Resource, Grammatical Range and Accuracy.\nParagraph structure T-E-E: Topic sentence → Explanation → Evidence/Example (→ optional concluding link).\nTask 2 essay types:\n- Opinion: agree/disagree, clear position throughout.\n- Discussion: both views + your opinion.\n- Advantages/disadvantages: both sides (+ which outweighs, if asked).\n- Problem/cause-solution: problems or causes + matching solutions.\nStandard plan: Introduction (paraphrase + position/outline) → Body 1 → Body 2 → Conclusion.",
+    "examples": [
+      {
+        "correct": "Topic sentence: 'The main drawback of working from home is the lack of social contact.'",
+        "incorrect": "Topic sentence: 'Working from home has many good and bad things and also technology and family.'",
+        "reason": "Topic sentence yang baik menyatakan satu ide jelas. Versi salah mencampur banyak ide tanpa fokus."
+      },
+      {
+        "correct": "Question: 'Discuss both views and give your opinion.' → Body 1: view A; Body 2: view B; opinion stated in introduction and conclusion.",
+        "incorrect": "Essay hanya membahas view A lalu langsung menyimpulkan.",
+        "reason": "Discussion essay harus membahas kedua pandangan dan memberi opini. Mengabaikan satu sisi membatasi skor Task Response."
+      },
+      {
+        "correct": "Example: 'For example, many students in large cities spend over two hours a day travelling to campus.'",
+        "incorrect": "Example: 'According to a 2023 Harvard study, 87.4% of students hate commuting.'",
+        "reason": "Contoh umum yang masuk akal sudah cukup. Data palsu yang dikarang tidak meyakinkan dan berisiko."
+      },
+      {
+        "correct": "Question: 'What problems does traffic cause, and what solutions can you suggest?' → Body 1: problems; Body 2: solutions linked to those problems.",
+        "incorrect": "Body 1 dan 2 sama-sama membahas masalah, solusi hanya disebut di kesimpulan.",
+        "reason": "Problem-solution essay harus memberi bagian yang cukup untuk solusi, dan solusi sebaiknya menjawab masalah yang disebut."
+      }
+    ],
+    "realWorldExample": "Struktur T-E-E sama dengan cara menulis laporan di tempat kerja: nyatakan poin (Sales fell in March), jelaskan (because two major clients delayed orders), lalu beri bukti (Client X postponed a 500-unit order). Atasan Anda membaca lebih cepat jika setiap paragraf punya satu poin yang jelas.",
+    "ieltsExample": "Soal Task 2: 'Some people think that university education should be free for everyone. Others believe students should pay for their own studies. Discuss both views and give your own opinion.' Rencana: Intro (paraphrase + opini: free for low-income students) → Body 1 (alasan pendidikan gratis: kesempatan setara, contoh) → Body 2 (alasan berbayar: beban pajak, contoh) → Conclusion (ringkas + opini ditegaskan).",
+    "tables": [
+      {
+        "title": "Format IELTS Writing",
+        "headers": ["Aspek", "Task 1", "Task 2"],
+        "rows": [
+          ["Kata minimal", "150", "250"],
+          ["Waktu disarankan", "± 20 menit", "± 40 menit"],
+          ["Academic", "Deskripsi grafik/tabel/diagram/peta/proses", "Essay"],
+          ["General Training", "Surat (formal/semi-formal/informal)", "Essay"],
+          ["Bobot", "1 bagian", "2 bagian (dua kali Task 1)"],
+          ["Kriteria pertama", "Task Achievement", "Task Response"]
+        ]
+      },
+      {
+        "title": "4 Tipe Essay Task 2",
+        "headers": ["Tipe", "Kalimat perintah khas", "Struktur body yang disarankan"],
+        "rows": [
+          ["Opinion", "To what extent do you agree or disagree?", "Body 1 & 2: dua alasan mendukung posisi Anda"],
+          ["Discussion", "Discuss both views and give your own opinion.", "Body 1: view A; Body 2: view B (+ opini)"],
+          ["Advantages-disadvantages", "Do the advantages outweigh the disadvantages?", "Body 1: advantages; Body 2: disadvantages; nyatakan mana lebih besar"],
+          ["Problem / cause-solution", "What problems/causes...? What solutions...?", "Body 1: problems/causes; Body 2: solutions yang sesuai"]
+        ]
+      },
+      {
+        "title": "Struktur Paragraf T-E-E",
+        "headers": ["Bagian", "Fungsi", "Frasa pembuka"],
+        "rows": [
+          ["Topic sentence", "Menyatakan satu ide utama", "One major benefit of... is...; The main reason... is..."],
+          ["Explanation", "Menjelaskan mengapa/bagaimana", "This is because...; This means that..."],
+          ["Evidence/Example", "Memberi contoh konkret", "For example,...; For instance,...; A clear example is..."],
+          ["Link (opsional)", "Menghubungkan ke pertanyaan", "Therefore,...; As a result,..."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menghabiskan 35 menit untuk Task 1 sehingga Task 2 tidak selesai.",
+        "correction": "Batasi Task 1 sekitar 20 menit; Task 2 bernilai dua kali lipat.",
+        "note": "Banyak pelajar mengerjakan Task 1 dulu dan terlalu perfeksionis. Sebagian pelajar memilih mengerjakan Task 2 terlebih dahulu."
+      },
+      {
+        "mistake": "Paragraf berisi daftar ide tanpa penjelasan: 'Online learning is flexible, cheap, modern, and convenient.'",
+        "correction": "Pilih satu ide, jelaskan, dan beri contoh (T-E-E).",
+        "note": "Tulisan akademik Bahasa Indonesia di sekolah sering berupa daftar poin; IELTS menilai pengembangan ide."
+      },
+      {
+        "mistake": "Memulai essay dengan kalimat klise panjang: 'In this modern era of globalisation, technology is developing very rapidly...'",
+        "correction": "Langsung parafrasekan soal dan nyatakan posisi Anda.",
+        "note": "Kalimat pembuka umum seperti ini tidak menambah nilai dan sering tidak relevan dengan pertanyaan."
+      },
+      {
+        "mistake": "Tidak memberi opini pada soal yang memintanya ('give your own opinion').",
+        "correction": "Nyatakan opini di introduction dan tegaskan kembali di conclusion.",
+        "note": "Pelajar kadang merasa tidak sopan menyatakan pendapat tegas, padahal IELTS memintanya secara eksplisit."
+      }
+    ],
+    "strategy": "1. Baca soal Task 2 dua kali; garis bawahi topik dan kalimat perintah.\n2. Tentukan tipe essay (opinion, discussion, adv-disadv, problem-solution, atau two-part).\n3. Rencanakan 3-5 menit: tulis posisi Anda (jika diminta), dua ide body, dan satu contoh untuk masing-masing.\n4. Tulis introduction 2 kalimat: paraphrase soal + posisi/outline.\n5. Tulis dua body paragraph dengan T-E-E.\n6. Tulis conclusion 1-2 kalimat yang merangkum dan menegaskan posisi.\n7. Sisakan 3 menit untuk memeriksa tense, subject-verb agreement, dan ejaan.\nTiming total: Task 2 ± 40 menit, Task 1 ± 20 menit.",
+    "guidedPractice": [
+      {
+        "prompt": "Tentukan tipe essay: 'Many young people are unemployed. What are the causes, and how can this be solved?'",
+        "hint": "Cari kata 'causes' dan 'solved'."
+      },
+      {
+        "prompt": "Tentukan tipe essay: 'Some people say that children should learn a foreign language at primary school. To what extent do you agree or disagree?'",
+        "hint": "'To what extent do you agree or disagree' → posisi pribadi."
+      },
+      {
+        "prompt": "Lengkapi paragraf T-E-E. Topic: 'Public libraries are still important in the digital age.' Tulis satu kalimat Explanation dan satu Example.",
+        "hint": "Explanation: mengapa penting (akses gratis, ruang belajar). Example: siapa yang terbantu (pelajar yang tidak punya internet di rumah)."
+      },
+      {
+        "prompt": "Parafrasekan soal ini sebagai kalimat pertama introduction: 'Some people think that the government should spend more money on public transport than on roads.'",
+        "hint": "Ubah 'some people think' → 'it is sometimes argued'; 'spend more money on' → 'invest more heavily in'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Klasifikasikan 6 soal Task 2 dari bank soal aplikasi ini ke dalam empat tipe essay dan tulis kata kunci yang menunjukkan tipenya.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu body paragraph T-E-E (80-100 kata) untuk soal: 'Do the advantages of tourism outweigh the disadvantages?'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis essay lengkap 250+ kata dalam 40 menit untuk soal: 'Some people believe that schools should teach practical skills such as cooking and managing money. Others think academic subjects are more important. Discuss both views and give your own opinion.'",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "IELTS Writing terdiri dari Task 1 (150+ kata, ± 20 menit) dan Task 2 (250+ kata, ± 40 menit, bobot dua kali lipat), dinilai dengan empat kriteria. Setiap body paragraph sebaiknya memakai struktur Topic sentence - Explanation - Evidence. Kenali tipe essay Task 2 (opinion, discussion, adv-disadv, problem-solution) dari kalimat perintahnya dan jawab semua bagian pertanyaan.",
+    "checklist": [
+      "Saya tahu jumlah kata minimal, waktu, dan bobot Task 1 dan Task 2",
+      "Saya bisa menyebutkan empat kriteria penilaian Writing",
+      "Saya bisa menulis paragraf dengan struktur T-E-E",
+      "Saya bisa mengenali empat tipe essay Task 2 dari kalimat perintahnya",
+      "Saya selalu merencanakan essay sebelum menulis"
+    ],
+    "applicationTask": "Pilih satu soal Task 2 di modul Writing aplikasi ini. Dalam 5 menit, buat rencana: tipe essay, posisi Anda, dua ide body, dan satu contoh untuk tiap ide. Lalu tulis essay lengkap dalam 35 menit dan periksa apakah setiap body paragraph memiliki T, E, dan E."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "What is the minimum number of words for IELTS Writing Task 2?" },
+      "options": [
+        { "id": "A", "text": "150" },
+        { "id": "B", "text": "200" },
+        { "id": "C", "text": "250" },
+        { "id": "D", "text": "300" }
+      ],
+      "answerKey": "C",
+      "explanation": "Task 2 minimal 250 kata; Task 1 minimal 150 kata.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "B1-WRIT-001-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Identify the essay type: \"Many cities have serious air pollution. What are the main causes of this, and what measures could be taken to reduce it?\"" },
+      "options": [
+        { "id": "A", "text": "Opinion" },
+        { "id": "B", "text": "Discussion" },
+        { "id": "C", "text": "Advantages-disadvantages" },
+        { "id": "D", "text": "Cause/problem-solution" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Main causes' dan 'measures ... to reduce it' menunjukkan essay cause-solution.",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-WRIT-001-Q3",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Identify the essay type: \"Some people believe that children should start school at the age of four, while others think seven is better. Discuss both views and give your own opinion.\"" },
+      "options": [
+        { "id": "A", "text": "Opinion" },
+        { "id": "B", "text": "Discussion" },
+        { "id": "C", "text": "Advantages-disadvantages" },
+        { "id": "D", "text": "Problem-solution" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Discuss both views and give your own opinion' adalah ciri discussion essay.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-WRIT-001-Q4",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the sentences in T-E-E order: (A) For example, a nurse who works night shifts can attend lectures online during the day. (B) One key benefit of online courses is flexibility. (C) Learners can study at times that suit their work and family commitments.",
+        "instructions": "Tulis urutan huruf, misalnya A-B-C."
+      },
+      "answerKey": "B-C-A",
+      "acceptedAnswers": ["BCA", "B, C, A", "B C A"],
+      "explanation": "B adalah topic sentence, C menjelaskan (explanation), A memberi contoh konkret (evidence/example).",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-WRIT-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: Task 1 and Task 2 carry equal weight in the Writing score.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Task 2 bernilai dua kali lipat Task 1, sehingga bobotnya tidak sama.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-WRIT-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which is the best topic sentence for a body paragraph about the disadvantages of fast food?" },
+      "options": [
+        { "id": "A", "text": "Fast food is food." },
+        { "id": "B", "text": "The most serious drawback of fast food is its negative effect on health." },
+        { "id": "C", "text": "For example, my friend eats burgers every day." },
+        { "id": "D", "text": "Fast food, technology, and stress are problems in modern life." }
+      ],
+      "answerKey": "B",
+      "explanation": "B menyatakan satu ide utama yang jelas dan relevan. A terlalu umum, C adalah contoh (bukan topic sentence), D mencampur banyak ide.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-WRIT-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "The question asks: \"Do the advantages of living in a big city outweigh the disadvantages?\" What must your essay include?" },
+      "options": [
+        { "id": "A", "text": "Only the advantages of city life" },
+        { "id": "B", "text": "Solutions to city problems" },
+        { "id": "C", "text": "Both advantages and disadvantages, plus a clear judgement about which is greater" },
+        { "id": "D", "text": "A description of your hometown only" }
+      ],
+      "answerKey": "C",
+      "explanation": "Soal 'outweigh' meminta Anda membahas kedua sisi dan menyatakan dengan jelas mana yang lebih besar.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    }
+  ]
+}

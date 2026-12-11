@@ -1,0 +1,245 @@
+{
+  "code": "A2-WRIT-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-WRITING",
+  "title": "Paragraf Opini dan Deskriptif: Topic Sentence → Support → Example",
+  "level": "A2",
+  "skill": "WRITING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "cities-housing"],
+  "objectives": [
+    "Menulis topic sentence yang jelas untuk paragraf opini dan paragraf deskriptif",
+    "Mengembangkan topic sentence dengan kalimat pendukung (support) dan contoh (example)",
+    "Memakai kata penghubung dasar: because, for example, also, however, so",
+    "Menutup paragraf dengan concluding sentence sederhana"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar menulis paragraf bahasa Inggris seperti menulis daftar ide: setiap kalimat membahas hal yang berbeda, tanpa satu gagasan utama. Akibatnya, penguji IELTS memberi nilai rendah untuk kriteria **Coherence and Cohesion**. Paragraf bahasa Inggris yang baik memiliki struktur yang sangat jelas: **satu paragraf = satu ide utama**, dan ide itu dinyatakan di awal paragraf.\n\nStruktur dasar yang akan Anda pakai dari level A2 sampai Band 7 adalah:\n1. **Topic sentence** — kalimat pertama yang menyatakan ide utama atau pendapat Anda.\n2. **Support** — 1-2 kalimat yang menjelaskan MENGAPA (alasan) atau BAGAIMANA (detail).\n3. **Example** — contoh konkret: pengalaman pribadi, fakta sederhana, atau situasi nyata.\n4. **Concluding sentence** (opsional di A2) — kalimat penutup yang mengulang ide utama dengan kata berbeda.\nStruktur ini disebut juga pola **PEEL** (Point, Explain, Example, Link) dan akan menjadi dasar setiap body paragraph di Writing Task 2.\n\n**Paragraf opini** menyatakan pendapat Anda tentang suatu isu. Topic sentence-nya memakai frasa pendapat seperti 'I believe…', 'In my opinion…', atau 'I think…'. Contoh: 'In my opinion, students should learn a second language at primary school.' Support menjelaskan alasannya ('because young children learn languages more easily'), lalu example memberi bukti ('For example, my younger brother started English at seven and now speaks it more confidently than I do.').\n\n**Paragraf deskriptif** menggambarkan tempat, orang, atau benda. Topic sentence-nya memberikan kesan umum ('My hometown, Malang, is a cool and peaceful city.'), lalu kalimat berikutnya memberikan detail yang mendukung kesan tersebut (cuaca, tempat menarik, makanan) dengan kata sifat yang beragam. Gunakan present simple untuk fakta dan kata seperti 'there is/there are', 'famous for', 'surrounded by'. Di level A2, targetkan paragraf 70-100 kata yang rapi dan jelas, bukan panjang tetapi berantakan.",
+    "coreConcept": "Paragraph = one main idea.\n- Topic sentence: states the main idea/opinion (first sentence).\n- Support: explains why/how (because, so, also).\n- Example: a specific case (For example, For instance, such as).\n- Concluding sentence: restates the idea (Therefore, That is why).\n- Opinion: In my opinion / I believe / I think + clear position.\n- Description: general impression first, then specific details with adjectives.",
+    "examples": [
+      {
+        "correct": "In my opinion, public libraries are still important. They give people free access to books and a quiet place to study. For example, many university students in my city use the library every day because their homes are noisy.",
+        "incorrect": "Libraries have books. I like reading. My city has many cafés. The internet is fast now.",
+        "reason": "Versi benar memiliki topic sentence, alasan, dan contoh yang mendukung satu ide. Versi salah berisi kalimat terpisah tanpa ide utama."
+      },
+      {
+        "correct": "My favourite place to relax is the beach near my village.",
+        "incorrect": "There are many places in my village and I want to tell about one of them which is very nice and I like it.",
+        "reason": "Topic sentence yang baik singkat, langsung, dan jelas. Versi salah terlalu panjang dan tidak langsung menyebut ide utama."
+      },
+      {
+        "correct": "I think working from home has many benefits. For example, workers save time because they do not need to commute.",
+        "incorrect": "I think working from home has many benefits. Example, workers save time.",
+        "reason": "Gunakan frasa lengkap 'For example,' atau 'For instance,' — bukan 'Example,' saja."
+      },
+      {
+        "correct": "The market is always busy and colourful. Sellers shout their prices, and the stalls are full of fresh fruit and vegetables.",
+        "incorrect": "The market is good. It is good because it is very good and nice.",
+        "reason": "Paragraf deskriptif membutuhkan detail konkret dan kata sifat yang beragam, bukan pengulangan 'good/nice'."
+      }
+    ],
+    "realWorldExample": "Saat menulis ulasan restoran di Google Maps: 'This is the best soto place in Surabaya (topic sentence). The broth is rich and the prices are reasonable (support). For example, a big bowl with rice costs only 20,000 rupiah (example). I will definitely come back (conclusion).' — struktur yang sama dengan paragraf IELTS.",
+    "ieltsExample": "Writing Task 2 (body paragraph, versi A2) untuk soal 'Some people think children should do sport at school every day. Do you agree?': 'I strongly agree that children should do sport every day. Regular exercise keeps them healthy and helps them concentrate in class. For example, at my secondary school, students who played football at lunchtime were often more active in the afternoon lessons. Therefore, daily sport is good for both the body and the mind.'",
+    "tables": [
+      {
+        "title": "Kerangka paragraf (PEEL)",
+        "headers": ["Bagian", "Fungsi", "Frasa yang berguna", "Contoh"],
+        "rows": [
+          ["Point (topic sentence)", "Menyatakan ide utama/pendapat", "In my opinion, … / I believe … / X is …", "I believe cycling is the best way to travel in a city."],
+          ["Explain (support)", "Memberi alasan", "This is because … / … so … / Also, …", "This is because it is cheap and does not pollute the air."],
+          ["Example", "Memberi bukti konkret", "For example, … / For instance, … / such as …", "For example, I cycle to campus and spend nothing on fuel."],
+          ["Link (conclusion)", "Menutup dan menegaskan", "Therefore, … / That is why …", "That is why more people should choose bicycles."]
+        ]
+      },
+      {
+        "title": "Kata sifat untuk paragraf deskriptif",
+        "headers": ["Untuk", "Ganti 'good/nice' dengan", "Ganti 'bad' dengan"],
+        "rows": [
+          ["Tempat", "peaceful, lively, beautiful, modern, historic", "crowded, noisy, polluted, dirty"],
+          ["Makanan", "delicious, tasty, fresh, spicy", "bland, greasy, too salty"],
+          ["Orang", "friendly, helpful, kind, patient", "rude, impatient, unfriendly"],
+          ["Pengalaman", "enjoyable, exciting, memorable", "boring, tiring, disappointing"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memulai paragraf dengan latar belakang panjang sebelum menyatakan ide utama.",
+        "correction": "Nyatakan ide utama di kalimat pertama, lalu jelaskan.",
+        "note": "Gaya tulisan Indonesia sering 'berputar' dulu sebelum ke inti. Paragraf bahasa Inggris akademik bersifat langsung (direct)."
+      },
+      {
+        "mistake": "Because many people use cars. (sebagai kalimat sendiri)",
+        "correction": "The air is polluted because many people use cars.",
+        "note": "Kalimat yang diawali 'because' tidak boleh berdiri sendiri; harus digabung dengan main clause. Kesalahan ini muncul karena dalam bahasa Indonesia 'Karena…' sering dipakai sebagai jawaban terpisah."
+      },
+      {
+        "mistake": "In my opinion, I think that students should wear uniforms.",
+        "correction": "In my opinion, students should wear uniforms. / I think students should wear uniforms.",
+        "note": "'In my opinion' dan 'I think' bermakna sama; memakai keduanya berlebihan (redundant)."
+      },
+      {
+        "mistake": "Menulis contoh yang terlalu umum: 'For example, many people do it.'",
+        "correction": "Berikan contoh spesifik: 'For example, my neighbour lost 5 kg after walking every morning for two months.'",
+        "note": "Contoh harus konkret — siapa, di mana, apa yang terjadi — agar meyakinkan."
+      }
+    ],
+    "strategy": "1. Baca pertanyaan dan tentukan: apakah diminta pendapat (opinion) atau gambaran (description)?\n2. Tulis topic sentence dalam satu kalimat pendek dan jelas.\n3. Tulis 2 alasan atau 2 detail di kertas coretan, pilih yang paling kuat.\n4. Kembangkan dengan 'because/so/also', lalu tambahkan satu contoh spesifik dengan 'For example,'.\n5. Tutup dengan 'Therefore,' atau 'That is why…'.\n6. Periksa: apakah setiap kalimat mendukung topic sentence? Hapus kalimat yang keluar dari topik.\n7. Periksa grammar dasar: kata kerja, -s, artikel, dan tanda titik.",
+    "guidedPractice": [
+      {
+        "prompt": "Tulis topic sentence untuk paragraf opini: 'Should students use mobile phones in class?'",
+        "hint": "Mulai dengan 'In my opinion,' atau 'I believe', lalu sebut posisi Anda dengan jelas."
+      },
+      {
+        "prompt": "Tambahkan support untuk topic sentence: 'Living in a big city has many advantages.'",
+        "hint": "Sebutkan alasan: 'This is because there are more jobs and better hospitals.'"
+      },
+      {
+        "prompt": "Tambahkan contoh spesifik untuk: 'Reading books can improve your English.'",
+        "hint": "Mulai dengan 'For example,' dan sebut pengalaman nyata (buku apa, hasilnya apa)."
+      },
+      {
+        "prompt": "Mana kalimat yang tidak cocok dalam paragraf tentang manfaat olahraga: (a) It makes your heart stronger. (b) It reduces stress. (c) My favourite food is rendang.",
+        "hint": "Kalimat (c) tidak mendukung ide utama dan harus dihapus."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis paragraf deskriptif 70-90 kata tentang kamar atau rumah Anda dengan minimal 5 kata sifat berbeda.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf opini 80-100 kata: 'Is it better to live in a city or in the countryside?' Gunakan pola PEEL.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf deskriptif 90-110 kata tentang festival atau tradisi di daerah Anda, dengan contoh konkret.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis dua paragraf opini (masing-masing 90 kata) untuk soal: 'Should university education be free?' Paragraf 1 tentang alasan pertama, paragraf 2 tentang alasan kedua.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Satu paragraf membahas satu ide. Mulai dengan topic sentence yang jelas, kembangkan dengan support (alasan atau detail), beri example yang spesifik, lalu tutup dengan kalimat penutup. Paragraf opini memakai frasa pendapat; paragraf deskriptif memakai kesan umum lalu detail dengan kata sifat yang beragam.",
+    "checklist": [
+      "Saya bisa menulis topic sentence yang jelas di awal paragraf",
+      "Saya bisa memberi alasan dengan because/so/also",
+      "Saya bisa memberi contoh spesifik dengan For example,",
+      "Saya memastikan setiap kalimat mendukung ide utama"
+    ],
+    "applicationTask": "Tulis paragraf opini 100 kata untuk pertanyaan: 'Should children learn to cook at school?' Gunakan pola PEEL, lalu warnai setiap bagian (topic sentence, support, example, conclusion) dengan warna berbeda untuk memeriksa strukturnya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which is the best topic sentence for an opinion paragraph about homework?" },
+      "options": [
+        { "id": "A", "text": "Homework is something teachers give students." },
+        { "id": "B", "text": "In my opinion, primary school children should not get too much homework." },
+        { "id": "C", "text": "For example, my sister does homework every night." },
+        { "id": "D", "text": "Therefore, homework." }
+      ],
+      "answerKey": "B",
+      "explanation": "Topic sentence opini harus menyatakan pendapat yang jelas. A hanya fakta umum, C adalah contoh, D bukan kalimat lengkap.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-WRIT-001-Q2",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the sentences in the correct order to make a paragraph: (A) For example, my uncle walks to the market every morning and he rarely gets sick. (B) Walking is the easiest way to stay healthy. (C) That is why everyone should try to walk more. (D) It does not cost anything and you can do it almost anywhere.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-D-A-C",
+      "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
+      "explanation": "Topic sentence (B) → support/alasan (D) → example (A) → concluding sentence (C).",
+      "topics": ["health"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-WRIT-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Paragraph: 'Bandung is a great city for students. It has many good universities. My favourite colour is blue. Also, the cost of living is quite low.' Which sentence does NOT belong?"
+      },
+      "options": [
+        { "id": "A", "text": "Bandung is a great city for students." },
+        { "id": "B", "text": "It has many good universities." },
+        { "id": "C", "text": "My favourite colour is blue." },
+        { "id": "D", "text": "Also, the cost of living is quite low." }
+      ],
+      "answerKey": "C",
+      "explanation": "Kalimat C tidak mendukung ide utama (Bandung bagus untuk mahasiswa) sehingga merusak kesatuan paragraf.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-WRIT-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Many people like this park. Because it is quiet and clean.\"",
+        "instructions": "Tulis kembali sebagai satu kalimat yang benar."
+      },
+      "answerKey": "Many people like this park because it is quiet and clean.",
+      "acceptedAnswers": ["Many people like this park because it is quiet and clean"],
+      "explanation": "Klausa 'because…' tidak boleh berdiri sendiri sebagai kalimat. Gabungkan dengan main clause.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-WRIT-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Online learning is very flexible. ____ example, students can watch lessons at any time of day.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "For",
+      "acceptedAnswers": ["for"],
+      "explanation": "Frasa untuk memperkenalkan contoh adalah 'For example,'.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-WRIT-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the best example to support the idea 'Public transport in my city has improved'?" },
+      "options": [
+        { "id": "A", "text": "Transport is important for everyone." },
+        { "id": "B", "text": "For example, the new MRT line now takes me to work in 25 minutes instead of an hour." },
+        { "id": "C", "text": "I think cars are expensive." },
+        { "id": "D", "text": "Many things are better now." }
+      ],
+      "answerKey": "B",
+      "explanation": "Contoh yang baik bersifat spesifik dan konkret (nama transportasi, waktu tempuh). Opsi lain terlalu umum atau tidak relevan.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-WRIT-001-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"In my opinion, I think that school uniforms are useful.\"",
+        "instructions": "Hapus bagian yang berlebihan dan tulis kalimat yang benar."
+      },
+      "answerKey": "In my opinion, school uniforms are useful.",
+      "acceptedAnswers": ["I think that school uniforms are useful.", "I think school uniforms are useful.", "In my opinion school uniforms are useful."],
+      "explanation": "'In my opinion' dan 'I think' memiliki fungsi yang sama; cukup pakai salah satunya.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

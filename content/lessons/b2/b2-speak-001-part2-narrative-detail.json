@@ -1,0 +1,245 @@
+{
+  "code": "B2-SPEAK-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-SPEAKING",
+  "title": "Part 2: Alur Cerita dengan Detail Spesifik (Past Narrative, Feelings, Reflection)",
+  "level": "B2",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["personal-information", "travel-tourism", "society-culture"],
+  "objectives": [
+    "Menyusun cerita Part 2 selama 1,5-2 menit dengan alur jelas: setting, kejadian, puncak, perasaan, refleksi",
+    "Menggunakan narrative tenses (past simple, past continuous, past perfect) secara akurat",
+    "Menambahkan detail spesifik (nama, waktu, tempat, indera) agar cerita hidup dan lancar",
+    "Memanfaatkan 1 menit persiapan dengan catatan kata kunci yang efektif"
+  ],
+  "content": {
+    "explanationId": "Di Speaking Part 2, Anda menerima cue card berisi topik dan 3-4 poin panduan, diberi **1 menit persiapan**, lalu berbicara **1-2 menit** tanpa interupsi. Banyak pelajar Indonesia berhenti setelah 40-50 detik karena kehabisan ide, atau menjawab setiap poin seperti daftar: 'The place is Bali. I went with my family. I went there in 2019. I felt happy.' Hasilnya terdengar seperti formulir, bukan cerita — dan Fluency & Coherence tertahan di band 5.\n\nKunci Part 2 adalah **alur cerita**. Gunakan pola lima langkah:\n1. **Setting**: kapan, di mana, dengan siapa, dan mengapa (latar belakang).\n2. **Kejadian**: apa yang terjadi secara berurutan.\n3. **Puncak/momen kunci**: bagian paling menarik, lucu, sulit, atau mengejutkan.\n4. **Perasaan**: bagaimana perasaan Anda saat itu (dan mengapa).\n5. **Refleksi**: apa artinya bagi Anda sekarang, apa yang Anda pelajari, atau apa yang akan Anda lakukan berbeda.\nLangkah 4 dan 5 biasanya menjawab poin terakhir cue card ('and explain why…'), dan inilah bagian yang paling sering dilupakan.\n\n**Narrative tenses** membuat cerita akurat dan menunjukkan grammatical range: past continuous untuk latar ('It was pouring with rain and we were waiting at the bus stop'), past simple untuk kejadian utama ('Suddenly, a man ran up to us'), past perfect untuk kejadian sebelumnya ('I realised I had left my wallet on the train'). Tambahkan **used to/would** untuk kebiasaan masa lalu dan modal perfect untuk refleksi ('I should have checked the weather').\n\n**Detail spesifik** adalah perbedaan antara band 5.5 dan band 6.5. Bandingkan 'We ate delicious food' dengan 'We had grilled fish wrapped in banana leaves, still smoking from the charcoal'. Detail indera (apa yang Anda lihat, dengar, cium, rasakan), nama tempat, angka, dan dialog singkat membuat cerita mudah diikuti dan memperpanjang jawaban secara alami.",
+    "coreConcept": "Part 2 story arc (aim for 1:45-2:00):\n1. Setting — when, where, who, why (past continuous for background).\n2. Events — in sequence (past simple + sequencers: at first, then, after that).\n3. Key moment — the turning point (suddenly, to my surprise, it turned out that…).\n4. Feelings — how and why (I was absolutely thrilled / my heart was pounding).\n5. Reflection — meaning now (Looking back, … / If I hadn't…, … / I should have…).\nNarrative tenses: past continuous (background), past simple (main events), past perfect (earlier events).\nSpecific detail: names, numbers, senses, short reported speech.",
+    "examples": [
+      {
+        "correct": "'It was the summer of 2019, and I was working as a volunteer at a turtle conservation centre in Pangumbahan, which is on the south coast of West Java.'",
+        "incorrect": "'I want to talk about a place. The place is a beach. I went there before.'",
+        "reason": "Pembuka yang baik langsung membangun setting spesifik (waktu, peran, nama tempat) dengan past continuous untuk latar."
+      },
+      {
+        "correct": "'By the time we reached the station, the last train had already left.'",
+        "incorrect": "'When we reached the station, the last train already left.'",
+        "reason": "Kejadian yang terjadi lebih dulu (kereta berangkat) memakai past perfect 'had left'."
+      },
+      {
+        "correct": "'I remember the smell of wet earth and the sound of frogs everywhere — it was almost deafening.'",
+        "incorrect": "'It was very nice and very beautiful.'",
+        "reason": "Detail indera membuat cerita hidup dan menunjukkan kosakata lebih luas daripada 'nice/beautiful'."
+      },
+      {
+        "correct": "'Looking back, it taught me to be more patient. If I hadn't gone, I would never have discovered how much I enjoy working with animals.'",
+        "incorrect": "'So, that's all. Finish.'",
+        "reason": "Refleksi menutup cerita secara alami, menjawab poin 'explain why', dan menampilkan conditional."
+      }
+    ],
+    "realWorldExample": "Saat wawancara kerja, pertanyaan seperti 'Tell me about a time you solved a difficult problem' membutuhkan struktur yang sama: situasi, tindakan, hasil, dan pelajaran. Kandidat yang bercerita dengan detail spesifik dan refleksi jauh lebih meyakinkan.",
+    "ieltsExample": "Cue card latihan: 'Describe a time when you helped someone. You should say: who you helped, what the situation was, how you helped them, and explain how you felt about it.' Pembukaan band 6.5: 'I'd like to talk about the time I helped an elderly tourist who was completely lost at Gambir Station. It was a Friday evening, so the station was packed, and I was rushing to catch my train home when I noticed a woman staring at a map, looking really anxious…'",
+    "tables": [
+      {
+        "title": "Narrative Tenses dalam Cerita",
+        "headers": ["Tense", "Fungsi", "Contoh"],
+        "rows": [
+          ["Past continuous", "Latar/aksi yang sedang berlangsung", "The sun was setting and people were packing up their stalls."],
+          ["Past simple", "Kejadian utama berurutan", "I grabbed my bag and ran to the gate."],
+          ["Past perfect", "Kejadian sebelum titik cerita", "I had never seen snow before that trip."],
+          ["Used to / would", "Kebiasaan masa lalu", "My grandmother would tell us stories every night."],
+          ["Modal perfect / 3rd conditional", "Refleksi", "I should have booked earlier. / If I hadn't missed the bus, I wouldn't have met her."]
+        ]
+      },
+      {
+        "title": "Frasa untuk Setiap Tahap Cerita",
+        "headers": ["Tahap", "Frasa berguna"],
+        "rows": [
+          ["Membuka", "I'd like to talk about… / This happened about three years ago, when…"],
+          ["Urutan", "At first… / Shortly after that… / Eventually…"],
+          ["Momen kunci", "All of a sudden… / To my surprise… / It turned out that…"],
+          ["Perasaan", "I was over the moon / I felt a bit overwhelmed / I couldn't believe my eyes"],
+          ["Refleksi", "Looking back… / It made me realise that… / I'll never forget…"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memakai present tense untuk seluruh cerita masa lalu: 'Last year I go to Lombok and I see many tourists.'",
+        "correction": "'Last year I went to Lombok and saw lots of tourists.'",
+        "note": "Bahasa Indonesia tidak mengubah kata kerja untuk masa lalu, sehingga pelajar sering lupa past tense saat berbicara spontan."
+      },
+      {
+        "mistake": "Menjawab poin cue card seperti daftar, satu kalimat per poin, lalu berhenti di 50 detik.",
+        "correction": "Ikuti alur lima langkah dan kembangkan setiap tahap dengan 2-3 kalimat berisi detail.",
+        "note": "Poin cue card adalah panduan, bukan daftar pertanyaan wajib yang dijawab singkat."
+      },
+      {
+        "mistake": "Menulis kalimat lengkap saat 1 menit persiapan lalu membacanya.",
+        "correction": "Tulis 8-12 kata kunci yang disusun per tahap (setting / events / key moment / feelings / reflection).",
+        "note": "Membaca kalimat membuat intonasi datar dan pemeriksa mendeteksinya sebagai tidak spontan."
+      },
+      {
+        "mistake": "Mengulang 'happy', 'nice', 'very good' untuk semua perasaan.",
+        "correction": "Variasikan: thrilled, relieved, nervous, embarrassed, proud, moved, frustrated.",
+        "note": "Kosakata emosi yang tepat langsung menaikkan Lexical Resource."
+      }
+    ],
+    "strategy": "1. Menit persiapan: pilih cerita NYATA atau yang mudah dibayangkan dalam 10 detik pertama — jangan habiskan waktu mencari cerita sempurna.\n2. Tulis kata kunci di lima baris: S (setting), E (events), K (key moment), F (feelings), R (reflection).\n3. Buka dengan satu kalimat pengantar, lalu langsung setting yang spesifik.\n4. Gunakan sequencers dan narrative tenses; masukkan minimal dua detail indera atau angka.\n5. Jika ide habis sebelum 2 menit, tambahkan: detail orang lain di cerita, dialog singkat, atau refleksi 'If… would have…'.\n6. Biarkan pemeriksa menghentikan Anda — jangan berhenti sendiri di 1 menit.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah kalimat ini menjadi setting yang spesifik: 'I went to a festival.'",
+        "hint": "Tambahkan kapan, di mana, dengan siapa, dan latar dengan past continuous: 'Last August, while I was visiting my cousins in Solo, we went to…'"
+      },
+      {
+        "prompt": "Gabungkan dengan past perfect: 'I arrived at the cinema. The film started 20 minutes earlier.'",
+        "hint": "When I arrived at the cinema, the film had already started 20 minutes earlier."
+      },
+      {
+        "prompt": "Tulis kalimat refleksi untuk cerita tentang tersesat di kota asing.",
+        "hint": "Looking back, … / If I had downloaded an offline map, I wouldn't have…"
+      },
+      {
+        "prompt": "Ganti 'It was very nice' dengan dua detail indera tentang pantai.",
+        "hint": "Apa yang Anda lihat (turquoise water), dengar (waves crashing), rasakan (warm sand)."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat catatan kata kunci S-E-K-F-R dalam 1 menit untuk cue card 'Describe a memorable journey'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam cerita 2 menit untuk cue card 'Describe a time you were very proud of yourself'. Hitung berapa kali Anda memakai past perfect dan detail spesifik.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam tiga cue card berbeda berturut-turut (masing-masing 1 menit persiapan + 2 menit bicara). Transkrip satu jawaban dan perbaiki semua kesalahan tense.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Jawaban Part 2 yang kuat mengikuti alur cerita (setting, kejadian, momen kunci, perasaan, refleksi), memakai narrative tenses secara akurat, dan diperkaya detail spesifik. Gunakan 1 menit persiapan untuk kata kunci, bukan kalimat, dan teruslah berbicara sampai pemeriksa menghentikan Anda.",
+    "checklist": [
+      "Saya bisa berbicara 1,5-2 menit dengan alur cerita yang jelas",
+      "Saya memakai past simple, past continuous, dan past perfect dengan benar",
+      "Saya menambahkan detail spesifik dan kosakata perasaan yang bervariasi",
+      "Saya menutup cerita dengan refleksi yang menjawab poin terakhir cue card",
+      "Saya membuat catatan kata kunci, bukan kalimat lengkap"
+    ],
+    "applicationTask": "Siapkan 'bank cerita' berisi 5 pengalaman pribadi (perjalanan, prestasi, membantu orang, kejadian lucu, belajar sesuatu yang baru). Untuk setiap cerita, tulis catatan S-E-K-F-R dan rekam versi 2 menit. Cerita-cerita ini bisa diadaptasi untuk banyak cue card yang berbeda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-SPEAK-001-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "When I finally got to the airport, I realised I ____ (leave) my passport at home.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "had left",
+      "acceptedAnswers": ["'d left"],
+      "explanation": "Meninggalkan paspor terjadi sebelum menyadarinya di bandara → past perfect 'had left'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence best sets the scene at the start of a Part 2 story?" },
+      "options": [
+        { "id": "A", "text": "I went to a wedding. It was good." },
+        { "id": "B", "text": "It was a humid Saturday in March, and the whole village was preparing for my cousin's wedding in Bukittinggi." },
+        { "id": "C", "text": "Wedding is an important event in Indonesia." },
+        { "id": "D", "text": "I will talk about wedding because the card says wedding." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memuat waktu, cuaca, tempat spesifik, dan latar dengan past continuous — setting yang hidup. A terlalu singkat; C dan D tidak bercerita.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the tense errors: \"Two years ago I visit my uncle in Medan and he cook a special dish for me.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Two years ago I visited my uncle in Medan and he cooked a special dish for me.",
+      "acceptedAnswers": ["Two years ago I visited my uncle in Medan and he cooked a special dish for me", "Two years ago, I visited my uncle in Medan and he cooked a special dish for me."],
+      "explanation": "'Two years ago' menandakan masa lalu → past simple: visited, cooked.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-SPEAK-001-Q4",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the story stages in the recommended order: Feelings / Setting / Reflection / Key moment / Events",
+        "instructions": "Tulis urutan dipisahkan tanda hubung, mis. A - B - C."
+      },
+      "answerKey": "Setting - Events - Key moment - Feelings - Reflection",
+      "acceptedAnswers": [
+        "Setting, Events, Key moment, Feelings, Reflection",
+        "setting - events - key moment - feelings - reflection",
+        "Setting-Events-Key moment-Feelings-Reflection"
+      ],
+      "explanation": "Alur yang dianjurkan: latar → kejadian → momen kunci → perasaan → refleksi.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the best REFLECTION to end a story about missing a job interview because of traffic?" },
+      "options": [
+        { "id": "A", "text": "The traffic was very bad." },
+        { "id": "B", "text": "Looking back, I should have left much earlier — it taught me to always plan for the unexpected." },
+        { "id": "C", "text": "Then I went home." },
+        { "id": "D", "text": "Traffic is a big problem in all big cities." }
+      ],
+      "answerKey": "B",
+      "explanation": "B merefleksikan pelajaran dengan 'Looking back' dan modal perfect 'should have left'. Yang lain hanya fakta atau generalisasi.",
+      "topics": ["workplace", "cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "While we ____ (walk) along the beach, we suddenly heard someone shouting for help.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "were walking",
+      "explanation": "Aksi latar yang sedang berlangsung ketika kejadian lain menyela → past continuous 'were walking'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "What is the most effective way to use the one-minute preparation time in Part 2?" },
+      "options": [
+        { "id": "A", "text": "Write a full script and read it aloud." },
+        { "id": "B", "text": "Write 8-12 key words organised by story stage." },
+        { "id": "C", "text": "Sit quietly and memorise the cue card." },
+        { "id": "D", "text": "Ask the examiner for a different topic." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kata kunci per tahap cerita membantu alur tetap jelas tanpa membuat Anda membaca naskah secara datar.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

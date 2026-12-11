@@ -1,0 +1,256 @@
+{
+  "code": "A2-GRAM-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-GRAMMAR",
+  "title": "Future Forms, Zero & First Conditional, dan Modal Should/Could/May",
+  "level": "A2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["A2-GRAM-001"],
+  "topics": ["personal-information", "education"],
+  "objectives": [
+    "Memilih bentuk masa depan yang tepat: will, be going to, atau present continuous",
+    "Membentuk zero conditional untuk fakta umum dan first conditional untuk kemungkinan nyata",
+    "Memakai should untuk saran, could untuk kemungkinan/saran lembut, dan may untuk kemungkinan/izin formal",
+    "Menghindari kesalahan 'will' di dalam klausa if"
+  ],
+  "content": {
+    "explanationId": "Dalam bahasa Indonesia, kita cukup berkata 'akan' untuk semua rencana dan prediksi. Bahasa Inggris punya beberapa bentuk masa depan, dan masing-masing membawa nuansa berbeda. Memilih bentuk yang tepat membuat jawaban Speaking Anda terdengar lebih alami dan menaikkan skor Grammatical Range and Accuracy.\n\n**Tiga bentuk masa depan utama:**\n- **will + V1** — keputusan spontan saat berbicara ('It's hot. I'll open the window.'), janji, dan prediksi berdasarkan pendapat ('I think it will rain tomorrow.').\n- **be going to + V1** — rencana yang sudah diputuskan sebelumnya ('I'm going to study in Australia next year.') dan prediksi berdasarkan bukti yang terlihat ('Look at those clouds. It's going to rain.').\n- **present continuous** — janji temu atau jadwal pribadi yang sudah pasti ('I'm meeting my teacher at 3 p.m. tomorrow.').\n\n**Conditional** adalah kalimat 'jika… maka…'.\n- **Zero conditional**: If + present simple, present simple. Dipakai untuk fakta atau hal yang selalu benar: 'If you heat ice, it melts.'\n- **First conditional**: If + present simple, will + V1. Dipakai untuk kemungkinan nyata di masa depan: 'If I get band 6.5, I will apply to that university.'\nPerhatikan: setelah 'if' kita TIDAK memakai will, walaupun maknanya masa depan. 'If it will rain' salah; yang benar 'If it rains'. Kata 'unless' berarti 'if… not': 'Unless you practise, you won't improve.'\n\n**Modal should, could, may** selalu diikuti kata kerja bentuk dasar (tanpa to, tanpa -s):\n- **should** — saran atau hal yang sebaiknya dilakukan: 'You should read English news every day.'\n- **could** — kemungkinan ('It could be expensive.') atau saran yang lebih lembut ('You could join a study group.').\n- **may** — kemungkinan ('The test may be difficult.') atau izin yang sopan ('May I ask a question?').\nModal sangat berguna di IELTS Writing Task 2 untuk memberi solusi ('The government should…') dan di Speaking untuk berspekulasi ('It may be because…').",
+    "coreConcept": "will + V1: instant decisions, promises, opinion-based predictions.\n- be going to + V1: prior plans, predictions from present evidence.\n- Present continuous: fixed personal arrangements (time + place).\n- Zero conditional: If + present simple, present simple (general truths).\n- First conditional: If + present simple, will + V1 (real future possibility). Never 'will' after if.\n- should / could / may + base verb (no 'to', no '-s').",
+    "examples": [
+      {
+        "correct": "If it rains tomorrow, we will stay at home.",
+        "incorrect": "If it will rain tomorrow, we will stay at home.",
+        "reason": "Klausa 'if' memakai present simple walaupun bermakna masa depan. 'Will' hanya ada di klausa hasil."
+      },
+      {
+        "correct": "I'm going to take the IELTS test in March. I've already booked it.",
+        "incorrect": "I will take the IELTS test in March. I've already booked it.",
+        "reason": "Rencana yang sudah diputuskan sebelumnya (sudah dipesan) lebih tepat dengan 'be going to' atau present continuous."
+      },
+      {
+        "correct": "You should drink more water.",
+        "incorrect": "You should to drink more water.",
+        "reason": "Modal langsung diikuti V1 tanpa 'to'."
+      },
+      {
+        "correct": "She may come to the party, but she isn't sure.",
+        "incorrect": "She mays come to the party.",
+        "reason": "Modal tidak pernah ditambah -s, bahkan untuk he/she/it."
+      },
+      {
+        "correct": "If you mix red and white, you get pink.",
+        "incorrect": "If you mix red and white, you will got pink.",
+        "reason": "Fakta yang selalu benar memakai zero conditional (present + present). Selain itu, 'will' harus diikuti V1, bukan V2."
+      }
+    ],
+    "realWorldExample": "Merencanakan akhir pekan dengan teman lewat chat: 'I'm meeting Dina at the library on Saturday morning. We're going to practise speaking together. If you're free, you could join us! I'll send you the location.' — empat fungsi masa depan dalam satu pesan.",
+    "ieltsExample": "Speaking Part 1 — 'What are your plans for the next few years?' Jawaban: 'I'm going to finish my degree next year, and if I get a good IELTS score, I'll apply for a master's programme in the UK. I may also look for a part-time job, because studying abroad could be quite expensive.' Di Writing Task 2, modal dipakai untuk solusi: 'Schools should teach basic financial skills.'",
+    "tables": [
+      {
+        "title": "Memilih bentuk masa depan",
+        "headers": ["Situasi", "Bentuk", "Contoh"],
+        "rows": [
+          ["Memutuskan saat itu juga", "will", "The phone's ringing — I'll answer it."],
+          ["Janji / tawaran", "will", "I'll help you with your essay."],
+          ["Prediksi dari pendapat", "will (I think…)", "I think prices will go up."],
+          ["Rencana yang sudah diputuskan", "be going to", "We're going to move house next month."],
+          ["Prediksi dari bukti yang terlihat", "be going to", "Be careful! You're going to fall."],
+          ["Janji temu dengan waktu pasti", "present continuous", "I'm seeing the dentist on Friday."]
+        ]
+      },
+      {
+        "title": "Zero vs first conditional",
+        "headers": ["Jenis", "Klausa if", "Klausa hasil", "Makna", "Contoh"],
+        "rows": [
+          ["Zero", "present simple", "present simple", "Selalu benar / fakta", "If you don't sleep, you feel tired."],
+          ["First", "present simple", "will / may / could / should + V1", "Kemungkinan nyata di masa depan", "If you practise daily, you will improve."]
+        ]
+      },
+      {
+        "title": "Modal dasar",
+        "headers": ["Modal", "Fungsi", "Contoh"],
+        "rows": [
+          ["should", "Saran, kewajiban ringan", "Students should revise regularly."],
+          ["could", "Kemungkinan; saran lembut", "You could try an online course."],
+          ["may", "Kemungkinan; izin sopan", "It may snow tonight. / May I come in?"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "If I will have time, I will call you.",
+        "correction": "If I have time, I will call you.",
+        "note": "Karena 'jika saya AKAN punya waktu' terasa wajar dalam bahasa Indonesia, banyak pelajar memasukkan 'will' ke klausa if. Dalam bahasa Inggris, klausa if memakai present simple."
+      },
+      {
+        "mistake": "Tomorrow I will to go to Bandung.",
+        "correction": "Tomorrow I am going to go to Bandung. / Tomorrow I will go to Bandung.",
+        "note": "Pelajar mencampur 'will' dan 'going to'. Will + V1 (tanpa to); be going to + V1."
+      },
+      {
+        "mistake": "You must to study harder. / He shoulds study.",
+        "correction": "You should study harder. / He should study.",
+        "note": "Modal tidak memakai 'to' setelahnya dan tidak ditambah -s untuk orang ketiga tunggal."
+      },
+      {
+        "mistake": "I going to visit my aunt.",
+        "correction": "I am going to visit my aunt.",
+        "note": "Bahasa Indonesia tidak punya 'to be', sehingga am/is/are sering hilang. 'Going to' selalu butuh am/is/are."
+      }
+    ],
+    "strategy": "1. Untuk masa depan, tanyakan: apakah ini keputusan baru (will), rencana lama (going to), atau jadwal pasti dengan waktu/tempat (present continuous)?\n2. Saat menulis 'if', periksa: tidak ada 'will' di klausa if.\n3. Gunakan zero conditional untuk fakta umum, first conditional untuk kemungkinan nyata.\n4. Di Writing Task 2, gunakan should untuk rekomendasi dan may/could untuk melunakkan klaim ('This may lead to…').\n5. Setelah setiap modal, pastikan kata kerjanya V1 tanpa to dan tanpa -s.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'If you ____ (not / study), you ____ (not / pass) the exam.'",
+        "hint": "First conditional: present simple di klausa if, will di klausa hasil → don't study, won't pass."
+      },
+      {
+        "prompt": "Pilih bentuk yang tepat: 'Oh no, I forgot my wallet!' — 'Don't worry, I (will / am going to) pay.'",
+        "hint": "Keputusan spontan saat berbicara → will."
+      },
+      {
+        "prompt": "Beri saran untuk teman yang selalu terlambat bangun, gunakan 'should'.",
+        "hint": "Contoh: 'You should go to bed earlier.' Ingat: should + V1."
+      },
+      {
+        "prompt": "Zero atau first? 'If water reaches 100°C, it ____ (boil).'",
+        "hint": "Ini fakta ilmiah yang selalu benar → zero conditional: boils."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat tentang rencana Anda bulan depan: satu dengan going to, satu dengan present continuous, satu dengan will.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 kalimat first conditional tentang persiapan IELTS Anda (mis. 'If I practise every day, …').",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Seorang teman ingin hidup lebih sehat. Tulis 4 saran memakai should, could, dan may (minimal satu masing-masing).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 80 kata: 'What will your city be like in 20 years?' Gunakan will, may, could, dan satu first conditional.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Will untuk keputusan spontan, janji, dan prediksi berbasis pendapat; be going to untuk rencana dan prediksi berbasis bukti; present continuous untuk janji temu pasti. Zero conditional untuk fakta (present + present), first conditional untuk kemungkinan nyata (present + will) — tanpa will setelah if. Should, could, may selalu diikuti V1.",
+    "checklist": [
+      "Saya bisa memilih will, going to, atau present continuous sesuai situasi",
+      "Saya tidak menaruh 'will' di dalam klausa if",
+      "Saya bisa membedakan zero dan first conditional",
+      "Saya bisa memberi saran dengan should dan could serta berspekulasi dengan may"
+    ],
+    "applicationTask": "Jawab dengan lisan (1 menit) lalu tuliskan: 'What will you do after you finish your studies?' Gunakan minimal satu going to, satu first conditional, dan dua modal (should/could/may)."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "If it will be sunny, we will go to the beach." },
+        { "id": "B", "text": "If it is sunny, we will go to the beach." },
+        { "id": "C", "text": "If it is sunny, we go to the beach tomorrow will." },
+        { "id": "D", "text": "If it sunny, we will go to the beach." }
+      ],
+      "answerKey": "B",
+      "explanation": "First conditional: If + present simple ('is'), will + V1 ('will go'). Tidak ada 'will' di klausa if.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Look at those dark clouds! It ____ rain." },
+      "options": [
+        { "id": "A", "text": "will" },
+        { "id": "B", "text": "is going to" },
+        { "id": "C", "text": "is raining to" },
+        { "id": "D", "text": "should" }
+      ],
+      "answerKey": "B",
+      "explanation": "Prediksi berdasarkan bukti yang terlihat sekarang (awan gelap) memakai 'be going to'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "If you heat butter, it ____ (melt).",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "melts",
+      "explanation": "Fakta umum yang selalu benar → zero conditional: present simple di kedua klausa. Subjek 'it' → 'melts'.",
+      "topics": ["science"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"You should to practise speaking every day.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "You should practise speaking every day.",
+      "acceptedAnswers": ["You should practise speaking every day", "You should practice speaking every day.", "You should practice speaking every day"],
+      "explanation": "Modal 'should' langsung diikuti kata kerja bentuk dasar tanpa 'to'.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence describes a fixed arrangement with a time?" },
+      "options": [
+        { "id": "A", "text": "I think I'll see the doctor." },
+        { "id": "B", "text": "I'm seeing the doctor at 10 a.m. tomorrow." },
+        { "id": "C", "text": "I may see the doctor sometime." },
+        { "id": "D", "text": "If I see the doctor, I feel better." }
+      ],
+      "answerKey": "B",
+      "explanation": "Janji temu pribadi dengan waktu yang sudah pasti paling alami memakai present continuous: 'I'm seeing the doctor at 10 a.m. tomorrow.'",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite with 'unless': \"If you don't book early, you won't get a cheap ticket.\" → ____ you book early, you won't get a cheap ticket.",
+        "instructions": "Tulis satu kata yang hilang."
+      },
+      "answerKey": "Unless",
+      "acceptedAnswers": ["unless"],
+      "explanation": "'Unless' berarti 'if… not', sehingga 'If you don't book early' = 'Unless you book early'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "A: 'This box is really heavy.' B: 'Wait, I ____ help you.'",
+        "instructions": "Tulis satu kata (bentuk masa depan untuk keputusan spontan)."
+      },
+      "answerKey": "will",
+      "acceptedAnswers": ["'ll"],
+      "explanation": "B baru memutuskan membantu saat itu juga (keputusan spontan/tawaran) → will.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "code": "A1-VOCAB-001",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-VOCABULARY",
+  "title": "Kosakata Rutinitas, Hobi, Pekerjaan, dan Pendidikan",
+  "level": "A1",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": ["STARTER-VOCAB-002"],
+  "topics": ["personal-information", "workplace", "education"],
+  "objectives": [
+    "Menguasai kosakata inti untuk rutinitas harian (get up, have breakfast, commute, go to bed)",
+    "Menyebut hobi dengan pola kata kerja yang benar (play, go, do + aktivitas)",
+    "Menyebut pekerjaan dan tempat kerja dengan artikel a/an yang benar",
+    "Memakai kosakata pendidikan dasar (subject, degree, course, primary/secondary school)"
+  ],
+  "content": {
+    "explanationId": "Empat topik ini — rutinitas harian, hobi, pekerjaan, dan pendidikan — adalah topik yang PALING sering muncul di IELTS Speaking Part 1. Examiner hampir selalu bertanya 'Do you work or are you a student?', 'What do you do in your free time?', atau 'What is your daily routine like?'. Jika Anda menguasai kosakata dasar keempat topik ini, Anda sudah siap menjawab sebagian besar pertanyaan awal tes.\n\nUntuk **rutinitas harian**, bahasa Inggris banyak memakai kata kerja frasa (phrasal verb) dan kolokasi: get up (bangun dari tempat tidur), have breakfast (sarapan — bukan 'eat breakfast' yang kurang natural), take a shower (mandi), go to work, commute (pulang-pergi kerja), get home, go to bed. Perhatikan bahwa 'wake up' artinya membuka mata, sedangkan 'get up' artinya bangkit dari kasur.\n\nUntuk **hobi**, ada tiga kata kerja utama yang sering tertukar:\n- **play** + olahraga dengan bola/permainan: play football, play badminton, play chess\n- **go** + aktivitas berakhiran -ing: go swimming, go cycling, go shopping, go hiking\n- **do** + aktivitas individu tanpa bola: do yoga, do karate, do exercise\nUntuk alat musik, pakai 'play the': play the guitar, play the piano.\n\nUntuk **pekerjaan**, bahasa Inggris wajib memakai artikel a/an: 'I am a teacher', 'She is an engineer' (an sebelum bunyi vokal). Bahasa Indonesia tidak memakai artikel ('Saya guru'), sehingga ini kesalahan yang sangat umum. Anda juga bisa berkata 'I work as a nurse' atau 'I work in a hospital / at a bank / for a big company'.\n\nUntuk **pendidikan**, kenali jenjang sekolah: primary school (SD), secondary/high school (SMP/SMA), university/college, lalu kata seperti subject (mata pelajaran), course (kursus/program), degree (gelar), major (jurusan), lecturer (dosen), dan homework (PR — tidak bisa dijamakkan: bukan 'homeworks').",
+    "coreConcept": "Key collocations for A1 topics:\n- Routine: get up, have breakfast/lunch/dinner, take a shower, go to work/school, get home, go to bed\n- Hobbies: play + ball games/games (play football), go + -ing (go swimming), do + individual activities (do yoga), play the + instrument (play the guitar)\n- Jobs: I am a/an + job (I am an engineer); I work as a/an + job; I work in/at/for + place/company\n- Education: I study + subject (I study economics); I am in my second year; homework/information are uncountable",
+    "examples": [
+      {
+        "correct": "I usually get up at six and have breakfast with my family.",
+        "incorrect": "I usually wake up at six and eat a breakfast with my family.",
+        "reason": "'Have breakfast' adalah kolokasi paling natural, dan 'breakfast' tidak memakai artikel 'a'. 'Get up' lebih tepat untuk bangun dari kasur."
+      },
+      {
+        "correct": "In my free time, I go swimming and play badminton.",
+        "incorrect": "In my free time, I play swimming and do badminton.",
+        "reason": "Aktivitas berakhiran -ing memakai 'go' (go swimming); olahraga dengan raket/bola memakai 'play' (play badminton)."
+      },
+      {
+        "correct": "My sister is an accountant. She works for a big company.",
+        "incorrect": "My sister is accountant. She works in a big company as accountant.",
+        "reason": "Nama pekerjaan setelah 'is/am/as' wajib memakai artikel: 'an accountant' (an karena diawali bunyi vokal)."
+      },
+      {
+        "correct": "I study English at university, and I have a lot of homework.",
+        "incorrect": "I study English in university, and I have a lot of homeworks.",
+        "reason": "'Homework' tidak bisa dihitung (uncountable), jadi tidak bisa diberi -s. 'At university' lebih umum untuk menyatakan status sebagai mahasiswa."
+      }
+    ],
+    "realWorldExample": "Saat berkenalan dengan rekan kerja baru dari luar negeri, Anda bisa berkata: 'Hi, I'm Rina. I work as a nurse at a hospital in Bandung. I usually get up at five because my shift starts at seven. In my free time, I go cycling and play the guitar.' Dalam empat kalimat, Anda sudah memakai kosakata pekerjaan, rutinitas, dan hobi.",
+    "ieltsExample": "IELTS Speaking Part 1 — Examiner: 'Do you work or are you a student?' Jawaban A1 yang baik: 'I'm a student. I'm in my second year at university, and I study accounting. It's quite hard, but I like it.' Pada IELTS Listening Section 1, kosakata pekerjaan dan hobi juga sering muncul di formulir pendaftaran klub atau kursus (Occupation: ______ ; Hobbies: ______).",
+    "tables": [
+      {
+        "title": "Play, Go, atau Do untuk hobi",
+        "headers": ["Kata kerja", "Dipakai untuk", "Contoh"],
+        "rows": [
+          ["play", "olahraga dengan bola/raket, permainan", "play football, play badminton, play chess, play video games"],
+          ["play the", "alat musik", "play the guitar, play the piano"],
+          ["go", "aktivitas berakhiran -ing (biasanya bergerak/ke luar)", "go swimming, go cycling, go hiking, go shopping"],
+          ["do", "aktivitas individu, bela diri, latihan", "do yoga, do karate, do exercise, do homework"]
+        ]
+      },
+      {
+        "title": "Kosakata pekerjaan dan pendidikan",
+        "headers": ["English", "Bahasa Indonesia", "Contoh kalimat"],
+        "rows": [
+          ["engineer", "insinyur", "He is an engineer."],
+          ["shop assistant", "pramuniaga", "She works as a shop assistant."],
+          ["civil servant", "PNS / pegawai negeri", "My father is a civil servant."],
+          ["primary school", "sekolah dasar (SD)", "My son goes to primary school."],
+          ["subject", "mata pelajaran", "My favourite subject is maths."],
+          ["degree", "gelar (S1/S2)", "I have a degree in economics."],
+          ["lecturer", "dosen", "My lecturer is very friendly."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I am teacher. / She is doctor.",
+        "correction": "I am a teacher. / She is a doctor.",
+        "note": "Bahasa Indonesia tidak punya artikel ('Saya guru'), sehingga 'a/an' sering terlupa. Dalam bahasa Inggris, artikel ini wajib untuk pekerjaan tunggal."
+      },
+      {
+        "mistake": "I like play football. / My hobby is swimming and cycle.",
+        "correction": "I like playing football. / My hobbies are swimming and cycling.",
+        "note": "Setelah 'like/love/enjoy' pakai bentuk -ing. Saat menyebut beberapa hobi, gunakan bentuk yang sejajar (swimming and cycling)."
+      },
+      {
+        "mistake": "I have many homeworks today.",
+        "correction": "I have a lot of homework today.",
+        "note": "'Homework' adalah kata benda tak terhitung (uncountable). Gunakan 'a lot of' atau 'much', bukan 'many', dan jangan beri -s."
+      },
+      {
+        "mistake": "I wake up from bed at 6 and take breakfast.",
+        "correction": "I get up at 6 and have breakfast.",
+        "note": "Terjemahan langsung dari 'bangun dari tempat tidur' dan 'makan pagi' menghasilkan kolokasi yang tidak natural."
+      }
+    ],
+    "strategy": "1. Kelompokkan kosakata per topik (rutinitas, hobi, pekerjaan, pendidikan) dalam buku catatan.\n2. Pelajari kata dalam kolokasi, bukan satu kata saja: tulis 'have breakfast', bukan hanya 'breakfast'.\n3. Untuk tiap hobi baru, catat kata kerjanya (play/go/do) sekaligus.\n4. Buat 'kartu jawaban pribadi': 3 kalimat tentang pekerjaan/studi, 3 tentang rutinitas, 3 tentang hobi Anda sendiri.\n5. Ucapkan kalimat-kalimat itu dengan suara keras setiap hari selama seminggu sampai lancar.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi dengan play, go, atau do: 'On Sundays, I ____ jogging, and my brother ____ basketball.'",
+        "hint": "Jogging berakhiran -ing → go. Basketball adalah olahraga bola → play."
+      },
+      {
+        "prompt": "Perbaiki kalimat: 'My mother is nurse and she work in hospital.'",
+        "hint": "Ada tiga masalah: artikel sebelum pekerjaan, akhiran -s untuk 'she', dan artikel sebelum 'hospital'."
+      },
+      {
+        "prompt": "Urutkan rutinitas ini secara logis: go to bed, get up, have dinner, go to work, have breakfast.",
+        "hint": "Mulai dari pagi hari: get up → ... → go to bed."
+      },
+      {
+        "prompt": "Jawab dengan satu kalimat lengkap: 'What is your favourite subject?'",
+        "hint": "Gunakan pola 'My favourite subject is ... because ...'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang rutinitas pagi Anda memakai get up, have breakfast, take a shower, dan go to work/school.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Sebutkan 3 hobi Anda atau keluarga Anda dengan kata kerja play/go/do yang benar.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3-4 kalimat tentang pekerjaan atau studi Anda: apa pekerjaan/jurusan Anda, di mana, dan apa yang Anda sukai.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban lisan 30 detik untuk pertanyaan 'What do you do in your free time?' memakai minimal 2 hobi dan 1 alasan.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kosakata rutinitas, hobi, pekerjaan, dan pendidikan adalah bekal utama untuk IELTS Speaking Part 1. Ingat kolokasi rutinitas (get up, have breakfast), pola hobi (play/go/do), artikel a/an untuk pekerjaan, dan bahwa 'homework' tidak bisa dijamakkan.",
+    "checklist": [
+      "Saya bisa menjelaskan rutinitas harian saya dengan kolokasi yang natural",
+      "Saya bisa memilih play, go, atau do untuk menyebut hobi",
+      "Saya bisa menyebut pekerjaan dengan artikel a/an yang benar",
+      "Saya bisa berbicara tentang studi saya memakai kata subject, course, dan degree"
+    ],
+    "applicationTask": "Siapkan jawaban lisan untuk tiga pertanyaan Part 1: 'Do you work or are you a student?', 'What is your daily routine like?', dan 'What do you do in your free time?'. Setiap jawaban 2-3 kalimat. Rekam, dengarkan kembali, lalu periksa artikel a/an dan kata kerja play/go/do."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "I play swimming every weekend." },
+        { "id": "B", "text": "I go swimming every weekend." },
+        { "id": "C", "text": "I do swimming every weekend." },
+        { "id": "D", "text": "I make swimming every weekend." }
+      ],
+      "answerKey": "B",
+      "explanation": "Aktivitas berakhiran -ing seperti swimming memakai kata kerja 'go': go swimming.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-VOCAB-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "My brother is ____ engineer.",
+        "instructions": "Isi dengan satu kata (artikel)."
+      },
+      "answerKey": "an",
+      "explanation": "'Engineer' diawali bunyi vokal /e/, jadi memakai artikel 'an'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I have many homeworks tonight.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I have a lot of homework tonight.",
+      "acceptedAnswers": [
+        "I have a lot of homework tonight",
+        "I have lots of homework tonight.",
+        "I have much homework tonight.",
+        "I have a lot of homework tonight!"
+      ],
+      "explanation": "'Homework' adalah kata benda tak terhitung: tidak boleh diberi -s dan tidak memakai 'many'. Gunakan 'a lot of homework'.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-VOCAB-001-Q4",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which verb goes with \"the guitar\"? (… the guitar)",
+        "instructions": "Pilih kata kerja yang tepat."
+      },
+      "options": [
+        { "id": "A", "text": "go" },
+        { "id": "B", "text": "do" },
+        { "id": "C", "text": "play" },
+        { "id": "D", "text": "make" }
+      ],
+      "answerKey": "C",
+      "explanation": "Alat musik memakai 'play the': play the guitar, play the piano.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-001-Q5",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the daily routine in a logical order: A) go to bed  B) get up  C) have breakfast  D) go to work",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-C-D-A",
+      "acceptedAnswers": ["BCDA", "B, C, D, A", "B C D A", "b-c-d-a"],
+      "explanation": "Urutan logis: bangun (get up) → sarapan (have breakfast) → berangkat kerja (go to work) → tidur (go to bed).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-VOCAB-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "A person who teaches at a university is called a …" },
+      "options": [
+        { "id": "A", "text": "lecturer" },
+        { "id": "B", "text": "student" },
+        { "id": "C", "text": "civil servant" },
+        { "id": "D", "text": "shop assistant" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Lecturer' adalah dosen, orang yang mengajar di universitas.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-001-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using \"work as\": \"My job is nurse.\"",
+        "instructions": "Mulai dengan 'I work as ...'."
+      },
+      "answerKey": "I work as a nurse.",
+      "acceptedAnswers": ["I work as a nurse", "i work as a nurse."],
+      "explanation": "Pola yang natural adalah 'I work as a/an + pekerjaan'. Jangan lupa artikel 'a'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

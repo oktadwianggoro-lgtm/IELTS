@@ -1,0 +1,316 @@
+{
+  "code": "VBLD-003",
+  "coursePathCode": "PATH-VOCAB-BUILDER",
+  "moduleCode": "VOCAB-BUILDER",
+  "title": "Kosakata Tematik IELTS: Education, Environment, Technology, Health, Work, Cities, Globalisation",
+  "level": "STARTER",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 45,
+  "order": 2,
+  "prerequisites": ["VBLD-002"],
+  "topics": ["education", "environment", "technology", "health", "workplace", "cities-housing", "economy-business"],
+  "objectives": [
+    "Menguasai kosakata inti untuk tujuh topik yang paling sering muncul di IELTS",
+    "Memakai collocation tematik secara tepat dalam kalimat",
+    "Menyiapkan 'bank kosakata' per topik untuk Writing Task 2 dan Speaking Part 3"
+  ],
+  "content": {
+    "explanationId": "Soal IELTS Writing Task 2 dan Speaking Part 3 hampir selalu membahas beberapa topik besar yang berulang: **pendidikan, lingkungan, teknologi, kesehatan, pekerjaan, kehidupan kota, dan globalisasi**. Topik-topik ini juga sering muncul di teks Reading dan rekaman Listening. Karena itu, cara belajar kosakata yang paling efisien untuk IELTS adalah **per tema**: kumpulkan kata dan collocation yang sering dipakai untuk membahas satu topik, lalu latih dengan menulis dan berbicara tentang topik itu.\n\nSetiap tabel di lesson ini berisi kata atau frasa, artinya, dan contoh kalimat. Perhatikan bahwa sebagian besar entri berupa **collocation** (gabungan kata), bukan kata tunggal, misalnya *tuition fees*, *carbon emissions*, *sedentary lifestyle*, *job security*, *traffic congestion*. Collocation seperti ini membuat tulisan Anda terdengar alami dan tepat, dan itulah yang dicari penguji dalam kriteria Lexical Resource.\n\nBeberapa tips memakai kosakata tematik:\n- **Jangan menghafal esai jadi**. Penguji bisa mengenali hafalan, dan hafalan sering tidak cocok dengan pertanyaan yang sebenarnya.\n- **Pakai sinonim untuk menghindari pengulangan**: *pollution* → *contamination*, *environmental damage*; *job* → *employment*, *occupation*, *career*.\n- **Cek ketepatan**: *globalisation* berbeda dengan *internationalisation*; *economic* (berkaitan dengan ekonomi) berbeda dengan *economical* (hemat).\n- **Kata yang sama bisa dipakai lintas tema**: *access to* bisa dipakai untuk pendidikan (access to education), kesehatan (access to healthcare), dan teknologi (access to the internet).\n\nUntuk setiap topik, siapkan juga 2-3 **ide** (alasan, contoh, solusi) selain kosakatanya. Kosakata tanpa ide tidak akan membantu, dan ide tanpa kosakata sulit diungkapkan. Gunakan tabel di bawah sebagai titik awal bank kosakata Anda, lalu tambahkan kata baru setiap kali membaca artikel atau mengerjakan soal latihan.",
+    "coreConcept": "Learn IELTS vocabulary by topic, as collocations, with example sentences:\n- Education: tuition fees, academic performance, lifelong learning\n- Environment: carbon emissions, renewable energy, climate change\n- Technology: digital literacy, artificial intelligence, screen time\n- Health: sedentary lifestyle, balanced diet, access to healthcare\n- Work: job security, work-life balance, unemployment rate\n- Cities: traffic congestion, urban sprawl, public transport\n- Globalisation: multinational companies, cultural identity, international trade\nUse synonyms to avoid repetition; prepare ideas as well as words.",
+    "examples": [
+      {
+        "correct": "Many governments are investing in renewable energy to reduce carbon emissions.",
+        "incorrect": "Many governments are investing in renew energy to reduce carbon emission gas.",
+        "reason": "Collocation yang benar: 'renewable energy' dan 'carbon emissions'."
+      },
+      {
+        "correct": "A sedentary lifestyle can lead to obesity and heart disease.",
+        "incorrect": "A lazy style of life can make obesity and heart sick.",
+        "reason": "'Sedentary lifestyle', 'lead to', dan 'heart disease' adalah collocation baku dalam topik kesehatan."
+      },
+      {
+        "correct": "Traffic congestion is a serious problem in Jakarta.",
+        "incorrect": "Traffic jam congestion is very macet in Jakarta.",
+        "reason": "Gunakan 'traffic congestion' atau 'traffic jams', jangan dicampur, dan hindari kata Bahasa Indonesia."
+      },
+      {
+        "correct": "Buying a used car can be more economical than buying a new one.",
+        "incorrect": "Buying a used car can be more economic than buying a new one.",
+        "reason": "'Economical' = hemat; 'economic' = berkaitan dengan ekonomi (economic growth)."
+      }
+    ],
+    "realWorldExample": "Saat membaca berita internasional tentang konferensi iklim, Anda akan menemukan frasa seperti 'cut carbon emissions', 'shift to renewable energy', dan 'tackle climate change'. Mengenali frasa ini membuat berita lebih mudah dipahami, dan Anda bisa langsung memakainya dalam diskusi atau tulisan.",
+    "ieltsExample": "Speaking Part 3 (contoh orisinal): 'How has technology changed the way people work?' Jawaban: 'I think the biggest change is remote working. Thanks to video calls and cloud storage, many employees can now work from home, which improves their work-life balance. However, it can also blur the line between work and personal life.'",
+    "tables": [
+      {
+        "title": "Education",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["tuition fees", "biaya kuliah", "High tuition fees prevent some students from going to university."],
+          ["academic performance", "prestasi akademik", "Sleep has an effect on academic performance."],
+          ["compulsory education", "wajib belajar", "Compulsory education lasts twelve years in some countries."],
+          ["lifelong learning", "belajar sepanjang hayat", "Lifelong learning helps workers adapt to change."],
+          ["vocational training", "pelatihan kejuruan", "Vocational training prepares students for specific jobs."],
+          ["access to education", "akses terhadap pendidikan", "Rural children often have limited access to education."]
+        ]
+      },
+      {
+        "title": "Environment",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["climate change", "perubahan iklim", "Climate change causes more extreme weather."],
+          ["carbon emissions", "emisi karbon", "Cars and factories produce carbon emissions."],
+          ["renewable energy", "energi terbarukan", "Solar power is a form of renewable energy."],
+          ["deforestation", "penggundulan hutan", "Deforestation threatens many animal species."],
+          ["waste disposal", "pembuangan sampah", "Cities need better systems for waste disposal."],
+          ["endangered species", "spesies terancam punah", "Orangutans are an endangered species."]
+        ]
+      },
+      {
+        "title": "Technology",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["artificial intelligence (AI)", "kecerdasan buatan", "Artificial intelligence is changing many industries."],
+          ["digital literacy", "literasi digital", "Schools should teach digital literacy."],
+          ["screen time", "waktu di depan layar", "Parents worry about their children's screen time."],
+          ["online privacy", "privasi online", "Social media raises concerns about online privacy."],
+          ["cutting-edge", "paling mutakhir", "The hospital uses cutting-edge equipment."],
+          ["the digital divide", "kesenjangan digital", "The digital divide separates rich and poor regions."]
+        ]
+      },
+      {
+        "title": "Health",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["sedentary lifestyle", "gaya hidup kurang gerak", "Office work often leads to a sedentary lifestyle."],
+          ["balanced diet", "pola makan seimbang", "A balanced diet includes fruit and vegetables."],
+          ["access to healthcare", "akses layanan kesehatan", "Everyone should have access to healthcare."],
+          ["mental health", "kesehatan mental", "Stress can affect mental health."],
+          ["preventive measures", "langkah pencegahan", "Vaccination is a key preventive measure."],
+          ["life expectancy", "angka harapan hidup", "Life expectancy has risen in many countries."]
+        ]
+      },
+      {
+        "title": "Work",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["job security", "keamanan kerja", "Permanent contracts offer more job security."],
+          ["work-life balance", "keseimbangan kerja-hidup", "Flexible hours improve work-life balance."],
+          ["unemployment rate", "tingkat pengangguran", "The unemployment rate fell last year."],
+          ["remote working", "kerja jarak jauh", "Remote working became common after 2020."],
+          ["career prospects", "prospek karier", "Learning English can improve career prospects."],
+          ["job satisfaction", "kepuasan kerja", "Good managers increase job satisfaction."]
+        ]
+      },
+      {
+        "title": "Cities",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["traffic congestion", "kemacetan lalu lintas", "Traffic congestion wastes time and fuel."],
+          ["public transport", "transportasi umum", "Better public transport reduces car use."],
+          ["urban sprawl", "perluasan kota tak terkendali", "Urban sprawl destroys farmland."],
+          ["affordable housing", "perumahan terjangkau", "Young people struggle to find affordable housing."],
+          ["green spaces", "ruang terbuka hijau", "Parks and green spaces improve quality of life."],
+          ["infrastructure", "infrastruktur", "The government invested in roads and other infrastructure."]
+        ]
+      },
+      {
+        "title": "Globalisation",
+        "headers": ["Kata/frasa", "Arti", "Contoh"],
+        "rows": [
+          ["multinational companies", "perusahaan multinasional", "Multinational companies create jobs in many countries."],
+          ["international trade", "perdagangan internasional", "International trade has increased rapidly."],
+          ["cultural identity", "identitas budaya", "Some people fear losing their cultural identity."],
+          ["cultural exchange", "pertukaran budaya", "Student exchanges encourage cultural exchange."],
+          ["global economy", "ekonomi global", "A crisis in one country can affect the global economy."],
+          ["local businesses", "usaha lokal", "Big chains can put pressure on local businesses."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The pollution of air in my city is very macet and dirty.",
+        "correction": "Air pollution in my city is severe.",
+        "note": "Mencampur kosakata yang tidak berkaitan dan memakai kata Bahasa Indonesia. Gunakan collocation yang tepat: 'air pollution', 'severe'."
+      },
+      {
+        "mistake": "Economic car / economic price.",
+        "correction": "an economical car / an affordable price",
+        "note": "'Economic' dan 'economical' terlihat mirip tetapi maknanya berbeda."
+      },
+      {
+        "mistake": "Students must pay school money at university.",
+        "correction": "Students must pay tuition fees at university.",
+        "note": "Terjemahan langsung 'uang sekolah/uang kuliah' menghasilkan frasa yang tidak alami."
+      },
+      {
+        "mistake": "Menghafal satu esai jadi tentang 'technology' lalu memaksakannya untuk soal yang berbeda.",
+        "correction": "Hafalkan kosakata dan ide, lalu susun jawaban baru sesuai pertanyaan.",
+        "note": "Jawaban yang tidak menjawab pertanyaan secara langsung akan menurunkan nilai Task Response."
+      }
+    ],
+    "strategy": "1. Pilih satu topik per minggu dan pelajari semua frasa di tabelnya.\n2. Tambahkan 5-10 frasa baru dari artikel atau soal latihan tentang topik itu.\n3. Siapkan 2-3 ide untuk topik tersebut: penyebab, dampak, solusi.\n4. Tulis satu paragraf Writing Task 2 dan rekam satu jawaban Speaking Part 3 tentang topik itu, memakai minimal 6 frasa.\n5. Catat sinonim untuk menghindari pengulangan.\n6. Ulangi topik lama dengan spaced repetition.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'Many cities suffer from traffic ____ during rush hour.'",
+        "hint": "congestion"
+      },
+      {
+        "prompt": "Pilih yang tepat: 'Solar and wind power are examples of (renewable / renew) energy.'",
+        "hint": "renewable"
+      },
+      {
+        "prompt": "Buat satu kalimat tentang kesehatan yang memakai 'sedentary lifestyle' dan 'lead to'.",
+        "hint": "Contoh: 'A sedentary lifestyle can lead to serious health problems.'"
+      },
+      {
+        "prompt": "Sebutkan dua dampak positif globalisasi dengan memakai frasa dari tabel.",
+        "hint": "international trade, cultural exchange, multinational companies create jobs."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat flashcard untuk semua frasa di satu tabel (misalnya Environment), lengkap dengan contoh kalimat Anda sendiri.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban 1 menit untuk 'What can individuals do to protect the environment?' memakai minimal 5 frasa dari tabel.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis esai pendek (200 kata) tentang 'Should governments invest more in public transport or in building new roads?' memakai minimal 8 frasa dari tabel Cities dan Environment.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pelajari kosakata IELTS per tema dalam bentuk collocation dengan contoh kalimat. Tujuh tema inti: education, environment, technology, health, work, cities, dan globalisation. Gabungkan kosakata dengan ide (penyebab, dampak, solusi), gunakan sinonim untuk menghindari pengulangan, dan jangan menghafal esai jadi.",
+    "checklist": [
+      "Saya tahu minimal 5 collocation untuk setiap tema",
+      "Saya bisa membedakan kata yang mirip (economic/economical)",
+      "Saya punya 2-3 ide untuk setiap tema",
+      "Saya bisa memakai kosakata tematik dalam Writing dan Speaking"
+    ],
+    "applicationTask": "Buat 'bank kosakata' tujuh halaman (satu per tema). Setiap halaman berisi: 10 collocation, 3 sinonim penting, dan 3 ide. Tambahkan kata baru setiap kali Anda mengerjakan soal latihan tentang tema tersebut."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "VBLD-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which phrase means 'biaya kuliah'?" },
+      "options": [
+        { "id": "A", "text": "school money" },
+        { "id": "B", "text": "tuition fees" },
+        { "id": "C", "text": "study prices" },
+        { "id": "D", "text": "learning costs money" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Tuition fees' adalah istilah yang tepat untuk biaya kuliah/pendidikan.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-003-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Factories and cars produce large amounts of carbon ____.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "emissions",
+      "explanation": "Collocation yang tepat: 'carbon emissions'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-003-Q3",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which topic does the phrase 'work-life balance' belong to?" },
+      "options": [
+        { "id": "A", "text": "Environment" },
+        { "id": "B", "text": "Work" },
+        { "id": "C", "text": "Globalisation" },
+        { "id": "D", "text": "Cities" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Work-life balance' adalah keseimbangan antara pekerjaan dan kehidupan pribadi — tema Work.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-003-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct word: 'Cycling to work is more ___ than driving.' (= costs less money)" },
+      "options": [
+        { "id": "A", "text": "economic" },
+        { "id": "B", "text": "economical" },
+        { "id": "C", "text": "economy" },
+        { "id": "D", "text": "economist" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Economical' berarti hemat; 'economic' berkaitan dengan ekonomi.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-003-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Sitting at a desk all day can lead to a ____ lifestyle.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "sedentary",
+      "explanation": "'Sedentary lifestyle' = gaya hidup kurang gerak.",
+      "topics": ["health"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-003-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Many young people cannot find cheap housing affordable in big cities.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Many young people cannot find affordable housing in big cities.",
+      "acceptedAnswers": ["Many young people cannot find affordable housing in big cities"],
+      "explanation": "Collocation yang tepat adalah 'affordable housing'; 'cheap' menjadi berlebihan dan urutannya salah.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-003-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence uses globalisation vocabulary correctly?" },
+      "options": [
+        { "id": "A", "text": "Multinational companies can put pressure on local businesses." },
+        { "id": "B", "text": "Multination companies can push local businesses pressure." },
+        { "id": "C", "text": "Many-nation companies give pressure local business." },
+        { "id": "D", "text": "Multinational company can pressures on local business." }
+      ],
+      "answerKey": "A",
+      "explanation": "Collocation yang benar: 'multinational companies' dan 'put pressure on'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-003-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Write a two-word phrase meaning 'ruang terbuka hijau' (e.g. parks in a city).",
+        "instructions": "Tulis dua kata."
+      },
+      "answerKey": "green spaces",
+      "acceptedAnswers": ["green space", "Green spaces", "Green space"],
+      "explanation": "'Green spaces' = taman dan area hijau di kota.",
+      "wordLimit": 2,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

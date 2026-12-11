@@ -1,0 +1,232 @@
+{
+  "code": "STRAT-004",
+  "coursePathCode": "PATH-TEST-STRATEGY",
+  "moduleCode": "TEST-STRATEGY",
+  "title": "Persiapan Hari Ujian, Full Mock Test, dan Rencana Belajar dari Nol",
+  "level": "B1",
+  "skill": "TEST_STRATEGY",
+  "targetBandRange": "Band 4.0-9",
+  "estimatedMinutes": 40,
+  "order": 3,
+  "prerequisites": ["STRAT-003"],
+  "topics": ["test-strategy", "education"],
+  "objectives": [
+    "Menyusun rencana belajar bertahap dari Starter sampai band target",
+    "Menggunakan full mock test secara benar untuk mengukur dan memperbaiki kemampuan",
+    "Mempersiapkan diri secara praktis untuk hari ujian",
+    "Mengelola rasa gugup sebelum dan selama tes"
+  ],
+  "content": {
+    "explanationId": "Belajar IELTS dari nol adalah perjalanan, bukan lari cepat. Aplikasi ini menyusun jalur belajar bertahap: **Starter → A1 → A2 → B1 → B2 → C1 → Band 7.5-9**. Setiap tahap membangun fondasi untuk tahap berikutnya. Jika Anda melompati tahap dasar (misalnya grammar Starter dan A1), Anda mungkin bisa mengerjakan soal latihan, tetapi skor akan mentok karena kesalahan dasar terus muncul, terutama di Writing dan Speaking.\n\nBerapa lama waktu yang dibutuhkan? Jawabannya sangat bervariasi, jadi angka di tabel hanyalah **perkiraan kasar**, bukan janji. Faktor yang memengaruhi: kemampuan awal, jumlah jam belajar per minggu, kualitas latihan, paparan bahasa Inggris sehari-hari, dan apakah Anda mendapat umpan balik untuk Writing dan Speaking. Sebagai gambaran umum, naik satu tingkat (misalnya dari A2 ke B1) sering membutuhkan beberapa bulan belajar rutin, dan semakin tinggi levelnya, semakin lama waktu yang dibutuhkan untuk naik 0.5 band. Lebih baik merencanakan waktu yang longgar daripada mendaftar ujian terlalu cepat.\n\n**Full mock test** adalah simulasi tes lengkap (Listening, Reading, Writing, Speaking) dengan waktu sungguhan. Gunakan mock test untuk: (1) mengukur posisi Anda di awal, (2) melatih stamina karena tes berlangsung hampir 3 jam, dan (3) menemukan pola kesalahan. Jangan mengerjakan mock test setiap hari — mock test adalah alat ukur, bukan alat belajar utama. Yang lebih penting adalah **analisis setelah mock test**: soal mana yang salah, mengapa salah (kosakata, grammar, strategi, waktu), dan apa yang akan Anda latih minggu depan. Pada 4-6 minggu terakhir sebelum ujian, satu mock test per minggu biasanya cukup.\n\n**Persiapan hari ujian** sering diremehkan. Beberapa hari sebelumnya: pastikan dokumen identitas yang sama dengan saat mendaftar (biasanya paspor atau KTP sesuai ketentuan), cek lokasi dan waktu tes, serta baca aturan peserta di email konfirmasi. Malam sebelumnya: tidur cukup, jangan belajar materi baru. Pada hari H: datang lebih awal, makan secukupnya, minum air, dan ikuti instruksi petugas. Di ruang tes, Anda biasanya tidak boleh membawa barang pribadi seperti ponsel atau jam tangan; ikuti ketentuan resmi yang berlaku.\n\nTerakhir, kelola **rasa gugup**. Rasa gugup itu normal. Tarik napas dalam beberapa kali sebelum masuk ruang tes. Jika satu soal terasa sulit, ingat bahwa setiap soal bernilai sama dan Anda bisa melanjutkan. Di Speaking, penguji tidak menilai pendapat Anda benar atau salah, tetapi menilai bahasa Anda. Jika tidak mengerti pertanyaan, Anda boleh meminta penguji mengulang: 'Could you repeat the question, please?'",
+    "coreConcept": "Learning path: Starter → A1 → A2 → B1 → B2 → C1 → Band 7.5-9.\n- Time estimates are rough and depend on starting level, weekly hours, feedback and exposure.\n- Mock tests measure progress; analysis of mistakes creates progress.\n- Final 4-6 weeks: about one full mock test per week, under real timing.\n- Test day: correct ID, arrive early, rest well, follow official rules, never leave blanks.",
+    "examples": [
+      {
+        "correct": "Setelah mock test, saya mencatat 8 soal Listening yang salah: 5 karena salah eja, 3 karena distractor. Minggu depan saya latihan dikte dan ralat pembicara.",
+        "incorrect": "Setelah mock test, saya melihat skor lalu langsung mengerjakan mock test berikutnya.",
+        "reason": "Kemajuan datang dari analisis kesalahan, bukan dari jumlah mock test."
+      },
+      {
+        "correct": "Saya sekarang di level A2 dan belajar 6 jam per minggu, jadi saya menetapkan target ujian dengan waktu persiapan yang longgar dan mengecek kemajuan tiap bulan.",
+        "incorrect": "Saya di level A2 dan mendaftar ujian bulan depan dengan target band 7.0.",
+        "reason": "Target harus realistis berdasarkan posisi sekarang. Lompatan sebesar itu dalam waktu singkat sangat jarang terjadi."
+      },
+      {
+        "correct": "Malam sebelum ujian: menyiapkan dokumen identitas, mengecek lokasi, lalu tidur lebih awal.",
+        "incorrect": "Malam sebelum ujian: begadang menghafal 300 kosakata baru.",
+        "reason": "Otak yang lelah menurunkan konsentrasi; materi baru di malam terakhir jarang membantu."
+      }
+    ],
+    "realWorldExample": "Persiapan IELTS mirip persiapan lari 10 km. Anda tidak langsung lari 10 km di hari pertama; Anda mulai dari jarak pendek, menambah jarak secara bertahap, sesekali melakukan simulasi jarak penuh, dan beristirahat cukup sebelum hari lomba. Mock test adalah 'simulasi jarak penuh', sedangkan lesson harian adalah 'latihan rutin'.",
+    "ieltsExample": "Contoh rencana 4 minggu terakhir (orisinal): Minggu 1 — mock test penuh hari Sabtu, analisis hari Minggu. Senin-Jumat — latihan fokus pada skill terlemah (misalnya Writing Task 2: satu esai setiap dua hari). Ulangi siklus ini setiap minggu, dan kurangi intensitas 2-3 hari sebelum ujian.",
+    "tables": [
+      {
+        "title": "Roadmap belajar dari nol (perkiraan kasar, bukan jaminan)",
+        "headers": ["Tahap", "Fokus utama", "Perkiraan band IELTS", "Perkiraan waktu belajar rutin*"],
+        "rows": [
+          ["Starter", "Alfabet, angka, kalimat dasar, kosakata sehari-hari", "Belum siap tes", "± 1-3 bulan"],
+          ["A1", "Grammar dasar, kalimat sederhana, percakapan pendek", "± Band 2.5-3.5", "± 2-4 bulan"],
+          ["A2", "Paragraf sederhana, Listening percakapan, Reading teks pendek", "± Band 4.0-5.0", "± 3-5 bulan"],
+          ["B1", "Format IELTS, strategi soal, esai dasar", "± Band 5.0-5.5", "± 3-6 bulan"],
+          ["B2", "Akurasi grammar, kosakata tematik, argumen yang jelas", "± Band 5.5-6.5", "± 4-6 bulan"],
+          ["C1", "Kosakata akademik, struktur kompleks, kelancaran", "± Band 6.5-7.5", "± 4-8 bulan"],
+          ["Band 7.5-9", "Nuansa, presisi, gaya alami, konsistensi", "Band 7.5-9", "Sangat bervariasi; butuh paparan intensif"]
+        ]
+      },
+      {
+        "title": "Checklist hari ujian",
+        "headers": ["Waktu", "Yang perlu dilakukan"],
+        "rows": [
+          ["1 minggu sebelum", "Baca email konfirmasi dan aturan peserta; cek lokasi; satu mock test terakhir"],
+          ["2-3 hari sebelum", "Kurangi intensitas, ulang catatan kesalahan, latihan ringan"],
+          ["Malam sebelum", "Siapkan dokumen identitas yang sama dengan saat mendaftar; tidur cukup"],
+          ["Pagi hari H", "Sarapan secukupnya, berangkat lebih awal, bawa air minum jika diizinkan"],
+          ["Selama tes", "Ikuti instruksi petugas, kelola waktu, jangan meninggalkan jawaban kosong"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Langsung mengerjakan soal-soal IELTS tanpa membangun grammar dan kosakata dasar.",
+        "correction": "Ikuti jalur bertahap; latihan soal paling efektif setelah fondasi kuat.",
+        "note": "Banyak pelajar Indonesia 'mentok' di band 5.0-5.5 karena kesalahan dasar (artikel, -s, tenses) yang tidak pernah diperbaiki."
+      },
+      {
+        "mistake": "Mengerjakan mock test setiap hari tanpa analisis.",
+        "correction": "Satu mock test per minggu di fase akhir, diikuti analisis kesalahan yang detail.",
+        "note": "Mock test hanya mengukur; perbaikan terjadi saat Anda memahami penyebab kesalahan."
+      },
+      {
+        "mistake": "Membawa dokumen identitas yang berbeda dari yang dipakai saat mendaftar.",
+        "correction": "Gunakan dokumen yang sama persis dengan data pendaftaran, sesuai ketentuan resmi.",
+        "note": "Masalah administrasi bisa membuat Anda tidak diizinkan mengikuti tes."
+      },
+      {
+        "mistake": "Diam terlalu lama di Speaking karena takut salah.",
+        "correction": "Terus berbicara; gunakan frasa seperti 'Let me think...' atau minta pengulangan pertanyaan.",
+        "note": "Budaya 'malu salah' membuat banyak pelajar Indonesia memberi jawaban terlalu pendek."
+      }
+    ],
+    "strategy": "1. Ikuti tes diagnostik untuk mengetahui level awal Anda.\n2. Tetapkan target band dan perkirakan waktu dengan longgar berdasarkan tabel roadmap.\n3. Buat jadwal mingguan tetap (misalnya 1 jam per hari, 5-6 hari per minggu) dan campur keempat skill.\n4. Setiap akhir tahap, ukur kemajuan dengan mini test atau mock test.\n5. Daftar ujian ketika skor mock test Anda sudah konsisten mendekati target selama beberapa minggu.\n6. Pada fase akhir: mock test mingguan + analisis + latihan skill terlemah.\n7. Seminggu sebelum ujian: siapkan administrasi, kurangi intensitas, jaga kesehatan.",
+    "guidedPractice": [
+      {
+        "prompt": "Anda berada di level A2 dan target Anda band 6.5. Tahap apa saja yang masih perlu dilalui?",
+        "hint": "Lihat roadmap: A2 → B1 → B2 → C1 (band 6.5 ada di perbatasan B2-C1)."
+      },
+      {
+        "prompt": "Mock test Anda: Listening 6.0, Reading 6.5, Writing 5.0, Speaking 5.5. Skill mana yang harus diprioritaskan?",
+        "hint": "Skill terendah (Writing), lalu Speaking. Keduanya juga membutuhkan umpan balik."
+      },
+      {
+        "prompt": "Tuliskan tiga hal yang Anda lakukan pada malam sebelum ujian.",
+        "hint": "Dokumen identitas, cek lokasi/waktu, tidur cukup."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat jadwal belajar mingguan Anda: hari, jam, skill, dan lesson yang akan dikerjakan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Kerjakan satu mock test di aplikasi ini, lalu buat tabel analisis kesalahan: nomor soal, tipe soal, penyebab kesalahan, rencana perbaikan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Susun rencana belajar pribadi sampai hari ujian (per bulan), lengkap dengan target band per tahap dan tanggal mock test.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Belajar IELTS dari nol mengikuti jalur Starter → A1 → A2 → B1 → B2 → C1 → Band 7.5-9. Perkiraan waktu hanya gambaran kasar dan bergantung pada banyak faktor. Gunakan full mock test sebagai alat ukur dan analisislah setiap kesalahan. Siapkan hari ujian dengan baik: dokumen, lokasi, istirahat, dan ketenangan.",
+    "checklist": [
+      "Saya tahu posisi level saya saat ini dan tahap berikutnya",
+      "Saya punya jadwal belajar mingguan yang realistis",
+      "Saya bisa menganalisis hasil mock test dan membuat rencana perbaikan",
+      "Saya tahu apa yang harus disiapkan pada hari ujian"
+    ],
+    "applicationTask": "Tulis 'Kontrak Belajar IELTS' pribadi berisi: level awal, target band, tanggal perkiraan ujian, jadwal belajar mingguan, dan jadwal mock test. Simpan dan tinjau ulang setiap bulan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STRAT-004-Q1",
+      "type": "ORDERING",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Put the learning stages in order: (A) B1, (B) Starter, (C) C1, (D) A2, (E) A1, (F) B2.",
+        "instructions": "Tulis urutan huruf tanpa spasi, dari paling dasar."
+      },
+      "answerKey": "BEDAFC",
+      "acceptedAnswers": ["B E D A F C", "B,E,D,A,F,C", "B-E-D-A-F-C"],
+      "explanation": "Urutannya: Starter → A1 → A2 → B1 → B2 → C1.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-004-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "What is the MOST useful thing to do after a full mock test?" },
+      "options": [
+        { "id": "A", "text": "Immediately take another mock test" },
+        { "id": "B", "text": "Analyse each mistake and plan targeted practice" },
+        { "id": "C", "text": "Only look at the overall score" },
+        { "id": "D", "text": "Memorise the answers of that test" }
+      ],
+      "answerKey": "B",
+      "explanation": "Analisis kesalahan dan latihan terarah adalah sumber kemajuan; mock test sendiri hanya alat ukur.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-004-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The time estimates in the roadmap are guaranteed for every learner.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menegaskan bahwa perkiraan waktu hanya gambaran kasar dan bergantung pada banyak faktor.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-004-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "In the final 4-6 weeks before the test, how often is a full mock test usually enough?" },
+      "options": [
+        { "id": "A", "text": "Three times a day" },
+        { "id": "B", "text": "Every day" },
+        { "id": "C", "text": "About once a week" },
+        { "id": "D", "text": "Never" }
+      ],
+      "answerKey": "C",
+      "explanation": "Sekitar satu mock test per minggu, diikuti analisis dan latihan terarah.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-004-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "If you don't understand the examiner's question in Speaking, you can say: 'Could you ____ the question, please?'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "repeat",
+      "acceptedAnswers": ["say", "rephrase"],
+      "explanation": "Meminta pengulangan pertanyaan adalah hal yang wajar di Speaking: 'Could you repeat the question, please?'",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-004-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Mock test result: L 6.5, R 6.5, W 5.0, S 6.0. Target: overall 6.5, no band below 6.0. What should the learner focus on first?" },
+      "options": [
+        { "id": "A", "text": "Listening, because it is the easiest to improve" },
+        { "id": "B", "text": "Reading, because it has the most questions" },
+        { "id": "C", "text": "Writing, because it is below the minimum" },
+        { "id": "D", "text": "Nothing; the target is already reached" }
+      ],
+      "answerKey": "C",
+      "explanation": "Writing 5.0 di bawah syarat minimum 6.0 per skill, dan rata-ratanya 6.0 (belum 6.5). Writing harus diprioritaskan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "STRAT-004-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "On test day, you may bring any identity document, even if it is different from the one used to register.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menekankan untuk membawa dokumen identitas yang sama dengan yang dipakai saat mendaftar, sesuai ketentuan resmi.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

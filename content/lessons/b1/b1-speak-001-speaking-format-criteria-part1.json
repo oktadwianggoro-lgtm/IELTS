@@ -1,0 +1,246 @@
+{
+  "code": "B1-SPEAK-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-SPEAKING",
+  "title": "Format Speaking 3 Part, Kriteria Penilaian & Jawaban Part 1 yang Relevan",
+  "level": "B1",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["personal-information", "test-strategy", "pronunciation"],
+  "objectives": [
+    "Memahami format IELTS Speaking: tiga part, durasi, dan jenis pertanyaan",
+    "Menjelaskan empat kriteria penilaian Speaking dengan kata-kata sendiri",
+    "Menjawab pertanyaan Part 1 secara relevan dengan pola Answer + Reason + Detail",
+    "Menghindari jawaban yang terlalu pendek atau jawaban hafalan yang tidak relevan"
+  ],
+  "content": {
+    "explanationId": "IELTS Speaking adalah percakapan tatap muka dengan seorang examiner yang berlangsung sekitar **11-14 menit** dan direkam. Tesnya sama untuk Academic maupun General Training. Ada tiga part:\n1. **Part 1 (sekitar 4-5 menit)**: examiner memperkenalkan diri, memeriksa identitas Anda, lalu bertanya tentang topik sehari-hari yang familiar, misalnya pekerjaan/studi, tempat tinggal, hobi, makanan, atau cuaca. Biasanya ada dua sampai tiga topik dengan beberapa pertanyaan pendek.\n2. **Part 2 (sekitar 3-4 menit)**: Anda menerima cue card berisi topik dan beberapa poin. Anda punya **1 menit persiapan** dan boleh membuat catatan, lalu berbicara **1-2 menit** tanpa interupsi. Examiner mungkin menanyakan satu pertanyaan singkat di akhir.\n3. **Part 3 (sekitar 4-5 menit)**: diskusi dua arah tentang isu yang lebih umum dan abstrak yang terkait dengan topik Part 2. Anda diharapkan memberi alasan, contoh, dan perbandingan.\n\nPenilaian Speaking memakai empat kriteria dengan bobot sama. Berikut penjelasannya dengan bahasa sederhana:\n- **Fluency and Coherence**: apakah Anda bisa terus berbicara dengan lancar tanpa terlalu sering berhenti lama, dan apakah ide-ide Anda tersusun logis serta terhubung dengan kata penghubung (because, so, but, for example).\n- **Lexical Resource**: seberapa luas dan tepat kosakata Anda; apakah Anda bisa membicarakan berbagai topik, memakai kata yang pas, dan menjelaskan dengan cara lain ketika lupa kata tertentu.\n- **Grammatical Range and Accuracy**: apakah Anda memakai variasi struktur kalimat (kalimat sederhana dan kompleks, berbagai tense) dan seberapa sering terjadi kesalahan.\n- **Pronunciation**: seberapa mudah Anda dipahami, termasuk pelafalan bunyi, penekanan kata, dan intonasi. Aksen Indonesia tidak masalah; yang penting jelas.\n\nPart 1 terlihat mudah, tetapi banyak pelajar kehilangan poin karena dua ekstrem: **terlalu pendek** ('Yes.' 'I like it.') atau **terlalu panjang dan tidak relevan** (menghafal paragraf panjang). Jawaban Part 1 yang ideal sekitar 2-4 kalimat (kurang lebih 15-25 detik). Pola sederhana yang efektif adalah **A-R-D: Answer** (jawab langsung) + **Reason** (alasan) + **Detail/Example** (contoh atau detail pribadi). Contoh: 'Do you like cooking?' → 'Yes, I do, especially on weekends. It helps me relax after a busy week. Last Sunday, for example, I made fried rice for my whole family.'\n\nJawaban harus **relevan** dengan pertanyaan yang ditanyakan. Jika ditanya 'Do you work or are you a student?', jangan memulai cerita hafalan tentang kota asal. Examiner dilatih mengenali jawaban hafalan, dan jawaban seperti itu tidak membantu skor. Dengarkan tense pertanyaan juga: 'Did you like...when you were a child?' dijawab dengan past simple; 'Do you...?' dijawab dengan present simple. Jika tidak paham pertanyaan, Anda boleh meminta pengulangan: 'Sorry, could you repeat the question, please?'"
+,
+    "coreConcept": "IELTS Speaking: 11-14 minutes, face-to-face, recorded, same for Academic and GT.\n- Part 1 (4-5 min): familiar topics, short questions.\n- Part 2 (3-4 min): cue card, 1 minute preparation with notes, speak for 1-2 minutes.\n- Part 3 (4-5 min): two-way discussion of more abstract issues.\nFour equal criteria: Fluency and Coherence; Lexical Resource; Grammatical Range and Accuracy; Pronunciation.\nPart 1 answer pattern A-R-D: Answer directly → Reason → Detail/Example (about 2-4 sentences).\n- Match the tense of the question.\n- Stay relevant; avoid memorised speeches.\n- It is acceptable to ask: 'Could you repeat the question, please?'",
+    "examples": [
+      {
+        "correct": "Q: Do you enjoy reading? A: Yes, quite a lot. I usually read novels before I go to bed because it helps me switch off from work. At the moment I'm reading a detective story by an Indonesian author.",
+        "incorrect": "Q: Do you enjoy reading? A: Yes.",
+        "reason": "Jawaban satu kata tidak memberi bukti kemampuan bahasa. Pola A-R-D memberi jawaban, alasan, dan detail."
+      },
+      {
+        "correct": "Q: Where do you live? A: I live in Malang, a city in East Java. It's quite cool and green, which I really like.",
+        "incorrect": "Q: Where do you live? A: Well, first I want to tell you about my family. My father is a teacher and my mother...",
+        "reason": "Jawaban harus relevan. Pertanyaan tentang tempat tinggal tidak dijawab dengan cerita tentang keluarga."
+      },
+      {
+        "correct": "Q: Did you play any sports as a child? A: Yes, I played badminton with my neighbours almost every afternoon.",
+        "incorrect": "Q: Did you play any sports as a child? A: Yes, I play badminton with my neighbours every afternoon.",
+        "reason": "Pertanyaan tentang masa kecil memakai past tense, jadi jawaban juga memakai past simple (played)."
+      },
+      {
+        "correct": "Q: What kind of music do you like? A: I'm really into acoustic pop, mainly because the lyrics are easy to relate to.",
+        "incorrect": "Q: What kind of music do you like? A: Music is a universal language that has been part of human civilisation since ancient times...",
+        "reason": "Jawaban hafalan yang umum dan 'berat' terdengar tidak alami di Part 1. Jawab secara personal dan langsung."
+      }
+    ],
+    "realWorldExample": "Dalam obrolan ringan dengan rekan kerja baru dari luar negeri, ketika ditanya 'Do you like living here?', jawaban 'Yes' saja membuat percakapan berhenti. Jawaban 'Yes, I do. The food is amazing and people are friendly, although the traffic can be terrible' membuka percakapan. Part 1 IELTS meniru small talk seperti ini.",
+    "ieltsExample": "Part 1 — Topik 'Weekends'. Examiner: 'What do you usually do at the weekend?' Kandidat: 'I usually spend Saturday mornings at the market with my mum, because she likes choosing fresh vegetables herself. In the afternoon I normally catch up on sleep or watch a film.' Examiner: 'Did you do anything special last weekend?' Kandidat: 'Yes, actually. I went to a friend's graduation party, which was really fun.'",
+    "tables": [
+      {
+        "title": "Format IELTS Speaking",
+        "headers": ["Part", "Durasi", "Bentuk", "Contoh topik/pertanyaan", "Panjang jawaban ideal"],
+        "rows": [
+          ["Part 1", "± 4-5 menit", "Tanya jawab topik sehari-hari", "Work/study, hometown, hobbies, food", "2-4 kalimat"],
+          ["Part 2", "± 3-4 menit", "Cue card: 1 menit persiapan, bicara 1-2 menit", "Describe a place you enjoyed visiting", "Hingga 2 menit penuh"],
+          ["Part 3", "± 4-5 menit", "Diskusi isu umum/abstrak", "Why do people travel more nowadays?", "4-6 kalimat dengan alasan dan contoh"]
+        ]
+      },
+      {
+        "title": "Empat Kriteria Speaking (dengan bahasa sederhana)",
+        "headers": ["Kriteria", "Pertanyaan yang dipikirkan examiner", "Cara meningkatkannya"],
+        "rows": [
+          ["Fluency and Coherence", "Apakah ia bisa terus berbicara dan idenya runtut?", "Kurangi jeda panjang, gunakan because/so/but/for example"],
+          ["Lexical Resource", "Apakah kosakatanya cukup luas dan tepat?", "Pelajari kosakata topik umum; parafrasekan jika lupa kata"],
+          ["Grammatical Range and Accuracy", "Apakah ada variasi kalimat dan berapa banyak kesalahan?", "Gunakan kalimat kompleks sederhana; jaga tense tetap benar"],
+          ["Pronunciation", "Apakah ia mudah dipahami?", "Latih bunyi akhir kata (-s, -ed), word stress, dan intonasi"]
+        ]
+      },
+      {
+        "title": "Pola A-R-D untuk Part 1",
+        "headers": ["Langkah", "Fungsi", "Frasa contoh"],
+        "rows": [
+          ["Answer", "Jawab langsung", "Yes, I do. / Not really. / I'd say..."],
+          ["Reason", "Beri alasan", "because... / mainly because... / The reason is..."],
+          ["Detail/Example", "Detail pribadi atau contoh", "For example,... / Last week,... / Especially when..."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab 'Yes' atau 'No' saja di Part 1.",
+        "correction": "Tambahkan alasan dan detail (pola A-R-D).",
+        "note": "Budaya sopan di Indonesia sering membuat kita menjawab singkat agar tidak terkesan banyak bicara, padahal examiner butuh sampel bahasa."
+      },
+      {
+        "mistake": "Menghafal jawaban panjang lalu memaksakannya meskipun pertanyaannya berbeda.",
+        "correction": "Siapkan ide dan kosakata per topik, bukan naskah utuh; jawab sesuai pertanyaan.",
+        "note": "Jawaban hafalan biasanya terdengar datar dan tidak relevan, sehingga tidak dinilai sebagai kemampuan asli."
+      },
+      {
+        "mistake": "Lupa bunyi akhir kata: 'I work' terdengar 'I wor', 'She likes' terdengar 'She like'.",
+        "correction": "Ucapkan konsonan akhir dengan jelas, terutama -s, -ed, -t, -k.",
+        "note": "Bahasa Indonesia jarang menekankan konsonan akhir, sehingga bunyi ini sering hilang dan memengaruhi Pronunciation sekaligus Grammar."
+      },
+      {
+        "mistake": "Diam lama ketika lupa satu kata.",
+        "correction": "Jelaskan dengan cara lain: 'It's a kind of... a thing you use to...'",
+        "note": "Kemampuan memparafrasekan saat lupa kata justru dinilai positif dalam Lexical Resource dan Fluency."
+      }
+    ],
+    "strategy": "1. Dengarkan kata tanya dan tense pertanyaan (Do/Did/Would/What/Why).\n2. Jawab langsung di kalimat pertama.\n3. Tambahkan satu alasan dengan 'because/mainly because'.\n4. Tambahkan satu detail atau contoh pribadi.\n5. Berhenti secara alami setelah 2-4 kalimat; biarkan examiner bertanya lagi.\n6. Jika tidak paham, minta pengulangan dengan sopan.\n7. Latihan harian: rekam jawaban untuk 3 pertanyaan Part 1 dan periksa relevansi, tense, dan bunyi akhir kata.",
+    "guidedPractice": [
+      {
+        "prompt": "Jawab dengan pola A-R-D: 'Do you prefer mornings or evenings?'",
+        "hint": "Answer: I prefer... Reason: because... Detail: For example, on weekdays I..."
+      },
+      {
+        "prompt": "Jawab dengan tense yang tepat: 'What did you want to be when you were a child?'",
+        "hint": "Pertanyaan memakai past (did, were) → jawab dengan past simple: 'I wanted to be...'."
+      },
+      {
+        "prompt": "Anda lupa kata 'umbrella'. Bagaimana menjelaskannya?",
+        "hint": "Gunakan 'It's a thing you hold over your head when it rains.'"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis penjelasan empat kriteria Speaking dengan kalimat Anda sendiri dalam Bahasa Indonesia, masing-masing satu kalimat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban untuk 6 pertanyaan Part 1 tentang topik 'Hometown' dan 'Food'. Pastikan setiap jawaban 15-25 detik dan memakai pola A-R-D.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman menjadi examiner dan ajukan 10 pertanyaan Part 1 acak dari tiga topik. Rekam, lalu nilai diri Anda pada keempat kriteria dengan skala 1-5 dan tulis satu target perbaikan untuk masing-masing.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "IELTS Speaking berlangsung 11-14 menit dalam tiga part: Part 1 topik sehari-hari, Part 2 cue card dengan 1 menit persiapan dan bicara 1-2 menit, Part 3 diskusi isu umum. Empat kriteria berbobot sama: Fluency and Coherence, Lexical Resource, Grammatical Range and Accuracy, dan Pronunciation. Jawaban Part 1 sebaiknya relevan, 2-4 kalimat, dengan pola Answer-Reason-Detail.",
+    "checklist": [
+      "Saya bisa menjelaskan format dan durasi ketiga part Speaking",
+      "Saya bisa menjelaskan empat kriteria penilaian dengan kata-kata sendiri",
+      "Saya menjawab Part 1 dengan pola Answer-Reason-Detail",
+      "Saya menyesuaikan tense jawaban dengan tense pertanyaan",
+      "Saya tahu cara meminta pengulangan pertanyaan dengan sopan"
+    ],
+    "applicationTask": "Gunakan fitur latihan Speaking Part 1 di aplikasi ini. Rekam jawaban untuk satu set pertanyaan, lalu dengarkan ulang dan centang: (1) apakah setiap jawaban relevan, (2) apakah ada alasan dan detail, (3) apakah tense sesuai, (4) apakah bunyi akhir kata terdengar jelas."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-SPEAK-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "How long does the IELTS Speaking test usually last?" },
+      "options": [
+        { "id": "A", "text": "5-7 minutes" },
+        { "id": "B", "text": "11-14 minutes" },
+        { "id": "C", "text": "20-25 minutes" },
+        { "id": "D", "text": "30 minutes" }
+      ],
+      "answerKey": "B",
+      "explanation": "IELTS Speaking berlangsung sekitar 11-14 menit untuk ketiga part.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "B1-SPEAK-001-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "A candidate often pauses for a long time and does not link ideas with words like 'because' or 'so'. Which criterion is MOST affected?" },
+      "options": [
+        { "id": "A", "text": "Fluency and Coherence" },
+        { "id": "B", "text": "Lexical Resource" },
+        { "id": "C", "text": "Grammatical Range and Accuracy" },
+        { "id": "D", "text": "Pronunciation" }
+      ],
+      "answerKey": "A",
+      "explanation": "Jeda panjang dan ide yang tidak terhubung memengaruhi kelancaran dan keruntutan, yaitu Fluency and Coherence.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-SPEAK-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Examiner: \"Do you like cooking?\" Which is the best Part 1 answer?" },
+      "options": [
+        { "id": "A", "text": "Yes." },
+        { "id": "B", "text": "Cooking is an ancient art practised by all human civilisations throughout history." },
+        { "id": "C", "text": "Yes, I do, especially on weekends, because it helps me relax. Last Sunday I made soto ayam for my family." },
+        { "id": "D", "text": "My hometown is Semarang, which is famous for lumpia." }
+      ],
+      "answerKey": "C",
+      "explanation": "C memakai pola Answer-Reason-Detail dan relevan. A terlalu pendek, B terdengar hafalan dan umum, D tidak menjawab pertanyaan.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-SPEAK-001-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Examiner: \"Did you enjoy school when you were young?\" Candidate: \"Yes, I enjoy it because I have many friends.\" Fix the candidate's answer.",
+        "instructions": "Tulis jawaban dengan tense yang tepat."
+      },
+      "answerKey": "Yes, I enjoyed it because I had many friends.",
+      "acceptedAnswers": ["Yes, I enjoyed it because I had many friends", "Yes, I enjoyed it because I had a lot of friends."],
+      "explanation": "Pertanyaan tentang masa lalu (Did ... when you were young) dijawab dengan past simple: enjoyed, had.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-SPEAK-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: In Part 2, candidates have one minute to prepare and may make notes.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Pada Part 2, kandidat mendapat 1 menit persiapan dan boleh membuat catatan sebelum berbicara 1-2 menit.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-SPEAK-001-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "A candidate is easy to understand, but keeps using the same simple words like 'good', 'nice', and 'bad' for every topic. Which criterion needs the most improvement?" },
+      "options": [
+        { "id": "A", "text": "Fluency and Coherence" },
+        { "id": "B", "text": "Lexical Resource" },
+        { "id": "C", "text": "Pronunciation" },
+        { "id": "D", "text": "Grammatical Range and Accuracy" }
+      ],
+      "answerKey": "B",
+      "explanation": "Mengulang kata yang sama dan sederhana menunjukkan kosakata terbatas, yaitu kriteria Lexical Resource.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-SPEAK-001-Q7",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the parts of this Part 1 answer in A-R-D order: (A) For example, I go jogging in the park every Sunday morning. (B) Yes, I really enjoy being outdoors. (C) It's because I spend all week sitting in an office.",
+        "instructions": "Tulis urutan huruf, misalnya A-B-C."
+      },
+      "answerKey": "B-C-A",
+      "acceptedAnswers": ["BCA", "B, C, A", "B C A"],
+      "explanation": "Answer (B) → Reason (C) → Detail/Example (A).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

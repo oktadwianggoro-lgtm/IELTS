@@ -1,0 +1,298 @@
+{
+  "code": "A2-READ-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-READING",
+  "title": "Matching Information dan Short-Answer Questions pada Teks 300-500 Kata",
+  "level": "A2",
+  "skill": "READING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["A2-READ-001"],
+  "topics": ["travel-tourism", "cities-housing", "test-strategy"],
+  "objectives": [
+    "Memahami format soal matching information (mencari paragraf yang berisi informasi tertentu)",
+    "Menjawab short-answer questions dengan kata dari teks dan sesuai batas kata",
+    "Memakai skimming untuk memahami isi tiap paragraf dan scanning untuk mencari detail",
+    "Mengenali bahwa deskripsi di soal adalah paraphrase dari isi paragraf"
+  ],
+  "content": {
+    "explanationId": "Di level A2, teks reading mulai lebih panjang — sekitar 300 sampai 500 kata, dibagi menjadi beberapa paragraf berlabel (A, B, C, …). Membaca setiap kata dengan pelan tidak akan cukup waktu. Anda perlu dua teknik membaca: **skimming** (membaca cepat untuk menangkap ide umum setiap paragraf) dan **scanning** (mencari detail spesifik seperti angka, nama, atau tahun). Lesson ini memakai dua tipe soal yang melatih kedua teknik tersebut.\n\n**Matching information** meminta Anda menentukan paragraf mana yang berisi informasi tertentu, misalnya 'Which paragraph contains a reason why people doubted the idea?'. Ciri penting tipe ini:\n- Jawabannya TIDAK berurutan sesuai teks.\n- Satu paragraf bisa dipakai lebih dari sekali, dan ada paragraf yang tidak dipakai (instruksi biasanya berkata 'You may use any letter more than once').\n- Deskripsi di soal berupa **paraphrase umum** ('a reference to…', 'an example of…', 'a description of…'), sedangkan paragrafnya berisi detail. Contoh: soal 'an action taken to reduce theft' cocok dengan paragraf yang menyebut 'GPS trackers' dan 'deposit'.\n\n**Short-answer questions** adalah pertanyaan wh- (What, How many, When, Where) yang dijawab dengan kata **dari teks**. Ciri pentingnya:\n- Jawabannya biasanya berurutan sesuai teks.\n- Ada batas kata, misalnya 'NO MORE THAN TWO WORDS AND/OR A NUMBER'. Salin kata persis dari teks; jangan mengubah bentuknya.\n- Kata tanya menentukan jenis jawaban: How many → angka; When → waktu; Who → orang; What → benda/hal.\n\nUrutan kerja yang efektif: kerjakan short-answer lebih dulu (karena berurutan, Anda sekalian membaca teks dari awal sampai akhir), lalu kerjakan matching information dengan ringkasan isi paragraf yang sudah Anda catat di margin. Menulis ringkasan 2-4 kata di samping setiap paragraf saat skimming ('A – problem + doubt', 'B – how it works') adalah kebiasaan yang sangat membantu.",
+    "coreConcept": "Skimming = read quickly for the main idea of each paragraph (first and last sentences).\n- Scanning = search for specific details (numbers, names, dates, capital letters).\n- Matching information: NOT in order; a paragraph may be used more than once; questions paraphrase the details in general words ('a reason for…', 'an example of…').\n- Short-answer questions: usually in order; copy words exactly from the text; obey the word limit; the wh-word tells you the answer type.",
+    "examples": [
+      {
+        "correct": "Question: 'How many stations did the scheme start with?' Answer: 25",
+        "incorrect": "Answer: 300",
+        "reason": "'Stations' adalah kata kunci. Angka 300 adalah jumlah sepeda, bukan stasiun. Baca kalimat dengan teliti, jangan langsung mengambil angka pertama."
+      },
+      {
+        "correct": "Question: 'What did the council fit to every bicycle?' Answer: GPS trackers",
+        "incorrect": "Answer: They fitted GPS trackers to every bicycle",
+        "reason": "Jawaban harus singkat dan sesuai batas kata. Salin hanya informasi yang ditanyakan."
+      },
+      {
+        "correct": "Matching: 'a complaint from business owners' → Paragraph E ('Some shop owners complain…')",
+        "incorrect": "→ Paragraph B (karena menyebut 'pay a small fee')",
+        "reason": "'Business owners' adalah paraphrase dari 'shop owners', dan 'complaint' dari 'complain'. Paragraf B hanya membahas biaya penggunaan."
+      },
+      {
+        "correct": "Matching: 'an explanation of how to use the service' → Paragraph B",
+        "incorrect": "→ Paragraph D",
+        "reason": "Paragraf B menjelaskan langkah: download app, scan a code, ride, return. Paragraf D membahas pertumbuhan dan tujuan pengguna."
+      }
+    ],
+    "realWorldExample": "Saat membaca brosur universitas atau situs web pemerintah, kita jarang membaca semuanya. Kita membaca judul dan kalimat pertama tiap bagian (skimming), lalu mencari detail seperti tanggal pendaftaran atau biaya (scanning). Kebiasaan ini persis yang diuji di soal matching information dan short-answer.",
+    "ieltsExample": "Teks latihan (orisinal, sekitar 330 kata) yang dipakai di soal lesson ini berjudul 'Riverton's Bicycle-Sharing Scheme' dan terdiri dari paragraf A-E: A (masalah kota dan keraguan awal), B (cara kerja), C (masalah pencurian dan solusinya), D (pertumbuhan dan pengguna), E (kritik dan rencana ke depan).",
+    "tables": [
+      {
+        "title": "Matching information vs short-answer",
+        "headers": ["Aspek", "Matching information", "Short-answer questions"],
+        "rows": [
+          ["Urutan jawaban", "Tidak berurutan", "Biasanya berurutan"],
+          ["Bentuk jawaban", "Huruf paragraf (A, B, C…)", "Kata/angka dari teks"],
+          ["Teknik utama", "Skimming + ringkasan paragraf", "Scanning untuk detail"],
+          ["Jebakan", "Kata sama di paragraf yang salah", "Melebihi batas kata / mengambil angka yang salah"],
+          ["Tips", "Kerjakan setelah short-answer", "Garis bawahi kata tanya dan kata kunci"]
+        ]
+      },
+      {
+        "title": "Kata dalam soal matching dan artinya",
+        "headers": ["Frasa di soal", "Yang dicari di paragraf"],
+        "rows": [
+          ["a reason for…", "because, so, as a result, since"],
+          ["an example of…", "for example, such as, nama tempat/orang"],
+          ["a description of how…", "langkah-langkah, first, then"],
+          ["a reference to…", "penyebutan singkat sebuah hal"],
+          ["a criticism / complaint", "complain, not happy, problem, however"],
+          ["a future plan", "will, plans to, next year"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memilih paragraf karena ada kata yang sama persis dengan soal.",
+        "correction": "Cocokkan makna keseluruhan, bukan kata tunggal.",
+        "note": "Penulis soal sering menaruh kata yang sama di paragraf yang salah sebagai jebakan."
+      },
+      {
+        "mistake": "Menulis jawaban short-answer dengan kalimat lengkap atau melebihi batas kata.",
+        "correction": "Tulis hanya kata kunci yang menjawab pertanyaan, misalnya '25' atau 'public meetings'.",
+        "note": "Pelajar Indonesia sering diajari menjawab 'dengan kalimat lengkap' di sekolah; kebiasaan ini merugikan di IELTS."
+      },
+      {
+        "mistake": "Mengubah bentuk kata dari teks (mis. menulis 'meeting' padahal teks 'meetings').",
+        "correction": "Salin persis kata dari teks, termasuk bentuk jamak.",
+        "note": "Akhiran -s sering diabaikan karena bahasa Indonesia tidak menandai jamak dengan akhiran."
+      },
+      {
+        "mistake": "Membaca seluruh teks kata per kata sebelum melihat soal.",
+        "correction": "Baca soal dulu, lalu skim teks sambil menulis ringkasan paragraf.",
+        "note": "Membaca pelan dan menerjemahkan setiap kata menghabiskan waktu yang dibutuhkan untuk soal lain."
+      }
+    ],
+    "strategy": "1. Baca semua soal; garis bawahi kata tanya dan kata kunci.\n2. Skim teks (2-3 menit): baca kalimat pertama dan terakhir tiap paragraf, tulis ringkasan 2-4 kata di margin.\n3. Kerjakan short-answer secara berurutan dengan scanning (cari angka, nama, sinonim kata kunci).\n4. Salin jawaban persis dari teks dan periksa batas kata.\n5. Untuk matching information, bandingkan setiap soal dengan ringkasan paragraf; lalu cek detail di paragraf yang dipilih.\n6. Jika satu soal sulit, lewati dan kembali setelah soal lain selesai.",
+    "guidedPractice": [
+      {
+        "prompt": "Baca paragraf A pada teks soal. Tulis ringkasan 3-4 kata.",
+        "hint": "Contoh: 'traffic problem, people doubtful'."
+      },
+      {
+        "prompt": "Soal: 'How much is the deposit for new users?' Kata kunci apa yang Anda cari di teks?",
+        "hint": "Cari 'deposit' dan angka dengan 'dollars' — ada di paragraf C."
+      },
+      {
+        "prompt": "Soal matching: 'information about which group likes electric bicycles'. Paragraf mana?",
+        "hint": "Cari 'electric' — paragraf D menyebut 'older residents'."
+      },
+      {
+        "prompt": "Instruksi: NO MORE THAN TWO WORDS AND/OR A NUMBER. Apakah 'a deposit of 20 dollars' memenuhi syarat?",
+        "hint": "Tidak — itu empat kata + angka. Cukup '20 dollars' atau '$20'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis ringkasan 3-4 kata untuk paragraf B, C, D, dan E dari teks soal.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat 3 soal short-answer tambahan dari teks soal (dengan kunci jawaban dan batas kata).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil artikel berita berbahasa Inggris 300-400 kata. Beri label paragraf A, B, C…, lalu buat 4 soal matching information.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu teks reading dengan 10 soal (matching information + short-answer) dalam 15 menit, lalu catat soal mana yang paling lama dan mengapa.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Matching information menguji kemampuan memahami ide tiap paragraf (skimming) — jawabannya tidak berurutan dan soalnya memparafrasekan detail. Short-answer menguji kemampuan menemukan detail (scanning) — jawabannya berurutan, harus disalin dari teks, dan wajib mematuhi batas kata.",
+    "checklist": [
+      "Saya bisa menulis ringkasan singkat untuk setiap paragraf",
+      "Saya tahu bahwa matching information tidak berurutan",
+      "Saya menyalin jawaban short-answer persis dari teks sesuai batas kata",
+      "Saya memakai kata tanya untuk memprediksi jenis jawaban"
+    ],
+    "applicationTask": "Pilih artikel berbahasa Inggris 300-500 kata tentang transportasi atau kota. Dalam 15 menit: tulis ringkasan tiap paragraf, buat 3 soal matching information dan 3 soal short-answer, lalu minta teman mengerjakannya dan periksa jawabannya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-READ-002-Q1",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which paragraph contains a reason why some people doubted the scheme at first?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "A",
+      "explanation": "Paragraf A: 'many people laughed at the idea. They said the weather was too hot and the hills were too steep' — ini alasan orang meragukan skema tersebut.",
+      "evidence": "Paragraf A: 'They said the weather was too hot and the hills were too steep for cycling.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "A2-READ-002-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which paragraph contains a description of how to use the service?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf B menjelaskan langkah penggunaan: download app, scan a code, ride, dan return the bicycle to a station.",
+      "evidence": "Paragraf B: 'Users download a free app, scan a code on the bicycle and ride away.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-READ-002-Q3",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains actions taken to reduce theft?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Theft' adalah paraphrase dari 'bicycles were stolen'. Paragraf C menyebut tindakan: GPS trackers dan deposit, sehingga sepeda hilang turun hampir 80%.",
+      "evidence": "Paragraf C: 'The council responded by fitting GPS trackers to every bicycle and by introducing a deposit…'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "A2-READ-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains criticism from people who run businesses?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "E",
+      "explanation": "'People who run businesses' = 'shop owners'; 'criticism' = 'complain'. Ada di paragraf E.",
+      "evidence": "Paragraf E: 'Some shop owners complain that the stations take up parking spaces…'",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "A2-READ-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "How many stations did the scheme have when it opened?",
+        "instructions": "Answer with NO MORE THAN TWO WORDS AND/OR A NUMBER from the text.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "answerKey": "25",
+      "acceptedAnswers": ["25 stations", "twenty-five"],
+      "explanation": "Paragraf B: 'The scheme opened with 300 bicycles and 25 stations'. Angka 300 adalah jumlah sepeda — jebakan.",
+      "evidence": "Paragraf B: '…opened with 300 bicycles and 25 stations…'",
+      "wordLimit": 2,
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-READ-002-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "How long can users ride without paying?",
+        "instructions": "Answer with NO MORE THAN TWO WORDS AND/OR A NUMBER from the text.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "answerKey": "30 minutes",
+      "acceptedAnswers": ["30 mins", "thirty minutes", "the first 30 minutes"],
+      "explanation": "Paragraf B: 'The first 30 minutes cost nothing' — 'cost nothing' adalah paraphrase dari 'without paying'.",
+      "evidence": "Paragraf B: 'The first 30 minutes cost nothing…'",
+      "wordLimit": 2,
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-READ-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which group of residents particularly likes the electric bicycles?",
+        "instructions": "Answer with NO MORE THAN TWO WORDS from the text.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "answerKey": "older residents",
+      "acceptedAnswers": ["Older residents", "older people"],
+      "explanation": "Paragraf D: electric bicycles 'have become especially popular with older residents' — 'especially popular' = 'particularly likes'.",
+      "evidence": "Paragraf D: '…especially popular with older residents, who find them easier on the hills.'",
+      "wordLimit": 2,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-READ-002-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What will the council hold next year to discuss the location of new stations?",
+        "instructions": "Answer with NO MORE THAN TWO WORDS from the text.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "answerKey": "public meetings",
+      "acceptedAnswers": ["Public meetings"],
+      "explanation": "Paragraf E: 'The council plans to hold public meetings next year to discuss where future stations should go.' Salin dalam bentuk jamak: 'meetings'.",
+      "evidence": "Paragraf E: 'The council plans to hold public meetings next year…'",
+      "wordLimit": 2,
+      "topics": ["government-law"],
+      "estimatedSeconds": 50
+    }
+  ]
+}

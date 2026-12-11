@@ -17,6 +17,7 @@
   --color-brand-amber: var(--brand-amber);
   --color-brand-amber-foreground: var(--brand-amber-foreground);
   --color-success: var(--success);
+  --color-link-accent: var(--link-accent);
   --color-success-foreground: var(--success-foreground);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
@@ -105,6 +106,10 @@
   --brand-amber-foreground: #1a1203;
   --success: #0f7a4d;
   --success-foreground: #ffffff;
+  /* Orange link color for lesson content (resource lists like
+     "c. IELTS (www.ielts.org)"). #c2410c hits ~5.2:1 on white — the brand
+     amber (#d99a1f) is only ~2.4:1 and fails WCAG AA as text. */
+  --link-accent: #c2410c;
 }
 
 .dark {
@@ -149,6 +154,7 @@
   --brand-amber-foreground: #1a1203;
   --success: #3ccb8a;
   --success-foreground: #0b0f18;
+  --link-accent: #fb923c;
 }
 
 @layer base {

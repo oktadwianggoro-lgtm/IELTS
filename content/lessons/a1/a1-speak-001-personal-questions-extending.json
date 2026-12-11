@@ -1,0 +1,245 @@
+{
+  "code": "A1-SPEAK-001",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-SPEAKING",
+  "title": "Menjawab Pertanyaan Personal dan Memperpanjang Jawaban",
+  "level": "A1",
+  "skill": "SPEAKING",
+  "estimatedMinutes": 25,
+  "order": 0,
+  "prerequisites": ["STARTER-SPEAKING-002"],
+  "topics": ["personal-information", "education", "workplace"],
+  "objectives": [
+    "Menjawab pertanyaan personal dengan tense yang sama seperti pertanyaannya",
+    "Memperpanjang jawaban menjadi 2-3 kalimat dengan pola Answer + Reason + Example",
+    "Memakai because, and, dan for example untuk menambah detail",
+    "Menghindari jawaban satu kata dan jawaban yang terlalu panjang di Part 1"
+  ],
+  "content": {
+    "explanationId": "Di IELTS Speaking Part 1, penguji bertanya tentang hal-hal sehari-hari: rumah, pekerjaan, sekolah, hobi, makanan. Pertanyaannya mudah, tetapi banyak pemula menjawab terlalu pendek: 'Yes.' atau 'Jakarta.' Jawaban seperti ini tidak memberi cukup bahasa untuk dinilai. Target Anda di level A1 adalah **2-3 kalimat untuk setiap jawaban**.\n\nCara termudah memperpanjang jawaban adalah pola **A-R-E**:\n1. **Answer** – jawab langsung pertanyaannya.\n2. **Reason** – beri alasan dengan 'because'.\n3. **Example/Extra** – tambah contoh atau detail ('for example', 'and', 'usually').\nContoh: 'Do you like cooking?' → 'Yes, I do. (A) I like it because it is relaxing. (R) For example, I usually make fried rice on Sunday. (E)'\n\nPerhatikan **tense** pertanyaan dan pakai tense yang sama di jawaban. 'Do you…?' → jawab dengan present simple ('Yes, I do. I play…'). 'Did you…?' → past simple ('Yes, I did. I visited…'). 'Are you…?' → 'Yes, I am.' Banyak pelajar Indonesia menjawab 'Did you go out last weekend?' dengan 'Yes, I go to the mall', padahal seharusnya 'went'.\n\nJawaban juga tidak perlu terlalu panjang. Part 1 berlangsung sekitar 4-5 menit dengan banyak pertanyaan, jadi 2-3 kalimat (sekitar 15-25 detik) sudah ideal. Jika Anda berbicara satu menit penuh untuk satu pertanyaan, penguji akan memotong Anda. Itu bukan masalah besar, tetapi lebih baik berlatih panjang jawaban yang pas.\n\nTerakhir, jangan menghafal jawaban panjang kata per kata. Penguji bisa mendengar jawaban hafalan karena intonasinya datar dan tidak alami. Lebih baik hafalkan **polanya** (A-R-E) dan beberapa frasa berguna, lalu isi dengan ide Anda sendiri saat ujian.",
+    "coreConcept": "Extend your answer with A-R-E:\n- Answer: Yes, I do. / I live in Surabaya.\n- Reason: because + reason\n- Example/Extra: For example, … / I usually … / and …\nMatch the tense of the question:\n- Do you…? → Yes, I do. / No, I don't. + present simple\n- Did you…? → Yes, I did. / No, I didn't. + past simple\n- Are you…? → Yes, I am. / No, I'm not.\nTarget for Part 1: 2-3 sentences (about 15-25 seconds).",
+    "examples": [
+      {
+        "correct": "Q: Do you work or study? A: I'm a student. I study accounting at a university in Medan, and I'm in my second year.",
+        "incorrect": "Q: Do you work or study? A: Study.",
+        "reason": "Jawaban satu kata terlalu pendek. Jawaban yang benar memakai kalimat lengkap dan menambah dua detail."
+      },
+      {
+        "correct": "Q: Did you watch TV last night? A: Yes, I did. I watched a football match with my father.",
+        "incorrect": "Q: Did you watch TV last night? A: Yes, I watch football with my father.",
+        "reason": "Pertanyaan memakai 'Did' (past simple), jadi jawaban juga memakai past simple: 'watched'."
+      },
+      {
+        "correct": "Q: Do you like your hometown? A: Yes, I do. I like it because the people are friendly. For example, my neighbours often share food with us.",
+        "incorrect": "Q: Do you like your hometown? A: Yes, I like.",
+        "reason": "'Like' butuh object ('it'). Jawaban yang baik juga mengikuti pola A-R-E: jawaban, alasan, contoh."
+      },
+      {
+        "correct": "Q: What do you do in your free time? A: I usually play badminton. I play with my friends twice a week because it keeps me healthy.",
+        "incorrect": "Q: What do you do in your free time? A: In my free time I play badminton, and my friends play too, and we play at the sports hall, and then we eat, and then we go home, and…",
+        "reason": "Jawaban yang terlalu panjang dengan banyak 'and' terdengar tidak teratur. 2-3 kalimat jelas sudah cukup."
+      }
+    ],
+    "realWorldExample": "Saat berkenalan dengan rekan kerja baru dari luar negeri, mereka akan bertanya 'Where do you live?' Jawaban 'I live in Bekasi. It's quite far from the office, so I usually take the train' membuat percakapan berlanjut. Jawaban 'Bekasi' saja membuat percakapan berhenti.",
+    "ieltsExample": "Penguji: 'Let's talk about your home. Do you live in a house or an apartment?' Jawaban A1 yang baik: 'I live in a house with my parents. It's not very big, but it has a small garden, and I like sitting there in the evening.' Dua kalimat, tense benar, ada detail.",
+    "tables": [
+      {
+        "title": "Pola A-R-E dengan contoh",
+        "headers": ["Pertanyaan", "Answer", "Reason", "Example/Extra"],
+        "rows": [
+          ["Do you like cooking?", "Yes, I do.", "It's relaxing for me.", "For example, I often make soup on Sundays."],
+          ["Where do you live?", "I live in Yogyakarta.", "I moved there because of my job.", "It's a quiet city with many students."],
+          ["Did you go out last weekend?", "Yes, I did.", "I wanted to see my cousins.", "We had lunch at a small restaurant."],
+          ["Do you like reading?", "Not really.", "I find it a bit boring.", "I prefer watching videos online."]
+        ]
+      },
+      {
+        "title": "Frasa awal jawaban yang berguna",
+        "headers": ["Situasi", "Frasa"],
+        "rows": [
+          ["Setuju/suka", "Yes, I do. / Yes, definitely. / I really like it."],
+          ["Tidak suka", "Not really. / No, I don't, actually."],
+          ["Kadang-kadang", "Sometimes. It depends on…"],
+          ["Menambah detail", "For example, … / I usually … / Also, …"],
+          ["Memberi alasan", "…because … / The main reason is …"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab 'Yes, I like.' / 'No, I don't like.'",
+        "correction": "Yes, I like it. / Yes, I do. / No, I don't like it.",
+        "note": "Dalam bahasa Indonesia 'Ya, saya suka' sudah lengkap, tetapi 'like' dalam bahasa Inggris butuh object (it/them) atau cukup jawab 'Yes, I do.'"
+      },
+      {
+        "mistake": "Tense jawaban tidak sesuai pertanyaan: 'Did you travel last year?' → 'Yes, I go to Bali.'",
+        "correction": "Yes, I did. I went to Bali with my family.",
+        "note": "Bahasa Indonesia tidak mengubah kata kerja berdasarkan waktu, sehingga pelajar sering lupa memakai bentuk lampau."
+      },
+      {
+        "mistake": "Menjawab dengan satu kata atau hanya 'Yes/No'.",
+        "correction": "Tambahkan minimal satu kalimat alasan atau detail: 'Yes, I do. I play every weekend.'",
+        "note": "Penguji perlu mendengar cukup bahasa untuk menilai grammar, kosakata, dan kelancaran Anda."
+      },
+      {
+        "mistake": "Menjawab 'Do you…?' dengan 'Yes, I am.'",
+        "correction": "Do you…? → Yes, I do. / Are you…? → Yes, I am.",
+        "note": "Kata bantu di jawaban singkat harus sama dengan kata bantu di pertanyaan."
+      }
+    ],
+    "strategy": "1. Dengarkan kata pertama pertanyaan (Do/Did/Are/What/Where) untuk menentukan tense jawaban.\n2. Mulai dengan jawaban langsung dalam kalimat lengkap.\n3. Tambahkan alasan dengan 'because'.\n4. Tambahkan satu contoh atau detail ('For example…', 'I usually…').\n5. Berhenti setelah 2-3 kalimat dan tunggu pertanyaan berikutnya.\n6. Latihan di rumah: rekam jawaban, hitung kalimatnya, dan cek tense-nya.",
+    "guidedPractice": [
+      {
+        "prompt": "Perpanjang jawaban ini dengan alasan: 'Do you like your job?' → 'Yes, I do.'",
+        "hint": "Tambahkan 'I like it because…' (mis. teman kerja ramah, pekerjaannya menarik)."
+      },
+      {
+        "prompt": "Perbaiki tense: 'Did you study English yesterday?' → 'Yes, I study for two hours.'",
+        "hint": "Pertanyaan memakai 'Did' → jawaban past simple: 'Yes, I did. I studied…'"
+      },
+      {
+        "prompt": "Jawab dengan pola A-R-E: 'Do you prefer tea or coffee?'",
+        "hint": "Answer: I prefer… / Reason: because… / Example: For example, I usually drink it…"
+      },
+      {
+        "prompt": "Ubah jawaban yang terlalu panjang menjadi 2-3 kalimat: 'I like music and I listen every day and I listen on the bus and at home and my favourite singer is Raisa and I also like K-pop and…'",
+        "hint": "Pilih ide terpenting: suka musik + kapan mendengarkan + penyanyi favorit."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Jawab secara lisan 5 pertanyaan dengan minimal 2 kalimat: Where do you live? Do you work or study? What do you do on weekends? Do you like cooking? What's your favourite food?",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Jawab 3 pertanyaan past simple dengan tense yang benar: Did you go out last weekend? What did you eat for breakfast today? Did you enjoy your last holiday?",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban A-R-E untuk 5 pertanyaan tentang hobi dan sekolah/pekerjaan. Dengarkan kembali dan cek apakah setiap jawaban 15-25 detik.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman atau keluarga menanyakan 8 pertanyaan Part 1 secara acak. Jawab langsung tanpa persiapan, memakai pola A-R-E untuk semuanya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Di Speaking Part 1, jawablah dengan 2-3 kalimat memakai pola Answer + Reason + Example. Sesuaikan tense dan kata bantu dengan pertanyaan (Do → do, Did → did, Are → am), dan hindari jawaban satu kata maupun jawaban yang terlalu panjang.",
+    "checklist": [
+      "Saya bisa menjawab pertanyaan personal dengan kalimat lengkap",
+      "Saya bisa memperpanjang jawaban dengan pola Answer + Reason + Example",
+      "Saya bisa memakai tense yang sama dengan pertanyaan",
+      "Saya bisa menjaga panjang jawaban Part 1 sekitar 2-3 kalimat"
+    ],
+    "applicationTask": "Pilih satu topik (rumah, pekerjaan/sekolah, atau hobi). Tulis 5 pertanyaan Part 1 tentang topik itu, lalu rekam jawaban A-R-E Anda untuk masing-masing. Dengarkan rekaman dan tandai: (1) apakah tense benar, (2) apakah ada alasan, (3) apakah ada contoh."
+  },
+  "sourceNotes": "Materi dan contoh pertanyaan orisinal tim Success IELTS, terinspirasi dari format umum IELTS Speaking Part 1 (bukan kutipan soal resmi apa pun).",
+  "questions": [
+    {
+      "code": "A1-SPEAK-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which is the best Part 1 answer to \"Do you like your neighbourhood?\"" },
+      "options": [
+        { "id": "A", "text": "Yes." },
+        { "id": "B", "text": "Yes, I like." },
+        { "id": "C", "text": "Yes, I do. It's quiet and clean, and there is a nice park near my house." },
+        { "id": "D", "text": "Yes, I am." }
+      ],
+      "answerKey": "C",
+      "explanation": "Jawaban C memakai kata bantu yang benar ('I do'), kalimat lengkap, dan menambah detail.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-SPEAK-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Q: Did you go anywhere last weekend? A: Yes, I ____. I ____ to my grandmother's house.",
+        "instructions": "Isi dua kata, dipisahkan koma (mis. do, go)."
+      },
+      "answerKey": "did, went",
+      "acceptedAnswers": ["did,went", "did went", "did / went"],
+      "explanation": "Pertanyaan memakai 'Did' (past simple), jadi jawaban singkat 'Yes, I did' dan kata kerja lampau 'went'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-SPEAK-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: Q: \"Do you enjoy cooking?\" A: \"Yes, I like.\"",
+        "instructions": "Tulis jawaban yang sudah diperbaiki."
+      },
+      "answerKey": "Yes, I like it.",
+      "acceptedAnswers": ["Yes, I do.", "Yes, I like it", "Yes, I do", "Yes, I do. I like it."],
+      "explanation": "'Like' membutuhkan object ('it'), atau cukup gunakan jawaban singkat 'Yes, I do.'",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-SPEAK-001-Q4",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put these parts in A-R-E order for the question \"Do you like sport?\": (A) For example, I swim every Saturday morning. (B) Yes, I do. (C) I like it because it keeps me healthy.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C."
+      },
+      "answerKey": "B-C-A",
+      "acceptedAnswers": ["BCA", "B, C, A", "B C A"],
+      "explanation": "Answer (B) → Reason dengan 'because' (C) → Example dengan 'For example' (A).",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-SPEAK-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "How long should a typical IELTS Speaking Part 1 answer be at this level?" },
+      "options": [
+        { "id": "A", "text": "One word" },
+        { "id": "B", "text": "About 2-3 sentences" },
+        { "id": "C", "text": "About two minutes" },
+        { "id": "D", "text": "As long as possible" }
+      ],
+      "answerKey": "B",
+      "explanation": "Part 1 punya banyak pertanyaan singkat; 2-3 kalimat (sekitar 15-25 detik) adalah panjang yang ideal.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-SPEAK-001-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Extend this answer by adding a reason with 'because': \"I like my job.\"",
+        "instructions": "Tulis satu kalimat lengkap dengan 'because'."
+      },
+      "answerKey": "I like my job because my colleagues are friendly.",
+      "acceptedAnswers": [
+        "I like my job because it is interesting.",
+        "I like my job because it's interesting.",
+        "I like my job because I can help people.",
+        "I like my job because I learn new things."
+      ],
+      "explanation": "Pola yang benar: kalimat utama + because + subjek + kata kerja. Alasan apa pun yang logis dan gramatikal dapat diterima.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-SPEAK-001-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Statement: It is a good idea to memorise long answers word for word for IELTS Speaking Part 1.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Jawaban hafalan terdengar tidak alami. Lebih baik menghafal pola (A-R-E) dan frasa berguna, bukan jawaban utuh.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

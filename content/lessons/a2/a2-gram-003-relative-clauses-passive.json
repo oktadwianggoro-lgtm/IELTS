@@ -1,0 +1,247 @@
+{
+  "code": "A2-GRAM-003",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-GRAMMAR",
+  "title": "Relative Clauses Sederhana (who/which/that/where) + Pengantar Passive Voice",
+  "level": "A2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 40,
+  "order": 2,
+  "prerequisites": ["A2-GRAM-001"],
+  "topics": ["cities-housing", "economy-business"],
+  "objectives": [
+    "Menggabungkan dua kalimat pendek menjadi satu dengan who, which, that, dan where",
+    "Memilih kata penghubung yang tepat untuk orang, benda, dan tempat",
+    "Membentuk passive voice present simple dan past simple (be + V3)",
+    "Mengetahui kapan passive lebih tepat daripada active"
+  ],
+  "content": {
+    "explanationId": "Pelajar di Band 4 biasanya menulis kalimat yang sangat pendek dan terpisah-pisah: 'I have a friend. She lives in Surabaya. She is a nurse.' Penguji IELTS menilai **kemampuan membuat kalimat kompleks**. Relative clause adalah cara termudah untuk menggabungkan informasi: 'I have a friend who lives in Surabaya and works as a nurse.'\n\n**Relative pronoun** menggantikan kata benda yang sudah disebut, mirip kata 'yang' atau 'tempat' dalam bahasa Indonesia:\n- **who** — untuk orang: 'The teacher who taught me English was very patient.'\n- **which** — untuk benda atau hewan: 'This is the book which helped me most.'\n- **that** — untuk orang atau benda (lebih santai): 'The bus that goes to the airport is number 7.'\n- **where** — untuk tempat: 'This is the café where we first met.'\nPenting: relative pronoun MENGGANTIKAN subjek/objek. Jangan mengulang kata ganti: 'The man who he lives next door' salah; yang benar 'The man who lives next door'.\n\n**Passive voice** (kalimat pasif) dipakai ketika pelaku tidak penting, tidak diketahui, atau ketika kita ingin fokus pada benda/hasilnya. Rumusnya: **be + V3 (past participle)**.\n- Present simple passive: am/is/are + V3 — 'English is spoken in many countries.'\n- Past simple passive: was/were + V3 — 'The bridge was built in 1990.'\nJika pelaku perlu disebut, gunakan 'by': 'The book was written by a famous author.'\n\nPassive sangat penting di IELTS Writing Task 1 (diagram proses: 'The tea leaves are picked, then they are dried') dan di Reading, karena soal sering mem-parafrase kalimat aktif menjadi pasif. Mengenali bahwa 'Farmers grow rice here' dan 'Rice is grown here' bermakna sama akan membantu Anda menemukan jawaban.",
+    "coreConcept": "Relative clauses join two ideas:\n- who → people; which → things; that → people or things; where → places.\n- The relative pronoun replaces the subject/object: do NOT repeat he/she/it.\n- Passive = be + past participle (V3).\n- Present passive: am/is/are + V3 ('Coffee is grown in Sumatra.').\n- Past passive: was/were + V3 ('The museum was opened in 2010.').\n- Add 'by + agent' only when the doer is important.",
+    "examples": [
+      {
+        "correct": "The student who won the prize is from Medan.",
+        "incorrect": "The student which won the prize is from Medan.",
+        "reason": "'Student' adalah orang, jadi memakai 'who' (atau 'that'), bukan 'which'."
+      },
+      {
+        "correct": "This is the village where my grandparents live.",
+        "incorrect": "This is the village which my grandparents live.",
+        "reason": "Untuk tempat yang menjadi lokasi kegiatan, pakai 'where' (atau 'which… in')."
+      },
+      {
+        "correct": "The phone that I bought last week is already broken.",
+        "incorrect": "The phone that I bought it last week is already broken.",
+        "reason": "'That' sudah menggantikan 'the phone', jadi 'it' tidak boleh diulang."
+      },
+      {
+        "correct": "Rice is grown in many parts of Indonesia.",
+        "incorrect": "Rice is grow in many parts of Indonesia.",
+        "reason": "Passive membutuhkan V3 (grown), bukan V1."
+      },
+      {
+        "correct": "The new hospital was opened in 2022.",
+        "incorrect": "The new hospital opened by the government in 2022 was.",
+        "reason": "Past passive: was/were + V3, dengan urutan subjek + was + V3."
+      }
+    ],
+    "realWorldExample": "Menjelaskan kota Anda kepada turis: 'Bandung is a city which is famous for its cool weather. Many factory outlets were opened here in the 2000s, and there is a street where you can buy cheap clothes. The people who live here are very friendly.'",
+    "ieltsExample": "Writing Task 1 (proses): 'First, the cocoa beans are collected and they are left in the sun. Then the dried beans are transported to a factory, where they are roasted.' Reading: teks menulis 'Engineers completed the tunnel in 1998'; soal menulis 'The tunnel was finished in 1998' — maknanya sama walaupun bentuknya pasif.",
+    "tables": [
+      {
+        "title": "Relative pronouns",
+        "headers": ["Pronoun", "Untuk", "Padanan Indonesia", "Contoh"],
+        "rows": [
+          ["who", "orang", "yang", "The woman who called you is my aunt."],
+          ["which", "benda, hewan", "yang", "The laptop which I use is very old."],
+          ["that", "orang atau benda", "yang", "The film that we watched was boring."],
+          ["where", "tempat", "tempat (di mana)", "The school where I studied has closed."]
+        ]
+      },
+      {
+        "title": "Active → passive",
+        "headers": ["Tense", "Active", "Passive"],
+        "rows": [
+          ["Present simple", "People speak Javanese in Central Java.", "Javanese is spoken in Central Java."],
+          ["Present simple (jamak)", "The company makes these shoes.", "These shoes are made by the company."],
+          ["Past simple", "Someone stole my bike.", "My bike was stolen."],
+          ["Past simple (jamak)", "Volunteers planted 500 trees.", "500 trees were planted by volunteers."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I have a friend who she works in a bank.",
+        "correction": "I have a friend who works in a bank.",
+        "note": "Karena 'yang' dalam bahasa Indonesia sering diikuti pengulangan, pelajar menambah 'she'. 'Who' sudah menjadi subjek."
+      },
+      {
+        "mistake": "The house was build in 1980.",
+        "correction": "The house was built in 1980.",
+        "note": "Bahasa Indonesia cukup menambah awalan 'di-' tanpa mengubah kata kerja. Dalam bahasa Inggris, passive wajib memakai V3."
+      },
+      {
+        "mistake": "This book written by my teacher.",
+        "correction": "This book was written by my teacher.",
+        "note": "'Ditulis' tidak punya padanan 'be', sehingga pelajar menghilangkan is/was. Passive selalu butuh to be."
+      },
+      {
+        "mistake": "The city which I was born is Makassar.",
+        "correction": "The city where I was born is Makassar.",
+        "note": "Untuk lokasi tempat sesuatu terjadi, gunakan 'where'."
+      }
+    ],
+    "strategy": "1. Saat menggabungkan dua kalimat, cari kata benda yang diulang. Ganti kata kedua dengan who/which/that/where.\n2. Hapus kata ganti yang menjadi berlebihan (he, she, it, them).\n3. Untuk passive: tentukan objek kalimat aktif → jadikan subjek → tambahkan am/is/are atau was/were sesuai tense → ubah kata kerja ke V3.\n4. Tambahkan 'by…' hanya jika pelakunya penting.\n5. Di Reading, ketika kalimat soal pasif dan teksnya aktif (atau sebaliknya), periksa apakah pelaku dan objeknya tetap sama sebelum memutuskan jawaban.",
+    "guidedPractice": [
+      {
+        "prompt": "Gabungkan: 'I met a man. He speaks five languages.'",
+        "hint": "Orang → who. Hapus 'He': 'I met a man who speaks five languages.'"
+      },
+      {
+        "prompt": "Gabungkan: 'This is the restaurant. We had our wedding dinner there.'",
+        "hint": "Tempat → where. Hapus 'there': 'This is the restaurant where we had our wedding dinner.'"
+      },
+      {
+        "prompt": "Ubah ke passive: 'They clean the rooms every day.'",
+        "hint": "Objek 'the rooms' jamak + present simple → 'The rooms are cleaned every day.'"
+      },
+      {
+        "prompt": "Ubah ke passive: 'A famous architect designed this building.'",
+        "hint": "Past simple, subjek baru tunggal → was + V3 + by: 'This building was designed by a famous architect.'"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 kalimat tentang keluarga dan rumah Anda: masing-masing memakai who, which, that, dan where.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 4 kalimat passive tentang produk dari daerah Anda (mis. 'Batik is made in…').",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 3 kalimat past passive tentang sejarah kota Anda (kapan sesuatu dibangun, dibuka, didirikan).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Deskripsikan proses membuat teh atau kopi dalam 6 langkah dengan present passive dan kata urutan (first, then, after that, finally).",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Who untuk orang, which untuk benda, that untuk keduanya, where untuk tempat; relative pronoun menggantikan kata benda sehingga kata ganti tidak diulang. Passive = be + V3 (is/are untuk present, was/were untuk past), dipakai ketika hasil atau benda lebih penting daripada pelaku.",
+    "checklist": [
+      "Saya bisa memilih who, which, that, atau where dengan tepat",
+      "Saya tidak mengulang he/she/it setelah relative pronoun",
+      "Saya bisa membentuk present dan past passive dengan be + V3",
+      "Saya bisa mengenali kalimat aktif dan pasif yang bermakna sama di Reading"
+    ],
+    "applicationTask": "Tulis paragraf 80-100 kata tentang sebuah tempat terkenal di kota Anda. Gunakan minimal 3 relative clause dan 3 kalimat passive (mis. kapan dibangun, oleh siapa, untuk apa dipakai sekarang)."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-GRAM-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "The doctor ____ treated me was very kind." },
+      "options": [
+        { "id": "A", "text": "which" },
+        { "id": "B", "text": "who" },
+        { "id": "C", "text": "where" },
+        { "id": "D", "text": "what" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Doctor' adalah orang, sehingga relative pronoun yang tepat adalah 'who'.",
+      "topics": ["health"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-GRAM-003-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "This is the park ____ I go running every morning.",
+        "instructions": "Tulis satu relative pronoun."
+      },
+      "answerKey": "where",
+      "explanation": "Park adalah tempat terjadinya kegiatan (running) → 'where'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-003-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The laptop which I bought it last year is very fast.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The laptop which I bought last year is very fast.",
+      "acceptedAnswers": ["The laptop which I bought last year is very fast", "The laptop that I bought last year is very fast.", "The laptop I bought last year is very fast."],
+      "explanation": "'Which' sudah menggantikan 'the laptop', jadi 'it' tidak boleh diulang.",
+      "topics": ["technology"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-GRAM-003-Q4",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in the passive: \"Farmers grow coffee in the highlands.\" → Coffee ____ in the highlands.",
+        "instructions": "Tulis 2 kata yang hilang."
+      },
+      "answerKey": "is grown",
+      "explanation": "Present simple passive: is + V3. 'Coffee' tunggal → 'is grown'. Pelaku (farmers) tidak perlu disebut karena sudah jelas.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-GRAM-003-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct passive sentence." },
+      "options": [
+        { "id": "A", "text": "The bridge was build in 1995." },
+        { "id": "B", "text": "The bridge built in 1995." },
+        { "id": "C", "text": "The bridge was built in 1995." },
+        { "id": "D", "text": "The bridge were built in 1995." }
+      ],
+      "answerKey": "C",
+      "explanation": "Past passive: was + V3. 'Bridge' tunggal → 'was', dan V3 dari build adalah 'built'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-003-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Thousands of letters ____ (send) every day before the internet existed.",
+        "instructions": "Tulis bentuk passive yang tepat (2 kata)."
+      },
+      "answerKey": "were sent",
+      "explanation": "Masa lalu ('before the internet existed') dan subjek jamak (letters) → past passive: were + V3 'sent'.",
+      "topics": ["media"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-GRAM-003-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "A reading passage says: 'Local engineers designed the station.' Which statement has the SAME meaning?"
+      },
+      "options": [
+        { "id": "A", "text": "The station designed local engineers." },
+        { "id": "B", "text": "The station was designed by local engineers." },
+        { "id": "C", "text": "Local engineers were designed by the station." },
+        { "id": "D", "text": "The station is designing local engineers." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kalimat aktif diubah ke passive tanpa mengubah pelaku: objek (the station) menjadi subjek, ditambah was + V3 + by + pelaku.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

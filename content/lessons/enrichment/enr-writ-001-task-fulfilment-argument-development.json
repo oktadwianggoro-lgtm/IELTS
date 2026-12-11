@@ -1,0 +1,238 @@
+{
+  "code": "ENR-WRIT-001",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-WRITING",
+  "title": "Task Fulfilment Menyeluruh & Argument Development yang Matang",
+  "level": "C1_ENRICHMENT",
+  "skill": "WRITING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Menjawab setiap bagian pertanyaan Task 2 secara penuh dengan posisi yang jelas dan konsisten dari awal sampai akhir",
+    "Mengembangkan ide utama melalui penjelasan, mekanisme sebab-akibat, contoh spesifik, dan batasan (qualification)",
+    "Membandingkan paragraf band 7 dan band 8-9 dan mengidentifikasi perbedaan dalam kedalaman argumen"
+  ],
+  "content": {
+    "explanationId": "Pada band 7, esai biasanya sudah menjawab pertanyaan dengan posisi yang jelas, dan ide utama sudah didukung. Namun sering ada dua kelemahan: **ide yang diperluas terlalu umum** (penjelasan berhenti di tingkat permukaan), dan **beberapa bagian pertanyaan dijawab kurang seimbang**. Pada band 8-9, setiap bagian pertanyaan dijawab dengan proporsional, posisi konsisten di seluruh esai, dan setiap ide dikembangkan sampai pembaca memahami **mengapa** dan **bagaimana**, bukan hanya **apa**.\n\nTask fulfilment yang menyeluruh dimulai dari membaca pertanyaan dengan sangat teliti. Pertanyaan seperti 'To what extent do you agree?' meminta Anda menyatakan **seberapa jauh** Anda setuju — bukan hanya setuju atau tidak. Pertanyaan 'Discuss both views and give your own opinion' memiliki tiga komponen wajib. Pertanyaan dengan dua pertanyaan langsung ('Why is this happening? What can be done?') harus dijawab keduanya dengan bobot yang sebanding. Kehilangan satu komponen hampir pasti membatasi skor Task Response.\n\nArgument development yang matang mengikuti pola yang bisa dilatih:\n1. **Klaim** — kalimat topik yang spesifik, bukan sekadar 'There are many advantages'.\n2. **Mekanisme** — jelaskan rantai sebab-akibat: bagaimana A menghasilkan B?\n3. **Contoh atau bukti** — spesifik dan realistis (tidak perlu data asli; contoh hipotetis yang masuk akal sudah cukup).\n4. **Qualification** — akui batas atau kondisi: 'This is particularly true when...', 'although this depends on...'.\n5. **Tautan kembali** — hubungkan ke posisi esai.\n\nPerhatikan perbandingan dua paragraf orisinal berikut dengan prompt: 'Some people believe that university education should be free for all students. To what extent do you agree?'\n\n**Paragraf band 7:** 'Free university education would bring many benefits to society. Firstly, more students would be able to study, especially those from poor families. This would make society more equal. Secondly, when more people have degrees, the economy will grow because there will be more skilled workers. For example, in many European countries university is free and their economies are strong. Therefore, I believe free education is very beneficial.'\n\n**Paragraf band 8-9:** 'The strongest case for abolishing tuition fees rests on who is currently deterred from applying. For a capable student from a low-income household, the prospect of graduating with substantial debt is not an abstract cost but a concrete reason to enter the workforce at eighteen instead. When that decision is repeated across thousands of families, the result is a graduate population drawn disproportionately from the already affluent, and a corresponding waste of talent. Removing fees would not eliminate this imbalance on its own, since living costs and weaker schooling also play a part, but it would remove the most visible barrier. It is this widening of access, rather than any guaranteed boost to economic growth, that I regard as the decisive argument.'\n\nApa perbedaannya? Paragraf band 7 memiliki **dua ide yang masing-masing hanya disebut** ('more students would be able to study', 'the economy will grow') dengan contoh yang terlalu umum dan sulit dibuktikan ('their economies are strong'). Paragraf band 8-9 memilih **satu ide yang dikembangkan secara mendalam**: menjelaskan mekanisme (utang → keputusan bekerja → komposisi lulusan → talenta terbuang), memberi qualification ('would not eliminate this imbalance on its own'), dan menutup dengan posisi yang presisi yang juga **membedakan** argumen itu dari argumen yang lebih lemah (pertumbuhan ekonomi). Inilah yang dimaksud dengan argumen yang 'fully extended' — kedalaman, bukan jumlah ide.",
+    "coreConcept": "Full task fulfilment = every part of the question answered proportionately + a clear, consistent position.\nWell-developed paragraph = CLAIM → MECHANISM (how/why) → SPECIFIC EXAMPLE → QUALIFICATION → LINK to position.\n- Depth beats breadth: one idea fully developed > three ideas listed.\n- 'To what extent' → state the degree (e.g., 'largely agree, with one reservation').\n- Keep the position identical in introduction, body and conclusion.",
+    "examples": [
+      {
+        "correct": "While I largely agree that fees should be abolished, I would argue that this must be paired with maintenance grants if it is to widen access in practice.",
+        "incorrect": "There are both advantages and disadvantages of free university education, and this essay will discuss them.",
+        "reason": "Pertanyaan 'To what extent' meminta tingkat persetujuan. Versi salah tidak menyatakan posisi sama sekali."
+      },
+      {
+        "correct": "Because remote workers no longer commute, they can reclaim an hour or more each day, which many reinvest in exercise or childcare — benefits that rarely appear in productivity statistics.",
+        "incorrect": "Remote work is good because it saves time and people are happier.",
+        "reason": "Versi benar menjelaskan mekanisme dan konsekuensi spesifik; versi salah hanya menyatakan klaim tanpa pengembangan."
+      },
+      {
+        "correct": "Banning junk-food advertising may reduce children's exposure, although its effect will be limited if online influencers remain unregulated.",
+        "incorrect": "Banning junk-food advertising will completely solve childhood obesity.",
+        "reason": "Qualification membuat argumen lebih meyakinkan; klaim absolut mudah dibantah dan menunjukkan pemikiran yang kurang matang."
+      },
+      {
+        "correct": "(Pertanyaan 'Why? What can be done?') Body 1: penyebab (2 ide berkembang). Body 2: solusi yang langsung menjawab penyebab tersebut.",
+        "incorrect": "Body 1 dan 2: penyebab panjang lebar; solusi hanya satu kalimat di kesimpulan.",
+        "reason": "Dua pertanyaan harus dijawab dengan bobot yang sebanding; solusi yang tidak berkaitan dengan penyebab terasa terputus."
+      }
+    ],
+    "realWorldExample": "Dalam proposal kebijakan, analis yang hanya menulis 'Program ini akan meningkatkan kesejahteraan' tidak akan meyakinkan pengambil keputusan. Proposal yang berhasil menjelaskan mekanisme ('subsidi transportasi menurunkan biaya kerja, sehingga lebih banyak ibu rumah tangga dapat bekerja paruh waktu'), memberi contoh, dan mengakui batasan. Pola berpikir yang sama yang membuat esai IELTS mencapai band 8-9.",
+    "ieltsExample": "Prompt: 'In many countries, people are living longer. Is this a positive or negative development?' Esai band 7 mendaftar empat dampak (lebih banyak waktu bersama keluarga, beban pensiun, kesehatan, pengalaman). Esai band 8-9 memilih dua dampak utama, mengembangkan masing-masing dengan mekanisme dan contoh, lalu menyimpulkan secara presisi: 'positive for individuals, but a challenge for public finances that is manageable only if retirement ages rise gradually.'",
+    "tables": [
+      {
+        "title": "Perbandingan paragraf band 7 vs band 8-9",
+        "headers": ["Aspek", "Band 7 (contoh di atas)", "Band 8-9 (contoh di atas)"],
+        "rows": [
+          ["Jumlah ide", "Dua ide, keduanya disebut singkat", "Satu ide utama, dikembangkan penuh"],
+          ["Mekanisme", "'more students would be able to study' — tanpa penjelasan bagaimana", "Utang → keputusan bekerja → komposisi lulusan → talenta terbuang"],
+          ["Contoh", "Umum, sulit dibuktikan ('their economies are strong')", "Skenario spesifik dan realistis (siswa berprestasi dari keluarga berpenghasilan rendah)"],
+          ["Qualification", "Tidak ada", "'would not eliminate this imbalance on its own...'"],
+          ["Penutup paragraf", "'very beneficial' — umum", "Posisi presisi yang membedakan argumen kuat dari argumen lemah"]
+        ]
+      },
+      {
+        "title": "Peta komponen per tipe pertanyaan Task 2",
+        "headers": ["Tipe pertanyaan", "Komponen wajib", "Kesalahan umum"],
+        "rows": [
+          ["To what extent do you agree?", "Tingkat persetujuan + alasan; posisi konsisten", "Hanya membahas 'advantages and disadvantages'"],
+          ["Discuss both views + opinion", "Pandangan 1, pandangan 2, opini sendiri", "Opini hanya muncul di kesimpulan"],
+          ["Advantages outweigh disadvantages?", "Perbandingan bobot, bukan hanya daftar", "Tidak menyatakan mana yang lebih berat"],
+          ["Two-part question", "Kedua pertanyaan dijawab sebanding", "Satu bagian hanya 1-2 kalimat"],
+          ["Positive or negative development?", "Penilaian jelas (bisa campuran tapi presisi)", "Ragu-ragu tanpa kesimpulan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memasukkan banyak ide dalam satu paragraf agar terlihat 'lengkap'.",
+        "correction": "Pilih 1-2 ide terkuat per paragraf dan kembangkan dengan mekanisme, contoh, dan qualification.",
+        "note": "Sistem pendidikan yang menekankan jumlah poin dalam jawaban esai membuat banyak pelajar Indonesia terbiasa mendaftar daripada mengembangkan."
+      },
+      {
+        "mistake": "Posisi berubah di tengah esai: pendahuluan 'strongly agree', kesimpulan 'both sides have merits'.",
+        "correction": "Tulis kalimat posisi sebelum mulai menulis dan pastikan setiap paragraf serta kesimpulan konsisten dengannya.",
+        "note": "Keinginan untuk terdengar seimbang dan sopan bisa membuat posisi menjadi kabur."
+      },
+      {
+        "mistake": "Contoh berupa klaim besar yang tidak bisa dibuktikan: 'For example, Finland has the best education in the world.'",
+        "correction": "Gunakan contoh spesifik dan masuk akal: 'A student who can study without working evening shifts has more time to...'",
+        "note": "Contoh hipotetis yang konkret lebih meyakinkan daripada generalisasi tentang negara."
+      },
+      {
+        "mistake": "Membuka body paragraph dengan kalimat topik umum: 'There are many reasons why this is beneficial.'",
+        "correction": "Tulis kalimat topik yang sudah berisi klaim spesifik: 'The strongest case for X rests on...'",
+        "note": "Kalimat topik umum membuang ruang dan tidak menunjukkan arah argumen."
+      }
+    ],
+    "strategy": "1. Analisis prompt (2 menit): garis bawahi setiap komponen yang harus dijawab dan tentukan tipe pertanyaannya.\n2. Tulis kalimat posisi satu baris yang presisi (mis. 'largely agree, provided that...').\n3. Pilih 2 ide utama (maksimal 3) dan untuk masing-masing rencanakan: klaim, mekanisme, contoh, qualification.\n4. Saat menulis body, pastikan setiap paragraf memiliki minimal 4-5 kalimat pengembangan setelah kalimat topik.\n5. Tulis kesimpulan yang mengulang posisi dengan kata berbeda dan mencerminkan qualification yang sudah dibuat.\n6. Cek akhir: apakah setiap komponen pertanyaan terjawab? Apakah posisi sama di pendahuluan, body, dan kesimpulan?",
+    "guidedPractice": [
+      {
+        "prompt": "Kembangkan klaim ini menjadi paragraf dengan pola klaim-mekanisme-contoh-qualification-link: 'Working from home can improve employees' well-being.'",
+        "hint": "Mekanisme: apa yang hilang (commute) dan apa yang didapat (waktu, fleksibilitas)? Qualification: untuk siapa ini tidak berlaku?"
+      },
+      {
+        "prompt": "Prompt: 'Some say governments should spend money on railways rather than roads. Discuss both views and give your opinion.' Tulis kalimat posisi satu baris yang presisi.",
+        "hint": "Hindari 'both are important'. Nyatakan prioritas dan kondisinya."
+      },
+      {
+        "prompt": "Baca paragraf band 7 di penjelasan. Tulis ulang ide kedua ('the economy will grow') dengan mekanisme dan qualification.",
+        "hint": "Bagaimana lebih banyak lulusan berujung pada pertumbuhan? Apa syaratnya (misalnya ketersediaan lapangan kerja)?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil tiga prompt Task 2 berbeda tipe dan tulis peta komponen untuk masing-masing (komponen wajib + kalimat posisi).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu body paragraph (150-170 kata) dengan satu ide utama yang dikembangkan penuh. Tandai bagian klaim, mekanisme, contoh, qualification, dan link.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis esai Task 2 lengkap, lalu tulis versi kedua di mana setiap paragraf hanya memiliki satu ide dikembangkan. Bandingkan dan putuskan versi mana yang lebih meyakinkan, beserta alasannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Band 8-9 di Task Response ditandai oleh jawaban yang menyeluruh untuk setiap komponen pertanyaan, posisi yang konsisten dan presisi, serta ide yang dikembangkan secara mendalam melalui mekanisme, contoh spesifik, dan qualification. Kedalaman satu ide lebih bernilai daripada daftar banyak ide.",
+    "checklist": [
+      "Saya bisa mengidentifikasi semua komponen wajib dari setiap tipe pertanyaan Task 2",
+      "Saya bisa menulis kalimat posisi yang presisi untuk pertanyaan 'To what extent'",
+      "Saya bisa mengembangkan ide dengan pola klaim-mekanisme-contoh-qualification-link",
+      "Saya bisa menjelaskan mengapa paragraf band 8-9 lebih kuat daripada paragraf band 7",
+      "Saya menjaga posisi tetap konsisten dari pendahuluan sampai kesimpulan"
+    ],
+    "applicationTask": "Tulis esai Task 2 (40 menit, 270-300 kata) untuk prompt: 'Some people think that museums should be free for everyone, while others believe visitors should pay. Discuss both views and give your own opinion.' Setelah selesai, gunakan tabel perbandingan band 7 vs band 8-9 untuk menilai setiap body paragraph Anda, lalu revisi paragraf yang paling lemah."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Prompt: 'To what extent do you agree that advertising aimed at children should be banned?' Which thesis statement best fulfils the task?" },
+      "options": [
+        { "id": "A", "text": "This essay will discuss the advantages and disadvantages of advertising." },
+        { "id": "B", "text": "I largely agree, although a complete ban seems less practical than strict limits on online platforms." },
+        { "id": "C", "text": "Advertising is a very important topic in today's world." },
+        { "id": "D", "text": "There are many opinions about this issue, and all of them are valid." }
+      ],
+      "answerKey": "B",
+      "explanation": "Opsi B menyatakan tingkat persetujuan ('largely agree') dan qualification yang presisi. Opsi lain tidak menyatakan posisi.",
+      "topics": ["media", "society-culture"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-WRIT-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence adds a MECHANISM (explaining how/why) to the claim 'Free public transport reduces air pollution'?" },
+      "options": [
+        { "id": "A", "text": "For example, many cities have free buses." },
+        { "id": "B", "text": "This is a very important benefit for everyone." },
+        { "id": "C", "text": "If commuters no longer pay fares, the cost advantage of driving shrinks, so some will leave their cars at home, reducing exhaust emissions." },
+        { "id": "D", "text": "However, it is expensive for governments." }
+      ],
+      "answerKey": "C",
+      "explanation": "Opsi C menjelaskan rantai sebab-akibat (biaya → keputusan → emisi). A adalah contoh umum, B pernyataan kosong, D counterpoint.",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-WRIT-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence is the best example of a QUALIFICATION?" },
+      "options": [
+        { "id": "A", "text": "Online learning is always better than classroom learning." },
+        { "id": "B", "text": "Online learning can widen access, although its benefits depend heavily on reliable internet and students' self-discipline." },
+        { "id": "C", "text": "Online learning is popular nowadays." },
+        { "id": "D", "text": "In conclusion, online learning is good." }
+      ],
+      "answerKey": "B",
+      "explanation": "Qualification mengakui kondisi atau batas klaim ('although its benefits depend heavily on...'), membuat argumen lebih matang dan sulit dibantah.",
+      "topics": ["education", "technology"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-WRIT-001-Q4",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the parts of a well-developed body paragraph in order: (A) specific example, (B) claim, (C) qualification, (D) mechanism, (E) link to position.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D-E."
+      },
+      "answerKey": "B-D-A-C-E",
+      "acceptedAnswers": ["BDACE", "B, D, A, C, E", "B D A C E"],
+      "explanation": "Pola yang diajarkan: klaim → mekanisme → contoh spesifik → qualification → tautan ke posisi.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-WRIT-001-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: According to the lesson, the band 8-9 paragraph is stronger mainly because it contains more ideas than the band 7 paragraph.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Paragraf band 8-9 justru memiliki lebih sedikit ide (satu ide utama) tetapi dikembangkan lebih mendalam.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-WRIT-001-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Prompt: 'Why do many young people move to big cities? What problems does this cause?' How many main questions must the essay answer?",
+        "instructions": "Write A NUMBER."
+      },
+      "answerKey": "2",
+      "acceptedAnswers": ["two"],
+      "explanation": "Ada dua pertanyaan langsung (penyebab dan masalah), dan keduanya harus dijawab dengan bobot yang sebanding.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-WRIT-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "An essay's introduction says 'I strongly agree', but the conclusion says 'there are good arguments on both sides, so it depends'. What is the main problem?" },
+      "options": [
+        { "id": "A", "text": "The conclusion is too short." },
+        { "id": "B", "text": "The position is inconsistent across the essay." },
+        { "id": "C", "text": "The essay uses informal vocabulary." },
+        { "id": "D", "text": "There is no problem; balance is always good." }
+      ],
+      "answerKey": "B",
+      "explanation": "Posisi harus konsisten dari pendahuluan sampai kesimpulan. Perubahan posisi seperti ini melemahkan task fulfilment.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 35
+    }
+  ]
+}

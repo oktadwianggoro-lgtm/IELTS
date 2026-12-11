@@ -1,0 +1,231 @@
+{
+  "code": "B2-LIST-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-LISTENING",
+  "title": "Attitude, Purpose, Implication, dan Diskusi Multi-Pembicara (Part 3)",
+  "level": "B2",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education", "test-strategy"],
+  "objectives": [
+    "Mengenali sikap (attitude) pembicara dari pilihan kata, intonasi, dan bahasa evaluatif",
+    "Menentukan tujuan (purpose) dan makna tersirat (implication) dari ucapan",
+    "Melacak siapa mengatakan apa dalam diskusi 2-3 pembicara di Listening Part 3",
+    "Membedakan persetujuan, ketidaksetujuan parsial, dan perubahan pikiran"
+  ],
+  "content": {
+    "explanationId": "Listening Part 3 biasanya berupa diskusi akademik antara dua sampai empat orang — misalnya dua mahasiswa dan tutor yang membahas proyek penelitian. Berbeda dengan Part 1 yang menanyakan fakta (nama, angka, tanggal), Part 3 sering menanyakan **apa pendapat** pembicara, **mengapa** mereka mengatakan sesuatu, dan **apa yang mereka maksud** meskipun tidak diucapkan langsung. Di sinilah banyak pelajar Indonesia kehilangan poin: mereka mendengar kata kunci dari opsi, lalu langsung memilihnya tanpa memperhatikan apakah pembicara setuju atau menolak.\n\n**Attitude** terlihat dari bahasa evaluatif: adjective (useful, disappointing, overrated), adverb (surprisingly, frankly), dan ungkapan seperti 'I wasn't convinced by…', 'I have to say, it exceeded my expectations'. Perhatikan juga kata pengubah makna: 'It was interesting, **but** a bit too long' — sikap akhirnya cenderung negatif. **Purpose** adalah alasan ucapan: menjelaskan, mengkritik, menyarankan, meminta klarifikasi, membandingkan. **Implication** adalah makna tersirat: 'Well, the library does close at six…' bisa berarti 'kita sebaiknya bekerja di tempat lain'.\n\nDalam diskusi multi-pembicara, ada tiga pola jebakan utama:\n1. **Partial agreement**: 'Yes, that's true, but…' — pembicara sebenarnya tidak sepenuhnya setuju.\n2. **Change of mind**: 'I thought X at first, but now I think Y' — jawabannya Y.\n3. **Speaker swap**: satu pembicara mengusulkan, pembicara lain menolak atau memperbaiki. Soal biasanya menanyakan apa yang akhirnya DISEPAKATI.\n\nKunci sukses Part 3 adalah membaca soal dengan cepat sebelum audio diputar, menggarisbawahi siapa yang ditanyakan ('What does **the tutor** think…'), dan mendengarkan sampai pembicara menyelesaikan gagasannya. Jangan menjawab pada kata pertama yang cocok.",
+    "coreConcept": "Attitude: evaluative language (adjectives, adverbs, 'I wasn't impressed by…'), contrast markers (but, although, mind you).\nPurpose: why a speaker says something — to suggest, criticise, clarify, justify, compare, concede.\nImplication: meaning not stated directly ('The deadline is Friday…' = we must hurry).\nMulti-speaker traps:\n- Partial agreement: 'Yes, but…' = disagreement\n- Change of mind: 'At first… but actually…' = final view counts\n- Final decision: listen for 'So we're agreed…', 'Let's go with…'",
+    "examples": [
+      {
+        "correct": "Speaker: 'The survey was quick to run, but the responses weren't very detailed.' → Attitude: mixed, leaning negative about the data quality.",
+        "incorrect": "Memilih 'The speaker was pleased with the survey' karena mendengar 'quick to run'.",
+        "reason": "Informasi setelah 'but' biasanya lebih berbobot. Sikap akhirnya kurang puas terhadap kualitas data."
+      },
+      {
+        "correct": "Student A: 'Should we interview the farmers?' Student B: 'We could, though most of them won't be available in harvest season.' → B implies the interviews may be impractical.",
+        "incorrect": "Menganggap B setuju karena mendengar 'We could'.",
+        "reason": "'We could, though…' adalah persetujuan semu; makna tersiratnya keberatan."
+      },
+      {
+        "correct": "Tutor: 'I'd originally recommended the textbook, but the online articles are more up to date.' → Tutor now recommends the online articles.",
+        "incorrect": "Memilih 'textbook' karena disebut pertama.",
+        "reason": "Pola change of mind: pendapat terakhir ('now') yang menjadi jawaban."
+      }
+    ],
+    "realWorldExample": "Dalam rapat kerja, atasan berkata: 'Your proposal is very creative. I'm just wondering whether our budget can stretch that far.' Ia tidak berkata 'tidak', tetapi makna tersiratnya: proposal ini terlalu mahal. Kemampuan menangkap implikasi seperti ini sangat penting di kampus dan tempat kerja berbahasa Inggris.",
+    "ieltsExample": "Contoh soal gaya Part 3: 'What is Maya's opinion of the pilot study? A it was too small to be useful B it revealed an unexpected problem C it confirmed their original idea.' Audio: 'I know the sample was tiny, but honestly it was worth it — none of us expected participants to misread question five.' Kata 'tiny' memancing A, tetapi 'worth it' dan 'none of us expected' menunjuk B.",
+    "tables": [
+      {
+        "title": "Sinyal Attitude dan Implication",
+        "headers": ["Ungkapan", "Makna tersirat", "Sikap"],
+        "rows": [
+          ["I'm not sure that's the best idea.", "Saya tidak setuju (sopan)", "Negatif"],
+          ["That's one way of looking at it.", "Saya punya pandangan lain", "Ragu/negatif"],
+          ["It wasn't as bad as I'd expected.", "Lumayan, di luar dugaan", "Cukup positif"],
+          ["I suppose it could work.", "Setuju dengan ragu", "Netral/ragu"],
+          ["Mind you, it was quite expensive.", "Menambahkan kekurangan", "Menurunkan penilaian"],
+          ["Exactly! That's what I was thinking.", "Setuju penuh", "Positif"],
+          ["Fair point, but…", "Mengakui lalu membantah", "Tidak setuju parsial"]
+        ]
+      },
+      {
+        "title": "Fungsi (Purpose) dan Penanda Bahasa",
+        "headers": ["Fungsi", "Penanda yang sering terdengar"],
+        "rows": [
+          ["Menyarankan", "Why don't we…? / How about…? / It might be worth…"],
+          ["Mengkritik", "The trouble with… / My concern is… / It falls short in…"],
+          ["Meminta klarifikasi", "Do you mean…? / So are you saying…?"],
+          ["Mengakui (concede)", "Admittedly… / I take your point… / That's true, but…"],
+          ["Membenarkan (justify)", "The reason I chose… / That's why…"],
+          ["Memutuskan", "So we're agreed… / Let's go with… / Shall we settle on…?"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memilih opsi yang memuat kata persis seperti yang terdengar di audio (word matching).",
+        "correction": "Opsi yang benar biasanya berupa parafrase; kata yang sama persis sering justru distractor.",
+        "note": "Kebiasaan mencocokkan kata adalah strategi yang berhasil di level dasar, tetapi di Part 3 sering menjebak."
+      },
+      {
+        "mistake": "Mengabaikan kata 'but', 'though', 'actually', 'mind you' setelah persetujuan.",
+        "correction": "Tunggu sampai pembicara selesai; kontras setelah persetujuan menentukan sikap sebenarnya.",
+        "note": "Dalam budaya Indonesia, ketidaksetujuan juga sering diungkapkan secara halus — pelajari padanannya dalam bahasa Inggris."
+      },
+      {
+        "mistake": "Tertukar pembicara: menjawab pendapat mahasiswa padahal soal menanyakan pendapat tutor.",
+        "correction": "Garis bawahi nama/peran di soal dan kenali suara masing-masing di awal rekaman.",
+        "note": "Biasanya pembicara memperkenalkan diri atau saling menyebut nama di 20 detik pertama."
+      }
+    ],
+    "strategy": "1. Gunakan waktu membaca untuk menggarisbawahi: SIAPA (nama/peran) dan JENIS pertanyaan (opinion, reason, agree, decide).\n2. Parafrase cepat setiap opsi di kepala (A = terlalu kecil, B = masalah tak terduga, C = mengonfirmasi).\n3. Saat mendengar, catat simbol cepat: ✓ (setuju), ✗ (menolak), ? (ragu) di samping opsi.\n4. Waspadai kata kontras dan perubahan pikiran; jawab berdasarkan posisi akhir.\n5. Untuk soal 'agree', pastikan KEDUA pembicara menyatakan setuju.\n6. Jika terlewat satu soal, segera pindah ke soal berikutnya agar tidak kehilangan dua sekaligus.",
+    "guidedPractice": [
+      {
+        "prompt": "Apa sikap pembicara? 'The lecture was informative, I'll give it that, but I could hardly stay awake.'",
+        "hint": "Ada pengakuan positif ('I'll give it that') lalu kritik setelah 'but' → campuran, cenderung negatif (membosankan)."
+      },
+      {
+        "prompt": "Apa tujuan ucapan ini? 'So are you saying we should drop the questionnaire altogether?'",
+        "hint": "Penanda 'So are you saying…' → meminta klarifikasi."
+      },
+      {
+        "prompt": "Apa implikasinya? Mahasiswa A: 'Let's meet on Saturday.' Mahasiswa B: 'Hmm, Saturday's my only day off…'",
+        "hint": "B secara halus menolak / lebih suka hari lain."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Dengarkan podcast diskusi 5 menit (2+ pembicara). Catat setiap kali ada persetujuan parsial atau perubahan pendapat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis dialog pendek (6-8 baris) antara dua mahasiswa yang memuat satu change of mind dan satu partial agreement, lalu buat satu soal pilihan ganda darinya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu Listening Part 3 latihan dengan timer; untuk setiap jawaban salah, tulis kalimat audio yang menjebak Anda dan jenis jebakannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Part 3 menguji pemahaman sikap, tujuan, dan makna tersirat dalam diskusi beberapa pembicara. Dengarkan bahasa evaluatif dan kata kontras, lacak siapa yang berbicara, dan jawab berdasarkan pendapat atau keputusan akhir — bukan kata pertama yang cocok.",
+    "checklist": [
+      "Saya bisa mengenali sikap pembicara dari bahasa evaluatif dan kata kontras",
+      "Saya bisa membedakan persetujuan penuh, parsial, dan penolakan halus",
+      "Saya menjawab berdasarkan pendapat akhir jika pembicara berubah pikiran",
+      "Saya menggarisbawahi siapa yang ditanyakan sebelum audio diputar"
+    ],
+    "applicationTask": "Rekam diskusi 3 menit dengan teman tentang 'online vs. offline classes'. Dengarkan kembali dan buat tabel tiga kolom: ungkapan, pembicara, sikap/tujuan. Identifikasi minimal tiga ungkapan yang mengandung makna tersirat."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-LIST-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is Dan's attitude to the field trip?",
+        "context": "Dan: \"The location was stunning, no doubt about it. But we spent four hours on the coach and only forty minutes actually collecting samples, so I'm not sure it was worth it.\""
+      },
+      "options": [
+        { "id": "A", "text": "He thought it was well organised." },
+        { "id": "B", "text": "He doubted its value for the research." },
+        { "id": "C", "text": "He enjoyed the journey more than the site." },
+        { "id": "D", "text": "He felt the location was disappointing." }
+      ],
+      "answerKey": "B",
+      "explanation": "Setelah 'But', Dan mengeluhkan waktu pengambilan sampel yang singkat dan berkata 'I'm not sure it was worth it' → meragukan manfaatnya. D salah karena ia memuji lokasinya.",
+      "topics": ["education", "science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-LIST-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which source does the tutor finally recommend?",
+        "context": "Tutor: \"I used to point students to the 2015 handbook, and it's still clear. However, the government report published last spring has far more recent figures, so that's where I'd start now.\""
+      },
+      "options": [
+        { "id": "A", "text": "the 2015 handbook" },
+        { "id": "B", "text": "a newspaper article" },
+        { "id": "C", "text": "the recent government report" },
+        { "id": "D", "text": "both sources equally" }
+      ],
+      "answerKey": "C",
+      "explanation": "Pola change of mind: 'I used to…' lalu 'However… that's where I'd start now' → rekomendasi akhir adalah laporan pemerintah terbaru.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-LIST-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the PURPOSE of Lina's comment?",
+        "context": "Ravi: \"We'll just copy the questionnaire from last year's group.\" Lina: \"So are you saying we don't need to adapt it for our age group at all?\""
+      },
+      "options": [
+        { "id": "A", "text": "to agree with Ravi's plan" },
+        { "id": "B", "text": "to check what Ravi means and suggest a concern" },
+        { "id": "C", "text": "to change the topic of the project" },
+        { "id": "D", "text": "to praise last year's group" }
+      ],
+      "answerKey": "B",
+      "explanation": "'So are you saying…' meminta klarifikasi, dan isinya menyiratkan kekhawatiran bahwa kuesioner perlu disesuaikan.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-LIST-001-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: Both students agree to present the findings using a poster.",
+        "context": "Amy: \"A poster would be eye-catching.\" Tom: \"True, but we've got so much data — slides would let us show the graphs properly.\" Amy: \"Fair point. Slides it is, then.\"",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Amy awalnya mengusulkan poster, Tom menolak secara parsial ('True, but…'), lalu mereka sepakat memakai slides ('Slides it is'). Jadi pernyataan salah.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-LIST-001-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Match the expression to the speaker's attitude: \"It wasn't nearly as dull as I'd been told.\"",
+        "instructions": "Pilih sikap yang paling tepat."
+      },
+      "options": [
+        { "id": "A", "text": "pleasantly surprised" },
+        { "id": "B", "text": "bored" },
+        { "id": "C", "text": "angry" },
+        { "id": "D", "text": "indifferent" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Not nearly as dull as I'd been told' = jauh lebih menarik dari yang dibayangkan → terkejut secara positif.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-LIST-001-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What does Sara imply about the lab? Answer in NO MORE THAN THREE WORDS.",
+        "context": "Joe: \"Let's run the experiment in Lab 2 on Monday.\" Sara: \"Well, Lab 2 is where the first-years have their induction all Monday morning…\""
+      },
+      "answerKey": "it is busy",
+      "acceptedAnswers": ["it's busy", "it is occupied", "it's not available", "not available", "busy", "occupied", "it is unavailable", "unavailable"],
+      "wordLimit": 3,
+      "explanation": "Sara tidak menolak secara langsung, tetapi menyiratkan bahwa Lab 2 sedang dipakai (tidak tersedia) pada Senin pagi.",
+      "topics": ["education", "science"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

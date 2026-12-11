@@ -2,6 +2,54 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 18 — Kurikulum lengkap dari nol sampai Band 9, tampilan lesson baru, tombol jalankan
+
+### Ditambahkan
+
+- **99 lesson baru** (total 106 lesson, 735 soal mini-quiz) — setiap modul
+  Starter, A1, A2, B1, B2, C1, dan Band 7.5-9 Enrichment kini berisi 2-3
+  lesson, plus jalur khusus Strategi Tes (4), Grammar Lab (5),
+  Pronunciation & Fluency (4), dan Vocabulary Builder (4). Setiap lesson:
+  penjelasan Bahasa Indonesia, konsep inti, contoh benar/salah, contoh nyata
+  & contoh IELTS, tabel, kesalahan khas penutur Indonesia, strategi, latihan
+  terbimbing/mandiri, ringkasan, checklist, dan 6-8 soal. Semua orisinal.
+- STRAT-001 "Mengenal IELTS dan Tes Bahasa Inggris Internasional Lainnya"
+  (ETS/TOEFL, PTE Academic, IELTS, TOEP, Duolingo) dengan referensi resmi
+  yang dicek 2026-12-11.
+- 12 topic baru di `content/topics.json`.
+- `components/content/rich-text.tsx` — renderer teks lesson tanpa HTML
+  mentah: paragraf, bullet, daftar berhuruf (a., b., c.), daftar bernomor,
+  **tebal**, dan URL/domain otomatis menjadi link oranye.
+- Token warna `--link-accent` (#c2410c, ~5.2:1 di atas putih; amber brand
+  hanya ~2.4:1 sehingga tidak lolos WCAG AA untuk teks).
+- **Tombol jalankan aplikasi**: `Jalankan-Aplikasi.bat` (klik dua kali /
+  shortcut Desktop / VS Code `Ctrl+Shift+B`) — memasang dependency, menyalakan
+  Docker + PostgreSQL, migrasi, seed, impor + terbitkan materi, lalu
+  `npm run dev` dan membuka browser.
+- `npm run content:import:publish` (`--publish-drafts`): opt-in, hanya
+  menerbitkan konten repo yang masih DRAFT; IN_REVIEW/APPROVED/ARCHIVED dan
+  konten buatan CMS admin tidak disentuh. `content:import` biasa tidak berubah.
+
+### Diubah
+
+- Tampilan lesson didesain ulang: hero bergradasi, daftar isi, ikon per
+  bagian, kartu contoh benar/salah, tabel bergaya, latihan dua kolom dengan
+  petunjuk yang bisa dibuka, ringkasan + checklist, referensi berhuruf
+  dengan link oranye. `realWorldExample`/`ieltsExample` kini ditampilkan
+  (sebelumnya tersimpan tetapi tidak dirender).
+- Halaman modul menjadi timeline bernomor dengan status selesai dan progres.
+- Katalog Materi menampilkan jalur berjenjang sebagai "Langkah 1-7" plus
+  ajakan mulai dari Strategi Tes.
+
+### Diperbaiki
+
+- `gradeAnswer`: soal MATCHING selalu dinilai salah — UI radio mengirim ID
+  opsi, sedangkan grader hanya membandingkan teks opsi dan hanya menerima
+  answerKey berbentuk array. Kini ID atau teks diterima, dan answerKey string
+  didukung. ORDERING dengan answerKey string ("B-D-A-C", "BDAC",
+  "B, D, A, C", atau kalimat utuh) kini dinilai dengan membandingkan huruf/angka
+  saja.
+
 ## Fase 17 — Keamanan: revocation token sisi server (sedang berjalan)
 
 ### Ditambahkan

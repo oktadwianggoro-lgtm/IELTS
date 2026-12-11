@@ -1,0 +1,252 @@
+{
+  "code": "STRAT-003",
+  "coursePathCode": "PATH-TEST-STRATEGY",
+  "moduleCode": "TEST-STRATEGY",
+  "title": "Prediction, Skimming, Scanning, Elimination, dan Note-taking",
+  "level": "B1",
+  "skill": "TEST_STRATEGY",
+  "targetBandRange": "Band 4.0-9",
+  "estimatedMinutes": 40,
+  "order": 2,
+  "prerequisites": ["STRAT-002"],
+  "topics": ["test-strategy"],
+  "objectives": [
+    "Menggunakan prediction sebelum mendengar atau membaca",
+    "Membedakan skimming (mencari gambaran umum) dan scanning (mencari informasi spesifik)",
+    "Menerapkan elimination pada soal pilihan ganda dan matching",
+    "Membuat catatan singkat yang efektif untuk Listening dan Speaking Part 2",
+    "Memilih strategi yang tepat untuk setiap tipe soal IELTS"
+  ],
+  "content": {
+    "explanationId": "Peserta IELTS yang berhasil tidak membaca setiap kata dari awal sampai akhir. Mereka memakai **strategi** yang tepat untuk setiap tipe soal. Lesson ini membahas lima teknik inti: prediction, skimming, scanning, elimination, dan note-taking. Kelimanya bisa dilatih, dan semakin sering dipakai, semakin otomatis.\n\n**Prediction** berarti menebak isi jawaban sebelum mendengar atau membaca. Lihat kalimat soal dan tanyakan: jawabannya kata benda, angka, nama, atau tanggal? Contoh: 'The library opens at ____' → pasti jam. 'Members can borrow up to ____ books' → pasti angka. Dengan prediksi, telinga dan mata Anda sudah 'siaga' pada jenis informasi tertentu. **Skimming** adalah membaca cepat untuk menangkap ide utama: baca judul, kalimat pertama setiap paragraf, dan kalimat terakhir. Skimming dipakai untuk soal seperti matching headings. **Scanning** adalah mencari informasi spesifik seperti nama, angka, tanggal, atau istilah, tanpa membaca kalimat lain. Mata Anda bergerak cepat seperti mencari nama sendiri di daftar pengumuman.\n\n**Elimination** dipakai pada pilihan ganda dan matching. Coret opsi yang jelas salah: opsi yang terlalu umum, terlalu ekstrem (always, never, all), atau yang menyebut kata dari teks tetapi dengan makna berbeda. Ingat, IELTS sering memasang **distractor** — pembicara menyebut satu jawaban lalu meralatnya ('Let's meet on Tuesday... oh no, actually Wednesday is better'). Jawaban yang benar biasanya **memparafrasekan** teks, bukan menyalin kata yang sama persis.\n\n**Note-taking** penting di Listening (saat mencatat jawaban cepat) dan Speaking Part 2 (1 menit persiapan). Jangan menulis kalimat lengkap. Tulis kata kunci, singkatan, dan simbol: '→' untuk sebab-akibat, '+' untuk tambahan, '≠' untuk berbeda. Untuk Speaking Part 2, buat 4-5 kata kunci yang mengikuti poin di kartu soal.\n\nTerakhir, setiap tipe soal punya kombinasi strategi yang berbeda (lihat tabel). Kesalahan umum adalah memakai satu strategi untuk semua soal, misalnya membaca seluruh teks pelan-pelan untuk soal yang sebenarnya cukup di-scan. Pilih alat yang tepat untuk pekerjaan yang tepat.",
+    "coreConcept": "Five core techniques:\n- Prediction: guess the type of answer (number, name, noun, date) before listening/reading.\n- Skimming: read fast for the main idea (title, first & last sentences).\n- Scanning: search for specific details (names, numbers, key terms).\n- Elimination: cross out wrong options (extreme words, wrong meaning, distractors).\n- Note-taking: keywords, abbreviations and symbols, not full sentences.\nCorrect answers usually paraphrase the text; matching words can be traps.",
+    "examples": [
+      {
+        "correct": "Soal: 'The tour starts at ____.' Prediksi: waktu (jam). Saat mendengar, fokus pada angka jam.",
+        "incorrect": "Mendengarkan tanpa membaca soal terlebih dahulu dan berharap jawabannya terdengar jelas.",
+        "reason": "Prediksi membuat Anda siap menangkap informasi spesifik; tanpa prediksi, jawaban mudah terlewat karena rekaman hanya diputar sekali."
+      },
+      {
+        "correct": "Untuk soal matching headings, skim kalimat pertama dan terakhir setiap paragraf.",
+        "incorrect": "Untuk soal matching headings, scan mencari kata yang sama dengan heading.",
+        "reason": "Heading mencerminkan ide utama, bukan detail. Kata yang sama persis sering justru jebakan."
+      },
+      {
+        "correct": "Teks: 'Over half of the respondents preferred online classes.' Opsi benar: 'The majority liked studying online.'",
+        "incorrect": "Memilih opsi 'All respondents preferred online classes' karena memuat kata 'respondents' dan 'online classes'.",
+        "reason": "Opsi benar memparafrasekan ('over half' = 'the majority'). Opsi salah memakai kata ekstrem 'All'."
+      },
+      {
+        "correct": "Catatan Part 2: 'grandma — village — 2019 — cooking — patient'",
+        "incorrect": "Catatan Part 2: 'I want to talk about my grandmother who lives in a village in Central Java and...'",
+        "reason": "Dalam 1 menit, kata kunci jauh lebih efisien. Kalimat lengkap menghabiskan waktu dan membuat Anda membaca, bukan berbicara."
+      }
+    ],
+    "realWorldExample": "Saat melihat jadwal kereta di stasiun, Anda tidak membaca semua baris — Anda langsung mencari nama kota tujuan dan jam berangkat (scanning). Saat membuka portal berita, Anda membaca judul dan paragraf pertama untuk tahu inti berita (skimming). Keduanya sudah Anda lakukan setiap hari dalam Bahasa Indonesia; tinggal dilatih dalam Bahasa Inggris.",
+    "ieltsExample": "Contoh orisinal Reading: 'Which paragraph mentions the cost of the project?' Strategi: scan seluruh teks untuk simbol mata uang, angka besar, atau kata seperti 'budget', 'expense', 'funding'. Anda tidak perlu memahami setiap kalimat untuk menemukan paragraf yang tepat.",
+    "tables": [
+      {
+        "title": "Strategi per tipe soal",
+        "headers": ["Tipe soal", "Section", "Strategi utama", "Tips"],
+        "rows": [
+          ["Form/note/table completion", "Listening", "Prediction + note-taking", "Tebak jenis kata (angka, nama, noun); cek batas kata dan ejaan"],
+          ["Multiple choice", "Listening & Reading", "Elimination + paraphrase", "Waspadai distractor dan ralat pembicara"],
+          ["Map/plan labelling", "Listening", "Prediction + orientasi arah", "Pelajari posisi awal, kata arah: opposite, next to, on the left"],
+          ["True/False/Not Given", "Reading", "Scanning + baca teliti", "Bedakan 'bertentangan' (FALSE) dan 'tidak disebut' (NOT GIVEN)"],
+          ["Matching headings", "Reading", "Skimming", "Baca kalimat pertama/terakhir; kerjakan paragraf yang mudah dulu"],
+          ["Matching information", "Reading", "Scanning", "Cari sinonim, bukan kata yang sama persis"],
+          ["Sentence/summary completion", "Reading", "Scanning + prediction", "Jawaban biasanya berurutan sesuai teks"],
+          ["Short-answer questions", "Listening & Reading", "Scanning + word limit", "Jawab dengan kata dari teks/rekaman"],
+          ["Speaking Part 2", "Speaking", "Note-taking", "4-5 kata kunci mengikuti poin kartu"]
+        ]
+      },
+      {
+        "title": "Simbol dan singkatan untuk note-taking",
+        "headers": ["Simbol/singkatan", "Arti"],
+        "rows": [
+          ["→", "menyebabkan / menghasilkan"],
+          ["↑ / ↓", "naik / turun"],
+          ["+", "dan / tambahan"],
+          ["≠", "berbeda / tidak sama"],
+          ["e.g.", "contohnya"],
+          ["govt, info, approx", "government, information, approximately"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Langsung memilih opsi yang memuat kata yang sama dengan teks.",
+        "correction": "Cari opsi yang memparafrasekan makna teks; cek apakah kata yang sama dipakai dengan makna berbeda.",
+        "note": "Pelajar Indonesia sering mengandalkan 'pencocokan kata' karena terbiasa dengan soal ujian sekolah. IELTS sengaja menguji parafrase."
+      },
+      {
+        "mistake": "Menerjemahkan setiap kalimat ke Bahasa Indonesia saat membaca.",
+        "correction": "Skim untuk ide utama dan scan untuk detail tanpa menerjemahkan kata per kata.",
+        "note": "Menerjemahkan semua kalimat membuat Anda kehabisan waktu sebelum teks ketiga."
+      },
+      {
+        "mistake": "Menulis jawaban pertama yang terdengar di Listening padahal pembicara kemudian meralatnya.",
+        "correction": "Tunggu sampai pembicara selesai; perhatikan kata seperti 'actually', 'sorry, I mean', 'no, wait'.",
+        "note": "Ralat (distractor) adalah jebakan paling umum di Listening Section 1."
+      },
+      {
+        "mistake": "Menjawab NOT GIVEN padahal teks jelas bertentangan dengan pernyataan.",
+        "correction": "Jika teks mengatakan kebalikannya → FALSE. Jika teks sama sekali tidak membahas → NOT GIVEN.",
+        "note": "Bedakan 'bertentangan' dan 'tidak ada informasi'."
+      }
+    ],
+    "strategy": "1. Baca instruksi dan batas kata.\n2. Identifikasi tipe soal, lalu pilih strategi dari tabel.\n3. Untuk completion: prediksi jenis jawaban dan garis bawahi kata kunci soal.\n4. Untuk Reading: skim teks 2-3 menit untuk peta isi, lalu scan untuk setiap soal.\n5. Untuk pilihan ganda: coret opsi yang jelas salah, bandingkan dua opsi tersisa dengan teks.\n6. Untuk Listening dan Speaking Part 2: catat kata kunci dan simbol, bukan kalimat lengkap.",
+    "guidedPractice": [
+      {
+        "prompt": "Prediksi jenis jawaban: 'The workshop will be held in Room ____.'",
+        "hint": "Nomor ruangan → angka atau kombinasi huruf-angka (misalnya B12)."
+      },
+      {
+        "prompt": "Teks: 'Few experts believe the policy will succeed.' Pernyataan: 'Most experts are confident the policy will work.' TRUE, FALSE, atau NOT GIVEN?",
+        "hint": "'Few' berarti hanya sedikit; pernyataan mengatakan 'most' → bertentangan → FALSE."
+      },
+      {
+        "prompt": "Buat catatan 5 kata kunci untuk kartu: 'Describe a place you like to visit at weekends.'",
+        "hint": "Contoh: 'park — near home — jogging — friends — quiet'."
+      },
+      {
+        "prompt": "Rekaman: 'The meeting is on Thursday. Sorry, my mistake, it's been moved to Friday.' Apa jawaban untuk hari pertemuan?",
+        "hint": "Ada ralat ('Sorry, my mistake'). Jawaban akhir: Friday."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil satu artikel berita berbahasa Inggris. Skim dalam 90 detik, lalu tulis ide utamanya dalam satu kalimat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Dari artikel yang sama, buat 3 pertanyaan detail (angka, nama, tanggal), lalu temukan jawabannya dengan scanning dalam waktu kurang dari 1 menit per pertanyaan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu set soal Reading di aplikasi ini. Untuk setiap opsi yang Anda coret, tulis alasan singkat (ekstrem, makna berbeda, tidak disebut).",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Prediction menyiapkan Anda untuk jenis jawaban tertentu, skimming menangkap ide utama, scanning menemukan detail, elimination mencoret opsi yang salah, dan note-taking menyimpan informasi dengan cepat. Setiap tipe soal membutuhkan kombinasi strategi yang berbeda, dan jawaban benar biasanya berupa parafrase, bukan salinan kata.",
+    "checklist": [
+      "Saya bisa memprediksi jenis jawaban dari kalimat soal",
+      "Saya bisa membedakan kapan memakai skimming dan kapan scanning",
+      "Saya bisa mengeliminasi opsi dengan alasan yang jelas",
+      "Saya bisa membuat catatan singkat dengan kata kunci dan simbol",
+      "Saya tahu strategi utama untuk setiap tipe soal IELTS"
+    ],
+    "applicationTask": "Selama satu minggu, setiap kali mengerjakan latihan Listening atau Reading, tulis di pojok kertas nama strategi yang Anda pakai untuk setiap tipe soal. Di akhir minggu, bandingkan skor Anda dengan minggu sebelumnya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STRAT-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which technique is best for finding a specific date in a long passage?" },
+      "options": [
+        { "id": "A", "text": "Skimming" },
+        { "id": "B", "text": "Scanning" },
+        { "id": "C", "text": "Translating every sentence" },
+        { "id": "D", "text": "Reading slowly from the beginning" }
+      ],
+      "answerKey": "B",
+      "explanation": "Scanning dipakai untuk mencari informasi spesifik seperti tanggal, angka, atau nama.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-003-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which strategy is most useful for 'matching headings' questions?" },
+      "options": [
+        { "id": "A", "text": "Skimming for the main idea of each paragraph" },
+        { "id": "B", "text": "Scanning for numbers" },
+        { "id": "C", "text": "Note-taking with symbols" },
+        { "id": "D", "text": "Predicting a date" }
+      ],
+      "answerKey": "A",
+      "explanation": "Heading mewakili ide utama paragraf, sehingga skimming adalah strategi utama.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-003-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Most of the volunteers were university students.",
+        "instructions": "Do the statements agree with the information in the text? Write TRUE, FALSE or NOT GIVEN.",
+        "context": "The clean-up project attracted around 200 volunteers. Roughly a quarter of them were university students, while the rest came from local schools and community groups."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyebut hanya sekitar seperempat yang mahasiswa, bertentangan dengan 'most' → FALSE.",
+      "evidence": "'Roughly a quarter of them were university students'",
+      "topics": ["test-strategy", "environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-003-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The volunteers were paid for their work.",
+        "instructions": "Do the statements agree with the information in the text? Write TRUE, FALSE or NOT GIVEN.",
+        "context": "The clean-up project attracted around 200 volunteers. Roughly a quarter of them were university students, while the rest came from local schools and community groups."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks tidak membahas apakah relawan dibayar atau tidak, jadi NOT GIVEN.",
+      "topics": ["test-strategy", "environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-003-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Listening: 'Your appointment is at ten fifteen... oh, sorry, the doctor is running late, so let's make it ten forty-five.' What time is the appointment?",
+        "instructions": "Write A NUMBER (time)."
+      },
+      "answerKey": "10:45",
+      "acceptedAnswers": ["10.45", "10:45 am", "10.45 am", "ten forty-five", "10:45am"],
+      "explanation": "Pembicara meralat waktu awal (10:15) menjadi 10:45. Jawaban pertama adalah distractor.",
+      "topics": ["test-strategy", "health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STRAT-003-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to the text, what is true about the new bus service?",
+        "context": "Although the new bus service was expected to reduce traffic, early figures suggest that car use in the city centre has barely changed."
+      },
+      "options": [
+        { "id": "A", "text": "It has completely solved the traffic problem." },
+        { "id": "B", "text": "It has had little effect on car use so far." },
+        { "id": "C", "text": "It is more expensive than driving." },
+        { "id": "D", "text": "It never reduces traffic in any city." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Barely changed' diparafrasekan menjadi 'little effect so far'. A dan D terlalu ekstrem; C tidak disebut.",
+      "topics": ["test-strategy", "cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "STRAT-003-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "In note-taking, the symbol '↑' usually means ____.",
+        "instructions": "Tulis satu kata dalam Bahasa Inggris."
+      },
+      "answerKey": "increase",
+      "acceptedAnswers": ["rise", "up", "increases", "go up", "goes up"],
+      "explanation": "Panah ke atas dipakai untuk menyatakan kenaikan (increase/rise).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

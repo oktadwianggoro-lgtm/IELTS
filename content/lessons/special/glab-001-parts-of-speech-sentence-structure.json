@@ -1,0 +1,233 @@
+{
+  "code": "GLAB-001",
+  "coursePathCode": "PATH-GRAMMAR-LAB",
+  "moduleCode": "GRAMMAR-LAB",
+  "title": "Parts of Speech dan Struktur Kalimat Dasar",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "personal-information"],
+  "objectives": [
+    "Mengenali delapan jenis kata (parts of speech) utama dalam bahasa Inggris",
+    "Memahami pola dasar kalimat Subject + Verb + Object/Complement",
+    "Menyadari bahwa setiap kalimat bahasa Inggris wajib punya subjek dan kata kerja"
+  ],
+  "content": {
+    "explanationId": "Setiap kata dalam bahasa Inggris punya 'tugas' di dalam kalimat. Tugas ini disebut **parts of speech** (jenis kata). Delapan jenis utama adalah: **noun** (kata benda: student, city), **pronoun** (kata ganti: she, they), **verb** (kata kerja: study, is), **adjective** (kata sifat: big, happy), **adverb** (kata keterangan: quickly, often), **preposition** (kata depan: in, on, at), **conjunction** (kata sambung: and, but, because), dan **determiner/article** (a, an, the, this, my). Mengenali jenis kata membantu Anda memilih bentuk kata yang benar, misalnya 'success' (noun), 'succeed' (verb), 'successful' (adjective), 'successfully' (adverb).\n\nKalimat bahasa Inggris paling sederhana mengikuti pola **Subject + Verb (+ Object/Complement)**:\n- Subject: siapa/apa yang melakukan → 'My brother'\n- Verb: tindakan atau keadaan → 'plays'\n- Object: yang dikenai tindakan → 'football'\n- Complement: menjelaskan subjek setelah 'be' → 'is a teacher', 'is tired'\nKeterangan tempat dan waktu biasanya diletakkan di akhir: 'My brother plays football in the park every Sunday.'\n\nIni perbedaan penting dengan Bahasa Indonesia. Dalam Bahasa Indonesia kita bisa berkata 'Saya guru' atau 'Dia lelah' tanpa kata kerja. Dalam bahasa Inggris, **setiap kalimat wajib punya kata kerja**. Jika tidak ada kata kerja lain, gunakan 'be' (am/is/are): 'I am a teacher', 'She is tired'. Selain itu, bahasa Inggris juga **wajib punya subjek**. Bahasa Indonesia sering menghilangkan subjek ('Sudah makan?'), tetapi bahasa Inggris butuh 'Have you eaten?' atau minimal 'It is raining' (subjek 'it' walaupun tidak merujuk ke benda apa pun).\n\nUrutan kata dalam frasa kata benda juga berbeda. Bahasa Indonesia: 'rumah besar' (benda + sifat). Bahasa Inggris: **'big house'** (sifat + benda). Ingat rumus: **adjective sebelum noun**. Untuk IELTS, kemampuan membuat kalimat yang lengkap dan urutan kata yang benar adalah dasar dari kriteria Grammatical Range and Accuracy di Writing dan Speaking.",
+    "coreConcept": "Basic sentence pattern: Subject + Verb (+ Object / Complement) (+ Place) (+ Time).\n- Every English sentence needs a subject and a verb.\n- No other verb? Use be: I am a student. She is tired.\n- Adjective comes BEFORE the noun: a big house (not a house big).\n- Word families change form by part of speech: success (n), succeed (v), successful (adj), successfully (adv).",
+    "examples": [
+      {
+        "correct": "My sister is a nurse.",
+        "incorrect": "My sister a nurse.",
+        "reason": "Bahasa Inggris wajib punya kata kerja. Karena tidak ada kata kerja lain, gunakan 'is'."
+      },
+      {
+        "correct": "It is very hot today.",
+        "incorrect": "Is very hot today.",
+        "reason": "Bahasa Inggris wajib punya subjek. Untuk cuaca dan waktu, gunakan subjek 'it'."
+      },
+      {
+        "correct": "They live in a small apartment.",
+        "incorrect": "They live in an apartment small.",
+        "reason": "Adjective diletakkan sebelum noun: 'small apartment'."
+      },
+      {
+        "correct": "She speaks English fluently.",
+        "incorrect": "She speaks fluently English.",
+        "reason": "Adverb cara biasanya tidak memisahkan verb dan object; letakkan setelah object."
+      }
+    ],
+    "realWorldExample": "Saat memperkenalkan diri di wawancara kerja atau di kelas, Anda akan memakai pola dasar ini berkali-kali: 'My name is Dimas. I am from Bandung. I work in a bank. I like reading novels.' Semua kalimat itu mengikuti Subject + Verb + Object/Complement.",
+    "ieltsExample": "Di Speaking Part 1, penguji mungkin bertanya 'Do you work or are you a student?' Jawaban 'Student. In Jakarta.' terlalu pendek dan tidak berstruktur. Jawaban yang lebih baik: 'I'm a student. I study accounting at a university in Jakarta.'",
+    "tables": [
+      {
+        "title": "Delapan parts of speech",
+        "headers": ["Jenis kata", "Fungsi", "Contoh", "Contoh kalimat"],
+        "rows": [
+          ["Noun", "Nama orang, benda, tempat, ide", "student, Jakarta, health", "Health is important."],
+          ["Pronoun", "Pengganti noun", "I, she, they, it", "She works here."],
+          ["Verb", "Tindakan atau keadaan", "study, go, is, have", "We study every day."],
+          ["Adjective", "Menjelaskan noun", "big, modern, happy", "It is a modern city."],
+          ["Adverb", "Menjelaskan verb/adjective/adverb", "quickly, very, often", "He often walks quickly."],
+          ["Preposition", "Hubungan tempat/waktu", "in, on, at, under", "The book is on the table."],
+          ["Conjunction", "Menyambung kata/kalimat", "and, but, because, so", "I was tired, but I finished."],
+          ["Determiner/Article", "Menentukan noun", "a, an, the, this, my", "This is my bag."]
+        ]
+      },
+      {
+        "title": "Word family: satu akar, banyak bentuk",
+        "headers": ["Noun", "Verb", "Adjective", "Adverb"],
+        "rows": [
+          ["success", "succeed", "successful", "successfully"],
+          ["education", "educate", "educational", "educationally"],
+          ["difference", "differ", "different", "differently"],
+          ["care", "care", "careful", "carefully"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I very happy.",
+        "correction": "I am very happy.",
+        "note": "Pengaruh Bahasa Indonesia 'Saya sangat senang' yang tanpa kata kerja. Bahasa Inggris wajib memakai 'am/is/are'."
+      },
+      {
+        "mistake": "Is important to study every day.",
+        "correction": "It is important to study every day.",
+        "note": "Subjek tidak boleh dihilangkan; gunakan 'it' sebagai subjek pengisi."
+      },
+      {
+        "mistake": "I have a car red.",
+        "correction": "I have a red car.",
+        "note": "Urutan Bahasa Indonesia 'mobil merah' terbawa. Dalam bahasa Inggris adjective sebelum noun."
+      },
+      {
+        "mistake": "She is a success businesswoman.",
+        "correction": "She is a successful businesswoman.",
+        "note": "Sebelum noun, gunakan bentuk adjective (successful), bukan noun (success)."
+      }
+    ],
+    "strategy": "1. Cari kata kerjanya dulu. Jika tidak ada, tambahkan am/is/are.\n2. Cari subjeknya. Jika tidak ada, tambahkan subjek (termasuk 'it' atau 'there').\n3. Cek urutan: Subject → Verb → Object → Place → Time.\n4. Cek frasa kata benda: adjective sebelum noun.\n5. Cek bentuk kata: sebelum noun pakai adjective; menjelaskan verb pakai adverb.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki: 'My father a doctor.'",
+        "hint": "Tidak ada kata kerja. Tambahkan 'is'."
+      },
+      {
+        "prompt": "Tentukan jenis kata yang digarisbawahi: 'She sings beautifully.' → beautifully = ?",
+        "hint": "Kata ini menjelaskan cara 'sings' (verb) → adverb."
+      },
+      {
+        "prompt": "Susun menjadi kalimat: every morning / coffee / my mother / drinks",
+        "hint": "Subject + Verb + Object + Time."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang diri Anda dengan pola Subject + Verb + Object/Complement.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat word family (noun, verb, adjective, adverb) untuk kata: 'create' dan 'decide'.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 5-6 kalimat tentang kota Anda; pastikan setiap kalimat punya subjek dan kata kerja, dan gunakan minimal 4 adjective sebelum noun.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Ada delapan parts of speech utama: noun, pronoun, verb, adjective, adverb, preposition, conjunction, dan determiner/article. Kalimat dasar bahasa Inggris mengikuti pola Subject + Verb (+ Object/Complement), dan setiap kalimat wajib punya subjek dan kata kerja. Adjective diletakkan sebelum noun.",
+    "checklist": [
+      "Saya bisa mengenali delapan jenis kata dalam kalimat",
+      "Saya bisa membuat kalimat dengan pola Subject + Verb + Object/Complement",
+      "Saya selalu memakai am/is/are jika tidak ada kata kerja lain",
+      "Saya meletakkan adjective sebelum noun"
+    ],
+    "applicationTask": "Rekam diri Anda menjawab pertanyaan 'Tell me about your family' selama 30 detik. Dengarkan ulang dan tulis transkripnya. Cek apakah setiap kalimat punya subjek dan kata kerja."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "GLAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "My brother very tall." },
+        { "id": "B", "text": "My brother is very tall." },
+        { "id": "C", "text": "Is very tall my brother." },
+        { "id": "D", "text": "My brother tall very." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kalimat butuh kata kerja 'is', dan urutannya Subject + Verb + Complement.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "In the sentence 'The students work carefully', what part of speech is 'carefully'?" },
+      "options": [
+        { "id": "A", "text": "Noun" },
+        { "id": "B", "text": "Adjective" },
+        { "id": "C", "text": "Adverb" },
+        { "id": "D", "text": "Preposition" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Carefully' menjelaskan cara bekerja (verb 'work'), jadi termasuk adverb.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Is cold in the morning.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "It is cold in the morning.",
+      "acceptedAnswers": ["It is cold in the morning", "It's cold in the morning.", "It's cold in the morning"],
+      "explanation": "Bahasa Inggris wajib punya subjek. Untuk cuaca, gunakan 'it'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "She is a very ____ student. (success)",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "successful",
+      "explanation": "Sebelum noun 'student', dibutuhkan adjective: 'successful'.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-001-Q5",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the words in order: (A) every Saturday (B) football (C) play (D) my friends (E) in the park",
+        "instructions": "Tulis urutan huruf tanpa spasi."
+      },
+      "answerKey": "DCBEA",
+      "acceptedAnswers": ["D C B E A", "D,C,B,E,A", "D-C-B-E-A"],
+      "explanation": "Subject (my friends) + Verb (play) + Object (football) + Place (in the park) + Time (every Saturday).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-001-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"We live in a house big near the beach.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "We live in a big house near the beach.",
+      "acceptedAnswers": ["We live in a big house near the beach"],
+      "explanation": "Adjective 'big' harus diletakkan sebelum noun 'house'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-001-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using the adverb form: \"He is a careful driver.\" → \"He drives ____.\"",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "carefully",
+      "explanation": "Untuk menjelaskan verb 'drives', gunakan adverb 'carefully'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

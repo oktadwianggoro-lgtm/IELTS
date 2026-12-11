@@ -1,0 +1,242 @@
+{
+  "code": "ENR-SPEAK-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-SPEAKING",
+  "title": "Discourse Control Tingkat Lanjut di Part 2 & Part 3",
+  "level": "C1_ENRICHMENT",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["ENR-SPEAK-001"],
+  "topics": ["society-culture", "personal-information"],
+  "objectives": [
+    "Memakai signposting yang alami dan tidak mekanis untuk mengarahkan pendengar",
+    "Memperluas jawaban dengan detail terpilih yang relevan, bukan sekadar menambah panjang",
+    "Mengakhiri jawaban Part 2 dan Part 3 dengan rapi tanpa terpotong atau menggantung"
+  ],
+  "content": {
+    "explanationId": "Discourse control adalah kemampuan mengatur alur bicara: kapan memperkenalkan ide, bagaimana menghubungkannya, seberapa banyak detail yang diberikan, dan kapan berhenti. Di band 7, kandidat biasanya sudah bisa berbicara panjang, tetapi struktur jawabannya sering **mekanis** ('Firstly... Secondly... In conclusion...') atau **melebar tanpa arah** — banyak kalimat, tetapi pendengar tidak yakin apa poin utamanya. Di band 8-9, jawaban terdengar seperti cerita atau diskusi yang terarah: pendengar selalu tahu di mana posisinya, detail dipilih karena relevan, dan jawaban berakhir dengan kesan selesai.\n\n**Signposting alami** berbeda dari signposting esai. Dalam percakapan, penutur mahir memakai frasa seperti: 'The main thing I remember is...', 'What made it special, though, was...', 'Looking back, ...', 'The other side of it is...', 'Coming back to your question...'. Frasa ini mengarahkan pendengar tanpa terdengar seperti membaca daftar. Hindari 'In conclusion' di Speaking — terdengar seperti esai tertulis.\n\n**Detail terpilih** adalah kunci Part 2. Dua menit adalah waktu yang cukup panjang, dan banyak kandidat mengisinya dengan detail yang tidak penting ('We left at 7, then we took a bus, then we arrived at 9...'). Kandidat band 8-9 memilih **satu atau dua detail yang hidup** dan mengembangkannya: perasaan, alasan, kontras, atau dampak. Detail sensorik ('the smell of clove cigarettes in the old station') atau momen spesifik ('the moment the power went out') membuat jawaban lebih bermakna dan memberi kesempatan memakai kosakata yang tepat.\n\nDi Part 3, pola yang efektif adalah **jawaban langsung → alasan → contoh atau kontras → kesimpulan singkat yang kembali ke pertanyaan**. Kesimpulan singkat ini ('So overall, I'd say it's more of a generational thing.') adalah cara rapi untuk mengakhiri jawaban dan memberi sinyal kepada penguji bahwa Anda sudah selesai. Tanpa kalimat ini, jawaban sering menggantung atau diakhiri dengan 'yeah... that's it'.\n\n**Mengakhiri Part 2** juga perlu dilatih. Penguji akan menghentikan Anda setelah dua menit. Idealnya, Anda sudah menyampaikan poin terpenting sebelum itu dan berada di tahap refleksi ('Looking back, I think that trip changed how I see...'). Jika Anda selesai lebih cepat dari dua menit, tambahkan refleksi atau perbandingan, bukan pengulangan.",
+    "coreConcept": "Discourse control = guiding the listener through a clear, well-paced answer.\n- Natural signposts: 'The main thing I remember...', 'What made it special, though...', 'The other side of it is...', 'Looking back...', 'Coming back to your question...'\n- Selected detail: 1-2 vivid, relevant details developed (feelings, reasons, contrast, impact) > many trivial facts.\n- Part 3 shape: direct answer → reason → example/contrast → brief wrap-up linked to the question.\n- Part 2 ending: save a reflection for the final 20-30 seconds; never end with 'that's it' or 'in conclusion'.",
+    "examples": [
+      {
+        "correct": "Part 2: 'What made it special, though, wasn't the food itself but the fact that my grandmother taught me the recipe that afternoon.'",
+        "incorrect": "Part 2: 'Secondly, the food was delicious. Thirdly, my grandmother was there. In conclusion, it was special.'",
+        "reason": "Signposting alami ('What made it special, though') mengarahkan fokus dengan mulus; versi kedua terdengar seperti esai yang dibacakan."
+      },
+      {
+        "correct": "Part 3: 'I'd say mostly yes. Younger people have grown up with online shopping, so they don't see the point of queuing. That said, I've noticed my friends still go to markets for fresh food. So it's not a complete shift — more a change in what people buy where.'",
+        "incorrect": "Part 3: 'Yes. Because online is easy. And also cheap. And also fast. And many people use it. Yeah, that's it.'",
+        "reason": "Jawaban pertama memiliki jawaban langsung, alasan, kontras, dan kesimpulan singkat. Jawaban kedua menumpuk alasan pendek dan berakhir menggantung."
+      },
+      {
+        "correct": "Part 2 (detail terpilih): 'The station was packed, and I remember the smell of fried snacks drifting from the stalls — it's one of those smells that still takes me straight back to that day.'",
+        "incorrect": "Part 2: 'We left at 6. Then we took a taxi. Then we arrived at 6:45. Then we bought tickets. Then we waited.'",
+        "reason": "Satu detail sensorik yang dikembangkan lebih kuat daripada daftar kronologis yang tidak penting."
+      },
+      {
+        "correct": "Part 2 akhir: 'Looking back, I think that experience is the reason I became more patient with older relatives.'",
+        "incorrect": "Part 2 akhir: 'So... yeah... that's all... finished.'",
+        "reason": "Refleksi memberi akhir yang rapi dan bermakna; versi kedua kehilangan kontrol di detik terakhir."
+      }
+    ],
+    "realWorldExample": "Pembicara presentasi yang baik tidak berkata 'Point number four' terus-menerus. Mereka berkata 'Now, here's where it gets interesting...' atau 'The real problem, though, was...'. Pendengar tetap mengikuti strukturnya, tetapi terasa seperti percakapan, bukan daftar. Keterampilan yang sama membuat jawaban Speaking terdengar matang.",
+    "ieltsExample": "Cue card: 'Describe a time when you changed your mind about something.' Kandidat band 7 bercerita kronologis dan berhenti di menit 1:20. Kandidat band 8-9 membuka dengan konteks singkat, memilih satu momen kunci ('The turning point was a conversation with a nurse who...'), menjelaskan mengapa pandangannya berubah, dan menutup dengan refleksi ('Looking back, it taught me not to judge a job by its salary.') tepat ketika penguji menghentikannya.",
+    "tables": [
+      {
+        "title": "Signposting alami untuk Speaking",
+        "headers": ["Fungsi", "Frasa alami", "Hindari (terlalu tertulis)"],
+        "rows": [
+          ["Memperkenalkan poin utama", "The main thing I remember is... / What stands out is...", "Firstly, I will talk about..."],
+          ["Menonjolkan hal penting", "What made it special, though, was...", "The most important point is number two."],
+          ["Kontras", "The other side of it is... / That said...", "On the other hand, conversely..."],
+          ["Kembali ke pertanyaan", "Coming back to your question... / So, to answer your question...", "As mentioned above..."],
+          ["Refleksi / penutup", "Looking back... / So overall, I'd say...", "In conclusion... / That's it."]
+        ]
+      },
+      {
+        "title": "Struktur jawaban Part 2 dan Part 3",
+        "headers": ["Bagian", "Part 2 (2 menit)", "Part 3 (30-60 detik per jawaban)"],
+        "rows": [
+          ["Pembuka", "Konteks singkat (10-15 detik)", "Jawaban langsung (1 kalimat)"],
+          ["Inti", "1-2 detail terpilih yang dikembangkan", "Alasan + mekanisme"],
+          ["Pengembangan", "Perasaan, alasan, dampak", "Contoh atau kontras"],
+          ["Penutup", "Refleksi (20-30 detik terakhir)", "Kesimpulan singkat yang kembali ke pertanyaan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memakai signposting esai: 'Firstly... Secondly... In conclusion...'",
+        "correction": "Gunakan frasa percakapan: 'The main thing...', 'What made it special...', 'Looking back...'",
+        "note": "Banyak pelajar Indonesia belajar Speaking dengan template yang sama dengan Writing, sehingga jawaban terdengar seperti dibacakan."
+      },
+      {
+        "mistake": "Mengisi Part 2 dengan kronologi detail yang tidak penting.",
+        "correction": "Pilih 1-2 momen atau detail kunci dan kembangkan dengan perasaan, alasan, atau dampak.",
+        "note": "Kebiasaan bercerita kronologis ('terus... terus... terus...') sangat umum dalam narasi lisan Bahasa Indonesia sehari-hari."
+      },
+      {
+        "mistake": "Mengakhiri jawaban dengan 'Yeah, that's it' atau 'That's all'.",
+        "correction": "Akhiri dengan kesimpulan singkat: 'So overall, I'd say...' atau refleksi: 'Looking back...'",
+        "note": "Akhir yang menggantung memberi kesan kehilangan kontrol, padahal isi jawabannya mungkin sudah baik."
+      },
+      {
+        "mistake": "Jawaban Part 3 yang hanya berupa daftar alasan pendek: 'Because it's cheap. And fast. And easy.'",
+        "correction": "Pilih satu alasan utama, jelaskan mekanismenya, lalu beri contoh atau kontras.",
+        "note": "Kedalaman satu alasan lebih bernilai daripada daftar tiga alasan tanpa penjelasan."
+      }
+    ],
+    "strategy": "1. Selama 1 menit persiapan Part 2, tulis: konteks (2-3 kata), detail kunci (1-2), perasaan/alasan, dan satu kalimat refleksi.\n2. Mulai dengan konteks singkat, lalu cepat masuk ke detail kunci menggunakan signposting alami.\n3. Simpan refleksi untuk 20-30 detik terakhir; jika penguji menghentikan Anda sebelum itu, tidak masalah.\n4. Di Part 3, latih pola: jawaban langsung → alasan → contoh/kontras → kesimpulan singkat.\n5. Rekam jawaban dan cek: berapa kali Anda memakai 'Firstly/In conclusion'? Bagaimana jawaban berakhir?\n6. Latih 3-4 frasa penutup sampai otomatis.",
+    "guidedPractice": [
+      {
+        "prompt": "Cue card: 'Describe a place where you like to relax.' Tulis catatan persiapan 1 menit dengan empat komponen: konteks, detail kunci, perasaan/alasan, refleksi.",
+        "hint": "Detail kunci sebaiknya sensorik atau momen spesifik, bukan daftar fasilitas."
+      },
+      {
+        "prompt": "Ubah signposting mekanis ini menjadi alami: 'Firstly, the teacher was kind. Secondly, the lessons were interesting. In conclusion, I liked the class.'",
+        "hint": "Coba 'What I remember most is...', 'What made the lessons work, though...', 'Looking back...'"
+      },
+      {
+        "prompt": "Jawab pertanyaan Part 3 dengan pola lengkap (direct answer → reason → contrast → wrap-up): 'Is it better to live in the city or the countryside when you are old?'",
+        "hint": "Kesimpulan singkat harus kembali ke pertanyaan: 'So overall, I'd say it depends mainly on...'"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Rekam 3 jawaban Part 3 dan pastikan setiap jawaban berakhir dengan kesimpulan singkat. Dengarkan dan nilai apakah akhirnya terasa rapi.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban Part 2 penuh (2 menit) untuk tiga cue card berbeda. Transkripsikan dan tandai signposting, detail terpilih, dan refleksi.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban Part 2 yang sama dua kali: versi kronologis dan versi detail terpilih. Bandingkan kosakata, kelancaran, dan kesan keseluruhan, lalu tulis analisis 150 kata.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Discourse control band 8-9 berarti pendengar selalu tahu arah jawaban Anda. Gunakan signposting percakapan yang alami, pilih detail yang hidup dan relevan alih-alih kronologi panjang, ikuti pola jawaban Part 3 yang jelas, dan akhiri setiap jawaban dengan kesimpulan singkat atau refleksi.",
+    "checklist": [
+      "Saya memakai signposting percakapan, bukan signposting esai",
+      "Saya bisa memilih 1-2 detail kunci dan mengembangkannya di Part 2",
+      "Saya menjawab Part 3 dengan pola jawaban langsung, alasan, contoh/kontras, kesimpulan",
+      "Saya menyimpan refleksi untuk akhir Part 2",
+      "Saya tidak lagi mengakhiri jawaban dengan 'that's it'"
+    ],
+    "applicationTask": "Lakukan simulasi Speaking lengkap (Part 2 + 4 pertanyaan Part 3) dengan topik 'a skill you learned outside school'. Rekam, transkripsikan, lalu nilai sendiri menggunakan tabel struktur jawaban. Tulis ulang satu jawaban Part 3 yang paling lemah dan rekam kembali."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-SPEAK-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which signpost sounds most natural in a Part 2 answer?" },
+      "options": [
+        { "id": "A", "text": "Firstly, I will describe the location." },
+        { "id": "B", "text": "What made it special, though, was the people I met there." },
+        { "id": "C", "text": "In conclusion, the place was nice." },
+        { "id": "D", "text": "As mentioned above, it was beautiful." }
+      ],
+      "answerKey": "B",
+      "explanation": "Opsi B adalah signposting percakapan yang menonjolkan poin utama. Opsi lain terdengar seperti esai tertulis.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-SPEAK-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Part 3 question: 'Do you think people read less than they used to?' Which answer shows the best discourse control?" },
+      "options": [
+        { "id": "A", "text": "Yes. Because phones. And videos. And games. Yeah, that's it." },
+        { "id": "B", "text": "In my opinion, firstly, yes; secondly, people are busy; thirdly, in conclusion, they read less." },
+        { "id": "C", "text": "I'd say they read differently rather than less. Most people I know read constantly on their phones — news, messages, threads — but rarely a whole book. So overall, it's the length of what we read that's shrinking, not the amount." },
+        { "id": "D", "text": "Reading is very important for everybody in the world and it is good for the brain." }
+      ],
+      "answerKey": "C",
+      "explanation": "Opsi C memberi jawaban langsung yang bernuansa, alasan dengan contoh, dan kesimpulan singkat yang kembali ke pertanyaan.",
+      "topics": ["media", "society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-SPEAK-002-Q3",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the parts of a strong Part 3 answer in order: (A) example or contrast, (B) brief wrap-up linked to the question, (C) direct answer, (D) reason.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "C-D-A-B",
+      "acceptedAnswers": ["CDAB", "C, D, A, B", "C D A B"],
+      "explanation": "Pola: jawaban langsung → alasan → contoh/kontras → kesimpulan singkat.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-SPEAK-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which is the best way to use the final 20-30 seconds of a Part 2 answer?" },
+      "options": [
+        { "id": "A", "text": "Repeat the first point in the same words." },
+        { "id": "B", "text": "Add a reflection on what the experience meant or how it affected you." },
+        { "id": "C", "text": "Stop speaking and wait silently." },
+        { "id": "D", "text": "Start a completely new story." }
+      ],
+      "answerKey": "B",
+      "explanation": "Refleksi memberi akhir yang rapi dan bermakna, serta kesempatan menunjukkan kosakata abstrak.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-SPEAK-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Cue card: 'Describe a memorable journey.' Which detail is the best 'selected detail' to develop?" },
+      "options": [
+        { "id": "A", "text": "The exact times of every bus and train connection." },
+        { "id": "B", "text": "The moment the train stopped in the mountains and everyone got out to watch the sunrise." },
+        { "id": "C", "text": "The ticket price for each part of the trip." },
+        { "id": "D", "text": "The name of every station on the route." }
+      ],
+      "answerKey": "B",
+      "explanation": "Momen spesifik yang hidup memberi ruang untuk perasaan, deskripsi, dan refleksi. Detail lain hanya fakta kronologis yang tidak menambah makna.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-SPEAK-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Replace the essay-style ending with a natural spoken wrap-up: \"In conclusion, the countryside is better for old people.\"",
+        "instructions": "Mulai dengan 'So overall, ...'"
+      },
+      "answerKey": "So overall, I'd say the countryside suits older people better.",
+      "acceptedAnswers": [
+        "So overall, I'd say the countryside is better for older people.",
+        "So overall, I think the countryside is better for older people.",
+        "So overall, I'd say the countryside is better for old people.",
+        "So overall, I'd say the countryside suits older people better"
+      ],
+      "explanation": "'So overall, I'd say...' adalah penutup lisan yang alami, menggantikan 'In conclusion' yang terdengar seperti esai.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-SPEAK-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: According to the lesson, filling Part 2 with a detailed chronological list of events is the most effective way to reach band 8-9.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menganjurkan 1-2 detail terpilih yang dikembangkan, bukan kronologi panjang yang tidak penting.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

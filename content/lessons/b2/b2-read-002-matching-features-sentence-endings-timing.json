@@ -1,0 +1,258 @@
+{
+  "code": "B2-READ-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-READING",
+  "title": "Matching Features, Matching Sentence Endings, dan Manajemen Waktu 20 Menit per Passage",
+  "level": "B2",
+  "skill": "READING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B2-READ-001"],
+  "topics": ["science", "academic-discussion", "test-strategy"],
+  "objectives": [
+    "Mengerjakan matching features (menghubungkan pernyataan dengan peneliti, tempat, atau periode) secara sistematis",
+    "Mengerjakan matching sentence endings dengan memanfaatkan tata bahasa dan makna",
+    "Mengelola waktu 60 menit untuk 3 passage (sekitar 20 menit per passage) dengan urutan kerja yang efisien",
+    "Memutuskan kapan menebak dan pindah soal"
+  ],
+  "content": {
+    "explanationId": "**Matching features** meminta Anda menghubungkan sejumlah pernyataan dengan daftar 'fitur' — biasanya nama peneliti, organisasi, kota, atau periode waktu. Tidak seperti TFNG, soal ini **tidak mengikuti urutan teks**, dan satu fitur bisa dipakai lebih dari sekali (atau tidak dipakai sama sekali; baca instruksinya). Strategi paling efisien adalah **berangkat dari nama**, bukan dari pernyataan: scan teks untuk menemukan setiap nama (mudah karena huruf kapital), garis bawahi semua kemunculannya, lalu baca apa yang dikatakan/ditemukan orang itu. Setelah itu, cocokkan dengan pernyataan yang sudah diparafrase.\n\n**Matching sentence endings** memberi awal kalimat (mis. 'Early attempts to farm fish failed because…') dan daftar akhir kalimat yang lebih banyak dari yang dibutuhkan. Soal ini **mengikuti urutan teks**. Anda bisa memakai dua filter: (1) **tata bahasa** — akhir kalimat harus cocok secara gramatikal (setelah 'because' harus klausa; setelah 'tend to' harus verb dasar); (2) **makna** — cari bagian teks yang memuat awal kalimat, baca, lalu pilih akhir yang memparafrase isi teks. Hati-hati: beberapa opsi distractor terdengar logis dan benar secara umum, tetapi tidak dikatakan teks untuk awal kalimat tersebut.\n\n**Manajemen waktu**: IELTS Reading terdiri dari 3 passage dan 40 soal dalam 60 menit, tanpa waktu tambahan untuk memindahkan jawaban (di tes kertas, tulis langsung di answer sheet). Passage biasanya makin sulit, jadi pembagian yang realistis adalah sekitar **17-18 menit untuk Passage 1, 20 menit untuk Passage 2, 22-23 menit untuk Passage 3**. Pakai jam, bukan perasaan. Jika satu soal menghabiskan lebih dari 90 detik, beri tanda, tebak sementara, dan lanjutkan — tidak ada pengurangan nilai untuk jawaban salah, jadi **jangan pernah mengosongkan jawaban**.\n\nUrutan kerja dalam satu passage juga penting. Kerjakan dulu tipe soal yang mengikuti urutan teks (sentence endings, TFNG, completion) karena membantu Anda memetakan teks; kerjakan matching features dan matching headings/information belakangan, setelah Anda tahu isi tiap paragraf.",
+    "coreConcept": "Matching features: statements ↔ list of people/places/dates; NOT in text order; options may be used more than once.\n- Scan for each feature name first → read around every mention → match paraphrase.\nMatching sentence endings: IN text order; more endings than needed.\n- Filter 1: grammar fit. Filter 2: meaning matches the text (not just general knowledge).\nTiming: 60 minutes, 3 passages, 40 questions.\n- Approx. 17-18 / 20 / 22-23 minutes; max ~90 seconds per question; never leave blanks.",
+    "examples": [
+      {
+        "correct": "Statement: 'found that bees can recognise human faces' → scan for each researcher's name, read the sentences next to 'Dr Okafor', and see 'her team showed that bees could distinguish between photographs of people'. → Okafor",
+        "incorrect": "Membaca teks dari awal sampai akhir untuk setiap pernyataan.",
+        "reason": "Matching features tidak berurutan; scan nama terlebih dahulu jauh lebih cepat."
+      },
+      {
+        "correct": "Sentence beginning: 'Many early bridges collapsed because' + ending 'their builders underestimated wind forces.'",
+        "incorrect": "Sentence beginning: 'Many early bridges collapsed because' + ending 'stronger steel.'",
+        "reason": "Setelah 'because' butuh klausa (subjek + verb). 'Stronger steel' hanya frasa benda sehingga gugur secara tata bahasa."
+      },
+      {
+        "correct": "Pada menit ke-20, berhenti di Passage 1 meskipun masih ada 2 soal ragu, menulis tebakan terbaik, dan pindah ke Passage 2.",
+        "incorrect": "Menghabiskan 30 menit di Passage 1 agar semua jawaban 'pasti benar'.",
+        "reason": "Passage 3 biasanya paling sulit dan paling butuh waktu; mengorbankannya merugikan skor total."
+      }
+    ],
+    "realWorldExample": "Mahasiswa yang menulis tinjauan pustaka harus mencatat 'siapa menemukan apa' dari banyak artikel. Teknik scan nama → baca sekitar → catat temuan dengan parafrase adalah keterampilan yang sama dengan matching features.",
+    "ieltsExample": "Teks contoh pada prompt.context soal-soal di bawah membahas penelitian tentang tidur dan memori dengan tiga peneliti. Kerjakan soal matching features dengan strategi 'scan nama dulu', lalu soal sentence endings dengan filter tata bahasa dan makna.",
+    "tables": [
+      {
+        "title": "Perbandingan Dua Tipe Matching",
+        "headers": ["Aspek", "Matching features", "Matching sentence endings"],
+        "rows": [
+          ["Urutan teks", "Tidak berurutan", "Berurutan"],
+          ["Opsi dipakai ulang?", "Bisa (cek instruksi)", "Tidak"],
+          ["Titik awal", "Scan nama/fitur di teks", "Cari kata kunci dari awal kalimat"],
+          ["Filter utama", "Parafrase temuan/pendapat", "Tata bahasa + makna"],
+          ["Waktu ideal", "6-7 menit per set", "4-5 menit per set"]
+        ]
+      },
+      {
+        "title": "Rencana Waktu 60 Menit",
+        "headers": ["Waktu (menit)", "Kegiatan"],
+        "rows": [
+          ["0-1", "Lihat sekilas ketiga passage dan jenis soalnya"],
+          ["1-18", "Passage 1: skim 2 menit, kerjakan soal berurutan dulu, lalu matching"],
+          ["18-38", "Passage 2: sama; tebak sementara soal yang lebih dari 90 detik"],
+          ["38-58", "Passage 3: fokus pada soal yang paling 'murah' dulu"],
+          ["58-60", "Pastikan tidak ada jawaban kosong; cek ejaan dan format jawaban"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mengerjakan matching features dari pernyataan pertama dan membaca ulang seluruh teks berkali-kali.",
+        "correction": "Mulai dari daftar nama, garis bawahi setiap kemunculan di teks, baru cocokkan.",
+        "note": "Pendekatan 'dari pernyataan' bisa menghabiskan 10+ menit untuk satu set."
+      },
+      {
+        "mistake": "Memilih sentence ending yang benar secara umum (pengetahuan dunia) tetapi tidak dinyatakan di teks.",
+        "correction": "Pastikan ending memparafrase kalimat teks yang memuat awal kalimat tersebut.",
+        "note": "Distractor sering berupa fakta yang memang benar atau disebut di paragraf lain."
+      },
+      {
+        "mistake": "Mengosongkan jawaban karena tidak yakin.",
+        "correction": "Selalu isi dengan tebakan terbaik; tidak ada pengurangan nilai.",
+        "note": "Budaya 'lebih baik kosong daripada salah' dari beberapa ujian sekolah tidak berlaku di IELTS."
+      },
+      {
+        "mistake": "Tidak memperhatikan nama yang diganti kata ganti (she, the researcher, the latter).",
+        "correction": "Lacak referensi: setelah nama muncul, kalimat-kalimat berikutnya sering memakai 'she' atau 'the team'.",
+        "note": "Temuan penting sering ada di kalimat dengan kata ganti, bukan di kalimat yang memuat nama."
+      }
+    ],
+    "strategy": "Matching features:\n1. Baca instruksi: apakah opsi boleh dipakai lebih dari sekali?\n2. Scan dan lingkari setiap nama/fitur di teks (termasuk kata gantinya).\n3. Baca 2-3 kalimat di sekitar setiap kemunculan dan ringkas temuannya dalam 3-4 kata di margin.\n4. Cocokkan ringkasan dengan pernyataan yang diparafrase.\n\nSentence endings:\n1. Baca awal kalimat, prediksi jenis lanjutan (klausa, verb dasar, kata benda).\n2. Coret ending yang tidak cocok secara tata bahasa.\n3. Temukan lokasi di teks (berurutan), baca, lalu pilih ending yang maknanya sama.\n\nWaktu:\n1. Tulis target jam selesai di atas setiap passage (mis. :18, :38, :58).\n2. Batasi 90 detik per soal; tandai dan lanjutkan.\n3. Sisakan 2 menit terakhir untuk memastikan tidak ada jawaban kosong.",
+    "guidedPractice": [
+      {
+        "prompt": "Awal kalimat: 'Researchers abandoned the original method because ____'. Ending mana yang gugur secara tata bahasa: (a) it was too costly (b) too costly and slow (c) the results could not be repeated?",
+        "hint": "Setelah 'because' butuh klausa → (b) gugur."
+      },
+      {
+        "prompt": "Anda baru menyelesaikan Passage 1 pada menit ke-24. Apa yang harus Anda ubah untuk Passage 2 dan 3?",
+        "hint": "Kurangi waktu di soal sulit (maks 90 detik), kerjakan soal berurutan dulu, dan tebak yang tersisa."
+      },
+      {
+        "prompt": "Di teks, 'Dr Lee' disebut sekali, lalu dua kalimat berikutnya memakai 'she'. Di mana temuan Dr Lee kemungkinan berada?",
+        "hint": "Bisa di kalimat dengan 'she' — lacak kata gantinya."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil artikel sains populer yang menyebut 3+ peneliti. Buat tabel: nama – temuan (parafrase 5 kata).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Kerjakan satu set matching features dan satu set sentence endings dengan timer total 12 menit.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu tes Reading lengkap 60 menit dengan rencana waktu di tabel. Catat menit selesai tiap passage dan evaluasi apakah perlu penyesuaian.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Matching features tidak berurutan: scan nama dulu, baca sekitarnya, lalu cocokkan parafrase. Matching sentence endings berurutan: saring dengan tata bahasa, lalu dengan makna teks. Kelola 60 menit dengan target sekitar 18/20/22 menit per passage, batasi 90 detik per soal, dan jangan pernah mengosongkan jawaban.",
+    "checklist": [
+      "Saya memulai matching features dengan scan nama/fitur di teks",
+      "Saya bisa menggugurkan sentence ending dengan filter tata bahasa",
+      "Saya punya target jam selesai untuk setiap passage",
+      "Saya tidak menghabiskan lebih dari 90 detik untuk satu soal",
+      "Saya tidak pernah meninggalkan jawaban kosong"
+    ],
+    "applicationTask": "Selama satu minggu, kerjakan satu passage per hari dengan batas tepat 20 menit. Catat skor, menit selesai, dan tipe soal yang paling lama. Di akhir minggu, tentukan dua tipe soal yang perlu strategi baru dan tulis rencana perbaikannya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-READ-002-Q1",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which researcher found that short naps can improve memory as much as a full night's sleep for some tasks?",
+        "context": "Sleep and Memory\n\nThe link between sleep and learning has interested scientists for over a century. In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep, suggesting that sleep helps to consolidate new information. Building on this, Dr Marco Silva studied university students and found that those who slept for eight hours after a vocabulary lesson recalled 30% more words than those who stayed awake. He also noted, however, that the benefit disappeared if students drank alcohol before bed. More recently, Dr Aisha Bello turned her attention to daytime rest. She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep, although it was less effective for learning physical skills such as typing. Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done.",
+        "instructions": "Choose A, B, or C. A = Hana Weiss, B = Marco Silva, C = Aisha Bello."
+      },
+      "options": [
+        { "id": "A", "text": "Hana Weiss" },
+        { "id": "B", "text": "Marco Silva" },
+        { "id": "C", "text": "Aisha Bello" }
+      ],
+      "answerKey": "C",
+      "explanation": "Bello menemukan tidur siang 60 menit memberi peningkatan yang sama dengan tidur semalam untuk mengingat daftar fakta. 'Some tasks' memparafrase 'recalling a list of facts' (tidak untuk keterampilan fisik).",
+      "evidence": "\"She discovered that a 60-minute nap produced the same improvement in recalling a list of facts as a full night of sleep…\"",
+      "topics": ["science", "health"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-READ-002-Q2",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which researcher identified a factor that can cancel out the positive effect of sleep?",
+        "context": "Lihat teks 'Sleep and Memory' pada soal Q1.",
+        "instructions": "Choose A, B, or C."
+      },
+      "options": [
+        { "id": "A", "text": "Hana Weiss" },
+        { "id": "B", "text": "Marco Silva" },
+        { "id": "C", "text": "Aisha Bello" }
+      ],
+      "answerKey": "B",
+      "explanation": "Silva mencatat bahwa manfaat tidur hilang jika mahasiswa minum alkohol sebelum tidur. 'Cancel out the positive effect' = 'the benefit disappeared'. Perhatikan temuan ini ada di kalimat yang memakai 'He'.",
+      "evidence": "\"He also noted, however, that the benefit disappeared if students drank alcohol before bed.\"",
+      "topics": ["science", "health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-002-Q3",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which researcher used animals to provide early evidence of how sleep affects learning?",
+        "context": "Lihat teks 'Sleep and Memory' pada soal Q1.",
+        "instructions": "Choose A, B, or C."
+      },
+      "options": [
+        { "id": "A", "text": "Hana Weiss" },
+        { "id": "B", "text": "Marco Silva" },
+        { "id": "C", "text": "Aisha Bello" }
+      ],
+      "answerKey": "A",
+      "explanation": "Weiss meneliti tikus (animals) pada 1990-an (early evidence) yang 'replayed maze routes' saat tidur.",
+      "evidence": "\"In the 1990s, Professor Hana Weiss showed that rats replayed maze routes in their brains while asleep…\"",
+      "topics": ["science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-READ-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the sentence: \"Daytime naps were found to be less useful for…\"",
+        "context": "Lihat teks 'Sleep and Memory' pada soal Q1."
+      },
+      "options": [
+        { "id": "A", "text": "students who drink alcohol." },
+        { "id": "B", "text": "acquiring skills that involve movement." },
+        { "id": "C", "text": "learning lists of vocabulary." },
+        { "id": "D", "text": "children in primary schools." }
+      ],
+      "answerKey": "B",
+      "explanation": "Teks: 'less effective for learning physical skills such as typing' → keterampilan yang melibatkan gerakan. A berasal dari temuan Silva tentang tidur malam (distractor paragraf lain).",
+      "evidence": "\"…although it was less effective for learning physical skills such as typing.\"",
+      "topics": ["science"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the sentence: \"Silva thinks it is too early to…\"",
+        "context": "Lihat teks 'Sleep and Memory' pada soal Q1."
+      },
+      "options": [
+        { "id": "A", "text": "repeat Weiss's experiments with humans." },
+        { "id": "B", "text": "change school timetables to include rest." },
+        { "id": "C", "text": "ban alcohol among university students." },
+        { "id": "D", "text": "measure vocabulary recall accurately." }
+      ],
+      "answerKey": "B",
+      "explanation": "Bello mengusulkan periode istirahat di jadwal sekolah, dan Silva menganggapnya 'premature' (terlalu dini). 'Premature' = 'too early'.",
+      "evidence": "\"Bello believes schools should consider rest periods in the timetable, a view Silva considers premature until larger studies are done.\"",
+      "topics": ["science", "education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "You have 60 minutes for three passages. It is minute 22 and you are still on Passage 1 with two difficult questions left. What is the best action?" },
+      "options": [
+        { "id": "A", "text": "Keep working until you are certain of both answers." },
+        { "id": "B", "text": "Leave both questions blank and move on." },
+        { "id": "C", "text": "Write your best guesses, mark them, and move to Passage 2." },
+        { "id": "D", "text": "Skip Passage 2 and go straight to Passage 3." }
+      ],
+      "answerKey": "C",
+      "explanation": "Anda sudah melewati target (~18 menit). Tebak (tidak ada pengurangan nilai), tandai untuk dicek jika ada sisa waktu, dan lanjutkan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-READ-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: In matching features questions, the statements always follow the order of the text.",
+        "instructions": "Berdasarkan materi lesson ini, tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Matching features TIDAK mengikuti urutan teks; yang berurutan adalah matching sentence endings.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

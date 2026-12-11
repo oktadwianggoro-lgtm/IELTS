@@ -1,0 +1,284 @@
+{
+  "code": "STRAT-001",
+  "coursePathCode": "PATH-TEST-STRATEGY",
+  "moduleCode": "TEST-STRATEGY",
+  "title": "Mengenal IELTS dan Tes Bahasa Inggris Internasional Lainnya",
+  "level": "B1",
+  "skill": "TEST_STRATEGY",
+  "targetBandRange": "Band 0-9",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["test-strategy", "education"],
+  "objectives": [
+    "Mengenal lima tes bahasa Inggris yang paling sering diminta di Indonesia dan perbedaan utamanya",
+    "Memahami perbedaan IELTS Academic dan General Training serta IELTS di atas kertas dan di komputer",
+    "Mengetahui empat skill IELTS beserta durasinya",
+    "Memahami skala band 0-9 dan cara menghitung serta membulatkan overall band"
+  ],
+  "content": {
+    "explanationId": "Sebelum mulai belajar, Anda perlu tahu dulu tes apa yang sebenarnya Anda butuhkan. Ada beberapa tes kemampuan bahasa Inggris yang sering diminta oleh kampus, pemberi beasiswa, perusahaan, dan kantor imigrasi. Lima yang paling sering ditemui pelajar Indonesia adalah:\na. ETS — TOEFL (www.ets.org),\nb. PTE Academic (www.pearsonpte.com),\nc. IELTS (www.ielts.org),\nd. Test of English Proficiency/TOEP (plti.co.id)\ne. Duolingo English Test (englishtest.duolingo.com)\n\nSemua tes di atas mengukur kemampuan bahasa Inggris, tetapi formatnya berbeda. **TOEFL** dari ETS punya beberapa versi: TOEFL iBT (berbasis internet, banyak dipakai untuk kuliah di Amerika) dan TOEFL ITP (versi institusional berbasis kertas yang sering dipakai kampus dan instansi di Indonesia). **PTE Academic** sepenuhnya di komputer dan dinilai oleh sistem otomatis. **Duolingo English Test** dikerjakan secara online dari rumah dan relatif singkat. **TOEP** adalah tes yang dikembangkan di Indonesia dan umumnya dipakai untuk keperluan dalam negeri. **IELTS** adalah tes yang paling luas diterima untuk studi, kerja, dan migrasi ke Inggris, Australia, Kanada, Selandia Baru, dan banyak negara lain. Aturan penerimaan bisa berubah, jadi selalu cek langsung ke institusi tujuan Anda tes mana yang mereka terima dan skor minimal yang diminta.\n\nIELTS punya dua jenis utama. **IELTS Academic** untuk Anda yang ingin kuliah (S1, S2, S3) atau mendaftar ke organisasi profesional (misalnya perawat atau dokter di luar negeri). **IELTS General Training** untuk keperluan kerja, pelatihan non-akademik, dan migrasi. Listening dan Speaking sama untuk keduanya; yang berbeda adalah Reading (teks Academic lebih ilmiah, General Training lebih sehari-hari) dan Writing Task 1 (Academic: mendeskripsikan grafik/diagram; General Training: menulis surat). IELTS bisa diambil **di atas kertas (paper-based)** atau **di komputer (computer-delivered)**. Isi dan tingkat kesulitannya sama; bedanya hanya cara mengerjakan. Di komputer Anda mengetik jawaban Writing dan biasanya hasilnya keluar lebih cepat. Speaking selalu dilakukan tatap muka dengan penguji (examiner) manusia, bukan dengan mesin.\n\nIELTS menguji empat skill:\n- **Listening** sekitar 30 menit (4 bagian, 40 soal). Pada versi kertas ada tambahan waktu untuk memindahkan jawaban ke lembar jawaban.\n- **Reading** 60 menit (3 teks, 40 soal).\n- **Writing** 60 menit (Task 1 dan Task 2).\n- **Speaking** 11-14 menit (Part 1, Part 2, Part 3).\nListening, Reading, dan Writing dikerjakan berurutan tanpa jeda di hari yang sama; Speaking bisa di hari yang sama atau beberapa hari sebelum/sesudahnya.\n\nNilai IELTS memakai **skala band 0-9**, dengan kenaikan 0.5 (misalnya 5.5, 6.0, 6.5). Anda mendapat band untuk setiap skill, lalu **overall band** = rata-rata keempat band, dibulatkan ke 0.5 terdekat. Aturannya: jika rata-rata berakhir **.25**, dibulatkan NAIK ke .5; jika berakhir **.75**, dibulatkan NAIK ke band bulat berikutnya. Contoh: L 6.5 + R 6.5 + W 5.0 + S 7.0 = 25 ÷ 4 = 6.25 → overall **6.5**. Contoh lain: 7.0 + 6.5 + 6.0 + 6.5 = 26.0 ÷ 4 = 6.5 → overall tetap 6.5 (tidak perlu dibulatkan). Sedangkan rata-rata 6.125 dibulatkan turun ke 6.0, dan 6.75 dibulatkan naik ke 7.0. Perhatikan juga: banyak institusi meminta overall MINIMAL tertentu sekaligus band minimal per skill (misalnya overall 6.5 dengan tidak ada skill di bawah 6.0), jadi jangan hanya mengejar overall.",
+    "coreConcept": "IELTS = 4 skills: Listening (~30 min), Reading (60 min), Writing (60 min), Speaking (11-14 min).\n- Two types: Academic (study, professional registration) and General Training (work, migration).\n- Two formats: paper-based and computer-delivered (same content, same difficulty).\n- Score: band 0-9 in steps of 0.5 for each skill.\n- Overall band = average of the four skills, rounded to the nearest 0.5: x.25 → x.5, x.75 → next whole band, x.125 → x.0.",
+    "examples": [
+      {
+        "correct": "Listening 7.0, Reading 6.5, Writing 6.0, Speaking 6.5 → total 26.0 ÷ 4 = 6.5 → overall 6.5.",
+        "incorrect": "Listening 7.0, Reading 6.5, Writing 6.0, Speaking 6.5 → overall 7.0 karena Listening paling tinggi.",
+        "reason": "Overall band bukan nilai tertinggi, tetapi rata-rata keempat skill yang dibulatkan ke 0.5 terdekat."
+      },
+      {
+        "correct": "Listening 6.0, Reading 6.5, Writing 5.5, Speaking 6.0 → 24.0 ÷ 4 = 6.0 → overall 6.0.",
+        "incorrect": "Rata-rata 6.0 dibulatkan menjadi 6.5 supaya lebih bagus.",
+        "reason": "Jika rata-rata sudah tepat 6.0, tidak ada pembulatan; overall tetap 6.0."
+      },
+      {
+        "correct": "Listening 7.0, Reading 7.0, Writing 6.0, Speaking 7.0 → 27.0 ÷ 4 = 6.75 → overall 7.0.",
+        "incorrect": "6.75 dibulatkan turun ke 6.5.",
+        "reason": "Rata-rata yang berakhir .75 dibulatkan NAIK ke band bulat berikutnya."
+      },
+      {
+        "correct": "Saya ingin kuliah S2 di Australia, jadi saya mendaftar IELTS Academic.",
+        "incorrect": "Saya ingin kuliah S2, jadi saya mendaftar IELTS General Training karena katanya lebih mudah.",
+        "reason": "Kampus umumnya meminta IELTS Academic. Hasil General Training biasanya tidak diterima untuk pendaftaran kuliah."
+      }
+    ],
+    "realWorldExample": "Rina, lulusan S1 di Surabaya, ingin melamar beasiswa S2 ke Inggris dan suaminya ingin bekerja di Kanada. Rina perlu IELTS Academic karena tujuannya kuliah, sedangkan suaminya kemungkinan membutuhkan IELTS General Training untuk proses migrasi kerja. Sebelum mendaftar, mereka berdua membuka situs resmi kampus dan lembaga imigrasi negara tujuan untuk memastikan jenis tes dan skor minimal yang diminta.",
+    "ieltsExample": "Di Hasil Tes (Test Report Form) IELTS, Anda akan melihat lima angka: band Listening, Reading, Writing, Speaking, dan Overall Band Score. Misalnya L 6.5, R 6.0, W 6.0, S 6.5 → rata-rata 6.25 → Overall 6.5. Jika kampus meminta 'overall 6.5, no band below 6.0', hasil ini memenuhi syarat.",
+    "tables": [
+      {
+        "title": "Perbandingan tes bahasa Inggris yang sering diminta",
+        "headers": ["Tes", "Penyelenggara", "Format", "Skala nilai", "Kegunaan umum"],
+        "rows": [
+          ["TOEFL iBT", "ETS (www.ets.org)", "Di komputer, di pusat tes atau dari rumah", "Lihat skala terbaru di situs resmi ETS", "Studi (terutama Amerika), beasiswa"],
+          ["TOEFL ITP", "ETS", "Di atas kertas, institusional", "Skor 310-677", "Syarat kampus/instansi di dalam negeri, tes penempatan"],
+          ["PTE Academic", "Pearson (www.pearsonpte.com)", "Sepenuhnya di komputer, dinilai otomatis", "Skor 10-90", "Studi, kerja, migrasi (misalnya Australia)"],
+          ["IELTS Academic", "IELTS (www.ielts.org)", "Kertas atau komputer; Speaking tatap muka", "Band 0-9", "Studi, registrasi profesi"],
+          ["IELTS General Training", "IELTS (www.ielts.org)", "Kertas atau komputer; Speaking tatap muka", "Band 0-9", "Kerja, pelatihan, migrasi"],
+          ["TOEP", "PLTI (plti.co.id)", "Tes yang dikembangkan di Indonesia", "Lihat ketentuan di situs resmi", "Keperluan dalam negeri (kampus, instansi, seleksi tertentu)"],
+          ["Duolingo English Test", "Duolingo (englishtest.duolingo.com)", "Online dari rumah, adaptif, singkat", "Skor 10-160", "Pendaftaran kampus yang menerimanya"]
+        ]
+      },
+      {
+        "title": "Format IELTS: empat skill",
+        "headers": ["Skill", "Durasi", "Isi", "Academic vs General Training"],
+        "rows": [
+          ["Listening", "± 30 menit", "4 bagian, 40 soal", "Sama"],
+          ["Reading", "60 menit", "3 teks (GT: beberapa teks pendek + 1 panjang), 40 soal", "Berbeda jenis teks"],
+          ["Writing", "60 menit", "Task 1 (± 20 menit) + Task 2 (± 40 menit)", "Task 1 berbeda: grafik/diagram vs surat"],
+          ["Speaking", "11-14 menit", "Part 1 tanya-jawab, Part 2 bicara 1-2 menit, Part 3 diskusi", "Sama"]
+        ]
+      },
+      {
+        "title": "Skala band IELTS (deskripsi singkat dengan kata-kata kami)",
+        "headers": ["Band", "Gambaran singkat"],
+        "rows": [
+          ["9", "Menguasai bahasa sepenuhnya: tepat, lancar, dan alami di hampir semua situasi."],
+          ["8", "Sangat baik: hanya sesekali ada ketidaktepatan kecil, mampu menangani argumen rumit."],
+          ["7", "Baik: efektif dan cukup luwes, walau kadang ada kesalahan atau salah paham di situasi tertentu."],
+          ["6", "Kompeten: umumnya efektif, tetapi masih ada kesalahan yang terlihat; nyaman pada topik yang dikenal."],
+          ["5", "Sederhana/sedang: memahami makna umum, tetapi sering membuat kesalahan; terbatas di topik sendiri."],
+          ["4", "Terbatas: hanya nyaman dalam situasi yang sangat dikenal; sering kesulitan memahami dan mengungkapkan."],
+          ["3", "Sangat terbatas: hanya memahami makna umum dalam situasi sangat sederhana."],
+          ["2", "Sangat sulit berkomunikasi: hanya kata-kata lepas atau frasa hafalan."],
+          ["1", "Tidak dapat menggunakan bahasa selain beberapa kata."],
+          ["0", "Tidak mengikuti/tidak menjawab tes."]
+        ]
+      },
+      {
+        "title": "Contoh pembulatan overall band",
+        "headers": ["L", "R", "W", "S", "Rata-rata", "Overall"],
+        "rows": [
+          ["6.0", "6.0", "5.5", "6.0", "5.875", "6.0"],
+          ["6.5", "6.0", "6.0", "6.5", "6.25", "6.5"],
+          ["7.0", "6.5", "6.0", "6.5", "6.5", "6.5"],
+          ["7.5", "7.0", "6.5", "7.0", "7.0", "7.0"],
+          ["7.0", "7.0", "6.0", "7.0", "6.75", "7.0"],
+          ["6.5", "6.0", "5.5", "6.0", "6.0", "6.0"],
+          ["6.0", "6.0", "5.5", "5.0", "5.625", "5.5"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mengira 'TOEFL' yang diminta beasiswa luar negeri sama dengan TOEFL ITP atau tes prediksi lokal.",
+        "correction": "Baca syarat dengan teliti: banyak kampus luar negeri meminta TOEFL iBT atau IELTS, bukan ITP.",
+        "note": "Di Indonesia, kata 'TOEFL' sering dipakai untuk semua tes bahasa Inggris. Selalu pastikan nama tes yang persis."
+      },
+      {
+        "mistake": "Mendaftar IELTS General Training untuk kuliah karena dianggap 'lebih mudah'.",
+        "correction": "Untuk kuliah, pilih IELTS Academic kecuali institusi secara jelas menerima General Training.",
+        "note": "Salah memilih jenis tes berarti harus tes ulang dan membayar lagi."
+      },
+      {
+        "mistake": "Menghitung overall dengan pembulatan biasa ke bilangan bulat (6.25 → 6).",
+        "correction": "Overall dibulatkan ke 0.5 terdekat: 6.25 → 6.5, 6.75 → 7.0, 6.125 → 6.0.",
+        "note": "Pembulatan ala nilai rapor tidak berlaku di IELTS."
+      },
+      {
+        "mistake": "Hanya mengejar overall band dan mengabaikan skill terlemah (biasanya Writing).",
+        "correction": "Cek syarat 'minimum per skill' dan alokasikan latihan lebih banyak untuk skill terendah.",
+        "note": "Banyak pelajar Indonesia gagal syarat karena Writing di bawah minimum meski overall sudah cukup."
+      }
+    ],
+    "strategy": "1. Tentukan tujuan Anda (studi, kerja, migrasi) dan negara/institusi tujuan.\n2. Buka situs resmi institusi tujuan; catat tes yang diterima, jenisnya (Academic/General Training), skor overall, dan skor minimal per skill.\n3. Pilih format (kertas atau komputer) sesuai kenyamanan: jika mengetik cepat, versi komputer sering lebih nyaman untuk Writing.\n4. Ukur posisi Anda sekarang dengan tes diagnostik di aplikasi ini.\n5. Hitung selisih antara skor sekarang dan target per skill, lalu fokuskan latihan pada skill dengan selisih terbesar.\n6. Cek informasi pendaftaran, biaya, dan jadwal terbaru hanya di situs resmi karena bisa berubah.",
+    "guidedPractice": [
+      {
+        "prompt": "Hitung overall band: Listening 5.5, Reading 6.0, Writing 5.5, Speaking 6.0.",
+        "hint": "Jumlahkan (23.0), bagi 4 = 5.75. Ingat: .75 dibulatkan naik ke band bulat berikutnya → 6.0."
+      },
+      {
+        "prompt": "Andi ingin bekerja sebagai teknisi di Selandia Baru lewat jalur migrasi kerja. Jenis IELTS apa yang kemungkinan besar ia butuhkan?",
+        "hint": "Tujuannya kerja/migrasi, bukan kuliah → biasanya General Training, tetapi tetap cek syarat resmi."
+      },
+      {
+        "prompt": "Sebutkan bagian IELTS yang SAMA untuk Academic dan General Training.",
+        "hint": "Dua skill yang 'mendengar dan berbicara' sama untuk keduanya."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis tujuan Anda belajar IELTS dalam 2-3 kalimat (negara, institusi, jenis tes, skor target).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Hitung overall untuk tiga kombinasi skor buatan Anda sendiri, satu yang rata-ratanya berakhir .25, satu .75, dan satu .125.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Bandingkan IELTS dan satu tes lain dari daftar (misalnya PTE atau Duolingo) dalam satu paragraf: format, skala nilai, dan untuk siapa tes itu cocok.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Ada beberapa tes bahasa Inggris (TOEFL, PTE Academic, IELTS, TOEP, Duolingo English Test) dengan format dan kegunaan berbeda. IELTS Academic untuk studi, General Training untuk kerja/migrasi; keduanya bisa di kertas atau komputer. IELTS terdiri atas Listening (~30 menit), Reading (60), Writing (60), dan Speaking (11-14). Nilai memakai band 0-9; overall adalah rata-rata empat skill yang dibulatkan ke 0.5 terdekat (.25 naik ke .5, .75 naik ke band berikutnya).",
+    "checklist": [
+      "Saya bisa menyebutkan lima tes bahasa Inggris internasional dan perbedaan utamanya",
+      "Saya bisa menjelaskan kapan memilih IELTS Academic dan kapan General Training",
+      "Saya bisa menyebutkan empat skill IELTS beserta durasinya",
+      "Saya bisa menghitung dan membulatkan overall band dengan benar"
+    ],
+    "applicationTask": "Buka situs resmi satu kampus atau lembaga tujuan Anda. Catat: tes yang diterima, jenis IELTS yang diminta, skor overall, dan skor minimal per skill. Lalu tulis 'Target IELTS saya' dalam satu kalimat, misalnya: 'Saya membutuhkan IELTS Academic overall 6.5 dengan tidak ada skill di bawah 6.0.'",
+    "references": [
+      { "label": "IELTS — situs resmi", "url": "https://www.ielts.org", "verifiedAt": "2026-12-11" },
+      { "label": "ETS — TOEFL", "url": "https://www.ets.org", "verifiedAt": "2026-12-11" },
+      { "label": "Pearson PTE Academic", "url": "https://www.pearsonpte.com", "verifiedAt": "2026-12-11" },
+      { "label": "Duolingo English Test", "url": "https://englishtest.duolingo.com", "verifiedAt": "2026-12-11" }
+    ]
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STRAT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "A student wants to apply for a master's degree in the UK. Which test type is usually required?" },
+      "options": [
+        { "id": "A", "text": "IELTS General Training" },
+        { "id": "B", "text": "IELTS Academic" },
+        { "id": "C", "text": "TOEFL ITP" },
+        { "id": "D", "text": "Any local placement test" }
+      ],
+      "answerKey": "B",
+      "explanation": "Untuk studi di perguruan tinggi, institusi umumnya meminta IELTS Academic.",
+      "topics": ["test-strategy", "education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-001-Q2",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Listening 6.5, Reading 6.5, Writing 5.5, Speaking 6.0. What is the overall band?",
+        "instructions": "Tulis angka band saja, misalnya 6.0."
+      },
+      "answerKey": "6.0",
+      "acceptedAnswers": ["6", "6.0"],
+      "explanation": "Jumlah 24.5 ÷ 4 = 6.125. Angka .125 lebih dekat ke 6.0 daripada 6.5, jadi overall 6.0.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "STRAT-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Listening 7.0, Reading 6.5, Writing 6.0, Speaking 7.5. What is the overall band?",
+        "instructions": "Tulis angka band saja."
+      },
+      "answerKey": "7.0",
+      "acceptedAnswers": ["7", "7.0"],
+      "explanation": "7.0 + 6.5 + 6.0 + 7.5 = 27.0 ÷ 4 = 6.75 → dibulatkan naik ke 7.0.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "STRAT-001-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "In computer-delivered IELTS, the Speaking test is done with a computer instead of a human examiner.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Speaking IELTS selalu tatap muka dengan penguji manusia, baik di versi kertas maupun komputer.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which IELTS skill lasts 11-14 minutes?" },
+      "options": [
+        { "id": "A", "text": "Listening" },
+        { "id": "B", "text": "Reading" },
+        { "id": "C", "text": "Writing" },
+        { "id": "D", "text": "Speaking" }
+      ],
+      "answerKey": "D",
+      "explanation": "Speaking berlangsung sekitar 11-14 menit; Reading dan Writing masing-masing 60 menit, Listening sekitar 30 menit.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which part of IELTS is DIFFERENT between Academic and General Training?" },
+      "options": [
+        { "id": "A", "text": "Listening and Speaking" },
+        { "id": "B", "text": "Reading and Writing" },
+        { "id": "C", "text": "Only Speaking" },
+        { "id": "D", "text": "All four skills are identical" }
+      ],
+      "answerKey": "B",
+      "explanation": "Listening dan Speaking sama; Reading (jenis teks) dan Writing (Task 1) berbeda.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "An average of 5.25 is rounded to an overall band of ____.",
+        "instructions": "Tulis angka band."
+      },
+      "answerKey": "5.5",
+      "explanation": "Rata-rata yang berakhir .25 dibulatkan naik ke .5, jadi 5.25 → 5.5.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-001-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Paper-based IELTS is easier than computer-delivered IELTS.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menjelaskan bahwa isi dan tingkat kesulitan kedua format sama; yang berbeda hanya cara mengerjakan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

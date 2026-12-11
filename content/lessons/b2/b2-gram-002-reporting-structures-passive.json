@@ -1,0 +1,242 @@
+{
+  "code": "B2-GRAM-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-GRAMMAR",
+  "title": "Reporting Structures dan Passive Beragam untuk Academic Writing",
+  "level": "B2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B2-GRAM-001"],
+  "topics": ["academic-discussion", "science", "society-culture"],
+  "objectives": [
+    "Menggunakan impersonal reporting structures (It is believed that…, It has been argued that…)",
+    "Menggunakan personal passive dengan infinitive (X is said to…, X is thought to have…)",
+    "Membentuk passive di berbagai tense dan dengan modal (has been, is being, should be, could have been)",
+    "Memilih kapan passive lebih tepat daripada active dalam Writing Task 1 dan Task 2"
+  ],
+  "content": {
+    "explanationId": "Tulisan akademik sering menyampaikan pendapat umum, temuan penelitian, atau proses tanpa menonjolkan siapa pelakunya. Di sinilah **reporting structures** dan **passive voice** sangat berguna. Dibanding menulis 'People believe that…' berkali-kali, Anda bisa menulis 'It is widely believed that…' atau 'Social media is thought to influence…'. Struktur seperti ini membuat tulisan terdengar objektif dan sekaligus menunjukkan grammatical range yang dicari pemeriksa untuk band 6 ke atas.\n\nAda dua pola reporting utama:\n1. **Impersonal**: It + is/was/has been + V3 (believed, said, argued, claimed, estimated, reported, widely accepted) + that-clause. Contoh: 'It is estimated that 40% of food is wasted.'\n2. **Personal**: Subjek + is/are + V3 + to-infinitive. Contoh: 'Food waste is estimated to account for 8% of global emissions.' Jika peristiwanya sudah terjadi sebelumnya, gunakan **perfect infinitive** (to have + V3): 'The ancient city is believed to have been abandoned in the 12th century.'\n\nPassive juga harus fleksibel dalam berbagai tense: is produced, was produced, has been produced, is being produced, will be produced, should be produced, could have been produced. Di Writing Task 1 Academic (process diagram), passive hampir wajib: 'The beans are harvested, then they are dried and roasted.' Di Task 2, passive membantu memfokuskan pada isu: 'More funding should be allocated to rural schools.'\n\nNamun jangan berlebihan. Passive yang terlalu banyak membuat tulisan berat dan kabur. Pakai active ketika pelakunya penting ('Governments should regulate…'), dan passive ketika pelaku tidak diketahui, tidak penting, atau sudah jelas. Bahasa Indonesia sebenarnya punya passive ('di-'), tetapi kita sering lupa bahwa bahasa Inggris wajib memakai **be + V3** — bukan hanya V3 — dan be harus mengikuti tense.",
+    "coreConcept": "Impersonal: It + be + reporting verb (past participle) + that + clause.\n- It is believed that… / It has been argued that… / It was reported that…\nPersonal: Subject + be + reporting verb (past participle) + to-infinitive.\n- Present/future event: is said to be / is expected to rise\n- Earlier event: is thought to have caused / is believed to have been built\nPassive forms: be + past participle in every tense (is done, was done, has been done, is being done, will be done, must be done, should have been done).",
+    "examples": [
+      {
+        "correct": "It is widely believed that bilingual children develop stronger problem-solving skills.",
+        "incorrect": "It is widely believe that bilingual children develop stronger problem-solving skills.",
+        "reason": "Setelah 'is' dalam pola passive harus past participle: 'believed', bukan 'believe'."
+      },
+      {
+        "correct": "The bridge is thought to have been built in the 1890s.",
+        "incorrect": "The bridge is thought to be built in the 1890s.",
+        "reason": "Peristiwa pembangunan terjadi di masa lalu, jadi butuh perfect infinitive passive 'to have been built'."
+      },
+      {
+        "correct": "Unemployment is expected to fall next year.",
+        "incorrect": "Unemployment is expected that it will fall next year.",
+        "reason": "Pola personal memakai to-infinitive. Jika ingin that-clause, subjeknya harus 'It': 'It is expected that unemployment will fall.'"
+      },
+      {
+        "correct": "A new curriculum has been introduced in many schools.",
+        "incorrect": "A new curriculum has introduced in many schools.",
+        "reason": "Kurikulum tidak memperkenalkan dirinya sendiri; butuh present perfect passive 'has been introduced'."
+      }
+    ],
+    "realWorldExample": "Berita sains di koran sering berbunyi: 'Coffee is said to reduce the risk of certain diseases, but it is also known to disturb sleep if consumed late in the day.' Penulis menyampaikan klaim tanpa menyebut ilmuwan tertentu, dan memberi jarak (tidak 100% mengklaim sendiri).",
+    "ieltsExample": "Writing Task 2 — 'Some people think that tourism damages local cultures.' Kalimat pembuka band 6.5: 'It is often argued that mass tourism erodes traditional customs, as local festivals are increasingly staged for visitors rather than celebrated for their own sake.' Writing Task 1 (process): 'First, the raw materials are collected and are then transported to the factory, where they are sorted and crushed.'",
+    "tables": [
+      {
+        "title": "Passive di Berbagai Tense (contoh: produce)",
+        "headers": ["Tense/Modal", "Active", "Passive"],
+        "rows": [
+          ["Present simple", "They produce rice here.", "Rice is produced here."],
+          ["Present continuous", "They are producing a report.", "A report is being produced."],
+          ["Past simple", "They produced 2 tonnes.", "2 tonnes were produced."],
+          ["Present perfect", "They have produced a plan.", "A plan has been produced."],
+          ["Future", "They will produce a guide.", "A guide will be produced."],
+          ["Modal", "They should produce less waste.", "Less waste should be produced."],
+          ["Modal perfect", "They could have produced more.", "More could have been produced."]
+        ]
+      },
+      {
+        "title": "Reporting Verbs dan Pola yang Lazim",
+        "headers": ["Kata kerja", "It + be + V3 + that", "Subject + be + V3 + to", "Nuansa"],
+        "rows": [
+          ["believe", "It is believed that…", "X is believed to…", "Keyakinan umum"],
+          ["say", "It is said that…", "X is said to…", "Kabar/klaim umum, kurang formal"],
+          ["argue", "It is argued that…", "(jarang)", "Posisi dalam perdebatan"],
+          ["estimate", "It is estimated that…", "X is estimated to…", "Angka/perkiraan"],
+          ["expect", "It is expected that…", "X is expected to…", "Prediksi masa depan"],
+          ["know", "It is known that…", "X is known to…", "Fakta yang diterima luas"],
+          ["report", "It was reported that…", "X was reported to have…", "Berita/laporan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The data was collect from 500 students.",
+        "correction": "The data was collected from 500 students.",
+        "note": "Pengaruh 'dikumpulkan' — penutur Indonesia sering memasang be tetapi lupa mengubah verb menjadi V3."
+      },
+      {
+        "mistake": "Many houses destroyed by the flood.",
+        "correction": "Many houses were destroyed by the flood.",
+        "note": "Dalam Bahasa Indonesia 'Banyak rumah hancur' tidak butuh kata bantu; dalam bahasa Inggris passive WAJIB memakai be yang sesuai tense."
+      },
+      {
+        "mistake": "It is believed that the economy is expected that it will grow.",
+        "correction": "The economy is expected to grow. / It is expected that the economy will grow.",
+        "note": "Jangan mencampur pola impersonal dan personal dalam satu kalimat."
+      },
+      {
+        "mistake": "Students are said to have work harder than before.",
+        "correction": "Students are said to work harder than before. / Students are said to have worked harder last year.",
+        "note": "Perfect infinitive selalu 'to have + V3', dan dipakai hanya untuk peristiwa sebelumnya."
+      }
+    ],
+    "strategy": "1. Tanyakan: apakah pelaku penting? Jika tidak, pertimbangkan passive.\n2. Untuk opini umum di introduction/body Task 2, pakai satu reporting structure: 'It is often argued that…'.\n3. Untuk fakta/angka, pakai pola personal: 'X is estimated to…'.\n4. Cek waktu: jika klaim tentang masa lalu, pakai 'to have + V3'.\n5. Di Task 1 process, ubah setiap langkah menjadi passive dan variasikan dengan sequencers (first, after that, once…has been…, finally).\n6. Batasi: idealnya 1-3 reporting structures per esai agar tetap alami.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah ke pola personal: 'It is said that the museum attracts a million visitors a year.'",
+        "hint": "The museum is said to attract…"
+      },
+      {
+        "prompt": "Ubah ke pola personal dengan peristiwa masa lalu: 'It is believed that the fire started in the kitchen.'",
+        "hint": "The fire is believed to have started…"
+      },
+      {
+        "prompt": "Ubah ke passive: 'The authorities are building a new airport.'",
+        "hint": "Present continuous passive: is being built."
+      },
+      {
+        "prompt": "Perbaiki: 'More trees should planted in cities.'",
+        "hint": "Modal passive: should + be + V3."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 4 langkah membuat teh atau kopi dalam passive (gaya Task 1 process).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 kalimat tentang isu pendidikan dengan pola 'It is argued/believed/expected that…' dan ubah masing-masing ke pola personal.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis introduction Task 2 (2-3 kalimat) untuk topik 'Should governments fund space exploration?' dengan satu reporting structure dan satu modal passive.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Reporting structures (It is believed that… / X is said to…) dan passive dalam berbagai tense membantu tulisan akademik terdengar objektif dan bervariasi. Ingat: passive = be (sesuai tense) + V3; perfect infinitive (to have + V3) untuk klaim tentang masa lalu; dan gunakan passive hanya bila pelaku tidak penting.",
+    "checklist": [
+      "Saya bisa menulis kalimat 'It is + V3 + that…' dengan benar",
+      "Saya bisa mengubahnya menjadi 'Subject + is + V3 + to-infinitive'",
+      "Saya tahu kapan memakai 'to have + V3'",
+      "Saya bisa membentuk passive di present perfect, continuous, dan modal",
+      "Saya bisa menulis langkah process diagram dengan passive"
+    ],
+    "applicationTask": "Pilih satu artikel berita berbahasa Inggris. Garis bawahi semua passive dan reporting structures, lalu tulis ringkasan 100 kata tentang artikel itu memakai minimal dua reporting structures dan tiga passive di tense berbeda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the grammatically correct sentence." },
+      "options": [
+        { "id": "A", "text": "It is estimate that 30% of plastic is recycled." },
+        { "id": "B", "text": "It is estimated that 30% of plastic is recycled." },
+        { "id": "C", "text": "It estimated that 30% of plastic is recycled." },
+        { "id": "D", "text": "It is estimated 30% of plastic to be recycle." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pola impersonal: It + is + V3 (estimated) + that-clause. Opsi lain salah bentuk kata kerja atau tidak memakai be.",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-002-Q2",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite: \"It is believed that the temple was built over a thousand years ago.\"",
+        "instructions": "Mulai dengan 'The temple is believed…'"
+      },
+      "answerKey": "The temple is believed to have been built over a thousand years ago.",
+      "acceptedAnswers": ["The temple is believed to have been built over a thousand years ago"],
+      "explanation": "Peristiwa (dibangun) terjadi sebelum saat ini dan pasif → perfect passive infinitive: 'to have been built'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-GRAM-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A new vaccine ____ (test) at the moment in three countries.",
+        "instructions": "Tulis bentuk passive yang tepat."
+      },
+      "answerKey": "is being tested",
+      "explanation": "'At the moment' → present continuous passive: is being + V3.",
+      "topics": ["health", "science"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Many old buildings demolished last year to make way for a shopping centre.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Many old buildings were demolished last year to make way for a shopping centre.",
+      "acceptedAnswers": ["Many old buildings were demolished last year to make way for a shopping centre"],
+      "explanation": "Bangunan dikenai tindakan, bukan pelaku → past simple passive butuh 'were' + V3.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence correctly reports a claim about a past event?" },
+      "options": [
+        { "id": "A", "text": "The minister is said to resign last week." },
+        { "id": "B", "text": "The minister is said that he resigned last week." },
+        { "id": "C", "text": "The minister is said to have resigned last week." },
+        { "id": "D", "text": "The minister said to have resigned last week." }
+      ],
+      "answerKey": "C",
+      "explanation": "Klaim saat ini tentang peristiwa masa lalu → 'is said to have + V3'. Opsi B mencampur pola, D tidak memakai be.",
+      "topics": ["government-law", "media"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The accident could ____ (avoid) if the driver had slowed down.",
+        "instructions": "Tulis bentuk passive yang tepat setelah 'could'."
+      },
+      "answerKey": "have been avoided",
+      "explanation": "Kemungkinan masa lalu yang tidak terjadi dalam passive: could + have been + V3.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-002-Q7",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the words in order: to / is / rise / expected / the / population",
+        "instructions": "Tulis kalimat lengkap."
+      },
+      "answerKey": "The population is expected to rise.",
+      "acceptedAnswers": ["The population is expected to rise", "the population is expected to rise"],
+      "explanation": "Pola personal: Subject (The population) + is + V3 (expected) + to-infinitive (to rise).",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

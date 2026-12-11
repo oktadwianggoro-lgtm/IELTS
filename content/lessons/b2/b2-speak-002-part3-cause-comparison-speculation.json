@@ -1,0 +1,256 @@
+{
+  "code": "B2-SPEAK-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-SPEAKING",
+  "title": "Part 3: Sebab-Akibat, Perbandingan, Spekulasi, dan Connected Speech Dasar",
+  "level": "B2",
+  "skill": "SPEAKING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B2-SPEAK-001"],
+  "topics": ["society-culture", "technology", "pronunciation"],
+  "objectives": [
+    "Menjawab pertanyaan Part 3 dengan pola sebab-akibat yang dikembangkan (reason → consequence → example)",
+    "Membandingkan masa lalu dan sekarang, atau dua kelompok, dengan struktur perbandingan yang bervariasi",
+    "Berspekulasi tentang masa depan dengan tingkat keyakinan yang tepat (will probably, is likely to, might)",
+    "Menerapkan connected speech dasar (linking, weak forms, contractions) agar terdengar lebih lancar"
+  ],
+  "content": {
+    "explanationId": "Speaking Part 3 adalah diskusi 4-5 menit tentang isu yang lebih abstrak dan terkait dengan topik Part 2. Jika Part 2 tentang 'a time you helped someone', Part 3 mungkin bertanya 'Why are people in cities less willing to help strangers?' atau 'Will volunteering become more common in the future?'. Pemeriksa ingin melihat apakah Anda bisa **menjelaskan, membandingkan, dan berspekulasi** — fungsi bahasa yang menunjukkan kemampuan level B2 ke atas. Jawaban satu-dua kalimat ('Yes, because they are busy') tidak cukup untuk band 6.\n\nTiga jenis pertanyaan yang paling sering:\n1. **Sebab-akibat** ('Why…?', 'What effect does… have?'): gunakan pola **reason → consequence → example**. 'I think the main reason is that city life is very fast-paced. As a result, people tend to focus on their own schedules, so they simply don't notice someone who needs help. For example, on the Jakarta commuter line, everyone is staring at their phones.'\n2. **Perbandingan** ('How is… different from the past?', 'Who… more, young or old people?'): gunakan comparatives yang bervariasi — much/far more than, not as… as, whereas, compared with.\n3. **Spekulasi** ('Do you think… will…in the future?'): sesuaikan tingkat keyakinan — will definitely (sangat yakin), will probably / is likely to (cukup yakin), might / could (mungkin), is unlikely to (kecil kemungkinan).\n\n**Connected speech** membuat Anda terdengar lancar walaupun tempo tidak terlalu cepat. Penutur Indonesia cenderung mengucapkan setiap kata terpisah dengan penekanan yang sama ('I. Think. That. It. Is…'), sehingga terdengar seperti robot. Tiga teknik dasar:\n- **Linking** konsonan ke vokal: 'think_about' → /θɪŋkəbaʊt/, 'a lot_of' → 'a lotta'.\n- **Weak forms**: kata fungsi seperti to, for, of, and, can, was diucapkan lemah dengan schwa /ə/: 'I want tə go', 'a cup əv tea'.\n- **Contractions**: I'd, it's, they've, wouldn't — wajar dan alami dalam Speaking.\nCukup kuasai tiga hal ini untuk menaikkan kesan Fluency dan Pronunciation.",
+    "coreConcept": "Part 3 answer formula (3-5 sentences): Direct answer → Reason/Comparison → Consequence/Detail → Example → (optional) Concession.\nCause-effect: The main reason is that… / This is partly due to… / As a result… / This leads to…\nComparison: far more… than / not nearly as… as / whereas… / compared with the past…\nSpeculation (certainty scale): will definitely > will probably / is likely to > may / might / could > is unlikely to > definitely won't.\nConnected speech: linking (consonant + vowel), weak forms (/tə/, /fə/, /əv/, /ən/), contractions (it's, I'd, won't).",
+    "examples": [
+      {
+        "correct": "'I'd say the main reason is cost. Owning a car in big cities has become far more expensive than it used to be, so many young people simply can't afford one. My cousin, for example, relies entirely on ride-hailing apps.'",
+        "incorrect": "'Because car is expensive.'",
+        "reason": "Jawaban lengkap memuat alasan, perbandingan masa lalu, akibat, dan contoh. Jawaban singkat tidak menunjukkan kemampuan bahasa."
+      },
+      {
+        "correct": "'Young people are far more comfortable with online shopping than their grandparents, whereas older people tend to prefer seeing products in person.'",
+        "incorrect": "'Young people more comfortable online shopping than old people, old people like see products.'",
+        "reason": "Perbandingan yang benar butuh 'be', struktur 'far more… than', dan penghubung kontras 'whereas'."
+      },
+      {
+        "correct": "'In twenty years, I think most offices will probably be smaller, although it's unlikely that they'll disappear completely.'",
+        "incorrect": "'In twenty years, all offices will disappear 100%.'",
+        "reason": "Spekulasi yang matang memakai skala keyakinan (probably, unlikely) dan tidak membuat klaim mutlak."
+      },
+      {
+        "correct": "Pengucapan: 'It's_a lot_of fun' → /ɪtsə lɒtəv fʌn/",
+        "incorrect": "Pengucapan: /ɪt. ɪz. ə. lɒt. ɒf. fʌn/ (setiap kata dipisah, 'of' diucapkan penuh)",
+        "reason": "Linking konsonan-vokal dan weak form 'of' /əv/ membuat ujaran mengalir dan alami."
+      }
+    ],
+    "realWorldExample": "Dalam diskusi kelompok di kampus atau rapat kantor, orang yang meyakinkan menjelaskan sebab, memberi perbandingan, lalu memprediksi akibat: 'Sales dropped mainly because of the price increase. Compared with last year, we're about 15% down. If this continues, we'll probably have to rethink our pricing.' Ini persis kemampuan yang diuji di Part 3.",
+    "ieltsExample": "Pertanyaan Part 3 latihan: 'How has the way people communicate changed in the last 20 years?' Jawaban band 6.5: 'It's changed enormously. Twenty years ago, most people relied on phone calls and text messages, whereas nowadays almost everyone uses messaging apps with video and voice notes. One effect of this is that we're in touch far more often, but the conversations tend to be shorter and less personal. And in the future, I think we're likely to see even more communication through AI assistants, although I doubt they'll ever fully replace face-to-face contact.'",
+    "tables": [
+      {
+        "title": "Bahasa Fungsional Part 3",
+        "headers": ["Fungsi", "Ungkapan"],
+        "rows": [
+          ["Sebab", "The main reason is that… / It's largely because… / This is partly due to…"],
+          ["Akibat", "As a result… / This means that… / Consequently… / This leads to…"],
+          ["Perbandingan", "far/much more… than / not as… as / whereas / compared with…"],
+          ["Masa lalu vs sekarang", "In the past… but these days… / People used to…, whereas now…"],
+          ["Spekulasi yakin", "will almost certainly / is bound to"],
+          ["Spekulasi cukup yakin", "will probably / is likely to / I'd expect…"],
+          ["Spekulasi ragu", "might / could / It's hard to say, but…"],
+          ["Mengakui", "Having said that… / Of course, that's not always the case…"]
+        ]
+      },
+      {
+        "title": "Connected Speech Dasar",
+        "headers": ["Teknik", "Ditulis", "Diucapkan kira-kira", "Catatan"],
+        "rows": [
+          ["Linking", "think about", "thin-kabout", "Konsonan akhir menyambung ke vokal awal"],
+          ["Linking", "a lot of", "a lo-tov / a lotta", "Tiga kata terdengar seperti satu"],
+          ["Weak form", "want to go", "want tə go", "'to' memakai schwa"],
+          ["Weak form", "fish and chips", "fish ən chips", "'and' melemah"],
+          ["Weak form", "Where was he?", "where wəz he", "'was' melemah di tengah kalimat"],
+          ["Contraction", "I would say", "I'd say", "Alami dalam Speaking"],
+          ["Contraction", "it is not", "it's not / it isn't", "Hindari bentuk penuh terus-menerus"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab Part 3 dengan pengalaman pribadi saja: 'I don't help strangers because I'm shy.'",
+        "correction": "Bicarakan masyarakat secara umum dulu, lalu gunakan pengalaman pribadi sebagai contoh.",
+        "note": "Part 3 menanyakan isu umum; jawaban terlalu personal membuat argumen sempit."
+      },
+      {
+        "mistake": "Perbandingan tanpa 'be' atau 'than': 'Now people more busy before.'",
+        "correction": "'People are much busier now than they were before.'",
+        "note": "Bahasa Indonesia tidak membutuhkan kata kerja 'be' ('Orang lebih sibuk'), sehingga sering hilang."
+      },
+      {
+        "mistake": "Memakai 'will' untuk semua prediksi tanpa nuansa.",
+        "correction": "Variasikan: will probably, is likely to, might, is unlikely to.",
+        "note": "Skala keyakinan menunjukkan grammatical range dan kemampuan berpikir kritis."
+      },
+      {
+        "mistake": "Mengucapkan setiap kata dengan penekanan penuh dan jeda, termasuk 'to', 'of', 'and'.",
+        "correction": "Lemahkan kata fungsi dan sambungkan konsonan ke vokal.",
+        "note": "Bahasa Indonesia adalah syllable-timed (setiap suku kata sama panjang), sedangkan bahasa Inggris stress-timed."
+      }
+    ],
+    "strategy": "1. Dengarkan kata tanya: Why → sebab; How different → perbandingan; Will… future → spekulasi.\n2. Beri jawaban langsung di kalimat pertama ('I'd say it's mainly because…').\n3. Kembangkan dengan formula: alasan → akibat/detail → contoh → (opsional) pengakuan sisi lain.\n4. Targetkan 3-5 kalimat (sekitar 30-45 detik) per jawaban.\n5. Jika butuh waktu berpikir, gunakan pengisi alami: 'That's an interesting question… I haven't really thought about it, but…'\n6. Latih connected speech dengan shadowing: putar audio 10 detik, tirukan ritme dan penyambungan kata.",
+    "guidedPractice": [
+      {
+        "prompt": "Kembangkan jawaban ini dengan formula alasan → akibat → contoh: 'Why do many young people move to big cities?' — 'For jobs.'",
+        "hint": "The main reason is job opportunities… As a result, rural areas… For example, in my hometown…"
+      },
+      {
+        "prompt": "Buat kalimat perbandingan masa lalu vs sekarang tentang cara orang membaca berita.",
+        "hint": "People used to…, whereas now… / far more… than…"
+      },
+      {
+        "prompt": "Berspekulasi dengan dua tingkat keyakinan: 'Will people still use cash in 30 years?'",
+        "hint": "Cash is likely to become much less common, but it probably won't disappear entirely because…"
+      },
+      {
+        "prompt": "Tandai linking dan weak forms pada kalimat: 'I want to get a lot of experience abroad.'",
+        "hint": "want tə / get_ə / lot_əv / experience_abroad."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 6 kalimat perbandingan tentang kehidupan kota vs desa memakai struktur berbeda (far more… than, not as… as, whereas, compared with).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban untuk tiga pertanyaan Part 3 (satu sebab-akibat, satu perbandingan, satu spekulasi), masing-masing 30-45 detik.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Lakukan shadowing 5 menit dari wawancara berbahasa Inggris, lalu rekam diri Anda mengucapkan bagian yang sama dan bandingkan linking serta weak forms.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Part 3 menuntut penjelasan, perbandingan, dan spekulasi tentang isu umum. Gunakan formula jawaban langsung → alasan → akibat → contoh, variasikan struktur perbandingan, dan pakai skala keyakinan untuk prediksi. Linking, weak forms, dan contractions membuat ujaran terdengar lancar dan alami.",
+    "checklist": [
+      "Saya bisa mengembangkan jawaban 'Why' dengan alasan, akibat, dan contoh",
+      "Saya bisa membandingkan masa lalu dan sekarang dengan struktur yang benar",
+      "Saya bisa berspekulasi dengan will probably, is likely to, might, is unlikely to",
+      "Saya menyambungkan kata dan memakai weak forms untuk kata fungsi"
+    ],
+    "applicationTask": "Pilih satu topik (teknologi, pekerjaan, atau lingkungan). Tulis lima pertanyaan Part 3 gaya IELTS dan rekam jawaban Anda tanpa naskah. Dengarkan kembali, hitung berapa jawaban yang memuat contoh dan berapa yang memakai bahasa spekulasi, lalu rekam ulang dua jawaban terlemah dengan fokus pada linking dan weak forms."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-SPEAK-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Question: 'Why do fewer young people read newspapers today?' Which answer is best for Part 3?" },
+      "options": [
+        { "id": "A", "text": "Because internet." },
+        { "id": "B", "text": "I don't read newspapers because I'm lazy." },
+        { "id": "C", "text": "I'd say it's mainly because news is free and instant online. As a result, paying for a printed paper seems pointless to them. My younger brother, for instance, gets all his news from short videos." },
+        { "id": "D", "text": "Newspapers are made of paper and they are printed every day." }
+      ],
+      "answerKey": "C",
+      "explanation": "C mengikuti formula: jawaban langsung + alasan → akibat → contoh. A terlalu pendek, B terlalu personal, D tidak menjawab 'why'.",
+      "topics": ["media"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-SPEAK-002-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Nowadays people more busy than in the past.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Nowadays people are busier than in the past.",
+      "acceptedAnswers": [
+        "Nowadays people are busier than in the past",
+        "Nowadays, people are busier than in the past.",
+        "Nowadays people are much busier than in the past.",
+        "Nowadays people are busier than they were in the past."
+      ],
+      "explanation": "Butuh kata kerja 'are', dan 'busy' adalah adjective satu-dua suku kata sehingga comparative-nya 'busier', bukan 'more busy'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B2-SPEAK-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence expresses that something is fairly probable but not certain?" },
+      "options": [
+        { "id": "A", "text": "Electric cars will definitely replace all petrol cars by next year." },
+        { "id": "B", "text": "Electric cars are likely to become the norm within twenty years." },
+        { "id": "C", "text": "Electric cars definitely won't ever become popular." },
+        { "id": "D", "text": "Electric cars are the norm." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Are likely to' = cukup yakin tetapi tidak pasti. A dan C mutlak; D adalah pernyataan fakta, bukan spekulasi.",
+      "topics": ["technology", "environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-SPEAK-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Older people tend to cook at home, ____ younger people often order food through apps.",
+        "instructions": "Isi dengan satu kata penghubung kontras."
+      },
+      "answerKey": "whereas",
+      "acceptedAnswers": ["while", "whilst"],
+      "wordLimit": 1,
+      "explanation": "'Whereas/while' menghubungkan dua klausa yang membandingkan dua kelompok secara kontras.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-SPEAK-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In natural connected speech, how is 'to' usually pronounced in 'I want to travel'?" },
+      "options": [
+        { "id": "A", "text": "/tuː/ with full stress" },
+        { "id": "B", "text": "/tə/ — a weak form with schwa" },
+        { "id": "C", "text": "It is always silent" },
+        { "id": "D", "text": "/tɒ/ like 'top' without the p" }
+      ],
+      "answerKey": "B",
+      "explanation": "Kata fungsi 'to' di tengah kalimat biasanya diucapkan lemah /tə/ (schwa), sehingga terdengar 'want tə travel'.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-SPEAK-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using 'not as … as': \"Public transport in my town is worse than in Jakarta.\"",
+        "instructions": "Mulai dengan 'Public transport in my town is not…'"
+      },
+      "answerKey": "Public transport in my town is not as good as in Jakarta.",
+      "acceptedAnswers": [
+        "Public transport in my town is not as good as in Jakarta",
+        "Public transport in my town is not as good as it is in Jakarta.",
+        "Public transport in my town is not nearly as good as in Jakarta.",
+        "Public transport in my town is not as good as that in Jakarta."
+      ],
+      "explanation": "'Worse than' dapat diparafrase menjadi 'not as good as' — variasi struktur perbandingan yang berguna di Part 3.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-SPEAK-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: In Part 3, it is best to answer only from personal experience.",
+        "instructions": "Berdasarkan materi lesson ini, tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Part 3 membahas isu umum; bicarakan masyarakat secara luas dan gunakan pengalaman pribadi hanya sebagai contoh pendukung.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

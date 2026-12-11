@@ -1,0 +1,259 @@
+{
+  "code": "GLAB-002",
+  "coursePathCode": "PATH-GRAMMAR-LAB",
+  "moduleCode": "GRAMMAR-LAB",
+  "title": "Articles: a, an, the, dan Zero Article",
+  "level": "STARTER",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["GLAB-001"],
+  "topics": ["education", "society-culture"],
+  "objectives": [
+    "Memahami kapan memakai a/an, the, dan tanpa artikel (zero article)",
+    "Memilih a atau an berdasarkan bunyi, bukan huruf",
+    "Menghindari kesalahan artikel yang paling sering dibuat penutur Indonesia"
+  ],
+  "content": {
+    "explanationId": "Artikel (**a, an, the**) adalah salah satu kesalahan terbesar penutur Indonesia dalam bahasa Inggris. Alasannya sederhana: Bahasa Indonesia tidak punya artikel. Kita berkata 'Saya punya mobil' atau 'Mobil itu rusak', sedangkan bahasa Inggris membedakan 'I have **a** car' dan '**The** car is broken'. Di Writing IELTS, kesalahan artikel yang berulang bisa menurunkan nilai Grammatical Range and Accuracy, jadi topik kecil ini sangat berpengaruh.\n\n**A/an** dipakai untuk benda tunggal yang dapat dihitung (countable) dan disebut **pertama kali** atau **tidak spesifik**: 'I bought a phone.' 'She is a doctor.' (profesi selalu memakai a/an). Pilih **an** jika kata berikutnya **berbunyi** vokal, bukan berhuruf vokal: 'an apple', 'an hour' (h tidak dibaca), tetapi 'a university' (dibaca /juː/), 'a European country'.\n\n**The** dipakai jika pendengar tahu benda mana yang dimaksud:\n- Sudah disebut sebelumnya: 'I bought a phone. The phone was cheap.'\n- Hanya ada satu: the sun, the internet, the government (negara sendiri).\n- Jelas dari konteks: 'Please close the door.'\n- Superlatif dan urutan: the best, the first, the most important.\n- Beberapa nama: the UK, the USA, the Netherlands, the Pacific Ocean.\n\n**Zero article** (tanpa artikel) dipakai untuk:\n- Kata benda jamak atau tak terhitung yang bermakna **umum**: 'Students need sleep.' 'Pollution is a serious problem.'\n- Sebagian besar nama orang, kota, dan negara: Indonesia, Jakarta, Japan.\n- Ungkapan tetap: go to school, at home, by bus, at night.\nPerhatikan beda makna umum dan khusus: 'Education is important' (pendidikan secara umum) vs 'The education I received was excellent' (pendidikan tertentu).\n\nUntuk IELTS Writing Task 2, ingat pola yang paling sering salah: topik umum ditulis **tanpa the**. Tulis 'Technology has changed our lives', bukan 'The technology has changed our lives'. Sebaliknya, benda tunggal yang dapat dihitung **tidak boleh berdiri sendiri**: bukan 'Government should build hospital', tetapi 'The government should build a hospital' atau '...build more hospitals'.",
+    "coreConcept": "a/an + singular countable noun, first mention or non-specific: a book, an hour, a university.\nthe + specific noun (already known, unique, superlative): the book I lent you, the sun, the best way.\nZero article + plural/uncountable noun with general meaning: Children need love. Technology changes fast.\n- Choose a/an by SOUND: an hour, a uniform.\n- A singular countable noun never stands alone: NOT 'I have car'.",
+    "examples": [
+      {
+        "correct": "My father is an engineer.",
+        "incorrect": "My father is engineer.",
+        "reason": "Profesi adalah noun tunggal yang dapat dihitung, wajib memakai a/an. 'Engineer' diawali bunyi vokal → 'an'."
+      },
+      {
+        "correct": "Technology has changed the way people communicate.",
+        "incorrect": "The technology has changed the way people communicate.",
+        "reason": "'Technology' di sini bermakna umum (uncountable, general) → tanpa artikel."
+      },
+      {
+        "correct": "She studies at a university in Yogyakarta.",
+        "incorrect": "She studies at an university in Yogyakarta.",
+        "reason": "'University' diawali bunyi /j/ (seperti 'yu'), bukan bunyi vokal → 'a'."
+      },
+      {
+        "correct": "I saw a cat in the garden. The cat was very thin.",
+        "incorrect": "I saw the cat in garden. A cat was very thin.",
+        "reason": "Penyebutan pertama memakai 'a', penyebutan kedua memakai 'the'. 'Garden' adalah tempat yang jelas dari konteks → 'the garden'."
+      },
+      {
+        "correct": "Air pollution is one of the most serious problems in big cities.",
+        "incorrect": "The air pollution is one of most serious problem in the big cities.",
+        "reason": "Topik umum tanpa 'the'; superlatif wajib 'the most'; setelah 'one of the' gunakan noun jamak 'problems'."
+      }
+    ],
+    "realWorldExample": "Saat menulis email kepada dosen pembimbing di luar negeri: 'I am a master's student and I have a question about the assignment you gave last week.' Kalimat ini memakai 'a' (profesi/status, tidak spesifik) dan 'the' (tugas tertentu yang sudah diketahui keduanya).",
+    "ieltsExample": "Writing Task 2 (orisinal): 'Some people think that the government should provide free university education.' Kalimat jawaban yang baik: 'Free higher education can reduce inequality, but it also places a heavy burden on the national budget.' Perhatikan: 'higher education' (umum, tanpa artikel), 'a heavy burden' (tunggal, tidak spesifik), 'the national budget' (spesifik, milik negara itu).",
+    "tables": [
+      {
+        "title": "Kapan memakai a/an, the, atau tanpa artikel",
+        "headers": ["Situasi", "Artikel", "Contoh"],
+        "rows": [
+          ["Benda tunggal, disebut pertama kali", "a/an", "I need a pen."],
+          ["Profesi", "a/an", "She is a lawyer."],
+          ["Sudah disebut / jelas dari konteks", "the", "The pen on the desk is mine."],
+          ["Hanya ada satu", "the", "the sun, the internet, the environment"],
+          ["Superlatif / urutan", "the", "the best, the first, the most popular"],
+          ["Jamak, makna umum", "—", "Teachers work hard."],
+          ["Tak terhitung, makna umum", "—", "Education is important."],
+          ["Nama kota/negara (umumnya)", "—", "Jakarta, Indonesia, Australia"],
+          ["Nama negara berbentuk jamak/kesatuan", "the", "the USA, the UK, the Philippines"],
+          ["Ungkapan tetap", "—", "go to bed, at work, by train"]
+        ]
+      },
+      {
+        "title": "A atau an? Lihat bunyinya",
+        "headers": ["a (bunyi konsonan)", "an (bunyi vokal)"],
+        "rows": [
+          ["a university /juː/", "an umbrella /ʌ/"],
+          ["a European country /jʊə/", "an hour /aʊ/"],
+          ["a one-way ticket /w/", "an honest man /ɒ/"],
+          ["a useful tip /juː/", "an MBA /em/"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I am student.",
+        "correction": "I am a student.",
+        "note": "Bahasa Indonesia 'Saya mahasiswa' tanpa artikel. Dalam bahasa Inggris, noun tunggal yang dapat dihitung butuh a/an."
+      },
+      {
+        "mistake": "The money is not everything.",
+        "correction": "Money is not everything.",
+        "note": "Makna umum tanpa 'the'. Penutur Indonesia sering menambahkan 'the' sebagai pengganti kata 'itu' atau sekadar 'agar terdengar Inggris'."
+      },
+      {
+        "mistake": "Government must build more school.",
+        "correction": "The government must build more schools.",
+        "note": "'Government' (pemerintah negara tertentu) butuh 'the'; setelah 'more' noun yang dapat dihitung harus jamak."
+      },
+      {
+        "mistake": "She is the best student in class. Indonesia is a one of the largest countries.",
+        "correction": "She is the best student in the class. Indonesia is one of the largest countries.",
+        "note": "'one of the + plural' tidak memakai 'a' di depannya; kelas yang jelas dari konteks memakai 'the'."
+      }
+    ],
+    "strategy": "1. Tanyakan: apakah noun ini dapat dihitung (countable)?\n2. Jika countable dan tunggal → wajib ada a/an, the, atau determiner lain (my, this).\n3. Tanyakan: apakah pendengar tahu benda mana yang dimaksud? Ya → the. Tidak → a/an.\n4. Jika jamak atau uncountable dengan makna umum → tanpa artikel.\n5. Untuk a/an, ucapkan katanya dalam hati dan dengarkan bunyi pertamanya.\n6. Saat mengecek esai Writing, lingkari semua noun tunggal dan periksa artikelnya satu per satu.",
+    "guidedPractice": [
+      {
+        "prompt": "Isi: 'I waited for ___ hour at ___ station.'",
+        "hint": "'hour' diawali bunyi vokal → an. Stasiun yang jelas dari konteks → the."
+      },
+      {
+        "prompt": "Pilih: '(The) Health is more important than (the) wealth.' Perlu 'the' atau tidak?",
+        "hint": "Keduanya bermakna umum dan uncountable → tanpa artikel: 'Health is more important than wealth.'"
+      },
+      {
+        "prompt": "Perbaiki: 'My sister works as nurse in hospital near my house.'",
+        "hint": "Profesi → a nurse; rumah sakit yang tidak spesifik → a hospital."
+      },
+      {
+        "prompt": "Isi: '___ internet has made ___ online learning more popular.'",
+        "hint": "Internet hanya ada satu → The. 'Online learning' umum dan uncountable → tanpa artikel."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang anggota keluarga dan profesinya (misalnya 'My uncle is a farmer').",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf pendek tentang pengalaman membeli sesuatu: sebut benda pertama kali dengan 'a/an', lalu dengan 'the'.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 6 kalimat opini tentang topik 'education and technology' untuk Writing Task 2. Gunakan minimal 3 noun umum tanpa artikel dan 3 noun spesifik dengan 'the'.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Gunakan a/an untuk noun tunggal countable yang tidak spesifik atau disebut pertama kali (pilih berdasarkan bunyi). Gunakan the untuk sesuatu yang spesifik, unik, atau superlatif. Jangan pakai artikel untuk noun jamak atau uncountable bermakna umum. Noun tunggal countable tidak boleh berdiri sendiri.",
+    "checklist": [
+      "Saya selalu memakai a/an sebelum profesi dan noun tunggal yang tidak spesifik",
+      "Saya memilih a atau an berdasarkan bunyi",
+      "Saya tidak memakai 'the' untuk topik umum seperti technology, education, pollution",
+      "Saya memakai 'the' untuk benda spesifik, unik, dan superlatif"
+    ],
+    "applicationTask": "Ambil satu paragraf tulisan bahasa Inggris Anda (atau tulis 100 kata tentang kota Anda). Lingkari semua noun, lalu tandai artikel yang tepat untuk setiap noun (a/an, the, atau —). Perbaiki kesalahan yang Anda temukan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "GLAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct option: 'She wants to be ___ architect.'" },
+      "options": [
+        { "id": "A", "text": "a" },
+        { "id": "B", "text": "an" },
+        { "id": "C", "text": "the" },
+        { "id": "D", "text": "(no article)" }
+      ],
+      "answerKey": "B",
+      "explanation": "Profesi butuh a/an; 'architect' diawali bunyi vokal → 'an'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct option: 'He studies at ___ university in Malang.'" },
+      "options": [
+        { "id": "A", "text": "a" },
+        { "id": "B", "text": "an" },
+        { "id": "C", "text": "the" },
+        { "id": "D", "text": "(no article)" }
+      ],
+      "answerKey": "A",
+      "explanation": "'University' diawali bunyi /j/ (konsonan), sehingga memakai 'a'. Universitasnya tidak disebut secara spesifik.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The education is the key to success.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Education is the key to success.",
+      "acceptedAnswers": ["Education is the key to success"],
+      "explanation": "'Education' bermakna umum → tanpa artikel. 'The key' tetap benar karena merujuk pada satu kunci yang spesifik.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "I bought a new laptop last week, but ___ laptop is already broken.",
+        "instructions": "Tulis artikel yang tepat (a, an, atau the)."
+      },
+      "answerKey": "the",
+      "explanation": "Laptop sudah disebut sebelumnya, sehingga penyebutan kedua memakai 'the'.",
+      "topics": ["technology"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is correct for IELTS Writing Task 2?" },
+      "options": [
+        { "id": "A", "text": "The pollution is a big problem in the developing countries." },
+        { "id": "B", "text": "Pollution is a big problem in developing countries." },
+        { "id": "C", "text": "Pollution is big problem in developing countries." },
+        { "id": "D", "text": "A pollution is a big problem in a developing countries." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Pollution' umum dan uncountable → tanpa artikel; 'a big problem' tunggal countable; 'developing countries' jamak umum → tanpa artikel.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Jakarta is one of most crowded city in the world.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Jakarta is one of the most crowded cities in the world.",
+      "acceptedAnswers": ["Jakarta is one of the most crowded cities in the world"],
+      "explanation": "Superlatif butuh 'the most', dan setelah 'one of the' noun harus jamak: 'cities'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Complete: 'I'll be back in ___ hour.'",
+        "instructions": "Tulis artikel yang tepat."
+      },
+      "answerKey": "an",
+      "explanation": "Huruf 'h' pada 'hour' tidak dibaca, jadi kata ini diawali bunyi vokal → 'an'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-002-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "We choose 'a' or 'an' based on the first letter of the next word, not its sound.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Pilihan a/an ditentukan oleh BUNYI pertama, bukan huruf (a university, an hour).",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

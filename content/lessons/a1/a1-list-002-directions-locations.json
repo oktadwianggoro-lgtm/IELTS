@@ -1,0 +1,240 @@
+{
+  "code": "A1-LIST-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-LISTENING",
+  "title": "Mengikuti Petunjuk Arah dan Lokasi",
+  "level": "A1",
+  "skill": "LISTENING",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["A1-LIST-001"],
+  "topics": ["cities-housing", "travel-tourism"],
+  "objectives": [
+    "Memahami kata kerja arah: go straight on, turn left/right, cross, take the second road",
+    "Memahami preposisi lokasi: next to, opposite, between, behind, in front of, on the corner of",
+    "Mengikuti rute langkah demi langkah dari transkrip dan menemukan tujuan di peta sederhana",
+    "Mengenali penanda urutan (first, then, after that, finally) dalam petunjuk arah"
+  ],
+  "content": {
+    "explanationId": "Petunjuk arah dan lokasi adalah tema favorit IELTS Listening, terutama Section 2 (sering berupa soal peta/map labelling) dan kadang Section 1. Anda mendengar seseorang menjelaskan jalan menuju suatu tempat atau menjelaskan letak bangunan, lalu Anda harus memilih huruf di peta atau menulis nama tempat. Kosakata yang dipakai sebenarnya terbatas, sehingga bisa dikuasai dengan latihan.\n\nAda dua kelompok bahasa yang perlu Anda kenali:\n- **Kata kerja arah (gerakan)**: go straight on / go along (jalan lurus), turn left / turn right (belok), take the first/second left (ambil belokan pertama/kedua ke kiri), cross the road/bridge (menyeberang), go past the bank (melewati), walk to the end of the street (sampai ujung jalan).\n- **Preposisi lokasi (posisi diam)**: next to (di sebelah), opposite (di seberang/berhadapan), between A and B (di antara), behind (di belakang), in front of (di depan), on the corner of (di sudut), on your left/right (di sebelah kiri/kanan Anda).\n\nPetunjuk arah selalu berurutan, dan pembicara memakai penanda urutan: first, then, after that, when you reach..., finally. Penanda ini membantu Anda tahu kapan satu langkah selesai dan langkah berikutnya dimulai. Saat mengikuti peta, gunakan jari atau pensil untuk 'berjalan' di peta mengikuti setiap instruksi — jangan hanya mendengar.\n\nPerhatikan juga sudut pandang. 'On your left' berarti kiri dari arah orang yang berjalan, bukan kiri halaman kertas. Jika rute berbelok ke bawah peta, kiri dan kanan Anda bisa terbalik dibanding kiri dan kanan kertas. Ini sumber kesalahan paling umum dalam soal peta. Selain itu, 'opposite' dalam bahasa Inggris berarti berhadapan di seberang jalan — bukan 'berlawanan arah'.",
+    "coreConcept": "Directions (movement): go straight on, turn left/right, take the second right, cross the road, go past the park, at the end of the street\nLocation (position): next to, opposite (across the street, facing), between A and B, behind, in front of, on the corner of X and Y, on your left/right\nSequence markers: first, then, after that, when you get to…, finally\nRule: 'left/right' depends on the walker's direction, not the page.",
+    "examples": [
+      {
+        "correct": "The bank is opposite the post office. (bank dan kantor pos berhadapan, dipisahkan jalan)",
+        "incorrect": "The bank is opposite of the post office.",
+        "reason": "'Opposite' langsung diikuti kata benda, tanpa 'of'. Pelajar sering menambahkan 'of' karena terjemahan 'di seberang dari'."
+      },
+      {
+        "correct": "Take the second turning on the left, and the café is on your right.",
+        "incorrect": "Take the second turning on the left, and the café is in your right.",
+        "reason": "Posisi kiri/kanan memakai 'on': on your right, on the left."
+      },
+      {
+        "correct": "The library is between the bookshop and the cinema.",
+        "incorrect": "The library is between the bookshop with the cinema.",
+        "reason": "Pola yang benar: between A and B."
+      },
+      {
+        "correct": "Go past the station and turn right at the traffic lights.",
+        "incorrect": "Go pass the station and turn right in the traffic lights.",
+        "reason": "'Go past' (preposisi) bukan 'go pass'. Titik belok memakai 'at the traffic lights / at the roundabout'."
+      }
+    ],
+    "realWorldExample": "Turis bertanya di jalan: 'Excuse me, how do I get to the museum?' Jawaban: 'Go straight on along this road and take the second left. Walk past the park, and the museum is on your right, opposite the hotel. It takes about five minutes.' Kalau Anda bisa mengikuti petunjuk ini di kepala, Anda juga bisa mengerjakan soal peta IELTS.",
+    "ieltsExample": "IELTS Listening Section 2 sering memberi peta dengan huruf A-H dan daftar tempat (mis. café, toilets, gift shop). Transkrip contoh: 'As you come in through the main entrance, the gift shop is immediately on your left. If you go straight on, you'll see the café at the end of the corridor, next to the toilets.' Anda memilih huruf di peta yang sesuai dengan setiap tempat.",
+    "tables": [
+      {
+        "title": "Bahasa arah dan lokasi",
+        "headers": ["Ungkapan", "Arti", "Contoh"],
+        "rows": [
+          ["go straight on / go along", "jalan lurus", "Go straight on for 100 metres."],
+          ["take the first/second left", "ambil belokan pertama/kedua ke kiri", "Take the second left after the bank."],
+          ["cross", "menyeberang", "Cross the bridge."],
+          ["go past", "melewati", "Go past the supermarket."],
+          ["next to", "di sebelah", "The pharmacy is next to the bank."],
+          ["opposite", "di seberang, berhadapan", "The school is opposite the park."],
+          ["between A and B", "di antara A dan B", "It's between the café and the hotel."],
+          ["on the corner of", "di sudut / pojok", "It's on the corner of King Street and Hill Road."],
+          ["behind / in front of", "di belakang / di depan", "The car park is behind the station."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "The hotel is opposite of the station.",
+        "correction": "The hotel is opposite the station.",
+        "note": "Terjemahan 'di seberang dari' membuat pelajar menambah 'of'. 'Opposite' tidak memerlukan 'of'."
+      },
+      {
+        "mistake": "Memakai kiri/kanan kertas, bukan kiri/kanan orang yang berjalan, saat mengerjakan soal peta.",
+        "correction": "Bayangkan Anda berjalan di peta dan putar arah tubuh Anda sesuai rute.",
+        "note": "Jika rute mengarah ke bawah peta, 'on your left' akan berada di sisi KANAN kertas."
+      },
+      {
+        "mistake": "Go pass the bank. / Turn left in the corner.",
+        "correction": "Go past the bank. / Turn left at the corner.",
+        "note": "'Pass' adalah kata kerja; setelah 'go' gunakan preposisi 'past'. Titik belok memakai 'at'."
+      },
+      {
+        "mistake": "Menganggap 'behind' dan 'in front of' sama dengan 'before' dan 'after'.",
+        "correction": "Behind/in front of = posisi tempat; before/after = urutan waktu atau rute.",
+        "note": "Dalam bahasa Indonesia 'sebelum' bisa berarti tempat ('sebelum lampu merah'), tetapi dalam bahasa Inggris lebih aman memakai 'before you reach the traffic lights'."
+      }
+    ],
+    "strategy": "1. Sebelum audio, lihat peta: temukan titik awal ('You are here' / entrance) dan nama jalan atau bangunan yang sudah tertulis.\n2. Baca daftar tempat yang harus dicari, dan perhatikan urutannya — biasanya sesuai urutan dalam audio.\n3. Saat audio diputar, 'jalankan' pensil di peta mengikuti setiap instruksi (lurus, belok, lewati).\n4. Dengarkan penanda urutan (first, then, after that) dan preposisi lokasi (next to, opposite, between).\n5. Jika arah rute ke bawah peta, ingat bahwa kiri-kanan terbalik terhadap kertas.",
+    "guidedPractice": [
+      {
+        "prompt": "Terjemahkan ke bahasa Inggris: 'Apotek ada di antara bank dan kafe.'",
+        "hint": "Gunakan pola 'between ... and ...'."
+      },
+      {
+        "prompt": "Lengkapi: 'Go ____ the park and turn left ____ the traffic lights.'",
+        "hint": "Melewati = go past; titik belok memakai 'at'."
+      },
+      {
+        "prompt": "Anda berjalan ke arah SELATAN (ke bawah peta). Petunjuk: 'The museum is on your left.' Di sisi mana kertas museum itu berada?",
+        "hint": "Saat menghadap ke bawah peta, kiri Anda = kanan kertas."
+      },
+      {
+        "prompt": "Perbaiki: 'The car park is opposite of the cinema.'",
+        "hint": "Hapus satu kata."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis petunjuk arah 4-5 langkah dari rumah Anda ke toko terdekat memakai first, then, after that, finally.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Gambar peta sederhana lingkungan Anda dengan 6 bangunan. Tulis 6 kalimat lokasi (next to, opposite, between, behind, on the corner of).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Minta teman membacakan petunjuk arah di peta yang Anda gambar tanpa menyebut tujuannya. Temukan tujuannya hanya dari mendengar.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Dengarkan video tur kampus atau museum berbahasa Inggris dan gambar sketsa denah berdasarkan apa yang Anda dengar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Soal arah dan lokasi memakai kosakata terbatas: kata kerja gerakan (go straight on, turn, take the second left, cross, go past) dan preposisi posisi (next to, opposite, between, behind, on the corner of). Ikuti rute dengan pensil, perhatikan penanda urutan, dan ingat bahwa kiri-kanan mengikuti arah orang yang berjalan.",
+    "checklist": [
+      "Saya bisa memahami dan memakai kata kerja arah seperti turn left dan go past",
+      "Saya bisa menjelaskan lokasi dengan next to, opposite, between, dan on the corner of",
+      "Saya bisa mengikuti rute di peta langkah demi langkah dari transkrip",
+      "Saya tidak bingung dengan kiri-kanan saat rute berbelok di peta"
+    ],
+    "applicationTask": "Gunakan aplikasi peta di ponsel untuk memilih satu tempat di kota Anda. Tulis petunjuk arah dalam bahasa Inggris (5-6 kalimat) dari sekolah/kantor Anda ke tempat itu, lalu rekam diri Anda membacanya. Dengarkan kembali dan cek apakah setiap langkah jelas."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-LIST-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "\"The bank is opposite the school.\" What does this mean?" },
+      "options": [
+        { "id": "A", "text": "The bank is next to the school." },
+        { "id": "B", "text": "The bank is across the road, facing the school." },
+        { "id": "C", "text": "The bank is behind the school." },
+        { "id": "D", "text": "The bank is inside the school." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Opposite' berarti berhadapan di seberang jalan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-LIST-002-Q2",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Where is the café?",
+        "context": "Transcript: \"Walk along Station Road. You'll see a bookshop and a cinema. The café is between them, so it's between the bookshop and the cinema.\"",
+        "instructions": "NO MORE THAN FIVE WORDS."
+      },
+      "answerKey": "between the bookshop and the cinema",
+      "acceptedAnswers": ["between the bookshop and cinema", "between bookshop and cinema", "Between the bookshop and the cinema"],
+      "explanation": "Pembicara menyatakan dengan jelas: 'between the bookshop and the cinema'.",
+      "wordLimit": 5,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Where is the post office?",
+        "context": "Transcript: \"Go straight on and take the second road on the right. That's Park Lane. The post office is at the end of Park Lane, on the left, next to the pharmacy.\""
+      },
+      "options": [
+        { "id": "A", "text": "On the first road on the right, next to the bank" },
+        { "id": "B", "text": "At the end of Park Lane, next to the pharmacy" },
+        { "id": "C", "text": "At the start of Park Lane, opposite the pharmacy" },
+        { "id": "D", "text": "On the second road on the left" }
+      ],
+      "answerKey": "B",
+      "explanation": "Rute: lurus → belokan KEDUA ke KANAN (Park Lane) → di ujung jalan, sebelah kiri, di sebelah apotek.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-LIST-002-Q4",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Go pass the supermarket and turn right.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Go past the supermarket and turn right.",
+      "acceptedAnswers": ["Go past the supermarket and turn right", "go past the supermarket and turn right."],
+      "explanation": "Setelah 'go' gunakan preposisi 'past' (melewati), bukan kata kerja 'pass'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-002-Q5",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the directions in the order the speaker says them.",
+        "context": "Transcript: \"First, cross the bridge. After that, go past the big hotel. Then turn left at the roundabout, and finally the stadium is in front of you.\"",
+        "instructions": "A) turn left at the roundabout  B) cross the bridge  C) go past the hotel  D) the stadium is in front of you. Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-C-A-D",
+      "acceptedAnswers": ["BCAD", "B, C, A, D", "B C A D", "b-c-a-d"],
+      "explanation": "Penanda urutan: First (cross the bridge) → After that (go past the hotel) → Then (turn left) → finally (stadium).",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-LIST-002-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The toilets are on the left of the main entrance.",
+        "context": "Transcript: \"When you come in through the main entrance, the ticket office is on your right. The toilets are opposite the ticket office.\"",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Ticket office ada di kanan; toilet berada di seberangnya (opposite), berarti di sisi kiri saat masuk dari pintu utama.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-LIST-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The bus stop is on the ____ of High Street and Mill Road.",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "corner",
+      "explanation": "Pola 'on the corner of A and B' dipakai untuk tempat di persimpangan dua jalan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

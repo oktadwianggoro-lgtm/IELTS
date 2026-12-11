@@ -1,0 +1,253 @@
+{
+  "code": "B1-LIST-002",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-LISTENING",
+  "title": "Map/Plan/Diagram Labelling, Multiple Choice & Matching",
+  "level": "B1",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B1-LIST-001"],
+  "topics": ["travel-tourism", "cities-housing", "academic-discussion", "test-strategy"],
+  "objectives": [
+    "Menguasai bahasa arah dan posisi untuk soal map/plan labelling",
+    "Memahami cara kerja soal diagram labelling (bagian alat atau proses)",
+    "Menerapkan strategi multiple choice: membandingkan opsi dan mengeliminasi distractor",
+    "Mengerjakan soal matching dengan menyiapkan sinonim untuk setiap opsi"
+  ],
+  "content": {
+    "explanationId": "Soal **map/plan labelling** biasanya muncul di Part 2. Anda melihat denah (misalnya taman, museum, kampus, atau pusat kota) dengan beberapa bangunan berlabel huruf, lalu mendengar pemandu menjelaskan letak setiap tempat. Tugas Anda adalah mencocokkan nama tempat dengan huruf di peta. Kesulitannya bukan pada kosakata sulit, tetapi pada kecepatan mengikuti arah: 'Go past the fountain, then take the second path on your left. The gift shop is just opposite the toilets.'\n\nKunci sukses map labelling adalah **orientasi sebelum audio**. Temukan titik awal (biasanya ditandai 'You are here' atau 'Entrance'), perhatikan arah mata angin jika ada (north, south, east, west), dan identifikasi landmark yang sudah berlabel. Penutur hampir selalu bergerak dari titik awal secara berurutan. Kuasai bahasa posisi: next to, opposite, behind, in front of, between, at the end of, on the corner of, in the north-east corner, turn left/right, go straight ahead, go past, cross the bridge.\n\n**Diagram labelling** mirip, tetapi gambarnya berupa alat, mesin, atau proses (misalnya sistem filter air). Anda mengisi label dengan kata dari audio, biasanya dengan batas jumlah kata. Bahasa yang sering dipakai: at the top/bottom, the upper/lower part, attached to, connected to, inside, flows into, is then passed through.\n\n**Multiple choice** di Listening menantang karena ketiga opsi biasanya disebut dalam audio, tetapi hanya satu yang benar-benar menjawab pertanyaan. Opsi lain disebut lalu ditolak, atau benar tetapi untuk orang/waktu yang berbeda. Baca soal dengan teliti: apakah yang ditanya 'the main reason', 'what surprised her', atau 'what they decided'? Lalu dengarkan sampai keputusan atau pendapat akhir.\n\n**Matching** meminta Anda mencocokkan daftar item (misalnya nama orang, tempat, atau fasilitas) dengan daftar opsi (misalnya pendapat, fitur, atau lokasi). Biasanya ada lebih banyak opsi daripada item, dan opsi bisa dipakai lebih dari sekali hanya jika instruksi menyatakannya. Karena audio mengikuti urutan item, bukan urutan opsi, siapkan sinonim untuk setiap opsi sebelum audio dimulai agar Anda bisa mengenalinya dengan cepat."
+,
+    "coreConcept": "Map/plan labelling:\n- Find the starting point and compass directions BEFORE listening.\n- Key language: next to, opposite, behind, between, at the end of, on the corner of, turn left/right, go past, straight ahead, north/south/east/west.\nDiagram labelling: at the top/bottom, attached to, connected to, flows into, is passed through.\nMultiple choice:\n- Several options are usually mentioned; only one answers the exact question.\n- Underline the question focus (reason, problem, decision) and listen to the end of the idea.\nMatching:\n- Items are heard in order; options are not.\n- Prepare synonyms for each option; options may be extra or reusable only if instructions say so.",
+    "examples": [
+      {
+        "correct": "Audio: 'The café is opposite the information centre, on the other side of the main path.' → Place the café across from the information centre.",
+        "incorrect": "Place the café next to the information centre.",
+        "reason": "'Opposite' berarti berseberangan, bukan bersebelahan ('next to')."
+      },
+      {
+        "correct": "Audio: 'Turn right at the gate, and the car park is on your left.' → Belok kanan dulu, lalu lahan parkir di sisi kiri jalan yang baru.",
+        "incorrect": "The car park is on the right side.",
+        "reason": "Dua instruksi arah harus diikuti berurutan: 'turn right' adalah gerakan, 'on your left' adalah posisi setelah berbelok."
+      },
+      {
+        "correct": "Question: 'Why did Maria choose the course?' Audio: 'The fees were reasonable, but what really made me sign up was the chance to do an internship.' → Answer: the internship.",
+        "incorrect": "Answer: the low fees.",
+        "reason": "Biaya disebut, tetapi 'what really made me sign up' menunjukkan alasan utama adalah internship."
+      },
+      {
+        "correct": "Matching option: 'easy to reach'. Audio: 'It's only five minutes from the station.' → Cocok.",
+        "incorrect": "Mencari kata 'easy' atau 'reach' di audio.",
+        "reason": "Opsi matching hampir selalu diparafrasekan; 'five minutes from the station' = 'easy to reach'."
+      }
+    ],
+    "realWorldExample": "Saat berkunjung ke kampus baru untuk orientasi, staf berkata: 'From the main gate, walk straight ahead past the library. The registration office is the building at the end of the path, on the corner, opposite the sports hall.' Kemampuan mengikuti petunjuk seperti ini membantu Anda di tes dan di kehidupan nyata di luar negeri.",
+    "ieltsExample": "Part 2 map: Peta taman kota dengan huruf A-H. Audio: 'Starting at the main entrance in the south, take the path heading north. The first building on your right is the visitor centre. Keep going until you reach the lake; the boat hire is on the western side of the lake.' Part 3 matching: tiga mahasiswa membahas sumber penelitian, dan Anda mencocokkan setiap sumber dengan komentar seperti 'out of date', 'too general', atau 'very reliable'.",
+    "tables": [
+      {
+        "title": "Bahasa Arah dan Posisi",
+        "headers": ["Ekspresi", "Arti", "Contoh"],
+        "rows": [
+          ["opposite", "berseberangan dengan", "The bank is opposite the post office."],
+          ["next to / beside", "di sebelah", "The toilets are next to the café."],
+          ["between A and B", "di antara A dan B", "The shop is between the gym and the pool."],
+          ["at the end of", "di ujung", "The lab is at the end of the corridor."],
+          ["on the corner of", "di sudut", "It's on the corner of Elm Road."],
+          ["go past", "melewati", "Go past the fountain."],
+          ["straight ahead", "lurus ke depan", "Walk straight ahead for 50 metres."],
+          ["in the north-east corner", "di sudut timur laut", "The garden is in the north-east corner."],
+          ["just before / just after", "tepat sebelum / sesudah", "Turn left just after the bridge."]
+        ]
+      },
+      {
+        "title": "Strategi per Tipe Soal",
+        "headers": ["Tipe", "Sebelum audio", "Selama audio", "Jebakan utama"],
+        "rows": [
+          ["Map/plan", "Cari titik awal, arah mata angin, landmark", "Ikuti gerakan penutur dengan jari/pensil", "Tertukar kiri/kanan setelah berbelok"],
+          ["Diagram", "Pahami fungsi alat, tebak jenis kata (noun)", "Perhatikan kata posisi (top, inside)", "Melebihi batas kata"],
+          ["Multiple choice", "Garis bawahi fokus soal, bedakan opsi", "Dengarkan sampai keputusan akhir", "Opsi yang disebut lalu ditolak"],
+          ["Matching", "Siapkan sinonim untuk setiap opsi", "Ikuti urutan item, bukan opsi", "Mencari kata yang sama persis"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Tertukar 'opposite' dengan 'next to'.",
+        "correction": "Opposite = berseberangan (di sisi lain jalan/jalur); next to = bersebelahan.",
+        "note": "Dalam Bahasa Indonesia 'di depan' bisa berarti 'opposite' maupun 'in front of', sehingga posisi sering tertukar."
+      },
+      {
+        "mistake": "Tidak menyesuaikan kiri/kanan setelah penutur berbelok di peta.",
+        "correction": "Putar orientasi Anda sesuai arah jalan penutur, atau gunakan pensil untuk 'berjalan' di peta.",
+        "note": "Arah kiri/kanan selalu relatif terhadap arah hadap orang yang berjalan, bukan terhadap kertas."
+      },
+      {
+        "mistake": "Memilih opsi multiple choice karena kata di opsi persis didengar.",
+        "correction": "Tunggu pernyataan akhir; opsi yang terdengar paling awal sering kali distractor.",
+        "note": "Pembuat soal sengaja menyebut ketiga opsi agar Anda harus memahami, bukan sekadar mencocokkan kata."
+      },
+      {
+        "mistake": "Mencoba membaca semua opsi matching sambil mendengar tanpa persiapan.",
+        "correction": "Sebelum audio, tulis 1-2 sinonim di samping setiap opsi.",
+        "note": "Membaca 7-8 opsi sambil mendengar terlalu berat; persiapan sinonim mempercepat pengenalan."
+      }
+    ],
+    "strategy": "1. Gunakan waktu membaca untuk orientasi: titik awal, arah mata angin, landmark berlabel.\n2. Untuk map, gerakkan pensil mengikuti rute penutur; tulis huruf jawaban segera.\n3. Untuk diagram, tebak jenis kata yang hilang dan perhatikan batas kata.\n4. Untuk multiple choice, garis bawahi fokus soal dan cari perbedaan kunci antaropsi.\n5. Untuk matching, tulis sinonim di samping setiap opsi; ikuti urutan item di audio.\n6. Jika ragu, coret opsi yang jelas ditolak, lalu pilih dari sisa opsi.",
+    "guidedPractice": [
+      {
+        "prompt": "Anda berada di pintu masuk selatan dan berjalan ke utara. Penutur berkata 'Take the first right.' Ke arah mata angin mana Anda berbelok?",
+        "hint": "Menghadap utara, kanan Anda adalah timur."
+      },
+      {
+        "prompt": "Opsi matching: 'good value for money'. Tulis dua paraphrase yang mungkin terdengar di audio.",
+        "hint": "Misalnya: 'it doesn't cost much for what you get', 'reasonably priced'."
+      },
+      {
+        "prompt": "Soal: 'What problem did the students have with the survey?' Audio: 'The questions were fine, and we got enough people, but entering the data took forever.' Apa jawabannya?",
+        "hint": "Dua hal disebut sebagai tidak bermasalah; perhatikan bagian setelah 'but'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Gambar denah sederhana rumah atau sekolah Anda, lalu tulis 5 kalimat yang menjelaskan letak ruangan memakai ekspresi dari tabel.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Minta teman membacakan petunjuk arah di peta yang Anda buat (atau rekam sendiri), lalu labeli peta tanpa melihat teks.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat satu soal multiple choice Listening orisinal dengan transkrip pendek di mana ketiga opsi disebut, tetapi hanya satu yang benar. Jelaskan mengapa dua opsi lain adalah distractor.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Map/plan labelling membutuhkan orientasi sebelum audio dan penguasaan bahasa posisi seperti opposite, next to, between, dan at the end of. Diagram labelling memerlukan perhatian pada kata posisi dan batas kata. Multiple choice menuntut Anda mendengar sampai keputusan akhir, dan matching menuntut persiapan sinonim untuk setiap opsi.",
+    "checklist": [
+      "Saya bisa memakai minimal 8 ekspresi arah dan posisi dengan tepat",
+      "Saya selalu menemukan titik awal dan arah mata angin sebelum audio map dimulai",
+      "Saya bisa mengeliminasi opsi multiple choice yang disebut lalu ditolak",
+      "Saya menyiapkan sinonim untuk opsi matching sebelum mendengar"
+    ],
+    "applicationTask": "Buka Google Maps di sekitar rumah Anda. Pilih rute 300 meter ke suatu tempat (warung, masjid, sekolah) dan rekam diri Anda memberi petunjuk arah dalam bahasa Inggris selama 1 menit. Dengarkan ulang dan periksa apakah Anda memakai minimal 5 ekspresi posisi dengan benar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-LIST-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Read the transcript. Where is the gift shop?",
+        "context": "Guide: As you come through the main entrance, the ticket office is directly in front of you. The gift shop isn't next to it, as many people expect. It's actually on the other side of the courtyard, opposite the ticket office."
+      },
+      "options": [
+        { "id": "A", "text": "next to the ticket office" },
+        { "id": "B", "text": "behind the main entrance" },
+        { "id": "C", "text": "across the courtyard from the ticket office" },
+        { "id": "D", "text": "inside the ticket office" }
+      ],
+      "answerKey": "C",
+      "explanation": "'It isn't next to it' menolak opsi A. 'On the other side of the courtyard, opposite the ticket office' = across the courtyard from the ticket office.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-LIST-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "You are walking north. You turn left. Which direction are you now facing?" },
+      "options": [
+        { "id": "A", "text": "east" },
+        { "id": "B", "text": "west" },
+        { "id": "C", "text": "south" },
+        { "id": "D", "text": "north" }
+      ],
+      "answerKey": "B",
+      "explanation": "Menghadap utara, kiri Anda adalah barat. Setelah belok kiri, Anda menghadap barat.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-LIST-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript and label the diagram: The dirty water first enters the ____ at the top of the filter.",
+        "context": "Speaker: Dirty water is poured into the funnel at the very top. From there, it passes through a layer of sand, then gravel, and finally clean water collects in the tank at the bottom.",
+        "instructions": "Tulis SATU kata."
+      },
+      "answerKey": "funnel",
+      "explanation": "Audio: 'poured into the funnel at the very top'. Bagian atas filter adalah funnel.",
+      "wordLimit": 1,
+      "topics": ["science"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-LIST-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript. What was the main reason Tom chose the evening course?",
+        "context": "Tom: The evening course was a bit cheaper, which was nice, and the teacher had good reviews. But honestly, the deciding factor was that I work during the day, so I simply had no other choice."
+      },
+      "options": [
+        { "id": "A", "text": "It was cheaper." },
+        { "id": "B", "text": "The teacher was highly rated." },
+        { "id": "C", "text": "It fitted around his job." },
+        { "id": "D", "text": "His friends were taking it." }
+      ],
+      "answerKey": "C",
+      "explanation": "A dan B disebut, tetapi 'the deciding factor was that I work during the day' menunjukkan alasan utama: jadwal pekerjaan. C adalah paraphrase-nya.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-LIST-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript. Which comment matches the student's opinion of the online journal?",
+        "context": "Student: The textbook was useful but a bit old. The online journal, on the other hand, had articles published just last month, so it's the most current source we've got."
+      },
+      "options": [
+        { "id": "A", "text": "out of date" },
+        { "id": "B", "text": "up to date" },
+        { "id": "C", "text": "hard to understand" },
+        { "id": "D", "text": "too expensive" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Articles published just last month' dan 'the most current source' = up to date. 'A bit old' adalah komentar untuk textbook, bukan journal.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-LIST-002-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: The toilets are between the café and the playground.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan transkrip.",
+        "context": "Guide: Walk past the café and you'll see the playground. The toilets are just beyond the playground, at the end of the path."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Urutannya: café → playground → toilets. Toilet berada setelah playground, di ujung jalur, bukan di antara café dan playground.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-LIST-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which preposition phrase means 'in the space with one thing on each side'?",
+        "instructions": "Tulis SATU kata."
+      },
+      "answerKey": "between",
+      "explanation": "'Between A and B' berarti berada di antara dua benda, satu di setiap sisi.",
+      "wordLimit": 1,
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "code": "A1-READ-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-READING",
+  "title": "Memahami Iklan, Email, dan Jadwal",
+  "level": "A1",
+  "skill": "READING",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["A1-READ-001"],
+  "topics": ["everyday-services", "workplace", "travel-tourism"],
+  "objectives": [
+    "Mengenali bagian-bagian iklan (apa yang ditawarkan, harga, syarat, kontak)",
+    "Memahami tujuan dan informasi kunci dalam email pendek (pengirim, alasan, permintaan)",
+    "Membaca jadwal (timetable) dengan benar: baris, kolom, dan catatan kaki",
+    "Memahami singkatan umum dalam teks praktis (Mon, approx., incl., p/w, Rd, tel.)"
+  ],
+  "content": {
+    "explanationId": "Iklan, email, dan jadwal adalah teks 'dunia nyata' yang sangat sering muncul di IELTS General Training Reading Section 1 dan 2, dan juga muncul di Listening sebagai konteks. Teks seperti ini pendek, tetapi padat informasi dan punya format khusus. Jika Anda tahu di mana biasanya informasi diletakkan, Anda bisa menemukan jawaban jauh lebih cepat.\n\n**Iklan (advertisement)** biasanya punya pola: judul menarik → apa yang ditawarkan → detail (lokasi, ukuran, waktu) → harga → syarat → cara menghubungi. Perhatikan singkatan: p/w (per week), p/m (per month), incl. (including), approx. (approximately), tel. (telephone), Rd (Road), St (Street). Kata seperti 'only', 'free', 'from £10' (mulai dari £10), dan 'no pets' sering menjadi kunci jawaban.\n\n**Email** pendek punya struktur:\n1. Subject — ringkasan topik (sangat membantu untuk skimming).\n2. Salam — Dear Mr Lee / Hi Anna (menunjukkan formal atau informal).\n3. Kalimat pertama — biasanya alasan menulis ('I am writing to…', 'Just a quick note to…').\n4. Isi — detail dan permintaan ('Could you…?', 'Please…').\n5. Penutup — Best wishes / Regards + nama pengirim.\nPertanyaan IELTS sering bertanya: Why is the person writing? What does the writer want the reader to do?\n\n**Jadwal (timetable)** dibaca seperti tabel: cari baris (mis. nama stasiun atau hari) dan kolom (mis. jam keberangkatan), lalu lihat titik pertemuannya. Jangan lupa membaca **catatan kaki** (footnote) bertanda * atau †, misalnya '*Does not run on Sundays' — informasi ini sering menjadi jebakan dalam soal TRUE/FALSE/NOT GIVEN.\n\nUntuk ketiga jenis teks ini, strateginya sama: baca pertanyaan dulu, skim format teks untuk tahu di mana informasi berada, lalu scan bagian yang tepat. Bedakan juga FALSE (teks mengatakan sebaliknya) dan NOT GIVEN (teks tidak membahasnya sama sekali).",
+    "coreConcept": "Advert: title → offer → details → price → conditions → contact. Abbreviations: p/w = per week, incl. = including, approx. = approximately, tel. = telephone, Rd = Road.\nEmail: subject → greeting → reason for writing ('I am writing to…') → details/request ('Could you…?') → closing.\nTimetable: find the ROW + the COLUMN → read where they meet → always check footnotes (* = special condition).\nTFNG: TRUE = text agrees; FALSE = text says the opposite; NOT GIVEN = no information.",
+    "examples": [
+      {
+        "correct": "Iklan: 'Room to rent, £90 p/w incl. bills.' → Sewa £90 per minggu, sudah termasuk tagihan listrik/air.",
+        "incorrect": "→ Sewa £90 per bulan, tagihan dibayar terpisah.",
+        "reason": "'p/w' = per week, dan 'incl.' = including (termasuk). Salah membaca singkatan mengubah seluruh makna."
+      },
+      {
+        "correct": "Email: 'I'm writing to change my booking from Friday to Saturday.' → Tujuan: mengubah tanggal pemesanan.",
+        "incorrect": "→ Tujuan: membatalkan pemesanan.",
+        "reason": "'Change' (mengubah) berbeda dengan 'cancel' (membatalkan). Baca kata kerja di kalimat alasan dengan teliti."
+      },
+      {
+        "correct": "Jadwal: '08:15* … *Mon–Fri only' → Bus 08:15 tidak ada pada hari Sabtu.",
+        "incorrect": "→ Bus 08:15 ada setiap hari.",
+        "reason": "Tanda * merujuk ke catatan kaki. Selalu baca catatan kaki di bawah jadwal."
+      },
+      {
+        "correct": "Iklan: 'Guitar lessons from £15.' → Harga TERMURAH £15; bisa lebih mahal.",
+        "incorrect": "→ Semua pelajaran gitar £15.",
+        "reason": "'From £15' berarti 'mulai dari £15', bukan harga tetap."
+      }
+    ],
+    "realWorldExample": "Saat mencari kos di luar negeri, Anda membaca iklan: 'Double room, 10 mins walk to university. £400 p/m excl. bills. No smoking. Call Sarah, tel. 07700 900123.' Dalam beberapa detik Anda harus tahu: harga per bulan, tagihan belum termasuk (excl. = excluding), tidak boleh merokok, dan siapa yang dihubungi. Kemampuan ini juga yang diuji di IELTS General Training.",
+    "ieltsExample": "IELTS General Training Reading Section 1 bisa berisi beberapa iklan kursus singkat lalu soal 'Which course is suitable for beginners?' atau jadwal bus dengan soal TRUE/FALSE/NOT GIVEN seperti 'The last bus leaves at 10 pm.' Section 2 sering berisi email atau memo tempat kerja: 'What must staff do before Friday?'",
+    "tables": [
+      {
+        "title": "Singkatan umum dalam iklan, email, dan jadwal",
+        "headers": ["Singkatan", "Kepanjangan", "Arti"],
+        "rows": [
+          ["p/w, p/m", "per week, per month", "per minggu, per bulan"],
+          ["incl. / excl.", "including / excluding", "termasuk / tidak termasuk"],
+          ["approx.", "approximately", "kira-kira"],
+          ["tel. / mob.", "telephone / mobile", "telepon / ponsel"],
+          ["Rd / St / Ave", "Road / Street / Avenue", "jalan"],
+          ["Mon–Fri", "Monday to Friday", "Senin sampai Jumat"],
+          ["dep. / arr.", "departs / arrives", "berangkat / tiba"],
+          ["ASAP", "as soon as possible", "secepat mungkin"]
+        ]
+      },
+      {
+        "title": "Contoh jadwal bus (Route 7)",
+        "headers": ["Stop", "Bus 1", "Bus 2", "Bus 3*"],
+        "rows": [
+          ["City Centre (dep.)", "07:30", "09:00", "18:45"],
+          ["Hospital", "07:42", "09:12", "18:57"],
+          ["University (arr.)", "07:55", "09:25", "19:10"],
+          ["* Bus 3 does not run on Sundays.", "", "", ""]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mengabaikan singkatan atau menebak artinya (mis. 'p/w' dikira per month).",
+        "correction": "Hafalkan singkatan umum: p/w = per week, p/m = per month, incl. = including.",
+        "note": "Teks berbahasa Indonesia jarang memakai singkatan seperti ini, sehingga pelajar sering melewatkannya."
+      },
+      {
+        "mistake": "Tidak membaca catatan kaki (*) pada jadwal.",
+        "correction": "Setiap kali melihat tanda * atau †, cari penjelasannya di bawah tabel.",
+        "note": "Catatan kaki sering menjadi kunci soal FALSE atau jebakan pilihan ganda."
+      },
+      {
+        "mistake": "Menjawab FALSE padahal informasi tidak ada di teks.",
+        "correction": "Jika teks tidak membahas sama sekali → NOT GIVEN; jika teks mengatakan sebaliknya → FALSE.",
+        "note": "Pelajar sering memakai pengetahuan atau logika pribadi, padahal jawaban hanya boleh berdasarkan teks."
+      },
+      {
+        "mistake": "Mengira 'from £20' artinya harga tetap £20.",
+        "correction": "'From £20' = mulai dari £20 (harga minimum).",
+        "note": "Kata kecil seperti from, only, up to, at least sangat penting dalam iklan."
+      }
+    ],
+    "strategy": "1. Kenali jenis teks dari formatnya (iklan, email, jadwal) — ini memberi tahu di mana informasi biasanya berada.\n2. Baca pertanyaan dan garis bawahi kata kunci.\n3. Untuk iklan: cari bagian harga, syarat, dan kontak. Perhatikan singkatan dan kata kecil (from, only, incl.).\n4. Untuk email: baca subject dan kalimat pertama untuk tujuan; cari 'Could you / Please' untuk permintaan.\n5. Untuk jadwal: temukan baris + kolom, lalu cek catatan kaki.\n6. Untuk TRUE/FALSE/NOT GIVEN: jawab hanya berdasarkan teks, bukan pengetahuan Anda.",
+    "guidedPractice": [
+      {
+        "prompt": "Iklan: 'Bike for sale. Approx. 2 years old. £120 or best offer.' Berapa umur sepedanya?",
+        "hint": "'Approx.' = approximately (kira-kira)."
+      },
+      {
+        "prompt": "Email: 'Hi Tom, I'm writing to ask if you can bring the projector to the meeting tomorrow.' Apa yang diminta penulis?",
+        "hint": "Cari kata kerja setelah 'ask if you can...'."
+      },
+      {
+        "prompt": "Lihat tabel jadwal bus Route 7. Jam berapa Bus 2 tiba di University?",
+        "hint": "Cari baris 'University (arr.)' dan kolom 'Bus 2'."
+      },
+      {
+        "prompt": "Lihat tabel jadwal bus Route 7. Bisakah Anda naik Bus 3 pada hari Minggu?",
+        "hint": "Baca catatan kaki bertanda *."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Cari 2 iklan berbahasa Inggris (online) dan tulis: apa yang ditawarkan, harga, satu syarat, dan cara menghubungi.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Baca jadwal kereta/bus berbahasa Inggris online. Buat 3 soal TRUE/FALSE/NOT GIVEN untuk jadwal itu, termasuk satu dari catatan kaki.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis email pendek (4-5 kalimat) kepada guru untuk mengubah jadwal les. Pastikan ada subject, alasan menulis, dan permintaan.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Bandingkan 3 iklan kursus bahasa (harga, waktu, level). Tulis kursus mana yang paling cocok untuk pemula yang bekerja dari Senin sampai Jumat, dan jelaskan alasannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Iklan, email, dan jadwal punya format yang bisa diprediksi. Kuasai singkatan umum (p/w, incl., approx.), baca subject dan kalimat pertama email untuk tujuannya, baca jadwal dengan baris + kolom + catatan kaki, dan bedakan FALSE dari NOT GIVEN.",
+    "checklist": [
+      "Saya bisa menemukan harga, syarat, dan kontak dalam sebuah iklan",
+      "Saya bisa menjelaskan tujuan dan permintaan dalam email pendek",
+      "Saya bisa membaca jadwal dan memeriksa catatan kakinya",
+      "Saya memahami singkatan umum seperti p/w, incl., dan approx.",
+      "Saya bisa membedakan jawaban FALSE dan NOT GIVEN"
+    ],
+    "applicationTask": "Kumpulkan tiga teks praktis berbahasa Inggris dari internet: satu iklan, satu email (atau newsletter), dan satu jadwal. Untuk masing-masing, tulis 3 pertanyaan beserta jawabannya (minimal satu soal TRUE/FALSE/NOT GIVEN). Kerjakan ulang tiga hari kemudian tanpa melihat jawaban."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-READ-002-Q1",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "How much is the rent per week?",
+        "context": "ROOM TO RENT\nSingle room in a quiet house, 5 mins walk to Green Park station. £95 p/w incl. bills and Wi-Fi. Shared kitchen. No pets. Available from 1 March. Call Mrs Brown, tel. 01632 960455.",
+        "instructions": "Tulis angka dengan simbol mata uang."
+      },
+      "answerKey": "£95",
+      "acceptedAnswers": ["95", "£95 p/w", "95 pounds", "£95.00"],
+      "explanation": "'£95 p/w' = £95 per week.",
+      "evidence": "£95 p/w incl. bills and Wi-Fi.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-READ-002-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: The tenant must pay for electricity separately.",
+        "context": "ROOM TO RENT\nSingle room in a quiet house, 5 mins walk to Green Park station. £95 p/w incl. bills and Wi-Fi. Shared kitchen. No pets. Available from 1 March. Call Mrs Brown, tel. 01632 960455.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'Incl. bills' berarti tagihan (termasuk listrik) sudah termasuk dalam harga sewa. Jadi penyewa TIDAK membayar terpisah → FALSE.",
+      "evidence": "£95 p/w incl. bills and Wi-Fi.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-002-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The room has its own bathroom.",
+        "context": "ROOM TO RENT\nSingle room in a quiet house, 5 mins walk to Green Park station. £95 p/w incl. bills and Wi-Fi. Shared kitchen. No pets. Available from 1 March. Call Mrs Brown, tel. 01632 960455.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Iklan menyebut dapur bersama (shared kitchen), tetapi tidak menyebut kamar mandi sama sekali → NOT GIVEN.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Why is Lina writing this email?",
+        "context": "Subject: Thursday's class\n\nDear Mr Harris,\n\nI am writing to tell you that I can't come to class on Thursday because I have a doctor's appointment. Could you please send me the homework by email? I will finish it before next Monday.\n\nBest wishes,\nLina"
+      },
+      "options": [
+        { "id": "A", "text": "To ask for a new doctor" },
+        { "id": "B", "text": "To say she will miss a class" },
+        { "id": "C", "text": "To cancel her course" },
+        { "id": "D", "text": "To change her homework" }
+      ],
+      "answerKey": "B",
+      "explanation": "Kalimat alasan menulis: 'I am writing to tell you that I can't come to class on Thursday' → ia akan tidak masuk kelas.",
+      "evidence": "I am writing to tell you that I can't come to class on Thursday",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-002-Q5",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What does Lina want Mr Harris to send her?",
+        "context": "Subject: Thursday's class\n\nDear Mr Harris,\n\nI am writing to tell you that I can't come to class on Thursday because I have a doctor's appointment. Could you please send me the homework by email? I will finish it before next Monday.\n\nBest wishes,\nLina",
+        "instructions": "ONE WORD ONLY."
+      },
+      "answerKey": "homework",
+      "acceptedAnswers": ["the homework", "Homework"],
+      "explanation": "Permintaan ditandai 'Could you please send me the homework by email?' → homework.",
+      "wordLimit": 1,
+      "evidence": "Could you please send me the homework by email?",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-READ-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "You want to arrive at the university before 9:30. Which is the LATEST bus you can take from the City Centre?",
+        "context": "ROUTE 7 TIMETABLE\nCity Centre (dep.): 07:30 | 09:00 | 18:45*\nHospital: 07:42 | 09:12 | 18:57*\nUniversity (arr.): 07:55 | 09:25 | 19:10*\n* Does not run on Sundays."
+      },
+      "options": [
+        { "id": "A", "text": "07:30" },
+        { "id": "B", "text": "09:00" },
+        { "id": "C", "text": "09:12" },
+        { "id": "D", "text": "18:45" }
+      ],
+      "answerKey": "B",
+      "explanation": "Bus 09:00 dari City Centre tiba di University pukul 09:25, sebelum 9:30. 09:12 adalah jam di Hospital, bukan City Centre.",
+      "evidence": "City Centre (dep.): 09:00 … University (arr.): 09:25",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-READ-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: You can take the 18:45 bus on Sunday.",
+        "context": "ROUTE 7 TIMETABLE\nCity Centre (dep.): 07:30 | 09:00 | 18:45*\nHospital: 07:42 | 09:12 | 18:57*\nUniversity (arr.): 07:55 | 09:25 | 19:10*\n* Does not run on Sundays.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Bus 18:45 bertanda *, dan catatan kaki menyatakan 'Does not run on Sundays'. Jadi pernyataan ini FALSE.",
+      "evidence": "* Does not run on Sundays.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-READ-002-Q8",
+      "type": "MATCHING",
+      "difficulty": 1,
+      "prompt": { "text": "What does \"approx.\" mean in an advert?" },
+      "options": [
+        { "id": "A", "text": "approximately" },
+        { "id": "B", "text": "approved" },
+        { "id": "C", "text": "appointment" },
+        { "id": "D", "text": "apartment" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Approx.' adalah singkatan dari 'approximately' (kira-kira).",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

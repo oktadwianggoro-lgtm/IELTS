@@ -3,5 +3,17 @@
   { "code": "everyday-services", "name": "Everyday Services", "skill": null },
   { "code": "academic-discussion", "name": "Academic Discussion", "skill": null },
   { "code": "environment", "name": "Environment", "skill": null },
-  { "code": "workplace", "name": "Workplace", "skill": null }
+  { "code": "workplace", "name": "Workplace", "skill": null },
+  { "code": "education", "name": "Education", "skill": null },
+  { "code": "technology", "name": "Technology", "skill": null },
+  { "code": "health", "name": "Health", "skill": null },
+  { "code": "travel-tourism", "name": "Travel & Tourism", "skill": null },
+  { "code": "society-culture", "name": "Society & Culture", "skill": null },
+  { "code": "media", "name": "Media & Communication", "skill": null },
+  { "code": "cities-housing", "name": "Cities & Housing", "skill": null },
+  { "code": "science", "name": "Science & Research", "skill": null },
+  { "code": "economy-business", "name": "Economy & Business", "skill": null },
+  { "code": "government-law", "name": "Government & Law", "skill": null },
+  { "code": "test-strategy", "name": "Test Strategy", "skill": "TEST_STRATEGY" },
+  { "code": "pronunciation", "name": "Pronunciation", "skill": "PRONUNCIATION" }
 ]

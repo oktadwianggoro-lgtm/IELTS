@@ -1,0 +1,238 @@
+{
+  "code": "ENR-READ-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-READING",
+  "title": "Strategi 60 Menit untuk 39-40/40: Urutan Soal, Kapan Melewati, dan Verifikasi Bukti",
+  "level": "C1_ENRICHMENT",
+  "skill": "READING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["ENR-READ-001"],
+  "topics": ["test-strategy", "academic-discussion"],
+  "objectives": [
+    "Menyusun pembagian waktu 60 menit yang realistis untuk tiga passage dengan cadangan waktu verifikasi",
+    "Menentukan urutan mengerjakan tipe soal agar pemahaman teks terbangun secara efisien",
+    "Menerapkan aturan 'skip and return' serta verifikasi bukti untuk setiap jawaban yang meragukan"
+  ],
+  "content": {
+    "explanationId": "Kandidat yang mendapat 35-37 di Reading biasanya sudah memahami teks dengan baik. Yang memisahkan mereka dari 39-40 adalah **manajemen waktu dan disiplin verifikasi**. Di band 8.5-9, Anda mampu mengerjakan hampir semua soal dengan benar — asalkan tidak kehabisan waktu di passage 3, tidak terjebak terlalu lama di satu soal, dan tidak membiarkan jawaban 'rasanya benar' tanpa bukti di teks.\n\n**Pembagian waktu** yang umum dipakai kandidat skor tinggi adalah 17-18 menit untuk passage 1, 19-20 menit untuk passage 2, dan 20-22 menit untuk passage 3, dengan 2-3 menit cadangan. Di tes komputer, jawaban langsung diketik sehingga tidak ada waktu transfer terpisah; di tes kertas, transfer harus dilakukan di dalam 60 menit yang sama. Yang penting bukan angka pastinya, tetapi Anda punya **checkpoint**: jika di menit ke-20 Anda belum selesai passage 1, Anda tahu harus mempercepat.\n\n**Urutan soal** dalam satu passage juga berpengaruh. Soal yang mengikuti urutan teks (TRUE/FALSE/NOT GIVEN, gap-fill, short answer) membantu Anda membaca teks secara bertahap. Soal 'matching headings' dan 'which paragraph contains' membutuhkan gambaran keseluruhan. Banyak kandidat skor tinggi mengerjakan soal yang berurutan dulu, sehingga saat sampai ke soal matching, mereka sudah membaca sebagian besar teks. Pengecualian: matching headings sering lebih baik dikerjakan pertama karena membantu memahami struktur — pilih satu pendekatan dan latih secara konsisten.\n\n**Aturan skip and return**: jika setelah sekitar 90 detik Anda belum menemukan bukti untuk satu soal, tandai, isi tebakan sementara, dan lanjutkan. Soal berikutnya sering membuka lokasi teks yang membantu soal yang dilewati. Kandidat band 7 sering menghabiskan 4-5 menit untuk satu soal NOT GIVEN yang sulit, lalu tergesa-gesa dan kehilangan tiga soal mudah di akhir.\n\n**Verifikasi bukti** adalah kebiasaan inti band 9. Untuk setiap jawaban, Anda harus bisa menunjuk kalimat spesifik di teks. Jika tidak bisa, jawaban itu masih tebakan. Gunakan waktu cadangan di akhir untuk memeriksa soal yang ditandai, terutama TRUE/FALSE/NOT GIVEN (pastikan perbedaan FALSE vs NOT GIVEN) dan gap-fill (pastikan kata diambil persis dari teks, ejaan benar, dan sesuai word limit).",
+    "coreConcept": "60-minute plan: P1 ≈ 17-18 min, P2 ≈ 19-20 min, P3 ≈ 20-22 min, 2-3 min buffer.\n- Checkpoints: finish P1 by ~18 min, P2 by ~38 min.\n- Question order: sequential types (T/F/NG, gap-fill, short answer) usually first; global types (headings, paragraph matching) when you know the text — or headings first if that suits you. Be consistent.\n- Skip rule: ~90 seconds with no evidence → mark, guess, move on, return later.\n- Evidence rule: every answer must point to a specific sentence. No sentence = still a guess.",
+    "examples": [
+      {
+        "correct": "Menit 18: passage 1 selesai, dua soal ditandai untuk dicek. Lanjut ke passage 2.",
+        "incorrect": "Menit 26: masih di passage 1 karena satu soal NOT GIVEN belum yakin.",
+        "reason": "Satu soal bernilai sama dengan soal lain. Menghabiskan 8 menit ekstra untuk satu poin mengorbankan waktu untuk passage 3 yang lebih sulit."
+      },
+      {
+        "correct": "Gap-fill (ONE WORD ONLY): teks berbunyi 'the decline of artisanal fisheries'. Jawaban: artisanal",
+        "incorrect": "Jawaban: traditional (parafrase sendiri)",
+        "reason": "Untuk summary/gap-fill dari teks, kata harus diambil dari teks. Parafrase sendiri dianggap salah meskipun maknanya mirip."
+      },
+      {
+        "correct": "Statement: 'The project was funded by the government.' Teks: 'The project received public funding.' → TRUE, bukti: kalimat paragraf C baris 3.",
+        "incorrect": "→ TRUE karena 'rasanya proyek seperti ini biasanya dari pemerintah'.",
+        "reason": "Jawaban harus berdasarkan bukti di teks, bukan pengetahuan umum. Kebetulan benar di sini, tetapi kebiasaan ini akan menghasilkan kesalahan di soal lain."
+      },
+      {
+        "correct": "Soal matching information 'a reference to an unexpected result' dikerjakan setelah semua soal T/F/NG, karena teks sudah dibaca dan ditandai.",
+        "incorrect": "Mengerjakan matching information pertama dengan membaca ulang seluruh teks untuk setiap pernyataan.",
+        "reason": "Soal yang berurutan membangun peta teks; soal matching lebih cepat setelah Anda tahu isi setiap paragraf."
+      }
+    ],
+    "realWorldExample": "Atlet maraton tidak berlari dengan kecepatan maksimal di kilometer pertama. Mereka punya target waktu per 5 km dan menyesuaikan diri. Reading 60 menit bekerja sama: kandidat yang punya checkpoint waktu bisa mengoreksi kecepatan lebih awal, bukan panik di menit ke-55.",
+    "ieltsExample": "Seorang kandidat menjawab 38 soal dengan benar dalam latihan, tetapi dua soal terakhir passage 3 kosong karena waktu habis. Setelah memakai checkpoint (P1 selesai menit 18, P2 menit 38) dan aturan skip 90 detik, ia menyelesaikan semua soal dengan 3 menit tersisa dan menemukan satu kesalahan ejaan saat verifikasi — skor naik ke 40.",
+    "tables": [
+      {
+        "title": "Rencana waktu 60 menit dengan checkpoint",
+        "headers": ["Bagian", "Alokasi", "Checkpoint", "Jika terlambat"],
+        "rows": [
+          ["Passage 1", "17-18 menit", "Selesai menit ~18", "Tandai soal sulit, lanjutkan segera"],
+          ["Passage 2", "19-20 menit", "Selesai menit ~38", "Kurangi waktu baca awal di passage 3"],
+          ["Passage 3", "20-22 menit", "Selesai menit ~58", "Pastikan semua soal terisi tebakan"],
+          ["Cadangan", "2-3 menit", "Menit 58-60", "Cek soal yang ditandai, ejaan, word limit"]
+        ]
+      },
+      {
+        "title": "Urutan dan teknik per tipe soal",
+        "headers": ["Tipe soal", "Urutan di teks?", "Kapan dikerjakan", "Verifikasi khusus"],
+        "rows": [
+          ["TRUE/FALSE/NOT GIVEN, YES/NO/NOT GIVEN", "Ya", "Awal", "FALSE = teks bertentangan; NOT GIVEN = tidak ada info"],
+          ["Gap-fill / summary completion", "Biasanya ya", "Awal-tengah", "Kata persis dari teks, word limit, grammar cocok"],
+          ["Short answer", "Ya", "Awal-tengah", "Word limit dan ejaan"],
+          ["Matching headings", "Tidak", "Pertama atau terakhir (konsisten)", "Heading mencerminkan ide utama, bukan detail"],
+          ["Which paragraph contains...", "Tidak", "Terakhir", "Cari jenis informasi (contoh, alasan, perbandingan)"],
+          ["Multiple choice (writer's view)", "Biasanya ya", "Setelah memahami arah argumen", "Cek concession dan hedging"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Membaca seluruh passage secara detail sebelum melihat soal.",
+        "correction": "Skim 1-2 menit untuk struktur, lalu baca detail sesuai soal.",
+        "note": "Kebiasaan dari sekolah di Indonesia, di mana teks dibaca lengkap dulu, memakan 6-8 menit per passage yang tidak perlu."
+      },
+      {
+        "mistake": "Tidak mau melewati soal karena merasa 'harus selesai berurutan'.",
+        "correction": "Terapkan aturan 90 detik: tandai, isi tebakan, lanjutkan.",
+        "note": "Rasa tidak nyaman meninggalkan soal adalah hambatan psikologis yang umum; latih secara sadar dalam simulasi."
+      },
+      {
+        "mistake": "Mengubah jawaban di akhir berdasarkan 'feeling' tanpa membaca ulang bukti.",
+        "correction": "Ubah jawaban hanya jika Anda menemukan kalimat bukti yang jelas mendukung jawaban baru.",
+        "note": "Perubahan tanpa bukti lebih sering mengubah jawaban benar menjadi salah."
+      },
+      {
+        "mistake": "Menulis parafrase sendiri di gap-fill.",
+        "correction": "Salin kata dari teks dengan ejaan persis.",
+        "note": "Pelajar tingkat lanjut sering terlalu percaya diri dengan kosakata mereka sendiri."
+      }
+    ],
+    "strategy": "1. Sebelum tes, tetapkan checkpoint pribadi (mis. P1 menit 18, P2 menit 38) dan latih minimal 5 kali dalam simulasi penuh.\n2. Untuk setiap passage: baca judul dan soal (1 menit), skim struktur (1-2 menit), lalu kerjakan soal berurutan.\n3. Terapkan aturan 90 detik; tandai soal yang dilewati dengan simbol yang jelas.\n4. Untuk setiap jawaban, catat nomor baris atau paragraf bukti (garis bawahi di kertas atau gunakan fitur highlight di tes komputer).\n5. Di waktu cadangan: (a) kembali ke soal bertanda, (b) cek ejaan dan word limit gap-fill, (c) pastikan tidak ada jawaban kosong.\n6. Setelah setiap latihan, catat di mana waktu Anda habis dan soal apa yang dilewati — sesuaikan strategi.",
+    "guidedPractice": [
+      {
+        "prompt": "Anda berada di menit ke-22 dan masih di soal 11 (passage 1 memiliki 13 soal). Apa yang harus Anda lakukan?",
+        "hint": "Bandingkan dengan checkpoint passage 1. Berapa menit yang Anda 'utang' ke passage 3?"
+      },
+      {
+        "prompt": "Satu passage memiliki: matching headings (7 soal), TRUE/FALSE/NOT GIVEN (4 soal), summary completion (3 soal). Susun urutan pengerjaan Anda dan jelaskan alasannya.",
+        "hint": "Pertimbangkan tipe mana yang mengikuti urutan teks dan mana yang butuh gambaran global."
+      },
+      {
+        "prompt": "Anda menjawab 'FALSE' untuk satu soal tetapi tidak bisa menemukan kalimat yang bertentangan langsung. Apa yang sebaiknya Anda pertimbangkan?",
+        "hint": "Ingat perbedaan antara 'teks mengatakan sebaliknya' dan 'teks tidak mengatakan apa-apa'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Kerjakan satu passage dengan timer dan catat waktu yang dihabiskan untuk setiap soal. Identifikasi soal yang memakan lebih dari 90 detik.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Kerjakan tes Reading penuh dengan checkpoint ketat. Di setiap checkpoint, tulis menit aktual Anda. Bandingkan dengan rencana.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan tiga tes penuh dalam seminggu. Untuk setiap jawaban, tulis nomor paragraf bukti. Hitung berapa jawaban salah yang tidak memiliki bukti tertulis.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Skor 39-40 di Reading lebih ditentukan oleh manajemen waktu dan verifikasi daripada pemahaman. Gunakan pembagian waktu dengan checkpoint, urutan soal yang konsisten, aturan skip 90 detik, dan prinsip bahwa setiap jawaban harus punya kalimat bukti. Sisakan 2-3 menit untuk memeriksa soal bertanda dan kesalahan teknis.",
+    "checklist": [
+      "Saya punya checkpoint waktu pribadi untuk ketiga passage",
+      "Saya punya urutan pengerjaan tipe soal yang konsisten",
+      "Saya menerapkan aturan skip 90 detik tanpa panik",
+      "Saya bisa menunjuk kalimat bukti untuk setiap jawaban",
+      "Saya memakai waktu cadangan untuk soal bertanda, ejaan, dan word limit"
+    ],
+    "applicationTask": "Kerjakan dua tes Reading penuh dalam kondisi ujian (60 menit, tanpa jeda). Untuk tes pertama, gunakan cara Anda yang biasa; untuk tes kedua, terapkan seluruh strategi lesson ini. Bandingkan skor, waktu per passage, dan jumlah soal yang dilewati. Tulis tiga penyesuaian untuk tes berikutnya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-READ-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "You have spent about 90 seconds on a NOT GIVEN question and still cannot find evidence. According to the lesson, what should you do?" },
+      "options": [
+        { "id": "A", "text": "Keep searching until you are certain." },
+        { "id": "B", "text": "Leave it blank and never return." },
+        { "id": "C", "text": "Mark it, enter a provisional guess, and move on." },
+        { "id": "D", "text": "Re-read the whole passage from the start." }
+      ],
+      "answerKey": "C",
+      "explanation": "Aturan skip and return: tandai, isi tebakan sementara, dan lanjutkan. Kembali saat waktu cadangan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-READ-002-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The initial trial of the scheme was conducted in rural areas.",
+        "instructions": "Write TRUE, FALSE or NOT GIVEN.",
+        "context": "The scheme was first piloted in three mid-sized towns in 2017. Its success there persuaded the ministry to extend it nationwide, including to remote villages, two years later."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks menyatakan uji coba pertama dilakukan di 'three mid-sized towns' — bertentangan dengan 'rural areas'. Desa baru dimasukkan dua tahun kemudian.",
+      "evidence": "'The scheme was first piloted in three mid-sized towns in 2017.'",
+      "topics": ["government-law"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-READ-002-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The ministry expanded the scheme because it was cheaper than the alternatives.",
+        "instructions": "Write TRUE, FALSE or NOT GIVEN.",
+        "context": "The scheme was first piloted in three mid-sized towns in 2017. Its success there persuaded the ministry to extend it nationwide, including to remote villages, two years later."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Alasan perluasan adalah 'its success'; teks tidak menyebut biaya atau alternatif sama sekali.",
+      "topics": ["government-law", "economy-business"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-READ-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the summary: The researchers attributed the fall in fish stocks mainly to ____ fishing methods.",
+        "instructions": "Choose ONE WORD ONLY from the text.",
+        "context": "While warming seas played some part, the team concluded that the principal driver of the collapse was the spread of industrial trawling, which replaced the small-scale methods local communities had used for generations."
+      },
+      "answerKey": "industrial",
+      "explanation": "'Principal driver' = 'mainly', dan metode yang dimaksud adalah 'industrial trawling'. Jawaban harus diambil dari teks; 'modern' atau 'commercial' salah meskipun maknanya dekat.",
+      "evidence": "'...the principal driver of the collapse was the spread of industrial trawling...'",
+      "wordLimit": 1,
+      "topics": ["environment", "economy-business"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-READ-002-Q5",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the end-of-test verification steps in the order recommended by the lesson: (A) check spelling and word limits in gap-fill answers, (B) return to marked questions, (C) make sure no answer is blank.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C."
+      },
+      "answerKey": "B-A-C",
+      "acceptedAnswers": ["BAC", "B, A, C", "B A C"],
+      "explanation": "Strategi lesson: (a) kembali ke soal bertanda, (b) cek ejaan dan word limit, (c) pastikan tidak ada jawaban kosong.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-READ-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "When is it justified to change an answer during the final check?" },
+      "options": [
+        { "id": "A", "text": "When your first answer feels too easy." },
+        { "id": "B", "text": "When you find a specific sentence in the text that clearly supports a different answer." },
+        { "id": "C", "text": "When the same letter appears too many times in a row." },
+        { "id": "D", "text": "When you have extra time and want to be safe." }
+      ],
+      "answerKey": "B",
+      "explanation": "Lesson menekankan bahwa perubahan jawaban harus didasarkan pada bukti teks, bukan perasaan atau pola huruf.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-READ-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "According to the lesson's plan, by approximately which minute should you have finished Passage 2?",
+        "instructions": "Write A NUMBER."
+      },
+      "answerKey": "38",
+      "acceptedAnswers": ["38th", "minute 38", "thirty-eight"],
+      "explanation": "Checkpoint yang disarankan: passage 1 sekitar menit 18, passage 2 sekitar menit 38.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

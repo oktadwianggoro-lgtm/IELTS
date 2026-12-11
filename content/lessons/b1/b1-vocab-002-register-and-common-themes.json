@@ -1,0 +1,252 @@
+{
+  "code": "B1-VOCAB-002",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-VOCABULARY",
+  "title": "Register Formal vs Informal & Tema Environment, Work, Crime, Government, Transport, Media",
+  "level": "B1",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["B1-VOCAB-001"],
+  "topics": ["environment", "workplace", "government-law", "media", "cities-housing"],
+  "objectives": [
+    "Memahami konsep register (formal, semi-formal, informal) dan kapan memakainya di IELTS",
+    "Mengganti kata/frasa informal dengan padanan formal untuk Writing",
+    "Menguasai kosakata inti enam tema: environment, work, crime, government, transport, media",
+    "Menghindari campuran register yang membuat tulisan terdengar tidak konsisten"
+  ],
+  "content": {
+    "explanationId": "Register adalah tingkat keformalan bahasa. Dalam Bahasa Indonesia kita juga mengenalnya: kepada teman kita bilang 'gue nggak bisa dateng', kepada dosen kita menulis 'Mohon maaf, saya tidak dapat hadir'. Bahasa Inggris pun sama. Pilihan register yang tepat menunjukkan bahwa Anda paham konteks, dan inilah salah satu hal yang dinilai di Lexical Resource IELTS.\n\nDi IELTS, register yang dibutuhkan berbeda-beda:\n- **Writing Task 2 dan Task 1 Academic**: formal/akademik. Hindari kontraksi (don't → do not), phrasal verb santai (get rid of → eliminate), dan kata slang (kids, stuff, a lot of → many/a great deal of).\n- **Writing Task 1 General Training (surat)**: tergantung penerima. Surat ke perusahaan = formal; ke rekan kerja atau tetangga = semi-formal; ke teman = informal.\n- **Speaking**: semi-formal hingga informal yang alami. Bahasa yang terlalu kaku ('Furthermore, I would like to elucidate...') justru terdengar seperti hafalan.\n\nCiri-ciri bahasa formal dalam Writing: kata yang lebih presisi berasal dari Latin (increase, obtain, require, sufficient), bentuk pasif dan impersonal ('It is widely believed that...'), tanpa kontraksi, dan tanpa pertanyaan retoris berlebihan. Bahasa informal biasanya memakai phrasal verb (put up with, find out), kontraksi, kata emosional (awesome, terrible), dan sapaan langsung ke pembaca ('you know').\n\nSelain register, Anda perlu kosakata tema. IELTS sering mengangkat topik environment, work, crime, government, transport, dan media. Pelajari kosakata tema ini dalam bentuk **collocation** (pasangan kata yang alami), misalnya 'reduce carbon emissions', 'commit a crime', 'impose a fine', 'ease traffic congestion', 'spread misinformation'. Collocation membuat tulisan terdengar natural dan membantu Anda mengenali paraphrase di Listening dan Reading.\n\nKesalahan umum di level ini adalah **mencampur register**: satu paragraf formal tiba-tiba diselipi 'Plus, it's super bad for the planet.' Penguji akan melihat ketidakkonsistenan ini. Biasakan untuk menentukan register sebelum menulis, lalu pertahankan register itu sampai akhir."
+,
+    "coreConcept": "Register = level of formality.\n- Formal (Task 2, Task 1 Academic, formal letters): no contractions, precise single-word verbs (investigate, reduce, obtain), impersonal structures (It is argued that...), no slang.\n- Semi-formal (letters to colleagues/neighbours, Speaking): polite, some contractions, some phrasal verbs.\n- Informal (letters to friends): contractions, phrasal verbs, idioms, direct address.\nInformal → Formal: a lot of → a large number of/a great deal of; get → obtain/receive; kids → children; big → significant; find out → discover; cut down on → reduce; think → believe/consider.\nLearn theme vocabulary as collocations: reduce emissions, commit a crime, impose a penalty, ease congestion, spread misinformation.",
+    "examples": [
+      {
+        "correct": "Governments should reduce the amount of plastic waste produced each year.",
+        "incorrect": "Governments should cut down on all the plastic stuff we chuck away.",
+        "reason": "Untuk Task 2, 'cut down on', 'stuff', dan 'chuck away' terlalu informal. Gunakan kata formal seperti 'reduce' dan 'plastic waste'."
+      },
+      {
+        "correct": "Many young people find it difficult to obtain secure employment.",
+        "incorrect": "Lots of young people can't get a good job.",
+        "reason": "'Lots of', 'can't', dan 'get a good job' informal. Versi formal memakai 'many', 'find it difficult', dan 'obtain secure employment'."
+      },
+      {
+        "correct": "Hi Sam, thanks for inviting me! I'd love to come to your party.",
+        "incorrect": "Dear Sam, I am writing to formally accept your kind invitation to your party.",
+        "reason": "Surat kepada teman dekat (GT Task 1 informal) seharusnya ramah dan santai. Versi formal terdengar kaku dan tidak sesuai hubungan."
+      },
+      {
+        "correct": "Traffic congestion can be eased by improving public transport.",
+        "incorrect": "Traffic jams can be made less by improving public transport.",
+        "reason": "Collocation alami adalah 'ease congestion' atau 'reduce traffic jams'. 'Made less' tidak alami."
+      }
+    ],
+    "realWorldExample": "Di kantor, Anda mengirim pesan ke rekan: 'Hey, can you send me the report?' tetapi ke klien Anda menulis 'Could you kindly send the report at your earliest convenience?' Isinya sama, registernya berbeda karena hubungannya berbeda.",
+    "ieltsExample": "Writing Task 2 (crime): 'Some people believe that longer prison sentences are the most effective way to reduce crime.' Kalimat jawaban yang baik: 'Although harsher punishments may deter some offenders, I believe that rehabilitation programmes are more likely to prevent people from reoffending.' Perhatikan register formal dan collocation tema crime: harsher punishments, deter offenders, rehabilitation, reoffend.",
+    "tables": [
+      {
+        "title": "Informal → Formal (untuk Writing Task 2)",
+        "headers": ["Informal", "Formal", "Contoh formal"],
+        "rows": [
+          ["a lot of / lots of", "many, a large number of, a great deal of", "A large number of citizens support the policy."],
+          ["get", "obtain, receive, become", "Students receive financial support."],
+          ["kids", "children, young people", "Young people spend hours online."],
+          ["big", "significant, considerable, major", "This is a significant problem."],
+          ["find out", "discover, identify", "Researchers discovered a link."],
+          ["cut down on", "reduce, decrease", "We must reduce energy consumption."],
+          ["think", "believe, consider, argue", "Some argue that..."],
+          ["don't / can't / it's", "do not / cannot / it is", "This cannot be ignored."]
+        ]
+      },
+      {
+        "title": "Collocation Tema IELTS",
+        "headers": ["Tema", "Collocation kunci", "Arti singkat"],
+        "rows": [
+          ["Environment", "reduce carbon emissions, renewable energy, protect endangered species", "kurangi emisi, energi terbarukan, lindungi spesies terancam"],
+          ["Work", "job security, work-life balance, apply for a position", "keamanan kerja, keseimbangan kerja-hidup, melamar posisi"],
+          ["Crime", "commit a crime, impose a fine, serve a sentence, repeat offenders", "melakukan kejahatan, menjatuhkan denda, menjalani hukuman, residivis"],
+          ["Government", "introduce a law, allocate funding, raise taxes, public services", "memberlakukan UU, mengalokasikan dana, menaikkan pajak, layanan publik"],
+          ["Transport", "ease traffic congestion, public transport, commute to work", "kurangi kemacetan, transportasi umum, pulang-pergi kerja"],
+          ["Media", "spread misinformation, news coverage, social media platforms", "menyebarkan hoaks, liputan berita, platform media sosial"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memakai kontraksi di Writing Task 2: 'It's clear that governments don't do enough.'",
+        "correction": "It is clear that governments do not do enough.",
+        "note": "Kontraksi wajar di Speaking dan surat informal, tetapi sebaiknya dihindari di essay akademik."
+      },
+      {
+        "mistake": "Terlalu formal di Speaking: 'In my humble opinion, it is undeniably the case that...'",
+        "correction": "Personally, I think...",
+        "note": "Speaking adalah percakapan. Frasa hafalan yang terlalu formal terdengar tidak alami dan tidak menaikkan skor."
+      },
+      {
+        "mistake": "'The crime rate is very high in this era of globalisation.' (frasa klise terjemahan 'di era globalisasi ini')",
+        "correction": "Crime rates have risen in many large cities in recent years.",
+        "note": "Frasa klise yang sering dipakai dalam tulisan Bahasa Indonesia tidak memberi informasi. Lebih baik spesifik."
+      },
+      {
+        "mistake": "'Make a crime' atau 'do a crime'",
+        "correction": "commit a crime",
+        "note": "Collocation tetap tidak bisa diterjemahkan dari 'melakukan kejahatan' kata per kata."
+      }
+    ],
+    "strategy": "1. Sebelum menulis, tentukan register: Task 2/Academic Task 1 = formal; GT letter = lihat penerima; Speaking = semi-formal alami.\n2. Saat proofreading Task 2, cari kontraksi, phrasal verb santai, dan kata slang, lalu ganti dengan padanan formal.\n3. Pelajari kosakata tema dalam bentuk collocation (verb + noun, adjective + noun), bukan kata tunggal.\n4. Untuk setiap tema, siapkan 5-8 collocation dan satu contoh kalimat yang bisa dipakai di Writing maupun Speaking.\n5. Jangan memakai kata formal yang belum Anda kuasai; kata sederhana yang tepat lebih baik daripada kata canggih yang salah.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah ke formal: 'Lots of kids don't get enough exercise these days.'",
+        "hint": "lots of kids → many children; don't get → do not get/take; these days → nowadays/at present."
+      },
+      {
+        "prompt": "Lengkapi collocation tema crime: 'People who ____ serious crimes should receive long sentences.'",
+        "hint": "Kata kerja yang selalu dipasangkan dengan 'crime'."
+      },
+      {
+        "prompt": "Pilih register yang tepat untuk surat ke manajer hotel tentang keluhan: 'Hey there!' atau 'Dear Sir or Madam,'",
+        "hint": "Penerima tidak dikenal dan konteksnya resmi → formal."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ubah 5 kalimat informal ini ke formal: 'Cars make loads of pollution.', 'The boss can't fire people for no reason.', 'Kids watch too much TV.', 'We need to find out why crime's going up.', 'The government should splash out on buses.'",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Pilih dua tema (misalnya transport dan media) dan tulis 4 kalimat formal untuk masing-masing memakai collocation dari tabel.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf body Task 2 (120 kata) untuk: 'Some people think the media has too much influence on young people. Do you agree?' Gunakan register formal konsisten dan minimal 4 collocation tema media.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Register adalah tingkat keformalan. Writing Task 2 dan Task 1 Academic memerlukan register formal; surat GT menyesuaikan penerima; Speaking memerlukan bahasa alami semi-formal. Pelajari kosakata tema environment, work, crime, government, transport, dan media sebagai collocation, dan jaga register tetap konsisten dalam satu tulisan.",
+    "checklist": [
+      "Saya bisa menentukan register yang tepat untuk setiap bagian IELTS",
+      "Saya bisa mengganti minimal 8 ekspresi informal dengan padanan formal",
+      "Saya menguasai collocation inti untuk enam tema umum IELTS",
+      "Saya bisa menjaga register tetap konsisten dalam satu tulisan"
+    ],
+    "applicationTask": "Tulis dua versi pesan tentang topik yang sama, misalnya 'kemacetan di kota Anda': (1) pesan WhatsApp informal ke teman (50 kata), (2) paragraf formal untuk essay (80 kata). Bandingkan kosakata dan struktur keduanya, lalu catat minimal 5 pasangan informal-formal yang Anda gunakan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-VOCAB-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is most suitable for an IELTS Task 2 essay?" },
+      "options": [
+        { "id": "A", "text": "Loads of people reckon cars are a nightmare for the planet." },
+        { "id": "B", "text": "A large number of people believe that cars cause serious environmental damage." },
+        { "id": "C", "text": "Lots of folks think cars are super bad for nature." },
+        { "id": "D", "text": "Cars, you know, really mess up the environment." }
+      ],
+      "answerKey": "B",
+      "explanation": "B memakai register formal ('a large number of', 'believe', 'serious environmental damage'). Pilihan lain memakai slang dan ekspresi lisan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-VOCAB-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Teenagers who ____ minor crimes should do community service instead of going to prison.",
+        "instructions": "Tulis satu kata kerja yang membentuk collocation alami."
+      },
+      "answerKey": "commit",
+      "acceptedAnswers": ["have committed"],
+      "explanation": "Collocation yang benar: 'commit a crime'. 'Do' atau 'make' tidak dipakai dengan 'crime'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-VOCAB-002-Q3",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in formal style: \"The government should cut down on the money it spends on stuff like roads.\"",
+        "instructions": "Ganti 'cut down on' dan 'stuff like' dengan ekspresi formal."
+      },
+      "answerKey": "The government should reduce its spending on infrastructure such as roads.",
+      "acceptedAnswers": [
+        "The government should reduce the amount of money it spends on infrastructure such as roads.",
+        "The government should reduce its spending on things such as roads.",
+        "The government should decrease its spending on infrastructure such as roads."
+      ],
+      "explanation": "'Cut down on' → 'reduce/decrease'; 'stuff like' → 'such as'. Kata 'infrastructure' membuat kalimat lebih presisi.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-VOCAB-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which collocation best completes: \"Building more cycle lanes would help to ____ traffic congestion.\"" },
+      "options": [
+        { "id": "A", "text": "ease" },
+        { "id": "B", "text": "make" },
+        { "id": "C", "text": "do" },
+        { "id": "D", "text": "commit" }
+      ],
+      "answerKey": "A",
+      "explanation": "Collocation alami untuk tema transport: 'ease traffic congestion' (mengurangi kemacetan).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-VOCAB-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "You are writing a GT Task 1 letter to a close friend. Which opening is most appropriate?" },
+      "options": [
+        { "id": "A", "text": "Dear Sir or Madam, I am writing to enquire about your recent holiday." },
+        { "id": "B", "text": "To whom it may concern," },
+        { "id": "C", "text": "Hi Dina, it was so good to hear from you last week!" },
+        { "id": "D", "text": "Dear Ms Dina, I hereby inform you of my news." }
+      ],
+      "answerKey": "C",
+      "explanation": "Surat kepada teman dekat memakai register informal: sapaan nama depan dan nada ramah.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-VOCAB-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the register problem in this essay sentence: \"Social media platforms spread misinformation, and it's a big deal.\"",
+        "instructions": "Ubah bagian informal menjadi formal."
+      },
+      "answerKey": "Social media platforms spread misinformation, and this is a serious problem.",
+      "acceptedAnswers": [
+        "Social media platforms spread misinformation, which is a serious problem.",
+        "Social media platforms spread misinformation, and this is a significant problem.",
+        "Social media platforms spread misinformation, and it is a serious problem."
+      ],
+      "explanation": "'It's' (kontraksi) dan 'a big deal' (informal) diganti dengan 'this is/it is a serious/significant problem'.",
+      "topics": ["media"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-VOCAB-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which phrase means 'having enough time for both your job and your personal life'?" },
+      "options": [
+        { "id": "A", "text": "job security" },
+        { "id": "B", "text": "work-life balance" },
+        { "id": "C", "text": "career ladder" },
+        { "id": "D", "text": "working conditions" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Work-life balance' = keseimbangan antara pekerjaan dan kehidupan pribadi. 'Job security' = kepastian tidak kehilangan pekerjaan.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

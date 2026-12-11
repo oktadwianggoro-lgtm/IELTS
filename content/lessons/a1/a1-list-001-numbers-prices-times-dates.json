@@ -1,0 +1,252 @@
+{
+  "code": "A1-LIST-001",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-LISTENING",
+  "title": "Menangkap Angka, Harga, Waktu, dan Tanggal (13 vs 30, 14 vs 40)",
+  "level": "A1",
+  "skill": "LISTENING",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": ["STARTER-LISTENING-002"],
+  "topics": ["everyday-services", "travel-tourism"],
+  "objectives": [
+    "Membedakan angka -teen (13-19) dan puluhan -ty (30-90) dari tekanan dan bunyi akhir",
+    "Menulis harga dengan simbol mata uang dan desimal yang benar",
+    "Memahami berbagai cara menyebut waktu (half past, quarter to, 7:45)",
+    "Menulis tanggal dari ucapan seperti 'the twenty-first of March'"
+  ],
+  "content": {
+    "explanationId": "Di IELTS Listening Section 1, hampir selalu ada jawaban berupa angka: nomor telepon, harga, waktu, tanggal, atau jumlah orang. Jawaban ini terlihat mudah, tetapi banyak peserta kehilangan poin karena salah mendengar 13 dan 30, atau 15 dan 50. Satu digit yang salah berarti jawabannya salah seluruhnya.\n\nPerbedaan **-teen** dan **-ty** ada pada dua hal:\n1. **Tekanan**: angka -teen ditekan di belakang (thir-TEEN, four-TEEN, fif-TEEN), sedangkan angka -ty ditekan di depan (THIR-ty, FOR-ty, FIF-ty).\n2. **Bunyi akhir**: -teen punya bunyi /n/ yang jelas dan vokal panjang /iːn/; -ty berakhir pendek /ti/ — dalam aksen Amerika sering terdengar seperti 'thirdy' atau 'fordy'.\nSelain itu, perhatikan konteks: tiket konser seharga 'fifteen' atau 'fifty' pounds? Umur anak 'thirteen' atau 'thirty'? Logika bisa membantu.\n\n**Harga** ditulis dengan simbol mata uang: 'four pounds fifty' = £4.50, 'twelve dollars ninety-nine' = $12.99. Pembicara sering tidak menyebut kata 'pence' atau 'cents'. **Waktu** bisa disebut dua cara: 'seven forty-five' atau 'a quarter to eight' (7:45); 'half past six' (6:30); 'ten past nine' (9:10). Hati-hati: 'half past six' BUKAN 5:30 seperti 'setengah enam' dalam bahasa Indonesia!\n\n**Tanggal** dalam British English biasanya diucapkan 'the twenty-first of March' dan bisa ditulis 21 March atau 21/03. Kenali bentuk ordinal: first (1st), second (2nd), third (3rd), fourth (4th), fifth (5th), twelfth (12th), twentieth (20th), twenty-second (22nd). Dalam soal, pembicara juga sering mengoreksi diri: 'It's on the fourteenth... oh no, sorry, the fifteenth.' Jawaban yang benar selalu informasi TERAKHIR yang dikonfirmasi.",
+    "coreConcept": "Teen vs ty:\n- -teen: stress on the END → thir-TEEN (13), four-TEEN (14), fif-TEEN (15); long /iːn/ sound\n- -ty: stress on the START → THIR-ty (30), FOR-ty (40), FIF-ty (50); short /ti/ ending\nTimes: half past six = 6:30; a quarter to eight = 7:45; ten past nine = 9:10\nPrices: four pounds fifty = £4.50; nineteen ninety-nine = 19.99\nDates: the twenty-first of March = 21 March; listen for corrections ('sorry, I mean…') and write the FINAL answer.",
+    "examples": [
+      {
+        "correct": "Audio: 'The ticket costs fif-TEEN pounds.' → £15",
+        "incorrect": "→ £50",
+        "reason": "Tekanan di akhir kata dan bunyi /iːn/ yang panjang menunjukkan 'fifteen', bukan 'fifty' (FIF-ty)."
+      },
+      {
+        "correct": "Audio: 'The class starts at half past six.' → 6:30",
+        "incorrect": "→ 5:30",
+        "reason": "'Half past six' artinya setengah jam SETELAH jam enam (6:30), berbeda dengan 'setengah enam' dalam bahasa Indonesia (5:30)."
+      },
+      {
+        "correct": "Audio: 'The party is on the third... no, sorry, the fourth of May.' → 4 May",
+        "incorrect": "→ 3 May",
+        "reason": "Pembicara mengoreksi informasinya. Tulis informasi terakhir yang dikonfirmasi."
+      },
+      {
+        "correct": "Audio: 'It's twelve ninety-nine.' → £12.99",
+        "incorrect": "→ £1299",
+        "reason": "Dalam harga, dua angka setelah angka pertama biasanya pence/cents. Konteks (harga kaos) juga menunjukkan £12.99, bukan £1,299."
+      }
+    ],
+    "realWorldExample": "Saat menelepon restoran untuk reservasi: 'A table for four, please, on Friday the thirteenth at a quarter to eight.' Petugas mengulang: 'So that's Friday the thirteenth, seven forty-five, for four people?' Mengulang informasi seperti ini adalah cara orang memastikan angka yang mirip tidak salah dengar — dan sering juga terjadi di rekaman IELTS.",
+    "ieltsExample": "Di IELTS Listening Section 1, Anda mungkin melengkapi formulir: 'Price per person: £ ______' atau 'Start date: ______'. Transkrip contoh: 'The course is forty pounds... sorry, I mean fourteen pounds per lesson, and it starts on the second of June.' Jawaban: 14 dan 2 June. Pembicara sering sengaja menyebut angka yang mirip sebagai pengecoh.",
+    "tables": [
+      {
+        "title": "Angka -teen vs -ty",
+        "headers": ["-teen (tekanan di belakang)", "-ty (tekanan di depan)", "Tips membedakan"],
+        "rows": [
+          ["13 thir-TEEN", "30 THIR-ty", "-teen: /n/ jelas di akhir"],
+          ["14 four-TEEN", "40 FOR-ty", "forty ditulis TANPA 'u'"],
+          ["15 fif-TEEN", "50 FIF-ty", "-ty pendek, sering terdengar 'fifdy'"],
+          ["16 six-TEEN", "60 SIX-ty", "dengarkan konteks (umur, harga)"],
+          ["17 seven-TEEN", "70 SEV-en-ty", "-ty punya 3 suku kata di sini"],
+          ["18 eigh-TEEN", "80 EIGH-ty", "eighteen: satu 't' saja"],
+          ["19 nine-TEEN", "90 NINE-ty", "ninety ditulis dengan 'e'"]
+        ]
+      },
+      {
+        "title": "Cara menyebut waktu",
+        "headers": ["Ucapan", "Ditulis", "Catatan"],
+        "rows": [
+          ["seven o'clock", "7:00", "o'clock hanya untuk jam tepat"],
+          ["ten past seven / seven ten", "7:10", "past = lewat"],
+          ["a quarter past seven", "7:15", "quarter = 15 menit"],
+          ["half past seven / seven thirty", "7:30", "BUKAN 6:30"],
+          ["a quarter to eight / seven forty-five", "7:45", "to = kurang"],
+          ["twenty to nine", "8:40", "kurang 20 menit dari jam 9"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'half past seven' sebagai 6:30.",
+        "correction": "half past seven = 7:30",
+        "note": "Pelajar Indonesia sering menyamakan 'half past seven' dengan 'setengah tujuh' (6:30). Padahal dalam bahasa Inggris, 'half past' + jam yang SUDAH lewat: half past seven = setengah delapan = 7:30."
+      },
+      {
+        "mistake": "Menulis 'fourty' untuk 40.",
+        "correction": "forty",
+        "note": "Four (4) dan fourteen (14) memakai 'u', tetapi forty (40) TIDAK. Ejaan salah = jawaban salah di IELTS jika ditulis dengan huruf."
+      },
+      {
+        "mistake": "Menulis angka pertama yang didengar padahal pembicara kemudian mengoreksi.",
+        "correction": "Tunggu sampai kalimat selesai; tulis angka yang terakhir dikonfirmasi.",
+        "note": "Pengecoh koreksi ('No, wait...', 'Actually...', 'Sorry, I mean...') sangat umum di Section 1."
+      },
+      {
+        "mistake": "Mendengar angka -ty seperti 'thirty' dan menulis 13 karena terbiasa dengan bahasa Indonesia yang tekanannya datar.",
+        "correction": "Fokus pada suku kata mana yang lebih keras: THIR-ty (30) vs thir-TEEN (13).",
+        "note": "Latih telinga dengan mendengarkan pasangan angka secara berulang."
+      }
+    ],
+    "strategy": "1. Sebelum audio mulai, baca soal dan tebak jenis angkanya (harga? waktu? tanggal?).\n2. Saat mendengar -teen/-ty, fokus pada tekanan: belakang = -teen, depan = -ty.\n3. Gunakan logika konteks: harga kopi lebih mungkin £3.50 daripada £30.50.\n4. Waspadai kata koreksi: 'sorry', 'actually', 'no, wait', 'I mean'. Jawaban adalah informasi terakhir.\n5. Tulis angka dalam bentuk digit (14, 7:45, 21 March) — lebih cepat dan menghindari salah ejaan.",
+    "guidedPractice": [
+      {
+        "prompt": "Ucapkan pasangan ini dengan keras, tekan suku kata yang kapital: thir-TEEN / THIR-ty, four-TEEN / FOR-ty, fif-TEEN / FIF-ty.",
+        "hint": "Lebih keras, lebih panjang, dan sedikit lebih tinggi di suku kata yang ditekan."
+      },
+      {
+        "prompt": "Tulis dalam bentuk digit: 'a quarter to ten', 'twenty past four', 'half past eleven'.",
+        "hint": "'To' = kurang dari jam berikutnya; 'past' = lewat dari jam itu."
+      },
+      {
+        "prompt": "Transkrip: 'The museum opens on the twelfth... no, the twentieth of July.' Tanggal berapa?",
+        "hint": "Perhatikan kata 'no' — itu tanda koreksi."
+      },
+      {
+        "prompt": "Tulis harga: 'six pounds seventy-five' dan 'nineteen ninety-nine' (dolar).",
+        "hint": "Gunakan simbol mata uang dan titik desimal."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 10 angka acak antara 13-19 dan 30-90 di kertas. Minta teman membacakan secara acak; Anda menulis yang Anda dengar, lalu cocokkan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tonton video jadwal kereta/bandara berbahasa Inggris di internet dan catat 5 waktu keberangkatan yang Anda dengar.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis ulang tanggal penting keluarga Anda (ulang tahun, hari libur) dalam bentuk ucapan British: 'the ... of ...'. Ucapkan dengan keras.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat transkrip pendek (3-4 kalimat) yang berisi koreksi angka seperti di IELTS, lalu tukar dengan teman dan jawab milik mereka.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Angka adalah jawaban paling sering di IELTS Listening Section 1. Bedakan -teen (tekanan belakang, /n/ jelas) dari -ty (tekanan depan, akhir pendek). Ingat 'half past seven' = 7:30, tulis harga dengan simbol dan desimal, dan selalu tulis informasi terakhir setelah koreksi pembicara.",
+    "checklist": [
+      "Saya bisa membedakan 13/30, 14/40, 15/50 dari tekanan suku kata",
+      "Saya bisa menulis waktu dari ucapan seperti 'a quarter to eight'",
+      "Saya bisa menulis harga dan tanggal dengan format yang benar",
+      "Saya bisa mengenali koreksi pembicara dan menulis informasi terakhir"
+    ],
+    "applicationTask": "Selama satu minggu, setiap kali melihat jam, katakan waktunya dalam dua cara bahasa Inggris (mis. 'seven forty-five' dan 'a quarter to eight'). Di akhir minggu, minta teman mendiktekan 5 harga dan 5 tanggal kepada Anda, lalu periksa akurasinya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-LIST-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "In which number is the stress on the LAST syllable?" },
+      "options": [
+        { "id": "A", "text": "thirty" },
+        { "id": "B", "text": "forty" },
+        { "id": "C", "text": "fourteen" },
+        { "id": "D", "text": "fifty" }
+      ],
+      "answerKey": "C",
+      "explanation": "Angka -teen ditekan di belakang: four-TEEN. Angka -ty (thirty, forty, fifty) ditekan di depan.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-LIST-001-Q2",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What time does the class start?",
+        "context": "Transcript: \"Hi, this is the language school. Just to remind you, your class starts at half past six this evening, in room twelve.\"",
+        "instructions": "Tulis waktu dalam angka (mis. 9:15)."
+      },
+      "answerKey": "6:30",
+      "acceptedAnswers": ["6.30", "18:30", "6:30 pm", "6.30 pm", "18.30", "half past six"],
+      "explanation": "'Half past six' = 6:30 (setengah jam setelah jam enam), bukan 5:30.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Price per lesson: £ ____",
+        "context": "Transcript: \"Each lesson is forty pounds... oh, sorry, I'm reading the wrong line. It's fourteen pounds per lesson.\"",
+        "instructions": "Tulis angka saja."
+      },
+      "answerKey": "14",
+      "acceptedAnswers": ["14.00", "fourteen", "£14"],
+      "explanation": "Pembicara mengoreksi 'forty' menjadi 'fourteen'. Jawaban adalah informasi terakhir: 14.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-001-Q4",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What is the date of the trip?",
+        "context": "Transcript: \"The school trip is on the twenty-second of September. Please bring a packed lunch.\"",
+        "instructions": "Tulis tanggal dan bulan (mis. 5 May)."
+      },
+      "answerKey": "22 September",
+      "acceptedAnswers": ["22nd September", "September 22", "September 22nd", "22 Sept", "22/09", "the 22nd of September", "22 september"],
+      "explanation": "'The twenty-second of September' = 22 September. Ordinal 'twenty-second' = 22nd.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What time does the train leave?",
+        "context": "Transcript: \"The next train to Oxford leaves at a quarter to nine from platform three.\""
+      },
+      "options": [
+        { "id": "A", "text": "8:15" },
+        { "id": "B", "text": "8:45" },
+        { "id": "C", "text": "9:15" },
+        { "id": "D", "text": "9:45" }
+      ],
+      "answerKey": "B",
+      "explanation": "'A quarter to nine' = 15 menit sebelum jam sembilan = 8:45.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-LIST-001-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A student wrote the number 40 in words as \"fourty\". Write the correct spelling.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "forty",
+      "acceptedAnswers": ["Forty"],
+      "explanation": "Empat = four, empat belas = fourteen, tetapi empat puluh = forty (tanpa 'u').",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-LIST-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Price of the jacket: £ ____",
+        "context": "Transcript: \"This jacket was fifty pounds, but today there's a discount, so it's thirty-four ninety-nine.\"",
+        "instructions": "Tulis angka dengan desimal."
+      },
+      "answerKey": "34.99",
+      "acceptedAnswers": ["£34.99", "34,99"],
+      "explanation": "Harga lama (fifty pounds) adalah pengecoh. Harga sekarang 'thirty-four ninety-nine' = £34.99.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

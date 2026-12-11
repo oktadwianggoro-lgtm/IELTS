@@ -1,0 +1,258 @@
+{
+  "code": "A2-LIST-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-LISTENING",
+  "title": "Paraphrase Sederhana dan Mengenali Tujuan serta Sikap Pembicara",
+  "level": "A2",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["A2-LIST-001"],
+  "topics": ["everyday-services", "test-strategy"],
+  "objectives": [
+    "Mengenali bahwa kata di soal sering berbeda dengan kata di rekaman (paraphrase)",
+    "Mengenali tiga pola paraphrase dasar: sinonim, perubahan jenis kata, dan kalimat negatif-positif",
+    "Mengidentifikasi tujuan pembicara (to complain, to request, to suggest, to inform)",
+    "Mengidentifikasi sikap pembicara (positive, negative, uncertain) dari kata dan nada suara"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar Band 4 kehilangan nilai di soal pilihan ganda Listening karena mereka mencari **kata yang sama persis** antara soal dan rekaman. Padahal penulis soal IELTS hampir selalu memakai **paraphrase** — mengatakan hal yang sama dengan kata berbeda. Jika soal menulis 'The man thinks the hotel is too expensive', rekaman mungkin berbunyi 'Honestly, I can't afford to stay there.' Tidak ada kata 'expensive' yang diucapkan, tetapi maknanya sama.\n\nTiga pola paraphrase yang paling sering di level ini:\n- **Sinonim**: big → large, buy → purchase, start → begin, help → assist, kids → children.\n- **Perubahan jenis kata**: 'decide' → 'make a decision', 'arrive late' → 'late arrival', 'it's popular' → 'many people like it'.\n- **Negatif ↔ positif**: 'It wasn't cheap' = 'It was expensive'; 'I don't remember' = 'I forgot'.\nSebaliknya, kata yang **sama persis** di soal dan rekaman sering merupakan **jebakan (distractor)**. Pembicara bisa menyebut kata yang ada di opsi A, lalu berkata 'but that's not why I'm calling.'\n\n**Tujuan pembicara (purpose)** adalah alasan seseorang berbicara. Soal biasanya berbentuk 'Why does the woman call?' atau 'What is the main purpose of the talk?'. Kata kerja kunci:\n- to complain (mengeluh): 'I'm not happy with…', 'This is the third time…'\n- to request (meminta): 'Could you…?', 'I was wondering if…'\n- to suggest (menyarankan): 'Why don't we…?', 'How about…?', 'You could…'\n- to inform (memberi tahu): 'I just wanted to let you know…'\n- to apologise (meminta maaf): 'I'm really sorry about…'\n\n**Sikap pembicara (attitude)** adalah perasaan atau pendapatnya. Dengarkan kata sifat dan kata keterangan ('surprisingly good', 'a bit disappointing'), serta nada suara: suara naik dan bersemangat biasanya positif; suara datar dan pelan sering negatif atau ragu. Kata seperti 'I'm not sure', 'maybe', 'I suppose' menandakan **ketidakpastian**. Waspadai 'but' dan 'however' — pendapat sebenarnya biasanya muncul **setelah** kata ini: 'The food was nice, but the service was terrible.' → sikap keseluruhan terhadap service adalah negatif.",
+    "coreConcept": "Paraphrase types:\n- Synonyms: purchase = buy; large = big; assist = help.\n- Word-class change: decide → make a decision; arrive late → late arrival.\n- Negative ↔ positive: not cheap = expensive; didn't pass = failed.\n- Exact word matches are often distractors.\n- Purpose verbs: complain, request, suggest, inform, apologise, invite.\n- Attitude signals: adjectives/adverbs, tone of voice, hedges (maybe, I'm not sure), contrast words (but, however — the real opinion usually follows).",
+    "examples": [
+      {
+        "correct": "Recording: 'I'd like to get my money back for these shoes.' → Purpose: to request a refund.",
+        "incorrect": "Purpose: to buy new shoes.",
+        "reason": "'Get my money back' adalah paraphrase dari 'refund'. Kata 'shoes' ada di rekaman, tetapi tujuannya bukan membeli."
+      },
+      {
+        "correct": "Recording: 'The talk wasn't as boring as I expected.' → Attitude: surprisingly positive.",
+        "incorrect": "Attitude: bored.",
+        "reason": "Kata 'boring' muncul, tetapi kalimat negatif 'wasn't as boring as' bermakna lebih baik dari dugaan."
+      },
+      {
+        "correct": "Question: 'When does the museum open?' Recording: 'Doors are unlocked at nine.' → 9:00",
+        "incorrect": "Mencari kata 'open' dan melewatkan jawabannya.",
+        "reason": "'Doors are unlocked' adalah paraphrase dari 'opens'."
+      },
+      {
+        "correct": "Recording: 'The room was lovely, but honestly, the noise from the street ruined our stay.' → Overall attitude: negative.",
+        "incorrect": "Overall attitude: positive because of 'lovely'.",
+        "reason": "Pendapat utama muncul setelah 'but'. 'Ruined' sangat negatif."
+      }
+    ],
+    "realWorldExample": "Saat menerima telepon dari customer service: 'I'm just calling to let you know that your parcel will arrive a day later than planned.' Tujuannya adalah to inform (memberi tahu), dan 'a day later than planned' adalah paraphrase dari 'delayed'.",
+    "ieltsExample": "Listening Section 2/3 (contoh orisinal): Question — 'What does Tom think about the new library?' A. It is too far away. B. It is better than he expected. C. It is too crowded. Recording — 'I thought it'd be a long journey, but actually it only takes ten minutes. And it's much nicer inside than I imagined, though it does get busy at lunchtime.' Jawaban: B. Opsi A dibantah, opsi C hanya disebut sebagai detail kecil ('at lunchtime').",
+    "tables": [
+      {
+        "title": "Paraphrase umum di Listening",
+        "headers": ["Kata di soal", "Kemungkinan di rekaman"],
+        "rows": [
+          ["expensive", "not cheap, costs a lot, can't afford it"],
+          ["cancel", "call off, not going ahead"],
+          ["start", "begin, kick off, open"],
+          ["help", "assist, give a hand, support"],
+          ["delayed", "later than planned, behind schedule"],
+          ["refund", "get my money back"],
+          ["popular", "lots of people go there, always busy"]
+        ]
+      },
+      {
+        "title": "Sinyal tujuan dan sikap",
+        "headers": ["Kategori", "Frasa sinyal", "Label jawaban"],
+        "rows": [
+          ["Purpose", "I'm not happy with… / This is unacceptable", "to complain"],
+          ["Purpose", "Could you possibly… / I was wondering if…", "to request"],
+          ["Purpose", "Why don't you… / It might be a good idea to…", "to suggest"],
+          ["Purpose", "Just to let you know… / I'm calling about…", "to inform"],
+          ["Attitude", "fantastic, impressed, better than I thought", "positive / satisfied"],
+          ["Attitude", "disappointing, a waste of time, not worth it", "negative / dissatisfied"],
+          ["Attitude", "I'm not sure, maybe, it depends", "uncertain"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memilih opsi karena kata di opsi persis sama dengan kata yang terdengar.",
+        "correction": "Pastikan makna keseluruhan kalimat cocok, bukan hanya kata.",
+        "note": "Kebiasaan mencocokkan kata (word-matching) adalah strategi yang paling sering membuat jawaban salah di Listening."
+      },
+      {
+        "mistake": "Menganggap 'not bad' sebagai negatif.",
+        "correction": "'Not bad' dalam bahasa Inggris umumnya berarti cukup baik (positif ringan).",
+        "note": "Pelajar menerjemahkan 'not bad' kata per kata menjadi 'tidak buruk' dan mengira netral/negatif."
+      },
+      {
+        "mistake": "Berhenti mendengarkan setelah mendengar pendapat pertama.",
+        "correction": "Terus dengarkan sampai setelah 'but', 'however', 'actually'.",
+        "note": "Pembicara sering mengubah atau mengoreksi pendapatnya; jawaban ada di bagian akhir."
+      },
+      {
+        "mistake": "Menganggap pertanyaan sopan 'Could you…?' sebagai pertanyaan tentang kemampuan.",
+        "correction": "'Could you…?' biasanya adalah permintaan (request).",
+        "note": "Pelajar menerjemahkan 'could' sebagai 'bisa' dan salah memahami fungsi kalimat."
+      }
+    ],
+    "strategy": "1. Sebelum rekaman, garis bawahi kata kunci di soal dan pikirkan 1-2 sinonimnya.\n2. Untuk soal purpose, tanyakan: mengapa orang ini berbicara? Kata kerja apa yang paling cocok?\n3. Untuk soal attitude, dengarkan kata sifat, kata keterangan, dan nada suara.\n4. Hati-hati dengan opsi yang memakai kata sama persis dengan rekaman — periksa maknanya.\n5. Dengarkan sampai akhir kalimat; perhatikan but/however/actually.\n6. Coret opsi yang dibantah satu per satu (strategi eliminasi).",
+    "guidedPractice": [
+      {
+        "prompt": "Rekaman: 'I'm afraid we'll have to call off tomorrow's meeting.' Kata apa di soal yang mungkin dipakai?",
+        "hint": "'Call off' = cancel."
+      },
+      {
+        "prompt": "Rekaman: 'Why don't we meet at the station instead?' Apa tujuan pembicara?",
+        "hint": "'Why don't we…' adalah sinyal saran → to suggest."
+      },
+      {
+        "prompt": "Rekaman: 'The course was okay, I suppose, but I'm not sure it was worth the money.' Apa sikapnya?",
+        "hint": "'I suppose' dan 'not sure it was worth' → ragu/cenderung tidak puas."
+      },
+      {
+        "prompt": "Paraphrasekan dengan kata lain: 'The flight was delayed.'",
+        "hint": "Contoh: 'The plane left later than planned' atau 'The flight was behind schedule'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 2 paraphrase untuk masing-masing kata: buy, cheap, start, finish, help.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu kalimat untuk setiap tujuan: complain, request, suggest, inform, apologise.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Dengarkan satu podcast pendek berbahasa Inggris (3-5 menit). Catat 3 kalimat yang menunjukkan sikap pembicara dan beri label positif/negatif/ragu.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu set soal pilihan ganda Listening. Untuk setiap jawaban benar, tulis kata di rekaman yang merupakan paraphrase dari opsi yang benar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Soal Listening jarang memakai kata yang sama dengan rekaman; kenali sinonim, perubahan jenis kata, dan bentuk negatif-positif. Tujuan pembicara ditandai frasa fungsi (complain, request, suggest, inform), sedangkan sikap ditandai kata sifat, nada suara, dan pendapat setelah 'but/however'.",
+    "checklist": [
+      "Saya tidak memilih jawaban hanya karena katanya sama dengan rekaman",
+      "Saya bisa menyebutkan sinonim sederhana untuk kata kunci di soal",
+      "Saya bisa mengenali tujuan complain, request, suggest, dan inform",
+      "Saya bisa menentukan sikap positif, negatif, atau ragu dari kata dan nada"
+    ],
+    "applicationTask": "Tonton satu video ulasan produk atau restoran berbahasa Inggris. Tulis: (1) tujuan video tersebut, (2) sikap akhir pembicara, dan (3) tiga paraphrase yang Anda dengar untuk kata 'good' atau 'bad'."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-LIST-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Recording: 'I bought this kettle last week and it already stopped working. This really isn't good enough.' What is the speaker's purpose?"
+      },
+      "options": [
+        { "id": "A", "text": "to buy a new kettle" },
+        { "id": "B", "text": "to complain about a product" },
+        { "id": "C", "text": "to suggest a better shop" },
+        { "id": "D", "text": "to thank the shop staff" }
+      ],
+      "answerKey": "B",
+      "explanation": "'It already stopped working' dan 'This really isn't good enough' adalah sinyal keluhan (to complain). Kata 'bought' adalah jebakan untuk opsi A.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Recording: 'The outdoor concert has been called off because of the storm.' Which sentence has the same meaning?"
+      },
+      "options": [
+        { "id": "A", "text": "The concert has been cancelled." },
+        { "id": "B", "text": "The concert has been moved indoors." },
+        { "id": "C", "text": "The concert will start later." },
+        { "id": "D", "text": "The concert was very loud." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Called off' adalah paraphrase dari 'cancelled'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-LIST-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Recording: 'I expected the museum tour to be dull, but actually the guide made it really fun.' What is the speaker's attitude to the tour?"
+      },
+      "options": [
+        { "id": "A", "text": "bored" },
+        { "id": "B", "text": "uncertain" },
+        { "id": "C", "text": "pleasantly surprised" },
+        { "id": "D", "text": "angry" }
+      ],
+      "answerKey": "C",
+      "explanation": "Pembicara mengira tur membosankan ('dull'), tetapi setelah 'but actually' ia menilai 'really fun' → terkejut secara positif. 'Dull' adalah jebakan untuk opsi A.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-002-Q4",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Recording: 'Could you possibly send me the timetable by email?' Which purpose word describes this sentence: complain, request, or inform?",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "request",
+      "acceptedAnswers": ["Request", "to request"],
+      "explanation": "'Could you possibly…?' adalah bentuk permintaan sopan (request), bukan pertanyaan tentang kemampuan.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-LIST-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Recording: 'The hotel wasn't cheap, but the location was perfect for sightseeing.' Statement: The speaker says the hotel was inexpensive.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'Wasn't cheap' berarti mahal, kebalikan dari 'inexpensive'. Pernyataan bertentangan dengan rekaman → FALSE.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-LIST-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Match the phrase 'Why don't you try the morning class instead?' with its function."
+      },
+      "options": [
+        { "id": "A", "text": "apologising" },
+        { "id": "B", "text": "suggesting" },
+        { "id": "C", "text": "complaining" },
+        { "id": "D", "text": "informing" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Why don't you…?' adalah frasa untuk memberi saran (suggesting).",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-LIST-002-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Recording: 'I'd like to get my money back, please.' Notes: 'Customer wants a ____.'",
+        "instructions": "Tulis ONE WORD ONLY."
+      },
+      "answerKey": "refund",
+      "explanation": "'Get my money back' adalah paraphrase dari 'refund'.",
+      "topics": ["everyday-services"],
+      "wordLimit": 1,
+      "estimatedSeconds": 25
+    }
+  ]
+}

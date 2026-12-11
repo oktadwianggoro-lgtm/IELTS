@@ -1,0 +1,274 @@
+{
+  "code": "A1-GRAM-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-GRAMMAR",
+  "title": "Past Simple (Regular & Irregular) dan Countable/Uncountable Nouns",
+  "level": "A1",
+  "skill": "GRAMMAR",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["A1-GRAM-001"],
+  "topics": ["personal-information", "everyday-services", "travel-tourism"],
+  "objectives": [
+    "Membentuk past simple untuk kata kerja regular (-ed) dan irregular yang umum",
+    "Membuat kalimat negatif dan pertanyaan past simple dengan did/didn't",
+    "Membedakan countable dan uncountable nouns",
+    "Memakai some/any dan much/many dengan tepat"
+  ],
+  "content": {
+    "explanationId": "Bagian pertama lesson ini membahas **past simple**, yaitu tense untuk kejadian yang sudah selesai di masa lalu, biasanya dengan keterangan waktu seperti yesterday, last week, in 2020, two days ago. Bahasa Indonesia tidak mengubah kata kerja ('Kemarin saya **pergi**' dan 'Besok saya **pergi**' memakai kata yang sama), sehingga pelajar Indonesia sering lupa mengubah kata kerja ke bentuk lampau. Dalam Bahasa Inggris, perubahan ini wajib: 'Yesterday I **went** to the market.'\n\nKata kerja **regular** cukup ditambah -ed: work → worked, play → played, study → studied (y → ied), stop → stopped (konsonan digandakan). Kata kerja **irregular** punya bentuk khusus yang harus dihafal: go → went, have → had, eat → ate, buy → bought, see → saw, make → made, take → took. Untuk kalimat negatif dan pertanyaan, pakai **did/didn't** + kata kerja bentuk dasar: 'I didn't go.' 'Did you see it?' Perhatikan: setelah did, kata kerja TIDAK berubah lagi ('Did you went?' salah).\n\nBagian kedua membahas **countable** dan **uncountable nouns**. Countable nouns bisa dihitung dan punya bentuk jamak: one apple, two apples; a chair, three chairs. Uncountable nouns tidak bisa dihitung langsung dan tidak punya bentuk jamak: water, rice, money, information, advice, furniture, homework. Kita tidak berkata 'two waters' atau 'informations'. Untuk menghitungnya, pakai wadah atau satuan: a bottle of water, a bowl of rice, a piece of advice.\n\n**Some/any** dan **much/many** bergantung pada jenis noun dan jenis kalimat:\n- some → kalimat positif (dan tawaran/permintaan): I have some friends. Would you like some tea?\n- any → kalimat negatif dan pertanyaan: I don't have any money. Do you have any questions?\n- many → countable jamak: How many brothers do you have?\n- much → uncountable: How much water do you drink?\nDi kalimat positif, 'a lot of' lebih natural untuk keduanya: I drink a lot of water.\n\nKedua topik ini sangat sering muncul di IELTS. Di Speaking Part 1 dan 2, Anda sering menceritakan pengalaman masa lalu (past simple). Di Writing Task 1, Anda menulis tentang jumlah ('the number of', 'the amount of'), yang berakar pada konsep countable/uncountable.",
+    "coreConcept": "Past simple:\n- Positive: subject + V2 (worked, went, ate)\n- Negative: subject + didn't + base verb (I didn't go)\n- Question: Did + subject + base verb? (Did you eat?)\nCountable vs uncountable:\n- Countable: a/an, plural -s, many, a few → many books\n- Uncountable: no a/an, no plural, much, a little → much water\n- some (positive/offers), any (negatives/questions); a lot of (both, positive)",
+    "examples": [
+      {
+        "correct": "Last weekend, I visited my grandmother and we cooked together.",
+        "incorrect": "Last weekend, I visit my grandmother and we cook together.",
+        "reason": "'Last weekend' adalah masa lalu, jadi kata kerja harus berubah: visit → visited, cook → cooked."
+      },
+      {
+        "correct": "Yesterday I went to the mall and bought a new bag.",
+        "incorrect": "Yesterday I goed to the mall and buyed a new bag.",
+        "reason": "'Go' dan 'buy' adalah irregular verbs: went, bought."
+      },
+      {
+        "correct": "Did you finish your homework? No, I didn't finish it.",
+        "incorrect": "Did you finished your homework? No, I didn't finished it.",
+        "reason": "Setelah 'did/didn't', kata kerja kembali ke bentuk dasar: finish."
+      },
+      {
+        "correct": "Can you give me some information about the course?",
+        "incorrect": "Can you give me some informations about the course?",
+        "reason": "'Information' adalah uncountable, tidak punya bentuk jamak."
+      },
+      {
+        "correct": "How many people came? How much money did you spend?",
+        "incorrect": "How much people came? How many money did you spend?",
+        "reason": "'People' countable (jamak) → many; 'money' uncountable → much."
+      }
+    ],
+    "realWorldExample": "Setelah liburan, teman bertanya: 'Did you enjoy your trip?' Anda menjawab: 'Yes, I did! We went to Lombok. We stayed in a small hotel and ate a lot of seafood. I didn't spend much money, and I took many photos.'",
+    "ieltsExample": "IELTS Speaking Part 2 sering meminta cerita masa lalu, misalnya 'Describe a trip you took.' Kandidat yang konsisten memakai past simple ('We left early, we arrived at noon, we had lunch...') menunjukkan akurasi grammar. Di Speaking Part 1 ('Do you drink a lot of water?'), jawaban 'I drink a lot of water, but not much coffee' menunjukkan penggunaan uncountable yang benar.",
+    "tables": [
+      {
+        "title": "Past simple: aturan regular (-ed)",
+        "headers": ["Aturan", "Contoh"],
+        "rows": [
+          ["Kebanyakan kata kerja: + ed", "work → worked, watch → watched"],
+          ["Berakhiran -e: + d", "live → lived, like → liked"],
+          ["Konsonan + y: y → ied", "study → studied, carry → carried"],
+          ["Vokal + y: + ed", "play → played, stay → stayed"],
+          ["1 suku kata, KVK: gandakan konsonan", "stop → stopped, plan → planned"]
+        ]
+      },
+      {
+        "title": "Irregular verbs yang paling sering dipakai",
+        "headers": ["Base", "Past", "Base", "Past"],
+        "rows": [
+          ["be", "was / were", "go", "went"],
+          ["have", "had", "do", "did"],
+          ["eat", "ate", "drink", "drank"],
+          ["buy", "bought", "make", "made"],
+          ["see", "saw", "take", "took"],
+          ["get", "got", "come", "came"],
+          ["give", "gave", "write", "wrote"],
+          ["meet", "met", "leave", "left"]
+        ]
+      },
+      {
+        "title": "Countable vs uncountable",
+        "headers": ["Aspek", "Countable", "Uncountable"],
+        "rows": [
+          ["Contoh", "book, apple, friend, car, chair", "water, rice, money, information, advice, furniture"],
+          ["a/an", "a book", "(tidak) — a glass of water"],
+          ["Jamak", "books", "(tidak ada)"],
+          ["Pertanyaan jumlah", "How many books?", "How much water?"],
+          ["Sedikit", "a few friends", "a little money"],
+          ["Banyak (positif)", "a lot of / many friends", "a lot of money"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Tidak mengubah kata kerja ke bentuk lampau: 'Yesterday I go to school.'",
+        "correction": "Yesterday I went to school.",
+        "note": "Bahasa Indonesia memakai keterangan waktu saja (kemarin) tanpa mengubah kata kerja. Bahasa Inggris wajib mengubah keduanya."
+      },
+      {
+        "mistake": "Memakai bentuk lampau setelah did: 'Did you saw the film?' / 'I didn't went.'",
+        "correction": "Did you see the film? / I didn't go.",
+        "note": "'Did' sudah menunjukkan masa lalu, jadi kata kerja kembali ke bentuk dasar."
+      },
+      {
+        "mistake": "Menjamakkan uncountable nouns: 'informations', 'advices', 'furnitures', 'homeworks'.",
+        "correction": "information, advice, furniture, homework (a piece of advice, two pieces of furniture)",
+        "note": "Dalam Bahasa Indonesia kata-kata ini bisa 'banyak informasi'; dalam Bahasa Inggris bentuknya tetap tunggal."
+      },
+      {
+        "mistake": "Memakai 'some' dalam kalimat negatif: 'I don't have some money.'",
+        "correction": "I don't have any money.",
+        "note": "Kalimat negatif dan pertanyaan biasa memakai 'any'."
+      }
+    ],
+    "strategy": "Untuk past simple:\n1. Cari keterangan waktu lampau (yesterday, last..., ago, in 2019).\n2. Positif → ubah ke V2 (regular -ed atau irregular).\n3. Negatif/pertanyaan → did/didn't + bentuk dasar.\n4. Hafalkan 10 irregular verbs per minggu dengan kalimat tentang hidup Anda.\nUntuk countable/uncountable:\n1. Tanya: 'Bisakah saya bilang one ..., two ...s?' Jika bisa → countable.\n2. Countable → many / a few; uncountable → much / a little.\n3. Positif → some / a lot of; negatif & pertanyaan → any.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah ke past simple: 'I (watch) a movie last night and (go) to bed late.'",
+        "hint": "Watch → regular; go → irregular."
+      },
+      {
+        "prompt": "Buat negatif: 'She bought a new phone.'",
+        "hint": "didn't + bentuk dasar (buy)."
+      },
+      {
+        "prompt": "Pilih: 'How (much/many) sugar do you want?'",
+        "hint": "Apakah 'sugar' bisa dihitung satu, dua...?"
+      },
+      {
+        "prompt": "Lengkapi: 'Are there ___ shops near your house? Yes, there are ___ shops.'",
+        "hint": "Pertanyaan → any; positif → some."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat tentang apa yang Anda lakukan kemarin (minimal 3 irregular verbs).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat daftar 6 benda di dapur Anda. Kelompokkan menjadi countable dan uncountable, lalu tulis kalimat dengan some/any untuk masing-masing.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 4 pertanyaan past simple untuk teman tentang liburan terakhirnya (Where did...? What did...? Did you...?), lalu jawab sendiri.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ceritakan secara lisan (1 menit) 'a meal you enjoyed recently': di mana, dengan siapa, apa yang Anda makan, berapa banyak. Pakai past simple dan much/many/a lot of.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Past simple dipakai untuk kejadian yang sudah selesai: positif memakai V2 (regular -ed atau irregular), negatif dan pertanyaan memakai did/didn't + bentuk dasar. Countable nouns punya bentuk jamak dan memakai many/a few; uncountable tidak punya jamak dan memakai much/a little. Some untuk positif, any untuk negatif dan pertanyaan.",
+    "checklist": [
+      "Saya bisa mengubah kata kerja regular ke past simple dengan ejaan yang benar",
+      "Saya hafal minimal 15 irregular verbs yang umum",
+      "Saya memakai bentuk dasar setelah did/didn't",
+      "Saya bisa membedakan countable dan uncountable nouns",
+      "Saya bisa memilih some/any dan much/many dengan tepat"
+    ],
+    "applicationTask": "Tulis 'diary' singkat (6-8 kalimat) tentang akhir pekan lalu: ke mana Anda pergi, apa yang Anda beli dan makan, dan berapa banyak. Gunakan minimal 4 irregular verbs, 1 kalimat negatif dengan didn't, dan masing-masing satu kalimat dengan some, any, much, dan many."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-GRAM-002-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Last Sunday, we ____ (go) to the beach.",
+        "instructions": "Tulis bentuk past simple."
+      },
+      "answerKey": "went",
+      "explanation": "'Go' adalah irregular verb: go → went.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-GRAM-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "She ____ (study) English for two hours yesterday.",
+        "instructions": "Tulis bentuk past simple."
+      },
+      "answerKey": "studied",
+      "explanation": "Konsonan + y → ied: study → studied.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"Did you saw my message?\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Did you see my message?",
+      "acceptedAnswers": ["Did you see my message"],
+      "explanation": "Setelah 'did', kata kerja kembali ke bentuk dasar: see.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is correct?" },
+      "options": [
+        { "id": "A", "text": "The teacher gave us some useful advices." },
+        { "id": "B", "text": "The teacher gave us an useful advice." },
+        { "id": "C", "text": "The teacher gave us some useful advice." },
+        { "id": "D", "text": "The teacher gave us many useful advice." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Advice' uncountable: tidak memakai a/an, tidak jamak, dan tidak memakai 'many'.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-GRAM-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "How ____ bottles of water did you buy?" },
+      "options": [
+        { "id": "A", "text": "much" },
+        { "id": "B", "text": "many" },
+        { "id": "C", "text": "any" },
+        { "id": "D", "text": "some" }
+      ],
+      "answerKey": "B",
+      "explanation": "Yang dihitung adalah 'bottles' (countable, jamak), jadi 'how many'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-002-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Sorry, I don't have ____ money with me today.",
+        "instructions": "Isi dengan 'some' atau 'any'."
+      },
+      "answerKey": "any",
+      "explanation": "Kalimat negatif (don't have) memakai 'any'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-GRAM-002-Q7",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Make this sentence negative: \"They ate a lot of rice.\"",
+        "instructions": "Pakai didn't."
+      },
+      "answerKey": "They didn't eat a lot of rice.",
+      "acceptedAnswers": ["They didn't eat a lot of rice", "They did not eat a lot of rice.", "They didn't eat much rice.", "They did not eat much rice."],
+      "explanation": "Negatif past simple: didn't + bentuk dasar (eat). 'Much rice' juga natural dalam kalimat negatif.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-GRAM-002-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Yesterday I buy some furnitures for my room.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Yesterday I bought some furniture for my room.",
+      "acceptedAnswers": ["Yesterday I bought some furniture for my room", "Yesterday, I bought some furniture for my room."],
+      "explanation": "'Yesterday' → past simple: buy → bought. 'Furniture' uncountable, jadi tanpa -s.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    }
+  ]
+}

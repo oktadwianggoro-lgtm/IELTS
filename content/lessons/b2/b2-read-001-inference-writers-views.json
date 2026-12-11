@@ -1,0 +1,236 @@
+{
+  "code": "B2-READ-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-READING",
+  "title": "Inference dan Writer's Views/Claims (Yes/No/Not Given)",
+  "level": "B2",
+  "skill": "READING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture", "test-strategy"],
+  "objectives": [
+    "Membedakan fakta yang dinyatakan, opini penulis, dan opini pihak lain dalam teks",
+    "Menarik inferensi yang didukung teks tanpa menambahkan pengetahuan pribadi",
+    "Menjawab soal Yes/No/Not Given dengan membandingkan klaim penulis secara tepat",
+    "Mengenali bahasa evaluatif dan hedging yang menunjukkan sikap penulis"
+  ],
+  "content": {
+    "explanationId": "Soal **Yes/No/Not Given** sekilas mirip True/False/Not Given, tetapi fokusnya berbeda. TFNG menanyakan apakah **informasi faktual** sesuai teks; YNNG menanyakan apakah pernyataan sesuai dengan **pendapat atau klaim penulis**. Teks YNNG biasanya bersifat argumentatif: penulis mengevaluasi sesuatu, membantah pendapat umum, atau mengusulkan solusi. Jadi tugas Anda adalah membaca seperti detektif sikap: apa yang sebenarnya diyakini penulis?\n\nAturan dasar:\n- **YES**: pernyataan sesuai dengan pandangan/klaim penulis.\n- **NO**: pernyataan bertentangan dengan pandangan penulis.\n- **NOT GIVEN**: penulis tidak menyatakan pandangan tentang hal itu (meskipun topiknya disebut, atau meskipun pendapat orang lain disebut).\n\nJebakan paling besar adalah **opini pihak lain**. Jika teks berkata 'Critics argue that X, but this view ignores Y', penulis TIDAK setuju dengan X. Jika teks hanya berkata 'Some economists believe X' tanpa komentar penulis, maka pandangan penulis tentang X adalah NOT GIVEN. Jebakan kedua adalah **tingkat kepastian**: jika penulis berkata 'may help' dan pernyataan berkata 'will definitely solve', jawabannya NO atau NOT GIVEN — bukan YES — karena kekuatan klaimnya berbeda.\n\n**Inference** berarti menyimpulkan sesuatu yang tidak tertulis langsung tetapi **pasti** didukung teks. Contoh: 'Attendance at the museum doubled after entry became free' → kita bisa menyimpulkan bahwa harga tiket sebelumnya membatasi jumlah pengunjung. Tetapi kita TIDAK bisa menyimpulkan bahwa museum menjadi lebih menguntungkan — itu menambahkan pengetahuan di luar teks. Penutur Indonesia sering terjebak menjawab berdasarkan logika umum atau pengalaman pribadi; di IELTS, satu-satunya sumber kebenaran adalah teks.",
+    "coreConcept": "YES = matches the writer's view/claim.\nNO = contradicts the writer's view/claim.\nNOT GIVEN = the writer does not express a view on this point.\nSignals of the writer's stance: evaluative adjectives/adverbs (misguided, sensible, regrettably), hedging (may, arguably), concession + rebuttal (Admittedly… however…), rhetorical contrast (Far from being X, it is Y).\nOther people's views ('Critics claim…') are NOT the writer's view unless the writer endorses or rejects them.\nValid inference = must be true based on the text; invalid inference = adds outside knowledge or exaggerates certainty.",
+    "examples": [
+      {
+        "correct": "Text: 'Some argue that homework improves discipline; there is, however, little evidence for this.' Statement: 'The writer believes homework improves discipline.' → NO",
+        "incorrect": "YES, karena kalimat 'homework improves discipline' muncul di teks.",
+        "reason": "Pendapat itu milik 'some', dan penulis menolaknya dengan 'there is little evidence'."
+      },
+      {
+        "correct": "Text: 'Cycling schemes have reduced congestion in several European cities.' Statement: 'The writer thinks cycling schemes are too expensive.' → NOT GIVEN",
+        "incorrect": "NO, karena penulis terdengar positif tentang cycling schemes.",
+        "reason": "Penulis tidak membahas biaya sama sekali. Sikap positif secara umum tidak berarti penulis membantah soal biaya."
+      },
+      {
+        "correct": "Text: 'Online courses may widen access to education.' Statement: 'Online courses will guarantee equal access for all.' → NO",
+        "incorrect": "YES, karena keduanya positif tentang akses.",
+        "reason": "'May widen' (kemungkinan) bertentangan dengan 'will guarantee… for all' (kepastian mutlak)."
+      }
+    ],
+    "realWorldExample": "Saat membaca opini di koran tentang kebijakan ganjil-genap, pembaca kritis membedakan: apa yang dikatakan pejabat (dikutip), apa data yang disajikan, dan apa sikap penulis sendiri (biasanya di paragraf penutup atau lewat kata seperti 'unfortunately', 'a welcome step'). Keterampilan ini sama persis dengan yang diuji di soal YNNG.",
+    "ieltsExample": "Teks pada soal-soal di bawah (lihat prompt.context) adalah contoh paragraf argumentatif gaya IELTS Academic tentang 'four-day school week'. Bacalah sekali secara utuh, garis bawahi bahasa evaluatif penulis, lalu kerjakan soal YNNG dan inference.",
+    "tables": [
+      {
+        "title": "TFNG vs YNNG",
+        "headers": ["Aspek", "True/False/Not Given", "Yes/No/Not Given"],
+        "rows": [
+          ["Yang diuji", "Informasi faktual", "Pendapat/klaim penulis"],
+          ["Jenis teks", "Deskriptif, informatif", "Argumentatif, opini, ulasan"],
+          ["Pertanyaan kunci", "Apakah fakta ini sesuai teks?", "Apakah penulis setuju dengan ini?"],
+          ["Jebakan umum", "Angka/tanggal mirip", "Opini pihak lain, tingkat kepastian"]
+        ]
+      },
+      {
+        "title": "Penanda Sikap Penulis",
+        "headers": ["Penanda", "Contoh", "Makna"],
+        "rows": [
+          ["Adjective evaluatif", "a misguided policy / a sensible approach", "Menilai negatif / positif"],
+          ["Adverb sikap", "Regrettably, … / Encouragingly, …", "Penulis menyesal / optimis"],
+          ["Concession + rebuttal", "Admittedly, X. However, Y.", "Penulis mengakui X tetapi lebih mendukung Y"],
+          ["Penolakan pendapat umum", "It is often assumed that… This is far from the case.", "Penulis menolak anggapan umum"],
+          ["Hedging", "may, arguably, to some extent", "Klaim tidak mutlak"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab YES karena kata-kata pernyataan muncul di teks.",
+        "correction": "Periksa SIAPA yang mengatakannya dan bagaimana penulis menanggapinya.",
+        "note": "Word matching adalah penyebab utama kesalahan YNNG."
+      },
+      {
+        "mistake": "Menjawab NO ketika penulis tidak membahas suatu hal.",
+        "correction": "NO hanya jika penulis menyatakan sebaliknya; jika tidak dibahas → NOT GIVEN.",
+        "note": "Banyak pelajar menganggap 'tidak disebut' = 'salah'."
+      },
+      {
+        "mistake": "Menggunakan pengetahuan umum: 'Semua orang tahu energi surya ramah lingkungan, jadi YES.'",
+        "correction": "Jawab hanya berdasarkan teks, meskipun pernyataan itu benar di dunia nyata.",
+        "note": "Pelajar yang berpengetahuan luas justru sering terjebak di sini."
+      },
+      {
+        "mistake": "Mengabaikan kata pembatas seperti 'all', 'only', 'always', 'main'.",
+        "correction": "Bandingkan kekuatan klaim: 'one reason' ≠ 'the main reason'; 'some schools' ≠ 'all schools'.",
+        "note": "Satu kata kuantifier bisa mengubah YES menjadi NO atau NOT GIVEN."
+      }
+    ],
+    "strategy": "1. Baca judul dan skim teks 1-2 menit untuk menangkap posisi umum penulis.\n2. Untuk setiap pernyataan, garis bawahi kata kunci dan kata pembatas (all, only, main, will).\n3. Temukan bagian teks yang relevan (soal YNNG mengikuti urutan teks).\n4. Tanyakan: apakah ini pendapat penulis atau pendapat orang lain? Bagaimana penulis menanggapinya?\n5. Bandingkan kekuatan klaim (may vs will, some vs all).\n6. Jika Anda tidak bisa menunjuk kalimat yang mendukung atau menolak → NOT GIVEN.\n7. Untuk inference, pilih opsi yang PASTI benar menurut teks, bukan yang 'mungkin' benar.",
+    "guidedPractice": [
+      {
+        "prompt": "Teks: 'Many parents fear that video games harm concentration, a concern that recent research does not support.' Pernyataan: 'The writer shares parents' concerns about video games.' Jawab Y/N/NG.",
+        "hint": "Penulis menyebut penelitian tidak mendukung kekhawatiran itu → NO."
+      },
+      {
+        "prompt": "Teks: 'The new library has been praised for its design.' Pernyataan: 'The writer believes the library is too small.' Jawab Y/N/NG.",
+        "hint": "Ukuran tidak dibahas, dan pujian berasal dari pihak lain → NOT GIVEN."
+      },
+      {
+        "prompt": "Teks: 'Since the bridge opened, the ferry has carried fewer than half its usual passengers.' Inferensi apa yang valid?",
+        "hint": "Banyak penumpang beralih ke jembatan. (Tidak valid: ferry akan ditutup.)"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Baca satu editorial berbahasa Inggris, tandai 5 penanda sikap penulis dan 3 opini pihak lain.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat 4 pernyataan YNNG (masing-masing satu YES, NO, NOT GIVEN, dan satu jebakan opini pihak lain) dari editorial tersebut.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan satu set YNNG berisi 6-8 soal dalam 8 menit, lalu tuliskan bukti kalimat untuk setiap jawaban YES dan NO.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "YNNG menguji pandangan penulis, bukan fakta. Bedakan pendapat penulis dari pendapat pihak lain, perhatikan bahasa evaluatif dan tingkat kepastian, dan pilih NOT GIVEN jika penulis tidak berpendapat. Inferensi yang valid harus pasti didukung teks, bukan pengetahuan pribadi.",
+    "checklist": [
+      "Saya bisa membedakan opini penulis dan opini pihak lain",
+      "Saya bisa membedakan NO dan NOT GIVEN dengan alasan yang jelas",
+      "Saya memeriksa kata pembatas dan tingkat kepastian",
+      "Saya bisa memilih inferensi yang didukung teks tanpa pengetahuan luar"
+    ],
+    "applicationTask": "Tulis paragraf opini 150 kata tentang 'free public transport'. Sertakan satu opini pihak lain yang Anda tolak, satu yang Anda akui, dan sikap akhir Anda. Tukar dengan teman, lalu masing-masing membuat 5 soal YNNG dari paragraf pasangannya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-READ-001-Q1",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The writer believes the four-day week should be judged mainly by its effect on teachers.",
+        "context": "The Four-Day School Week\n\nSeveral rural districts have recently moved to a four-day school week, chiefly to save on transport and heating costs. Supporters claim that the extra free day improves teacher morale and makes recruitment easier. Admittedly, staff surveys do suggest higher job satisfaction. However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils, and here the picture is less encouraging: in districts where the school day was not lengthened to compensate, reading scores have fallen slightly. Children from low-income families appear to be hit hardest, as their parents are often unable to arrange supervision or enriching activities on the fifth day. A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NO",
+      "explanation": "Penulis berkata 'it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils' — menurut penulis, ukuran utamanya adalah dampak pada murid, bukan pada guru. Pernyataan bertentangan dengan pandangan penulis.",
+      "evidence": "\"However, it would be a mistake to judge the policy by its effect on adults alone. The real test is what happens to pupils…\"",
+      "topics": ["education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-READ-001-Q2",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The writer accepts that teachers tend to be more satisfied under the four-day system.",
+        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "YES",
+      "explanation": "'Admittedly, staff surveys do suggest higher job satisfaction' — penulis mengakui (concession) bahwa kepuasan guru meningkat.",
+      "evidence": "\"Admittedly, staff surveys do suggest higher job satisfaction.\"",
+      "topics": ["education", "workplace"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-001-Q3",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The four-day week has saved districts more money than they originally expected.",
+        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks hanya menyebut tujuan menghemat biaya transportasi dan pemanas, tetapi tidak membahas apakah penghematannya melebihi perkiraan.",
+      "topics": ["education", "economy-business"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-001-Q4",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer thinks all communities should reject the four-day week.",
+        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NO",
+      "explanation": "Kalimat terakhir: 'may therefore make sense for some communities' — penulis tidak menolaknya untuk semua komunitas. Kata 'all' bertentangan dengan pandangan penulis.",
+      "evidence": "\"A four-day week may therefore make sense for some communities, but only if schools offer structured programmes on the free day.\"",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-READ-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What can be inferred about children from low-income families?",
+        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1."
+      },
+      "options": [
+        { "id": "A", "text": "They prefer having a free day each week." },
+        { "id": "B", "text": "They are more likely to spend the fifth day without useful activities." },
+        { "id": "C", "text": "They attend schools with longer school days." },
+        { "id": "D", "text": "Their parents oppose the four-day week." }
+      ],
+      "answerKey": "B",
+      "explanation": "Teks menyebut orang tua mereka sering tidak bisa mengatur pengawasan atau kegiatan bermanfaat pada hari kelima → mereka cenderung menghabiskan hari itu tanpa kegiatan berguna. A, C, D tidak didukung teks.",
+      "evidence": "\"…their parents are often unable to arrange supervision or enriching activities on the fifth day.\"",
+      "topics": ["education", "society-culture"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-READ-001-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to the writer, what condition must be met for a four-day week to make sense? Answer in NO MORE THAN THREE WORDS.",
+        "context": "Lihat teks 'The Four-Day School Week' pada soal Q1."
+      },
+      "answerKey": "structured programmes",
+      "acceptedAnswers": ["structured programs", "structured programmes on the free day", "offering structured programmes"],
+      "wordLimit": 3,
+      "explanation": "Kalimat terakhir: 'but only if schools offer structured programmes on the free day'.",
+      "evidence": "\"…but only if schools offer structured programmes on the free day.\"",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-READ-001-Q7",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: The writer believes public libraries should open on Sundays.",
+        "context": "Public libraries are among the few remaining spaces where people can stay without spending money. Some councils have cut opening hours to save costs, a decision that, in my view, falls hardest on students and the elderly. Weekday evenings, when most working adults are free, are the most urgent priority.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Penulis berpendapat tentang pemotongan jam buka dan prioritas malam hari kerja, tetapi tidak menyatakan pendapat tentang hari Minggu.",
+      "topics": ["society-culture", "everyday-services"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

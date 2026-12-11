@@ -1,0 +1,248 @@
+{
+  "code": "ENR-LIST-001",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-LISTENING",
+  "title": "Audio Kompleks Waktu Nyata: Perubahan Pendapat, Koreksi Diri, dan Informasi yang Dibatalkan",
+  "level": "C1_ENRICHMENT",
+  "skill": "LISTENING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education"],
+  "objectives": [
+    "Mengenali sinyal bahasa yang menandakan pembicara mengubah pendapat, mengoreksi diri, atau membatalkan informasi",
+    "Menahan jawaban sementara sampai informasi final terdengar dalam Section 3 dan 4",
+    "Melacak beberapa pembicara dan posisi mereka secara bersamaan tanpa kehilangan urutan soal"
+  ],
+  "content": {
+    "explanationId": "Section 3 dan 4 adalah tempat kandidat band 7 kehilangan poin yang memisahkan mereka dari band 8-9. Kesulitannya bukan kosakata, melainkan **struktur percakapan**: pembicara menyebut satu jawaban, lalu mengoreksinya; dua mahasiswa berdebat dan salah satu akhirnya setuju dengan yang lain; dosen menyebut rencana awal lalu menjelaskan bahwa rencana itu dibatalkan. Soal hampir selalu menanyakan **informasi final**, dan opsi yang salah sering berupa informasi yang memang disebut tetapi kemudian ditolak.\n\nSinyal yang perlu Anda latih untuk dikenali secara otomatis:\n- **Koreksi diri**: 'Sorry, I mean...', 'Actually, no — it was...', 'Or rather...', 'Well, strictly speaking...'\n- **Perubahan pendapat**: 'I used to think..., but now...', 'You've convinced me', 'On second thoughts...', 'I take your point.'\n- **Pembatalan**: 'We were going to..., but...', 'That's been moved to...', 'Originally... however...', 'That's no longer the case.'\n- **Ketidaksetujuan halus**: 'I'm not so sure about that', 'That's true up to a point', 'I see what you mean, but...'\n\nTeknik utamanya adalah **jawaban sementara (provisional answer)**. Ketika Anda mendengar kemungkinan jawaban, tuliskan kecil atau tandai dengan tanda tanya, tetapi tetap mendengarkan sampai pembicara berpindah ke poin yang menjawab soal berikutnya. Baru setelah itu Anda 'mengunci' jawaban. Kandidat band 7 biasanya menulis jawaban pertama dengan yakin lalu langsung pindah fokus ke soal berikutnya — tepat pada saat pembicara mengoreksi informasi itu.\n\nDalam Section 3, Anda juga harus melacak **siapa berpendapat apa**. Soal matching seperti 'Which person suggests...' atau multiple choice tentang 'What do the students agree about?' menuntut Anda memisahkan pendapat awal dari kesepakatan akhir. Buat singkatan nama pembicara (mis. M untuk Maya, T untuk tutor) di samping soal saat preview sehingga Anda bisa mencatat cepat.\n\nDalam Section 4 (monolog akademik), perubahan biasanya berupa **kontras teori**: 'It was long believed that..., but more recent studies indicate...'. Soal hampir selalu menanyakan pandangan terbaru, sehingga kata seperti 'however', 'recent', 'now', 'in fact' adalah sinyal bahwa jawaban sebenarnya akan datang.",
+    "coreConcept": "The answer is almost always the FINAL information, not the first mention.\n- Self-correction signals: 'Sorry, I mean...', 'Actually...', 'Or rather...'\n- Change of mind: 'On second thoughts...', 'You've convinced me', 'I take your point.'\n- Cancellation: 'We were going to..., but...', 'That's been moved/postponed.'\n- Contrast of views (Section 4): 'It was long assumed..., but recent evidence shows...'\nTechnique: write a provisional answer, keep listening until the speakers move to the next question's content, then confirm.",
+    "examples": [
+      {
+        "correct": "Speaker: 'The deadline is the 14th — sorry, no, they extended it to the 21st.' Answer: 21st",
+        "incorrect": "Answer: 14th",
+        "reason": "Koreksi diri ('sorry, no') menandakan informasi pertama dibatalkan. Jawaban adalah tanggal final."
+      },
+      {
+        "correct": "Student A: 'I think we should survey first-year students.' Student B: 'They'd be hard to reach in July.' Student A: 'Good point — let's use the postgraduates, then.' Answer (group to survey): postgraduates",
+        "incorrect": "Answer: first-year students",
+        "reason": "Student A berubah pendapat setelah keberatan Student B. Soal menanyakan keputusan akhir."
+      },
+      {
+        "correct": "Lecturer: 'It was once thought that the birds navigated by the sun alone; we now know that magnetic fields play a central role.' Answer (main navigation factor): magnetic fields",
+        "incorrect": "Answer: the sun",
+        "reason": "Pola 'it was once thought... we now know' menandakan pandangan lama dibandingkan dengan temuan terbaru."
+      },
+      {
+        "correct": "Tutor: 'We were going to hold the workshop in Room 12, but it's been moved to the main hall.' Answer: main hall",
+        "incorrect": "Answer: Room 12",
+        "reason": "'We were going to..., but' adalah sinyal pembatalan yang klasik."
+      }
+    ],
+    "realWorldExample": "Dalam rapat daring, seorang manajer berkata: 'Let's meet on Thursday at ten — actually, make that eleven, I've got a call at ten.' Rekan yang hanya mencatat 'Thursday 10' akan datang satu jam terlalu awal dan menunggu sia-sia. Kebiasaan mendengar sampai akhir kalimat adalah keterampilan profesional, bukan hanya teknik ujian.",
+    "ieltsExample": "Dalam Section 3, dua mahasiswa mendiskusikan proyek: 'So we'll present the findings as a poster?' — 'Hmm, the tutor said posters were fine, but I think a short video would show the interviews better.' — 'Yes, but it's a lot more editing. Let's stick with the poster.' Soal: 'How will the students present their findings?' Opsi pengecoh: video. Jawaban: poster — keputusan akhir setelah pertimbangan.",
+    "tables": [
+      {
+        "title": "Sinyal perubahan informasi dan maknanya",
+        "headers": ["Jenis", "Frasa sinyal", "Apa yang harus dilakukan"],
+        "rows": [
+          ["Koreksi diri", "Sorry, I mean... / Actually, no... / Or rather...", "Coret jawaban pertama, tunggu yang berikutnya"],
+          ["Perubahan pendapat", "On second thoughts / You've convinced me / Fair enough", "Catat posisi akhir pembicara"],
+          ["Pembatalan rencana", "We were going to..., but / It's been moved to / Originally...", "Jawaban ada setelah 'but/now'"],
+          ["Ketidaksetujuan halus", "I'm not so sure / Up to a point / I see what you mean, but", "Jangan anggap itu kesepakatan"],
+          ["Kontras teori", "It was long assumed... / Recent research suggests...", "Soal biasanya menanyakan pandangan terbaru"]
+        ]
+      },
+      {
+        "title": "Alur kerja jawaban sementara",
+        "headers": ["Langkah", "Saat audio", "Tindakan"],
+        "rows": [
+          ["1", "Kemungkinan jawaban terdengar", "Tulis kecil dengan tanda '?'"],
+          ["2", "Muncul sinyal koreksi/kontras", "Siapkan diri untuk mengganti"],
+          ["3", "Pembicara masuk ke isi soal berikutnya", "Kunci jawaban terakhir yang terdengar"],
+          ["4", "Waktu transfer/akhir section", "Rapikan jawaban, cek ejaan dan word limit"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Langsung menulis jawaban pertama yang cocok dengan kata kunci lalu berhenti mendengarkan.",
+        "correction": "Tulis sebagai jawaban sementara dan dengarkan sampai pembicara berpindah ke topik soal berikutnya.",
+        "note": "Pelajar yang terbiasa dengan soal latihan level menengah sering diuntungkan oleh jawaban pertama, sehingga kebiasaan ini terbawa ke Section 3-4."
+      },
+      {
+        "mistake": "Menganggap 'Yes, but...' sebagai persetujuan.",
+        "correction": "'Yes, but' hampir selalu memperkenalkan keberatan; posisi pembicara ada setelah 'but'.",
+        "note": "Dalam budaya komunikasi Indonesia, 'iya' sering diucapkan untuk sopan santun, sehingga pelajar cenderung menangkap 'yes' sebagai setuju."
+      },
+      {
+        "mistake": "Tidak membedakan pembicara dalam soal 'Who suggests...?'",
+        "correction": "Saat preview, tulis inisial pembicara dan catat posisi masing-masing selama audio.",
+        "note": "Suara laki-laki dan perempuan membantu, tetapi Section 3 kadang memiliki dua pembicara bergender sama."
+      },
+      {
+        "mistake": "Memilih opsi yang memuat kata persis dari audio.",
+        "correction": "Opsi yang memuat kata persis sering adalah pengecoh; jawaban benar biasanya diparafrase.",
+        "note": "Prinsip ini semakin kuat di Section 3-4."
+      }
+    ],
+    "strategy": "1. Saat preview, garis bawahi kata kunci dan tandai soal yang menanyakan 'decide', 'agree', 'finally', 'now' — soal ini paling rawan perubahan.\n2. Tulis inisial setiap pembicara di samping soal yang menanyakan pendapat.\n3. Selama audio, catat jawaban sementara dengan tanda tanya.\n4. Waspadai sinyal koreksi (actually, sorry, but, originally, used to) dan siapkan diri untuk mengganti jawaban.\n5. Kunci jawaban hanya setelah pembicara berpindah ke informasi soal berikutnya.\n6. Jika tertinggal, lepaskan soal itu dan segera fokus ke soal berikutnya; tebak di akhir.",
+    "guidedPractice": [
+      {
+        "prompt": "Baca transkrip: 'The library closes at eight on weekdays — oh, wait, during the exam period it's open till midnight.' Soal: 'During exams the library closes at ____.' Apa jawabannya dan sinyal apa yang Anda dengar?",
+        "hint": "Cari kata yang menandai koreksi dan konteks 'exam period'."
+      },
+      {
+        "prompt": "Transkrip: 'I was keen on interviewing shop owners, but Leo pointed out most of them work weekends. So we'll go with online questionnaires.' Soal: 'What method will the students use?'",
+        "hint": "Ide awal vs keputusan setelah keberatan."
+      },
+      {
+        "prompt": "Transkrip kuliah: 'For decades, researchers attributed the decline mainly to overfishing. However, recent sediment studies point instead to rising water temperatures.' Soal: 'According to recent research, the main cause was ____.'",
+        "hint": "Kata 'recent' di soal cocok dengan bagian mana dari transkrip?"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Dengarkan podcast diskusi berbahasa Inggris (10 menit) dan catat setiap kali pembicara mengoreksi diri atau berubah pendapat. Tulis frasa sinyal yang dipakai.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Buat sendiri transkrip Section 3 pendek (150 kata) yang berisi satu koreksi diri, satu pembatalan rencana, dan satu perubahan pendapat. Tulis tiga soal yang menguji informasi final.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Kerjakan latihan Section 3 dan 4 tanpa jeda, lalu analisis setiap jawaban salah: apakah Anda tertipu oleh informasi awal yang kemudian dikoreksi? Catat polanya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pada Section 3 dan 4, jawaban hampir selalu informasi final setelah koreksi, perubahan pendapat, atau pembatalan. Kenali frasa sinyal, gunakan jawaban sementara, lacak posisi tiap pembicara, dan kunci jawaban hanya setelah audio berpindah ke soal berikutnya.",
+    "checklist": [
+      "Saya bisa mengenali minimal tiga frasa koreksi diri dan tiga frasa pembatalan",
+      "Saya menulis jawaban sementara dan tidak berhenti mendengarkan setelah kata kunci pertama",
+      "Saya bisa melacak pendapat dua atau tiga pembicara secara bersamaan",
+      "Saya paham bahwa 'Yes, but...' biasanya memperkenalkan keberatan",
+      "Saya tahu bahwa Section 4 sering membandingkan pandangan lama dengan temuan terbaru"
+    ],
+    "applicationTask": "Kerjakan satu set latihan Section 3 dan 4 dengan kondisi ujian. Setelah selesai, baca transkripnya dan tandai dengan warna berbeda: (1) setiap koreksi diri, (2) setiap perubahan pendapat, (3) setiap pembatalan. Hitung berapa soal yang jawabannya berada setelah salah satu sinyal tersebut, dan berapa yang Anda jawab dengan benar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-LIST-001-Q1",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "When is the presentation now scheduled?",
+        "instructions": "Write NO MORE THAN TWO WORDS AND/OR A NUMBER.",
+        "context": "Tutor: Right, your presentation was pencilled in for Tuesday the 9th. Student: Is that still the plan? Tutor: Actually, no — the department meeting clashes with it, so I've moved all presentations to Friday the 12th."
+      },
+      "answerKey": "Friday",
+      "acceptedAnswers": ["Friday 12th", "12th", "the 12th", "12 Friday", "Friday 12"],
+      "explanation": "'Actually, no' menandakan koreksi. Jadwal awal (Selasa tanggal 9) dibatalkan; jadwal final adalah Jumat tanggal 12.",
+      "topics": ["education"],
+      "wordLimit": 2,
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-LIST-001-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What do the students finally decide to focus their project on?",
+        "context": "Hana: I'd love to look at plastic packaging in supermarkets. Daniel: There's already so much research on that. What about food waste in the campus canteen? Hana: Hmm, we'd need permission from catering. Daniel: True, but my aunt manages it — I could ask. Hana: Oh, that changes things. All right, the canteen it is."
+      },
+      "options": [
+        { "id": "A", "text": "plastic packaging in supermarkets" },
+        { "id": "B", "text": "food waste in the campus canteen" },
+        { "id": "C", "text": "recycling in student housing" },
+        { "id": "D", "text": "catering staff working conditions" }
+      ],
+      "answerKey": "B",
+      "explanation": "Hana awalnya ingin plastik, tetapi setelah keberatan dan solusi dari Daniel ia berkata 'that changes things... the canteen it is'. Keputusan final: food waste di kantin.",
+      "topics": ["environment", "education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-LIST-001-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "According to current thinking, what mainly causes the seasonal migration of the species?",
+        "instructions": "Write NO MORE THAN TWO WORDS.",
+        "context": "Lecturer: For much of the twentieth century, biologists assumed that day length triggered the migration. That view has not entirely disappeared, but the consensus now is that food availability is the decisive factor, with day length playing only a supporting role."
+      },
+      "answerKey": "food availability",
+      "acceptedAnswers": ["availability of food", "food supply"],
+      "explanation": "Pola 'biologists assumed... the consensus now is' membedakan pandangan lama (day length) dari pandangan terkini (food availability).",
+      "topics": ["science"],
+      "wordLimit": 2,
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-LIST-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is Marcus's final opinion about the reading list?",
+        "context": "Marcus: The reading list is far too long, honestly. Priya: But most of the chapters are short, and the tutor said we only need to skim half of them. Marcus: Oh, I didn't realise that. Well, in that case it's manageable — though I still think the statistics book is unnecessary."
+      },
+      "options": [
+        { "id": "A", "text": "It is too long overall." },
+        { "id": "B", "text": "It is manageable, but one book is not needed." },
+        { "id": "C", "text": "Every book on it is essential." },
+        { "id": "D", "text": "It should be replaced entirely." }
+      ],
+      "answerKey": "B",
+      "explanation": "Marcus berubah pendapat ('in that case it's manageable') tetapi tetap mempertahankan satu keberatan ('the statistics book is unnecessary'). Opsi A adalah pendapat awalnya.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-LIST-001-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which phrase most clearly signals that a plan has been cancelled or changed?"
+      },
+      "options": [
+        { "id": "A", "text": "As I mentioned earlier..." },
+        { "id": "B", "text": "We were going to use the lab, but..." },
+        { "id": "C", "text": "To put it another way..." },
+        { "id": "D", "text": "For instance..." }
+      ],
+      "answerKey": "B",
+      "explanation": "'We were going to..., but' adalah sinyal klasik pembatalan rencana. Opsi lain menandai pengulangan, parafrase, atau contoh.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-LIST-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Number of participants in the final sample: ____",
+        "instructions": "Write A NUMBER.",
+        "context": "Researcher: We recruited 120 participants initially — sorry, 125, I always forget the late additions — but 15 dropped out, so the final sample was 110."
+      },
+      "answerKey": "110",
+      "acceptedAnswers": ["one hundred and ten", "one hundred ten"],
+      "explanation": "Ada dua angka pengecoh: 120 (dikoreksi) dan 125 (jumlah awal). Soal menanyakan 'final sample', yaitu 110.",
+      "topics": ["science"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-LIST-001-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: The lesson recommends locking in an answer as soon as you hear a word that matches the question.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson menganjurkan jawaban sementara dan mengunci jawaban hanya setelah pembicara berpindah ke isi soal berikutnya.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

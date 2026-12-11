@@ -1,0 +1,263 @@
+{
+  "code": "A1-WRIT-001",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-WRITING",
+  "title": "Struktur Kalimat S-V-O dan Konjungsi Dasar",
+  "level": "A1",
+  "skill": "WRITING",
+  "estimatedMinutes": 30,
+  "order": 0,
+  "prerequisites": ["STARTER-WRITING-002"],
+  "topics": ["personal-information", "education"],
+  "objectives": [
+    "Menulis kalimat bahasa Inggris dengan urutan Subject-Verb-Object (S-V-O) yang benar",
+    "Memastikan setiap kalimat punya subjek dan kata kerja",
+    "Menggabungkan dua kalimat sederhana dengan and, but, or, because, dan so",
+    "Memakai tanda baca yang tepat sebelum konjungsi"
+  ],
+  "content": {
+    "explanationId": "Kalimat bahasa Inggris punya urutan yang cukup tetap: **Subject + Verb + Object (S-V-O)**. Subjek adalah pelaku (I, my sister, the students), verb adalah kata kerja (play, eat, is), dan object adalah sesuatu yang dikenai pekerjaan (football, rice, English). Contoh: 'My brother (S) plays (V) football (O).' Setelah object, kita bisa menambah keterangan tempat dan waktu: '...in the park every Sunday.'\n\nBahasa Indonesia sering membolehkan kalimat tanpa kata kerja, misalnya 'Saya guru' atau 'Rumah saya besar'. Dalam bahasa Inggris, **setiap kalimat wajib punya kata kerja**. Jika tidak ada kata kerja lain, pakai to be: 'I am a teacher.' 'My house is big.' Selain itu, bahasa Inggris tidak boleh menghilangkan subjek: tulis 'It is hot today', bukan 'Is hot today'.\n\nSetelah bisa menulis kalimat sederhana dengan benar, langkah berikutnya adalah menggabungkan dua kalimat dengan **konjungsi (conjunction)**. Lima konjungsi dasar:\n- **and** → menambah informasi yang sejalan\n- **but** → menunjukkan kontras/perbedaan\n- **or** → memberi pilihan\n- **because** → memberi alasan (sebab)\n- **so** → menunjukkan hasil (akibat)\n\nPerhatikan perbedaan **because** dan **so**. 'I was tired, so I went to bed.' (lelah → akibatnya tidur). 'I went to bed because I was tired.' (tidur ← sebabnya lelah). Keduanya benar, tetapi arah logikanya berlawanan. Jangan memakai because dan so dalam satu kalimat yang sama, karena dalam bahasa Inggris ini salah (berbeda dengan 'karena… maka…' dalam bahasa Indonesia).\n\nUntuk IELTS Writing, kalimat yang benar dan tergabung dengan rapi akan membantu nilai **Grammatical Range and Accuracy** dan **Coherence and Cohesion**. Di level A1, targetnya bukan kalimat panjang dan rumit, melainkan kalimat yang selalu lengkap (ada S dan V) dan terhubung dengan logis.",
+    "coreConcept": "Basic sentence: Subject + Verb + Object (+ place + time).\n- My sister reads books in her room every night.\nEvery sentence needs a subject AND a verb. No other verb? Use be: She is a nurse.\nJoin two sentences with a conjunction:\n- and (add), but (contrast), or (choice), because (reason), so (result)\n- Use a comma before 'but' and 'so' when they join two full sentences: I like tea, but I don't like coffee.",
+    "examples": [
+      {
+        "correct": "My father drinks coffee every morning.",
+        "incorrect": "My father every morning coffee drinks.",
+        "reason": "Urutan bahasa Inggris adalah S-V-O lalu waktu: subjek (My father), verb (drinks), object (coffee), waktu (every morning)."
+      },
+      {
+        "correct": "My house is small but comfortable.",
+        "incorrect": "My house small but comfortable.",
+        "reason": "Kalimat bahasa Inggris wajib punya kata kerja. Untuk menjelaskan sifat, pakai to be: 'is'."
+      },
+      {
+        "correct": "It is very hot today, so I am staying at home.",
+        "incorrect": "Is very hot today, so I am staying at home.",
+        "reason": "Subjek tidak boleh dihilangkan. Untuk cuaca, bahasa Inggris memakai subjek 'it'."
+      },
+      {
+        "correct": "Because it was raining, I took a taxi.",
+        "incorrect": "Because it was raining, so I took a taxi.",
+        "reason": "Jangan memakai 'because' dan 'so' bersamaan dalam satu kalimat. Pilih salah satu saja."
+      },
+      {
+        "correct": "I want to study in Australia because the universities are good.",
+        "incorrect": "I want to study in Australia. Because the universities are good.",
+        "reason": "Anak kalimat dengan 'because' tidak bisa berdiri sendiri sebagai kalimat. Gabungkan dengan kalimat utamanya."
+      }
+    ],
+    "realWorldExample": "Saat menulis pesan ke teman: 'I can't come to your party on Saturday because I have an exam on Monday. I am sorry, but I can meet you on Sunday. Do you want to have lunch or dinner?' Tiga kalimat pendek, semuanya punya S dan V, dan terhubung dengan because, but, dan or.",
+    "ieltsExample": "Di IELTS Writing Task 1 General Training, Anda menulis surat. Kalimat seperti 'I am writing to ask about your English course because I want to improve my writing' jauh lebih baik daripada 'I writing to ask about course. Because want improve writing.' Penguji langsung melihat apakah setiap kalimat lengkap dan konjungsi dipakai dengan benar.",
+    "tables": [
+      {
+        "title": "Urutan kata dalam kalimat bahasa Inggris",
+        "headers": ["Subject", "Verb", "Object", "Place", "Time"],
+        "rows": [
+          ["I", "eat", "rice", "at home", "every day"],
+          ["My sister", "studies", "English", "at school", "on Monday"],
+          ["We", "watched", "a film", "at the cinema", "last night"],
+          ["The students", "are reading", "books", "in the library", "now"]
+        ]
+      },
+      {
+        "title": "Lima konjungsi dasar",
+        "headers": ["Konjungsi", "Fungsi", "Contoh"],
+        "rows": [
+          ["and", "menambah informasi", "I like music and I play the guitar."],
+          ["but", "kontras/perbedaan", "My room is small, but it is clean."],
+          ["or", "pilihan", "Do you want tea or coffee?"],
+          ["because", "alasan (sebab)", "I am happy because it is the weekend."],
+          ["so", "hasil (akibat)", "I was hungry, so I made a sandwich."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis kalimat tanpa kata kerja: 'My mother a teacher.' / 'I very happy.'",
+        "correction": "My mother is a teacher. / I am very happy.",
+        "note": "Bahasa Indonesia tidak butuh 'adalah' di kalimat seperti ini, tetapi bahasa Inggris wajib memakai to be (am/is/are)."
+      },
+      {
+        "mistake": "Menghilangkan subjek: 'Is raining.' / 'Very interesting.'",
+        "correction": "It is raining. / It is very interesting.",
+        "note": "Bahasa Inggris tidak pernah menghilangkan subjek dalam kalimat biasa. Pakai 'it' untuk cuaca, waktu, dan hal umum."
+      },
+      {
+        "mistake": "Memakai because dan so bersamaan: 'Because I was sick, so I didn't go to school.'",
+        "correction": "Because I was sick, I didn't go to school. / I was sick, so I didn't go to school.",
+        "note": "Ini terjemahan langsung dari 'karena… maka…'. Dalam bahasa Inggris cukup satu konjungsi."
+      },
+      {
+        "mistake": "Menulis 'because' sebagai kalimat terpisah: 'I like Bali. Because the beaches are beautiful.'",
+        "correction": "I like Bali because the beaches are beautiful.",
+        "note": "Bagian dengan 'because' adalah anak kalimat; ia harus menempel pada kalimat utamanya."
+      }
+    ],
+    "strategy": "1. Tulis kalimat inti dulu: cari subjek (siapa?) lalu kata kerja (melakukan apa?).\n2. Tambah object jika perlu, lalu tempat, lalu waktu (S-V-O-Place-Time).\n3. Periksa: apakah ada kata kerja? Jika tidak, tambahkan am/is/are.\n4. Pilih konjungsi sesuai logika: tambah = and, beda = but, pilihan = or, sebab = because, akibat = so.\n5. Baca ulang: pastikan tidak ada 'because… so…' dan tidak ada kalimat yang dimulai 'Because' lalu berhenti tanpa kalimat utama.",
+    "guidedPractice": [
+      {
+        "prompt": "Susun menjadi kalimat yang benar: 'every Sunday / plays / my brother / badminton'.",
+        "hint": "Mulai dengan subjek (my brother), lalu verb, object, dan waktu di akhir."
+      },
+      {
+        "prompt": "Perbaiki kalimat ini: 'My city very crowded.'",
+        "hint": "Kalimat ini tidak punya kata kerja. Subjeknya 'my city' (tunggal) → pakai is."
+      },
+      {
+        "prompt": "Gabungkan dengan konjungsi yang tepat: 'I like cats. I don't like dogs.'",
+        "hint": "Dua informasi ini berlawanan → pakai but dengan koma sebelumnya."
+      },
+      {
+        "prompt": "Gabungkan dengan 'so': 'The bus was late. I walked to school.'",
+        "hint": "Bus terlambat adalah sebab; berjalan kaki adalah akibat. 'So' diletakkan sebelum akibat."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 5 kalimat S-V-O tentang orang di keluarga Anda, masing-masing dengan keterangan waktu (mis. every day, on Friday).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis satu kalimat untuk masing-masing konjungsi and, but, or, because, so tentang sekolah atau pekerjaan Anda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis ulang kalimat yang sama dengan dua cara: memakai because dan memakai so. Contoh ide: hujan → tidak keluar rumah. Buat 3 pasang.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis pesan 4-5 kalimat kepada teman untuk mengajak bertemu akhir pekan, memakai minimal tiga konjungsi berbeda.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kalimat bahasa Inggris mengikuti urutan Subject + Verb + Object (+ tempat + waktu), dan setiap kalimat wajib punya subjek serta kata kerja. Gabungkan kalimat pendek dengan and, but, or, because, dan so sesuai logikanya, dan jangan memakai because dan so bersamaan.",
+    "checklist": [
+      "Saya bisa menyusun kalimat dengan urutan S-V-O-Place-Time",
+      "Saya bisa memastikan setiap kalimat punya subjek dan kata kerja",
+      "Saya bisa memilih and, but, or, because, atau so sesuai makna",
+      "Saya bisa menghindari kesalahan 'because… so…' dalam satu kalimat"
+    ],
+    "applicationTask": "Tulis 6 kalimat tentang hari kemarin Anda. Tiga kalimat harus sederhana (S-V-O), dan tiga kalimat lainnya harus menggabungkan dua ide dengan konjungsi berbeda. Garis bawahi subjek dan kata kerja di setiap kalimat."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which sentence has the correct word order?" },
+      "options": [
+        { "id": "A", "text": "Every day English I study." },
+        { "id": "B", "text": "I study English every day." },
+        { "id": "C", "text": "I every day study English." },
+        { "id": "D", "text": "Study I English every day." }
+      ],
+      "answerKey": "B",
+      "explanation": "Urutan yang benar adalah Subject (I) + Verb (study) + Object (English) + Time (every day).",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-001-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Find and fix the error: \"My brother a doctor.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My brother is a doctor.",
+      "acceptedAnswers": ["My brother is a doctor", "my brother is a doctor."],
+      "explanation": "Kalimat tidak punya kata kerja. Subjek 'my brother' tunggal, jadi tambahkan 'is'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-WRIT-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "I wanted to buy the shoes, ____ they were too expensive.",
+        "instructions": "Isi dengan satu konjungsi: and, but, or, because, so."
+      },
+      "answerKey": "but",
+      "explanation": "Ingin membeli tetapi terlalu mahal adalah kontras, jadi memakai 'but'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "I missed the bus, ____ I was late for class.",
+        "instructions": "Isi dengan satu konjungsi: and, but, or, because, so."
+      },
+      "answerKey": "so",
+      "explanation": "Terlambat masuk kelas adalah akibat dari ketinggalan bus, jadi memakai 'so'.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-001-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Because I was tired, so I went to bed early.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Because I was tired, I went to bed early.",
+      "acceptedAnswers": [
+        "Because I was tired, I went to bed early",
+        "I was tired, so I went to bed early.",
+        "I was tired, so I went to bed early",
+        "I went to bed early because I was tired."
+      ],
+      "explanation": "'Because' dan 'so' tidak boleh dipakai bersamaan. Hapus salah satunya.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-WRIT-001-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Join the two sentences with 'because': \"I like my school. The teachers are friendly.\"",
+        "instructions": "Tulis satu kalimat lengkap."
+      },
+      "answerKey": "I like my school because the teachers are friendly.",
+      "acceptedAnswers": ["I like my school because the teachers are friendly"],
+      "explanation": "Alasan (the teachers are friendly) diletakkan setelah 'because', dan kalimat utama tetap di depan.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-WRIT-001-Q7",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the words in the correct order: \"in the library / reads / my friend / books / on Saturday\"",
+        "instructions": "Tulis kalimat lengkap dengan urutan S-V-O-Place-Time."
+      },
+      "answerKey": "My friend reads books in the library on Saturday.",
+      "acceptedAnswers": ["My friend reads books in the library on Saturday", "On Saturday my friend reads books in the library.", "On Saturday, my friend reads books in the library."],
+      "explanation": "Subjek (my friend) + verb (reads) + object (books) + tempat (in the library) + waktu (on Saturday).",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-WRIT-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is correct?" },
+      "options": [
+        { "id": "A", "text": "Is very cold in the morning." },
+        { "id": "B", "text": "Very cold in the morning." },
+        { "id": "C", "text": "It is very cold in the morning." },
+        { "id": "D", "text": "It very cold in the morning." }
+      ],
+      "answerKey": "C",
+      "explanation": "Kalimat butuh subjek ('it') dan kata kerja ('is'). Opsi lain kehilangan salah satunya.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

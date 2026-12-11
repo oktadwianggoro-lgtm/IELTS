@@ -1,0 +1,232 @@
+{
+  "code": "STRAT-002",
+  "coursePathCode": "PATH-TEST-STRATEGY",
+  "moduleCode": "TEST-STRATEGY",
+  "title": "Memahami Instruksi, Word Limit, dan Manajemen Waktu per Section",
+  "level": "B1",
+  "skill": "TEST_STRATEGY",
+  "targetBandRange": "Band 4.0-9",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["STRAT-001"],
+  "topics": ["test-strategy"],
+  "objectives": [
+    "Membaca dan menaati instruksi word limit seperti 'NO MORE THAN TWO WORDS AND/OR A NUMBER'",
+    "Mengetahui apa yang dihitung sebagai satu kata atau satu angka",
+    "Membagi waktu secara realistis di Listening, Reading, Writing, dan Speaking"
+  ],
+  "content": {
+    "explanationId": "Banyak peserta kehilangan poin bukan karena tidak tahu jawabannya, tetapi karena **tidak membaca instruksi**. Di Listening dan Reading, banyak soal isian (completion) memiliki batas kata, misalnya **'NO MORE THAN TWO WORDS AND/OR A NUMBER'** atau **'ONE WORD ONLY'**. Jika Anda menulis lebih dari batas itu, jawaban dianggap salah walaupun isinya benar. Jadi instruksi bukan sekadar hiasan; instruksi adalah bagian dari soal.\n\nBagaimana menghitung kata? Aturan praktisnya:\n- Angka yang ditulis dengan digit (15, 2026, 7.30) dihitung sebagai **satu angka**, bukan kata.\n- Kata yang disambung tanda hubung (well-known, part-time) dihitung sebagai **satu kata**.\n- Artikel 'a', 'an', 'the' tetap dihitung sebagai kata. Jika batasnya dua kata dan jawabannya 'the old bridge', itu tiga kata — salah.\n- Instruksi 'AND/OR A NUMBER' berarti Anda boleh menulis: satu kata, dua kata, satu angka, atau kata + angka (misalnya '15 minutes' = satu angka + satu kata).\n\nSelain batas kata, perhatikan juga **ejaan dan tata bahasa**. Jawaban yang salah eja dianggap salah. Jawaban juga harus pas secara grammar dengan kalimat soal: jika soal berbunyi 'The museum is closed on ____', jawabannya 'Mondays' (kata benda), bukan 'close'. Ejaan Inggris Britania maupun Amerika biasanya sama-sama diterima (colour/color), tetapi konsistenlah. Huruf besar/kecil umumnya tidak memengaruhi nilai, tetapi tulisan harus jelas dibaca.\n\nKeterampilan kedua adalah **manajemen waktu**. Di Reading, Anda punya 60 menit untuk 3 teks tanpa tambahan waktu memindahkan jawaban — jadi kira-kira 20 menit per teks, dengan teks ketiga biasanya paling sulit. Di Writing, Task 2 bernilai lebih besar daripada Task 1, sehingga idealnya Task 1 sekitar 20 menit dan Task 2 sekitar 40 menit. Di Listening, rekaman hanya diputar **satu kali**, jadi waktu jeda sebelum setiap bagian harus dipakai untuk membaca soal berikutnya. Di Speaking, waktu diatur oleh penguji; tugas Anda adalah memakai waktu 1 menit persiapan Part 2 untuk menulis catatan singkat, lalu berbicara sampai penguji menghentikan Anda.\n\nKunci terakhir: **jangan terpaku pada satu soal**. Setiap soal Listening dan Reading bernilai sama (1 poin). Jika satu soal memakan lebih dari 1-2 menit, tandai, tebak sementara, dan lanjutkan. Tidak ada pengurangan nilai untuk jawaban salah, jadi **jangan pernah meninggalkan jawaban kosong**.",
+    "coreConcept": "Word limit rules:\n- NO MORE THAN TWO WORDS AND/OR A NUMBER → max 2 words, or 1 number, or words + a number.\n- ONE WORD ONLY → exactly one word.\n- Numbers in digits count as a number, not a word; hyphenated words count as one word; articles (a/an/the) count as words.\n- Spelling and grammar must fit the gap.\nTime plan: Reading ~20 min per passage; Writing Task 1 ~20 min, Task 2 ~40 min; Listening: read ahead in every pause; never leave a blank (no negative marking).",
+    "examples": [
+      {
+        "correct": "Instruction: NO MORE THAN TWO WORDS. Answer: 'wooden bridge'",
+        "incorrect": "Answer: 'the old wooden bridge'",
+        "reason": "Jawaban kedua berisi empat kata (termasuk 'the'), melebihi batas dua kata sehingga dianggap salah."
+      },
+      {
+        "correct": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Answer: '45 minutes'",
+        "incorrect": "Answer: 'forty-five long minutes'",
+        "reason": "'45 minutes' = satu angka + satu kata (sah). Versi kedua menambah kata yang tidak perlu dan melebihi batas."
+      },
+      {
+        "correct": "Gap: 'Visitors must bring their own ____.' Answer: 'towels'",
+        "incorrect": "Answer: 'towel'",
+        "reason": "Kalimat 'their own ____' bersifat umum untuk banyak pengunjung; jika rekaman/teks menyebut bentuk jamak, bentuk tunggal bisa dianggap salah. Salin bentuk kata dengan tepat."
+      },
+      {
+        "correct": "Writing: Task 1 selesai di menit ke-20, Task 2 dikerjakan 40 menit.",
+        "incorrect": "Writing: Task 1 dikerjakan 35 menit karena ingin sempurna, Task 2 hanya 25 menit.",
+        "reason": "Task 2 bernilai lebih besar. Esai yang terlalu pendek atau tidak selesai akan menurunkan band jauh lebih banyak."
+      }
+    ],
+    "realWorldExample": "Saat mengisi formulir visa atau formulir lamaran kerja online, Anda juga sering bertemu batasan seperti 'maximum 50 characters' atau 'use block capitals'. Orang yang terbiasa membaca instruksi dengan teliti jarang membuat kesalahan administrasi yang merepotkan.",
+    "ieltsExample": "Contoh soal Listening (orisinal): 'Complete the notes. Write NO MORE THAN TWO WORDS AND/OR A NUMBER. Bus to the campus leaves every ____.' Jika pembicara berkata 'The shuttle runs every twenty minutes', jawaban yang aman adalah '20 minutes'.",
+    "tables": [
+      {
+        "title": "Apa yang dihitung dalam word limit",
+        "headers": ["Jawaban", "Hitungan", "Sah untuk 'NO MORE THAN TWO WORDS AND/OR A NUMBER'?"],
+        "rows": [
+          ["library card", "2 kata", "Ya"],
+          ["the library card", "3 kata", "Tidak"],
+          ["15 May", "1 angka + 1 kata", "Ya"],
+          ["part-time job", "2 kata (part-time = 1)", "Ya"],
+          ["£250", "1 angka", "Ya"],
+          ["a new laptop bag", "4 kata", "Tidak"]
+        ]
+      },
+      {
+        "title": "Rencana waktu per section",
+        "headers": ["Section", "Total waktu", "Pembagian yang disarankan", "Catatan penting"],
+        "rows": [
+          ["Listening", "± 30 menit", "Baca soal di setiap jeda; tulis jawaban sambil mendengar", "Rekaman diputar sekali; versi kertas ada waktu transfer jawaban"],
+          ["Reading", "60 menit", "Teks 1: 17-18 menit, Teks 2: 20 menit, Teks 3: 22 menit", "Tidak ada waktu tambahan untuk memindahkan jawaban"],
+          ["Writing", "60 menit", "Task 1: 20 menit, Task 2: 40 menit (termasuk 5 menit rencana dan 3-5 menit cek)", "Task 2 bernilai lebih besar"],
+          ["Speaking", "11-14 menit", "Part 1: 4-5 menit, Part 2: 1 menit persiapan + 1-2 menit bicara, Part 3: 4-5 menit", "Diatur penguji; bicara sampai dihentikan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis 'the hospital' untuk soal 'ONE WORD ONLY'.",
+        "correction": "hospital",
+        "note": "Penutur Indonesia sering menganggap artikel bukan kata karena Bahasa Indonesia tidak punya artikel. Di IELTS, 'the' tetap dihitung."
+      },
+      {
+        "mistake": "Menulis angka sebagai kata panjang: 'twenty-five thousand'.",
+        "correction": "25,000",
+        "note": "Menulis dengan digit lebih cepat, lebih aman dari salah eja, dan dihitung sebagai satu angka."
+      },
+      {
+        "mistake": "Mengosongkan soal yang tidak yakin.",
+        "correction": "Selalu tulis tebakan terbaik.",
+        "note": "Tidak ada pengurangan nilai untuk jawaban salah; jawaban kosong pasti nol."
+      },
+      {
+        "mistake": "Menghabiskan 10 menit untuk satu soal Reading yang sulit.",
+        "correction": "Batasi 1-2 menit per soal, tandai, lalu kembali di akhir.",
+        "note": "Semua soal bernilai sama; soal mudah di bagian akhir lebih berharga untuk dikejar."
+      }
+    ],
+    "strategy": "1. Lingkari batas kata di setiap instruksi sebelum mulai mengerjakan.\n2. Prediksi jenis kata yang dibutuhkan (noun, angka, adjective) dari kalimat soal.\n3. Setelah menulis jawaban, hitung kata dan cek ejaan serta bentuk tunggal/jamak.\n4. Pasang 'jam target': di Reading, cek jam setiap selesai satu teks; di Writing, pindah ke Task 2 paling lambat di menit ke-20.\n5. Tandai soal sulit, tebak sementara, lanjutkan.\n6. Sisakan 2-3 menit terakhir untuk memastikan tidak ada kolom kosong.",
+    "guidedPractice": [
+      {
+        "prompt": "Instruksi: NO MORE THAN TWO WORDS. Apakah 'a small garden' sah?",
+        "hint": "Hitung juga 'a'. Jumlahnya tiga kata → tidak sah. Jawaban yang sah: 'small garden'."
+      },
+      {
+        "prompt": "Instruksi: ONE WORD AND/OR A NUMBER. Kalimat: 'The course costs ____ per month.' Rekaman: 'It's three hundred and twenty dollars a month.' Tulis jawaban yang aman.",
+        "hint": "Tulis dengan digit dan simbol mata uang: $320."
+      },
+      {
+        "prompt": "Anda selesai Reading Passage 1 di menit ke-26. Apa yang sebaiknya Anda lakukan?",
+        "hint": "Anda terlambat ± 8 menit. Pindah ke Passage 2 sekarang dan percepat; tebak soal yang tersisa di Passage 1 jika perlu."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis lima jawaban yang sah dan lima jawaban yang tidak sah untuk instruksi 'NO MORE THAN THREE WORDS AND/OR A NUMBER'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Kerjakan satu teks Reading di aplikasi ini dengan timer 20 menit. Catat soal nomor berapa Anda terhenti saat waktu habis.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis Writing Task 1 dan Task 2 dengan timer 60 menit. Catat jam saat Anda pindah ke Task 2 dan evaluasi apakah rencana 20/40 berhasil.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Instruksi adalah bagian dari soal: hormati batas kata (artikel dihitung, angka berupa digit dihitung sebagai satu angka, kata bertanda hubung dihitung satu kata) dan pastikan ejaan serta bentuk kata cocok dengan kalimat. Bagi waktu dengan disiplin: Reading ± 20 menit per teks, Writing 20/40 menit, manfaatkan setiap jeda Listening, dan jangan pernah meninggalkan jawaban kosong.",
+    "checklist": [
+      "Saya selalu melingkari batas kata sebelum menjawab",
+      "Saya bisa menghitung kata dan angka sesuai aturan IELTS",
+      "Saya punya rencana waktu untuk setiap section",
+      "Saya tidak pernah meninggalkan jawaban kosong"
+    ],
+    "applicationTask": "Buat 'kartu waktu' pribadi untuk Reading dan Writing (misalnya: 'Reading — menit 18 pindah ke Passage 2, menit 38 pindah ke Passage 3'). Pakai kartu ini di tiga latihan berikutnya dan sesuaikan berdasarkan hasilnya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "STRAT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Which answer is NOT acceptable?" },
+      "options": [
+        { "id": "A", "text": "city centre" },
+        { "id": "B", "text": "12 June" },
+        { "id": "C", "text": "the city centre" },
+        { "id": "D", "text": "350" }
+      ],
+      "answerKey": "C",
+      "explanation": "'the city centre' berisi tiga kata karena 'the' ikut dihitung, sehingga melebihi batas.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-002-Q2",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "A hyphenated word such as 'part-time' counts as one word.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Kata yang disambung tanda hubung dihitung sebagai satu kata.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-002-Q3",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Instruction: ONE WORD ONLY. Gap: 'Participants should wear comfortable ____.' Recording: 'Please make sure you wear comfortable shoes because we'll walk a lot.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "shoes",
+      "explanation": "Hanya satu kata yang diizinkan dan bentuk jamak 'shoes' harus disalin dengan tepat.",
+      "wordLimit": 1,
+      "topics": ["test-strategy", "travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STRAT-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "What is the recommended time split for IELTS Writing?" },
+      "options": [
+        { "id": "A", "text": "Task 1: 40 minutes, Task 2: 20 minutes" },
+        { "id": "B", "text": "Task 1: 30 minutes, Task 2: 30 minutes" },
+        { "id": "C", "text": "Task 1: 20 minutes, Task 2: 40 minutes" },
+        { "id": "D", "text": "Task 1: 10 minutes, Task 2: 50 minutes" }
+      ],
+      "answerKey": "C",
+      "explanation": "Task 2 bernilai lebih besar dan lebih panjang, sehingga pembagian yang disarankan adalah 20/40 menit.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "In IELTS Reading, you lose a mark for every wrong answer.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Tidak ada pengurangan nilai untuk jawaban salah, sehingga lebih baik menebak daripada mengosongkan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-002-Q6",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. A student wrote: 'about thirty-five minutes'. Rewrite it as an acceptable answer.",
+        "instructions": "Tulis jawaban yang sah."
+      },
+      "answerKey": "35 minutes",
+      "acceptedAnswers": ["35 mins", "thirty-five minutes"],
+      "explanation": "Hapus 'about' (kata berlebih). '35 minutes' = satu angka + satu kata dan aman dari salah eja.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-002-Q7",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put these steps for a completion question in the best order: (A) check spelling and word count, (B) circle the word limit, (C) predict the type of word needed, (D) find the answer in the text.",
+        "instructions": "Tulis urutan huruf tanpa spasi, misalnya ABCD."
+      },
+      "answerKey": "BCDA",
+      "acceptedAnswers": ["B C D A", "B,C,D,A", "B-C-D-A"],
+      "explanation": "Lingkari batas kata dulu, prediksi jenis kata, cari jawaban, lalu cek ejaan dan jumlah kata.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

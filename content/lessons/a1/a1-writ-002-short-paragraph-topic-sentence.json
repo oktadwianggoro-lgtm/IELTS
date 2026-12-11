@@ -1,0 +1,252 @@
+{
+  "code": "A1-WRIT-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-WRITING",
+  "title": "Paragraf Pendek dengan Topic Sentence",
+  "level": "A1",
+  "skill": "WRITING",
+  "estimatedMinutes": 30,
+  "order": 1,
+  "prerequisites": ["A1-WRIT-001"],
+  "topics": ["personal-information", "education"],
+  "objectives": [
+    "Memahami fungsi topic sentence sebagai kalimat utama paragraf",
+    "Menulis paragraf 5-7 kalimat tentang diri sendiri atau rutinitas harian",
+    "Mengurutkan kalimat pendukung dengan kata urutan (first, then, after that, finally)",
+    "Menutup paragraf dengan kalimat penutup sederhana"
+  ],
+  "content": {
+    "explanationId": "Paragraf yang baik membahas **satu ide utama**. Ide utama itu ditulis di kalimat pertama yang disebut **topic sentence**. Topic sentence memberi tahu pembaca, 'Paragraf ini tentang apa?' Contoh: 'My weekday mornings are always busy.' Setelah membaca kalimat ini, pembaca langsung tahu bahwa paragraf akan menjelaskan pagi hari yang sibuk.\n\nSetelah topic sentence, tulis **supporting sentences** (kalimat pendukung), biasanya 3-5 kalimat. Setiap kalimat pendukung harus berhubungan dengan topic sentence. Jika topic sentence membahas pagi hari yang sibuk, jangan tiba-tiba menulis tentang film favorit Anda. Itu keluar dari topik.\n\nUntuk paragraf rutinitas, urutan waktu sangat membantu. Pakai **sequencing words**:\n- First, … (pertama)\n- Then, … / Next, … (lalu)\n- After that, … (setelah itu)\n- Finally, … (terakhir)\nUntuk paragraf deskripsi diri, kelompokkan informasi: nama dan asal → keluarga → pekerjaan/sekolah → hobi.\n\nAkhiri paragraf dengan **concluding sentence** (kalimat penutup) yang pendek. Kalimat ini mengulang ide utama dengan kata lain atau memberi perasaan Anda, misalnya 'It is a busy routine, but I enjoy it.' Jadi struktur dasarnya:\n1. Topic sentence\n2. 3-5 supporting sentences\n3. Concluding sentence\n\nKebiasaan ini sangat penting untuk IELTS. Di Writing Task 2, setiap paragraf body juga dimulai dengan topic sentence yang jelas. Jika Anda sudah terbiasa sejak level A1, menulis esai nanti akan jauh lebih mudah dan nilai **Coherence and Cohesion** Anda akan lebih baik.",
+    "coreConcept": "Paragraph structure:\n- Topic sentence: the main idea (one sentence).\n- Supporting sentences: 3-5 details about the main idea only.\n- Concluding sentence: repeat the main idea or give your feeling.\nSequencing words for routines: First, Then, Next, After that, Finally.\nOne paragraph = one main idea.",
+    "examples": [
+      {
+        "correct": "My weekday mornings are very busy.",
+        "incorrect": "I wake up at 5 a.m.",
+        "reason": "Sebagai kalimat pertama, 'My weekday mornings are very busy' adalah topic sentence yang menjelaskan ide utama. 'I wake up at 5 a.m.' hanya satu detail, cocok sebagai kalimat pendukung."
+      },
+      {
+        "correct": "First, I wake up at 5 a.m. Then, I take a shower and get dressed.",
+        "incorrect": "I take a shower. I wake up at 5 a.m. I get dressed.",
+        "reason": "Kalimat rutinitas sebaiknya diurutkan sesuai waktu dan dihubungkan dengan sequencing words agar mudah diikuti."
+      },
+      {
+        "correct": "Topic: My family is small but happy. Support: I live with my parents and my younger sister.",
+        "incorrect": "Topic: My family is small but happy. Support: My favourite food is fried rice.",
+        "reason": "Kalimat pendukung harus membahas keluarga, sesuai topic sentence. Makanan favorit keluar dari topik."
+      },
+      {
+        "correct": "It is a long day, but I enjoy my routine.",
+        "incorrect": "Thank you for reading my paragraph.",
+        "reason": "Kalimat penutup yang baik mengulang ide utama atau memberi perasaan, bukan berterima kasih kepada pembaca."
+      }
+    ],
+    "realWorldExample": "Saat mendaftar kursus atau beasiswa, Anda sering diminta menulis 'Tell us about yourself' dalam satu paragraf pendek. Paragraf yang diawali topic sentence jelas, misalnya 'I am a hardworking student from Bandung who loves science', langsung memberi kesan rapi dan percaya diri.",
+    "ieltsExample": "Di IELTS Writing Task 2, penguji mencari paragraf yang punya ide utama jelas. Body paragraph biasanya dimulai seperti 'One reason why many young people move to cities is work.' Latihan topic sentence pada paragraf rutinitas sederhana di level A1 adalah fondasi untuk paragraf esai seperti ini.",
+    "tables": [
+      {
+        "title": "Contoh paragraf rutinitas dan fungsinya",
+        "headers": ["Bagian", "Kalimat", "Fungsi"],
+        "rows": [
+          ["Topic sentence", "My weekday mornings are very busy.", "Ide utama"],
+          ["Support 1", "First, I wake up at 5 a.m. and pray.", "Detail berurutan"],
+          ["Support 2", "Then, I take a shower and have breakfast with my family.", "Detail berurutan"],
+          ["Support 3", "After that, I ride my motorbike to the office.", "Detail berurutan"],
+          ["Support 4", "Finally, I start work at 7.30.", "Detail berurutan"],
+          ["Concluding sentence", "It is a busy routine, but I like it.", "Penutup + perasaan"]
+        ]
+      },
+      {
+        "title": "Topic sentence untuk berbagai topik",
+        "headers": ["Topik", "Contoh topic sentence"],
+        "rows": [
+          ["Diri sendiri", "I am a friendly person who loves meeting new people."],
+          ["Keluarga", "There are five people in my family."],
+          ["Akhir pekan", "My weekends are usually quiet and relaxing."],
+          ["Sekolah/kerja", "I really enjoy my job at a small bakery."],
+          ["Rumah", "My house is small, but it is very comfortable."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Langsung menulis detail tanpa topic sentence: 'I wake up at 5. I eat breakfast. I go to school.'",
+        "correction": "My school days start very early. First, I wake up at 5. Then, I eat breakfast…",
+        "note": "Pembaca perlu tahu ide utama di awal. Dalam tulisan bahasa Indonesia sehari-hari kita sering langsung bercerita, tetapi paragraf bahasa Inggris dimulai dengan ide utama."
+      },
+      {
+        "mistake": "Memasukkan beberapa ide berbeda dalam satu paragraf (keluarga, hobi, cita-cita, makanan sekaligus).",
+        "correction": "Pilih satu ide utama per paragraf. Jika ada ide lain, buat paragraf baru.",
+        "note": "Satu paragraf = satu ide utama. Paragraf yang melompat-lompat sulit diikuti."
+      },
+      {
+        "mistake": "Menulis 'First I wake up' tanpa koma, atau 'After that I…' lalu kalimat sangat panjang dengan banyak 'and'.",
+        "correction": "First, I wake up at 6. After that, I have breakfast.",
+        "note": "Pakai koma setelah sequencing word di awal kalimat, dan pecah kalimat yang terlalu panjang."
+      },
+      {
+        "mistake": "Menulis paragraf sebagai daftar bernomor atau dengan setiap kalimat di baris baru.",
+        "correction": "Tulis semua kalimat bersambung dalam satu blok paragraf.",
+        "note": "Paragraf bahasa Inggris ditulis menyambung, bukan seperti daftar poin."
+      }
+    ],
+    "strategy": "1. Pilih satu ide utama (mis. pagi hari saya, keluarga saya).\n2. Tulis topic sentence: subjek + kata sifat/ide umum (mis. 'My Sundays are relaxing.').\n3. Catat 3-5 detail yang mendukung ide itu; buang detail yang keluar topik.\n4. Urutkan detail (waktu untuk rutinitas, kelompok informasi untuk deskripsi diri) dan tambahkan First/Then/After that/Finally.\n5. Tulis concluding sentence pendek yang mengulang ide utama atau perasaan Anda.\n6. Periksa: kapital di awal kalimat, titik di akhir, setiap kalimat punya S dan V.",
+    "guidedPractice": [
+      {
+        "prompt": "Pilih topic sentence terbaik untuk paragraf tentang akhir pekan: (a) I watch TV. (b) My weekends are fun and relaxing. (c) Saturday is the sixth day.",
+        "hint": "Topic sentence harus umum dan mencakup seluruh isi paragraf."
+      },
+      {
+        "prompt": "Temukan kalimat yang keluar topik: 'My bedroom is my favourite place. It has a big window. My bed is soft and warm. My brother works in a bank. I read books there every night.'",
+        "hint": "Kalimat mana yang tidak membahas kamar tidur?"
+      },
+      {
+        "prompt": "Tambahkan sequencing words: '___, I get up at 6. ___, I have breakfast. ___, I walk to school. ___, I start my first lesson at 7.'",
+        "hint": "Pakai First, Then, After that, Finally — dengan koma."
+      },
+      {
+        "prompt": "Tulis concluding sentence untuk paragraf yang dimulai 'My family is small but happy.'",
+        "hint": "Ulang ide 'happy family' dengan kata lain, mis. 'I love…' atau 'I am lucky…'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 topic sentence berbeda: tentang diri Anda, rumah Anda, dan pekerjaan/sekolah Anda.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 5-6 kalimat tentang rutinitas pagi Anda dengan topic sentence, First/Then/After that/Finally, dan concluding sentence.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf deskripsi diri 6-7 kalimat (nama, asal, keluarga, kegiatan, hobi) yang semuanya mendukung satu topic sentence.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis dua paragraf: satu tentang hari kerja/sekolah Anda dan satu tentang akhir pekan Anda. Pastikan setiap paragraf punya topic sentence sendiri.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Paragraf yang baik membahas satu ide utama: dimulai dengan topic sentence, diikuti 3-5 kalimat pendukung yang relevan, dan ditutup dengan concluding sentence. Untuk rutinitas, pakai First, Then, After that, Finally agar urutannya jelas.",
+    "checklist": [
+      "Saya bisa menulis topic sentence yang menyatakan ide utama",
+      "Saya bisa menulis 3-5 kalimat pendukung yang tetap pada topik",
+      "Saya bisa memakai First, Then, After that, Finally dengan koma yang benar",
+      "Saya bisa menutup paragraf dengan concluding sentence sederhana"
+    ],
+    "applicationTask": "Tulis satu paragraf 6-7 kalimat dengan judul 'My Typical Day'. Garis bawahi topic sentence, lingkari setiap sequencing word, dan beri tanda bintang pada concluding sentence. Lalu periksa apakah ada kalimat yang keluar topik."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-WRIT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Which sentence is the best topic sentence for a paragraph about your daily routine?" },
+      "options": [
+        { "id": "A", "text": "I eat noodles at 7 p.m." },
+        { "id": "B", "text": "My daily routine is simple but busy." },
+        { "id": "C", "text": "Finally, I go to bed." },
+        { "id": "D", "text": "Thank you for reading." }
+      ],
+      "answerKey": "B",
+      "explanation": "Topic sentence menyatakan ide utama secara umum. Opsi lain hanya detail atau bukan kalimat paragraf yang tepat.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Which sentence does NOT belong in this paragraph?",
+        "context": "(1) My best friend, Rina, is a very kind person. (2) She always helps me with my homework. (3) She shares her food with classmates. (4) The weather in Jakarta is hot. (5) Everyone in our class likes her."
+      },
+      "options": [
+        { "id": "A", "text": "Sentence 2" },
+        { "id": "B", "text": "Sentence 3" },
+        { "id": "C", "text": "Sentence 4" },
+        { "id": "D", "text": "Sentence 5" }
+      ],
+      "answerKey": "C",
+      "explanation": "Paragraf ini tentang sifat baik Rina. Kalimat tentang cuaca Jakarta keluar dari topik.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-WRIT-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "First, I wake up at six. Then, I have breakfast. After that, I go to work. ____, I come home at five.",
+        "instructions": "Isi dengan satu sequencing word untuk langkah terakhir."
+      },
+      "answerKey": "Finally",
+      "acceptedAnswers": ["finally", "Lastly", "lastly"],
+      "explanation": "'Finally' menandai langkah terakhir dalam urutan rutinitas.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-002-Q4",
+      "type": "ORDERING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Put the sentences in the correct order: (A) Then, I have lunch with my friends. (B) My Saturdays are always fun. (C) It is my favourite day of the week. (D) First, I play football in the morning.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+      },
+      "answerKey": "B-D-A-C",
+      "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
+      "explanation": "B adalah topic sentence, D dan A adalah kalimat pendukung berurutan (First, Then), C adalah concluding sentence.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-WRIT-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Statement: A good paragraph can talk about many different main ideas.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan materi lesson ini."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Satu paragraf hanya membahas satu ide utama. Ide lain sebaiknya ditulis di paragraf baru.",
+      "topics": ["education"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-WRIT-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which is the best concluding sentence for a paragraph that starts 'My hometown is small but beautiful'?" },
+      "options": [
+        { "id": "A", "text": "I am always happy when I go back to my lovely hometown." },
+        { "id": "B", "text": "My sister is a nurse." },
+        { "id": "C", "text": "First, I wake up early." },
+        { "id": "D", "text": "That is all, thank you." }
+      ],
+      "answerKey": "A",
+      "explanation": "Kalimat penutup yang baik mengulang ide utama (kampung halaman yang indah) dan menambah perasaan penulis.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-WRIT-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write a topic sentence for a paragraph about your family. Start with \"My family\".",
+        "instructions": "Tulis satu kalimat lengkap yang menyatakan ide utama."
+      },
+      "answerKey": "My family is small but very happy.",
+      "acceptedAnswers": [
+        "My family is very important to me.",
+        "My family is big and friendly.",
+        "My family is small but happy.",
+        "My family is very close."
+      ],
+      "explanation": "Topic sentence yang baik dimulai dengan 'My family' lalu memberi ide umum (kecil, bahagia, penting, dekat) yang akan dijelaskan di kalimat berikutnya. Jawaban lain yang lengkap dan umum juga dapat diterima.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "code": "A2-GRAM-001",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-GRAMMAR",
+  "title": "Past Simple vs Past Continuous + Pengantar Present Perfect",
+  "level": "A2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": ["A1-GRAM-001"],
+  "topics": ["personal-information", "travel-tourism"],
+  "objectives": [
+    "Membedakan past simple (kejadian selesai) dan past continuous (kejadian yang sedang berlangsung di masa lalu)",
+    "Menggabungkan kedua tense dengan when dan while untuk bercerita",
+    "Memakai present perfect dengan ever, never, already, dan yet untuk pengalaman dan hasil",
+    "Memilih antara past simple dan present perfect berdasarkan ada/tidaknya waktu spesifik"
+  ],
+  "content": {
+    "explanationId": "Bahasa Indonesia tidak mengubah bentuk kata kerja untuk menunjukkan waktu. Kita cukup menambah kata 'kemarin', 'sedang', atau 'sudah'. Bahasa Inggris berbeda: bentuk kata kerjanya sendiri yang memberi tahu kapan dan bagaimana sebuah kejadian berlangsung. Di lesson ini kita belajar tiga bentuk yang sangat sering dipakai di IELTS Speaking dan Writing: **past simple**, **past continuous**, dan **present perfect**.\n\n**Past simple** dipakai untuk kejadian yang sudah selesai pada waktu tertentu di masa lalu: 'I visited Bali last year.' Kata kerja beraturan cukup ditambah -ed (visit → visited), sedangkan kata kerja tidak beraturan harus dihafal (go → went, see → saw, buy → bought). Untuk kalimat negatif dan pertanyaan, kita memakai did/didn't + kata kerja bentuk dasar: 'Did you go?', 'I didn't go.'\n\n**Past continuous** (was/were + verb-ing) dipakai untuk kegiatan yang SEDANG berlangsung pada suatu titik di masa lalu: 'At 8 p.m. yesterday, I was watching TV.' Kombinasi yang paling berguna:\n- Kegiatan panjang (past continuous) diganggu kegiatan pendek (past simple): 'I was cooking when the phone rang.'\n- Dua kegiatan panjang yang berjalan bersamaan: 'While my mother was cooking, my father was reading.'\n\n**Present perfect** (have/has + past participle) menghubungkan masa lalu dengan sekarang. Di level A2, fokus pada empat kata kunci:\n- **ever** (pernah — dalam pertanyaan): 'Have you ever eaten durian?'\n- **never** (tidak pernah): 'I have never been to London.'\n- **already** (sudah — lebih cepat dari dugaan): 'I have already finished my homework.'\n- **yet** (belum/sudah — di akhir kalimat negatif atau pertanyaan): 'Have you finished yet?', 'I haven't finished yet.'\n\nAturan emas: jika ada keterangan waktu spesifik yang sudah selesai (yesterday, last week, in 2019, two days ago), gunakan **past simple**, bukan present perfect. 'I have visited Bali in 2019' salah; yang benar 'I visited Bali in 2019.' Tetapi jika Anda membicarakan pengalaman tanpa menyebut kapan, gunakan present perfect: 'I have visited Bali three times.'",
+    "coreConcept": "Past simple: subject + V2 (worked, went) — finished action at a finished time (yesterday, last year, in 2020, ago).\n- Past continuous: subject + was/were + V-ing — action in progress at a past moment.\n- Long action + short action: 'I was walking home when it started to rain.'\n- Present perfect: subject + have/has + V3 (seen, been, done) — life experience or result now, time not stated.\n- ever (questions), never (negative meaning), already (mid-position, positive), yet (end of negatives/questions).",
+    "examples": [
+      {
+        "correct": "I was having dinner when my friend called me.",
+        "incorrect": "I had dinner when my friend was calling me.",
+        "reason": "Kegiatan panjang yang terganggu (makan malam) memakai past continuous; kejadian singkat yang mengganggu (telepon) memakai past simple."
+      },
+      {
+        "correct": "I went to Japan two years ago.",
+        "incorrect": "I have gone to Japan two years ago.",
+        "reason": "'Two years ago' adalah waktu spesifik yang sudah selesai, jadi wajib past simple."
+      },
+      {
+        "correct": "Have you ever tried Padang food?",
+        "incorrect": "Did you ever tried Padang food?",
+        "reason": "Untuk menanyakan pengalaman seumur hidup tanpa waktu spesifik, pakai present perfect: Have + subject + ever + V3."
+      },
+      {
+        "correct": "I haven't finished my essay yet.",
+        "incorrect": "I haven't finished my essay already.",
+        "reason": "'Yet' dipakai dalam kalimat negatif dan pertanyaan; 'already' umumnya dalam kalimat positif."
+      },
+      {
+        "correct": "While I was studying, my brother was playing games.",
+        "incorrect": "While I studied, my brother played games all evening at the same moment.",
+        "reason": "Dua kegiatan panjang yang berlangsung bersamaan paling jelas diungkapkan dengan past continuous di kedua klausa."
+      }
+    ],
+    "realWorldExample": "Saat bercerita kepada teman tentang liburan: 'Last month I went to Yogyakarta with my family. We were walking around Malioboro when it started to rain, so we ran into a small café. I have never tasted such good gudeg before!' — tiga tense bekerja sama dalam satu cerita pendek.",
+    "ieltsExample": "Speaking Part 1 — Examiner: 'Have you ever travelled abroad?' Jawaban baik: 'Yes, I have. I went to Singapore in 2022 for a family holiday. Actually, I haven't been to any other country yet, but I'd love to visit Korea.' Perhatikan: pertanyaan dengan present perfect dijawab dengan 'Yes, I have', lalu detail waktunya memakai past simple.",
+    "tables": [
+      {
+        "title": "Tiga tense dalam satu tabel",
+        "headers": ["Tense", "Rumus", "Fungsi", "Penanda waktu", "Contoh"],
+        "rows": [
+          ["Past simple", "S + V2 / did not + V1", "Kejadian selesai di waktu tertentu", "yesterday, last week, in 2020, ago", "She moved to Jakarta in 2021."],
+          ["Past continuous", "S + was/were + V-ing", "Sedang berlangsung di titik masa lalu", "at 7 p.m. yesterday, while, when", "They were sleeping at midnight."],
+          ["Present perfect", "S + have/has + V3", "Pengalaman / hasil yang terasa sekarang", "ever, never, already, yet, just", "I have already paid the bill."]
+        ]
+      },
+      {
+        "title": "Kata kerja tidak beraturan yang sering muncul",
+        "headers": ["V1", "V2 (past simple)", "V3 (present perfect)", "Arti"],
+        "rows": [
+          ["go", "went", "gone / been", "pergi"],
+          ["see", "saw", "seen", "melihat"],
+          ["eat", "ate", "eaten", "makan"],
+          ["take", "took", "taken", "mengambil"],
+          ["write", "wrote", "written", "menulis"],
+          ["buy", "bought", "bought", "membeli"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "I have visited my grandmother yesterday.",
+        "correction": "I visited my grandmother yesterday.",
+        "note": "Penutur Indonesia sering menyamakan 'sudah' dengan present perfect. Begitu ada 'yesterday', 'last', atau 'ago', pakai past simple."
+      },
+      {
+        "mistake": "Yesterday I go to the market and buy some fruit.",
+        "correction": "Yesterday I went to the market and bought some fruit.",
+        "note": "Dalam bahasa Indonesia kata kerja tidak berubah, sehingga banyak pelajar lupa mengubah verb ke bentuk lampau. Setiap verb dalam cerita masa lalu harus berbentuk V2."
+      },
+      {
+        "mistake": "Did you went to school today?",
+        "correction": "Did you go to school today?",
+        "note": "Setelah 'did/didn't', kata kerja kembali ke bentuk dasar (V1). Tanda lampau sudah dibawa oleh 'did'."
+      },
+      {
+        "mistake": "I was knowing the answer.",
+        "correction": "I knew the answer.",
+        "note": "Stative verbs (know, like, want, believe) biasanya tidak dipakai dalam bentuk continuous."
+      }
+    ],
+    "strategy": "1. Cari keterangan waktu di kalimat. Waktu selesai yang spesifik (yesterday, in 2019, ago) → past simple.\n2. Tanyakan: apakah kegiatan ini sedang berlangsung ketika hal lain terjadi? Jika ya → past continuous untuk kegiatan panjang, past simple untuk kejadian pendek.\n3. Jika membicarakan pengalaman hidup atau hasil yang terasa sekarang TANPA waktu spesifik → present perfect.\n4. Di Speaking, jawab pertanyaan 'Have you ever…?' dengan 'Yes, I have / No, I haven't', lalu beri detail dengan past simple.\n5. Periksa kembali bentuk V2/V3 kata kerja tidak beraturan sebelum mengumpulkan tulisan.",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi: 'I ____ (walk) to school when I ____ (see) an accident.'",
+        "hint": "Kegiatan panjang = walk (past continuous); kejadian singkat = see (past simple). Jawaban: was walking, saw."
+      },
+      {
+        "prompt": "Pilih: 'I (have finished / finished) my homework an hour ago.'",
+        "hint": "'An hour ago' adalah waktu spesifik yang sudah selesai → past simple."
+      },
+      {
+        "prompt": "Ubah menjadi pertanyaan dengan 'ever': 'You have eaten sushi.'",
+        "hint": "Have + subject + ever + V3 → 'Have you ever eaten sushi?'"
+      },
+      {
+        "prompt": "Letakkan 'yet' atau 'already' dengan tepat: 'The train has left.' (kereta berangkat lebih awal dari dugaan)",
+        "hint": "Kalimat positif dan lebih cepat dari dugaan → already, diletakkan antara has dan V3."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat past simple tentang akhir pekan lalu Anda, gunakan minimal 2 kata kerja tidak beraturan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 2 kalimat yang menggabungkan past continuous dan past simple dengan 'when' dan 'while'.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis 4 kalimat tentang pengalaman hidup Anda memakai ever, never, already, dan yet (masing-masing satu kali).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis cerita pendek 80-100 kata tentang hari yang tidak terduga. Gunakan ketiga tense dan garis bawahi setiap kata kerja.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Past simple untuk kejadian selesai di waktu tertentu; past continuous untuk kegiatan yang sedang berlangsung di titik masa lalu (sering dipasangkan dengan when/while); present perfect untuk pengalaman atau hasil tanpa waktu spesifik, dengan ever, never, already, yet. Keterangan waktu yang spesifik adalah petunjuk terkuat untuk memilih past simple.",
+    "checklist": [
+      "Saya bisa membentuk past simple untuk kata kerja beraturan dan tidak beraturan",
+      "Saya bisa menggabungkan past continuous dan past simple dengan when/while",
+      "Saya bisa memakai ever, never, already, dan yet dengan present perfect",
+      "Saya tidak memakai present perfect bersama yesterday, last, ago, atau tahun tertentu"
+    ],
+    "applicationTask": "Rekam diri Anda (1 menit) menjawab: 'Have you ever had a problem while travelling? What happened?' Gunakan present perfect untuk membuka, past continuous untuk latar cerita, dan past simple untuk kejadian utamanya. Dengarkan kembali dan periksa setiap kata kerja."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-GRAM-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct option: 'I ____ a shower when the lights went out.'" },
+      "options": [
+        { "id": "A", "text": "took" },
+        { "id": "B", "text": "was taking" },
+        { "id": "C", "text": "have taken" },
+        { "id": "D", "text": "am taking" }
+      ],
+      "answerKey": "B",
+      "explanation": "Mandi adalah kegiatan panjang yang sedang berlangsung ketika listrik padam (kejadian singkat), jadi memakai past continuous 'was taking'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "We ____ (visit) Lombok three years ago.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "visited",
+      "explanation": "'Three years ago' adalah waktu spesifik yang sudah selesai → past simple 'visited'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"I have met my best friend in 2015.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I met my best friend in 2015.",
+      "acceptedAnswers": ["I met my best friend in 2015"],
+      "explanation": "Tahun tertentu (in 2015) menuntut past simple. Present perfect tidak dipakai dengan waktu spesifik yang sudah selesai.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-GRAM-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is correct?" },
+      "options": [
+        { "id": "A", "text": "Have you finished your project yet?" },
+        { "id": "B", "text": "Have you finished your project already yesterday?" },
+        { "id": "C", "text": "Did you finished your project yet?" },
+        { "id": "D", "text": "Have you finish your project yet?" }
+      ],
+      "answerKey": "A",
+      "explanation": "Pertanyaan present perfect: Have + subject + V3 (finished) + yet di akhir. Opsi B mencampur 'yesterday' dengan present perfect, C memakai 'finished' setelah did, D tidak memakai V3.",
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-001-Q5",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using 'never': \"This is my first time on a plane.\" → I ____ on a plane before.",
+        "instructions": "Tulis bagian yang hilang saja (3 kata)."
+      },
+      "answerKey": "have never been",
+      "acceptedAnswers": ["'ve never been", "have never flown", "'ve never flown", "had never been"],
+      "explanation": "'Pertama kali' berarti sebelumnya belum pernah → present perfect dengan never: 'I have never been on a plane before.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-GRAM-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "While Rina ____ (cook) dinner, her children were doing their homework.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "was cooking",
+      "explanation": "Dua kegiatan panjang yang berlangsung bersamaan dengan 'while' → past continuous di kedua klausa: 'was cooking'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-GRAM-001-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Examiner: 'Have you ever been to a music festival?' Complete the short positive answer: 'Yes, I ____.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "have",
+      "explanation": "Pertanyaan present perfect dijawab singkat dengan auxiliary yang sama: 'Yes, I have.' Bukan 'Yes, I did' atau 'Yes, I was'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 15
+    }
+  ]
+}

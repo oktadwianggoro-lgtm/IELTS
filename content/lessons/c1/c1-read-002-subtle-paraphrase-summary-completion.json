@@ -1,0 +1,250 @@
+{
+  "code": "C1-READ-002",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-READING",
+  "title": "Subtle Paraphrase & Summary Completion (With and Without a Word Bank)",
+  "level": "C1_ENRICHMENT",
+  "skill": "READING",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["C1-READ-001"],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Mengenali paraphrase halus: perubahan kelas kata, sudut pandang, negasi ganda, dan generalisasi/spesifikasi",
+    "Mengerjakan summary completion tanpa word bank: menyalin kata dari teks dengan bentuk dan batas kata yang tepat",
+    "Mengerjakan summary completion dengan word bank: memilih sinonim yang cocok makna dan gramatika",
+    "Menghindari distractor yang cocok secara gramatikal tetapi salah makna"
+  ],
+  "content": {
+    "explanationId": "Di Reading band 7+, hampir tidak ada soal yang bisa dijawab dengan mencocokkan kata yang sama. Penyusun soal memakai **paraphrase halus** sehingga hubungan antara soal dan teks hanya terlihat jika Anda memahami makna, bukan bentuk. Beberapa teknik yang sering dipakai:\n- Perubahan kelas kata: 'The species declined rapidly' ↔ 'a rapid decline in the species'.\n- Perubahan sudut pandang: 'Farmers were paid by the government' ↔ 'The government compensated farmers'.\n- Negasi dan antonim: 'not uncommon' = cukup umum; 'failed to prevent' = tidak mencegah; 'far from ideal' = buruk.\n- Generalisasi/spesifikasi: 'wheat, rice and maize' ↔ 'staple cereals'; 'within a decade' ↔ 'in under ten years'.\n- Sebab-akibat terbalik: 'X resulted from Y' ↔ 'Y gave rise to X'.\n\n**Summary completion** meringkas satu bagian teks (biasanya satu-tiga paragraf) dengan celah yang harus diisi. Ada dua versi dengan strategi berbeda.\n\n**Tanpa word bank** ('Choose NO MORE THAN TWO WORDS from the passage'): jawaban harus diambil **persis dari teks**, dengan ejaan dan bentuk yang sama. Anda tidak boleh mengubah bentuk kata (mis. 'decline' menjadi 'declining'). Langkahnya: tentukan jenis kata yang dibutuhkan, temukan bagian teks yang diringkas (summary biasanya berurutan sesuai teks), lalu cari kata yang cocok makna DAN gramatika. Jika kata dari teks tidak pas gramatikanya, berarti Anda salah lokasi atau salah kata.\n\n**Dengan word bank** (daftar opsi A-L): opsi biasanya berupa **sinonim** atau parafrase, bukan kata dari teks. Word bank selalu berisi lebih banyak opsi daripada celah, dan beberapa opsi sengaja dibuat cocok secara gramatikal tetapi salah makna, atau cocok makna tetapi berlawanan arah (increase vs decrease). Strateginya: baca kalimat ringkasan, pahami makna yang dibutuhkan dari teks, prediksi jawaban dengan kata Anda sendiri, BARU lihat word bank. Ini mencegah Anda tergoda distractor.\n\nKunci keduanya sama: summary bukan teks; ia memparafrasekan teks. Anda harus selalu bergerak bolak-balik antara ringkasan dan teks asli, mencocokkan ide demi ide. Kata yang menjadi 'jangkar' (nama, angka, istilah teknis) sering tidak diparafrase dan membantu menemukan lokasi.",
+    "coreConcept": "Subtle paraphrase techniques:\n- word class change (decline ↔ a decline in)\n- voice/viewpoint shift (were paid by ↔ compensated)\n- negation & litotes (not uncommon = fairly common; far from = not at all)\n- general ↔ specific (wheat/rice/maize ↔ staple cereals)\n- cause-effect reversal (X resulted from Y ↔ Y gave rise to X)\nSummary completion:\n- NO word bank → copy EXACT words from passage; same form; obey word limit\n- WITH word bank → options are usually synonyms; predict meaning first, then choose; watch for grammatically-fitting but wrong-meaning distractors\n- summaries usually follow the order of the passage",
+    "examples": [
+      {
+        "correct": "Text: 'Outbreaks of the disease were not infrequent in coastal towns.' Summary: 'The disease occurred quite ______ in coastal settlements.' → often",
+        "incorrect": "→ rarely",
+        "reason": "'Not infrequent' (litotes) berarti cukup sering. Membaca 'infrequent' saja tanpa negasinya akan menghasilkan jawaban terbalik."
+      },
+      {
+        "correct": "No word bank. Text: '…a dramatic decline in pollinator populations…' Summary: 'Researchers observed a dramatic ______ in pollinators.' → decline",
+        "incorrect": "→ decrease / declining",
+        "reason": "Tanpa word bank, jawaban harus disalin persis dari teks. 'Decrease' adalah sinonim (tidak boleh), 'declining' mengubah bentuk."
+      },
+      {
+        "correct": "Word bank. Text: '…a technique that remained confined to a handful of specialist laboratories.' Summary: 'For many years the technique was ______.' Options: widespread / restricted / obsolete → restricted",
+        "incorrect": "→ obsolete",
+        "reason": "'Confined to a handful of' = terbatas (restricted). 'Obsolete' cocok secara gramatikal tetapi bermakna 'usang', bukan 'terbatas'."
+      },
+      {
+        "correct": "Text: 'The scheme was abandoned, chiefly because local residents objected to the noise.' Summary: 'The main reason the project was dropped was ______ from residents.' → opposition / objections",
+        "incorrect": "→ support",
+        "reason": "'Objected to' diparafrasekan menjadi noun 'opposition/objections'. Gramatika (noun setelah 'was') dan makna (penolakan) harus cocok."
+      }
+    ],
+    "realWorldExample": "Saat menulis tugas kuliah, Anda harus meringkas sumber dengan kata-kata sendiri tanpa mengubah makna — kebalikan dari soal summary completion. Memahami bagaimana penyusun soal memparafrase akan membantu Anda menghindari plagiarisme sekaligus menjaga akurasi.",
+    "ieltsExample": "Teks: 'Contrary to popular belief, the city's early growth owed little to its harbour; it was the arrival of the railway in 1854 that transformed it from a modest market town into a regional hub.' Summary (word bank): 'The city's expansion was driven mainly by the ______, not by maritime trade.' Options: A port B rail link C market D population. Jawaban: B (railway → rail link). A adalah distractor (harbour → port, tetapi teks menyatakan peran harbour kecil).",
+    "tables": [
+      {
+        "title": "Strategi: summary tanpa vs dengan word bank",
+        "headers": ["Aspek", "Tanpa word bank", "Dengan word bank"],
+        "rows": [
+          ["Sumber jawaban", "Kata persis dari teks", "Opsi dalam daftar (biasanya sinonim)"],
+          ["Bentuk kata", "Tidak boleh diubah", "Sudah ditentukan opsi"],
+          ["Batas kata", "Wajib dipatuhi (cek instruksi)", "Tidak relevan; tulis huruf opsi"],
+          ["Langkah utama", "Lokasi → jenis kata → salin persis", "Pahami makna → prediksi → cocokkan opsi"],
+          ["Jebakan utama", "Menulis sinonim / mengubah bentuk", "Opsi cocok gramatika tetapi salah makna/arah"]
+        ]
+      },
+      {
+        "title": "Paraphrase halus yang sering muncul",
+        "headers": ["Di teks", "Di soal/summary", "Teknik"],
+        "rows": [
+          ["not uncommon", "fairly common / frequent", "litotes"],
+          ["failed to curb", "did not reduce", "negasi implisit"],
+          ["a handful of", "very few / limited", "kuantifier"],
+          ["owed little to", "was not mainly caused by", "sebab-akibat"],
+          ["staple cereals", "wheat, rice and maize", "generalisasi"],
+          ["was met with scepticism", "people doubted it", "nominal → klausa"],
+          ["prior to", "before", "kosakata formal ↔ umum"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menulis sinonim pada summary tanpa word bank ('decrease' padahal teks 'decline').",
+        "correction": "Salin kata persis dari teks.",
+        "note": "Pelajar yang terlatih memparafrase di Writing sering terbawa kebiasaan itu di Reading."
+      },
+      {
+        "mistake": "Mengabaikan negasi ganda: membaca 'not unusual' sebagai 'unusual'.",
+        "correction": "Baca seluruh frasa; dua negasi = makna positif yang dilemahkan.",
+        "note": "Bahasa Indonesia jarang memakai litotes ('tidak jarang' ada, tetapi tidak sesering dalam teks akademik Inggris)."
+      },
+      {
+        "mistake": "Memilih opsi word bank hanya karena cocok gramatikal.",
+        "correction": "Prediksi makna dari teks dulu, baru pilih opsi. Cek arah makna (naik/turun, setuju/menolak).",
+        "note": "Word bank sengaja berisi beberapa noun/adjective yang sama-sama cocok gramatikal."
+      },
+      {
+        "mistake": "Mengubah tunggal/jamak dari teks agar 'lebih pas' ('farmer' menjadi 'farmers').",
+        "correction": "Jika bentuk di teks tidak pas, kemungkinan Anda salah lokasi. Cari kata lain yang pas apa adanya.",
+        "note": "Summary disusun agar jawaban yang benar langsung pas tanpa diubah."
+      }
+    ],
+    "strategy": "1. Baca instruksi: ada word bank atau tidak? Berapa batas kata?\n2. Baca seluruh summary sekali untuk menangkap topiknya, lalu cari bagian teks yang diringkas (gunakan nama, angka, istilah teknis sebagai jangkar).\n3. Untuk setiap celah, tentukan jenis kata (noun/adjective/verb form) dan makna yang dibutuhkan.\n4. Tanpa word bank: temukan kalimat padanan di teks, salin kata persis, cek ejaan dan batas kata.\n5. Dengan word bank: tulis prediksi Anda dengan kata sendiri dulu, lalu cari sinonimnya di daftar; coret opsi yang sudah dipakai.\n6. Baca ulang summary dengan jawaban terisi — apakah gramatikal dan sesuai makna teks? Waspadai negasi dan arah makna.",
+    "guidedPractice": [
+      {
+        "prompt": "Apa makna 'The results were far from conclusive'? Pilih: (a) sangat meyakinkan (b) belum meyakinkan sama sekali (c) agak meyakinkan.",
+        "hint": "'Far from' = jauh dari, yaitu tidak sama sekali."
+      },
+      {
+        "prompt": "Tanpa word bank (ONE WORD). Teks: 'The reforms were greeted with widespread scepticism.' Summary: 'Many people viewed the reforms with ______.'",
+        "hint": "Salin noun persis dari teks."
+      },
+      {
+        "prompt": "Word bank: costly / effective / unpopular / temporary. Teks: 'Though the measures curbed pollution, they lasted only until the next election.' Summary: 'The measures were ______.'",
+        "hint": "Fokus pada 'lasted only until…'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis parafrase untuk: 'not unheard of', 'fell short of expectations', 'gave rise to', 'by no means'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Kerjakan satu summary completion tanpa word bank dari buku latihan. Untuk setiap jawaban, tulis kalimat teks asli dan tunjukkan bagian yang diparafrase.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Ambil satu paragraf akademik (±150 kata). Buat summary 60 kata dengan lima celah dan word bank berisi sepuluh opsi, termasuk tiga distractor yang cocok gramatika tetapi salah makna. Minta teman mengerjakannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Paraphrase di Reading band 7+ bersifat halus: perubahan kelas kata, sudut pandang, negasi ganda, dan generalisasi. Untuk summary completion tanpa word bank, salin kata persis dari teks dengan batas kata yang benar; dengan word bank, prediksi makna dulu lalu pilih sinonim yang cocok makna dan arah, bukan sekadar cocok gramatika.",
+    "checklist": [
+      "Saya bisa mengenali litotes dan negasi implisit (not uncommon, far from, failed to)",
+      "Saya bisa mencocokkan ide antara summary dan teks meskipun kata-katanya berbeda",
+      "Saya menyalin kata persis dari teks untuk summary tanpa word bank",
+      "Saya memprediksi makna sebelum melihat word bank",
+      "Saya memeriksa arah makna (naik/turun, positif/negatif) sebelum mengunci jawaban"
+    ],
+    "applicationTask": "Buat 'paraphrase journal': setiap kali mengerjakan soal Reading, catat pasangan teks ↔ soal yang berhasil menjebak Anda, beserta teknik paraphrase-nya (litotes, generalisasi, sebab-akibat, dll.). Tinjau jurnal ini sebelum setiap latihan tes."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-READ-002-Q1",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Summary: For roughly two decades after its development, the method was initially used only by a small number of ______.",
+        "context": "Passage: Although the technique of carbon dating was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
+        "instructions": "Choose ONE WORD ONLY from the passage."
+      },
+      "answerKey": "laboratories",
+      "wordLimit": 1,
+      "evidence": "'its use remained confined to a handful of well-funded laboratories until the 1970s'",
+      "explanation": "'A handful of' = 'a small number of'. Kata yang disalin persis dari teks dan cocok gramatikal (noun jamak setelah 'a small number of') adalah 'laboratories'.",
+      "topics": ["science"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-002-Q2",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Summary: The technique spread more widely once the price of ______ dropped.",
+        "context": "Passage: Although the technique of carbon dating was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
+        "instructions": "Choose ONE WORD ONLY from the passage."
+      },
+      "answerKey": "equipment",
+      "wordLimit": 1,
+      "evidence": "'Only when equipment costs fell substantially did universities across the world begin to adopt it.'",
+      "explanation": "'Equipment costs fell' diparafrasekan menjadi 'the price of ______ dropped'. Jawaban disalin persis: 'equipment' (uncountable, tanpa -s).",
+      "topics": ["science"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-READ-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the summary with the correct option from the word bank: 'Contrary to common assumptions, the town's prosperity was largely due to its ______.'",
+        "context": "Passage: Contrary to what is often supposed, the town's prosperity in the eighteenth century owed relatively little to its fishing fleet. It was the textile mills, powered by the fast-flowing river, that generated most of its wealth and drew workers from surrounding villages."
+      },
+      "options": [
+        { "id": "A", "text": "maritime industry" },
+        { "id": "B", "text": "manufacturing sector" },
+        { "id": "C", "text": "agricultural land" },
+        { "id": "D", "text": "rising population" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Textile mills … generated most of its wealth' diparafrasekan menjadi 'manufacturing sector'. 'Maritime industry' (fishing fleet) adalah distractor karena teks menyatakan perannya kecil ('owed relatively little to'). Populasi adalah akibat, bukan sebab.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Word bank summary: 'Side effects from the treatment were ______.'",
+        "context": "Passage: Side effects, while not unknown, were reported by fewer than two per cent of participants and were in almost all cases mild."
+      },
+      "options": [
+        { "id": "A", "text": "non-existent" },
+        { "id": "B", "text": "widespread" },
+        { "id": "C", "text": "uncommon" },
+        { "id": "D", "text": "severe" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Not unknown' (pernah terjadi) + 'fewer than two per cent' = jarang (uncommon). A salah karena 'not unknown' berarti efek samping memang ada; B dan D bertentangan dengan teks.",
+      "topics": ["health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-READ-002-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The new policy reduced air pollution in the city centre.",
+        "context": "Passage: Despite considerable investment and extensive publicity, the low-emission zone failed to bring about any measurable improvement in air quality within the city centre during its first two years."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'Failed to bring about any measurable improvement' = tidak mengurangi polusi. Pernyataan bertentangan dengan teks → FALSE. Kata 'investment' dan 'publicity' tidak relevan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-READ-002-Q6",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Summary: Early critics regarded the theory with considerable ______, but later experiments gave it strong ______.",
+        "context": "Passage: When first proposed, the theory of continental drift was met with widespread scepticism from geologists, who could see no mechanism capable of moving entire continents. It was not until the discovery of sea-floor spreading in the 1960s that the idea gained substantial support.",
+        "instructions": "Choose ONE WORD ONLY from the passage for each gap. Write both answers separated by a comma."
+      },
+      "answerKey": "scepticism, support",
+      "acceptedAnswers": ["scepticism,support", "skepticism, support", "scepticism support"],
+      "explanation": "'Met with widespread scepticism' → 'regarded with considerable scepticism'; 'gained substantial support' → 'gave it strong support'. Kedua kata disalin persis dari teks.",
+      "topics": ["science"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "C1-READ-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which phrase is the closest paraphrase of 'by no means universal'?" },
+      "options": [
+        { "id": "A", "text": "found everywhere" },
+        { "id": "B", "text": "far from widespread / not found everywhere" },
+        { "id": "C", "text": "never found" },
+        { "id": "D", "text": "universally rejected" }
+      ],
+      "answerKey": "B",
+      "explanation": "'By no means universal' = sama sekali tidak berlaku di mana-mana. Tidak berarti 'tidak pernah ada' (C), hanya tidak menyeluruh.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

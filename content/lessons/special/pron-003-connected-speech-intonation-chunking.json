@@ -1,0 +1,240 @@
+{
+  "code": "PRON-003",
+  "coursePathCode": "PATH-PRONUNCIATION",
+  "moduleCode": "PRONUNCIATION-FLUENCY",
+  "title": "Connected Speech, Linking, Intonation, dan Chunking",
+  "level": "A1",
+  "skill": "PRONUNCIATION",
+  "estimatedMinutes": 35,
+  "order": 2,
+  "prerequisites": ["PRON-002"],
+  "topics": ["pronunciation"],
+  "objectives": [
+    "Mengenali dan memakai linking (sambungan bunyi) antar kata",
+    "Memahami weak forms dan bentuk singkat dalam ucapan alami",
+    "Memakai intonasi naik dan turun sesuai jenis kalimat",
+    "Membagi kalimat panjang menjadi chunk (kelompok makna) dengan jeda yang tepat"
+  ],
+  "content": {
+    "explanationId": "Dalam percakapan alami, penutur bahasa Inggris tidak mengucapkan kata satu per satu dengan jeda di antaranya. Kata-kata **disambung** sehingga terdengar seperti satu aliran. Inilah yang disebut **connected speech**. Memahaminya punya dua manfaat: Listening Anda menjadi lebih mudah (karena Anda mengenali bunyi yang 'menyatu'), dan Speaking Anda terdengar lebih lancar dan alami.\n\nJenis **linking** yang paling umum:\n- **Konsonan + vokal**: bunyi akhir kata pertama menyambung ke vokal kata berikutnya. 'turn off' → /tɜː nɒf/, 'pick it up' → /pɪ kɪ tʌp/, 'an apple' → /ə næpl/.\n- **Vokal + vokal**: muncul bunyi sisipan /w/ atau /j/. 'go out' → /gəʊ wˈaʊt/, 'I agree' → /aɪ jəˈgriː/.\n- **Konsonan sama**: diucapkan satu kali yang lebih panjang. 'big girl', 'want to' → /wɒn tə/ dalam ucapan cepat.\nSelain itu ada **weak forms**: kata seperti 'can', 'was', 'to', 'for', 'and' diucapkan lemah dengan schwa: 'I can swim' → /aɪ kən swɪm/; 'fish and chips' → /fɪʃ ən tʃɪps/. Ingat: bentuk singkat seperti I'm, it's, don't, I'd sangat wajar dalam Speaking (berbeda dengan Writing yang formal).\n\n**Intonation** adalah naik-turunnya nada suara. Pola dasar:\n- **Nada turun ↘** untuk pernyataan dan pertanyaan Wh- (what, where, why): 'I live in Bandung ↘.' 'Where do you work ↘?'\n- **Nada naik ↗** untuk pertanyaan Yes/No dan untuk menunjukkan belum selesai: 'Do you like coffee ↗?'\n- **Daftar**: naik di setiap item, turun di item terakhir: 'I like reading ↗, swimming ↗, and cooking ↘.'\nNada yang datar sepanjang waktu membuat Anda terdengar tidak tertarik atau seperti membaca hafalan. Penutur Indonesia sering memakai nada naik di akhir semua kalimat; dalam bahasa Inggris ini bisa terdengar seperti ragu-ragu atau bertanya.\n\n**Chunking** berarti membagi kalimat panjang menjadi kelompok makna (thought groups), dengan jeda singkat di antara kelompok dan satu kata yang ditekan paling kuat di setiap kelompok. Contoh: 'When I was a child | I lived in a small village | near the mountains.' Jeda di tempat yang salah ('When I was | a child I lived | in a small') membuat makna kabur. Chunking yang baik membuat jawaban panjang di Speaking Part 2 dan Part 3 mudah diikuti, dan memberi Anda waktu bernapas serta berpikir.",
+    "coreConcept": "Connected speech:\n- Consonant + vowel linking: turn‿off, pick‿it‿up.\n- Vowel + vowel: add /w/ or /j/: go(w)out, I(j)agree.\n- Weak forms: can /kən/, to /tə/, and /ən/, was /wəz/.\nIntonation:\n- Falling ↘: statements, Wh- questions.\n- Rising ↗: Yes/No questions, unfinished ideas, list items (fall on the last one).\nChunking: divide long sentences into thought groups | pause briefly | stress one key word per chunk.",
+    "examples": [
+      {
+        "correct": "I get‿up‿at six. /aɪ ge tʌ pət sɪks/",
+        "incorrect": "I | get | up | at | six. (jeda di setiap kata)",
+        "reason": "Linking konsonan + vokal membuat ucapan mengalir. Jeda di setiap kata terdengar terputus-putus."
+      },
+      {
+        "correct": "Where do you study ↘?",
+        "incorrect": "Where do you study ↗?",
+        "reason": "Pertanyaan Wh- umumnya memakai nada turun di akhir."
+      },
+      {
+        "correct": "In my opinion | public transport | should be free | for students.",
+        "incorrect": "In my | opinion public | transport should | be free for students.",
+        "reason": "Jeda harus memisahkan kelompok makna, bukan memotong frasa di tengah."
+      },
+      {
+        "correct": "I can /kən/ speak three languages.",
+        "incorrect": "I CAN /kæn/ speak three languages. (dalam kalimat netral)",
+        "reason": "Dalam kalimat positif netral, 'can' diucapkan lemah. Bentuk kuat /kæn/ dipakai untuk penekanan atau di akhir kalimat ('Yes, I can')."
+      }
+    ],
+    "realWorldExample": "Saat menonton video YouTube berbahasa Inggris, Anda mungkin mendengar 'gonna' (going to), 'wanna' (want to), dan 'whaddya' (what do you). Ini adalah bentuk connected speech yang ekstrem. Anda tidak harus memakainya di IELTS, tetapi mengenalinya membuat Listening jauh lebih mudah.",
+    "ieltsExample": "Di IELTS Listening (contoh orisinal), petugas berkata cepat: 'Can I have your name‿and‿address?' Jika Anda menunggu setiap kata diucapkan terpisah, Anda akan kebingungan. Di Speaking Part 2, chunking membantu: 'The place I'd like to describe | is a small café | in the centre of Yogyakarta.'",
+    "tables": [
+      {
+        "title": "Jenis linking dan contohnya",
+        "headers": ["Jenis", "Contoh tulisan", "Terdengar seperti"],
+        "rows": [
+          ["Konsonan + vokal", "turn off", "tur-noff"],
+          ["Konsonan + vokal", "an hour", "a-nour"],
+          ["Vokal + vokal (/w/)", "do it", "do-wit"],
+          ["Vokal + vokal (/j/)", "the end", "thi-yend"],
+          ["Konsonan sama", "next time", "nex-time (satu t panjang)"],
+          ["Weak form", "a cup of tea", "a cup‿ə tea"]
+        ]
+      },
+      {
+        "title": "Pola intonasi dasar",
+        "headers": ["Jenis kalimat", "Nada akhir", "Contoh"],
+        "rows": [
+          ["Pernyataan", "Turun ↘", "I work in a hospital ↘."],
+          ["Pertanyaan Wh-", "Turun ↘", "What do you do ↘?"],
+          ["Pertanyaan Yes/No", "Naik ↗", "Are you a student ↗?"],
+          ["Daftar", "Naik ... naik ... turun", "red ↗, blue ↗, and green ↘"],
+          ["Ide belum selesai", "Naik ↗ / datar", "When I finished school ↗, | I moved to Jakarta ↘."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memberi jeda atau 'hentakan' di antara setiap kata.",
+        "correction": "Sambungkan konsonan akhir dengan vokal awal kata berikutnya: 'an‿apple', 'look‿at‿it'.",
+        "note": "Bahasa Indonesia diucapkan lebih per suku kata, sehingga penutur Indonesia cenderung memisah kata."
+      },
+      {
+        "mistake": "Nada naik di akhir semua kalimat pernyataan.",
+        "correction": "Gunakan nada turun untuk pernyataan agar terdengar yakin.",
+        "note": "Nada naik di akhir pernyataan bisa terdengar seperti bertanya atau ragu."
+      },
+      {
+        "mistake": "Mengucapkan semua kata dengan bentuk kuat: 'I WAS AT THE STATION FOR AN HOUR'.",
+        "correction": "I wəz ət thə STAtion fər ən HOUR.",
+        "note": "Bentuk kuat di mana-mana membuat ritme kaku dan lambat."
+      },
+      {
+        "mistake": "Jeda di tengah frasa karena mencari kata: 'I like | the | very | beautiful | beach'.",
+        "correction": "Rencanakan chunk lebih dulu: 'I like the beach | near my house.'",
+        "note": "Jeda di batas makna terdengar alami; jeda di tengah frasa terdengar ragu."
+      }
+    ],
+    "strategy": "1. Ambil kalimat pendek dan tandai linking dengan simbol ‿.\n2. Tandai garis | di setiap batas kelompok makna.\n3. Tandai panah ↗ atau ↘ di akhir setiap chunk.\n4. Baca perlahan dengan sambungan dan jeda yang sudah ditandai, lalu percepat bertahap.\n5. Dengarkan audio penutur asli dan tiru nada naik-turunnya.\n6. Di Speaking, pikirkan dalam chunk (frasa), bukan kata per kata.",
+    "guidedPractice": [
+      {
+        "prompt": "Tandai linking: 'Can I ask a question?'",
+        "hint": "Can‿I‿ask‿a question — /kə naɪ jɑː skə/."
+      },
+      {
+        "prompt": "Tentukan nada akhir: 'Have you ever been to Bali?'",
+        "hint": "Pertanyaan Yes/No → naik ↗."
+      },
+      {
+        "prompt": "Bagi menjadi chunk: 'Although I enjoy living in the city I sometimes miss the peace and quiet of my village.'",
+        "hint": "Although I enjoy living in the city | I sometimes miss | the peace and quiet | of my village."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ucapkan 5 frasa dengan linking: 'turn it off', 'pick it up', 'an old apple', 'go away', 'look at it'.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 3 pernyataan, 3 pertanyaan Wh-, dan 3 pertanyaan Yes/No tentang hobi Anda. Ucapkan dengan intonasi yang tepat dan rekam.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis jawaban Speaking Part 2 (± 150 kata) tentang 'a place you enjoyed visiting'. Tandai chunk, linking, dan intonasi, lalu rekam dua kali dan bandingkan kelancarannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Connected speech menyambung kata-kata (linking konsonan-vokal, sisipan /w/ /j/, weak forms) sehingga ucapan mengalir. Intonasi turun untuk pernyataan dan pertanyaan Wh-, naik untuk Yes/No dan ide yang belum selesai. Chunking membagi kalimat panjang menjadi kelompok makna dengan jeda di tempat yang tepat.",
+    "checklist": [
+      "Saya bisa menyambung konsonan akhir dengan vokal awal kata berikutnya",
+      "Saya mengenali weak forms seperti /kən/, /tə/, /ən/",
+      "Saya memakai nada turun untuk pernyataan dan pertanyaan Wh-",
+      "Saya bisa membagi kalimat panjang menjadi chunk yang bermakna"
+    ],
+    "applicationTask": "Pilih satu klip audio/video berbahasa Inggris berdurasi 30 detik. Tulis transkripnya, tandai linking (‿), jeda (|), dan intonasi (↗/↘). Lalu rekam diri Anda membacanya dan bandingkan dengan aslinya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "PRON-003-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "What intonation is usually used at the end of 'Where do you live?'" },
+      "options": [
+        { "id": "A", "text": "Rising ↗" },
+        { "id": "B", "text": "Falling ↘" },
+        { "id": "C", "text": "Completely flat" },
+        { "id": "D", "text": "Rising then falling on every word" }
+      ],
+      "answerKey": "B",
+      "explanation": "Pertanyaan Wh- (where) umumnya memakai nada turun.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-003-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "What intonation is usually used at the end of 'Do you like spicy food?'" },
+      "options": [
+        { "id": "A", "text": "Rising ↗" },
+        { "id": "B", "text": "Falling ↘" },
+        { "id": "C", "text": "No intonation" },
+        { "id": "D", "text": "It depends on the speaker's age" }
+      ],
+      "answerKey": "A",
+      "explanation": "Pertanyaan Yes/No umumnya memakai nada naik.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-003-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "In fast speech, 'turn off' often sounds like…" },
+      "options": [
+        { "id": "A", "text": "turn | off (with a clear pause)" },
+        { "id": "B", "text": "tur-noff" },
+        { "id": "C", "text": "turnof-f" },
+        { "id": "D", "text": "t-urn-off-e" }
+      ],
+      "answerKey": "B",
+      "explanation": "Konsonan akhir /n/ disambung ke vokal awal 'off': tur-noff.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-003-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is divided into the most natural chunks?" },
+      "options": [
+        { "id": "A", "text": "My favourite | place is | the library | near my | house." },
+        { "id": "B", "text": "My favourite place | is the library | near my house." },
+        { "id": "C", "text": "My | favourite | place | is | the | library." },
+        { "id": "D", "text": "My favourite place is the | library near | my house." }
+      ],
+      "answerKey": "B",
+      "explanation": "Jeda di B memisahkan kelompok makna (subjek | predikat | keterangan tempat).",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-003-Q5",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "In a neutral sentence like 'I can swim', the word 'can' is usually pronounced weakly as /kən/.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "TRUE",
+      "explanation": "'Can' dalam kalimat positif netral memakai weak form /kən/.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "PRON-003-Q6",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "When we say 'go out' smoothly, which sound is added between the two words?",
+        "instructions": "Tulis satu bunyi, misalnya /j/."
+      },
+      "answerKey": "/w/",
+      "acceptedAnswers": ["w", "W", "/W/"],
+      "explanation": "Antara vokal /əʊ/ dan /aʊ/ muncul bunyi sisipan /w/: go‿(w)out.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-003-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In the list 'I like reading, swimming and cooking', where does the intonation fall?" },
+      "options": [
+        { "id": "A", "text": "On 'reading'" },
+        { "id": "B", "text": "On 'swimming'" },
+        { "id": "C", "text": "On 'cooking'" },
+        { "id": "D", "text": "On every item" }
+      ],
+      "answerKey": "C",
+      "explanation": "Dalam daftar, nada naik pada setiap item lalu turun pada item terakhir ('cooking').",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

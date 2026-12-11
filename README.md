@@ -8,6 +8,22 @@ _Learn Smart. Practice with Purpose. Achieve Your IELTS Goal._
 
 ## Menjalankan secara lokal
 
+### Cara cepat (Windows, satu klik)
+
+Klik dua kali **`Jalankan-Aplikasi.bat`** (atau shortcut _Success IELTS_ di Desktop,
+atau di VS Code: _Terminal → Run Build Task_ / `Ctrl+Shift+B`). Skrip ini otomatis:
+
+1. memasang dependency bila belum ada (`npm install`),
+2. membuka Docker Desktop dan menyalakan PostgreSQL (`docker-compose.dev.yml`),
+3. menjalankan migrasi + seed database,
+4. memuat semua materi dari `content/` dan **langsung menerbitkannya**
+   (`npm run content:import:publish` — hanya konten repo yang masih DRAFT),
+5. menjalankan `npm run dev` dan membuka http://localhost:3000.
+
+Tutup jendela hitamnya untuk menghentikan aplikasi.
+
+### Cara manual
+
 Prasyarat: Node.js 24+, npm 11+.
 
 ```bash
@@ -41,6 +57,9 @@ Buka http://localhost:3000.
 | `npm run test`                    | Unit test (Vitest)                                   |
 | `npm run test:watch`              | Vitest mode watch                                    |
 | `npm run test:e2e`                | Playwright E2E (build + start otomatis di port 3100) |
+| `npm run content:validate`        | Validasi semua file materi di `content/`             |
+| `npm run content:import`          | Impor materi ke database (masuk sebagai DRAFT)       |
+| `npm run content:import:publish`  | Impor + terbitkan materi repo yang masih DRAFT       |
 
 ## Dokumentasi
 

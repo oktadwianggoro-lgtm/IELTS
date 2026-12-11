@@ -1,0 +1,224 @@
+{
+  "code": "B2-WRIT-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-WRITING",
+  "title": "Task 2: Posisi Jelas dan Argumen Logis (Thesis, PEEL, Counterargument)",
+  "level": "B2",
+  "skill": "WRITING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education", "society-culture"],
+  "objectives": [
+    "Menulis thesis statement yang menjawab pertanyaan secara langsung dan konsisten sampai kesimpulan",
+    "Menyusun body paragraph dengan pola PEEL (Point, Explanation, Example, Link)",
+    "Memasukkan counterargument dan rebuttal tanpa membuat posisi menjadi kabur",
+    "Menghindari kesalahan Task Response yang khas: menyimpang dari pertanyaan, ide tidak dikembangkan, dan posisi berubah-ubah"
+  ],
+  "content": {
+    "explanationId": "Banyak esai Task 2 tertahan di band 5.5 bukan karena tata bahasanya, tetapi karena **Task Response** dan **Coherence & Cohesion**. Deskriptor band 6 menuntut 'a relevant position although the conclusions may become unclear or repetitive'; band 7 menuntut 'a clear position throughout'. Artinya, pemeriksa ingin tahu jawaban Anda sejak introduction, dan melihat jawaban itu dipertahankan secara konsisten di setiap paragraf.\n\n**Thesis statement** adalah kalimat (biasanya kalimat terakhir introduction) yang menjawab pertanyaan secara langsung. Untuk soal 'To what extent do you agree?', thesis harus menyebut tingkat persetujuan ('I largely agree…', 'I completely disagree…'). Untuk soal 'Discuss both views and give your opinion', thesis menyebut kedua pandangan dan posisi Anda. Hindari thesis yang mengambang seperti 'This essay will discuss both sides' tanpa opini — itu salah satu penyebab paling umum band 5.\n\nSetiap body paragraph sebaiknya mengikuti **PEEL**:\n- **P**oint: topic sentence yang menyatakan satu alasan utama untuk posisi Anda.\n- **E**xplanation: jelaskan mengapa/bagaimana alasan itu berlaku (1-2 kalimat).\n- **E**xample: berikan contoh spesifik — situasi hipotetis, data umum, atau pengalaman yang masuk akal.\n- **L**ink: hubungkan kembali ke pertanyaan/thesis.\nPenulis Indonesia cenderung menumpuk banyak ide dalam satu paragraf tanpa menjelaskannya ('Technology is good because it is fast, cheap, easy, and modern'). Pemeriksa lebih menghargai **dua ide yang dikembangkan penuh** daripada lima ide yang hanya disebut.\n\n**Counterargument** menunjukkan Anda berpikir kritis. Polanya: akui pandangan lawan → bantah (rebuttal) dengan alasan → kembali ke posisi Anda. Contoh: 'Admittedly, online classes reduce travel costs. However, these savings are outweighed by the loss of face-to-face feedback, which…'. Counterargument bisa diletakkan di awal paragraf kedua atau sebagai paragraf tersendiri, asalkan selalu diakhiri dengan rebuttal yang mendukung posisi Anda. Kesimpulan kemudian merangkum posisi yang SAMA dengan thesis — tanpa ide baru.",
+    "coreConcept": "Essay structure (approx. 260-290 words):\n- Introduction: paraphrase the question + thesis (direct answer to the question).\n- Body 1 & 2: PEEL — Point (topic sentence), Explanation, Example, Link.\n- Counterargument: Admittedly / It is true that + opposing view → However + rebuttal → link to thesis.\n- Conclusion: restate position + summarise main reasons; no new ideas.\nThesis by question type:\n- Agree/disagree: state the extent (completely / largely / partly).\n- Discuss both views: name both + your opinion.\n- Advantages outweigh disadvantages?: say which outweighs.",
+    "examples": [
+      {
+        "correct": "Thesis: 'While private cars offer convenience, I strongly believe that cities should restrict their use in central areas to reduce pollution and congestion.'",
+        "incorrect": "Thesis: 'This essay will discuss the advantages and disadvantages of cars.'",
+        "reason": "Thesis yang benar menyatakan posisi dan dua alasan utama. Versi salah tidak menjawab pertanyaan sehingga posisi tidak jelas."
+      },
+      {
+        "correct": "Point: 'The main reason I support free university education is that it widens access for talented students from poor families.' Explanation: 'Tuition fees often deter these students, even when they are academically strong.' Example: 'A gifted student from a rural village, for instance, may choose to work immediately rather than take on debt.' Link: 'Removing fees would therefore allow ability, not income, to determine who studies.'",
+        "incorrect": "'University should be free because it is good for students, the country, the economy and society, and many people cannot pay.'",
+        "reason": "Versi PEEL mengembangkan satu ide sampai tuntas; versi salah hanya mendaftar ide tanpa penjelasan atau contoh."
+      },
+      {
+        "correct": "'Admittedly, tourism creates jobs for local people. However, many of these positions are seasonal and poorly paid, so the long-term economic benefit is limited.'",
+        "incorrect": "'Tourism creates jobs. But tourism is bad. So I disagree.'",
+        "reason": "Counterargument yang baik mengakui pandangan lawan, lalu membantah dengan alasan spesifik."
+      }
+    ],
+    "realWorldExample": "Dalam surat keberatan resmi kepada pemerintah daerah, warga yang efektif menyatakan posisi di awal ('We oppose the planned road widening'), memberi dua alasan yang dikembangkan dengan bukti, mengakui manfaat proyek ('We recognise that traffic is a serious problem…'), lalu membantahnya. Struktur ini sama dengan esai Task 2 yang meyakinkan.",
+    "ieltsExample": "Soal latihan: 'Some people believe that children should start learning a foreign language at primary school rather than secondary school. To what extent do you agree or disagree?' Introduction band 6.5: 'In many countries, foreign languages are introduced only in secondary school. I largely agree that children should begin earlier, since young learners acquire pronunciation more easily and have more years to build fluency, although the quality of teaching is crucial for this to succeed.'",
+    "tables": [
+      {
+        "title": "Template PEEL dengan Frasa Penghubung",
+        "headers": ["Bagian", "Fungsi", "Frasa yang berguna"],
+        "rows": [
+          ["Point", "Satu alasan utama", "The main reason… / One key argument in favour of… is that…"],
+          ["Explanation", "Mengapa/bagaimana", "This is because… / In other words… / As a result…"],
+          ["Example", "Bukti spesifik", "For instance… / A clear example of this is… / This can be seen in…"],
+          ["Link", "Kembali ke posisi", "Therefore… / This clearly shows that… / For this reason…"]
+        ]
+      },
+      {
+        "title": "Thesis Statement per Tipe Soal",
+        "headers": ["Tipe soal", "Contoh thesis"],
+        "rows": [
+          ["To what extent do you agree?", "I completely agree that…, as it would… and…"],
+          ["Discuss both views + opinion", "Although some argue that…, I believe that… because…"],
+          ["Advantages vs disadvantages", "In my view, the benefits of… clearly outweigh the drawbacks."],
+          ["Problem + solution", "The main causes are… and…, and these could be tackled by…"],
+          ["Two-part question", "(Jawab kedua pertanyaan secara eksplisit dalam satu atau dua kalimat)"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Posisi berubah: introduction 'agree', conclusion 'both sides have merits, so it depends'.",
+        "correction": "Tentukan posisi sebelum menulis dan ulangi posisi yang sama di kesimpulan.",
+        "note": "Budaya menulis 'jalan tengah' agar sopan sering membuat posisi Anda tidak jelas bagi pemeriksa."
+      },
+      {
+        "mistake": "Membuka dengan kalimat umum yang panjang: 'Nowadays, in this modern era of globalization, technology is developing very rapidly…'",
+        "correction": "Langsung parafrase pertanyaan dalam 1-2 kalimat, lalu thesis.",
+        "note": "Kalimat hafalan seperti 'in this modern era' tidak menambah nilai dan sering dianggap memorised language."
+      },
+      {
+        "mistake": "Counterargument tanpa rebuttal: 'On the other hand, some people think X. This is also true.'",
+        "correction": "'Admittedly, X. However, Y, which means…'",
+        "note": "Tanpa rebuttal, counterargument justru melemahkan posisi Anda."
+      },
+      {
+        "mistake": "Contoh terlalu umum atau berlebihan: 'For example, in all countries in the world, every student…'",
+        "correction": "Gunakan contoh spesifik dan masuk akal: 'For example, in Indonesia, many students in remote areas…'",
+        "note": "Contoh tidak harus data riil, tetapi harus konkret dan relevan."
+      }
+    ],
+    "strategy": "1. Analisis soal (2 menit): garis bawahi topik, fokus spesifik, dan tipe pertanyaan.\n2. Putuskan posisi Anda dan dua alasan utama sebelum menulis.\n3. Rencana (3-5 menit): Intro (parafrase + thesis), Body 1 (alasan 1, PEEL), Body 2 (counterargument + rebuttal ATAU alasan 2), Conclusion.\n4. Tulis (25-28 menit), satu ide utama per paragraf.\n5. Cek (3-5 menit): apakah setiap topic sentence mendukung thesis? Apakah kesimpulan sama dengan thesis? Apakah ada minimal satu contoh spesifik per body paragraph?\n6. Target 260-290 kata — cukup untuk mengembangkan ide tanpa terburu-buru.",
+    "guidedPractice": [
+      {
+        "prompt": "Tulis thesis untuk: 'Some people think that all museums should be free. To what extent do you agree?'",
+        "hint": "Nyatakan tingkat persetujuan + 1-2 alasan: 'I largely agree… because… and…'"
+      },
+      {
+        "prompt": "Kembangkan Point ini menjadi paragraf PEEL lengkap: 'Working from home improves employees' productivity.'",
+        "hint": "Explanation: fewer interruptions/no commute; Example: a specific employee or company; Link: therefore…"
+      },
+      {
+        "prompt": "Tulis counterargument + rebuttal untuk posisi 'Governments should tax sugary drinks.'",
+        "hint": "Admittedly, such taxes affect low-income families most. However, …"
+      },
+      {
+        "prompt": "Periksa kesimpulan ini: 'In conclusion, there are advantages and disadvantages, and everyone has different opinions.' Apa masalahnya?",
+        "hint": "Tidak menyatakan posisi; ulangi posisi dari thesis."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis introduction (parafrase + thesis) untuk tiga soal Task 2 dengan tipe berbeda.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis dua body paragraph PEEL untuk soal 'Should university education be free for everyone?', salah satunya memuat counterargument dan rebuttal.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis esai lengkap 270 kata dalam 40 menit untuk soal pilihan Anda, lalu nilai sendiri dengan checklist: thesis jelas, PEEL, counterargument, kesimpulan konsisten.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Esai Task 2 yang kuat menyatakan posisi jelas di thesis, mengembangkan setiap alasan dengan PEEL, mengakui pandangan lawan lalu membantahnya, dan menutup dengan kesimpulan yang konsisten. Dua ide yang dikembangkan penuh lebih bernilai daripada banyak ide yang hanya disebut.",
+    "checklist": [
+      "Saya bisa menulis thesis yang menjawab tipe pertanyaan secara langsung",
+      "Saya bisa mengembangkan paragraf dengan Point, Explanation, Example, Link",
+      "Saya bisa menulis counterargument yang diakhiri rebuttal",
+      "Posisi saya di kesimpulan sama dengan di thesis"
+    ],
+    "applicationTask": "Pilih satu soal Task 2 tentang pendidikan atau teknologi. Tulis esai lengkap dalam 40 menit, lalu warnai: thesis (kuning), Point (hijau), Explanation (biru), Example (oranye), Link (ungu), counterargument (merah). Jika ada warna yang hilang di suatu paragraf, revisi paragraf tersebut."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-WRIT-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Question: 'Some people think that homework should be banned in primary schools. To what extent do you agree?' Which is the best thesis statement?" },
+      "options": [
+        { "id": "A", "text": "This essay will discuss the advantages and disadvantages of homework." },
+        { "id": "B", "text": "Homework is a very important topic in modern society nowadays." },
+        { "id": "C", "text": "I partly agree, as young children need time to play, although short reading tasks at home can still be valuable." },
+        { "id": "D", "text": "There are many opinions about homework, and everyone is different." }
+      ],
+      "answerKey": "C",
+      "explanation": "C menyatakan tingkat persetujuan ('partly agree') dan alasan, sesuai tipe soal 'To what extent'. A dan D tidak memiliki posisi; B tidak menjawab pertanyaan.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-WRIT-001-Q2",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the sentences in PEEL order: (a) Therefore, investing in bike lanes is a cost-effective way to improve public health. (b) The main benefit of cycle lanes is that they encourage people to exercise. (c) In Copenhagen, for example, around half of commuters cycle to work or school. (d) When cycling feels safe, many residents choose it over driving for short trips.",
+        "instructions": "Tulis urutan huruf, mis. a-b-c-d."
+      },
+      "answerKey": "b-d-c-a",
+      "acceptedAnswers": ["bdca", "b, d, c, a", "b d c a", "b-d-c-a"],
+      "explanation": "Point (b) → Explanation (d) → Example (c) → Link (a).",
+      "topics": ["cities-housing", "health"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-WRIT-001-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is the most effective counterargument with rebuttal for an essay supporting a ban on single-use plastic?" },
+      "options": [
+        { "id": "A", "text": "On the other hand, plastic is cheap. This is a good point too." },
+        { "id": "B", "text": "Admittedly, plastic packaging is cheap; however, the cost of cleaning polluted rivers and beaches is far higher in the long run." },
+        { "id": "C", "text": "Plastic is cheap, so maybe a ban is not a good idea after all." },
+        { "id": "D", "text": "Some people say plastic is cheap, but they are wrong." }
+      ],
+      "answerKey": "B",
+      "explanation": "B mengakui poin lawan lalu membantah dengan alasan spesifik yang mendukung posisi penulis. A dan C melemahkan posisi; D membantah tanpa alasan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-WRIT-001-Q4",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: A Task 2 conclusion may introduce a new argument if it is strong.",
+        "instructions": "Berdasarkan materi lesson ini, tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Kesimpulan merangkum posisi dan alasan yang sudah dibahas; ide baru seharusnya tidak dimunculkan di kesimpulan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-WRIT-001-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "This introduction has a Task Response problem. Rewrite the second sentence as a clear thesis that agrees with the statement: \"Nowadays, many people work from home. In this essay I will talk about working from home.\"",
+        "instructions": "Tulis kalimat thesis yang baru (satu kalimat)."
+      },
+      "answerKey": "I strongly believe that working from home benefits both employees and employers.",
+      "acceptedAnswers": [
+        "I believe that working from home benefits both employees and employers.",
+        "I agree that working from home is beneficial.",
+        "I strongly agree that working from home has more advantages than disadvantages."
+      ],
+      "explanation": "Kalimat asli hanya mengumumkan topik ('I will talk about…') tanpa posisi. Thesis harus menyatakan pendapat secara langsung. Jawaban lain yang menyatakan posisi setuju dengan jelas juga dapat diterima.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-WRIT-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which body paragraph plan is most likely to achieve a higher Task Response score?" },
+      "options": [
+        { "id": "A", "text": "Five different reasons, one sentence each." },
+        { "id": "B", "text": "One main reason, explained, supported with a specific example, and linked back to the thesis." },
+        { "id": "C", "text": "A long personal story with no link to the question." },
+        { "id": "D", "text": "A list of statistics with no explanation." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pemeriksa menghargai ide yang dikembangkan penuh (PEEL). A hanya mendaftar; C tidak relevan; D tidak dijelaskan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "code": "B2-WRIT-002",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-WRITING",
+  "title": "Task 1 Academic: Overview Tajam dan Grouping Data; Task 1 GT: Register Konsisten",
+  "level": "B2",
+  "skill": "WRITING",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["B2-WRIT-001"],
+  "topics": ["economy-business", "society-culture", "everyday-services"],
+  "objectives": [
+    "Menulis overview 1-2 kalimat yang menangkap tren utama atau perbandingan paling menonjol tanpa angka detail",
+    "Mengelompokkan data secara logis ke dalam dua body paragraph untuk line, bar, pie, table, process, dan map",
+    "Memakai bahasa tren dan perbandingan yang akurat",
+    "Menjaga register yang konsisten (formal, semi-formal, informal) dalam surat Task 1 General Training"
+  ],
+  "content": {
+    "explanationId": "Di Task 1 Academic, deskriptor Task Achievement band 6 menuntut 'an overview with information appropriately selected', dan band 7 menuntut 'a clear overview of main trends, differences or stages'. Tanpa overview, skor Task Achievement Anda kemungkinan besar tertahan di band 5 — sebagus apa pun tata bahasanya. **Overview** adalah 1-2 kalimat yang menjawab pertanyaan: 'Kalau saya hanya boleh menyampaikan dua hal paling penting dari grafik ini, apa itu?' Overview tidak memuat angka detail; cukup tren umum, nilai tertinggi/terendah, atau perubahan terbesar.\n\nSetiap jenis visual punya pola overview yang khas:\n- **Line graph**: arah tren keseluruhan + garis yang paling menonjol ('Overall, all three countries saw rising car ownership, with China showing by far the steepest growth').\n- **Bar chart / table**: kategori tertinggi-terendah dan perbandingan kunci.\n- **Pie chart**: komponen terbesar dan perubahan proporsi jika ada dua tahun.\n- **Process**: jumlah tahap, awal dan akhir ('The process consists of six stages, beginning with… and ending with…'); atau apakah prosesnya siklus.\n- **Map**: perubahan terbesar secara umum ('The village became far more urbanised, with farmland replaced by housing and roads').\n\n**Grouping** berarti mengelompokkan data ke dalam dua body paragraph dengan logika yang jelas, bukan mendeskripsikan setiap angka satu per satu dari kiri ke kanan. Kelompokkan berdasarkan kesamaan tren (yang naik vs yang turun), periode waktu (sebelum vs sesudah titik tertentu), kategori (laki-laki vs perempuan), atau area peta (utara vs selatan). Pilih angka yang mendukung pola, jangan semua angka.\n\nUntuk **Task 1 General Training**, tantangannya adalah **register**. Soal akan menyebut penerima: teman (informal), manajer/pemilik properti yang Anda kenal (semi-formal), atau perusahaan/dewan kota yang tidak Anda kenal (formal). Kesalahan umum penutur Indonesia adalah mencampur register: membuka dengan 'Dear Sir or Madam' lalu menulis 'Hey, guess what!', atau sebaliknya menulis surat ke teman dengan 'I am writing to inform you that…'. Pemeriksa menilai konsistensi nada dari salam pembuka, isi, sampai penutup.",
+    "coreConcept": "Academic Task 1 structure (150-190 words):\n- Introduction: paraphrase what the visual shows (1 sentence).\n- Overview: 1-2 sentences on the main trends/differences/stages; no detailed numbers.\n- Body 1 & 2: grouped data with selected figures and comparisons.\nGrouping logic: similar trends / time periods / categories / map areas.\nGT Task 1 register:\n- Formal: Dear Sir or Madam, … Yours faithfully. No contractions, indirect requests.\n- Semi-formal: Dear Mr Tan, … Kind regards / Yours sincerely. Polite but warmer.\n- Informal: Hi Rina, … Best wishes / See you soon. Contractions, phrasal verbs, friendly tone.",
+    "examples": [
+      {
+        "correct": "Overview: 'Overall, spending on housing rose steadily over the period, while expenditure on food declined, and housing overtook food as the largest category by 2020.'",
+        "incorrect": "Overview: 'Overall, housing was 20% in 2000 and 35% in 2020, and food was 30% in 2000 and 18% in 2020.'",
+        "reason": "Overview menyampaikan pola utama, bukan daftar angka. Angka detail diletakkan di body paragraph."
+      },
+      {
+        "correct": "Body 1: kategori yang naik (housing, transport). Body 2: kategori yang turun atau stabil (food, clothing).",
+        "incorrect": "Body 1: semua data tahun 2000. Body 2: semua data tahun 2020, tanpa perbandingan.",
+        "reason": "Grouping berdasarkan tren memungkinkan perbandingan yang bermakna; memisahkan per tahun membuat pembaca tidak melihat perubahan."
+      },
+      {
+        "correct": "Process overview: 'Overall, there are seven stages in the production of glass bottles, starting with the collection of used glass and ending with the distribution of new bottles.'",
+        "incorrect": "Process overview: 'Overall, glass is very useful and recycling is good for the environment.'",
+        "reason": "Overview proses menyebut jumlah/sifat tahapan dan awal-akhir; opini tidak boleh ada di Task 1."
+      },
+      {
+        "correct": "Formal GT letter: 'I would be grateful if you could arrange for the heater to be repaired as soon as possible.'",
+        "incorrect": "Formal GT letter: 'Can you fix the heater ASAP? Thanks a lot!'",
+        "reason": "Kepada pemilik/perusahaan yang tidak dikenal akrab, gunakan permintaan tidak langsung dan hindari singkatan informal."
+      }
+    ],
+    "realWorldExample": "Laporan bulanan di kantor biasanya diawali 'Key takeaways': dua kalimat tentang tren paling penting sebelum tabel detail — persis seperti overview Task 1. Atasan yang sibuk mungkin hanya membaca bagian itu.",
+    "ieltsExample": "Soal latihan Academic: 'The table shows the percentage of households with internet access in four countries in 2005, 2012 and 2019.' Overview band 6.5: 'Overall, internet access increased in all four countries, and although Country A remained the most connected throughout, the gap between it and the others narrowed considerably.' Soal latihan GT: 'You recently stayed at a hotel and left something in your room. Write a letter to the hotel manager.' → register formal: 'Dear Sir or Madam, I am writing regarding an item I left in my room during my stay from 3 to 5 March…'",
+    "tables": [
+      {
+        "title": "Formula Overview per Jenis Visual",
+        "headers": ["Jenis", "Fokus overview", "Contoh pembuka"],
+        "rows": [
+          ["Line graph", "Arah tren utama + garis paling menonjol", "Overall, … rose/fell, with … showing the most dramatic change."],
+          ["Bar chart", "Tertinggi/terendah, perbandingan kunci", "Overall, … was the most popular…, whereas … was the least…"],
+          ["Pie chart", "Komponen terbesar, pergeseran proporsi", "Overall, … accounted for the largest share…"],
+          ["Table", "Pola umum dan pengecualian", "Overall, … increased in every…, except…"],
+          ["Process", "Jumlah tahap, awal-akhir, siklus?", "Overall, the process involves … stages, from … to …"],
+          ["Map", "Perubahan terbesar secara umum", "Overall, the area was transformed from … into …"]
+        ]
+      },
+      {
+        "title": "Register Task 1 General Training",
+        "headers": ["Elemen", "Formal", "Semi-formal", "Informal"],
+        "rows": [
+          ["Salam", "Dear Sir or Madam,", "Dear Mr Lim,", "Hi Dita, / Dear Dita,"],
+          ["Pembuka", "I am writing to complain about…", "I am writing to let you know that…", "Thanks for your message! I've got some news…"],
+          ["Permintaan", "I would be grateful if you could…", "Would it be possible to…?", "Could you…? / Can you…?"],
+          ["Penutup", "I look forward to hearing from you.", "I hope to hear from you soon.", "Can't wait to see you!"],
+          ["Tanda tangan", "Yours faithfully, + nama lengkap", "Yours sincerely / Kind regards, + nama lengkap", "Best wishes / Love, + nama depan"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Tidak menulis overview, atau menaruh overview hanya sebagai kalimat 'In conclusion' yang berisi angka.",
+        "correction": "Tulis overview tepat setelah introduction (atau di akhir) berisi tren utama tanpa angka detail.",
+        "note": "Kebiasaan menulis 'kesimpulan' di akhir membuat banyak pelajar lupa bahwa overview adalah elemen wajib."
+      },
+      {
+        "mistake": "Mendeskripsikan setiap angka secara berurutan: 'In 2000 it was 20%, in 2001 it was 22%, in 2002 it was 25%…'",
+        "correction": "'The figure rose steadily from 20% in 2000 to 31% in 2005.'",
+        "note": "Pilih titik awal, titik akhir, puncak, dan titik balik; ringkas sisanya dengan bahasa tren."
+      },
+      {
+        "mistake": "Memasukkan opini atau penyebab: 'This is because people are more modern now.'",
+        "correction": "Laporkan hanya apa yang ditunjukkan data.",
+        "note": "Task 1 Academic adalah laporan objektif; spekulasi penyebab tidak dinilai dan bisa mengurangi kejelasan."
+      },
+      {
+        "mistake": "Surat GT formal ditutup dengan 'Yours faithfully' tetapi isinya memakai 'gonna', 'wanna', 'Thanks a lot!'",
+        "correction": "Pilih satu register berdasarkan penerima dan pertahankan dari salam sampai tanda tangan.",
+        "note": "Pemeriksa menilai konsistensi nada; campuran register menurunkan skor Task Achievement."
+      }
+    ],
+    "strategy": "Academic Task 1 (20 menit):\n1. Analisis visual 2-3 menit: apa unit, periode, kategori? Apa dua hal paling mencolok?\n2. Tulis overview dulu di kepala/draft — jika tidak bisa, Anda belum memahami grafiknya.\n3. Putuskan grouping untuk dua body paragraph.\n4. Pilih 3-5 angka kunci per paragraf dan gunakan bahasa perbandingan (twice as high as, slightly lower than).\n5. Target 160-190 kata; cek tidak ada opini.\n\nGeneral Training Task 1:\n1. Tentukan hubungan dengan penerima → register.\n2. Jawab ketiga bullet point dalam paragraf terpisah.\n3. Pakai salam pembuka dan penutup yang sepasang (Sir/Madam → faithfully; nama → sincerely/regards).\n4. Baca ulang dan hapus kata yang tidak cocok dengan register.",
+    "guidedPractice": [
+      {
+        "prompt": "Grafik garis: penjualan buku cetak turun dari 80 juta ke 45 juta (2010-2020), e-book naik dari 5 juta ke 40 juta. Tulis overview satu kalimat.",
+        "hint": "Overall, print book sales declined while e-book sales rose sharply, and by 2020 the two were almost equal."
+      },
+      {
+        "prompt": "Peta desa 1990 vs 2020: hutan di utara menjadi perumahan, sekolah baru di timur, jalan diperlebar. Bagaimana Anda mengelompokkan dua body paragraph?",
+        "hint": "Berdasarkan area (utara vs timur/pusat) atau jenis perubahan (perumahan vs fasilitas/infrastruktur)."
+      },
+      {
+        "prompt": "Ubah kalimat informal menjadi formal: 'I wanna know if I can get my money back.'",
+        "hint": "I would like to enquire whether I am entitled to a refund."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Cari tiga grafik dari situs berita/statistik dan tulis overview 1-2 kalimat untuk masing-masing.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis jawaban lengkap Task 1 Academic untuk diagram proses sederhana (mis. daur ulang kertas) dalam 20 menit.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis dua surat GT untuk situasi yang sama (barang tertinggal di hotel): satu kepada manajer hotel (formal) dan satu kepada teman yang merekomendasikan hotel itu (informal). Bandingkan pilihan kata keduanya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Overview yang tajam menyampaikan tren atau perbedaan utama tanpa angka detail dan merupakan syarat band 6+. Kelompokkan data secara logis (tren, waktu, kategori, area) dan pilih angka kunci. Di Task 1 GT, tentukan register dari hubungan dengan penerima dan pertahankan dari salam sampai penutup.",
+    "checklist": [
+      "Saya selalu menulis overview tanpa angka detail",
+      "Saya bisa menulis overview untuk line, bar, pie, table, process, dan map",
+      "Saya mengelompokkan data ke dua body paragraph dengan logika yang jelas",
+      "Saya tidak memasukkan opini di Task 1 Academic",
+      "Saya bisa menjaga register formal, semi-formal, atau informal secara konsisten di surat GT"
+    ],
+    "applicationTask": "Kumpulkan enam visual (satu dari setiap jenis: line, bar, pie, table, process, map). Untuk masing-masing, tulis overview dan rencana grouping dalam 5 menit. Lalu pilih satu dan tulis jawaban lengkap 170 kata. Jika Anda peserta GT, tulis juga tiga surat pendek (formal, semi-formal, informal) dengan topik yang sama."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-WRIT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which is the best overview for this data?",
+        "context": "Line graph: Average daily screen time (hours) of teenagers, 2010-2020. Smartphones: 1.5 → 4.5. Television: 3.0 → 1.5. Computers: 1.0 → 1.5."
+      },
+      "options": [
+        { "id": "A", "text": "Overall, smartphone use was 1.5 hours in 2010 and 4.5 hours in 2020." },
+        { "id": "B", "text": "Overall, smartphones replaced television as teenagers' main screen, with smartphone use tripling while TV viewing halved." },
+        { "id": "C", "text": "Overall, teenagers should spend less time on screens because it is unhealthy." },
+        { "id": "D", "text": "Overall, there are three lines in the graph showing different devices." }
+      ],
+      "answerKey": "B",
+      "explanation": "B menangkap tren utama dan perubahan posisi tanpa angka detail. A hanya angka; C opini; D tidak menyampaikan tren.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-WRIT-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Bar chart: Percentage of commuters by transport mode in City X (2000 vs 2020). Car 55% → 40%; Bus 20% → 18%; Train 15% → 25%; Bicycle 10% → 17%. What is the most logical way to group the two body paragraphs?"
+      },
+      "options": [
+        { "id": "A", "text": "Body 1: 2000 data; Body 2: 2020 data." },
+        { "id": "B", "text": "Body 1: modes that declined (car, bus); Body 2: modes that grew (train, bicycle)." },
+        { "id": "C", "text": "Body 1: car only; Body 2: bus, train and bicycle described one by one." },
+        { "id": "D", "text": "One long paragraph listing every percentage." }
+      ],
+      "answerKey": "B",
+      "explanation": "Grouping berdasarkan tren (turun vs naik) memudahkan perbandingan. Memisahkan per tahun (A) menyembunyikan perubahan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-WRIT-002-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: A good Task 1 Academic overview should include the most important exact figures.",
+        "instructions": "Berdasarkan materi lesson ini, tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Overview berisi tren/perbedaan utama secara umum; angka detail diletakkan di body paragraph.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-WRIT-002-Q4",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite this request in a formal register for a letter to a company: \"Can you send me a new one ASAP?\"",
+        "instructions": "Mulai dengan 'I would be grateful if…'"
+      },
+      "answerKey": "I would be grateful if you could send me a replacement as soon as possible.",
+      "acceptedAnswers": [
+        "I would be grateful if you could send me a replacement as soon as possible",
+        "I would be grateful if you could send me a new one as soon as possible.",
+        "I would be grateful if you could send a replacement as soon as possible.",
+        "I would be grateful if you could send me a replacement at your earliest convenience."
+      ],
+      "explanation": "Register formal: permintaan tidak langsung ('I would be grateful if you could'), kata yang lebih formal ('replacement'), dan tanpa singkatan 'ASAP'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-WRIT-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": {
+        "text": "A GT letter begins 'Dear Sir or Madam'. Which closing is correct?",
+        "instructions": "Pilih satu."
+      },
+      "options": [
+        { "id": "A", "text": "Yours faithfully," },
+        { "id": "B", "text": "Love," },
+        { "id": "C", "text": "See you soon," },
+        { "id": "D", "text": "Cheers," }
+      ],
+      "answerKey": "A",
+      "explanation": "Salam 'Dear Sir or Madam' (penerima tidak diketahui namanya) berpasangan dengan 'Yours faithfully'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-WRIT-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which is the best overview for a process diagram showing how rainwater is collected, filtered, stored and supplied to homes in five stages?" },
+      "options": [
+        { "id": "A", "text": "Overall, water is very important for human life." },
+        { "id": "B", "text": "Overall, the process consists of five stages, beginning with the collection of rainwater and ending with its supply to households." },
+        { "id": "C", "text": "Overall, first the rain falls, then it is collected, then it is filtered, then stored, then supplied." },
+        { "id": "D", "text": "Overall, this system is better than using river water." }
+      ],
+      "answerKey": "B",
+      "explanation": "Overview proses menyebut jumlah tahap serta awal dan akhir. A dan D opini/umum; C adalah detail, bukan overview.",
+      "topics": ["environment", "science"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-WRIT-002-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "This sentence is from a letter to a close friend and sounds too formal. Rewrite it informally: \"I am writing to inform you that I will be unable to attend your birthday celebration.\"",
+        "instructions": "Tulis satu kalimat informal."
+      },
+      "answerKey": "I'm really sorry, but I can't make it to your birthday party.",
+      "acceptedAnswers": [
+        "I'm so sorry, but I can't come to your birthday party.",
+        "Sorry, but I won't be able to make it to your birthday party.",
+        "I'm really sorry but I can't come to your birthday party.",
+        "I'm afraid I can't make it to your birthday party."
+      ],
+      "explanation": "Register informal: kontraksi (I'm, can't), ungkapan akrab (make it), dan kata sehari-hari (party). Variasi lain yang bernada akrab juga dapat diterima.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
+    }
+  ]
+}

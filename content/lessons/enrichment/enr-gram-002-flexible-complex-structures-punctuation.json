@@ -1,0 +1,249 @@
+{
+  "code": "ENR-GRAM-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-GRAMMAR",
+  "title": "Kontrol Struktur Kompleks secara Fleksibel & Punctuation Lanjut",
+  "level": "C1_ENRICHMENT",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["ENR-GRAM-001"],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Memvariasikan struktur kalimat sesuai kebutuhan makna, bukan demi terlihat rumit",
+    "Menggunakan semicolon, colon, dash, dan koma pada non-defining relative clause dengan tepat",
+    "Mengenali kapan struktur kompleks justru mengurangi kejelasan dan memilih alternatif yang lebih rapi"
+  ],
+  "content": {
+    "explanationId": "Banyak pelajar band 7 berpikir bahwa cara naik ke band 8 adalah dengan menumpuk lebih banyak inversion, cleft sentence, dan participle clause. Hasilnya sering berlawanan: kalimat menjadi panjang, berat, dan rawan salah. Yang dicari pada level tertinggi adalah **fleksibilitas**: penulis memilih struktur karena struktur itu paling tepat untuk menyampaikan penekanan, hubungan sebab-akibat, atau kontras tertentu — dan kadang struktur paling tepat adalah kalimat pendek yang sederhana.\n\nBayangkan dua penulis. Penulis band 7 memasukkan satu inversion di setiap paragraf ('Not only does..., but also...') karena tahu itu 'nilai plus'. Penulis band 8-9 memakai inversion sekali, tepat ketika ingin memberi penekanan kuat, lalu menyeimbangkannya dengan kalimat pendek yang tegas. Pembaca merasakan perbedaan ini sebagai **kontrol**: tulisan terdengar wajar, ritmenya bervariasi, dan tidak ada struktur yang terasa dipaksakan.\n\nPunctuation adalah alat kontrol yang sering diabaikan. Empat tanda baca berikut membedakan tulisan yang matang:\n- **Semicolon (;)** menghubungkan dua klausa independen yang sangat erat maknanya, sering sebelum 'however', 'therefore', 'consequently'.\n- **Colon (:)** memperkenalkan penjelasan, daftar, atau elaborasi dari klausa sebelumnya yang sudah lengkap.\n- **Dash (—)** menyisipkan komentar atau penekanan; dalam tulisan akademik sebaiknya dipakai hemat, satu atau dua kali per esai.\n- **Koma pada non-defining relative clause** — 'My sister, who lives in Surabaya, is a doctor' (informasi tambahan) berbeda maknanya dari 'My sister who lives in Surabaya is a doctor' (membedakan dari saudara perempuan lain).\n\nKesalahan punctuation yang paling sering di tingkat ini adalah **comma splice**: dua klausa independen digabung hanya dengan koma ('Prices rose, demand fell'). Dalam Bahasa Indonesia, gaya ini cukup diterima secara informal, tetapi dalam tulisan akademik Inggris dianggap kesalahan. Perbaikannya bisa dengan titik, semicolon, atau konjungsi.\n\nPrinsip akhirnya sederhana: **setiap struktur harus punya alasan**. Sebelum memakai struktur kompleks, tanyakan: apakah ini membuat hubungan antaride lebih jelas? Jika tidak, kalimat yang lebih sederhana hampir selalu lebih baik.",
+    "coreConcept": "Flexibility = choosing the structure that best fits the meaning.\n- Semicolon: independent clause; independent clause ('Fees rose; enrolment fell.')\n- Colon: complete clause: explanation / list ('The reason is clear: costs have doubled.')\n- Dash: an aside or emphatic addition — used sparingly in academic writing.\n- Non-defining relative clause: commas + 'which/who' (never 'that') for extra information.\n- Avoid comma splices: two independent clauses cannot be joined by a comma alone.\n- Mix sentence lengths; a short sentence after a long one creates emphasis.",
+    "examples": [
+      {
+        "correct": "Public transport is cheaper than driving; however, many commuters still prefer the convenience of a car.",
+        "incorrect": "Public transport is cheaper than driving, however, many commuters still prefer the convenience of a car.",
+        "reason": "'However' di antara dua klausa independen membutuhkan semicolon atau titik sebelumnya. Versi salah adalah comma splice."
+      },
+      {
+        "correct": "The government faces a difficult choice: raise taxes or cut services.",
+        "incorrect": "The government faces: a difficult choice to raise taxes or cut services.",
+        "reason": "Colon hanya dipakai setelah klausa yang sudah lengkap, bukan di antara kata kerja dan objeknya."
+      },
+      {
+        "correct": "The new library, which opened last year, attracts thousands of visitors each month.",
+        "incorrect": "The new library, that opened last year, attracts thousands of visitors each month.",
+        "reason": "Non-defining relative clause memakai 'which', bukan 'that', dan diapit koma."
+      },
+      {
+        "correct": "Remote work offers flexibility. It also blurs the boundary between home and office.",
+        "incorrect": "Not only does remote work offer flexibility, but it also does blur the boundary between home and office, which is something that is important.",
+        "reason": "Versi kedua memaksakan inversion, menambah 'does' yang tidak perlu, dan menutup dengan clause kosong. Dua kalimat pendek lebih jelas."
+      },
+      {
+        "correct": "Only when the data were reanalysed did the error become apparent.",
+        "incorrect": "Only when the data were reanalysed the error became apparent.",
+        "reason": "Setelah 'Only when...' di awal kalimat, klausa utama memerlukan inversion (did + subject + verb)."
+      }
+    ],
+    "realWorldExample": "Editor jurnal sering meminta penulis memecah kalimat 60 kata menjadi dua atau tiga kalimat. Alasannya bukan karena kalimat panjang itu salah, tetapi karena pembaca kehilangan jejak subjek dan kata kerja utama. Penulis berpengalaman memakai kalimat panjang untuk menyusun argumen bertahap dan kalimat pendek untuk kesimpulan yang ingin diingat.",
+    "ieltsExample": "Dalam Writing Task 2, kalimat penutup paragraf seperti 'The implication is clear: without investment in teacher training, smaller classes alone will achieve little.' menunjukkan kontrol colon sekaligus penekanan yang alami. Sebaliknya, esai yang setiap kalimatnya dimulai dengan participle clause ('Having considered..., Being aware of...') terasa mekanis dan sering menghasilkan dangling modifier.",
+    "tables": [
+      {
+        "title": "Tanda baca lanjut: fungsi, pola, dan contoh",
+        "headers": ["Tanda baca", "Fungsi", "Pola", "Contoh"],
+        "rows": [
+          ["Semicolon ;", "Menghubungkan dua klausa yang erat", "Klausa lengkap; klausa lengkap", "Rents have soared; wages have not."],
+          ["Semicolon + adverb", "Kontras/akibat formal", "Klausa; however/therefore, klausa", "The plan is costly; nevertheless, it is necessary."],
+          ["Colon :", "Penjelasan, daftar, elaborasi", "Klausa lengkap: elaborasi", "One factor stands out: cost."],
+          ["Dash —", "Sisipan atau penekanan", "Klausa — sisipan — lanjutan", "The results — though limited — are encouraging."],
+          ["Koma non-defining", "Informasi tambahan", "Noun, which/who..., verb", "Jakarta, which is sinking, needs new defences."]
+        ]
+      },
+      {
+        "title": "Struktur kompleks: kapan tepat dan kapan dipaksakan",
+        "headers": ["Struktur", "Tepat ketika", "Terasa dipaksakan ketika"],
+        "rows": [
+          ["Inversion (Rarely/Only when/Not until)", "Ingin penekanan kuat pada satu poin", "Dipakai di setiap paragraf"],
+          ["Cleft sentence (What... is / It is... that)", "Mengoreksi atau menonjolkan fokus", "Menyatakan informasi biasa"],
+          ["Participle clause (Having..., -ing)", "Subjeknya sama dan urutan jelas", "Subjek berbeda (dangling modifier)"],
+          ["Conditional campuran", "Menghubungkan masa lalu dan sekarang", "Hanya untuk pamer variasi"],
+          ["Kalimat pendek", "Kesimpulan atau penekanan", "Semua kalimat pendek tanpa variasi"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Comma splice: 'Many students work part-time, this affects their grades.'",
+        "correction": "Many students work part-time, which affects their grades. / Many students work part-time; this affects their grades.",
+        "note": "Bahasa Indonesia informal sering menyambung klausa hanya dengan koma, sehingga kebiasaan ini terbawa ke tulisan akademik."
+      },
+      {
+        "mistake": "Memakai 'that' dengan koma pada non-defining clause: 'Bali, that is famous for its temples, ...'",
+        "correction": "Bali, which is famous for its temples, ...",
+        "note": "Kata 'yang' dalam Bahasa Indonesia mencakup keduanya, sehingga perbedaan defining/non-defining sering tidak terasa."
+      },
+      {
+        "mistake": "Dangling participle: 'Walking to campus, the rain started.'",
+        "correction": "As I was walking to campus, it started to rain.",
+        "note": "Participle clause harus memiliki subjek yang sama dengan klausa utama. Kesalahan ini sering muncul ketika pelajar memaksakan struktur 'canggih'."
+      },
+      {
+        "mistake": "Colon setelah kata kerja: 'The main causes are: pollution and traffic.'",
+        "correction": "The main causes are pollution and traffic. / There are two main causes: pollution and traffic.",
+        "note": "Colon membutuhkan klausa lengkap di depannya."
+      }
+    ],
+    "strategy": "1. Tulis draf dengan fokus pada ide; jangan merencanakan struktur 'pamer' terlebih dahulu.\n2. Saat merevisi, cari satu atau dua tempat yang memang membutuhkan penekanan dan pertimbangkan inversion atau cleft sentence di sana.\n3. Periksa setiap koma yang berada di antara dua klausa lengkap: jika tidak ada konjungsi, ganti dengan titik atau semicolon.\n4. Periksa setiap 'which/who': apakah informasinya tambahan (pakai koma) atau membatasi (tanpa koma)?\n5. Bacalah dengan suara pelan: jika Anda kehabisan napas sebelum kata kerja utama, pecah kalimatnya.\n6. Pastikan ada variasi panjang kalimat dalam setiap paragraf.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki comma splice: 'Online courses are flexible, they require strong self-discipline.'",
+        "hint": "Gunakan semicolon, 'but', atau 'although'. Pilih yang paling menonjolkan kontras."
+      },
+      {
+        "prompt": "Tambahkan koma jika perlu dan jelaskan perbedaannya: (a) 'Students who submit late lose marks.' (b) 'Professor Lee who supervises my thesis is on leave.'",
+        "hint": "Apakah relative clause membatasi kelompok, atau hanya menambah informasi tentang orang yang sudah jelas?"
+      },
+      {
+        "prompt": "Sederhanakan kalimat yang dipaksakan: 'It is the fact that technology is something which has changed the way in which people communicate that cannot be denied.'",
+        "hint": "Identifikasi ide intinya, lalu tulis ulang dalam 8-10 kata."
+      },
+      {
+        "prompt": "Gabungkan dengan colon: 'There is only one realistic solution. Cities must invest in public transport.'",
+        "hint": "Klausa pertama sudah lengkap dan klausa kedua menjelaskannya."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis lima kalimat yang masing-masing memakai satu tanda baca: semicolon, semicolon + however, colon, dash, dan koma non-defining.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ambil paragraf esai lama Anda dan ubah setidaknya dua kalimat untuk menciptakan variasi panjang kalimat, tanpa menambah struktur yang tidak perlu.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 150 kata tentang dampak pariwisata massal yang memakai tepat satu inversion dan satu cleft sentence, masing-masing pada titik penekanan yang logis. Jelaskan mengapa Anda menempatkannya di sana.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Pada level tertinggi, grammar dinilai dari kontrol, bukan kerumitan. Gunakan struktur kompleks secara selektif untuk tujuan tertentu, variasikan panjang kalimat, dan kuasai semicolon, colon, dash, serta koma non-defining untuk menunjukkan hubungan antaride dengan presisi. Hindari comma splice dan dangling modifier.",
+    "checklist": [
+      "Saya bisa membedakan comma splice dari kalimat yang benar dan memperbaikinya dengan tiga cara",
+      "Saya bisa memakai semicolon dan colon sesuai fungsinya",
+      "Saya bisa memilih 'which' + koma untuk informasi tambahan dan tanpa koma untuk informasi pembatas",
+      "Saya bisa menilai apakah suatu struktur kompleks memang dibutuhkan atau sekadar dipaksakan",
+      "Saya bisa memvariasikan panjang kalimat untuk menciptakan penekanan"
+    ],
+    "applicationTask": "Tulis paragraf body Task 2 (160-180 kata) tentang apakah universitas sebaiknya gratis. Setelah selesai, tandai setiap struktur kompleks dan tanda baca lanjut yang Anda pakai, lalu tulis di sampingnya satu alasan singkat mengapa struktur itu dipilih. Hapus atau sederhanakan yang tidak punya alasan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-GRAM-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is punctuated correctly?" },
+      "options": [
+        { "id": "A", "text": "Housing costs have risen sharply, as a result, many young adults live with their parents." },
+        { "id": "B", "text": "Housing costs have risen sharply; as a result, many young adults live with their parents." },
+        { "id": "C", "text": "Housing costs have risen sharply: as a result many young adults, live with their parents." },
+        { "id": "D", "text": "Housing costs have risen sharply as a result; many young adults live with their parents." }
+      ],
+      "answerKey": "B",
+      "explanation": "'As a result' menghubungkan dua klausa independen sehingga butuh semicolon (atau titik) sebelumnya dan koma sesudahnya. Opsi A adalah comma splice.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-002-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"The Mekong River, that flows through six countries, supports millions of farmers.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The Mekong River, which flows through six countries, supports millions of farmers.",
+      "acceptedAnswers": ["The Mekong River, which flows through six countries, supports millions of farmers"],
+      "explanation": "Non-defining relative clause (diapit koma) harus memakai 'which', bukan 'that'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence contains a dangling modifier?" },
+      "options": [
+        { "id": "A", "text": "Having reviewed the evidence, the committee rejected the proposal." },
+        { "id": "B", "text": "Having reviewed the evidence, the proposal was rejected." },
+        { "id": "C", "text": "After the committee had reviewed the evidence, the proposal was rejected." },
+        { "id": "D", "text": "The committee, having reviewed the evidence, rejected the proposal." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pada opsi B, 'the proposal' seolah-olah yang meninjau bukti. Subjek participle clause harus sama dengan subjek klausa utama.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-GRAM-002-Q4",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite starting with 'Only when': \"People realised the value of local shops when the pandemic closed the supermarkets.\"",
+        "instructions": "Gunakan inversion yang benar."
+      },
+      "answerKey": "Only when the pandemic closed the supermarkets did people realise the value of local shops.",
+      "acceptedAnswers": [
+        "Only when the pandemic closed the supermarkets did people realise the value of local shops",
+        "Only when the pandemic closed the supermarkets did people realize the value of local shops."
+      ],
+      "explanation": "Setelah 'Only when + klausa', klausa utama memakai inversion: 'did + subject + base verb'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-GRAM-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which use of the colon is correct?" },
+      "options": [
+        { "id": "A", "text": "The survey identified: three main concerns." },
+        { "id": "B", "text": "The main concerns were: cost, safety and noise." },
+        { "id": "C", "text": "The survey identified three main concerns: cost, safety and noise." },
+        { "id": "D", "text": "The survey: identified three main concerns, cost, safety and noise." }
+      ],
+      "answerKey": "C",
+      "explanation": "Colon dipakai setelah klausa lengkap ('The survey identified three main concerns') untuk memperkenalkan daftar.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-GRAM-002-Q6",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: According to the lesson, using an inversion in every paragraph is a reliable way to demonstrate band 9 grammatical control.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Lesson justru menyatakan bahwa struktur yang dipaksakan terasa mekanis; kontrol ditunjukkan dengan memilih struktur sesuai makna.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-GRAM-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the name of the error in this sentence? \"The data were incomplete, the conclusions were therefore unreliable.\"",
+        "instructions": "Jawab dengan NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "comma splice",
+      "acceptedAnswers": ["comma-splice", "comma splices"],
+      "explanation": "Dua klausa independen digabung hanya dengan koma; ini disebut comma splice.",
+      "wordLimit": 2,
+      "topics": ["science"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

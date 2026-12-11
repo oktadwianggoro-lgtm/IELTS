@@ -1,0 +1,271 @@
+{
+  "code": "B2-GRAM-001",
+  "coursePathCode": "PATH-B2",
+  "moduleCode": "B2-GRAMMAR",
+  "title": "Conditionals 0-3, Mixed Conditionals, dan Modal Perfect",
+  "level": "B2",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 5.5-6.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "education", "society-culture"],
+  "objectives": [
+    "Membedakan dan membentuk zero, first, second, dan third conditional dengan akurat",
+    "Menggunakan mixed conditional untuk menghubungkan masa lalu dan masa kini",
+    "Memakai modal perfect (should have, might have, must have, could have) untuk penyesalan, spekulasi, dan deduksi tentang masa lalu",
+    "Menerapkan struktur kondisional untuk menaikkan skor Grammatical Range and Accuracy di Writing dan Speaking"
+  ],
+  "content": {
+    "explanationId": "Conditional adalah kalimat 'jika… maka…'. Dalam Bahasa Indonesia kita cukup berkata 'Kalau saya belajar, saya lulus' tanpa mengubah bentuk kata kerja, entah itu kebiasaan, kemungkinan nyata, khayalan, atau penyesalan masa lalu. Bahasa Inggris berbeda: **bentuk tense di kedua klausa menunjukkan seberapa nyata kondisinya dan kapan waktunya**. Inilah alasan banyak pelajar Indonesia menulis 'If I study harder, I would pass' — campuran yang tidak konsisten.\n\nAda empat tipe dasar:\n- **Zero conditional** (if + present, present): fakta umum atau hukum alam.\n- **First conditional** (if + present, will/can/may + V1): kemungkinan nyata di masa depan.\n- **Second conditional** (if + past, would/could/might + V1): situasi khayalan atau kecil kemungkinannya, sekarang/masa depan.\n- **Third conditional** (if + had + V3, would/could/might have + V3): khayalan tentang masa lalu yang sudah tidak bisa diubah.\n\n**Mixed conditional** menggabungkan waktu yang berbeda. Tipe paling umum: kondisi masa lalu → akibat sekarang ('If I had taken that scholarship, I would be living in Australia now'). Tipe lain: kondisi permanen sekarang → akibat masa lalu ('If she were more organised, she wouldn't have missed the deadline'). Struktur ini sangat berguna di Speaking Part 2 dan 3 ketika Anda merefleksikan pengalaman.\n\n**Modal perfect** (modal + have + V3) dipakai untuk membicarakan masa lalu dengan nuansa:\n- should have / shouldn't have → penyesalan atau kritik ('seharusnya')\n- must have → deduksi yakin ('pasti sudah')\n- might have / may have / could have → spekulasi ('mungkin sudah')\n- can't have / couldn't have → deduksi negatif yakin ('tidak mungkin sudah')\n\nDi IELTS, pemeriksa tidak menilai berapa banyak rumus yang Anda hafal, tetapi apakah Anda memakai **berbagai struktur kompleks secara akurat dan alami**. Satu atau dua conditional yang tepat dalam esai Task 2 (misalnya untuk menyampaikan konsekuensi kebijakan) dan satu modal perfect di Speaking sudah menunjukkan rentang tata bahasa setara band 6-7.",
+    "coreConcept": "Zero: If + present simple, present simple (general truth).\n- First: If + present simple, will/can/may + base verb (real future possibility).\n- Second: If + past simple (were for all persons), would/could/might + base verb (unreal present/future).\n- Third: If + had + past participle, would/could/might have + past participle (unreal past).\n- Mixed (past -> present): If + had + V3, would + base verb + now.\n- Mixed (present -> past): If + past simple, would have + V3.\n- Modal perfect: should have / must have / might have / could have / can't have + past participle.",
+    "examples": [
+      {
+        "correct": "If governments invest more in public transport, traffic congestion will decrease.",
+        "incorrect": "If governments will invest more in public transport, traffic congestion will decrease.",
+        "reason": "Pada first conditional, klausa 'if' memakai present simple, bukan 'will'. 'Will' hanya di klausa hasil."
+      },
+      {
+        "correct": "If I had known about the deadline, I would have submitted the form earlier.",
+        "incorrect": "If I knew about the deadline, I would submit the form earlier.",
+        "reason": "Peristiwa sudah terjadi di masa lalu, jadi butuh third conditional (had known … would have submitted)."
+      },
+      {
+        "correct": "If I had studied medicine, I would be a doctor now.",
+        "incorrect": "If I had studied medicine, I would have been a doctor now.",
+        "reason": "Kata 'now' menunjukkan akibat di masa kini, jadi klausa hasil memakai 'would + V1' (mixed conditional)."
+      },
+      {
+        "correct": "The roads are wet. It must have rained last night.",
+        "incorrect": "The roads are wet. It must rain last night.",
+        "reason": "Deduksi tentang masa lalu memakai 'must have + V3', bukan 'must + V1'."
+      },
+      {
+        "correct": "You should have checked the timetable before you left.",
+        "incorrect": "You should check the timetable before you left.",
+        "reason": "Kritik/penyesalan tentang masa lalu butuh 'should have + V3'."
+      }
+    ],
+    "realWorldExample": "Seorang mahasiswa menulis email ke dosennya: 'I am sorry I missed the seminar. If I had seen the announcement earlier, I would have rearranged my shift. I should have checked the course page more regularly.' Dalam tiga kalimat ia memakai third conditional dan modal perfect untuk meminta maaf secara sopan dan dewasa.",
+    "ieltsExample": "Speaking Part 3 — 'Do you think your generation has more opportunities than your parents' generation?' Jawaban band 6.5+: 'In some ways, yes. If my parents had had access to the internet when they were young, they might have pursued very different careers. My mother, for instance, must have been quite talented at drawing, but she never had the chance to study design. If she were young today, she could easily learn it online.' Jawaban ini memuat third conditional, modal perfect, dan second conditional secara alami.",
+    "tables": [
+      {
+        "title": "Ringkasan Conditional",
+        "headers": ["Tipe", "Klausa IF", "Klausa hasil", "Fungsi", "Contoh"],
+        "rows": [
+          ["Zero", "present simple", "present simple", "Fakta umum", "If water reaches 100°C, it boils."],
+          ["First", "present simple", "will/can/may + V1", "Kemungkinan nyata", "If it rains, the match will be cancelled."],
+          ["Second", "past simple / were", "would/could/might + V1", "Khayalan sekarang/masa depan", "If I were the minister, I would ban plastic bags."],
+          ["Third", "had + V3", "would/could/might have + V3", "Khayalan masa lalu", "If we had left earlier, we would have caught the train."],
+          ["Mixed (lalu → kini)", "had + V3", "would + V1 (now)", "Masa lalu memengaruhi sekarang", "If I had saved more, I would be less stressed now."],
+          ["Mixed (kini → lalu)", "past simple", "would have + V3", "Sifat tetap memengaruhi masa lalu", "If he were more careful, he wouldn't have lost his passport."]
+        ]
+      },
+      {
+        "title": "Modal Perfect: Makna dan Padanan Indonesia",
+        "headers": ["Bentuk", "Makna", "Padanan", "Contoh"],
+        "rows": [
+          ["should have + V3", "Penyesalan/kritik", "seharusnya (tapi tidak)", "I should have revised more."],
+          ["shouldn't have + V3", "Menyesal sudah melakukan", "seharusnya tidak", "We shouldn't have stayed up so late."],
+          ["must have + V3", "Deduksi yakin (positif)", "pasti sudah", "She must have forgotten our meeting."],
+          ["might/may have + V3", "Spekulasi", "mungkin sudah", "They might have taken a different route."],
+          ["could have + V3", "Kemungkinan yang tidak terjadi", "bisa saja (tapi tidak)", "You could have asked me for help."],
+          ["can't/couldn't have + V3", "Deduksi yakin (negatif)", "tidak mungkin sudah", "He can't have finished already; he only started at noon."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "If I will get a band 7, I will apply for the scholarship.",
+        "correction": "If I get a band 7, I will apply for the scholarship.",
+        "note": "Bahasa Indonesia memakai 'akan' di kedua bagian ('Kalau saya akan dapat…'), tetapi bahasa Inggris tidak memakai 'will' dalam klausa if untuk kondisi masa depan."
+      },
+      {
+        "mistake": "If I would have more time, I would join a club.",
+        "correction": "If I had more time, I would join a club.",
+        "note": "'Would' hanya muncul di klausa hasil. Klausa if pada second conditional memakai past simple."
+      },
+      {
+        "mistake": "I should study harder last semester.",
+        "correction": "I should have studied harder last semester.",
+        "note": "Kata 'seharusnya' dalam Bahasa Indonesia tidak berubah untuk masa lalu, sehingga pelajar sering lupa 'have + V3'."
+      },
+      {
+        "mistake": "If I had more money last year, I would buy a laptop.",
+        "correction": "If I had had more money last year, I would have bought a laptop.",
+        "note": "'Last year' menunjukkan masa lalu yang sudah selesai → third conditional. Bentuk 'had had' memang benar dan sering dihindari pelajar karena terdengar aneh."
+      }
+    ],
+    "strategy": "1. Tentukan WAKTU kondisi: umum, masa depan, sekarang, atau masa lalu.\n2. Tentukan apakah kondisi itu NYATA (mungkin terjadi) atau KHAYALAN (tidak/kecil kemungkinan terjadi).\n3. Pilih tipe conditional dari tabel; jika waktu kondisi dan waktu akibat berbeda, pakai mixed conditional.\n4. Untuk masa lalu tanpa 'if', pilih modal perfect sesuai tingkat keyakinan: must have (90%+), might/may/could have (30-60%), can't have (hampir 0%).\n5. Di Writing Task 2, gunakan first/second conditional untuk konsekuensi kebijakan ('If governments imposed a sugar tax, consumption would fall'). Di Speaking Part 2, gunakan third conditional/modal perfect untuk refleksi di akhir cerita.\n6. Periksa ulang: tidak ada 'will/would' di klausa if (kecuali untuk permintaan sopan).",
+    "guidedPractice": [
+      {
+        "prompt": "Lengkapi dengan bentuk yang tepat: 'If the council ____ (not/close) the library, students would still have a quiet place to study now.'",
+        "hint": "Kondisi masa lalu, akibat sekarang ('now') → mixed conditional: hadn't closed."
+      },
+      {
+        "prompt": "Ubah menjadi third conditional: 'I didn't bring an umbrella, so I got wet.'",
+        "hint": "If I had brought an umbrella, I wouldn't have got wet."
+      },
+      {
+        "prompt": "Pilih modal perfect: 'The lights are off and nobody answers. They ____ (go) out.'",
+        "hint": "Deduksi kuat dari bukti → must have gone."
+      },
+      {
+        "prompt": "Perbaiki: 'If I was you, I will apply for the job.'",
+        "hint": "Nasihat khayalan → second conditional: If I were you, I would apply…"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat second conditional tentang apa yang akan Anda ubah jika Anda menjadi menteri pendidikan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Ceritakan satu keputusan penting di masa lalu dalam 4-5 kalimat, gunakan minimal satu third conditional dan satu mixed conditional.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf Task 2 (80-100 kata) tentang dampak jika semua kuliah dilakukan online. Gunakan first dan second conditional dengan tepat.",
+        "difficulty": "hard"
+      },
+      {
+        "prompt": "Amati tiga situasi di sekitar Anda hari ini (misalnya jalan basah, kantor tutup) dan buat deduksi dengan must have / might have / can't have.",
+        "difficulty": "medium"
+      }
+    ],
+    "summary": "Bentuk tense dalam conditional menunjukkan waktu dan tingkat kenyataan: zero untuk fakta, first untuk kemungkinan nyata, second untuk khayalan sekarang, third untuk khayalan masa lalu, dan mixed untuk menghubungkan waktu yang berbeda. Modal perfect (should/must/might/can't have + V3) membicarakan penyesalan, deduksi, dan spekulasi masa lalu. Pakai struktur ini secara akurat dan secukupnya untuk menunjukkan grammatical range di IELTS.",
+    "checklist": [
+      "Saya bisa memilih tipe conditional berdasarkan waktu dan tingkat kenyataan",
+      "Saya tidak memakai 'will' atau 'would' di klausa if",
+      "Saya bisa membentuk mixed conditional dari masa lalu ke masa kini",
+      "Saya bisa memakai should have, must have, might have, dan can't have dengan makna yang tepat"
+    ],
+    "applicationTask": "Rekam jawaban Speaking Part 2 (2 menit) untuk topik 'Describe a decision you made that changed your life'. Di bagian akhir, refleksikan dengan minimal satu third conditional, satu mixed conditional, dan satu modal perfect. Dengarkan ulang dan catat apakah bentuk kata kerjanya benar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B2-GRAM-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Choose the correct sentence about a real future possibility." },
+      "options": [
+        { "id": "A", "text": "If the city will build more cycle lanes, more people will cycle." },
+        { "id": "B", "text": "If the city builds more cycle lanes, more people will cycle." },
+        { "id": "C", "text": "If the city built more cycle lanes, more people will cycle." },
+        { "id": "D", "text": "If the city builds more cycle lanes, more people would have cycled." }
+      ],
+      "answerKey": "B",
+      "explanation": "First conditional: if + present simple ('builds'), will + V1. Tidak ada 'will' di klausa if.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-001-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "If I ____ (accept) the job offer in Jakarta last year, I would be living there now.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "had accepted",
+      "acceptedAnswers": ["'d accepted"],
+      "explanation": "Kondisi masa lalu ('last year') dengan akibat sekarang ('now') → mixed conditional: if + had + V3, would + V1.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I should study harder before the test last week.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I should have studied harder before the test last week.",
+      "acceptedAnswers": ["I should have studied harder before the test last week", "I should've studied harder before the test last week."],
+      "explanation": "Penyesalan tentang masa lalu ('last week') memakai should have + V3: 'should have studied'.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Ani's phone is switched off and she missed the meeting. Which sentence is the most logical deduction?" },
+      "options": [
+        { "id": "A", "text": "She must forget about it." },
+        { "id": "B", "text": "She can't have forgotten about it." },
+        { "id": "C", "text": "She might have forgotten about it." },
+        { "id": "D", "text": "She should forget about it." }
+      ],
+      "answerKey": "C",
+      "explanation": "Buktinya belum pasti, jadi spekulasi masa lalu yang paling logis adalah 'might have forgotten'. 'Must forget' salah bentuk, 'can't have' bertentangan dengan bukti.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-001-Q5",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using a third conditional: \"The government did not act quickly, so the flood caused serious damage.\"",
+        "instructions": "Mulai dengan 'If the government…'"
+      },
+      "answerKey": "If the government had acted quickly, the flood would not have caused serious damage.",
+      "acceptedAnswers": [
+        "If the government had acted quickly, the flood wouldn't have caused serious damage.",
+        "If the government had acted more quickly, the flood would not have caused serious damage.",
+        "If the government had acted more quickly, the flood wouldn't have caused serious damage.",
+        "If the government had acted quickly, the flood would not have caused such serious damage."
+      ],
+      "explanation": "Third conditional: if + had + V3 (had acted), would not have + V3 (wouldn't have caused). Kedua fakta dibalik (did not → had; caused → wouldn't have caused).",
+      "topics": ["environment", "government-law"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-GRAM-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is a correct mixed conditional (present condition → past result)?" },
+      "options": [
+        { "id": "A", "text": "If he were more patient, he wouldn't have argued with the examiner." },
+        { "id": "B", "text": "If he had been more patient, he wouldn't argue with the examiner yesterday." },
+        { "id": "C", "text": "If he is more patient, he wouldn't have argued with the examiner." },
+        { "id": "D", "text": "If he would be more patient, he wouldn't have argued with the examiner." }
+      ],
+      "answerKey": "A",
+      "explanation": "Sifat yang tetap ('were more patient' = secara umum ia tidak sabar) memengaruhi kejadian masa lalu ('wouldn't have argued'). Opsi lain mencampur tense secara salah.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-GRAM-001-Q7",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "If you heat ice, it ____ (melt).",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "melts",
+      "explanation": "Fakta ilmiah → zero conditional: if + present simple, present simple ('melts').",
+      "topics": ["science"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-GRAM-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete with a modal perfect of 'see': \"You ____ me at the station yesterday — I was at home all day.\"",
+        "instructions": "Tulis tiga kata (modal + have + V3)."
+      },
+      "answerKey": "can't have seen",
+      "acceptedAnswers": ["couldn't have seen", "cannot have seen", "could not have seen"],
+      "wordLimit": 3,
+      "explanation": "Pembicara yakin hal itu tidak mungkin terjadi → deduksi negatif masa lalu: can't/couldn't have seen.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

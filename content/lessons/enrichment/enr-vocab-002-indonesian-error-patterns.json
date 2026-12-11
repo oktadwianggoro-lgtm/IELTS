@@ -1,0 +1,260 @@
+{
+  "code": "ENR-VOCAB-002",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-VOCABULARY",
+  "title": "Analisis Kesalahan Kosakata Penutur Indonesia & Personal Error Log",
+  "level": "C1_ENRICHMENT",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["ENR-VOCAB-001"],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Mengenali false friends Indonesia-Inggris yang masih muncul bahkan pada pelajar tingkat lanjut",
+    "Mengidentifikasi pola word choice dan preposition yang dipengaruhi struktur Bahasa Indonesia",
+    "Membuat dan memelihara personal error log yang benar-benar mengurangi kesalahan berulang"
+  ],
+  "content": {
+    "explanationId": "Pada tingkat lanjut, sebagian besar kesalahan kosakata bukan lagi karena tidak tahu kata, tetapi karena **interferensi**: otak secara otomatis memakai pola Bahasa Indonesia. Kesalahan ini sulit dilihat karena terasa 'benar' bagi penutur Indonesia. Contohnya 'I am agree', 'discuss about', 'make a decision for', atau 'actual' dalam arti 'terkini'. Satu kesalahan seperti ini tidak fatal, tetapi jika muncul berulang, penguji akan melihatnya sebagai pola dan itu menahan skor Lexical Resource di sekitar band 7.\n\nAda tiga kelompok utama:\n- **False friends** — kata yang mirip bentuknya tetapi maknanya berbeda: 'actual' (sebenarnya, bukan 'aktual/terkini'), 'sympathetic' (berempati, bukan 'simpatik/menyenangkan'), 'eventually' (akhirnya, bukan 'mungkin/sewaktu-waktu'), 'until now' (menyiratkan keadaan sudah berubah, bukan 'masih').\n- **Word choice karena terjemahan** — 'open/close the light' (buka/tutup lampu), 'borrow' vs 'lend' (keduanya 'pinjam'), 'say' vs 'tell', 'see' vs 'watch' vs 'look at', 'rise' vs 'raise'.\n- **Preposition** — Bahasa Indonesia memakai 'tentang', 'di', 'pada', 'untuk' dengan pola berbeda: 'discuss about' (salah, cukup 'discuss'), 'depend of', 'married with', 'interested on', 'the reason of'.\n\nCara paling ampuh untuk menghilangkan pola ini adalah **personal error log**. Ini bukan sekadar daftar kesalahan; ini alat diagnosis. Setiap kali guru, teman, atau Anda sendiri menemukan kesalahan, catat kalimat aslinya, perbaikannya, kategorinya, dan — yang paling penting — **mengapa** kesalahan itu terjadi (misalnya 'terjemahan langsung dari \"membahas tentang\"'). Setelah 20-30 entri, polanya akan terlihat jelas.\n\nError log hanya bekerja jika ditinjau secara rutin. Cara yang efektif: setiap minggu, pilih tiga entri yang paling sering muncul, tulis lima kalimat baru yang memakai bentuk yang benar, dan ucapkan kalimat itu dengan suara keras. Sebelum ujian, baca ulang log Anda — itu adalah daftar periksa paling relevan yang bisa Anda miliki, jauh lebih berguna daripada daftar umum dari internet.",
+    "coreConcept": "Personal error log entry = original sentence + correction + category + cause + new example.\n- Categories: FALSE FRIEND, WORD CHOICE, PREPOSITION, COLLOCATION, WORD FORM.\n- Common Indonesian-influenced errors: 'discuss about' → discuss; 'I am agree' → I agree; 'actual' (= current) → current/topical; 'depend of' → depend on; 'married with' → married to; 'borrow me' → lend me.\n- Review weekly: pick the top 3 recurring entries and produce 5 new correct sentences for each.",
+    "examples": [
+      {
+        "correct": "We discussed the proposal at length.",
+        "incorrect": "We discussed about the proposal at length.",
+        "reason": "'Discuss' adalah kata kerja transitif; tidak perlu 'about'. Interferensi dari 'membahas tentang'."
+      },
+      {
+        "correct": "This is a topical issue in Indonesia right now.",
+        "incorrect": "This is an actual issue in Indonesia right now.",
+        "reason": "'Actual' berarti 'nyata/sebenarnya', bukan 'aktual'. Gunakan 'topical', 'current', atau 'pressing'."
+      },
+      {
+        "correct": "Could you lend me your notes?",
+        "incorrect": "Could you borrow me your notes?",
+        "reason": "Bahasa Indonesia memakai 'pinjam' untuk keduanya. 'Lend' = meminjamkan; 'borrow' = meminjam dari."
+      },
+      {
+        "correct": "Success depends largely on the quality of teaching.",
+        "incorrect": "Success depends largely of the quality of teaching.",
+        "reason": "Preposition yang benar setelah 'depend' adalah 'on' (atau 'upon')."
+      },
+      {
+        "correct": "The main reason for the delay was a lack of funding.",
+        "incorrect": "The main reason of the delay was a lack of funding.",
+        "reason": "'Reason for' adalah pola yang benar. 'Alasan dari' mendorong pelajar memakai 'of'."
+      }
+    ],
+    "realWorldExample": "Seorang profesional Indonesia di perusahaan multinasional menulis kepada atasannya: 'I want to discuss about the actual condition of the project.' Atasannya memahami maksudnya, tetapi email itu terasa kurang matang. Setelah memakai error log selama dua bulan, ia menyadari tiga pola terbesarnya ('discuss about', 'actual', 'informations') dan semuanya hilang dari emailnya.",
+    "ieltsExample": "Dalam Speaking Part 3, kandidat band 7 sering berkata 'I am agree with this opinion because nowadays people more care about health.' Dua kesalahan terkait interferensi ('am agree', urutan 'more care') muncul dalam satu kalimat. Kandidat band 8+ mengatakan: 'I'd agree with that, largely because people seem to care much more about their health these days.'",
+    "tables": [
+      {
+        "title": "False friends dan terjemahan langsung yang sering muncul",
+        "headers": ["Ucapan pelajar Indonesia", "Makna yang dimaksud", "Bentuk yang tepat", "Catatan"],
+        "rows": [
+          ["an actual issue", "isu terkini", "a topical / current issue", "actual = sebenarnya"],
+          ["She is very sympathetic", "dia menyenangkan/simpatik", "She is very likeable / pleasant", "sympathetic = berempati"],
+          ["I am agree", "saya setuju", "I agree", "agree adalah verb, bukan adjective"],
+          ["open/close the light", "menyalakan/mematikan lampu", "turn on/off the light", "open/close untuk pintu, jendela"],
+          ["more prefer", "lebih suka", "prefer / would rather", "prefer sudah bermakna perbandingan"],
+          ["until now (untuk 'masih')", "sampai sekarang (masih)", "still / to this day", "until now menyiratkan sudah berubah"]
+        ]
+      },
+      {
+        "title": "Preposition yang sering salah",
+        "headers": ["Salah", "Benar", "Pemicu dari Bahasa Indonesia"],
+        "rows": [
+          ["discuss about", "discuss (sth) / a discussion about", "membahas tentang"],
+          ["married with", "married to", "menikah dengan"],
+          ["interested on", "interested in", "tertarik pada"],
+          ["the reason of", "the reason for", "alasan dari"],
+          ["consist from", "consist of", "terdiri dari"],
+          ["different with", "different from", "berbeda dengan"]
+        ]
+      },
+      {
+        "title": "Format personal error log",
+        "headers": ["Tanggal", "Kalimat asli", "Perbaikan", "Kategori", "Penyebab", "Kalimat baru"],
+        "rows": [
+          ["3 Mar", "We discussed about pollution.", "We discussed pollution.", "PREPOSITION", "terjemahan 'membahas tentang'", "The panel discussed the new tax."],
+          ["5 Mar", "It is an actual problem.", "It is a pressing problem.", "FALSE FRIEND", "'aktual' = terkini", "Housing is a pressing issue in big cities."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mencatat kesalahan tanpa penyebab: 'discuss about → discuss'.",
+        "correction": "Tambahkan kolom penyebab: 'terjemahan langsung dari \"membahas tentang\"'.",
+        "note": "Tanpa memahami penyebabnya, Anda hanya memperbaiki satu kalimat, bukan polanya. Kata lain dengan pola sama ('mention about', 'emphasise on') juga akan ikut terperbaiki jika penyebabnya dipahami."
+      },
+      {
+        "mistake": "'The price of houses in Jakarta is very expensive.'",
+        "correction": "Houses in Jakarta are very expensive. / House prices in Jakarta are very high.",
+        "note": "Dalam Bahasa Indonesia 'harganya mahal' wajar, tetapi dalam bahasa Inggris price itu 'high', sedangkan barangnya yang 'expensive'."
+      },
+      {
+        "mistake": "'Nowadays many people more care about the environment.'",
+        "correction": "Nowadays many people care more about the environment.",
+        "note": "Urutan 'lebih peduli' menjadi 'more care' adalah terjemahan kata per kata; dalam bahasa Inggris 'more' diletakkan setelah verb."
+      },
+      {
+        "mistake": "'I want to emphasise on the importance of education.'",
+        "correction": "I want to emphasise the importance of education. / I want to place emphasis on...",
+        "note": "Verb 'emphasise' transitif; 'on' hanya dipakai dengan noun 'emphasis'."
+      }
+    ],
+    "strategy": "1. Siapkan error log (spreadsheet atau buku catatan) dengan kolom: tanggal, kalimat asli, perbaikan, kategori, penyebab, kalimat baru.\n2. Isi dari tiga sumber: koreksi guru, rekaman Speaking yang ditranskripsi, dan pembacaan ulang esai sendiri.\n3. Setelah 20 entri, urutkan berdasarkan kategori dan frekuensi. Tandai 3 kesalahan teratas.\n4. Setiap minggu, tulis 5 kalimat baru untuk masing-masing dari 3 kesalahan teratas dan ucapkan dengan suara keras.\n5. Sebelum menulis esai latihan, baca ulang 3 entri teratas selama 1 menit sebagai 'pemanasan'.\n6. Hapus (atau tandai 'tuntas') entri yang tidak muncul lagi dalam tiga tulisan berturut-turut.",
+    "guidedPractice": [
+      {
+        "prompt": "Temukan dan perbaiki dua kesalahan: 'I am agree that the government should emphasise on vocational training.'",
+        "hint": "Satu kesalahan pada 'agree', satu pada preposition setelah 'emphasise'."
+      },
+      {
+        "prompt": "Pilih kata yang tepat: 'Can you (borrow / lend) me your charger for a minute?'",
+        "hint": "Siapa yang memberi barang? Subjek 'you' memberi kepada 'me'."
+      },
+      {
+        "prompt": "Tulis entri error log lengkap untuk kalimat: 'This city is different with my hometown.'",
+        "hint": "Isi semua kolom: perbaikan, kategori, penyebab, dan satu kalimat baru."
+      },
+      {
+        "prompt": "Ubah kalimat ini menjadi lebih alami: 'The price of the ticket is very cheap.'",
+        "hint": "Prices are 'low/high'; barangnya 'cheap/expensive'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat error log berisi minimal 10 entri dari tulisan dan rekaman Anda dua minggu terakhir.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Rekam jawaban Speaking Part 3 (3 pertanyaan, total 4 menit), transkripsikan, lalu cari semua kesalahan yang disebabkan interferensi Bahasa Indonesia dan masukkan ke log.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Analisis 30 entri log Anda: buat ringkasan persentase per kategori dan tulis rencana latihan 2 minggu untuk dua kategori terbesar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kesalahan kosakata pada tingkat lanjut biasanya berasal dari interferensi Bahasa Indonesia: false friends, word choice hasil terjemahan, dan preposition. Personal error log yang mencatat penyebab — bukan hanya perbaikan — dan ditinjau setiap minggu adalah cara paling efektif untuk menghapus pola ini secara permanen.",
+    "checklist": [
+      "Saya bisa mengenali minimal lima false friends Indonesia-Inggris",
+      "Saya tahu preposition yang benar untuk discuss, depend, married, interested, reason, dan different",
+      "Saya punya error log dengan kolom penyebab dan kalimat baru",
+      "Saya tahu tiga kesalahan kosakata pribadi saya yang paling sering",
+      "Saya meninjau error log setidaknya sekali seminggu"
+    ],
+    "applicationTask": "Tulis esai Task 2 (250 kata) tentang apakah kota besar sebaiknya membatasi pembangunan apartemen mewah. Serahkan kepada teman atau guru (atau periksa sendiri sehari kemudian). Masukkan semua kesalahan kosakata ke error log dengan kolom penyebab, lalu tulis ulang paragraf yang paling banyak mengandung kesalahan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-VOCAB-002-Q1",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"In the seminar, we discussed about the causes of urban flooding.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "In the seminar, we discussed the causes of urban flooding.",
+      "acceptedAnswers": ["In the seminar, we discussed the causes of urban flooding", "In the seminar we discussed the causes of urban flooding."],
+      "explanation": "'Discuss' adalah verb transitif, sehingga tidak memerlukan 'about'. Pola salah ini berasal dari 'membahas tentang'.",
+      "topics": ["cities-housing", "environment"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-VOCAB-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "A speaker wants to say that housing is a current, much-discussed issue. Which word fits best? 'Housing affordability is a highly ____ issue.'" },
+      "options": [
+        { "id": "A", "text": "actual" },
+        { "id": "B", "text": "topical" },
+        { "id": "C", "text": "factual" },
+        { "id": "D", "text": "eventual" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Topical' berarti sedang hangat dibicarakan. 'Actual' adalah false friend (artinya 'sebenarnya'), dan 'eventual' berarti 'pada akhirnya'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-VOCAB-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Her decision to study abroad was different ____ what her parents had expected.",
+        "instructions": "Isi dengan satu preposition."
+      },
+      "answerKey": "from",
+      "acceptedAnswers": ["to"],
+      "explanation": "'Different from' adalah bentuk standar (British English juga menerima 'different to'). 'Different with' adalah terjemahan dari 'berbeda dengan'.",
+      "wordLimit": 1,
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-VOCAB-002-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which sentence is natural and correct?" },
+      "options": [
+        { "id": "A", "text": "The price of rice is very expensive this year." },
+        { "id": "B", "text": "Rice prices are very high this year." },
+        { "id": "C", "text": "The price of rice is very costly this year." },
+        { "id": "D", "text": "Rice is very high price this year." }
+      ],
+      "answerKey": "B",
+      "explanation": "Price dideskripsikan 'high/low'; barangnya yang 'expensive/cheap'. Opsi A adalah terjemahan langsung dari 'harganya mahal'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-VOCAB-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix two errors: \"I am agree that young people nowadays more care about their appearance.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I agree that young people nowadays care more about their appearance.",
+      "acceptedAnswers": [
+        "I agree that young people nowadays care more about their appearance",
+        "I agree that nowadays young people care more about their appearance."
+      ],
+      "explanation": "'Agree' adalah verb (bukan 'am agree'), dan 'more' diletakkan setelah verb: 'care more about'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-VOCAB-002-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "According to the lesson, which column makes an error log most useful for removing a recurring pattern?" },
+      "options": [
+        { "id": "A", "text": "The date the error was found" },
+        { "id": "B", "text": "The cause of the error (e.g., direct translation)" },
+        { "id": "C", "text": "The band score of the essay" },
+        { "id": "D", "text": "The number of words in the sentence" }
+      ],
+      "answerKey": "B",
+      "explanation": "Memahami penyebab kesalahan memungkinkan Anda memperbaiki pola, bukan hanya satu kalimat.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-VOCAB-002-Q7",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Complete with the correct verb: \"Could you ____ me your dictionary? I left mine at home.\"",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "lend",
+      "explanation": "'Lend' = meminjamkan (memberi untuk sementara). 'Borrow' = meminjam dari seseorang. Keduanya 'pinjam' dalam Bahasa Indonesia.",
+      "wordLimit": 1,
+      "topics": ["education"],
+      "estimatedSeconds": 25
+    }
+  ]
+}

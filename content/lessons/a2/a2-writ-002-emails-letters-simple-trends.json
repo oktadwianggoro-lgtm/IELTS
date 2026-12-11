@@ -1,0 +1,248 @@
+{
+  "code": "A2-WRIT-002",
+  "coursePathCode": "PATH-A2",
+  "moduleCode": "A2-WRITING",
+  "title": "Email/Surat Sederhana (Informal vs Semi-formal) + Mendeskripsikan Tren Sederhana",
+  "level": "A2",
+  "skill": "WRITING",
+  "targetBandRange": "Band 3.5-4.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["A2-WRIT-001"],
+  "topics": ["workplace", "economy-business", "personal-information"],
+  "objectives": [
+    "Membedakan gaya email informal (untuk teman) dan semi-formal (untuk tetangga, guru, atasan yang dikenal)",
+    "Menulis pembukaan, tujuan, isi, dan penutup surat dengan frasa yang tepat",
+    "Mendeskripsikan tren sederhana dengan increase, decrease, rise, fall, stay the same",
+    "Menambahkan angka dan waktu dalam deskripsi tren (from… to…, by…)"
+  ],
+  "content": {
+    "explanationId": "Lesson ini menyiapkan dua keterampilan yang menjadi dasar **Writing Task 1**. Peserta General Training akan menulis **surat** (letter) kepada teman, tetangga, atau perusahaan. Peserta Academic akan **mendeskripsikan grafik**, yang intinya adalah menjelaskan perubahan (tren) data. Di level A2, kita mulai dari bentuk paling sederhana untuk keduanya.\n\n**Email/surat** selalu punya empat bagian: salam pembuka, alasan menulis, isi (biasanya 2-3 poin yang diminta soal), dan penutup. Yang membedakan adalah **gaya bahasa (tone)**:\n- **Informal** (untuk teman/keluarga): 'Hi Sam,' / 'Dear Sam,'; kalimat pendek, boleh memakai kontraksi (I'm, can't), frasa akrab ('How are you doing?', 'Can't wait to see you!'), penutup 'Best wishes,' / 'Love,' / 'See you soon,'.\n- **Semi-formal** (untuk orang yang Anda kenal namanya tetapi tidak akrab: tetangga, guru, manajer): 'Dear Mr Hall,' / 'Dear Ms Tan,'; lebih sopan, kontraksi dikurangi, frasa sopan ('I am writing to…', 'I would be grateful if…'), penutup 'Kind regards,' / 'Best regards,'.\nKesalahan paling umum adalah mencampur gaya: membuka dengan 'Dear Sir/Madam' lalu menulis 'Hey, what's up?'. Pilih satu gaya dan konsisten.\n\n**Mendeskripsikan tren** berarti menjelaskan bagaimana angka berubah dari waktu ke waktu. Ada dua pola kalimat yang harus Anda kuasai:\n- **Verb pattern**: The number of tourists **increased** from 2 million to 3 million between 2018 and 2022.\n- **Noun pattern**: There was **an increase** in the number of tourists from 2 million to 3 million.\nKata kerja naik: increase, rise, go up, grow. Kata kerja turun: decrease, fall, drop, go down, decline. Tidak berubah: stay the same, remain stable. Untuk grafik masa lalu, gunakan **past simple**: rose (bukan rised), fell (bukan falled), grew.\n\nPreposisi sangat penting: **from** (angka awal) **to** (angka akhir), **by** (besar perubahan), **in** (tahun), **between… and…** (rentang waktu). Contoh: 'Sales rose **by** 20% **from** 100 **to** 120 units **between** January **and** March.' Satu preposisi yang salah bisa mengubah makna angka.",
+    "coreConcept": "Email structure: greeting → reason for writing → main points → closing.\n- Informal: Hi/Dear + first name; contractions; Best wishes / See you soon.\n- Semi-formal: Dear Mr/Ms + surname; I am writing to…; I would be grateful if…; Kind regards.\n- Trends (verb): increase/rise/go up; decrease/fall/drop/go down; remain stable.\n- Trends (noun): There was an increase/a rise/a fall/a drop in…\n- Prepositions: from X to Y; by (amount of change); in (year); between A and B.\n- Past tense: rose, fell, grew, dropped, increased.",
+    "examples": [
+      {
+        "correct": "Dear Mr Hall, I am writing to ask if I could borrow your ladder this weekend.",
+        "incorrect": "Hey Mr Hall!! Gimme your ladder this weekend, ok?",
+        "reason": "Untuk tetangga yang tidak akrab dibutuhkan gaya semi-formal dan permintaan sopan."
+      },
+      {
+        "correct": "Hi Lisa, Thanks so much for your email! I'm really sorry I missed your party.",
+        "incorrect": "Dear Madam, I am writing to express my regret at being unable to attend your celebration.",
+        "reason": "Kepada teman dekat, gaya yang terlalu formal terdengar aneh dan dingin."
+      },
+      {
+        "correct": "The price of rice rose from 10,000 to 12,000 rupiah between 2020 and 2023.",
+        "incorrect": "The price of rice rised since 10,000 until 12,000 rupiah.",
+        "reason": "Past tense dari 'rise' adalah 'rose'. Preposisi untuk angka awal dan akhir adalah 'from… to…', bukan 'since… until…'."
+      },
+      {
+        "correct": "There was a sharp drop in car sales in 2020.",
+        "incorrect": "There was a sharp drop of car sales on 2020.",
+        "reason": "Pola noun memakai 'a drop in' + hal yang berubah, dan tahun memakai 'in'."
+      },
+      {
+        "correct": "The number of visitors increased by 500.",
+        "incorrect": "The number of visitors increased 500 people more.",
+        "reason": "'By' dipakai untuk menyatakan besar perubahan."
+      }
+    ],
+    "realWorldExample": "Email semi-formal kepada pemilik kos: 'Dear Mrs Wati, I am writing to let you know that the water heater in my room is not working. Could you please send someone to repair it this week? I would be grateful for your help. Kind regards, Andi.' Laporan sederhana di kantor: 'Our online orders rose from 150 in May to 210 in June, while shop sales remained stable.'",
+    "ieltsExample": "General Training Task 1 (contoh orisinal): 'Your neighbour is going to have a party. Write a letter to your neighbour. In your letter: explain who you are, say you will be away that weekend, ask them to look after your plants.' Academic Task 1 (contoh orisinal): sebuah tabel menunjukkan jumlah pengguna sepeda di sebuah kota 2019-2023. Kalimat A2 yang baik: 'The number of cyclists rose from 5,000 in 2019 to 9,000 in 2023.'",
+    "tables": [
+      {
+        "title": "Informal vs semi-formal",
+        "headers": ["Bagian", "Informal (teman)", "Semi-formal (tetangga, guru, manajer)"],
+        "rows": [
+          ["Salam", "Hi Tom, / Dear Tom,", "Dear Mr Brown, / Dear Ms Lee,"],
+          ["Pembuka", "How are you? Thanks for your email!", "I hope you are well. / I am writing to…"],
+          ["Meminta", "Can you…? / Could you…?", "Would it be possible to…? / I would be grateful if you could…"],
+          ["Minta maaf", "Sorry about…", "I apologise for… / I am sorry for…"],
+          ["Penutup isi", "Write back soon! / Can't wait to see you!", "I look forward to hearing from you."],
+          ["Salam penutup", "Best wishes, / Love, / Cheers,", "Kind regards, / Best regards,"]
+        ]
+      },
+      {
+        "title": "Bahasa tren",
+        "headers": ["Arah", "Verb (V1 → V2)", "Noun", "Contoh"],
+        "rows": [
+          ["Naik", "increase → increased; rise → rose; grow → grew; go up → went up", "an increase, a rise, growth", "Sales rose from 50 to 80."],
+          ["Turun", "decrease → decreased; fall → fell; drop → dropped; go down → went down", "a decrease, a fall, a drop", "There was a fall in prices."],
+          ["Tetap", "stay → stayed the same; remain → remained stable", "-", "The number remained stable at 40."],
+          ["Puncak", "reach a peak / peak at", "a peak", "Visitors peaked at 900 in July."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Dear Mr Hall, What's up? I wanna ask something.",
+        "correction": "Dear Mr Hall, I hope you are well. I am writing to ask a small favour.",
+        "note": "Mencampur gaya formal dan sangat informal. Pelajar Indonesia sering meniru gaya chat sehari-hari di surat semi-formal."
+      },
+      {
+        "mistake": "The number of students was increase in 2022.",
+        "correction": "The number of students increased in 2022.",
+        "note": "Pengaruh pola 'mengalami kenaikan' membuat pelajar menambah 'was'. 'Increase' adalah kata kerja aktif: cukup 'increased'."
+      },
+      {
+        "mistake": "The price rised / falled.",
+        "correction": "The price rose / fell.",
+        "note": "Rise dan fall adalah kata kerja tidak beraturan."
+      },
+      {
+        "mistake": "Dear Mr Andi Pratama, (memakai nama depan + nama belakang dengan Mr)",
+        "correction": "Dear Mr Pratama, (Mr/Ms + nama keluarga) atau Dear Andi, (informal).",
+        "note": "Di Indonesia orang sering dipanggil 'Pak Andi' dengan nama depan. Dalam bahasa Inggris, Mr/Ms diikuti nama belakang."
+      }
+    ],
+    "strategy": "Email/surat:\n1. Baca siapa penerimanya → tentukan gaya (informal atau semi-formal).\n2. Garis bawahi 3 poin yang diminta soal; buat satu paragraf untuk setiap poin.\n3. Kalimat pertama setelah salam menyatakan alasan menulis.\n4. Tutup dengan kalimat penutup dan salam yang sesuai gaya.\nTren:\n5. Identifikasi arah perubahan (naik, turun, tetap) dan angka awal-akhir.\n6. Tulis satu kalimat per tren dengan pola verb atau noun, lengkap dengan from/to/by dan tahun.\n7. Periksa bentuk past tense (rose, fell) dan preposisi.",
+    "guidedPractice": [
+      {
+        "prompt": "Penerima: teman sekelas lama. Pilih salam pembuka dan penutup yang tepat.",
+        "hint": "Informal: 'Hi Rina,' ... 'Best wishes,' atau 'See you soon,'."
+      },
+      {
+        "prompt": "Tulis kalimat tujuan untuk email ke manajer: Anda ingin cuti hari Jumat.",
+        "hint": "Contoh: 'I am writing to ask if I could take a day off this Friday.'"
+      },
+      {
+        "prompt": "Data: penjualan es krim 200 (Mei) → 350 (Juli). Tulis satu kalimat dengan pola verb.",
+        "hint": "Ice cream sales rose/increased from 200 in May to 350 in July."
+      },
+      {
+        "prompt": "Ubah ke pola noun: 'The number of buses fell in 2021.'",
+        "hint": "There was a fall in the number of buses in 2021."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis email informal 80-100 kata kepada teman untuk mengundangnya ke acara ulang tahun Anda (kapan, di mana, apa yang perlu dibawa).",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis email semi-formal 100-120 kata kepada tetangga: Anda akan merenovasi rumah minggu depan, minta maaf atas kebisingan, dan beri nomor telepon Anda.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Data: Jumlah pengguna perpustakaan kota — 2019: 4.000; 2020: 1.500; 2021: 2.500; 2022: 4.500. Tulis 4 kalimat yang menjelaskan tren tersebut.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis satu email semi-formal kepada guru kursus untuk melaporkan perkembangan nilai latihan Anda (mis. Listening naik dari 4.5 ke 5.5, Writing tetap di 5.0). Gabungkan gaya email dan bahasa tren dalam 120 kata.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Email informal memakai nama depan, kontraksi, dan penutup akrab; email semi-formal memakai Mr/Ms + nama keluarga, 'I am writing to…', dan 'Kind regards'. Untuk tren, gunakan increase/rise dan decrease/fall (past: rose, fell) dengan pola verb atau noun, serta preposisi from… to…, by, in, between… and….",
+    "checklist": [
+      "Saya bisa memilih gaya informal atau semi-formal berdasarkan penerima",
+      "Saya bisa menulis salam, kalimat tujuan, dan penutup yang konsisten",
+      "Saya bisa mendeskripsikan kenaikan, penurunan, dan kestabilan data",
+      "Saya memakai preposisi from/to/by/in dengan benar dalam kalimat tren"
+    ],
+    "applicationTask": "Lihat data pengeluaran bulanan Anda (atau buat data fiktif) selama 4 bulan untuk 2 kategori (mis. transportasi dan makanan). Tulis email informal 120 kata kepada saudara yang menceritakan bagaimana pengeluaran Anda naik atau turun, memakai minimal 4 kalimat tren."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A2-WRIT-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "You are writing to your new neighbour, Mr Carter, whom you have met only once. Which greeting is best?" },
+      "options": [
+        { "id": "A", "text": "Hey Carter!" },
+        { "id": "B", "text": "Dear Mr Carter," },
+        { "id": "C", "text": "Hi buddy," },
+        { "id": "D", "text": "To whom it may concern," }
+      ],
+      "answerKey": "B",
+      "explanation": "Tetangga yang belum akrab tetapi namanya diketahui → gaya semi-formal: 'Dear Mr + nama keluarga'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-WRIT-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which closing is most suitable for a semi-formal email to your manager?" },
+      "options": [
+        { "id": "A", "text": "Love," },
+        { "id": "B", "text": "Cheers mate," },
+        { "id": "C", "text": "Kind regards," },
+        { "id": "D", "text": "See ya!" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Kind regards' adalah penutup standar untuk email semi-formal. Opsi lain terlalu akrab.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-WRIT-002-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "The number of online shoppers ____ (rise) from 20 million to 35 million between 2018 and 2022.",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "rose",
+      "explanation": "Data masa lalu → past simple. 'Rise' tidak beraturan: rise → rose.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-WRIT-002-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Petrol prices increased ____ 15% last year.",
+        "instructions": "Tulis satu preposisi."
+      },
+      "answerKey": "by",
+      "explanation": "'By' dipakai untuk menyatakan besar perubahan (increased by 15%).",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-WRIT-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"The number of tourists was decrease in 2020.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The number of tourists decreased in 2020.",
+      "acceptedAnswers": ["The number of tourists decreased in 2020", "The number of tourists fell in 2020.", "There was a decrease in the number of tourists in 2020."],
+      "explanation": "'Decrease' dipakai sebagai kata kerja aktif: 'decreased', tanpa 'was'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-WRIT-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite with a noun: \"Bicycle sales fell in 2021.\" → There was a ____ in bicycle sales in 2021.",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "fall",
+      "acceptedAnswers": ["drop", "decrease", "decline"],
+      "explanation": "Pola noun: 'There was a fall/drop/decrease in + hal yang berubah'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-WRIT-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is the best opening for a semi-formal email asking for information?" },
+      "options": [
+        { "id": "A", "text": "I am writing to ask about the evening English classes." },
+        { "id": "B", "text": "Tell me about the evening English classes now." },
+        { "id": "C", "text": "What's up with the evening English classes?" },
+        { "id": "D", "text": "English classes evening I want information." }
+      ],
+      "answerKey": "A",
+      "explanation": "'I am writing to…' adalah cara standar dan sopan untuk menyatakan tujuan email semi-formal.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "code": "ENR-GRAM-001",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-GRAMMAR",
+  "title": "Error-Free Sentences: Menghapus Kesalahan Kecil yang Berulang",
+  "level": "C1_ENRICHMENT",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Mengenali empat sumber kesalahan kecil yang paling sering menahan skor di band 7: articles, subject-verb agreement pada subjek kompleks, countability kata benda abstrak, dan konsistensi tense",
+    "Menerapkan pengecekan sistematis agar mayoritas kalimat dalam satu tulisan atau jawaban lisan benar-benar bebas kesalahan",
+    "Membedakan kesalahan 'sistematis' (pola yang berulang) dari 'slip' (kelalaian sesekali) dan memprioritaskan yang pertama"
+  ],
+  "content": {
+    "explanationId": "Di band 7, penguji biasanya melihat bahwa Anda sudah memakai struktur kompleks dengan cukup sering, dan banyak kalimat Anda bebas kesalahan. Namun yang membedakan band 7 dari band 8-9 sering kali bukan struktur yang lebih 'canggih', melainkan **seberapa jarang kesalahan muncul**. Di band 8, sebagian besar kalimat harus benar-benar bersih; kesalahan yang tersisa hanya sesekali dan tidak sistematis. Di band 9, kesalahan hampir tidak terlihat dan, kalau ada, terasa seperti slip yang juga dilakukan penutur asli.\n\nMasalahnya, pelajar tingkat lanjut sering tidak sadar akan kesalahan kecil yang berulang. Empat sumber yang paling sering muncul pada penutur Indonesia adalah:\n- **Articles (a/an/the/zero article)** — Bahasa Indonesia tidak punya artikel, sehingga 'the' sering hilang atau berlebih, terutama pada kata benda abstrak dan nama institusi.\n- **Subject-verb agreement pada subjek kompleks** — ketika subjek panjang ('The rapid growth of cities in developing nations...'), kata kerja sering ikut kata benda terdekat, bukan kepala subjek.\n- **Countability kata benda abstrak** — 'research', 'evidence', 'advice', 'equipment', 'knowledge' tidak bisa dijamakkan, sedangkan 'a knowledge of' atau 'an understanding of' justru memakai artikel.\n- **Konsistensi tense** — berpindah dari past ke present tanpa alasan dalam satu paragraf, atau mencampur present perfect dengan penanda waktu lampau yang spesifik.\n\nKunci untuk naik ke band 8 adalah mengubah pengetahuan menjadi **kebiasaan pengecekan**. Anda sebenarnya sudah tahu semua aturan ini; yang perlu dilatih adalah radar untuk melihatnya di bawah tekanan waktu. Cara paling efektif adalah mengenali pola pribadi: kumpulkan tulisan Anda, tandai kesalahan, dan hitung kategori mana yang paling sering muncul. Biasanya dua kategori saja menyumbang lebih dari separuh kesalahan.\n\nPerlu dicatat: penguji tidak menghitung kesalahan satu per satu seperti kuis. Mereka menilai kesan keseluruhan — seberapa sering kalimat bebas kesalahan dan apakah kesalahan mengganggu komunikasi. Karena itu, lima artikel yang hilang dalam satu esai jauh lebih merusak daripada satu kesalahan yang muncul dalam struktur yang sangat kompleks. Prioritaskan kesalahan yang **sering dan mudah dicegah**.",
+    "coreConcept": "Band 8+ accuracy = the majority of sentences are completely error-free.\n- Articles: singular countable nouns need a determiner; abstract nouns used generally take zero article ('Education matters'), but specific reference takes 'the' ('the education of girls').\n- SVA: find the head noun of the subject and ignore intervening phrases ('The number of students who apply... IS rising').\n- Countability: research, evidence, advice, information, equipment, knowledge, progress, feedback are uncountable — use 'a piece of', 'some', 'much', or a countable alternative ('studies', 'findings').\n- Tense consistency: choose a time frame and only shift when the meaning requires it.",
+    "examples": [
+      {
+        "correct": "The proportion of graduates who find work within six months has fallen.",
+        "incorrect": "The proportion of graduates who find work within six months have fallen.",
+        "reason": "Kepala subjek adalah 'proportion' (tunggal), bukan 'graduates'. Kata kerja mengikuti kepala subjek: 'has fallen'."
+      },
+      {
+        "correct": "Recent research suggests that sleep affects memory consolidation.",
+        "incorrect": "Recent researches suggest that the sleep affects the memory consolidation.",
+        "reason": "'Research' tidak bisa dijamakkan; 'sleep' dan 'memory consolidation' di sini bersifat umum sehingga tanpa artikel."
+      },
+      {
+        "correct": "When the policy was introduced in 2015, few people expected that it would reshape the housing market.",
+        "incorrect": "When the policy was introduced in 2015, few people expect that it will reshape the housing market.",
+        "reason": "Kerangka waktu lampau ('was introduced in 2015') harus dijaga: 'expected' dan 'would'."
+      },
+      {
+        "correct": "Governments have a responsibility to provide a basic standard of healthcare.",
+        "incorrect": "Government has responsibility to provide basic standard of healthcare.",
+        "reason": "Kata benda tunggal yang dapat dihitung ('government', 'responsibility', 'standard' dalam pola ini) membutuhkan artikel atau bentuk jamak."
+      },
+      {
+        "correct": "Neither the teachers nor the principal was informed of the change.",
+        "incorrect": "Neither the teachers nor the principal were informed of the change.",
+        "reason": "Dengan 'neither... nor', kata kerja mengikuti subjek yang paling dekat ('the principal' = tunggal). Dalam gaya formal, 'was' lebih tepat."
+      }
+    ],
+    "realWorldExample": "Seorang analis kebijakan menulis laporan: 'The data show that the number of applicants has doubled.' Editor tidak mengoreksinya karena dalam bahasa formal 'data' boleh diperlakukan jamak, dan 'the number of' selalu tunggal. Ketelitian semacam ini yang membuat tulisan terasa profesional dan tidak mengalihkan perhatian pembaca.",
+    "ieltsExample": "Dalam Writing Task 2, kalimat seperti 'The growing reliance on private cars in many cities are causing serious congestion' terlihat 'canggih' tetapi mengandung kesalahan SVA ('reliance... is'). Jika pola seperti ini muncul tiga atau empat kali dalam satu esai, skor Grammatical Range and Accuracy cenderung tertahan di 7 meskipun variasi strukturnya bagus.",
+    "tables": [
+      {
+        "title": "Empat sumber kesalahan berulang dan cara memeriksanya",
+        "headers": ["Kategori", "Contoh salah", "Perbaikan", "Pertanyaan cek cepat"],
+        "rows": [
+          ["Articles", "Internet has changed way we work.", "The internet has changed the way we work.", "Apakah kata benda tunggal ini butuh a/the? Apakah rujukannya spesifik?"],
+          ["SVA subjek kompleks", "The impact of these policies on families are unclear.", "The impact of these policies on families is unclear.", "Apa kepala subjeknya? Coret semua frasa 'of...' dan 'who/which...'."],
+          ["Countability abstrak", "She gave me many useful advices.", "She gave me a lot of useful advice.", "Apakah kata ini uncountable? Gunakan much/little/a piece of."],
+          ["Konsistensi tense", "In 1990 most people use landlines.", "In 1990 most people used landlines.", "Apa kerangka waktu paragraf ini? Apakah ada alasan untuk berpindah?"],
+          ["Present perfect vs past", "Prices have risen sharply in 2020.", "Prices rose sharply in 2020.", "Ada penanda waktu lampau yang selesai? Gunakan past simple."]
+        ]
+      },
+      {
+        "title": "Kata benda abstrak yang sering disalahgunakan",
+        "headers": ["Uncountable", "Bentuk yang benar", "Alternatif countable"],
+        "rows": [
+          ["research", "much research, a body of research", "studies, investigations"],
+          ["evidence", "little evidence, a piece of evidence", "findings, indications"],
+          ["knowledge", "a good knowledge of (dengan 'a' + of)", "skills, insights"],
+          ["progress", "considerable progress", "advances, improvements"],
+          ["feedback", "some feedback", "comments, suggestions"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menghilangkan 'the' sebelum kata benda yang sudah spesifik: 'Quality of education in rural areas is low.'",
+        "correction": "The quality of education in rural areas is low.",
+        "note": "Pola 'the + noun + of' hampir selalu butuh 'the' karena frasa 'of' membuat rujukannya spesifik. Interferensi dari Bahasa Indonesia yang tidak memiliki artikel."
+      },
+      {
+        "mistake": "Menjamakkan kata benda uncountable karena dalam Bahasa Indonesia bisa diulang: 'informations', 'equipments', 'researches'.",
+        "correction": "information, equipment, research (atau 'studies')",
+        "note": "Bahasa Indonesia menandai jamak dengan pengulangan pada hampir semua kata, sehingga intuisi countability perlu dilatih kata per kata."
+      },
+      {
+        "mistake": "Kata kerja mengikuti kata benda terdekat: 'One of the main reasons are...'",
+        "correction": "One of the main reasons is...",
+        "note": "Kepala subjek adalah 'one'. Kesalahan ini sangat umum bahkan di band 7, dan penguji cepat menyadarinya."
+      },
+      {
+        "mistake": "Berpindah tense di tengah narasi Speaking Part 2: 'Last year I went to Bali and I meet my old friend there.'",
+        "correction": "Last year I went to Bali and I met my old friend there.",
+        "note": "Bahasa Indonesia tidak mengubah bentuk kata kerja untuk waktu, sehingga saat fokus pada isi, penanda past sering hilang."
+      }
+    ],
+    "strategy": "1. Kumpulkan 3-4 tulisan atau transkrip jawaban lisan Anda yang terbaru.\n2. Tandai setiap kesalahan dan beri label kategori (ART, SVA, COUNT, TENSE, lainnya).\n3. Hitung frekuensi tiap kategori; pilih dua kategori teratas sebagai 'target pribadi'.\n4. Saat menulis, lakukan pengecekan cepat khusus untuk dua kategori itu: misalnya, garis bawahi setiap subjek panjang dan cari kepalanya.\n5. Dalam lima menit terakhir Writing, baca esai sekali hanya untuk mencari dua kategori target, bukan semuanya sekaligus.\n6. Ulangi audit setiap dua minggu untuk melihat apakah pola sudah hilang.",
+    "guidedPractice": [
+      {
+        "prompt": "Perbaiki kalimat ini: 'The amount of plastic waste that end up in the oceans are increasing every year.'",
+        "hint": "Ada dua kata kerja. Untuk masing-masing, tentukan kepala subjeknya: 'waste' dan 'amount'."
+      },
+      {
+        "prompt": "Tentukan apakah perlu artikel: '___ unemployment among young people is ___ serious issue in ___ many countries.'",
+        "hint": "Kata benda abstrak umum tanpa artikel; 'issue' tunggal countable; 'many countries' tidak perlu artikel."
+      },
+      {
+        "prompt": "Perbaiki kalimat ini dengan menjaga kerangka waktu: 'When I was a child, my grandmother tells me stories every night, and I have always fallen asleep before the end.'",
+        "hint": "Kebiasaan di masa lalu: 'used to tell' atau 'told', lalu 'always fell asleep'."
+      },
+      {
+        "prompt": "Ubah 'many evidences' menjadi dua alternatif yang benar dan alami.",
+        "hint": "Satu dengan 'evidence' sebagai uncountable, satu dengan kata countable lain."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil satu paragraf esai lama Anda. Tandai semua subjek yang terdiri dari lebih dari empat kata dan periksa SVA-nya.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis paragraf 120 kata tentang perubahan cara orang berbelanja dalam 20 tahun terakhir. Gunakan minimal tiga subjek kompleks dan dua kata benda uncountable. Lalu periksa sendiri.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban Speaking Part 2 tentang pengalaman di masa lalu (2 menit), transkripsikan, lalu hitung berapa kali tense berpindah tanpa alasan.",
+        "difficulty": "hard"
+      },
+      {
+        "prompt": "Buat 'error audit' dari tiga esai Anda dalam tabel: kategori, jumlah, contoh, perbaikan. Tentukan dua target pribadi.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Untuk mencapai band 8-9, tujuan utamanya bukan menambah struktur rumit, melainkan membuat mayoritas kalimat benar-benar bersih. Fokuskan pengecekan pada pola pribadi yang berulang — biasanya articles, SVA pada subjek panjang, countability kata benda abstrak, dan konsistensi tense.",
+    "checklist": [
+      "Saya bisa menemukan kepala subjek dalam subjek yang panjang dan menyesuaikan kata kerjanya",
+      "Saya bisa memutuskan kapan kata benda abstrak memakai 'the', 'a', atau tanpa artikel",
+      "Saya hafal kata benda uncountable yang sering muncul di tulisan akademik dan alternatif countable-nya",
+      "Saya bisa menjaga kerangka waktu tetap konsisten dalam satu paragraf atau cerita",
+      "Saya sudah tahu dua kategori kesalahan pribadi saya yang paling sering"
+    ],
+    "applicationTask": "Tulis esai Task 2 lengkap (250-280 kata) tentang apakah pemerintah sebaiknya membatasi penggunaan mobil pribadi di pusat kota. Setelah selesai, lakukan dua kali pembacaan terpisah: pertama hanya untuk articles dan countability, kedua hanya untuk SVA dan tense. Catat berapa kesalahan yang Anda temukan di setiap pembacaan."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-GRAM-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the sentence that is completely error-free." },
+      "options": [
+        { "id": "A", "text": "The growing number of tourists visiting the island are damaging the coral reefs." },
+        { "id": "B", "text": "The growing number of tourists visiting the island is damaging the coral reefs." },
+        { "id": "C", "text": "Growing number of tourists visiting the island is damaging coral reefs." },
+        { "id": "D", "text": "The growing numbers of tourist visiting the island is damaging the coral reefs." }
+      ],
+      "answerKey": "B",
+      "explanation": "Kepala subjek 'the number' bersifat tunggal sehingga memakai 'is'. Opsi C kehilangan artikel, opsi D salah pada 'tourist' dan 'numbers... is'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-001-Q2",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"There is now a large body of researches showing that exercise improves concentration.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "There is now a large body of research showing that exercise improves concentration.",
+      "acceptedAnswers": [
+        "There is now a large body of research showing that exercise improves concentration",
+        "There are now many studies showing that exercise improves concentration."
+      ],
+      "explanation": "'Research' adalah kata benda uncountable; 'a body of research' sudah menunjukkan jumlah yang besar tanpa perlu bentuk jamak.",
+      "topics": ["health", "science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-GRAM-001-Q3",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "One of the factors that ____ (contribute) to the decline in reading habits is the availability of short-form video.",
+        "instructions": "Isi dengan bentuk kata kerja yang tepat."
+      },
+      "answerKey": "contribute",
+      "explanation": "Kata kerja dalam relative clause mengikuti antecedent 'factors' (jamak), sehingga 'contribute'. Kata kerja utama 'is' mengikuti 'one'. Ini jebakan klasik di band 7-8.",
+      "topics": ["media", "society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-GRAM-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence uses articles correctly?" },
+      "options": [
+        { "id": "A", "text": "The education is the key to reducing the poverty." },
+        { "id": "B", "text": "Education is the key to reducing poverty." },
+        { "id": "C", "text": "Education is key to reducing the poverty in general." },
+        { "id": "D", "text": "An education is a key to reducing a poverty." }
+      ],
+      "answerKey": "B",
+      "explanation": "'Education' dan 'poverty' dipakai secara umum sehingga tanpa artikel; 'the key' spesifik (kunci utama). Pola ini sangat umum di esai Task 2.",
+      "topics": ["education", "economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-001-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the tense error: \"Unemployment has peaked in 2009 and then fell steadily.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Unemployment peaked in 2009 and then fell steadily.",
+      "acceptedAnswers": ["Unemployment peaked in 2009 and then fell steadily"],
+      "explanation": "Penanda waktu lampau yang spesifik ('in 2009') membutuhkan past simple, bukan present perfect.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-001-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite without changing the meaning, using 'information' instead of 'facts': \"The leaflet contains many useful facts about recycling.\"",
+        "instructions": "Pastikan countability kata benda benar."
+      },
+      "answerKey": "The leaflet contains a lot of useful information about recycling.",
+      "acceptedAnswers": [
+        "The leaflet contains a lot of useful information about recycling",
+        "The leaflet contains much useful information about recycling.",
+        "The leaflet contains plenty of useful information about recycling."
+      ],
+      "explanation": "'Information' uncountable, sehingga tidak bisa memakai 'many'. Gunakan 'a lot of', 'plenty of', atau 'much'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-GRAM-001-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Statement: At band 8 and above, the main difference from band 7 is usually how rarely errors occur rather than how many complex structures are used.",
+        "instructions": "Berdasarkan isi lesson, jawab TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Lesson menjelaskan bahwa band 7 sudah memakai struktur kompleks; pembeda utama ke band 8-9 adalah proporsi kalimat yang bebas kesalahan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    }
+  ]
+}

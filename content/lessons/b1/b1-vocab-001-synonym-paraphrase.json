@@ -1,0 +1,253 @@
+{
+  "code": "B1-VOCAB-001",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-VOCABULARY",
+  "title": "Synonym & Paraphrase: Education, Technology, Health",
+  "level": "B1",
+  "skill": "VOCABULARY",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 35,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["education", "technology", "health", "test-strategy"],
+  "objectives": [
+    "Memahami mengapa IELTS selalu menguji kemampuan paraphrase di keempat skill",
+    "Menguasai 3 teknik paraphrase dasar: sinonim, perubahan word form, dan perubahan struktur",
+    "Menambah kosakata tema education, technology, dan health beserta sinonimnya",
+    "Menghindari sinonim yang 'salah konteks' atau terlalu dipaksakan"
+  ],
+  "content": {
+    "explanationId": "Paraphrase artinya mengungkapkan ide yang sama dengan kata-kata berbeda. Ini adalah 'jantung' IELTS. Di Listening dan Reading, soal hampir tidak pernah memakai kata yang sama persis dengan audio atau teks. Soal mungkin menulis 'children', sementara teks menulis 'young people under 12'. Jika Anda hanya mencari kata yang sama (word matching), Anda akan sering tertipu. Di Writing dan Speaking, mengulang kata dari soal secara terus-menerus menunjukkan kosakata terbatas dan menurunkan skor Lexical Resource.\n\nMengapa IELTS dirancang seperti ini? Karena tes ini mengukur pemahaman, bukan kemampuan mencocokkan huruf. Seseorang yang benar-benar paham bahasa Inggris bisa mengenali bahwa 'a rise in obesity' dan 'more people are becoming overweight' membicarakan hal yang sama. Itulah kemampuan yang dibutuhkan di kampus atau tempat kerja berbahasa Inggris.\n\nAda tiga teknik paraphrase dasar yang bisa Anda kuasai di level B1:\n1. **Sinonim**: ganti kata dengan kata lain yang maknanya sama dalam konteks itu. 'important' → 'essential', 'students' → 'learners'.\n2. **Ubah word form**: ganti kelas kata. 'Technology has developed rapidly' → 'There has been rapid development in technology'.\n3. **Ubah struktur kalimat**: aktif ke pasif, atau ubah urutan ide. 'Many people use smartphones' → 'Smartphones are used by many people'.\nParaphrase terbaik biasanya menggabungkan dua atau tiga teknik sekaligus.\n\nHati-hati: tidak semua sinonim di kamus bisa saling menggantikan. 'Big problem' bisa menjadi 'serious problem' atau 'major problem', tetapi tidak 'huge trouble' dalam tulisan akademik. Kata 'sick' dan 'ill' mirip, tetapi 'illness' lebih umum untuk penyakit jangka panjang. Kata teknis seperti 'internet', 'vaccine', atau 'university' biasanya tidak perlu diganti; memaksakan sinonim justru bisa membuat makna kabur. Prinsipnya: lebih baik paraphrase sederhana yang akurat daripada sinonim 'canggih' yang salah.\n\nDalam lesson ini Anda akan membangun bank sinonim untuk tiga tema yang paling sering muncul di IELTS: education, technology, dan health. Belajarlah dalam bentuk frasa, bukan kata tunggal, misalnya 'acquire knowledge', 'rapid technological advances', 'maintain a healthy lifestyle'. Frasa lebih mudah dipakai dengan benar daripada kata yang berdiri sendiri."
+,
+    "coreConcept": "Paraphrase = same meaning, different words.\n- Technique 1 — Synonyms: important → essential/crucial; students → learners; help → assist.\n- Technique 2 — Word form: 'Prices increased sharply' → 'There was a sharp increase in prices.'\n- Technique 3 — Structure: active ↔ passive, clause order, 'because' ↔ 'due to'.\n- Combine techniques for stronger paraphrases.\n- Keep technical terms and proper nouns; change only what can be changed accurately.\n- In Listening/Reading, expect the question to paraphrase the text; listen/read for MEANING, not identical words.",
+    "examples": [
+      {
+        "correct": "Original: 'Children should learn to code at school.' Paraphrase: 'Programming ought to be taught to young learners in schools.'",
+        "incorrect": "Paraphrase: 'Kids should learn to code at school.'",
+        "reason": "Paraphrase yang baik mengubah lebih dari satu kata dan strukturnya (aktif ke pasif). Hanya mengganti satu kata informal ('kids') tidak cukup dan nadanya kurang akademik."
+      },
+      {
+        "correct": "Many people suffer from stress-related illnesses.",
+        "incorrect": "Many people suffer from stress-related sickness diseases.",
+        "reason": "Menumpuk sinonim (sickness diseases) membuat kalimat aneh. Pilih satu kata yang tepat."
+      },
+      {
+        "correct": "The government should invest more in healthcare.",
+        "incorrect": "The government should invest more in health-looking-after.",
+        "reason": "Jangan menciptakan 'sinonim' sendiri. 'Healthcare' adalah istilah baku yang tidak perlu diganti."
+      },
+      {
+        "correct": "Online learning has become increasingly popular. → Distance education is now far more common than before.",
+        "incorrect": "Online learning has become increasingly popular. → Online learning has become very popular.",
+        "reason": "Paraphrase kedua hampir identik dengan aslinya. Paraphrase pertama mengganti kata kunci (online learning → distance education, popular → common) dan struktur."
+      }
+    ],
+    "realWorldExample": "Ketika menulis tugas kuliah, Anda wajib memparafrasekan sumber agar tidak dianggap plagiarisme. Misalnya sumber menulis 'Lack of sleep reduces students' academic performance.' Anda bisa menulis 'Learners who do not get enough rest tend to achieve lower grades.'",
+    "ieltsExample": "Reading: teks menulis 'Doctors have noticed a sharp rise in the number of young adults with back pain caused by long hours at computers.' Soal TRUE/FALSE/NOT GIVEN menulis 'Back problems among young people have increased because of screen use.' Jawabannya TRUE karena 'sharp rise' = 'increased', 'young adults' = 'young people', 'long hours at computers' = 'screen use'. Writing Task 2: soal 'Some people think technology has made children less active' bisa Anda parafrasekan di introduction menjadi 'It is often argued that modern devices have reduced the amount of physical activity young people do.'",
+    "tables": [
+      {
+        "title": "Bank Sinonim: Education",
+        "headers": ["Kata dasar", "Sinonim / paraphrase", "Arti", "Contoh frasa"],
+        "rows": [
+          ["students", "learners, pupils (sekolah), undergraduates (kuliah)", "siswa/pelajar", "young learners"],
+          ["teacher", "educator, instructor, tutor, lecturer (kampus)", "pengajar", "qualified educators"],
+          ["learn", "acquire knowledge, gain skills, study", "belajar", "acquire practical skills"],
+          ["school subjects", "curriculum, courses, disciplines", "mata pelajaran", "a broad curriculum"],
+          ["exam", "test, assessment, examination", "ujian", "formal assessment"]
+        ]
+      },
+      {
+        "title": "Bank Sinonim: Technology",
+        "headers": ["Kata dasar", "Sinonim / paraphrase", "Arti", "Contoh frasa"],
+        "rows": [
+          ["technology", "modern devices, digital tools, gadgets (informal)", "teknologi", "digital tools in the classroom"],
+          ["develop quickly", "advance rapidly, progress fast", "berkembang cepat", "rapid technological advances"],
+          ["use the internet", "go online, be connected, browse the web", "memakai internet", "spend hours online"],
+          ["computer skills", "digital literacy, IT skills", "kemampuan komputer", "basic digital literacy"],
+          ["new invention", "innovation, breakthrough", "penemuan baru", "a major breakthrough"]
+        ]
+      },
+      {
+        "title": "Bank Sinonim: Health",
+        "headers": ["Kata dasar", "Sinonim / paraphrase", "Arti", "Contoh frasa"],
+        "rows": [
+          ["healthy", "fit, in good shape, well", "sehat", "maintain a healthy lifestyle"],
+          ["disease", "illness, medical condition, health problem", "penyakit", "chronic medical conditions"],
+          ["fat / overweight", "obese, obesity (noun)", "kegemukan", "rising obesity rates"],
+          ["exercise", "physical activity, working out", "olahraga", "regular physical activity"],
+          ["doctor", "medical professional, GP, physician", "dokter", "consult a medical professional"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Mengganti setiap kata dengan sinonim dari kamus: 'Technology has made our life easy' → 'Machinery has crafted our existence facile.'",
+        "correction": "Technology has made our lives more convenient.",
+        "note": "Sinonim kamus sering tidak cocok konteks. Ganti hanya kata yang Anda yakin maknanya dan collocation-nya."
+      },
+      {
+        "mistake": "Menyalin kalimat soal Writing Task 2 secara utuh di introduction.",
+        "correction": "Parafrasekan soal dengan minimal dua teknik (sinonim + struktur).",
+        "note": "Kalimat yang disalin dari soal tidak dihitung dalam jumlah kata dan tidak menunjukkan kemampuan kosakata Anda."
+      },
+      {
+        "mistake": "Di Reading, mencari kata yang persis sama lalu langsung memilih jawaban.",
+        "correction": "Temukan bagian teks yang maknanya sama, lalu baca kalimat itu dengan teliti.",
+        "note": "Kata yang sama persis sering justru menjadi jebakan (distractor); jawaban yang benar biasanya diparafrasekan."
+      },
+      {
+        "mistake": "The government should give more attention for health. → 'The government should give more focus for health.'",
+        "correction": "The government should pay more attention to public health.",
+        "note": "Collocation 'pay attention to' tidak bisa diganti sembarangan. Paraphrase harus tetap memakai collocation yang benar."
+      }
+    ],
+    "strategy": "1. Garis bawahi kata kunci dalam kalimat (noun, verb, adjective utama).\n2. Tentukan kata yang bisa diganti dan kata teknis yang sebaiknya dipertahankan.\n3. Terapkan minimal dua teknik: sinonim + word form, atau sinonim + struktur.\n4. Baca ulang: apakah maknanya tetap sama, dan apakah collocation-nya alami?\n5. Untuk Listening/Reading: sebelum audio diputar atau sebelum scanning, tebak 2-3 kemungkinan paraphrase untuk kata kunci di soal.\n6. Simpan sinonim dalam bentuk frasa di buku kosakata, dikelompokkan per tema.",
+    "guidedPractice": [
+      {
+        "prompt": "Parafrasekan: 'Many students use their phones in class.'",
+        "hint": "Coba: students → learners; use their phones → are on their mobile devices; ubah struktur bila bisa."
+      },
+      {
+        "prompt": "Ubah word form: 'Obesity has increased dramatically.' → 'There has been...'",
+        "hint": "increased (verb) → increase (noun); dramatically (adverb) → dramatic (adjective)."
+      },
+      {
+        "prompt": "Temukan paraphrase: teks 'Physical activity lowers the risk of heart disease.' Soal: 'Exercise can reduce the chance of ____ problems.'",
+        "hint": "Physical activity = exercise; lowers = reduce; risk = chance. Kata yang hilang berhubungan dengan 'heart'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Parafrasekan 5 kalimat: 'Teachers are important.', 'Technology changes fast.', 'Junk food is bad for children.', 'Online courses are cheap.', 'Doctors work long hours.'",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Parafrasekan soal Writing berikut dengan dua cara berbeda: 'Some people believe that computers will replace teachers in the future.'",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf 100 kata tentang dampak media sosial terhadap kesehatan mental remaja tanpa mengulang kata 'social media', 'young people', dan 'health' lebih dari sekali masing-masing.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "IELTS menguji pemahaman makna, bukan pencocokan kata, sehingga paraphrase muncul di keempat skill. Gunakan sinonim, perubahan word form, dan perubahan struktur, idealnya digabungkan. Pertahankan istilah teknis dan selalu cek collocation agar paraphrase tetap akurat dan alami.",
+    "checklist": [
+      "Saya bisa menjelaskan mengapa IELTS selalu memakai paraphrase",
+      "Saya bisa memparafrasekan kalimat dengan minimal dua teknik",
+      "Saya punya bank sinonim untuk tema education, technology, dan health",
+      "Saya bisa mengenali paraphrase antara soal dan teks di Reading/Listening"
+    ],
+    "applicationTask": "Pilih satu artikel berita pendek berbahasa Inggris tentang pendidikan, teknologi, atau kesehatan. Ambil 5 kalimat, lalu parafrasekan masing-masing. Tandai teknik yang Anda pakai (S = sinonim, W = word form, St = struktur) dan masukkan semua sinonim baru ke bank kosakata Anda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-VOCAB-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which is the best paraphrase of: \"Regular exercise improves mental health.\"" },
+      "options": [
+        { "id": "A", "text": "Regular exercise improves mental health a lot." },
+        { "id": "B", "text": "Being physically active on a regular basis is good for the mind." },
+        { "id": "C", "text": "Exercise sometimes makes people mentally ill." },
+        { "id": "D", "text": "Regular exercises improve mental healths." }
+      ],
+      "answerKey": "B",
+      "explanation": "B mengganti kata kunci (exercise → being physically active; regular → on a regular basis; mental health → the mind) tanpa mengubah makna. A hampir identik, C mengubah makna, D salah grammar.",
+      "topics": ["health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-VOCAB-001-Q2",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which word or phrase is the closest synonym of 'learners' in an academic essay?" },
+      "options": [
+        { "id": "A", "text": "students" },
+        { "id": "B", "text": "kids" },
+        { "id": "C", "text": "teachers" },
+        { "id": "D", "text": "graduates" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Learners' = 'students'. 'Kids' terlalu informal, 'teachers' berlawanan peran, 'graduates' berarti orang yang sudah lulus.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-VOCAB-001-Q3",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: Hospitals in the region now have more staff than before.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks.",
+        "context": "Over the past five years, the number of medical professionals working in hospitals across the region has doubled, although many clinics in rural areas still struggle to find qualified nurses."
+      },
+      "answerKey": "TRUE",
+      "explanation": "'The number of medical professionals ... has doubled' adalah paraphrase dari 'more staff than before'. Maknanya sama, jadi TRUE.",
+      "evidence": "'the number of medical professionals working in hospitals across the region has doubled'",
+      "topics": ["health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-VOCAB-001-Q4",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Paraphrase by changing the word form: \"Technology has advanced rapidly.\"",
+        "instructions": "Mulai dengan 'There have been...'."
+      },
+      "answerKey": "There have been rapid advances in technology.",
+      "acceptedAnswers": ["There have been rapid advances in technology", "There have been rapid technological advances.", "There have been rapid technological advances"],
+      "explanation": "Verb 'advanced' → noun 'advances'; adverb 'rapidly' → adjective 'rapid'. Struktur 'There have been + noun' menunjukkan teknik perubahan word form.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-VOCAB-001-Q5",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Original: \"Many adults are overweight.\" Paraphrase: \"____ is a growing problem among adults.\"",
+        "instructions": "Tulis satu kata (noun)."
+      },
+      "answerKey": "Obesity",
+      "acceptedAnswers": ["obesity"],
+      "explanation": "'Overweight' (adjective) diparafrasekan menjadi noun 'obesity' sebagai subjek kalimat.",
+      "topics": ["health"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-VOCAB-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the text. Which phrase in the text is a paraphrase of 'cannot use computers well'?",
+        "context": "A recent survey found that a third of older workers lack basic digital literacy, which makes it difficult for them to adapt to new office systems."
+      },
+      "options": [
+        { "id": "A", "text": "a recent survey" },
+        { "id": "B", "text": "older workers" },
+        { "id": "C", "text": "lack basic digital literacy" },
+        { "id": "D", "text": "new office systems" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Lack basic digital literacy' berarti tidak memiliki kemampuan dasar memakai perangkat digital, yaitu paraphrase dari 'cannot use computers well'.",
+      "topics": ["technology", "workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-VOCAB-001-Q7",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the unnatural paraphrase: \"Governments should give more focus for public health.\"",
+        "instructions": "Tulis kalimat yang alami dengan collocation yang benar."
+      },
+      "answerKey": "Governments should pay more attention to public health.",
+      "acceptedAnswers": ["Governments should focus more on public health.", "Governments should pay more attention to public health", "Governments should focus more on public health"],
+      "explanation": "Collocation yang benar adalah 'pay attention to' atau 'focus on'. 'Give focus for' tidak alami dalam bahasa Inggris.",
+      "topics": ["health", "government-law"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

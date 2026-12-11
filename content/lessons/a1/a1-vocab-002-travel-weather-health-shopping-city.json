@@ -1,0 +1,248 @@
+{
+  "code": "A1-VOCAB-002",
+  "coursePathCode": "PATH-A1",
+  "moduleCode": "A1-VOCABULARY",
+  "title": "Kosakata Travel, Cuaca, Kesehatan, Belanja, dan Kota + Word Stress Dasar",
+  "level": "A1",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 35,
+  "order": 1,
+  "prerequisites": ["A1-VOCAB-001"],
+  "topics": ["travel-tourism", "health", "cities-housing", "everyday-services"],
+  "objectives": [
+    "Menguasai kosakata dasar travel, cuaca, kesehatan, belanja, dan kota",
+    "Membentuk kata sifat cuaca dari kata benda (sun → sunny, rain → rainy)",
+    "Memakai pola 'I have a + sakit' untuk keluhan kesehatan",
+    "Mengenali dan mengucapkan word stress (tekanan suku kata) pada kata umum"
+  ],
+  "content": {
+    "explanationId": "Lesson ini melanjutkan kosakata A1 dengan lima topik sehari-hari yang sangat sering muncul di IELTS Listening Section 1-2 dan Speaking Part 1: bepergian (travel), cuaca (weather), kesehatan (health), belanja (shopping), dan kota (city). Kata-kata di topik ini muncul saat Anda memesan tiket, menanyakan harga, menjelaskan cuaca di kota Anda, atau bercerita tentang tempat tinggal.\n\n**Cuaca** punya pola sederhana: kata benda + -y menjadi kata sifat. Sun → sunny, rain → rainy, cloud → cloudy, wind → windy, fog → foggy. Kalimatnya memakai 'It is ...': 'It is rainy today.' Untuk suhu: hot, warm, cool, cold. Ingat, kita berkata 'It is hot', bukan 'The weather is hot day'.\n\n**Kesehatan** memakai pola 'I have a + keluhan': I have a headache (sakit kepala), a toothache (sakit gigi), a stomachache (sakit perut), a cold (pilek), a fever (demam), a cough (batuk). Bahasa Indonesia berkata 'Saya sakit kepala' tanpa kata kerja, sehingga pelajar sering lupa 'have'. Untuk travel dan belanja, kenali kata seperti ticket, single/return ticket, platform, luggage, passport; serta price, cheap, expensive, discount, receipt, cash, card. Untuk kota: hospital, post office, bus station, shopping centre, library, park, traffic, crowded, quiet.\n\n**Word stress** adalah suku kata yang diucapkan lebih keras, lebih panjang, dan sedikit lebih tinggi. Bahasa Indonesia cenderung datar, tetapi bahasa Inggris tidak. Contoh: HOS-pi-tal (bukan hos-PI-tal), HO-tel → ho-TEL, BA-na-na → ba-NA-na, PHO-to-graph tetapi pho-TO-gra-pher. Salah tekanan bisa membuat pendengar sulit memahami kata yang sebenarnya Anda kenal. Kamus selalu menandai tekanan dengan tanda ' sebelum suku kata yang ditekan, mis. /ˈhɒspɪtl/.\n\nAturan praktis untuk A1:\n- Sebagian besar kata benda dan kata sifat dua suku kata ditekan di suku pertama: TICK-et, WEA-ther, HEAL-thy, CHEAP-er.\n- Sebagian besar kata kerja dua suku kata ditekan di suku kedua: re-TURN, ar-RIVE, de-PART.\n- Kata berakhiran -tion ditekan pada suku kata tepat sebelum -tion: STA-tion, in-for-MA-tion, des-ti-NA-tion.",
+    "coreConcept": "Useful patterns:\n- Weather: It is + sunny/rainy/cloudy/windy/hot/cold. (noun + -y = adjective)\n- Health: I have a + headache/cold/fever/cough/stomachache. I feel sick/tired.\n- Shopping: How much is this? / How much are these? It's cheap/expensive. Can I pay by card?\n- Travel: a single (one-way) ticket / a return ticket; the train leaves from platform 3.\n- Word stress: most 2-syllable nouns/adjectives → stress on syllable 1 (TICK-et, WEA-ther); most 2-syllable verbs → stress on syllable 2 (ar-RIVE, re-TURN); words ending in -tion → stress just before -tion (in-for-MA-tion).",
+    "examples": [
+      {
+        "correct": "It is very windy today, so take a jacket.",
+        "incorrect": "Today is very wind, so take a jacket.",
+        "reason": "Untuk cuaca, pakai 'It is' + kata sifat. 'Wind' adalah kata benda; kata sifatnya 'windy'."
+      },
+      {
+        "correct": "I have a headache, so I can't go to class.",
+        "incorrect": "I am headache, so I can't go to class.",
+        "reason": "Keluhan sakit memakai 'have a ...', bukan 'am'. Terjemahan langsung 'Saya sakit kepala' menyebabkan kesalahan ini."
+      },
+      {
+        "correct": "How much are these shoes? They are too expensive.",
+        "incorrect": "How much is these shoes? They are too expensive.",
+        "reason": "'Shoes' jamak, jadi memakai 'are'. Gunakan 'How much is' untuk benda tunggal."
+      },
+      {
+        "correct": "Can I have a return ticket to Bandung, please?",
+        "incorrect": "Can I have a go-back ticket to Bandung, please?",
+        "reason": "Tiket pulang-pergi disebut 'return ticket' (British) atau 'round-trip ticket' (American); tiket sekali jalan disebut 'single' atau 'one-way'."
+      }
+    ],
+    "realWorldExample": "Di stasiun kereta di luar negeri: 'Excuse me, how much is a return ticket to the city centre?' — 'It's twelve pounds.' — 'Can I pay by card?' — 'Yes, of course. The train leaves from platform four.' Lalu di apotek: 'I have a cold and a bad cough. Do you have any medicine?' Dua situasi ini memakai kosakata travel, belanja, dan kesehatan sekaligus.",
+    "ieltsExample": "IELTS Speaking Part 1 sering bertanya 'What's the weather like in your country?' Jawaban A1: 'It's usually hot and sunny in Indonesia, but from November to March it's often rainy.' Di IELTS Listening Section 1, Anda mungkin perlu menulis kata seperti 'platform', 'receipt', atau 'pharmacy' dengan ejaan benar, dan kata dengan tekanan yang jelas lebih mudah Anda kenali saat mendengar.",
+    "tables": [
+      {
+        "title": "Kosakata inti per topik",
+        "headers": ["Topik", "Kata penting", "Contoh kalimat"],
+        "rows": [
+          ["Travel", "ticket, platform, luggage, passport, flight, delay", "My flight has a two-hour delay."],
+          ["Weather", "sunny, rainy, cloudy, windy, hot, cold, warm", "It's cloudy but warm today."],
+          ["Health", "headache, cold, fever, cough, medicine, pharmacy", "I have a fever. I need some medicine."],
+          ["Shopping", "price, cheap, expensive, discount, receipt, cash", "Can I have the receipt, please?"],
+          ["City", "traffic, crowded, quiet, library, post office, park", "The city centre is very crowded."]
+        ]
+      },
+      {
+        "title": "Word stress (suku kata kapital = ditekan)",
+        "headers": ["Kata", "Tekanan", "Pola"],
+        "rows": [
+          ["hospital", "HOS-pi-tal", "kata benda → suku 1"],
+          ["weather", "WEA-ther", "kata benda → suku 1"],
+          ["hotel", "ho-TEL", "pengecualian: suku 2"],
+          ["arrive", "ar-RIVE", "kata kerja → suku 2"],
+          ["return", "re-TURN", "kata kerja → suku 2"],
+          ["information", "in-for-MA-tion", "-tion → suku sebelum -tion"],
+          ["banana", "ba-NA-na", "suku tengah"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Today is very rain. / The weather is sun.",
+        "correction": "It is very rainy today. / It is sunny.",
+        "note": "Pelajar Indonesia sering memakai kata benda (rain, sun) sebagai kata sifat. Tambahkan -y dan mulai dengan 'It is'."
+      },
+      {
+        "mistake": "I am fever. / I sick head.",
+        "correction": "I have a fever. / I have a headache.",
+        "note": "Keluhan kesehatan dalam bahasa Inggris memakai kata kerja 'have' + artikel 'a'."
+      },
+      {
+        "mistake": "Mengucapkan 'hotel' sebagai HO-tel atau 'hospital' sebagai hos-PI-tal (mengikuti pengucapan Indonesia).",
+        "correction": "ho-TEL, HOS-pi-tal",
+        "note": "Kata serapan yang mirip bahasa Indonesia sering diucapkan dengan tekanan yang salah. Cek tanda tekanan di kamus."
+      },
+      {
+        "mistake": "This bag is very cheap price.",
+        "correction": "This bag is very cheap. / The price of this bag is very low.",
+        "note": "'Cheap' sudah berarti murah; 'price' dipasangkan dengan 'low/high', bukan 'cheap/expensive'."
+      }
+    ],
+    "strategy": "1. Pelajari kosakata dalam kalimat situasi (di stasiun, apotek, toko), bukan daftar kata saja.\n2. Saat mencatat kata baru, tandai suku kata yang ditekan dengan huruf kapital (mis. HOS-pi-tal).\n3. Cek tekanan di kamus online yang memiliki audio, lalu tirukan 3 kali.\n4. Untuk cuaca, latih pola 'It is + adjective' tentang cuaca hari ini setiap pagi.\n5. Untuk kesehatan, hafalkan pola 'I have a ...' dengan 5 keluhan umum.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah kata benda menjadi kata sifat cuaca: sun, cloud, fog, wind.",
+        "hint": "Tambahkan -y. Perhatikan 'sun' → gandakan n: sunny."
+      },
+      {
+        "prompt": "Lengkapi: 'I ____ a terrible toothache. I need to see a dentist.'",
+        "hint": "Keluhan sakit memakai kata kerja ... a + keluhan."
+      },
+      {
+        "prompt": "Tandai tekanan kata: ticket, arrive, information.",
+        "hint": "Kata benda dua suku → suku 1; kata kerja dua suku → suku 2; -tion → suku sebelumnya."
+      },
+      {
+        "prompt": "Pilih: 'How much (is / are) this T-shirt?'",
+        "hint": "'This T-shirt' tunggal."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis 3 kalimat tentang cuaca di kota Anda pada musim kemarau dan musim hujan.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis dialog pendek (4-6 baris) di apotek: Anda menjelaskan keluhan dan membeli obat.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat daftar 10 kata dari lesson ini, tandai tekanannya, lalu cek dengan kamus beraudio. Berapa yang benar?",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Rekam jawaban 30-40 detik untuk 'Describe the city where you live' memakai minimal 4 kata dari topik kota dan cuaca.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Kosakata travel, cuaca, kesehatan, belanja, dan kota memakai pola tetap: 'It is + sunny/rainy', 'I have a + headache', 'How much is/are...?', 'a single/return ticket'. Selain makna dan ejaan, pelajari juga word stress: kata benda dua suku biasanya ditekan di depan, kata kerja dua suku di belakang, dan kata -tion tepat sebelum -tion.",
+    "checklist": [
+      "Saya bisa menjelaskan cuaca dengan pola 'It is + adjective'",
+      "Saya bisa menyampaikan keluhan kesehatan dengan 'I have a ...'",
+      "Saya bisa menanyakan harga dan membeli tiket dengan kalimat sederhana",
+      "Saya bisa menandai dan mengucapkan tekanan pada kata umum seperti HOS-pi-tal dan ar-RIVE"
+    ],
+    "applicationTask": "Bayangkan Anda berlibur ke kota baru. Tulis 5-6 kalimat: bagaimana Anda tiba (travel), cuacanya, satu masalah kesehatan kecil, satu barang yang Anda beli dan harganya, serta pendapat Anda tentang kota itu. Lalu baca dengan suara keras sambil menekan suku kata yang benar."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "A1-VOCAB-002-Q1",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Take an umbrella. It is very ____ (rain) today.",
+        "instructions": "Ubah kata dalam kurung menjadi kata sifat."
+      },
+      "answerKey": "rainy",
+      "explanation": "Kata benda 'rain' + -y menjadi kata sifat 'rainy'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-002-Q2",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the correct sentence." },
+      "options": [
+        { "id": "A", "text": "I am a headache." },
+        { "id": "B", "text": "I have a headache." },
+        { "id": "C", "text": "I headache." },
+        { "id": "D", "text": "I do a headache." }
+      ],
+      "answerKey": "B",
+      "explanation": "Keluhan sakit memakai pola 'I have a + keluhan': I have a headache.",
+      "topics": ["health"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-002-Q3",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which word has the stress on the SECOND syllable?" },
+      "options": [
+        { "id": "A", "text": "ticket" },
+        { "id": "B", "text": "weather" },
+        { "id": "C", "text": "arrive" },
+        { "id": "D", "text": "hospital" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Arrive' adalah kata kerja dua suku kata dengan tekanan di suku kedua: ar-RIVE. Tiga kata lain ditekan di suku pertama.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-VOCAB-002-Q4",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What do you call a ticket to go to a place AND come back? (British English)",
+        "instructions": "NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "return ticket",
+      "acceptedAnswers": ["a return ticket", "return", "round-trip ticket", "round trip ticket"],
+      "explanation": "Tiket pulang-pergi disebut 'return ticket' dalam British English (Amerika: round-trip ticket).",
+      "wordLimit": 2,
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-VOCAB-002-Q5",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"How much is these shoes?\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "How much are these shoes?",
+      "acceptedAnswers": ["How much are these shoes", "how much are these shoes?"],
+      "explanation": "'These shoes' jamak, jadi memakai 'are': How much are these shoes?",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-VOCAB-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Where do you buy medicine?" },
+      "options": [
+        { "id": "A", "text": "post office" },
+        { "id": "B", "text": "pharmacy" },
+        { "id": "C", "text": "library" },
+        { "id": "D", "text": "platform" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Pharmacy' (apotek) adalah tempat membeli obat. Post office = kantor pos, library = perpustakaan, platform = peron.",
+      "topics": ["health", "cities-housing"],
+      "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-VOCAB-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Where is the stress in \"information\"?" },
+      "options": [
+        { "id": "A", "text": "IN-for-ma-tion" },
+        { "id": "B", "text": "in-FOR-ma-tion" },
+        { "id": "C", "text": "in-for-MA-tion" },
+        { "id": "D", "text": "in-for-ma-TION" }
+      ],
+      "answerKey": "C",
+      "explanation": "Kata berakhiran -tion ditekan pada suku kata tepat sebelum -tion: in-for-MA-tion.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

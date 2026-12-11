@@ -1,0 +1,278 @@
+{
+  "code": "B1-READ-002",
+  "coursePathCode": "PATH-B1",
+  "moduleCode": "B1-READING",
+  "title": "Matching Headings & Matching Information",
+  "level": "B1",
+  "skill": "READING",
+  "targetBandRange": "Band 4.5-5.5",
+  "estimatedMinutes": 45,
+  "order": 1,
+  "prerequisites": ["B1-READ-001"],
+  "topics": ["cities-housing", "environment", "test-strategy"],
+  "objectives": [
+    "Menemukan main idea sebuah paragraf, bukan hanya detail",
+    "Mengerjakan matching headings dengan eliminasi heading yang hanya cocok untuk detail",
+    "Mengerjakan matching information dengan scanning jenis informasi (contoh, alasan, angka, perbandingan)",
+    "Memahami perbedaan kedua tipe soal dan urutan pengerjaan yang efisien"
+  ],
+  "content": {
+    "explanationId": "**Matching headings** meminta Anda memilih judul (heading) yang paling tepat untuk setiap paragraf dari sebuah daftar, misalnya i-viii. Jumlah heading selalu lebih banyak daripada paragraf, sehingga ada heading yang tidak dipakai. Heading menggambarkan **ide utama (main idea)** paragraf, yaitu apa yang dibicarakan paragraf secara keseluruhan, bukan satu detail di dalamnya. Ini berbeda dari kebiasaan pelajar yang mencari kata yang sama di paragraf dan heading.\n\nBagaimana menemukan main idea? Dalam teks akademik berbahasa Inggris, ide utama sering (tetapi tidak selalu) ada di **kalimat pertama atau kedua** (topic sentence). Kalimat-kalimat berikutnya memberi penjelasan, contoh, atau bukti. Namun hati-hati: kadang kalimat pertama hanya menghubungkan dengan paragraf sebelumnya, dan ide utama muncul setelah kata seperti 'however' atau 'but'. Cara aman: baca kalimat pertama, skim bagian tengah, lalu baca kalimat terakhir; kemudian ringkas paragraf dalam 3-5 kata Anda sendiri sebelum melihat daftar heading.\n\nJebakan utama matching headings adalah **heading yang cocok untuk detail**. Misalnya paragraf membahas berbagai masalah transportasi kota dan menyebut 'bike lanes' dalam satu kalimat. Heading 'The benefits of bike lanes' mungkin terlihat cocok karena kata-katanya sama, tetapi tidak mewakili seluruh paragraf. Selalu tanyakan: 'Apakah heading ini mencakup SELURUH paragraf?'\n\n**Matching information** berbeda. Soal ini meminta Anda menemukan paragraf mana yang berisi informasi tertentu, misalnya 'an example of a city that changed its policy' atau 'a reason why some people oppose the plan'. Di sini Anda mencari **detail**, bukan main idea. Satu paragraf bisa dipakai lebih dari sekali (jika instruksi menyatakan 'You may use any letter more than once'), dan soal **tidak** mengikuti urutan teks. Perhatikan kata jenis informasi: example, reason, comparison, description, mention of a number/date, suggestion, warning.\n\nUrutan pengerjaan yang efisien: kerjakan matching headings di awal karena saat menentukan main idea Anda sekaligus membangun 'peta' teks. Setelah itu, peta tersebut membantu Anda menjawab matching information dan tipe soal lain dengan lebih cepat. Dalam lesson ini, teks contoh ada di bagian soal (prompt context) agar Anda bisa berlatih langsung."
+,
+    "coreConcept": "Matching headings:\n- Choose the heading that summarises the WHOLE paragraph (main idea), not one detail.\n- Topic sentence is often first or second, but check after 'however/but'.\n- Summarise each paragraph in 3-5 words before reading the headings.\n- There are more headings than paragraphs; reject headings that only match a detail.\nMatching information:\n- Find the paragraph containing a specific detail (an example, a reason, a comparison, a number, a suggestion).\n- Questions are NOT in text order; a paragraph may be used more than once if the instructions allow.\n- Focus on the TYPE of information: 'an example of...' requires a real example, not a general statement.",
+    "examples": [
+      {
+        "correct": "Paragraph about rising rents, long commutes, and lack of housing for young workers → Heading: 'Pressures on city residents'",
+        "incorrect": "Heading: 'Why commuting takes longer'",
+        "reason": "Commuting hanya salah satu detail. Heading yang benar mencakup ketiga masalah dalam paragraf."
+      },
+      {
+        "correct": "Paragraph begins 'Early critics said the scheme would fail. However, the results have surprised everyone...' → Main idea: unexpected success.",
+        "incorrect": "Main idea: criticism of the scheme.",
+        "reason": "Kalimat pertama hanya latar belakang; ide utama muncul setelah 'However'."
+      },
+      {
+        "correct": "Question: 'an example of a city that reduced car use' → Paragraph mentioning 'In Ghent, car traffic in the centre fell by 40%'.",
+        "incorrect": "Paragraph saying 'Many cities want to reduce car use.'",
+        "reason": "Soal meminta CONTOH spesifik. Pernyataan umum tanpa contoh kota tertentu tidak memenuhi syarat."
+      }
+    ],
+    "realWorldExample": "Saat mencari informasi untuk tugas kuliah dari artikel 10 halaman, Anda tidak membaca kata per kata. Anda membaca kalimat pertama setiap paragraf untuk memahami alurnya (seperti matching headings), lalu mencari angka atau contoh spesifik yang dibutuhkan (seperti matching information).",
+    "ieltsExample": "Academic Reading sering memberikan teks 6-8 paragraf berlabel A-H dengan daftar heading i-x. Contoh heading: 'A solution that created new problems', 'Early attempts to measure the effect', 'Public reaction to the change'. Perhatikan bahwa heading memakai paraphrase dan konsep umum, bukan kata-kata persis dari paragraf.",
+    "tables": [
+      {
+        "title": "Matching Headings vs Matching Information",
+        "headers": ["Aspek", "Matching headings", "Matching information"],
+        "rows": [
+          ["Yang dicari", "Main idea seluruh paragraf", "Detail spesifik di dalam paragraf"],
+          ["Urutan soal", "Mengikuti urutan paragraf", "Tidak mengikuti urutan teks"],
+          ["Opsi", "Lebih banyak heading daripada paragraf", "Huruf paragraf; bisa dipakai lebih dari sekali jika diizinkan"],
+          ["Cara membaca", "Skim: kalimat pertama, tengah, terakhir", "Scan: cari jenis informasi (contoh, alasan, angka)"],
+          ["Jebakan", "Heading yang cocok untuk satu detail saja", "Pernyataan umum yang mirip tapi bukan contoh/alasan spesifik"]
+        ]
+      },
+      {
+        "title": "Kata Jenis Informasi di Matching Information",
+        "headers": ["Kata di soal", "Yang harus ada di paragraf"],
+        "rows": [
+          ["an example of", "Kasus spesifik: nama tempat, orang, proyek"],
+          ["a reason for", "Penjelasan sebab: because, due to, as a result of"],
+          ["a comparison between", "Dua hal dibandingkan: more than, unlike, whereas"],
+          ["a reference to / mention of", "Hal tersebut disebut, walaupun singkat"],
+          ["a suggestion / recommendation", "should, could, it would be better to"],
+          ["a prediction", "will, is likely to, in the future"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Memilih heading karena ada kata yang sama dengan paragraf.",
+        "correction": "Pilih heading yang meringkas seluruh paragraf; kata yang sama sering kali jebakan.",
+        "note": "Kebiasaan 'mencocokkan kata' dari ujian pilihan ganda di sekolah membuat banyak pelajar tertipu di tipe soal ini."
+      },
+      {
+        "mistake": "Membaca setiap paragraf kata per kata sebelum mencoba menjawab.",
+        "correction": "Skim paragraf (kalimat pertama, tengah, terakhir), ringkas dalam 3-5 kata, lalu cocokkan.",
+        "note": "Membaca terlalu detail menghabiskan waktu; ingat Anda hanya punya sekitar 20 menit per teks."
+      },
+      {
+        "mistake": "Menganggap soal matching information berurutan sesuai teks.",
+        "correction": "Scan seluruh teks untuk setiap soal; urutannya acak.",
+        "note": "Pelajar sering berhenti mencari setelah paragraf 'berikutnya' dan melewatkan jawaban di paragraf awal."
+      },
+      {
+        "mistake": "Langsung memakai heading contoh (jika ada) untuk paragraf lain.",
+        "correction": "Coret heading yang sudah dipakai sebagai contoh dan jangan memakainya lagi.",
+        "note": "Heading pada contoh tidak akan menjadi jawaban soal lain."
+      }
+    ],
+    "strategy": "Matching headings:\n1. Coret heading yang sudah dipakai sebagai contoh.\n2. Untuk setiap paragraf, skim kalimat pertama, bagian tengah, dan kalimat terakhir.\n3. Tulis ringkasan 3-5 kata di samping paragraf.\n4. Bandingkan ringkasan dengan daftar heading; eliminasi heading yang hanya cocok untuk detail.\n5. Kerjakan paragraf yang mudah dulu, lalu kembali ke yang sulit dengan heading yang tersisa.\nMatching information:\n6. Garis bawahi jenis informasi (example, reason, comparison) dan kata kunci.\n7. Gunakan 'peta' paragraf dari matching headings untuk menebak lokasi, lalu scan untuk memastikan.\n8. Pastikan jenis informasinya cocok: contoh harus spesifik, alasan harus menjelaskan sebab.",
+    "guidedPractice": [
+      {
+        "prompt": "Ringkas paragraf berikut dalam 3-5 kata: 'Many commuters complain about crowded trains. Others say buses are too slow. Meanwhile, taxis are too expensive for daily use.'",
+        "hint": "Ketiga kalimat membahas masalah transportasi yang berbeda; cari ide yang mencakup semuanya."
+      },
+      {
+        "prompt": "Heading mana yang lebih tepat untuk paragraf di atas: 'Problems with getting around the city' atau 'The high cost of taxis'?",
+        "hint": "Pilih yang mencakup seluruh paragraf, bukan satu detail."
+      },
+      {
+        "prompt": "Soal matching information: 'a reason why the project was delayed'. Kata/frasa apa yang Anda cari di teks?",
+        "hint": "Kata-kata sebab: because, due to, as a result of, caused by."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil artikel pendek (4 paragraf) dari situs berita berbahasa Inggris. Tulis heading 3-5 kata untuk setiap paragraf.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Dari artikel yang sama, buat 4 soal matching information (example, reason, number, suggestion) beserta kunci jawabannya.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Buat daftar 6 heading untuk artikel 4 paragraf tersebut: 4 heading benar dan 2 heading jebakan yang hanya cocok untuk detail. Minta teman mengerjakannya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Matching headings menguji main idea seluruh paragraf; ringkas paragraf dengan kata-kata sendiri dan hindari heading yang hanya cocok untuk satu detail. Matching information menguji detail spesifik dan tidak mengikuti urutan teks; perhatikan jenis informasi yang diminta. Kerjakan matching headings lebih dulu untuk membangun peta teks.",
+    "checklist": [
+      "Saya bisa menemukan main idea paragraf dalam 3-5 kata",
+      "Saya bisa mengeliminasi heading yang hanya cocok untuk detail",
+      "Saya bisa membedakan pernyataan umum dan contoh spesifik",
+      "Saya tahu bahwa soal matching information tidak berurutan"
+    ],
+    "applicationTask": "Baca teks 'Cycling Cities' di soal lesson ini. Sebelum menjawab, tulis ringkasan 3-5 kata untuk setiap paragraf A-D. Setelah menjawab semua soal, bandingkan ringkasan Anda dengan heading yang benar dan catat apa yang berbeda."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "B1-READ-002-Q1",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph A.",
+        "instructions": "Pilih heading i-vi.",
+        "context": "CYCLING CITIES\nA. Fifty years ago, bicycles filled the streets of many European cities. As cars became cheaper, however, cycling declined sharply. Roads were widened, car parks replaced public squares, and by the 1970s riding a bicycle in traffic was considered dangerous and old-fashioned.\nB. Today the picture is changing. City leaders are realising that cars take up too much space and produce too much pollution. In Copenhagen, more than 40% of people now cycle to work or school, and other cities are trying to copy this success.\nC. Not everyone welcomes the change. Shop owners often fear that removing parking spaces will reduce the number of customers. Some drivers complain that new cycle lanes make traffic jams worse, at least in the short term.\nD. Experts suggest that the most effective approach is gradual. Instead of banning cars overnight, cities can start by building safe, separated lanes on a few main roads. Once people see that cycling is quick and safe, demand usually grows on its own."
+      },
+      "options": [
+        { "id": "i", "text": "How cars pushed bicycles off the roads" },
+        { "id": "ii", "text": "A step-by-step way to encourage cycling" },
+        { "id": "iii", "text": "The rising cost of bicycles" },
+        { "id": "iv", "text": "Concerns about giving roads to cyclists" },
+        { "id": "v", "text": "A new interest in cycling" },
+        { "id": "vi", "text": "Health benefits of riding to work" }
+      ],
+      "answerKey": "i",
+      "explanation": "Paragraf A membahas menurunnya penggunaan sepeda ketika mobil semakin murah dan jalan diperlebar untuk mobil. Heading i meringkas seluruh paragraf.",
+      "evidence": "Paragraf A: 'As cars became cheaper, however, cycling declined sharply.'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 90
+    },
+    {
+      "code": "B1-READ-002-Q2",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph B.",
+        "instructions": "Pilih heading i-vi. Gunakan teks 'Cycling Cities' pada soal sebelumnya.",
+        "context": "B. Today the picture is changing. City leaders are realising that cars take up too much space and produce too much pollution. In Copenhagen, more than 40% of people now cycle to work or school, and other cities are trying to copy this success."
+      },
+      "options": [
+        { "id": "i", "text": "How cars pushed bicycles off the roads" },
+        { "id": "ii", "text": "A step-by-step way to encourage cycling" },
+        { "id": "iii", "text": "The rising cost of bicycles" },
+        { "id": "iv", "text": "Concerns about giving roads to cyclists" },
+        { "id": "v", "text": "A new interest in cycling" },
+        { "id": "vi", "text": "Health benefits of riding to work" }
+      ],
+      "answerKey": "v",
+      "explanation": "'Today the picture is changing' dan contoh Copenhagen menunjukkan minat baru terhadap bersepeda. Heading vi menjebak karena 'to work' disebut, tetapi kesehatan tidak dibahas.",
+      "evidence": "Paragraf B: 'Today the picture is changing... other cities are trying to copy this success.'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "B1-READ-002-Q3",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph C.",
+        "instructions": "Pilih heading i-vi.",
+        "context": "C. Not everyone welcomes the change. Shop owners often fear that removing parking spaces will reduce the number of customers. Some drivers complain that new cycle lanes make traffic jams worse, at least in the short term."
+      },
+      "options": [
+        { "id": "i", "text": "How cars pushed bicycles off the roads" },
+        { "id": "ii", "text": "A step-by-step way to encourage cycling" },
+        { "id": "iii", "text": "The rising cost of bicycles" },
+        { "id": "iv", "text": "Concerns about giving roads to cyclists" },
+        { "id": "v", "text": "A new interest in cycling" },
+        { "id": "vi", "text": "Health benefits of riding to work" }
+      ],
+      "answerKey": "iv",
+      "explanation": "Paragraf C berisi kekhawatiran pemilik toko dan pengemudi terhadap jalur sepeda. Heading iv mencakup kedua kelompok.",
+      "evidence": "Paragraf C: 'Not everyone welcomes the change.'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-READ-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph (A-D) contains an example of a city where cycling is very popular?",
+        "instructions": "Pilih huruf paragraf.",
+        "context": "A. Fifty years ago, bicycles filled the streets of many European cities. As cars became cheaper, however, cycling declined sharply...\nB. Today the picture is changing... In Copenhagen, more than 40% of people now cycle to work or school...\nC. Not everyone welcomes the change. Shop owners often fear that removing parking spaces will reduce the number of customers...\nD. Experts suggest that the most effective approach is gradual... cities can start by building safe, separated lanes on a few main roads..."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf B menyebut contoh spesifik: Copenhagen, dengan lebih dari 40% penduduk bersepeda. Paragraf A hanya menyebut 'many European cities' secara umum.",
+      "evidence": "Paragraf B: 'In Copenhagen, more than 40% of people now cycle to work or school'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-READ-002-Q5",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph (A-D) contains a recommendation for city planners?",
+        "instructions": "Pilih huruf paragraf.",
+        "context": "A. ...by the 1970s riding a bicycle in traffic was considered dangerous and old-fashioned.\nB. ...City leaders are realising that cars take up too much space and produce too much pollution...\nC. ...Some drivers complain that new cycle lanes make traffic jams worse, at least in the short term.\nD. Experts suggest that the most effective approach is gradual. Instead of banning cars overnight, cities can start by building safe, separated lanes on a few main roads."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Experts suggest... cities can start by building safe, separated lanes' adalah rekomendasi. Kata 'suggest' dan 'can start by' menandakan saran.",
+      "evidence": "Paragraf D: 'Experts suggest that the most effective approach is gradual.'",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-READ-002-Q6",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which paragraph (A-D) mentions a reason why some business people oppose cycle lanes?",
+        "instructions": "Pilih huruf paragraf.",
+        "context": "A. ...Roads were widened, car parks replaced public squares...\nB. ...City leaders are realising that cars take up too much space and produce too much pollution...\nC. Not everyone welcomes the change. Shop owners often fear that removing parking spaces will reduce the number of customers...\nD. ...Once people see that cycling is quick and safe, demand usually grows on its own."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Shop owners' = business people; 'fear that removing parking spaces will reduce the number of customers' = alasan mereka menolak.",
+      "evidence": "Paragraf C: 'Shop owners often fear that removing parking spaces will reduce the number of customers.'",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-READ-002-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "In a matching headings task, what should a correct heading describe?" },
+      "options": [
+        { "id": "A", "text": "The most interesting detail in the paragraph" },
+        { "id": "B", "text": "The main idea of the whole paragraph" },
+        { "id": "C", "text": "A word that appears in the first sentence" },
+        { "id": "D", "text": "The last example in the paragraph" }
+      ],
+      "answerKey": "B",
+      "explanation": "Heading meringkas ide utama seluruh paragraf. Heading yang hanya cocok untuk satu detail adalah jebakan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

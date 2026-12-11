@@ -1,0 +1,246 @@
+{
+  "code": "C1-GRAM-001",
+  "coursePathCode": "PATH-C1",
+  "moduleCode": "C1-GRAMMAR",
+  "title": "Inversion & Cleft Sentences for Emphasis",
+  "level": "C1_ENRICHMENT",
+  "skill": "GRAMMAR",
+  "targetBandRange": "Band 6.5-7.5",
+  "estimatedMinutes": 40,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "society-culture"],
+  "objectives": [
+    "Membentuk negative/limiting inversion (Not only…, Rarely…, Seldom…, Only when…, No sooner…than) dengan urutan auxiliary-subject yang benar",
+    "Memakai conditional inversion (Had I known…, Should you…, Were it not for…) sebagai alternatif formal untuk 'if'",
+    "Membentuk cleft sentences (What…is…, It is/was…that…) untuk memfokuskan informasi kunci",
+    "Menilai kapan struktur penekanan menambah nilai di Writing/Speaking dan kapan justru terdengar dipaksakan"
+  ],
+  "content": {
+    "explanationId": "Di level C1, penguji tidak lagi hanya mencari kalimat yang benar; mereka mencari **kontrol atas penekanan** (emphasis). Dua alat paling efektif untuk itu adalah inversion dan cleft sentences. Keduanya mengubah urutan kata standar (subject + verb) sehingga informasi tertentu mendapat sorotan. Di kriteria Grammatical Range and Accuracy, struktur seperti ini adalah bukti 'a wide range of structures' — asalkan dipakai dengan akurat dan secukupnya.\n\n**Negative/limiting inversion** terjadi ketika kalimat dibuka dengan ungkapan bermakna negatif atau terbatas: Not only, Rarely, Seldom, Never, Hardly…when, No sooner…than, Only after/when/by, Under no circumstances, Little. Setelah ungkapan ini, urutannya menjadi seperti pertanyaan: auxiliary + subject + main verb. Jika kalimat aslinya tidak punya auxiliary (present/past simple), kita memunculkan do/does/did: 'Rarely does the government consult…'. Perhatikan bahwa dalam 'Only when/after…', inversion terjadi di klausa UTAMA, bukan di klausa 'when': 'Only when the data were reanalysed did the error become apparent.'\n\n**Conditional inversion** menghapus 'if' dan membalik auxiliary: Had + subject + V3 (third conditional), Should + subject + V1 (kemungkinan kecil di masa depan), Were + subject + to-infinitive / Were it not for (second conditional). Bentuk ini sangat formal dan cocok untuk Writing Task 2, misalnya: 'Were governments to invest in rail, congestion would ease.' Bentuk negatifnya tidak disingkat: 'Had it not been for…', bukan 'Hadn't it been for…'.\n\n**Cleft sentences** membelah satu kalimat menjadi dua bagian untuk menonjolkan satu elemen. Ada dua pola utama:\n- It-cleft: It is/was + [fokus] + that/who + sisa kalimat → 'It is the cost of housing, not wages, that drives young people out of cities.'\n- Wh-cleft (pseudo-cleft): What + clause + is/was + [fokus] → 'What concerns researchers most is the lack of long-term data.'\nWh-cleft juga bisa dibalik: 'The lack of long-term data is what concerns researchers most.'\n\nPrinsip penggunaan: satu atau dua struktur penekanan dalam satu esai sudah cukup. Jika setiap paragraf dibuka dengan 'Not only…but also…', tulisan terasa mekanis dan penguji akan menganggapnya hafalan. Pakai inversion/cleft tepat di titik argumen yang paling penting — misalnya untuk mengoreksi asumsi umum ('It is not technology itself but how it is regulated that…') atau untuk menegaskan kontras.",
+    "coreConcept": "Negative inversion: Negative/limiting adverbial + auxiliary + subject + main verb\n- Rarely do policymakers acknowledge…\n- Not only did the scheme reduce costs, but it also improved access.\n- Only after the reform was introduced did attendance rise.\n- No sooner had the policy been announced than critics responded.\nConditional inversion (no 'if'):\n- Had + S + V3 → Had the warnings been heeded, the crisis could have been averted.\n- Should + S + V1 → Should demand fall, prices will adjust.\n- Were + S + to V1 / Were it not for + NP → Were it not for subsidies, many farms would close.\nCleft sentences:\n- It is/was + FOCUS + that/who + clause\n- What + clause + is/was + FOCUS",
+    "examples": [
+      {
+        "correct": "Not only does urban sprawl increase commuting times, but it also erodes agricultural land.",
+        "incorrect": "Not only urban sprawl increases commuting times, but it also erodes agricultural land.",
+        "reason": "Setelah 'Not only' di awal kalimat, wajib ada auxiliary sebelum subjek. Karena present simple, munculkan 'does' dan kata kerja kembali ke bentuk dasar ('increase')."
+      },
+      {
+        "correct": "Only when the samples were retested did the anomaly disappear.",
+        "incorrect": "Only when did the samples were retested the anomaly disappeared.",
+        "reason": "Inversion terjadi di klausa utama ('did the anomaly disappear'), bukan di klausa 'when'. Klausa 'when' tetap urutan normal."
+      },
+      {
+        "correct": "Had the council consulted residents, the scheme would not have failed.",
+        "incorrect": "Had the council had consulted residents, the scheme would not have failed.",
+        "reason": "'Had' sudah menggantikan 'If…had'; jangan menggandakan 'had'. Pola: Had + subject + V3."
+      },
+      {
+        "correct": "What distinguishes successful cities is not their wealth but their capacity to adapt.",
+        "incorrect": "What distinguishes successful cities it is not their wealth but their capacity to adapt.",
+        "reason": "Dalam wh-cleft, klausa 'What…' sudah berfungsi sebagai subjek; tidak perlu (dan tidak boleh) menambah 'it'."
+      },
+      {
+        "correct": "It was the introduction of tuition fees that triggered the protests.",
+        "incorrect": "It was the introduction of tuition fees which it triggered the protests.",
+        "reason": "Setelah fokus, gunakan 'that' (atau 'which/who') tanpa mengulang subjek 'it'. Pengulangan pronoun adalah interferensi dari pola lisan."
+      }
+    ],
+    "realWorldExample": "Dalam editorial atau laporan kebijakan, penulis sering memakai cleft untuk mengoreksi persepsi publik: 'It is not the number of tourists but their concentration in a few weeks of the year that strains local infrastructure.' Kalimat ini langsung menggeser fokus pembaca dari 'jumlah' ke 'konsentrasi waktu' — persis efek yang Anda butuhkan saat membantah sebuah asumsi.",
+    "ieltsExample": "Writing Task 2 (topik: remote work): 'Rarely has a single technological shift reshaped working life so rapidly. What remains uncertain, however, is whether the gains in flexibility outweigh the loss of informal collaboration.' Speaking Part 3: 'What I find most worrying is that young people rarely question the information they see online.' Satu inversion dan satu cleft, ditempatkan di titik argumen utama, sudah menunjukkan range tanpa terdengar dipaksakan.",
+    "tables": [
+      {
+        "title": "Pola inversion yang paling berguna untuk IELTS",
+        "headers": ["Pembuka", "Pola", "Contoh akademik", "Register"],
+        "rows": [
+          ["Not only", "Not only + aux + S + V, but (S) also…", "Not only did emissions fall, but productivity also rose.", "Formal, aman untuk Writing"],
+          ["Rarely / Seldom", "Rarely + aux + S + V", "Seldom do such interventions succeed without local support.", "Formal"],
+          ["Only when/after/by", "Only + clause/phrase + aux + S + V", "Only by pooling data can researchers detect rare effects.", "Formal"],
+          ["No sooner…than", "No sooner + had + S + V3 + than…", "No sooner had the law passed than loopholes emerged.", "Sangat formal / naratif"],
+          ["Under no circumstances", "Under no circumstances + aux + S + V", "Under no circumstances should patient data be sold.", "Formal, preskriptif"],
+          ["Had / Should / Were", "Conditional tanpa 'if'", "Should the trend continue, demand will double.", "Formal"],
+          ["It-cleft", "It is/was + X + that…", "It is consistency, not intensity, that builds fluency.", "Netral-formal"],
+          ["Wh-cleft", "What + clause + is + X", "What the data fail to show is causation.", "Netral, cocok untuk Speaking"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Never I have seen such a sharp decline.",
+        "correction": "Never have I seen such a sharp decline.",
+        "note": "Bahasa Indonesia tidak mengenal inversion subjek-auxiliary ('Tidak pernah saya melihat…'), sehingga pelajar cenderung mempertahankan urutan S + aux. Ingat: pola pertanyaan setelah ungkapan negatif di awal kalimat."
+      },
+      {
+        "mistake": "Not only the policy is expensive but also ineffective.",
+        "correction": "Not only is the policy expensive, but it is also ineffective. / The policy is not only expensive but also ineffective.",
+        "note": "Jika 'not only' dipindah ke awal kalimat, inversion wajib. Jika tidak ingin inversion, letakkan 'not only' di tengah kalimat (parallel structure)."
+      },
+      {
+        "mistake": "If had I known about the deadline, I would have applied.",
+        "correction": "Had I known about the deadline, I would have applied.",
+        "note": "Conditional inversion MENGHAPUS 'if'. Menggabungkan keduanya adalah kesalahan yang sering muncul karena pelajar menerjemahkan 'Seandainya…' kata per kata."
+      },
+      {
+        "mistake": "It is because of the cost why many students drop out.",
+        "correction": "It is because of the cost that many students drop out.",
+        "note": "It-cleft memakai 'that' (atau who untuk orang), bukan 'why/because'. Kesalahan ini muncul dari pola 'Itulah sebabnya…'."
+      }
+    ],
+    "strategy": "1. Tulis dulu argumen Anda dengan urutan kata biasa.\n2. Identifikasi SATU kalimat yang memuat poin terpenting atau koreksi terhadap asumsi umum — itulah kandidat cleft ('It is X, not Y, that…').\n3. Identifikasi SATU kalimat yang menggabungkan dua dampak atau menekankan kelangkaan — kandidat inversion ('Not only…', 'Rarely…').\n4. Untuk inversion, cek tiga hal: (a) apakah ada auxiliary? jika tidak, pakai do/does/did; (b) apakah main verb sudah kembali ke bentuk dasar? (c) untuk 'Only when/after', apakah inversion ada di klausa utama?\n5. Batasi: maksimal 2-3 struktur penekanan per esai 250-300 kata. Di Speaking, wh-cleft ('What I'd say is…', 'What really matters is…') lebih alami daripada negative inversion.",
+    "guidedPractice": [
+      {
+        "prompt": "Ubah dengan 'Not only': 'Online learning reduces costs. It also widens access to rural students.'",
+        "hint": "Present simple tanpa auxiliary → munculkan 'does'. Not only does online learning reduce costs, but it also…"
+      },
+      {
+        "prompt": "Ubah menjadi conditional inversion: 'If the government had acted earlier, fewer species would have been lost.'",
+        "hint": "Hapus 'if', letakkan 'Had' di depan subjek."
+      },
+      {
+        "prompt": "Buat it-cleft yang menekankan 'poor ventilation': 'Poor ventilation, rather than overcrowding, causes most indoor health problems in schools.'",
+        "hint": "It is poor ventilation, rather than overcrowding, that…"
+      },
+      {
+        "prompt": "Buat wh-cleft: 'The study's small sample size undermines its conclusions.'",
+        "hint": "Mulai dengan 'What undermines…' lalu 'is…'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Tulis ulang kalimat berikut dengan 'Rarely': 'Governments seldom consider the long-term environmental costs of road building.'",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis dua kalimat tentang dampak media sosial terhadap demokrasi: satu dengan 'Only when…', satu dengan 'What…is…'.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf body (120-150 kata) tentang subsidi transportasi umum yang memuat tepat satu negative inversion, satu conditional inversion, dan satu cleft — tanpa terdengar mekanis. Garis bawahi ketiganya.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Inversion (negatif/limiting dan conditional) serta cleft sentences adalah alat penekanan yang membuktikan range gramatikal di level band 7+. Kuncinya: urutan auxiliary-subject yang tepat, hapus 'if' pada conditional inversion, jangan mengulang subjek dalam cleft, dan gunakan secukupnya di titik argumen yang paling penting.",
+    "checklist": [
+      "Saya bisa membentuk negative inversion dengan auxiliary yang tepat, termasuk do/does/did",
+      "Saya tahu bahwa pada 'Only when/after…' inversion terjadi di klausa utama",
+      "Saya bisa memakai Had/Should/Were sebagai pengganti 'if' tanpa menggandakan 'if'",
+      "Saya bisa membentuk it-cleft dan wh-cleft untuk memfokuskan informasi",
+      "Saya bisa membatasi penggunaan struktur penekanan agar tidak terdengar mekanis"
+    ],
+    "applicationTask": "Ambil satu esai Task 2 yang pernah Anda tulis. Pilih dua kalimat kunci dan tulis ulang: satu menjadi inversion, satu menjadi cleft. Bandingkan versi lama dan baru — apakah penekanannya benar-benar jatuh pada ide terpenting? Jika tidak, kembalikan ke bentuk biasa."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "C1-GRAM-001-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the grammatically correct sentence." },
+      "options": [
+        { "id": "A", "text": "Rarely the committee considers dissenting views." },
+        { "id": "B", "text": "Rarely does the committee consider dissenting views." },
+        { "id": "C", "text": "Rarely does the committee considers dissenting views." },
+        { "id": "D", "text": "Rarely is the committee consider dissenting views." }
+      ],
+      "answerKey": "B",
+      "explanation": "Setelah 'Rarely' di awal kalimat, pola menjadi aux + subject + bentuk dasar verb. Present simple → 'does … consider' (tanpa -s pada consider).",
+      "topics": ["government-law"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-GRAM-001-Q2",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "If the researchers had controlled for income, the results would have been different.\nBegin: Had …",
+        "instructions": "Tulis ulang kalimat lengkap dengan conditional inversion."
+      },
+      "answerKey": "Had the researchers controlled for income, the results would have been different.",
+      "acceptedAnswers": [
+        "Had the researchers controlled for income the results would have been different.",
+        "Had the researchers controlled for income, the results would have been different"
+      ],
+      "explanation": "Hapus 'if', pindahkan 'had' ke depan subjek: Had + the researchers + controlled… Klausa utama tidak berubah.",
+      "topics": ["science"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-001-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Only after the bridge collapsed the authorities did review safety standards.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Only after the bridge collapsed did the authorities review safety standards.",
+      "acceptedAnswers": ["Only after the bridge collapsed did the authorities review safety standards"],
+      "explanation": "Pada 'Only after + clause', inversion terjadi di klausa utama: 'did the authorities review'. Auxiliary 'did' harus mendahului subjek.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-001-Q4",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "It is the lack of affordable childcare, rather than a lack of ambition, ____ keeps many parents out of full-time work.",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "that",
+      "acceptedAnswers": ["which"],
+      "explanation": "Struktur it-cleft: It is + fokus + that + sisa kalimat. 'That' adalah pilihan paling standar untuk fokus berupa benda/konsep.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-GRAM-001-Q5",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The scheme reduced waste and it also generated revenue for the council.\nBegin: Not only …",
+        "instructions": "Tulis ulang kalimat lengkap dengan negative inversion."
+      },
+      "answerKey": "Not only did the scheme reduce waste, but it also generated revenue for the council.",
+      "acceptedAnswers": [
+        "Not only did the scheme reduce waste but it also generated revenue for the council.",
+        "Not only did the scheme reduce waste, but it generated revenue for the council as well.",
+        "Not only did the scheme reduce waste, it also generated revenue for the council."
+      ],
+      "explanation": "Past simple tanpa auxiliary → munculkan 'did' dan kembalikan verb ke bentuk dasar ('reduce'). Klausa kedua memakai urutan normal dengan 'but … also'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-001-Q6",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which wh-cleft sentence is correctly formed?" },
+      "options": [
+        { "id": "A", "text": "What the report overlooks it is the role of informal economies." },
+        { "id": "B", "text": "What does the report overlook is the role of informal economies." },
+        { "id": "C", "text": "What the report overlooks is the role of informal economies." },
+        { "id": "D", "text": "The report overlooks is what the role of informal economies." }
+      ],
+      "answerKey": "C",
+      "explanation": "Wh-cleft: What + klausa dengan urutan pernyataan (bukan pertanyaan) + is + fokus. Tidak boleh ada 'it' tambahan (A) atau auxiliary pertanyaan (B).",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-GRAM-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "In an IELTS Task 2 essay, which use of emphasis is most effective?" },
+      "options": [
+        { "id": "A", "text": "Starting every body paragraph with 'Not only…but also…' to show range." },
+        { "id": "B", "text": "Using one cleft sentence to correct a common assumption at the heart of the argument." },
+        { "id": "C", "text": "Using 'No sooner…than' in the introduction to paraphrase the question." },
+        { "id": "D", "text": "Avoiding all inversion because examiners penalise unusual word order." }
+      ],
+      "answerKey": "B",
+      "explanation": "Struktur penekanan paling efektif bila dipakai secukupnya di titik argumen penting. Pengulangan (A) terdengar mekanis; 'No sooner…than' bernuansa naratif dan tidak cocok untuk parafrase pertanyaan (C); range justru dihargai (D salah).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "code": "VBLD-002",
+  "coursePathCode": "PATH-VOCAB-BUILDER",
+  "moduleCode": "VOCAB-BUILDER",
+  "title": "Academic Word List Inti dengan Contoh",
+  "level": "STARTER",
+  "skill": "VOCABULARY",
+  "estimatedMinutes": 40,
+  "order": 1,
+  "prerequisites": ["VBLD-001"],
+  "topics": ["education", "academic-discussion"],
+  "objectives": [
+    "Memahami apa itu Academic Word List (AWL) dan mengapa penting untuk IELTS",
+    "Menguasai 24 kata akademik inti beserta word family dan collocation-nya",
+    "Mengganti kata sehari-hari dengan padanan akademik yang tepat dalam Writing"
+  ],
+  "content": {
+    "explanationId": "**Academic Word List (AWL)** adalah daftar sekitar 570 'keluarga kata' yang sering muncul dalam teks akademik dari berbagai bidang (sains, ekonomi, hukum, humaniora), tetapi tidak termasuk 2.000 kata paling umum sehari-hari. Daftar ini disusun oleh peneliti linguistik dari kumpulan besar teks akademik. Kata-kata seperti *analyse, approach, benefit, concept, evidence, factor, significant* termasuk di dalamnya. Karena IELTS Academic Reading memakai teks bergaya akademik dan Writing Task 2 menuntut gaya formal, menguasai kata-kata AWL memberi keuntungan besar.\n\nKata AWL berguna dalam dua arah. Di **Reading** dan **Listening** (Section 4 berupa kuliah), Anda akan **mengenali** kata-kata ini sehingga pemahaman lebih cepat. Di **Writing** dan **Speaking Part 3**, Anda bisa **memakainya** untuk terdengar lebih formal dan tepat. Contoh: 'This **causes** many problems' bisa ditingkatkan menjadi 'This **creates significant challenges**.' 'Get information' bisa menjadi '**obtain** information'. 'Show' menjadi '**indicate**' atau '**demonstrate**'.\n\nNamun hati-hati: kata akademik bukan sekadar 'kata yang lebih panjang'. Setiap kata punya **collocation** dan **pola grammar** sendiri. Misalnya, *emphasis* memakai 'place emphasis **on**', *contribute* memakai 'contribute **to**', dan *consist* memakai 'consist **of**'. Memakai kata akademik dengan preposisi yang salah justru terlihat lebih buruk daripada memakai kata sederhana dengan benar. Selain itu, di Speaking Part 1 (topik pribadi), kata yang terlalu formal bisa terdengar kaku; simpan sebagian besar kata AWL untuk Writing dan Speaking Part 3.\n\nLesson ini memilih **24 kata inti** yang paling serbaguna untuk IELTS, dikelompokkan berdasarkan fungsinya: menganalisis dan menjelaskan, menyatakan sebab-akibat, menyatakan perubahan, serta menilai pentingnya sesuatu. Pelajari kata-kata ini dengan word family-nya, masukkan ke collocation notebook, dan ulangi dengan spaced repetition seperti pada lesson sebelumnya.",
+    "coreConcept": "Academic Word List (AWL) = word families common in academic texts across subjects, beyond the most frequent 2,000 words.\nUse AWL words to:\n- understand Academic Reading and Listening Section 4;\n- write formally in Writing Task 2 and speak in Part 3.\nLearn each word with its family, collocations and preposition: contribute to, consist of, focus on, emphasis on, impact on.\nEveryday → academic: show → indicate, get → obtain, need → require, help → assist, big → significant.",
+    "examples": [
+      {
+        "correct": "The data indicate a significant increase in online shopping.",
+        "incorrect": "The data shows a very big increase in online shopping.",
+        "reason": "'Indicate' dan 'significant' lebih tepat untuk gaya akademik daripada 'show' dan 'very big'."
+      },
+      {
+        "correct": "Several factors contribute to air pollution.",
+        "incorrect": "Several factors contribute air pollution.",
+        "reason": "'Contribute' wajib diikuti preposisi 'to'."
+      },
+      {
+        "correct": "The government should focus on public health.",
+        "incorrect": "The government should focus at public health.",
+        "reason": "Collocation yang benar: 'focus on'."
+      },
+      {
+        "correct": "Many students require financial assistance.",
+        "incorrect": "Many students require financial assist.",
+        "reason": "Setelah adjective 'financial' dibutuhkan noun 'assistance', bukan verb 'assist'."
+      },
+      {
+        "correct": "Technology has had a major impact on education.",
+        "incorrect": "Technology has impacted to education very big.",
+        "reason": "Pola yang aman: 'have an impact on'. Hindari 'very big' dalam gaya akademik."
+      }
+    ],
+    "realWorldExample": "Jurnal ilmiah, laporan perusahaan, dan dokumen kebijakan pemerintah berbahasa Inggris dipenuhi kata AWL seperti *analyse, policy, strategy, data, significant*. Jika Anda berencana kuliah atau bekerja di lingkungan internasional, kata-kata ini akan Anda temui setiap hari dalam email, laporan, dan presentasi.",
+    "ieltsExample": "Writing Task 2 (contoh orisinal): 'Some people believe that working from home benefits both employers and employees.' Kalimat jawaban dengan kata AWL: 'Remote working can significantly reduce commuting time and enable employees to achieve a better work-life balance; however, it may also create communication challenges within teams.'",
+    "tables": [
+      {
+        "title": "24 kata AWL inti untuk IELTS",
+        "headers": ["Kata", "Jenis", "Arti", "Collocation/pola", "Contoh"],
+        "rows": [
+          ["analyse", "verb", "menganalisis", "analyse data/results", "Researchers analysed the survey data."],
+          ["approach", "noun", "pendekatan", "a new approach to", "We need a new approach to teaching."],
+          ["assess", "verb", "menilai", "assess the impact of", "It is hard to assess the impact of the policy."],
+          ["benefit", "noun/verb", "manfaat/memberi manfaat", "benefit from, the benefits of", "Children benefit from outdoor play."],
+          ["concept", "noun", "konsep", "the concept of", "The concept of online learning is not new."],
+          ["consist", "verb", "terdiri", "consist of", "The course consists of four modules."],
+          ["contribute", "verb", "berkontribusi", "contribute to", "Cars contribute to air pollution."],
+          ["create", "verb", "menciptakan", "create jobs/opportunities", "Tourism creates jobs for local people."],
+          ["data", "noun", "data", "collect/analyse data", "The data were collected in 2025."],
+          ["decline", "noun/verb", "penurunan/menurun", "a decline in", "There was a decline in sales."],
+          ["environment", "noun", "lingkungan", "protect the environment", "We must protect the environment."],
+          ["evidence", "noun", "bukti", "evidence of/for, strong evidence", "There is strong evidence for this claim."],
+          ["factor", "noun", "faktor", "a key factor in", "Cost is a key factor in this decision."],
+          ["focus", "verb/noun", "fokus", "focus on", "Schools should focus on practical skills."],
+          ["impact", "noun", "dampak", "have an impact on", "Social media has an impact on teenagers."],
+          ["indicate", "verb", "menunjukkan", "indicate that", "The results indicate that sleep matters."],
+          ["issue", "noun", "isu/masalah", "address an issue", "The city must address the housing issue."],
+          ["maintain", "verb", "mempertahankan", "maintain quality/health", "It is important to maintain good health."],
+          ["obtain", "verb", "memperoleh", "obtain information/a degree", "She obtained a degree in law."],
+          ["policy", "noun", "kebijakan", "introduce a policy", "The government introduced a new policy."],
+          ["require", "verb", "membutuhkan/mewajibkan", "require + noun / be required to", "The job requires good English."],
+          ["significant", "adjective", "signifikan/besar", "a significant increase/role", "There was a significant increase in prices."],
+          ["strategy", "noun", "strategi", "develop a strategy", "We need a strategy to reduce waste."],
+          ["trend", "noun", "tren", "a growing trend, a trend towards", "There is a growing trend towards online shopping."]
+        ]
+      },
+      {
+        "title": "Upgrade kata sehari-hari ke kata akademik",
+        "headers": ["Sehari-hari", "Akademik", "Contoh"],
+        "rows": [
+          ["show", "indicate / demonstrate", "The chart indicates a rise in prices."],
+          ["get", "obtain / acquire", "Students can obtain information online."],
+          ["need", "require", "This job requires experience."],
+          ["help", "assist / support", "Volunteers assist elderly people."],
+          ["big / very big", "significant / substantial", "a significant difference"],
+          ["go down", "decline / decrease", "Sales declined in 2024."]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "This problem is very significant big.",
+        "correction": "This problem is very significant. / This is a significant problem.",
+        "note": "Menumpuk kata sifat karena ingin terdengar 'akademik'. Pilih satu kata yang tepat."
+      },
+      {
+        "mistake": "The book consists from five chapters.",
+        "correction": "The book consists of five chapters.",
+        "note": "Preposisi dalam Bahasa Indonesia ('terdiri dari') diterjemahkan langsung menjadi 'from'."
+      },
+      {
+        "mistake": "Students can get many benefit from sport.",
+        "correction": "Students can benefit greatly from sport. / Sport has many benefits for students.",
+        "note": "'Many' diikuti noun jamak (benefits); atau gunakan 'benefit' sebagai verb."
+      },
+      {
+        "mistake": "I obtained my breakfast at 7 a.m. (Speaking Part 1)",
+        "correction": "I had breakfast at 7 a.m.",
+        "note": "Kata akademik tidak cocok untuk konteks santai. Pilih register yang sesuai."
+      }
+    ],
+    "strategy": "1. Pelajari 4-6 kata AWL per hari dari tabel, lengkap dengan collocation dan preposisinya.\n2. Buat kalimat sendiri tentang topik IELTS (education, environment, technology) untuk setiap kata.\n3. Saat membaca teks Academic Reading, garis bawahi kata AWL dan catat yang baru.\n4. Saat merevisi esai, cari kata sehari-hari (show, get, big, help) dan pertimbangkan padanan akademiknya.\n5. Cek preposisi dan bentuk kata (noun/verb/adjective) setiap kali memakai kata AWL.\n6. Gunakan kata AWL di Writing dan Speaking Part 3; tetap sederhana di Speaking Part 1.",
+    "guidedPractice": [
+      {
+        "prompt": "Ganti kata yang digarisbawahi dengan kata AWL: 'The graph shows that prices went down in 2023.'",
+        "hint": "The graph indicates that prices declined in 2023."
+      },
+      {
+        "prompt": "Lengkapi dengan preposisi: 'Poor diet contributes ___ health problems.'",
+        "hint": "contribute to."
+      },
+      {
+        "prompt": "Buat satu kalimat tentang pendidikan yang memakai 'approach' dan 'benefit'.",
+        "hint": "Contoh: 'A practical approach to teaching benefits students who learn by doing.'"
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Buat flashcard untuk 24 kata di tabel, lengkap dengan collocation dan contoh kalimat Anda sendiri.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Tulis 8 kalimat tentang lingkungan yang masing-masing memakai satu kata AWL berbeda (misalnya impact, factor, policy, strategy).",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis paragraf Writing Task 2 (150 kata) tentang 'the effects of social media on young people' yang memakai minimal 10 kata AWL dengan collocation yang benar.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Academic Word List berisi kata-kata yang sering muncul di teks akademik lintas bidang. Kata seperti analyse, approach, benefit, contribute, evidence, factor, impact, indicate, require, dan significant membantu Anda memahami Reading/Listening akademik dan menulis lebih formal. Pelajari setiap kata dengan collocation, preposisi, dan word family-nya, dan gunakan sesuai register.",
+    "checklist": [
+      "Saya bisa menjelaskan apa itu Academic Word List",
+      "Saya tahu arti dan collocation dari 24 kata AWL inti",
+      "Saya memakai preposisi yang benar (contribute to, consist of, focus on, impact on)",
+      "Saya bisa mengganti kata sehari-hari dengan kata akademik dalam Writing"
+    ],
+    "applicationTask": "Ambil satu esai atau paragraf bahasa Inggris yang pernah Anda tulis. Garis bawahi minimal 5 kata sehari-hari dan ganti dengan kata AWL yang tepat. Bandingkan kedua versi dan periksa ketepatan preposisinya."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "VBLD-002-Q1",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 1,
+      "prompt": { "text": "Choose the most academic word: 'The results ___ that students sleep less than before.'" },
+      "options": [
+        { "id": "A", "text": "say" },
+        { "id": "B", "text": "indicate" },
+        { "id": "C", "text": "tell" },
+        { "id": "D", "text": "talk" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Indicate that' adalah pola akademik yang tepat untuk melaporkan hasil.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-002-Q2",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Many factors contribute ____ climate change.",
+        "instructions": "Tulis preposisi yang tepat."
+      },
+      "answerKey": "to",
+      "explanation": "Pola yang benar adalah 'contribute to'.",
+      "topics": ["environment"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-002-Q3",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The programme consists from three parts.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The programme consists of three parts.",
+      "acceptedAnswers": ["The programme consists of three parts", "The program consists of three parts.", "The program consists of three parts"],
+      "explanation": "'Consist' selalu diikuti 'of', bukan 'from'.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-002-Q4",
+      "type": "MATCHING",
+      "difficulty": 2,
+      "prompt": { "text": "Which academic word is closest in meaning to 'get' in 'get a degree'?" },
+      "options": [
+        { "id": "A", "text": "obtain" },
+        { "id": "B", "text": "maintain" },
+        { "id": "C", "text": "assess" },
+        { "id": "D", "text": "indicate" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Obtain a degree' = memperoleh gelar.",
+      "topics": ["education"],
+      "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-002-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Which sentence is correct?" },
+      "options": [
+        { "id": "A", "text": "Smartphones have a big impact to children." },
+        { "id": "B", "text": "Smartphones have a significant impact on children." },
+        { "id": "C", "text": "Smartphones impact at children significant." },
+        { "id": "D", "text": "Smartphones have significant impacts for children very." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pola yang benar: 'have a significant impact on'.",
+      "topics": ["technology"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-002-Q6",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in a more academic style using 'decline': \"The number of farmers went down a lot.\"",
+        "instructions": "Tulis kalimat lengkap."
+      },
+      "answerKey": "The number of farmers declined significantly.",
+      "acceptedAnswers": ["The number of farmers declined significantly", "There was a significant decline in the number of farmers.", "There was a significant decline in the number of farmers", "The number of farmers declined sharply.", "The number of farmers declined considerably."],
+      "explanation": "'Went down a lot' → 'declined significantly' atau 'a significant decline in'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "VBLD-002-Q7",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 1,
+      "prompt": {
+        "text": "Academic words should be used in every situation, including casual Speaking Part 1 answers about breakfast.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan isi lesson."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Kata akademik cocok untuk Writing dan Speaking Part 3; di topik santai Part 1, kata yang terlalu formal bisa terdengar kaku.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 20
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "code": "ENR-READ-001",
+  "coursePathCode": "PATH-ENRICHMENT",
+  "moduleCode": "ENRICHMENT-READING",
+  "title": "Evaluasi Argumen, Nuansa, Counterargument & Synthesis pada Teks Akademik",
+  "level": "C1_ENRICHMENT",
+  "skill": "READING",
+  "targetBandRange": "Band 7.5-9",
+  "estimatedMinutes": 45,
+  "order": 0,
+  "prerequisites": [],
+  "topics": ["academic-discussion", "science"],
+  "objectives": [
+    "Membedakan klaim penulis, pandangan pihak lain yang dilaporkan, dan counterargument yang dibantah",
+    "Menangkap tingkat keyakinan penulis melalui hedging, concession, dan pilihan kata evaluatif",
+    "Melakukan synthesis: menggabungkan informasi dari beberapa paragraf untuk menjawab soal tentang tujuan dan posisi penulis"
+  ],
+  "content": {
+    "explanationId": "Teks Reading Academic paling sulit (biasanya passage 3) jarang menyajikan fakta secara netral. Penulis membangun argumen: memperkenalkan pandangan umum, menyajikan bukti, mengakui keberatan, lalu menyimpulkan dengan tingkat keyakinan tertentu. Soal Yes/No/Not Given, multiple choice tentang 'the writer's view', dan soal 'What is the main purpose of paragraph D?' menguji apakah Anda bisa **memisahkan suara-suara** dalam teks dan menangkap **seberapa kuat** penulis meyakini sesuatu.\n\nTiga keterampilan inti:\n- **Memisahkan suara** — 'Some economists claim...', 'It is widely held that...', 'Proponents argue...' adalah pandangan orang lain, bukan penulis. Pandangan penulis biasanya muncul melalui kata evaluatif ('this view is difficult to sustain', 'rightly', 'arguably', 'a more persuasive explanation').\n- **Membaca nuansa** — 'The evidence suggests' ≠ 'The evidence proves'; 'may contribute' ≠ 'causes'; 'largely' ≠ 'entirely'. Banyak jawaban NO atau FALSE berasal dari pernyataan yang terlalu kuat dibanding teks.\n- **Mengikuti counterargument** — Pola 'It could be objected that... However...' berarti penulis menyebut keberatan untuk kemudian membantahnya. Jika soal menanyakan apakah penulis setuju dengan keberatan itu, jawabannya biasanya NO.\n\n**Synthesis** adalah kemampuan menghubungkan beberapa bagian teks. Soal seperti 'Which best summarises the writer's overall position?' tidak bisa dijawab dari satu kalimat. Anda perlu menggabungkan: pandangan apa yang dikritik di awal, bukti apa yang ditawarkan di tengah, dan kesimpulan apa (sering dengan hedging) di akhir. Kandidat band 7 cenderung memilih opsi yang cocok dengan satu paragraf; kandidat band 8-9 memilih opsi yang konsisten dengan **seluruh** arah argumen.\n\nBaca teks contoh di soal-soal lesson ini dengan cermat. Teks tersebut sengaja dibuat padat: ada pandangan konvensional, data, keberatan, dan kesimpulan berhati-hati — persis struktur yang sering muncul di passage 3.",
+    "coreConcept": "Separate the voices, measure the certainty, trace the argument.\n- Reported views: 'It is often claimed...', 'Critics contend...', 'According to X...'\n- Writer's stance: evaluative words ('persuasive', 'flawed', 'rightly', 'overstated'), hedges ('arguably', 'may', 'it seems likely').\n- Concession-rebuttal: 'Admittedly / It could be objected that... However / Nevertheless...' → the writer's view follows the rebuttal.\n- Synthesis: the correct answer about overall purpose/position must fit the beginning, middle AND end of the text.",
+    "examples": [
+      {
+        "correct": "Text: 'It is often claimed that bilingual children outperform monolinguals in executive control; the evidence for this, however, is far more mixed than the popular press suggests.' Statement: 'The writer believes the bilingual advantage has been overstated.' → YES",
+        "incorrect": "→ NO (karena penulis menyebut 'bilingual children outperform')",
+        "reason": "Klaim 'outperform' adalah pandangan yang dilaporkan ('It is often claimed'). Pandangan penulis muncul setelah 'however': bukti 'far more mixed' daripada yang dikatakan pers."
+      },
+      {
+        "correct": "Text: 'Urban trees may reduce street temperatures by several degrees.' Statement: 'Urban trees always lower street temperatures significantly.' → NO/FALSE",
+        "incorrect": "→ YES/TRUE",
+        "reason": "'May' dan 'always' berbeda tingkat keyakinan. Pernyataan soal jauh lebih kuat daripada teks."
+      },
+      {
+        "correct": "Text: 'Admittedly, the sample was small. Nevertheless, the consistency of the results across three sites is difficult to dismiss.' Writer's view: the findings deserve to be taken seriously.",
+        "incorrect": "Writer's view: the study is unreliable because the sample was small.",
+        "reason": "'Admittedly' memperkenalkan concession; posisi penulis ada setelah 'Nevertheless'."
+      },
+      {
+        "correct": "Purpose of a paragraph that describes a failed policy in detail after introducing a theory: 'to illustrate the limitations of the theory'.",
+        "incorrect": "'to describe the history of the policy'",
+        "reason": "Fungsi paragraf harus dilihat dalam konteks argumen, bukan hanya isi permukaannya."
+      }
+    ],
+    "realWorldExample": "Saat membaca jurnal untuk tesis, mahasiswa sering mengutip kalimat 'Previous studies have argued that X' seolah-olah itu pendapat penulis artikel, padahal penulis justru membantahnya di paragraf berikutnya. Kesalahan ini bisa membuat tinjauan pustaka salah total. Kemampuan memisahkan suara dalam teks adalah keterampilan akademik dasar di tingkat pascasarjana.",
+    "ieltsExample": "Passage 3 tentang 'the decline of honeybee populations' memaparkan teori pestisida, lalu menulis: 'Yet pesticides alone cannot account for the timing of the losses.' Soal YES/NO/NOT GIVEN: 'The writer considers pesticides to be the sole cause of the decline.' Jawaban: NO. Kandidat yang membaca sekilas paragraf tentang pestisida dan tidak memperhatikan 'alone' sering menjawab YES.",
+    "tables": [
+      {
+        "title": "Memetakan suara dalam teks argumentatif",
+        "headers": ["Sinyal", "Contoh", "Siapa yang berbicara?", "Implikasi untuk soal"],
+        "rows": [
+          ["Reporting verb + subjek lain", "Critics contend that...", "Pihak lain", "Belum tentu pandangan penulis"],
+          ["Passive impersonal", "It is widely believed that...", "Pandangan umum", "Sering diikuti bantahan"],
+          ["Concession", "Admittedly / It is true that...", "Penulis mengakui", "Posisi utama datang sesudahnya"],
+          ["Rebuttal", "However / Yet / Nevertheless...", "Penulis", "Ini pandangan penulis"],
+          ["Evaluative adjective", "a compelling / flawed explanation", "Penulis", "Menunjukkan sikap jelas"]
+        ]
+      },
+      {
+        "title": "Skala keyakinan (hedging) — jangan disamakan",
+        "headers": ["Lemah", "Sedang", "Kuat"],
+        "rows": [
+          ["may, might, could", "is likely to, tends to, suggests", "will, proves, demonstrates"],
+          ["some, in certain cases", "many, often, largely", "all, always, entirely"],
+          ["it is conceivable that", "it seems probable that", "it is clear that"]
+        ]
+      }
+    ],
+    "commonMistakes": [
+      {
+        "mistake": "Menjawab YES karena pernyataan soal muncul di teks, padahal itu pandangan pihak lain yang dibantah penulis.",
+        "correction": "Selalu tanyakan: 'Siapa yang mengatakan ini?' sebelum menjawab soal tentang pandangan penulis.",
+        "note": "Bahasa Indonesia akademik juga memakai pola ini, tetapi pelajar sering membaca bahasa asing dengan fokus pada kata kunci, bukan pada sumber klaim."
+      },
+      {
+        "mistake": "Mengabaikan perbedaan 'some' vs 'most' atau 'may' vs 'will'.",
+        "correction": "Garis bawahi semua quantifier dan modal di soal dan cocokkan dengan teks.",
+        "note": "Ini sumber utama jawaban NOT GIVEN yang dijawab YES/NO, atau sebaliknya."
+      },
+      {
+        "mistake": "Memilih tujuan paragraf berdasarkan topiknya saja ('to describe X').",
+        "correction": "Tanyakan fungsi paragraf dalam argumen: 'to challenge', 'to illustrate', 'to qualify', 'to introduce a counterargument'.",
+        "note": "Soal tujuan menguji fungsi, bukan isi."
+      }
+    ],
+    "strategy": "1. Baca kalimat pertama setiap paragraf dan kalimat terakhir teks untuk menangkap arah argumen (2-3 menit).\n2. Saat membaca detail, beri tanda di margin: 'O' (others' view), 'W' (writer's view), 'C' (concession).\n3. Untuk soal YES/NO/NOT GIVEN, cocokkan sumber klaim dan kekuatan klaim (quantifier, modal).\n4. Untuk soal tujuan paragraf, rumuskan fungsi dengan satu kata kerja (challenge, illustrate, qualify, support) sebelum melihat opsi.\n5. Untuk soal posisi keseluruhan, pastikan opsi konsisten dengan awal, tengah, dan akhir teks; coret opsi yang hanya cocok dengan satu paragraf.",
+    "guidedPractice": [
+      {
+        "prompt": "Teks: 'Proponents of four-day working weeks point to rising productivity in trial firms. Such trials, however, tend to involve self-selected companies whose staff were already highly motivated.' Apa sikap penulis terhadap bukti dari trial tersebut?",
+        "hint": "Perhatikan 'however' dan 'self-selected'. Apakah penulis meragukan generalisasi hasilnya?"
+      },
+      {
+        "prompt": "Teks: 'Rent controls can, in the short term, protect existing tenants.' Pernyataan: 'The writer believes rent controls benefit tenants in the long term.' Jawab YES/NO/NOT GIVEN dan jelaskan.",
+        "hint": "Teks hanya membahas jangka pendek. Apakah ada informasi tentang jangka panjang?"
+      },
+      {
+        "prompt": "Baca teks di soal Q1 lesson ini. Tandai setiap kalimat dengan O, W, atau C.",
+        "hint": "Cari reporting verb, 'admittedly', dan 'however'."
+      }
+    ],
+    "independentPractice": [
+      {
+        "prompt": "Ambil satu artikel opini dari surat kabar berbahasa Inggris dan tandai semua concession dan rebuttal. Tulis posisi penulis dalam satu kalimat.",
+        "difficulty": "easy"
+      },
+      {
+        "prompt": "Untuk passage 3 latihan, tulis fungsi setiap paragraf dengan satu kata kerja (introduce, challenge, illustrate, qualify, conclude) sebelum mengerjakan soal.",
+        "difficulty": "medium"
+      },
+      {
+        "prompt": "Tulis teks argumentatif sendiri (200 kata) dengan pandangan umum, bukti, concession, rebuttal, dan kesimpulan berhedging. Buat 4 soal YES/NO/NOT GIVEN berdasarkan teks itu.",
+        "difficulty": "hard"
+      }
+    ],
+    "summary": "Teks akademik sulit berisi beberapa suara dan tingkat keyakinan yang berbeda. Pisahkan pandangan pihak lain dari pandangan penulis, ukur kekuatan klaim melalui hedging dan quantifier, ikuti pola concession-rebuttal, dan pastikan jawaban tentang posisi atau tujuan konsisten dengan seluruh argumen.",
+    "checklist": [
+      "Saya bisa membedakan pandangan yang dilaporkan dari pandangan penulis",
+      "Saya bisa mengenali concession dan menemukan posisi penulis setelah rebuttal",
+      "Saya memeriksa quantifier dan modal sebelum menjawab YES/NO/NOT GIVEN",
+      "Saya bisa merumuskan fungsi paragraf dengan satu kata kerja",
+      "Saya memilih jawaban posisi keseluruhan yang konsisten dengan seluruh teks"
+    ],
+    "applicationTask": "Kerjakan satu passage 3 latihan (20 menit). Sebelum memeriksa kunci, tulis ringkasan argumen penulis dalam tiga kalimat: (1) pandangan yang dikritik, (2) bukti utama, (3) kesimpulan beserta tingkat keyakinannya. Setelah memeriksa kunci, analisis apakah kesalahan Anda berasal dari salah mengenali suara, salah mengukur keyakinan, atau gagal melakukan synthesis."
+  },
+  "sourceNotes": "Materi dan contoh orisinal tim Success IELTS; tidak mengambil dari buku atau tes resmi manapun.",
+  "questions": [
+    {
+      "code": "ENR-READ-001-Q1",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer believes that the urban heat island effect is caused entirely by the loss of vegetation.",
+        "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+        "context": "(A) It has become something of an orthodoxy among city planners that the urban heat island — the tendency of cities to be several degrees warmer than surrounding countryside — is primarily a story about lost greenery. Replace trees with tarmac, the argument runs, and temperatures inevitably climb. (B) There is undeniable truth in this. Satellite studies across dozens of cities show a clear inverse relationship between canopy cover and surface temperature. Yet to treat vegetation as the whole explanation is to overlook at least two other contributors: the heat released by vehicles and air-conditioning units, and the geometry of streets themselves, which can trap long-wave radiation between tall buildings at night. (C) Admittedly, these factors are harder to measure, and their relative weight varies considerably from one city to another. It would therefore be rash to claim that tree planting is ineffective. Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed, particularly in dense, high-rise districts where the night-time effect is most pronounced. (D) What emerges, then, is not a rejection of the planners' consensus but a qualification of it: greenery is a necessary part of the solution, but rarely a sufficient one."
+      },
+      "answerKey": "NO",
+      "explanation": "Paragraf B menyatakan 'to treat vegetation as the whole explanation is to overlook at least two other contributors'. Penulis menolak bahwa vegetasi adalah satu-satunya penyebab.",
+      "evidence": "Paragraf B: 'Yet to treat vegetation as the whole explanation is to overlook at least two other contributors...'",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 90
+    },
+    {
+      "code": "ENR-READ-001-Q2",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer thinks that tree-planting programmes are a waste of public money.",
+        "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+      },
+      "answerKey": "NO",
+      "explanation": "Paragraf C: 'It would therefore be rash to claim that tree planting is ineffective', dan paragraf D: 'greenery is a necessary part of the solution'. Penulis tidak menganggapnya pemborosan.",
+      "evidence": "Paragraf C: 'It would therefore be rash to claim that tree planting is ineffective.'",
+      "topics": ["environment", "government-law"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "ENR-READ-001-Q3",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 5,
+      "prompt": {
+        "text": "The writer believes the cost of reducing vehicle heat emissions would be higher than the cost of planting trees.",
+        "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks menyebut panas dari kendaraan sebagai faktor, tetapi sama sekali tidak membandingkan biaya penanganannya dengan biaya menanam pohon.",
+      "topics": ["environment", "economy-business"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "ENR-READ-001-Q4",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the main purpose of paragraph C?",
+        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+      },
+      "options": [
+        { "id": "A", "text": "to introduce a new cause of the heat island effect" },
+        { "id": "B", "text": "to acknowledge a limitation while maintaining the writer's main point" },
+        { "id": "C", "text": "to reject the planners' view completely" },
+        { "id": "D", "text": "to describe how satellite data are collected" }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf C dimulai dengan concession ('Admittedly, these factors are harder to measure') lalu menegaskan kembali poin utama ('Nevertheless, municipalities that rely on greening programmes alone are likely to be disappointed').",
+      "evidence": "Paragraf C: 'Admittedly... Nevertheless...'",
+      "topics": ["environment"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "ENR-READ-001-Q5",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Which statement best summarises the writer's overall position?",
+        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+      },
+      "options": [
+        { "id": "A", "text": "City planners have misunderstood the urban heat island and should abandon greening." },
+        { "id": "B", "text": "Vegetation loss is the only factor worth addressing in dense cities." },
+        { "id": "C", "text": "Greening is important but should be combined with measures addressing other causes." },
+        { "id": "D", "text": "The heat island effect is too complex to be reduced by any policy." }
+      ],
+      "answerKey": "C",
+      "explanation": "Synthesis dari seluruh teks: penulis menerima peran vegetasi (B), menambah faktor lain (B-C), dan menyimpulkan bahwa greenery 'necessary... but rarely a sufficient one' (D). Opsi A dan D terlalu ekstrem; opsi B bertentangan dengan teks.",
+      "evidence": "Paragraf D: 'not a rejection of the planners' consensus but a qualification of it'",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 90
+    },
+    {
+      "code": "ENR-READ-001-Q6",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "According to the writer, the night-time heat effect is strongest in dense districts with ____ buildings.",
+        "instructions": "Choose ONE WORD from the text.",
+        "context": "Use the same text as Question 1 (paragraphs A-D about the urban heat island)."
+      },
+      "answerKey": "high-rise",
+      "acceptedAnswers": ["tall", "highrise"],
+      "explanation": "Paragraf C menyebut 'dense, high-rise districts where the night-time effect is most pronounced'; paragraf B menyebut 'tall buildings' yang memerangkap radiasi.",
+      "evidence": "Paragraf C: '...particularly in dense, high-rise districts where the night-time effect is most pronounced.'",
+      "wordLimit": 1,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-READ-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In the sentence 'It is often claimed that X; the evidence for this, however, is far more mixed', whose view is 'X'?" },
+      "options": [
+        { "id": "A", "text": "The writer's firm belief" },
+        { "id": "B", "text": "A reported view that the writer goes on to question" },
+        { "id": "C", "text": "A scientific fact accepted by everyone" },
+        { "id": "D", "text": "The reader's assumption" }
+      ],
+      "answerKey": "B",
+      "explanation": "'It is often claimed' melaporkan pandangan umum, dan 'however... far more mixed' menunjukkan penulis meragukannya.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 30
+    }
+  ]
+}
