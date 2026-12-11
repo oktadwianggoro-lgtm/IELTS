@@ -26,14 +26,14 @@ export default async function CoursePathPage({
   if (!coursePath) notFound();
 
   return (
-    <div className="mx-auto w-full max-w-4xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <Button render={<Link href="/materi">Kembali ke Materi</Link>} variant="ghost" size="sm" />
         <h1 className="mt-2 text-2xl font-semibold tracking-tight">{coursePath.title}</h1>
         <p className="text-muted-foreground mt-1 text-sm">{coursePath.description}</p>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2">
+      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
         {coursePath.modules.map((module) => (
           <Link key={module.id} href={`/materi/${coursePath.code}/${module.code}`}>
             <Card className="hover:border-brand-navy h-full transition-colors">

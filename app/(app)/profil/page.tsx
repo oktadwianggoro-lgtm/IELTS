@@ -39,7 +39,7 @@ export default async function ProfilePage() {
   const plan = await getUserPlan(user.id);
 
   return (
-    <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
+    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
       <Card>
         <CardHeader>
           <CardTitle>Akun</CardTitle>
@@ -182,7 +182,9 @@ export default async function ProfilePage() {
         </CardHeader>
         <CardContent className="text-muted-foreground text-sm">
           {PAYMENTS_ENABLED ? (
-            <p>Semua fitur belajar saat ini gratis. Pembelian paket belum tersedia di platform ini.</p>
+            <p>
+              Semua fitur belajar saat ini gratis. Pembelian paket belum tersedia di platform ini.
+            </p>
           ) : (
             <p>
               Semua fitur belajar saat ini gratis untuk semua pengguna. Paket Premium (opsional)

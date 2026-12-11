@@ -2,6 +2,34 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 20 — Tampilan penuh layar & responsif di semua perangkat
+
+### Diperbaiki
+
+- **Font tampil serif di seluruh aplikasi.** Variabel `--font-sans` di
+  `globals.css` merujuk dirinya sendiri sehingga browser jatuh ke font
+  default (serif). Kini memakai Geist dengan fallback sistem sans-serif.
+- Tombol "lesson berikutnya" dengan judul panjang meluap di layar ponsel;
+  diganti kartu navigasi Sebelumnya/Berikutnya yang membungkus teks.
+
+### Diubah
+
+- **Sistem lebar halaman baru**: utilitas `page-container` (maks. 96rem)
+  dan `page-container-narrow` (maks. 64rem) menggantikan kolom sempit
+  `max-w-3xl`/`max-w-4xl` di semua halaman siswa, admin, landing,
+  onboarding, dan privasi. Padding bertambah di layar besar (`lg:p-8`).
+- **Tipografi fluid**: ukuran dasar teks menyesuaikan lebar layar
+  (`clamp(1rem, …, 1.1875rem)`) agar proporsional dari ponsel hingga monitor lebar.
+- **Info IELTS didesain ulang**: header lengket, hero gradien dengan pintasan
+  bagian, 4 kartu skill berwarna, kartu Academic vs GT dan penilaian
+  berdampingan, FAQ dan glosarium dalam grid, tautan resmi bergaya daftar berhuruf.
+- **Halaman lesson dua kolom**: daftar isi lengket di sisi kanan (≥ xl),
+  Penjelasan dan Konsep inti berdampingan di layar sangat lebar, contoh dan
+  kesalahan umum dalam grid.
+- Grid kartu (Materi, jalur, dashboard, landing, katalog lab) bertambah
+  kolom di layar lebar; daftar passage/task di lab tampil dua kolom.
+- Nomor daftar isi lesson tidak lagi pudar (kontras WCAG AA).
+
 ## Fase 19 — Review ahli seluruh materi, lab latihan diperluas, launcher tahan banting
 
 ### Diperbaiki

@@ -12,7 +12,7 @@ export default async function AdminUsersPage() {
   });
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="page-container space-y-6">
       <Card>
         <CardHeader>
           <CardTitle>Manajemen Pengguna</CardTitle>

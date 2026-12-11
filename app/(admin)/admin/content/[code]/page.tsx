@@ -129,7 +129,7 @@ export default async function AdminContentDetailPage({
     const questionStats = await getQuestionStats(lesson.questions.map((q) => q.id));
 
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <div className="page-container space-y-6">
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">

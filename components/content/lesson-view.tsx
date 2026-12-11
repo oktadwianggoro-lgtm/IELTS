@@ -70,7 +70,7 @@ function Section({
         </span>
         {title}
       </h2>
-      <div className="text-foreground/90 space-y-3 text-[15px] leading-relaxed">{children}</div>
+      <div className="text-foreground/90 space-y-3 text-base leading-relaxed">{children}</div>
     </section>
   );
 }
@@ -103,9 +103,9 @@ function Callout({
   );
 }
 
-function Lettered({ items }: { items: React.ReactNode[] }) {
+function Lettered({ items, className }: { items: React.ReactNode[]; className?: string }) {
   return (
-    <ol className="space-y-2.5">
+    <ol className={cn("space-y-2.5", className)}>
       {items.map((item, i) => (
         <li key={i} className="flex gap-3">
           <span
@@ -136,10 +136,12 @@ function domainOf(url: string) {
   }
 }
 
-export function LessonView({ lesson }: { lesson: LessonViewData }) {
-  const c = lesson.content;
+export type LessonTocItem = { id: string; label: string };
 
-  const toc = [
+/** Section anchors of a lesson, shared by the inline chip list (small
+ * screens) and the sticky sidebar (xl+) so both always match. */
+export function lessonTocItems(c: LessonContent): LessonTocItem[] {
+  return [
     { id: "penjelasan", label: "Penjelasan" },
     { id: "konsep", label: "Konsep inti" },
     { id: "contoh", label: "Contoh" },
@@ -150,6 +152,35 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
     { id: "ringkasan", label: "Ringkasan" },
     ...(c.references?.length ? [{ id: "referensi", label: "Referensi" }] : []),
   ];
+}
+
+/** Sticky vertical table of contents for wide screens. */
+export function LessonTocAside({ items }: { items: LessonTocItem[] }) {
+  return (
+    <nav aria-label="Daftar isi lesson (samping)" className="sticky top-20 space-y-1">
+      <p className="text-muted-foreground mb-2 text-xs font-semibold tracking-wide uppercase">
+        Daftar isi
+      </p>
+      <ol className="border-border space-y-0.5 border-l">
+        {items.map((t, i) => (
+          <li key={t.id}>
+            <a
+              href={`#${t.id}`}
+              className="text-muted-foreground hover:text-foreground hover:border-brand-navy -ml-px block border-l-2 border-transparent py-1.5 pl-3 text-sm transition-colors"
+            >
+              <span className="mr-1.5 tabular-nums">{i + 1}.</span>
+              {t.label}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
+export function LessonView({ lesson }: { lesson: LessonViewData }) {
+  const c = lesson.content;
+  const toc = lessonTocItems(c);
 
   return (
     <article className="space-y-8">
@@ -176,7 +207,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
               <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes} menit
             </span>
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl">
+          <h1 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl xl:text-4xl">
             {lesson.title}
           </h1>
         </div>
@@ -187,7 +218,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         <p className="mb-3 flex items-center gap-2 text-sm font-semibold">
           <Target className="text-brand-teal h-4 w-4" aria-hidden /> Setelah lesson ini, Anda bisa:
         </p>
-        <ul className="grid gap-2 text-sm sm:grid-cols-1">
+        <ul className="grid gap-x-6 gap-y-2 md:grid-cols-2">
           {lesson.objectives.map((o) => (
             <li key={o} className="flex items-start gap-2">
               <CheckCircle2 className="text-success mt-0.5 h-4 w-4 shrink-0" aria-hidden />
@@ -198,7 +229,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
       </div>
 
       {/* Table of contents */}
-      <nav aria-label="Daftar isi lesson" className="flex flex-wrap gap-2">
+      <nav aria-label="Daftar isi lesson" className="flex flex-wrap gap-2 xl:hidden">
         {toc.map((t, i) => (
           <a
             key={t.id}
@@ -210,18 +241,25 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         ))}
       </nav>
 
-      <Section id="penjelasan" icon={BookOpen} title="Penjelasan">
-        <RichText text={c.explanationId} />
-      </Section>
+      {/* On very wide screens the explanation and the core-concept card sit
+          side by side, so the page uses the width while each column keeps a
+          readable line length. */}
+      <div className="grid gap-8 2xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] 2xl:items-start">
+        <Section id="penjelasan" icon={BookOpen} title="Penjelasan">
+          <RichText text={c.explanationId} />
+        </Section>
 
-      <Section id="konsep" icon={Lightbulb} title="Konsep inti" tone="amber">
-        <Callout icon={Sparkles} label="Core concept" tone="amber">
-          <RichText text={c.coreConcept} />
-        </Callout>
-      </Section>
+        <div className="2xl:sticky 2xl:top-20">
+          <Section id="konsep" icon={Lightbulb} title="Konsep inti" tone="amber">
+            <Callout icon={Sparkles} label="Core concept" tone="amber">
+              <RichText text={c.coreConcept} />
+            </Callout>
+          </Section>
+        </div>
+      </div>
 
       <Section id="contoh" icon={PenLine} title="Contoh" tone="teal">
-        <div className="space-y-3">
+        <div className="grid gap-3 lg:grid-cols-2">
           {c.examples.map((ex, i) => (
             <div key={i} className="overflow-hidden rounded-xl border">
               <div className="bg-success/5 flex gap-2 px-4 py-2.5">
@@ -245,16 +283,18 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
             </div>
           ))}
         </div>
-        {c.realWorldExample ? (
-          <Callout icon={Globe2} label="Dalam kehidupan nyata" tone="teal">
-            <RichText text={c.realWorldExample} />
-          </Callout>
-        ) : null}
-        {c.ieltsExample ? (
-          <Callout icon={GraduationCap} label="Di ujian IELTS" tone="navy">
-            <RichText text={c.ieltsExample} />
-          </Callout>
-        ) : null}
+        <div className="grid gap-3 lg:grid-cols-2">
+          {c.realWorldExample ? (
+            <Callout icon={Globe2} label="Dalam kehidupan nyata" tone="teal">
+              <RichText text={c.realWorldExample} />
+            </Callout>
+          ) : null}
+          {c.ieltsExample ? (
+            <Callout icon={GraduationCap} label="Di ujian IELTS" tone="navy">
+              <RichText text={c.ieltsExample} />
+            </Callout>
+          ) : null}
+        </div>
       </Section>
 
       {c.tables?.length ? (
@@ -301,6 +341,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         tone="rose"
       >
         <Lettered
+          className="grid gap-4 space-y-0 lg:grid-cols-2"
           items={c.commonMistakes.map((m, i) => (
             <div key={i} className="space-y-1">
               <p className="text-destructive">

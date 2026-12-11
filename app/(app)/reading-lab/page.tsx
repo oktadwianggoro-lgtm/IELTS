@@ -25,7 +25,7 @@ export default async function ReadingLabPage() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Reading Lab</h1>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -41,7 +41,7 @@ export default async function ReadingLabPage() {
             <CardHeader>
               <CardTitle className="text-base">{READING_EXAM_TYPE_LABEL[examType]}</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-2">
+            <CardContent className="grid gap-2 lg:grid-cols-2">
               {items.length === 0 ? (
                 <p className="text-muted-foreground text-sm">Segera tersedia.</p>
               ) : (

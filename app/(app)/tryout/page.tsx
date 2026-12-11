@@ -23,7 +23,7 @@ export default async function TryoutPage() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Tryout IELTS</h1>
         <p className="text-muted-foreground mt-1 text-sm">

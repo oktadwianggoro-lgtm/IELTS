@@ -1,10 +1,14 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { LessonView, type LessonViewData } from "@/components/content/lesson-view";
+import {
+  LessonTocAside,
+  LessonView,
+  lessonTocItems,
+  type LessonViewData,
+} from "@/components/content/lesson-view";
 import { LessonActions } from "@/components/content/lesson-actions";
 import { LessonQuiz, type QuizQuestionPublic } from "@/components/content/lesson-quiz";
 import { LessonViewTracker } from "@/components/content/lesson-view-tracker";
@@ -77,7 +81,7 @@ export default async function LessonPage({
   }));
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <LessonViewTracker lessonCode={lesson.code} />
 
       <nav className="text-muted-foreground flex flex-wrap items-center gap-1 text-xs">
@@ -103,46 +107,60 @@ export default async function LessonPage({
         </Card>
       ) : null}
 
-      <LessonView lesson={lessonView} />
+      <div className="grid gap-10 xl:grid-cols-[minmax(0,1fr)_15rem]">
+        <div className="min-w-0 space-y-6">
+          <LessonView lesson={lessonView} />
 
-      <Separator />
+          <Separator />
 
-      <div>
-        <h2 className="mb-3 text-lg font-semibold tracking-tight">Mini-quiz</h2>
-        <LessonQuiz questions={publicQuestions} />
-      </div>
+          <div id="mini-quiz" className="scroll-mt-20">
+            <h2 className="mb-3 text-xl font-semibold tracking-tight">Mini-quiz</h2>
+            <LessonQuiz questions={publicQuestions} />
+          </div>
 
-      <Separator />
+          <Separator />
 
-      <LessonActions
-        lessonCode={lesson.code}
-        initialBookmarked={Boolean(bookmark)}
-        initialNote={note?.body ?? ""}
-        initialCompleted={progress?.status === "COMPLETED"}
-      />
-
-      <div className="flex items-center justify-between pt-2">
-        {prevLesson ? (
-          <Button
-            render={
-              <Link href={`/materi/${coursePathCode}/${moduleCode}/${prevLesson.code}`}>
-                <ChevronLeft className="h-4 w-4" /> {prevLesson.title}
-              </Link>
-            }
-            variant="outline"
+          <LessonActions
+            lessonCode={lesson.code}
+            initialBookmarked={Boolean(bookmark)}
+            initialNote={note?.body ?? ""}
+            initialCompleted={progress?.status === "COMPLETED"}
           />
-        ) : (
-          <span />
-        )}
-        {nextLesson ? (
-          <Button
-            render={
-              <Link href={`/materi/${coursePathCode}/${moduleCode}/${nextLesson.code}`}>
-                {nextLesson.title} <ChevronRight className="h-4 w-4" />
+
+          <nav aria-label="Navigasi lesson" className="grid gap-3 pt-2 sm:grid-cols-2">
+            {prevLesson ? (
+              <Link
+                href={`/materi/${coursePathCode}/${moduleCode}/${prevLesson.code}`}
+                className="border-border hover:border-brand-navy bg-card group flex items-center gap-3 rounded-xl border p-4 transition-colors"
+              >
+                <ChevronLeft className="text-muted-foreground h-5 w-5 shrink-0" aria-hidden />
+                <span className="min-w-0">
+                  <span className="text-muted-foreground block text-xs">Sebelumnya</span>
+                  <span className="block font-medium break-words">{prevLesson.title}</span>
+                </span>
               </Link>
-            }
+            ) : (
+              <span className="hidden sm:block" />
+            )}
+            {nextLesson ? (
+              <Link
+                href={`/materi/${coursePathCode}/${moduleCode}/${nextLesson.code}`}
+                className="bg-brand-navy hover:bg-brand-navy/90 text-brand-navy-foreground flex items-center justify-end gap-3 rounded-xl p-4 text-right transition-colors"
+              >
+                <span className="min-w-0">
+                  <span className="block text-xs opacity-80">Berikutnya</span>
+                  <span className="block font-medium break-words">{nextLesson.title}</span>
+                </span>
+                <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />
+              </Link>
+            ) : null}
+          </nav>
+        </div>
+        <aside className="hidden xl:block">
+          <LessonTocAside
+            items={[...lessonTocItems(lessonView.content), { id: "mini-quiz", label: "Mini-quiz" }]}
           />
-        ) : null}
+        </aside>
       </div>
     </div>
   );

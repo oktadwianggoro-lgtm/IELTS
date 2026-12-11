@@ -27,7 +27,7 @@ export default async function DiagnosticTestPage({
   }));
 
   return (
-    <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
+    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
       <Card>
         <CardHeader>
           <CardTitle>Diagnostic Test</CardTitle>

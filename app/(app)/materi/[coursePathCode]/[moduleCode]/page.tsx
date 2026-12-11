@@ -41,7 +41,7 @@ export default async function ModulePage({
   const pct = mod.lessons.length ? Math.round((doneCount / mod.lessons.length) * 100) : 0;
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <Button
           render={<Link href={`/materi/${coursePathCode}`}>Kembali ke {mod.coursePath.title}</Link>}

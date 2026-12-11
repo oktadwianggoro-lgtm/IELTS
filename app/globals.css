@@ -7,8 +7,14 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Was `var(--font-sans)` — a self-reference, which is invalid CSS, so every
+     page silently fell back to the browser's default serif (Times). Points at
+     the Geist variable next/font sets on <html>, with a system stack in case
+     the font can't be fetched (e.g. corporate network at build time). */
+  --font-sans:
+    var(--font-geist-sans), ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "Cascadia Code", Consolas, monospace;
   --font-heading: var(--font-sans);
   --color-brand-navy: var(--brand-navy);
   --color-brand-navy-foreground: var(--brand-navy-foreground);
@@ -166,5 +172,33 @@
   }
   html {
     @apply font-sans;
+    /* Fluid type scale: every rem-based size (text, spacing, max-widths)
+       grows smoothly with the viewport — 16px on phones/tablets, ~18px on a
+       1366px laptop, capped at 19px on 1920px+ monitors — so the UI stays
+       proportional instead of looking tiny with empty margins on big screens. */
+    font-size: clamp(1rem, 0.875rem + 0.3vw, 1.1875rem);
+    text-rendering: optimizeLegibility;
   }
+}
+
+/* Page width system (Fase 20). Two widths only, so every page lines up:
+   - page-container: content/catalog pages — fills large screens.
+   - page-container-narrow: single-task flows (a quiz, a form, one writing
+     task) where a focused column is easier to work in.
+   Both are rem-based, so they scale with the fluid root font-size above. */
+@utility page-container {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 96rem;
+}
+
+@utility page-container-narrow {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 64rem;
+}
+
+/* Comfortable reading measure for long prose inside wide layouts. */
+@utility prose-measure {
+  max-width: 80ch;
 }

@@ -28,7 +28,7 @@ export default async function PrivacyPage() {
         </Link>
       </header>
 
-      <main className="mx-auto w-full max-w-3xl flex-1 space-y-8 px-4 py-10 sm:px-6">
+      <main className="page-container flex-1 space-y-8 px-4 py-10 sm:px-6 lg:px-8">
         <div>
           <Badge variant="secondary" className="mb-3">
             Privasi
@@ -113,15 +113,18 @@ export default async function PrivacyPage() {
               — tidak perlu menghubungi siapa pun:
             </p>
             <ul className="list-disc space-y-1 pl-5">
-              <li>Nonaktifkan analitik kapan saja lewat sakelar &ldquo;Analitik penggunaan&rdquo;.</li>
               <li>
-                Nonaktifkan nama samaran di leaderboard lewat sakelar &ldquo;Ikut leaderboard&rdquo;.
+                Nonaktifkan analitik kapan saja lewat sakelar &ldquo;Analitik penggunaan&rdquo;.
+              </li>
+              <li>
+                Nonaktifkan nama samaran di leaderboard lewat sakelar &ldquo;Ikut
+                leaderboard&rdquo;.
               </li>
               <li>
                 Hapus akun secara permanen lewat tombol &ldquo;Hapus Akun&rdquo; — menghapus data
-                akun dan data belajar Anda. Event analitik yang sudah tercatat dianonimkan (tautan ke
-                akun Anda diputus), bukan ikut terhapus, supaya statistik agregat yang sudah ada tetap
-                akurat untuk pengguna lain.
+                akun dan data belajar Anda. Event analitik yang sudah tercatat dianonimkan (tautan
+                ke akun Anda diputus), bukan ikut terhapus, supaya statistik agregat yang sudah ada
+                tetap akurat untuk pengguna lain.
               </li>
             </ul>
           </CardContent>

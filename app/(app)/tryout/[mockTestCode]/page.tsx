@@ -77,7 +77,7 @@ export default async function MockTestPage({
   });
 
   return (
-    <div className="mx-auto w-full max-w-5xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <nav className="text-muted-foreground flex items-center gap-1 text-xs">
         <Link href="/tryout" className="hover:underline">
           Tryout IELTS

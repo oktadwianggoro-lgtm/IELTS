@@ -25,7 +25,7 @@ export default async function ListeningLabPage() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Listening Lab</h1>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -40,7 +40,7 @@ export default async function ListeningLabPage() {
             <CardHeader>
               <CardTitle className="text-base">{LISTENING_SECTION_LABEL[section]}</CardTitle>
             </CardHeader>
-            <CardContent className="space-y-2">
+            <CardContent className="grid gap-2 lg:grid-cols-2">
               {items.length === 0 ? (
                 <p className="text-muted-foreground text-sm">Segera tersedia.</p>
               ) : (

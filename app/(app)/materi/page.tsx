@@ -66,7 +66,7 @@ export default async function MateriCatalogPage() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-5xl space-y-8 p-4 sm:p-6">
+    <div className="page-container space-y-8 p-4 sm:p-6 lg:p-8">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Materi</h1>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -98,7 +98,7 @@ export default async function MateriCatalogPage() {
         <h2 className="text-muted-foreground text-sm font-semibold tracking-wide uppercase">
           Jalur Berjenjang — dari nol sampai Band 9
         </h2>
-        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
           {mainPaths.map((path, i) => (
             <li key={path.id}>
               <PathCard path={path} step={i + 1} />
@@ -111,7 +111,7 @@ export default async function MateriCatalogPage() {
         <h2 className="text-muted-foreground text-sm font-semibold tracking-wide uppercase">
           Jalur Khusus
         </h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
           {specialPaths.map((path) => (
             <PathCard key={path.id} path={path} />
           ))}

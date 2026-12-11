@@ -22,7 +22,7 @@ export default async function TestBuilderPage() {
   });
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="page-container space-y-6">
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center justify-between">

@@ -25,11 +25,11 @@ export function LandingContent() {
       </header>
 
       <main className="flex-1">
-        <section className="mx-auto max-w-5xl px-4 py-16 text-center sm:px-6 sm:py-24">
+        <section className="page-container px-4 py-16 text-center sm:px-6 sm:py-24 lg:px-8">
           <Badge variant="secondary" className="mb-4">
             {t.landing.heroEyebrow}
           </Badge>
-          <h1 className="text-foreground mx-auto max-w-3xl text-3xl font-bold tracking-tight sm:text-5xl">
+          <h1 className="text-foreground mx-auto max-w-4xl text-4xl font-bold tracking-tight text-balance sm:text-5xl xl:text-6xl">
             {t.landing.heroTitle}
           </h1>
           <p className="text-muted-foreground mx-auto mt-4 max-w-2xl text-base text-balance sm:text-lg">
@@ -45,7 +45,7 @@ export function LandingContent() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+        <section className="page-container px-4 py-12 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
               {t.landing.skillsTitle}
@@ -66,8 +66,8 @@ export function LandingContent() {
           </div>
         </section>
 
-        <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
-          <div className="grid gap-4 sm:grid-cols-2">
+        <section className="page-container px-4 py-12 sm:px-6 lg:px-8">
+          <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
             <Card>
               <CardHeader className="flex-row items-center gap-3 space-y-0">
                 <span className="bg-brand-teal/10 text-brand-teal flex h-10 w-10 items-center justify-center rounded-full">

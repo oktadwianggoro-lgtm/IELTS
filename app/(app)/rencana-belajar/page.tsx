@@ -31,7 +31,7 @@ export default async function StudyPlanPage() {
 
   if (!plan || plan.items.length === 0) {
     return (
-      <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
+      <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">Rencana Belajar</h1>
           <p className="text-muted-foreground mt-1 text-sm">Belum ada rencana belajar aktif.</p>
@@ -64,7 +64,7 @@ export default async function StudyPlanPage() {
   const doneCount = plan.items.filter((i) => i.status === "DONE").length;
 
   return (
-    <div className="mx-auto w-full max-w-2xl space-y-6 p-4 sm:p-6">
+    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Rencana Belajar</h1>
         <p className="text-muted-foreground mt-1 text-sm">

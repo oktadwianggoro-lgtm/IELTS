@@ -21,7 +21,7 @@ export default async function AdminAuditLogPage() {
   });
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="page-container space-y-6">
       <Card>
         <CardHeader>
           <CardTitle>Audit Log</CardTitle>

@@ -30,7 +30,7 @@ export default async function SpeakingPromptPage({
   const revealed = latestSubmission?.status === "COMPLETED";
 
   return (
-    <div className="mx-auto w-full max-w-3xl space-y-6 p-4 sm:p-6">
+    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
       <nav className="text-muted-foreground flex items-center gap-1 text-xs">
         <Link href="/speaking-lab" className="hover:underline">
           Speaking Lab

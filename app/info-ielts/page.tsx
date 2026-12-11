@@ -21,6 +21,37 @@ export const metadata: Metadata = {
   },
 };
 
+const SKILL_TILES = [
+  {
+    skill: "Listening",
+    time: "~30 menit",
+    items: "4 part · 40 soal",
+    note: "Audio diputar sekali. Tes kertas: +10 menit memindahkan jawaban; tes komputer: ±2 menit memeriksa.",
+    tone: "bg-brand-teal/5 border-brand-teal/30",
+  },
+  {
+    skill: "Reading",
+    time: "60 menit",
+    items: "3 teks · 40 soal",
+    note: "Tanpa waktu tambahan untuk memindahkan jawaban — kelola waktu ±20 menit per teks.",
+    tone: "bg-brand-navy/5 border-brand-navy/30",
+  },
+  {
+    skill: "Writing",
+    time: "60 menit",
+    items: "2 task",
+    note: "Task 1 min. 150 kata (±20 menit), Task 2 min. 250 kata (±40 menit, bobot dua kali).",
+    tone: "bg-brand-amber/10 border-brand-amber/40",
+  },
+  {
+    skill: "Speaking",
+    time: "11–14 menit",
+    items: "3 part · tatap muka",
+    note: "Part 1 topik sehari-hari, Part 2 cue card (1 menit persiapan), Part 3 diskusi.",
+    tone: "bg-success/5 border-success/30",
+  },
+];
+
 const FAQ_ITEMS = [
   {
     q: "Berapa lama hasil IELTS keluar?",
@@ -45,7 +76,10 @@ const FAQ_ITEMS = [
 ];
 
 const GLOSSARY_ITEMS = [
-  { term: "Band Score", def: "Skala 0–9 yang mengukur kemampuan bahasa Inggris, per skill maupun secara keseluruhan." },
+  {
+    term: "Band Score",
+    def: "Skala 0–9 yang mengukur kemampuan bahasa Inggris, per skill maupun secara keseluruhan.",
+  },
   {
     term: "Task Response / Task Achievement",
     def: "Seberapa lengkap dan relevan jawaban Writing Anda menjawab instruksi soal.",
@@ -63,7 +97,10 @@ const GLOSSARY_ITEMS = [
     term: "Fluency and Coherence",
     def: "Kriteria Speaking: kelancaran berbicara tanpa jeda berlebihan, dengan ide yang tersusun jelas.",
   },
-  { term: "Pronunciation", def: "Kriteria Speaking: kejelasan pelafalan yang mudah dipahami pendengar." },
+  {
+    term: "Pronunciation",
+    def: "Kriteria Speaking: kejelasan pelafalan yang mudah dipahami pendengar.",
+  },
   {
     term: "Computer-delivered vs Paper-based",
     def: "Dua format pelaksanaan tes yang tersedia tergantung lokasi dan pusat tes Anda.",
@@ -91,177 +128,210 @@ export default async function InfoIeltsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <header className="border-border flex h-16 items-center justify-between border-b px-4 sm:px-6">
-        <Logo />
-        <Link
-          href={session?.user ? "/dashboard" : "/register"}
-          className="text-brand-navy text-sm font-medium hover:underline"
-        >
-          {session?.user ? "Ke Dashboard" : "Mulai Belajar Gratis"}
-        </Link>
+      <header className="border-border bg-background/80 sticky top-0 z-20 border-b backdrop-blur">
+        <div className="page-container flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
+          <Logo />
+          <Link
+            href={session?.user ? "/dashboard" : "/register"}
+            className="bg-brand-navy text-brand-navy-foreground rounded-lg px-4 py-2 text-sm font-semibold transition-opacity hover:opacity-90"
+          >
+            {session?.user ? "Ke Dashboard" : "Mulai Belajar Gratis"}
+          </Link>
+        </div>
       </header>
 
-      <main className="mx-auto w-full max-w-3xl flex-1 space-y-8 px-4 py-10 sm:px-6">
-        <div>
-          <Badge variant="secondary" className="mb-3">
-            Info IELTS
-          </Badge>
-          <h1 className="text-3xl font-bold tracking-tight">Panduan IELTS Independen</h1>
-          <p className="text-muted-foreground mt-3 text-sm leading-relaxed">
-            Ringkasan format, penilaian, dan istilah IELTS yang diparafrasekan dari sumber resmi
-            untuk membantu Anda bersiap — bukan pengganti situs resmi IELTS.
-          </p>
-        </div>
-
-        <Disclaimer />
-
-        <Card>
-          <CardHeader>
-            <CardTitle>IELTS Academic vs General Training</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-3 text-sm leading-relaxed">
-            <p>
-              Kedua versi IELTS berbagi section Listening dan Speaking yang identik. Reading
-              sama-sama berisi 40 soal dalam 60 menit di kedua versi, tapi jenis teksnya berbeda:
-              Academic memakai teks bergaya akademik (artikel, laporan penelitian), sementara
-              General Training memakai teks sehari-hari seperti pengumuman kerja, iklan, atau surat
-              resmi.
+      <main className="flex-1">
+        {/* Hero */}
+        <section className="bg-linear-to-br from-[#1e3a6b] to-[#0b756c] text-white">
+          <div className="page-container px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+            <Badge className="mb-4 bg-white/15 text-white hover:bg-white/20">Info IELTS</Badge>
+            <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">
+              Panduan IELTS Independen
+            </h1>
+            <p className="mt-4 max-w-3xl text-lg leading-relaxed text-white/90">
+              Ringkasan format, penilaian, dan istilah IELTS yang diparafrasekan dari sumber resmi
+              untuk membantu Anda bersiap — bukan pengganti situs resmi IELTS.
             </p>
-            <p>
-              Writing juga punya dua task di kedua versi. Task 1 berbeda: Academic meminta Anda
-              mendeskripsikan data visual (grafik, diagram, tabel, atau proses), sedangkan General
-              Training meminta Anda menulis surat menanggapi sebuah situasi. Task 2 (esai
-              argumentatif) strukturnya serupa di kedua versi, meski topiknya bisa berbeda nuansa.
-            </p>
-            <p>
-              Secara umum, Academic ditujukan untuk pendaftaran universitas atau registrasi
-              profesional, sedangkan General Training ditujukan untuk migrasi, pekerjaan, atau
-              pendidikan non-universitas — dan biasanya tidak diterima untuk pendaftaran
-              universitas.
-            </p>
-          </CardContent>
-        </Card>
+            <nav aria-label="Isi halaman" className="mt-8 flex flex-wrap gap-2">
+              {[
+                ["#format", "Format & durasi"],
+                ["#versi", "Academic vs GT"],
+                ["#penilaian", "Cara penilaian"],
+                ["#kalkulator", "Kalkulator band"],
+                ["#faq", "FAQ"],
+                ["#glosarium", "Glosarium"],
+                ["#tautan", "Tautan resmi"],
+              ].map(([href, label]) => (
+                <a
+                  key={href}
+                  href={href}
+                  className="rounded-full bg-white/15 px-3.5 py-1.5 text-sm font-medium transition-colors hover:bg-white/25"
+                >
+                  {label}
+                </a>
+              ))}
+            </nav>
+          </div>
+        </section>
 
-        <Card>
-          <CardHeader>
-            <CardTitle>Format dan Durasi Tes</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-2 text-sm">
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-              <div>
-                <p className="font-medium">Listening</p>
-                <p className="text-muted-foreground">~30 menit, 40 soal</p>
-              </div>
-              <div>
-                <p className="font-medium">Reading</p>
-                <p className="text-muted-foreground">~60 menit, 40 soal</p>
-              </div>
-              <div>
-                <p className="font-medium">Writing</p>
-                <p className="text-muted-foreground">~60 menit, 2 task</p>
-              </div>
-              <div>
-                <p className="font-medium">Speaking</p>
-                <p className="text-muted-foreground">~11–14 menit</p>
-              </div>
+        <div className="page-container space-y-10 px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+          <Disclaimer />
+
+          {/* Format tiles */}
+          <section id="format" aria-labelledby="format-h" className="scroll-mt-24 space-y-4">
+            <h2 id="format-h" className="text-2xl font-semibold tracking-tight">
+              Format dan Durasi Tes
+            </h2>
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+              {SKILL_TILES.map((t) => (
+                <div key={t.skill} className={`rounded-2xl border p-5 ${t.tone}`}>
+                  <p className="text-sm font-semibold tracking-wide uppercase opacity-80">
+                    {t.skill}
+                  </p>
+                  <p className="mt-2 text-3xl font-bold">{t.time}</p>
+                  <p className="mt-1 font-medium">{t.items}</p>
+                  <p className="text-muted-foreground mt-3 text-sm leading-relaxed">{t.note}</p>
+                </div>
+              ))}
             </div>
-            <p className="text-muted-foreground mt-2">
+            <p className="text-muted-foreground prose-measure leading-relaxed">
               Total sekitar 2 jam 45 menit. Listening, Reading, dan Writing dikerjakan berurutan di
               hari yang sama tanpa jeda; Speaking bisa di hari yang sama atau dijadwalkan dalam
               rentang ±7 hari, tergantung pusat tes.
             </p>
-          </CardContent>
-        </Card>
+          </section>
 
-        <Card>
-          <CardHeader>
-            <CardTitle>Cara Penilaian</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-2 text-sm leading-relaxed">
-            <p>
-              Setiap skill dinilai pada skala 0–9. Listening dan Reading dinilai dari jumlah jawaban
-              benar (raw score) yang dikonversi ke band — konversi ini bisa sedikit berbeda antar
-              versi tes, jadi aplikasi ini membaca tabel konversi yang diverifikasi dan diberi
-              tanggal, bukan angka tetap (lihat Tryout IELTS untuk contohnya).
-            </p>
-            <p>
-              Writing dinilai dari empat kriteria: Task Response/Achievement, Coherence and
-              Cohesion, Lexical Resource, dan Grammatical Range and Accuracy — dengan Task 2 berbobot
-              lebih besar dari Task 1. Speaking dinilai dari Fluency and Coherence, Lexical
-              Resource, Grammatical Range and Accuracy, dan Pronunciation.
-            </p>
-            <p>
-              Overall band adalah rata-rata keempat skill, dibulatkan dengan aturan resmi: rata-rata
-              berakhiran .25 dibulatkan naik ke half band berikutnya, dan .75 dibulatkan naik ke
-              whole band berikutnya.
-            </p>
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>Kalkulator Estimasi Overall Band</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <BandCalculator />
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>FAQ</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-4">
-            {FAQ_ITEMS.map((item) => (
-              <div key={item.q} className="space-y-1 text-sm">
-                <p className="font-medium">{item.q}</p>
-                <p className="text-muted-foreground leading-relaxed">{item.a}</p>
-              </div>
-            ))}
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>Glosarium</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-3">
-            {GLOSSARY_ITEMS.map((item) => (
-              <div key={item.term} className="text-sm">
-                <p className="font-medium">{item.term}</p>
-                <p className="text-muted-foreground">{item.def}</p>
-              </div>
-            ))}
-          </CardContent>
-        </Card>
-
-        <Card>
-          <CardHeader>
-            <CardTitle>Tautan Resmi</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-2 text-sm">
-            {resources.map((r) => (
-              <div key={r.id}>
-                <a
-                  href={r.url}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="text-brand-navy hover:underline"
-                >
-                  {r.label}
-                </a>
-                <p className="text-muted-foreground text-xs">
-                  Diverifikasi {r.verifiedAt.toLocaleDateString("id-ID")}
+          <div className="grid gap-6 lg:grid-cols-2">
+            <Card id="versi" className="scroll-mt-24">
+              <CardHeader>
+                <CardTitle className="text-xl">IELTS Academic vs General Training</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3 leading-relaxed">
+                <p>
+                  Kedua versi IELTS berbagi bagian Listening dan Speaking yang identik. Reading
+                  sama-sama berisi 40 soal dalam 60 menit, tetapi jenis teksnya berbeda: Academic
+                  memakai teks bergaya akademik (artikel, laporan penelitian), sementara General
+                  Training memakai teks sehari-hari seperti pengumuman kerja, iklan, atau surat
+                  resmi.
                 </p>
-              </div>
-            ))}
-          </CardContent>
-        </Card>
+                <p>
+                  Writing punya dua task di kedua versi. Task 1 berbeda: Academic meminta Anda
+                  mendeskripsikan data visual (grafik, tabel, diagram/proses, atau peta), sedangkan
+                  General Training meminta Anda menulis surat. Task 2 (esai) bentuknya serupa, meski
+                  topik General Training cenderung lebih umum.
+                </p>
+                <p>
+                  Secara umum, Academic ditujukan untuk pendaftaran universitas atau registrasi
+                  profesional, sedangkan General Training untuk migrasi, pekerjaan, atau pendidikan
+                  non-universitas — dan biasanya tidak diterima untuk pendaftaran universitas.
+                </p>
+              </CardContent>
+            </Card>
 
-        <Disclaimer />
+            <Card id="penilaian" className="scroll-mt-24">
+              <CardHeader>
+                <CardTitle className="text-xl">Cara Penilaian</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-3 leading-relaxed">
+                <p>
+                  Setiap skill dinilai pada skala 0–9. Listening dan Reading dinilai dari jumlah
+                  jawaban benar (raw score) yang dikonversi ke band — konversi ini bisa sedikit
+                  berbeda antar versi tes, jadi aplikasi ini membaca tabel konversi yang
+                  diverifikasi dan diberi tanggal, bukan angka tetap.
+                </p>
+                <p>
+                  Writing dinilai dari empat kriteria berbobot sama: Task Achievement/Response,
+                  Coherence and Cohesion, Lexical Resource, dan Grammatical Range and Accuracy —
+                  Task 2 berbobot dua kali Task 1. Speaking dinilai dari Fluency and Coherence,
+                  Lexical Resource, Grammatical Range and Accuracy, dan Pronunciation.
+                </p>
+                <p>
+                  Overall band adalah rata-rata keempat skill, dibulatkan ke half band terdekat:
+                  rata-rata berakhiran .25 naik ke .5, dan .75 naik ke band bulat berikutnya.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+
+          <Card id="kalkulator" className="scroll-mt-24">
+            <CardHeader>
+              <CardTitle className="text-xl">Kalkulator Estimasi Overall Band</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <BandCalculator />
+            </CardContent>
+          </Card>
+
+          <section id="faq" aria-labelledby="faq-h" className="scroll-mt-24 space-y-4">
+            <h2 id="faq-h" className="text-2xl font-semibold tracking-tight">
+              Pertanyaan yang Sering Diajukan
+            </h2>
+            <div className="grid gap-4 md:grid-cols-2">
+              {FAQ_ITEMS.map((item) => (
+                <details
+                  key={item.q}
+                  className="group bg-card rounded-xl border p-5 open:shadow-sm"
+                  open
+                >
+                  <summary className="cursor-pointer list-none font-semibold">
+                    <span className="flex items-start justify-between gap-3">
+                      {item.q}
+                      <span
+                        aria-hidden
+                        className="text-muted-foreground transition-transform group-open:rotate-45"
+                      >
+                        +
+                      </span>
+                    </span>
+                  </summary>
+                  <p className="text-muted-foreground mt-3 leading-relaxed">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+
+          <section id="glosarium" aria-labelledby="glosarium-h" className="scroll-mt-24 space-y-4">
+            <h2 id="glosarium-h" className="text-2xl font-semibold tracking-tight">
+              Glosarium
+            </h2>
+            <dl className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {GLOSSARY_ITEMS.map((item) => (
+                <div key={item.term} className="bg-card rounded-xl border p-4">
+                  <dt className="text-brand-navy font-semibold">{item.term}</dt>
+                  <dd className="text-muted-foreground mt-1 text-sm leading-relaxed">{item.def}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
+          <section id="tautan" aria-labelledby="tautan-h" className="scroll-mt-24 space-y-4">
+            <h2 id="tautan-h" className="text-2xl font-semibold tracking-tight">
+              Tautan Resmi
+            </h2>
+            <ol className="grid list-[lower-alpha] gap-3 pl-6 sm:grid-cols-2 xl:grid-cols-3">
+              {resources.map((r) => (
+                <li key={r.id} className="marker:text-muted-foreground pl-1">
+                  <a
+                    href={r.url}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="text-link-accent font-medium underline-offset-2 hover:underline"
+                  >
+                    {r.label}
+                  </a>
+                  <p className="text-muted-foreground text-xs">
+                    Diverifikasi {r.verifiedAt.toLocaleDateString("id-ID")}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <Disclaimer />
+        </div>
       </main>
 
-      <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-xs sm:px-6">
+      <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-sm sm:px-6">
         © {new Date().getFullYear()} Success IELTS ·{" "}
         <Link href="/privasi" className="underline underline-offset-2">
           Kebijakan Privasi

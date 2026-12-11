@@ -4,7 +4,7 @@ export default function OnboardingLayout({ children }: { children: React.ReactNo
   return (
     <div className="bg-muted/40 flex min-h-screen flex-col items-center gap-8 p-4 py-10 sm:p-6">
       <Logo />
-      <div className="w-full max-w-xl">{children}</div>
+      <div className="page-container-narrow max-w-2xl">{children}</div>
     </div>
   );
 }

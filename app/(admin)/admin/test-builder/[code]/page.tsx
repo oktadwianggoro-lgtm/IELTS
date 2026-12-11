@@ -43,7 +43,7 @@ export default async function EditMockTestPage({ params }: { params: Promise<{ c
   const selectablePassages = availablePassages.filter((p) => !usedCodes.has(p.code));
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="page-container space-y-6">
       <Card>
         <CardHeader>
           <CardTitle className="flex flex-wrap items-center gap-2">

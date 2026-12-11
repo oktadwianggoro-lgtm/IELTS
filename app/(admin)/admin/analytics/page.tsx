@@ -13,7 +13,7 @@ export default async function AdminAnalyticsPage() {
   ]);
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <div className="page-container space-y-6">
       <div>
         <h1 className="text-xl font-semibold tracking-tight">Analitik Penggunaan</h1>
         <p className="text-muted-foreground mt-1 text-sm">
@@ -50,9 +50,7 @@ export default async function AdminAnalyticsPage() {
         </CardHeader>
         <CardContent>
           {summary.totalEvents === 0 ? (
-            <p className="text-muted-foreground text-sm">
-              Belum ada data analitik tercatat.
-            </p>
+            <p className="text-muted-foreground text-sm">Belum ada data analitik tercatat.</p>
           ) : (
             <AnalyticsChart data={daily} />
           )}
