@@ -1,0 +1,19 @@
+{
+  "code": "MOCKTEST-LISTENING-FULL-001",
+  "title": "Listening Full Mock — 4 Parts, 40 Questions",
+  "blueprint": {
+    "code": "BLUEPRINT-LISTENING-FULL-001",
+    "title": "Listening Full Mock",
+    "examType": "ACADEMIC",
+    "kind": "FULL_MOCK",
+    "skill": "LISTENING",
+    "description": "Simulasi penuh Listening test sesuai format resmi: 4 part, total 40 soal (10 soal per part), tingkat kesulitan meningkat dari Part 1 (percakapan sehari-hari: pemesanan cottage) ke Part 4 (kuliah akademik: urban heat island). Setiap rekaman hanya diputar SATU KALI, tanpa tombol ulang. Batas waktu 32 menit mengikuti tes berbasis komputer (sekitar 30 menit tes + 2 menit memeriksa jawaban): total audio di sini sekitar 18 menit, sisanya untuk membaca soal sebelum setiap part diputar, menulis jawaban, dan memeriksa ulang di akhir. Mode ujian: timer berkelanjutan, navigator soal, flag/review, autosave, dan auto-submit saat waktu habis. Berlaku sama untuk kandidat Academic maupun General Training — Listening tidak berbeda antara kedua tipe tes.",
+    "totalSeconds": 1920
+  },
+  "sections": [
+    { "order": 1, "listeningPassageCode": "LISTENING-S1-002" },
+    { "order": 2, "listeningPassageCode": "LISTENING-S2-002" },
+    { "order": 3, "listeningPassageCode": "LISTENING-S3-002" },
+    { "order": 4, "listeningPassageCode": "LISTENING-S4-001" }
+  ]
+}

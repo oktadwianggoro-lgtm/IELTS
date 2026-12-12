@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 
 /**
  * "Teacher review queue" (Master Prompt §11) — a single cross-type view
@@ -12,6 +13,7 @@ import { prisma } from "@/lib/db";
  */
 export default async function ReviewQueuePage() {
   await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const [lessons, listening, reading, writing, speaking, mockTests] = await Promise.all([
     prisma.lesson.findMany({
@@ -53,12 +55,17 @@ export default async function ReviewQueuePage() {
     <div className="page-container space-y-6">
       <Card>
         <CardHeader>
-          <CardTitle>Antrean Review ({items.length})</CardTitle>
+          <CardTitle>
+            {tr("Antrean Review", "Review Queue")} ({items.length})
+          </CardTitle>
         </CardHeader>
         <CardContent className="space-y-1">
           {items.length === 0 ? (
             <p className="text-muted-foreground text-sm">
-              Tidak ada konten yang menunggu review saat ini.
+              {tr(
+                "Tidak ada konten yang menunggu review saat ini.",
+                "There is no content awaiting review right now.",
+              )}
             </p>
           ) : (
             items.map((item) => (

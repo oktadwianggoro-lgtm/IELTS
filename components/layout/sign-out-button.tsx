@@ -3,6 +3,7 @@
 import { useTransition } from "react";
 import { LogOut } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 /**
  * Two deliberate choices here, both fixing real, reproduced session-
@@ -23,6 +24,7 @@ import { Button } from "@/components/ui/button";
  *    A hard navigation makes the browser abort those in-flight requests.
  */
 export function SignOutButton() {
+  const tr = useTr();
   const [pending, startTransition] = useTransition();
 
   function handleSignOut() {
@@ -38,8 +40,8 @@ export function SignOutButton() {
       type="button"
       variant="ghost"
       size="icon"
-      aria-label="Keluar"
-      title="Keluar"
+      aria-label={tr("Keluar", "Sign out")}
+      title={tr("Keluar", "Sign out")}
       onClick={handleSignOut}
       disabled={pending}
     >

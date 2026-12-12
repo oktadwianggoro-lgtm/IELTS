@@ -1,0 +1,35 @@
+{
+  "code": "WRITING-TASK1-AC-004",
+  "title": "Household Waste and Recycling in Five Countries (2005 and 2020)",
+  "taskType": "TASK1_ACADEMIC",
+  "level": "B2",
+  "sourceNotes": "Data ilustratif dan naskah orisinal tim Success IELTS; angka dibuat untuk latihan, bukan statistik resmi, dan tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "The table below gives information about the amount of household waste produced per person and the percentage of that waste which was recycled in five countries in 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "visualData": {
+    "type": "table",
+    "headers": [
+      "Country",
+      "Waste per person 2005 (kg)",
+      "Waste per person 2020 (kg)",
+      "Recycled 2005",
+      "Recycled 2020"
+    ],
+    "rows": [
+      ["Germany", "600", "630", "56%", "67%"],
+      ["Japan", "410", "340", "17%", "20%"],
+      ["South Korea", "380", "400", "45%", "59%"],
+      ["United States", "760", "810", "31%", "32%"],
+      ["Indonesia", "190", "250", "4%", "11%"]
+    ]
+  },
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "The table compares five countries in terms of the quantity of household waste generated per person and the proportion of that waste which was recycled, in 2005 and 2020.\n\nOverall, the United States produced by far the most waste per head in both years, while Indonesia produced the least. Recycling rates improved in every country over the fifteen-year period, with Germany remaining the clear leader, whereas progress in the United States was negligible.\n\nLooking first at waste generation, per capita figures rose in four of the five nations. The average American threw away 760 kg in 2005 and 810 kg in 2020, more than three times the Indonesian figure in the latter year. However, it was Indonesia that saw the fastest growth, from 190 kg to 250 kg. Germany and South Korea recorded more modest increases, to 630 kg and 400 kg respectively. Japan was the only exception, cutting its figure from 410 kg to 340 kg.\n\nAs for recycling, Germany already recycled over half of its waste in 2005 (56%), and this had risen to two-thirds by 2020. South Korea made the greatest gain, climbing by 14 percentage points to 59%, and Indonesia's rate almost tripled, albeit from just 4% to 11%. By contrast, Japan's rate edged up only slightly to 20%, and the American figure hardly changed, at 31% and 32% respectively.",
+  "checklistItems": [
+    "Task Achievement: Apakah overview saya menyebut ciri paling menonjol dari KEDUA ukuran (AS penghasil sampah terbanyak, Indonesia paling sedikit; daur ulang naik di semua negara dengan Jerman tertinggi) tanpa angka detail?",
+    "Task Achievement: Apakah saya tidak mencampuradukkan dua jenis data (kg per orang vs. persentase didaur ulang), dan setiap angka yang saya kutip sama persis dengan tabel?",
+    "Coherence & Cohesion: Apakah saya membagi paragraf isi berdasarkan ukuran (satu paragraf untuk jumlah sampah, satu untuk daur ulang) alih-alih membahas lima negara satu per satu seperti daftar?",
+    "Lexical Resource: Apakah saya memakai variasi ungkapan untuk 'per orang' dan 'jumlah' (per capita, per head, the average American, quantity generated) serta membedakan 'percentage points' (45% → 59%) dari 'percent'?",
+    "Grammatical Range & Accuracy: Apakah saya memakai struktur penekanan dan kontras dengan akurat, misalnya cleft sentence (it was Indonesia that saw...), 'respectively', 'albeit', dan past perfect (had risen to two-thirds by 2020)?"
+  ]
+}

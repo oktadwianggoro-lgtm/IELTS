@@ -6,6 +6,7 @@ import { SpeakingPromptWorkspace } from "@/components/speaking/speaking-prompt-w
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, SPEAKING_PART_LABEL } from "@/lib/content/labels";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export default async function SpeakingPromptPage({
   params,
@@ -13,6 +14,7 @@ export default async function SpeakingPromptPage({
   params: Promise<{ promptCode: string }>;
 }) {
   const user = await requireUser();
+  const { tr } = await getTr();
   const { promptCode } = await params;
 
   const prompt = await prisma.speakingPrompt.findUnique({ where: { code: promptCode } });
@@ -31,7 +33,10 @@ export default async function SpeakingPromptPage({
 
   return (
     <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav className="text-muted-foreground flex items-center gap-1 text-xs">
+      <nav
+        aria-label={tr("Navigasi halaman", "Breadcrumb")}
+        className="text-muted-foreground flex items-center gap-1 text-xs"
+      >
         <Link href="/speaking-lab" className="hover:underline">
           Speaking Lab
         </Link>
@@ -47,9 +52,13 @@ export default async function SpeakingPromptPage({
           <Badge variant="outline">{SPEAKING_PART_LABEL[prompt.part]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[prompt.level]}</Badge>
           {prompt.prepSeconds > 0 ? (
-            <Badge variant="outline">{prompt.prepSeconds}s persiapan</Badge>
+            <Badge variant="outline">
+              {prompt.prepSeconds}s {tr("persiapan", "preparation")}
+            </Badge>
           ) : null}
-          <Badge variant="outline">{prompt.responseSeconds}s bicara</Badge>
+          <Badge variant="outline">
+            {prompt.responseSeconds}s {tr("bicara", "speaking")}
+          </Badge>
         </CardContent>
       </Card>
 

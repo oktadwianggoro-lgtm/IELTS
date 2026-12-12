@@ -22,6 +22,9 @@ import { RichText, renderInline } from "@/components/content/rich-text";
 import type { LessonContent } from "@/lib/content/schema";
 import { PEDAGOGICAL_LEVEL_LABEL, SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { cn } from "@/lib/utils";
+import { makeTr, type Tr } from "@/lib/i18n/tr";
+
+const DEFAULT_TR = makeTr("id");
 import type { PedagogicalLevel, SkillArea } from "@prisma/client";
 
 export type LessonViewData = {
@@ -121,7 +124,13 @@ function Lettered({ items, className }: { items: React.ReactNode[]; className?: 
   );
 }
 
-const DIFFICULTY_LABEL = { easy: "Mudah", medium: "Sedang", hard: "Sulit" } as const;
+function difficultyLabel(d: "easy" | "medium" | "hard", tr: Tr) {
+  return d === "easy"
+    ? tr("Mudah", "Easy")
+    : d === "medium"
+      ? tr("Sedang", "Medium")
+      : tr("Sulit", "Hard");
+}
 const DIFFICULTY_CLASS = {
   easy: "border-success/40 text-success",
   medium: "border-brand-amber/60 text-link-accent",
@@ -140,26 +149,29 @@ export type LessonTocItem = { id: string; label: string };
 
 /** Section anchors of a lesson, shared by the inline chip list (small
  * screens) and the sticky sidebar (xl+) so both always match. */
-export function lessonTocItems(c: LessonContent): LessonTocItem[] {
+export function lessonTocItems(c: LessonContent, tr: Tr = DEFAULT_TR): LessonTocItem[] {
   return [
-    { id: "penjelasan", label: "Penjelasan" },
-    { id: "konsep", label: "Konsep inti" },
-    { id: "contoh", label: "Contoh" },
-    ...(c.tables?.length ? [{ id: "tabel", label: "Tabel" }] : []),
-    { id: "kesalahan", label: "Kesalahan umum" },
-    { id: "strategi", label: "Strategi" },
-    { id: "latihan", label: "Latihan" },
-    { id: "ringkasan", label: "Ringkasan" },
-    ...(c.references?.length ? [{ id: "referensi", label: "Referensi" }] : []),
+    { id: "penjelasan", label: tr("Penjelasan", "Explanation") },
+    { id: "konsep", label: tr("Konsep inti", "Core concept") },
+    { id: "contoh", label: tr("Contoh", "Examples") },
+    ...(c.tables?.length ? [{ id: "tabel", label: tr("Tabel", "Tables") }] : []),
+    { id: "kesalahan", label: tr("Kesalahan umum", "Common mistakes") },
+    { id: "strategi", label: tr("Strategi", "Strategy") },
+    { id: "latihan", label: tr("Latihan", "Practice") },
+    { id: "ringkasan", label: tr("Ringkasan", "Summary") },
+    ...(c.references?.length ? [{ id: "referensi", label: tr("Referensi", "References") }] : []),
   ];
 }
 
 /** Sticky vertical table of contents for wide screens. */
-export function LessonTocAside({ items }: { items: LessonTocItem[] }) {
+export function LessonTocAside({ items, tr = DEFAULT_TR }: { items: LessonTocItem[]; tr?: Tr }) {
   return (
-    <nav aria-label="Daftar isi lesson (samping)" className="sticky top-20 space-y-1">
+    <nav
+      aria-label={tr("Daftar isi lesson (samping)", "Lesson contents (sidebar)")}
+      className="sticky top-20 space-y-1"
+    >
       <p className="text-muted-foreground mb-2 text-xs font-semibold tracking-wide uppercase">
-        Daftar isi
+        {tr("Daftar isi", "Contents")}
       </p>
       <ol className="border-border space-y-0.5 border-l">
         {items.map((t, i) => (
@@ -178,9 +190,9 @@ export function LessonTocAside({ items }: { items: LessonTocItem[] }) {
   );
 }
 
-export function LessonView({ lesson }: { lesson: LessonViewData }) {
+export function LessonView({ lesson, tr = DEFAULT_TR }: { lesson: LessonViewData; tr?: Tr }) {
   const c = lesson.content;
-  const toc = lessonTocItems(c);
+  const toc = lessonTocItems(c, tr);
 
   return (
     <article className="space-y-8">
@@ -204,7 +216,8 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
               </span>
             ) : null}
             <span className="inline-flex items-center gap-1 rounded-full bg-white/15 px-2.5 py-1 font-medium">
-              <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes} menit
+              <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes}{" "}
+              {tr("menit", "min")}
             </span>
           </div>
           <h1 className="text-2xl font-bold tracking-tight text-balance sm:text-3xl xl:text-4xl">
@@ -216,7 +229,8 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
       {/* Objectives */}
       <div className="bg-card rounded-xl border p-5">
         <p className="mb-3 flex items-center gap-2 text-sm font-semibold">
-          <Target className="text-brand-teal h-4 w-4" aria-hidden /> Setelah lesson ini, Anda bisa:
+          <Target className="text-brand-teal h-4 w-4" aria-hidden />{" "}
+          {tr("Setelah lesson ini, Anda bisa:", "After this lesson, you can:")}
         </p>
         <ul className="grid gap-x-6 gap-y-2 md:grid-cols-2">
           {lesson.objectives.map((o) => (
@@ -229,7 +243,10 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
       </div>
 
       {/* Table of contents */}
-      <nav aria-label="Daftar isi lesson" className="flex flex-wrap gap-2 xl:hidden">
+      <nav
+        aria-label={tr("Daftar isi lesson", "Lesson contents")}
+        className="flex flex-wrap gap-2 xl:hidden"
+      >
         {toc.map((t, i) => (
           <a
             key={t.id}
@@ -245,12 +262,17 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
           side by side, so the page uses the width while each column keeps a
           readable line length. */}
       <div className="grid gap-8 2xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] 2xl:items-start">
-        <Section id="penjelasan" icon={BookOpen} title="Penjelasan">
+        <Section id="penjelasan" icon={BookOpen} title={tr("Penjelasan", "Explanation")}>
           <RichText text={c.explanationId} />
         </Section>
 
         <div className="2xl:sticky 2xl:top-20">
-          <Section id="konsep" icon={Lightbulb} title="Konsep inti" tone="amber">
+          <Section
+            id="konsep"
+            icon={Lightbulb}
+            title={tr("Konsep inti", "Core concept")}
+            tone="amber"
+          >
             <Callout icon={Sparkles} label="Core concept" tone="amber">
               <RichText text={c.coreConcept} />
             </Callout>
@@ -258,19 +280,22 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         </div>
       </div>
 
-      <Section id="contoh" icon={PenLine} title="Contoh" tone="teal">
+      <Section id="contoh" icon={PenLine} title={tr("Contoh", "Examples")} tone="teal">
         <div className="grid gap-3 lg:grid-cols-2">
           {c.examples.map((ex, i) => (
             <div key={i} className="overflow-hidden rounded-xl border">
               <div className="bg-success/5 flex gap-2 px-4 py-2.5">
-                <CheckCircle2 className="text-success mt-0.5 h-4 w-4 shrink-0" aria-label="Benar" />
+                <CheckCircle2
+                  className="text-success mt-0.5 h-4 w-4 shrink-0"
+                  aria-label={tr("Benar", "Correct")}
+                />
                 <p className="font-medium">{renderInline(ex.correct, `ex${i}c`)}</p>
               </div>
               {ex.incorrect ? (
                 <div className="bg-destructive/5 flex gap-2 border-t px-4 py-2.5">
                   <XCircle
                     className="text-destructive mt-0.5 h-4 w-4 shrink-0"
-                    aria-label="Salah"
+                    aria-label={tr("Salah", "Incorrect")}
                   />
                   <p className="line-through decoration-1 opacity-80">
                     {renderInline(ex.incorrect, `ex${i}i`)}
@@ -285,12 +310,16 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         </div>
         <div className="grid gap-3 lg:grid-cols-2">
           {c.realWorldExample ? (
-            <Callout icon={Globe2} label="Dalam kehidupan nyata" tone="teal">
+            <Callout icon={Globe2} label={tr("Dalam kehidupan nyata", "In real life")} tone="teal">
               <RichText text={c.realWorldExample} />
             </Callout>
           ) : null}
           {c.ieltsExample ? (
-            <Callout icon={GraduationCap} label="Di ujian IELTS" tone="navy">
+            <Callout
+              icon={GraduationCap}
+              label={tr("Di ujian IELTS", "In the IELTS test")}
+              tone="navy"
+            >
               <RichText text={c.ieltsExample} />
             </Callout>
           ) : null}
@@ -298,7 +327,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
       </Section>
 
       {c.tables?.length ? (
-        <Section id="tabel" icon={Table2} title="Tabel" tone="navy">
+        <Section id="tabel" icon={Table2} title={tr("Tabel", "Tables")} tone="navy">
           {c.tables.map((t, i) => (
             <figure key={i} className="space-y-2">
               <figcaption className="text-sm font-semibold">{t.title}</figcaption>
@@ -337,7 +366,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
       <Section
         id="kesalahan"
         icon={AlertTriangle}
-        title="Kesalahan umum penutur Indonesia"
+        title={tr("Kesalahan umum penutur Indonesia", "Common mistakes by Indonesian speakers")}
         tone="rose"
       >
         <Lettered
@@ -358,16 +387,18 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         />
       </Section>
 
-      <Section id="strategi" icon={Compass} title="Strategi" tone="teal">
-        <Callout icon={Compass} label="Langkah praktis" tone="teal">
+      <Section id="strategi" icon={Compass} title={tr("Strategi", "Strategy")} tone="teal">
+        <Callout icon={Compass} label={tr("Langkah praktis", "Practical steps")} tone="teal">
           <RichText text={c.strategy} />
         </Callout>
       </Section>
 
-      <Section id="latihan" icon={ListChecks} title="Latihan" tone="navy">
+      <Section id="latihan" icon={ListChecks} title={tr("Latihan", "Practice")} tone="navy">
         <div className="grid gap-4 md:grid-cols-2">
           <div className="space-y-3 rounded-xl border p-4">
-            <p className="text-sm font-semibold">Guided practice (dengan petunjuk)</p>
+            <p className="text-sm font-semibold">
+              {tr("Guided practice (dengan petunjuk)", "Guided practice (with hints)")}
+            </p>
             <Lettered
               items={c.guidedPractice.map((p, i) => (
                 <div key={i}>
@@ -375,7 +406,7 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
                   {p.hint ? (
                     <details className="mt-1 text-sm">
                       <summary className="text-link-accent cursor-pointer font-medium">
-                        Lihat petunjuk
+                        {tr("Lihat petunjuk", "Show hint")}
                       </summary>
                       <p className="text-muted-foreground mt-1">{renderInline(p.hint, `gh${i}`)}</p>
                     </details>
@@ -385,14 +416,16 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
             />
           </div>
           <div className="space-y-3 rounded-xl border p-4">
-            <p className="text-sm font-semibold">Independent practice (mandiri)</p>
+            <p className="text-sm font-semibold">
+              {tr("Independent practice (mandiri)", "Independent practice (on your own)")}
+            </p>
             <Lettered
               items={c.independentPractice.map((p, i) => (
                 <div key={i} className="space-y-1">
                   <p>{renderInline(p.prompt, `ip${i}`)}</p>
                   {p.difficulty ? (
                     <Badge variant="outline" className={DIFFICULTY_CLASS[p.difficulty]}>
-                      {DIFFICULTY_LABEL[p.difficulty]}
+                      {difficultyLabel(p.difficulty, tr)}
                     </Badge>
                   ) : null}
                 </div>
@@ -402,11 +435,13 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
         </div>
       </Section>
 
-      <Section id="ringkasan" icon={ClipboardCheck} title="Ringkasan" tone="green">
+      <Section id="ringkasan" icon={ClipboardCheck} title={tr("Ringkasan", "Summary")} tone="green">
         <div className="bg-success/5 border-success/20 space-y-4 rounded-xl border p-5">
           <RichText text={c.summary} />
           <div>
-            <p className="mb-2 text-sm font-semibold">Checklist — Saya sudah bisa…</p>
+            <p className="mb-2 text-sm font-semibold">
+              {tr("Checklist — Saya sudah bisa…", "Checklist — I can now…")}
+            </p>
             <ul className="space-y-1.5 text-sm">
               {c.checklist.map((item) => (
                 <li key={item} className="flex items-start gap-2">
@@ -421,14 +456,19 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
           </div>
         </div>
         {c.applicationTask ? (
-          <Callout icon={PenLine} label="Tugas penerapan" tone="amber">
+          <Callout icon={PenLine} label={tr("Tugas penerapan", "Application task")} tone="amber">
             <RichText text={c.applicationTask} />
           </Callout>
         ) : null}
       </Section>
 
       {c.references?.length ? (
-        <Section id="referensi" icon={ExternalLink} title="Referensi resmi" tone="amber">
+        <Section
+          id="referensi"
+          icon={ExternalLink}
+          title={tr("Referensi resmi", "Official references")}
+          tone="amber"
+        >
           <ol className="marker:text-muted-foreground list-[lower-alpha] space-y-1.5 pl-6">
             {c.references.map((r) => (
               <li key={r.url} className="pl-1">
@@ -441,7 +481,11 @@ export function LessonView({ lesson }: { lesson: LessonViewData }) {
                 >
                   {domainOf(r.url)}
                 </a>
-                )<span className="text-muted-foreground text-xs"> · dicek {r.verifiedAt}</span>
+                )
+                <span className="text-muted-foreground text-xs">
+                  {" "}
+                  · {tr("dicek", "checked")} {r.verifiedAt}
+                </span>
               </li>
             ))}
           </ol>

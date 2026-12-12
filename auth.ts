@@ -52,6 +52,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       if (user) {
         token.id = user.id as string;
         token.role = (user as { role?: Role }).role ?? "STUDENT";
+        token.mintedAtMs = Date.now();
         return token;
       }
 
@@ -66,15 +67,27 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
       // when it happened. Returning `null` makes Auth.js clear the cookie
       // instead of refreshing it, so a resurrecting response is no longer
       // possible even if it lands after the sign-out response.
+      //
+      // `iat` only has whole-second precision while `sessionInvalidatedAt` has
+      // milliseconds, so a sign-in in the same second as a sign-out would be
+      // revoked immediately. `mintedAtMs` records when this cookie value was
+      // minted with ms precision (set on sign-in and on every re-sign below);
+      // `iat` is only the fallback for cookies minted before it existed.
       if (typeof token.id === "string" && typeof token.iat === "number") {
         const dbUser = await prisma.user.findUnique({
           where: { id: token.id },
           select: { sessionInvalidatedAt: true },
         });
-        if (!dbUser || (dbUser.sessionInvalidatedAt && token.iat * 1000 < dbUser.sessionInvalidatedAt.getTime())) {
+        const mintedAt =
+          typeof token.mintedAtMs === "number" ? token.mintedAtMs : token.iat * 1000;
+        if (
+          !dbUser ||
+          (dbUser.sessionInvalidatedAt && mintedAt < dbUser.sessionInvalidatedAt.getTime())
+        ) {
           return null;
         }
       }
+      token.mintedAtMs = Date.now();
       return token;
     },
     session: async ({ session, token }) => {

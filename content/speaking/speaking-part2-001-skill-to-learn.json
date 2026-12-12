@@ -4,6 +4,7 @@
   "part": "PART2",
   "level": "B1",
   "topic": "A skill you would like to learn",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
   "promptText": "Describe a skill you would like to learn.",
   "cueCardPoints": [
     "what the skill is",
@@ -15,9 +16,9 @@
   "responseSeconds": 120,
   "modelAnswer": "The skill I'd really like to learn is sign language — specifically the sign language used in my own country, since every country tends to have its own version.\n\nI first became interested after meeting a deaf colleague at work a couple of years ago. We mostly communicated by writing things down or using a translation app, which worked, but it always felt a bit slow and impersonal. I remember thinking that if I could sign even a little, our conversations would feel much more natural and direct.\n\nAs for how I'd learn it, I think I'd start with an online course or a video series, just to pick up the alphabet and some basic everyday phrases. After that, I'd try to find a local community class, because sign language really depends on facial expression and rhythm, which is hard to get right just from watching videos alone. Ideally I'd also look for conversation meet-ups with deaf signers, since that's probably the fastest way to actually improve.\n\nIf I actually learned it well, I think it would change quite a lot for me. For one thing, I'd be able to have real conversations with my colleague and other deaf people I might meet, rather than relying on writing things down. It would also make me more useful at work, since I could help interpret in small meetings. And on a more personal level, I think learning a visual language like that would make me pay much more attention to body language and expression in general, which could even help my communication in my first language too.",
   "checklistItems": [
-    "Saya berbicara terus selama waktu yang tersedia tanpa jeda panjang yang mengganggu alur",
-    "Saya menyentuh keempat poin di cue card (apa, kenapa, bagaimana, dan dampaknya) secara runtut",
-    "Saya memakai kosakata yang lebih spesifik/beragam, bukan hanya kata-kata dasar yang berulang",
-    "Saya memakai kalimat kompleks (misalnya klausa 'if', 'because', 'which') dengan struktur yang benar"
+    "Fluency & Coherence: Saya berbicara terus selama 1–2 menit tanpa jeda panjang, dan membahas keempat poin cue card (apa, kenapa, bagaimana, dampaknya) secara runtut dengan penanda lisan yang alami (As for how I'd learn it..., For one thing...).",
+    "Lexical Resource: Saya memakai kosakata yang spesifik dan beragam (impersonal, facial expression, interpret, body language, pick up), bukan hanya kata-kata dasar yang berulang.",
+    "Grammatical Range & Accuracy: Saya memakai kalimat kompleks dengan benar, termasuk pengandaian tentang hal yang belum terjadi (If I actually learned it well, I'd be able to...) serta klausa 'because', 'which' dan 'since'.",
+    "Pronunciation: Saya mengucapkan kontraksi (I'd, that's) secara alami dan memberi tekanan pada kata kunci agar pendengar mudah mengikuti alur cerita."
   ]
 }

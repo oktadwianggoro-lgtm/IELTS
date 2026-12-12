@@ -3,10 +3,12 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 import { SectionManager } from "@/components/admin/section-manager";
 
 export default async function EditMockTestPage({ params }: { params: Promise<{ code: string }> }) {
   await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
   const { code } = await params;
 
   const mockTest = await prisma.mockTest.findUnique({
@@ -51,7 +53,7 @@ export default async function EditMockTestPage({ params }: { params: Promise<{ c
             <Badge variant="outline">{mockTest.blueprint.examType}</Badge>
             <Badge variant="outline">{mockTest.blueprint.skill}</Badge>
             <Badge variant="outline">
-              {Math.round(mockTest.blueprint.totalSeconds / 60)} menit
+              {Math.round(mockTest.blueprint.totalSeconds / 60)} {tr("menit", "min")}
             </Badge>
           </CardTitle>
         </CardHeader>

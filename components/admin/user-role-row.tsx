@@ -11,8 +11,9 @@ import {
 } from "@/components/ui/select";
 import { changeUserRoleAction } from "@/app/(admin)/admin/users/actions";
 import type { Role } from "@prisma/client";
+import { useTr } from "@/lib/i18n/locale-provider";
 
-const ROLE_LABEL: Record<Role, string> = { STUDENT: "Siswa", TEACHER: "Guru", ADMIN: "Admin" };
+const ROLES: Role[] = ["STUDENT", "TEACHER", "ADMIN"];
 
 export function UserRoleRow({
   user,
@@ -21,6 +22,12 @@ export function UserRoleRow({
   user: { id: string; name: string | null; email: string; role: Role; emailVerified: Date | null };
   isSelf: boolean;
 }) {
+  const tr = useTr();
+  const ROLE_LABEL: Record<Role, string> = {
+    STUDENT: tr("Siswa", "Student"),
+    TEACHER: tr("Guru", "Teacher"),
+    ADMIN: "Admin",
+  };
   const [role, setRole] = useState(user.role);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -52,18 +59,18 @@ export function UserRoleRow({
       <div className="flex items-center gap-2">
         {!user.emailVerified ? (
           <Badge variant="outline" className="text-xs">
-            Belum verifikasi
+            {tr("Belum verifikasi", "Unverified")}
           </Badge>
         ) : null}
         {isSelf ? (
-          <Badge variant="secondary">{ROLE_LABEL[role]} (Anda)</Badge>
+          <Badge variant="secondary">{ROLE_LABEL[role]} ({tr("Anda", "you")})</Badge>
         ) : (
           <Select value={role} onValueChange={handleChange} disabled={saving}>
             <SelectTrigger className="w-32">
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              {(Object.keys(ROLE_LABEL) as Role[]).map((r) => (
+              {ROLES.map((r) => (
                 <SelectItem key={r} value={r}>
                   {ROLE_LABEL[r]}
                 </SelectItem>

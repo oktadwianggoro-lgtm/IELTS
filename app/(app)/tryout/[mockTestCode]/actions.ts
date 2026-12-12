@@ -5,10 +5,14 @@ import { prisma } from "@/lib/db";
 import { recordQuestionAttempt } from "@/lib/practice/record-attempt";
 import { rawToBand } from "@/lib/scoring/raw-to-band";
 import type { AttemptStatus } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
+import { FULL_TEST_QUESTIONS } from "@/lib/scoring/full-test";
 
 export type AttemptResult = {
   rawScore: number;
   maxRawScore: number;
+  /** Only set for a full 40-question Listening/Reading test (see
+   * FULL_TEST_QUESTIONS); shorter tests get raw score + percentage only. */
   band: number | null;
   bandSourceUrl: string | null;
   accuracyByType: Record<string, { correct: number; total: number }>;
@@ -41,7 +45,8 @@ export async function startOrResumeAttemptAction(
     include: { blueprint: true },
   });
   if (!mockTest || mockTest.reviewStatus !== "PUBLISHED") {
-    return { error: "Mock test tidak ditemukan." };
+    const { tr } = await getTr();
+    return { error: tr("Mock test tidak ditemukan.", "Mock test not found.") };
   }
 
   const existing = await prisma.attempt.findFirst({
@@ -75,7 +80,10 @@ export async function getAttemptStateAction(
 ): Promise<AttemptState | { error: string }> {
   const user = await requireUser();
   const attempt = await prisma.attempt.findUnique({ where: { id: attemptId } });
-  if (!attempt || attempt.userId !== user.id) return { error: "Attempt tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!attempt || attempt.userId !== user.id) {
+    return { error: tr("Attempt tidak ditemukan.", "Attempt not found.") };
+  }
 
   const finalized = await finalizeIfExpired(attempt.id);
   return toAttemptState(finalized ?? attempt);
@@ -90,14 +98,19 @@ export async function saveAnswerAction(
 ): Promise<SaveAnswerResult> {
   const user = await requireUser();
   const attempt = await prisma.attempt.findUnique({ where: { id: attemptId } });
-  if (!attempt || attempt.userId !== user.id) return { error: "Attempt tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!attempt || attempt.userId !== user.id) {
+    return { error: tr("Attempt tidak ditemukan.", "Attempt not found.") };
+  }
 
   const finalized = await finalizeIfExpired(attempt.id);
   if (finalized) return { ok: true, autoSubmitted: true };
-  if (attempt.status !== "IN_PROGRESS") return { error: "Attempt sudah selesai." };
+  if (attempt.status !== "IN_PROGRESS") {
+    return { error: tr("Attempt sudah selesai.", "This attempt is already finished.") };
+  }
 
   const question = await prisma.question.findUnique({ where: { code: questionCode } });
-  if (!question) return { error: "Soal tidak ditemukan." };
+  if (!question) return { error: tr("Soal tidak ditemukan.", "Question not found.") };
 
   await prisma.attemptAnswer.upsert({
     where: { attemptId_questionId: { attemptId, questionId: question.id } },
@@ -114,8 +127,13 @@ export async function toggleFlagAction(
 ): Promise<{ flaggedQuestionCodes: string[] } | { error: string }> {
   const user = await requireUser();
   const attempt = await prisma.attempt.findUnique({ where: { id: attemptId } });
-  if (!attempt || attempt.userId !== user.id) return { error: "Attempt tidak ditemukan." };
-  if (attempt.status !== "IN_PROGRESS") return { error: "Attempt sudah selesai." };
+  const { tr } = await getTr();
+  if (!attempt || attempt.userId !== user.id) {
+    return { error: tr("Attempt tidak ditemukan.", "Attempt not found.") };
+  }
+  if (attempt.status !== "IN_PROGRESS") {
+    return { error: tr("Attempt sudah selesai.", "This attempt is already finished.") };
+  }
 
   const current = (attempt.flaggedQuestionCodes as string[]) ?? [];
   const next = current.includes(questionCode)
@@ -141,7 +159,10 @@ export async function submitAttemptAction(
 ): Promise<AttemptState | { error: string }> {
   const user = await requireUser();
   const attempt = await prisma.attempt.findUnique({ where: { id: attemptId } });
-  if (!attempt || attempt.userId !== user.id) return { error: "Attempt tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!attempt || attempt.userId !== user.id) {
+    return { error: tr("Attempt tidak ditemukan.", "Attempt not found.") };
+  }
 
   const finalized =
     (await finalizeIfExpired(attempt.id)) ?? (await finalize(attempt.id, "SUBMITTED"));
@@ -188,6 +209,8 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
 
   const allQuestions = await prisma.question.findMany({
     where: {
+      // Same set the test page shows — unpublished questions never count.
+      reviewStatus: "PUBLISHED",
       OR: [
         ...(listeningPassageIds.length > 0
           ? [{ listeningPassageId: { in: listeningPassageIds } }]
@@ -236,11 +259,15 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
     }
   }
 
-  const bandResult = await rawToBand(
-    rawScore,
-    attempt.mockTest.blueprint.skill,
-    attempt.mockTest.blueprint.examType,
-  );
+  // Raw-score conversion tables are published for a full 40-question
+  // Listening/Reading paper only; applying them to a shorter mini mock
+  // would overstate precision, so those get raw score + percentage only.
+  const skill = attempt.mockTest.blueprint.skill;
+  const bandEligible =
+    allQuestions.length === FULL_TEST_QUESTIONS && (skill === "LISTENING" || skill === "READING");
+  const bandResult = bandEligible
+    ? await rawToBand(rawScore, skill, attempt.mockTest.blueprint.examType)
+    : null;
 
   const weakTopics = [...wrongTopicCounts.entries()]
     .map(([topic, wrongCount]) => ({ topic, wrongCount }))
@@ -250,8 +277,8 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
   const result: AttemptResult = {
     rawScore,
     maxRawScore: allQuestions.length,
-    band: bandResult.band,
-    bandSourceUrl: "sourceUrl" in bandResult ? bandResult.sourceUrl : null,
+    band: bandResult?.band ?? null,
+    bandSourceUrl: bandResult && "sourceUrl" in bandResult ? bandResult.sourceUrl : null,
     accuracyByType,
     timeUsedSeconds,
     weakTopics,

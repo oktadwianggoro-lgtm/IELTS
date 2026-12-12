@@ -3,6 +3,8 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
+import { contentStatusLabel } from "@/lib/content/labels";
 
 const STATUS_VARIANT: Record<string, "secondary" | "outline" | "default"> = {
   DRAFT: "outline",
@@ -12,16 +14,10 @@ const STATUS_VARIANT: Record<string, "secondary" | "outline" | "default"> = {
   ARCHIVED: "outline",
 };
 
-const STATUS_LABEL: Record<string, string> = {
-  DRAFT: "Draft",
-  IN_REVIEW: "Dalam Review",
-  APPROVED: "Disetujui",
-  PUBLISHED: "Diterbitkan",
-  ARCHIVED: "Diarsipkan",
-};
-
 export default async function AdminContentListPage() {
   await requireRole(["ADMIN", "TEACHER"]);
+  const { tr, locale } = await getTr();
+  const soal = tr("soal", "questions");
 
   const [lessons, listeningPassages, readingPassages, writingTasks, speakingPrompts, mockTests] =
     await Promise.all([
@@ -56,13 +52,14 @@ export default async function AdminContentListPage() {
     <div className="page-container space-y-6">
       <Card>
         <CardHeader>
-          <CardTitle>Konten Kurikulum</CardTitle>
+          <CardTitle>{tr("Konten Kurikulum", "Curriculum Content")}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-1">
           {lessons.length === 0 ? (
             <p className="text-muted-foreground text-sm">
-              Belum ada lesson. Jalankan <code>npm run content:import</code> untuk mengimpor dari{" "}
-              <code>content/</code>.
+              {tr("Belum ada lesson. Jalankan", "No lessons yet. Run")}{" "}
+              <code>npm run content:import</code>{" "}
+              {tr("untuk mengimpor dari", "to import from")} <code>content/</code>.
             </p>
           ) : (
             lessons.map((lesson) => (
@@ -75,11 +72,11 @@ export default async function AdminContentListPage() {
                   <p className="font-medium">{lesson.title}</p>
                   <p className="text-muted-foreground text-xs">
                     {lesson.code} · {lesson.module.coursePath.title} / {lesson.module.title} ·{" "}
-                    {lesson._count.questions} soal · v{lesson.contentVersion}
+                    {lesson._count.questions} {soal} · v{lesson.contentVersion}
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[lesson.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[lesson.reviewStatus] ?? lesson.reviewStatus}
+                  {contentStatusLabel(lesson.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))
@@ -93,7 +90,7 @@ export default async function AdminContentListPage() {
         </CardHeader>
         <CardContent className="space-y-1">
           {listeningPassages.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada listening passage.</p>
+            <p className="text-muted-foreground text-sm">{tr("Belum ada listening passage.", "No listening passages yet.")}</p>
           ) : (
             listeningPassages.map((p) => (
               <Link
@@ -104,11 +101,11 @@ export default async function AdminContentListPage() {
                 <div>
                   <p className="font-medium">{p.title}</p>
                   <p className="text-muted-foreground text-xs">
-                    {p.code} · {p.section} · {p._count.questions} soal · v{p.contentVersion}
+                    {p.code} · {p.section} · {p._count.questions} {soal} · v{p.contentVersion}
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[p.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[p.reviewStatus] ?? p.reviewStatus}
+                  {contentStatusLabel(p.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))
@@ -122,7 +119,7 @@ export default async function AdminContentListPage() {
         </CardHeader>
         <CardContent className="space-y-1">
           {readingPassages.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada reading passage.</p>
+            <p className="text-muted-foreground text-sm">{tr("Belum ada reading passage.", "No reading passages yet.")}</p>
           ) : (
             readingPassages.map((p) => (
               <Link
@@ -133,11 +130,11 @@ export default async function AdminContentListPage() {
                 <div>
                   <p className="font-medium">{p.title}</p>
                   <p className="text-muted-foreground text-xs">
-                    {p.code} · {p.examType} · {p._count.questions} soal · v{p.contentVersion}
+                    {p.code} · {p.examType} · {p._count.questions} {soal} · v{p.contentVersion}
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[p.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[p.reviewStatus] ?? p.reviewStatus}
+                  {contentStatusLabel(p.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))
@@ -151,7 +148,7 @@ export default async function AdminContentListPage() {
         </CardHeader>
         <CardContent className="space-y-1">
           {writingTasks.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada writing task.</p>
+            <p className="text-muted-foreground text-sm">{tr("Belum ada writing task.", "No writing tasks yet.")}</p>
           ) : (
             writingTasks.map((t) => (
               <Link
@@ -166,7 +163,7 @@ export default async function AdminContentListPage() {
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[t.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[t.reviewStatus] ?? t.reviewStatus}
+                  {contentStatusLabel(t.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))
@@ -180,7 +177,7 @@ export default async function AdminContentListPage() {
         </CardHeader>
         <CardContent className="space-y-1">
           {speakingPrompts.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada speaking prompt.</p>
+            <p className="text-muted-foreground text-sm">{tr("Belum ada speaking prompt.", "No speaking prompts yet.")}</p>
           ) : (
             speakingPrompts.map((p) => (
               <Link
@@ -195,7 +192,7 @@ export default async function AdminContentListPage() {
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[p.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[p.reviewStatus] ?? p.reviewStatus}
+                  {contentStatusLabel(p.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))
@@ -209,7 +206,7 @@ export default async function AdminContentListPage() {
         </CardHeader>
         <CardContent className="space-y-1">
           {mockTests.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada mock test.</p>
+            <p className="text-muted-foreground text-sm">{tr("Belum ada mock test.", "No mock tests yet.")}</p>
           ) : (
             mockTests.map((t) => (
               <Link
@@ -225,7 +222,7 @@ export default async function AdminContentListPage() {
                   </p>
                 </div>
                 <Badge variant={STATUS_VARIANT[t.reviewStatus] ?? "outline"}>
-                  {STATUS_LABEL[t.reviewStatus] ?? t.reviewStatus}
+                  {contentStatusLabel(t.reviewStatus, locale)}
                 </Badge>
               </Link>
             ))

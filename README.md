@@ -14,13 +14,18 @@ Klik dua kali **`Jalankan-Aplikasi.bat`** (atau shortcut _Success IELTS_ di Desk
 atau di VS Code: _Terminal → Run Build Task_ / `Ctrl+Shift+B`). Skrip ini otomatis:
 
 1. memasang dependency bila belum ada (`npm install`),
-2. membuka Docker Desktop dan menyalakan PostgreSQL (`docker-compose.dev.yml`),
+2. menyalakan PostgreSQL milik proyek ini di port **5434** memakai PostgreSQL yang
+   terpasang di Windows, dengan folder data sendiri `.local\pgdata` (dibuat otomatis,
+   tidak menyentuh database aplikasi lain). Docker (`docker-compose.dev.yml`) hanya
+   dipakai bila PostgreSQL tidak terpasang,
 3. menjalankan migrasi + seed database,
 4. memuat semua materi dari `content/` dan **langsung menerbitkannya**
    (`npm run content:import:publish` — hanya konten repo yang masih DRAFT),
-5. menjalankan `npm run dev` dan membuka http://localhost:3000.
+5. menjalankan `npm run dev` dan membuka http://localhost:3200.
 
-Tutup jendela hitamnya untuk menghentikan aplikasi.
+Tutup jendela hitamnya untuk menghentikan aplikasi (database tetap menyala di
+latar belakang dan dipakai lagi saat berikutnya). Semua logika launcher ada di
+`scripts/jalankan-aplikasi.ps1`; port diatur di bagian atas file itu.
 
 ### Cara manual
 
@@ -31,7 +36,7 @@ npm install
 npm run dev
 ```
 
-Buka http://localhost:3000.
+Buka http://localhost:3200.
 
 > **Jaringan korporat / TLS inspection:** jika `npm install` atau `npx` gagal dengan
 > `UNABLE_TO_GET_ISSUER_CERT_LOCALLY`, set `NODE_OPTIONS=--use-system-ca` sebelum
@@ -48,7 +53,7 @@ Buka http://localhost:3000.
 
 | Perintah                          | Kegunaan                                             |
 | --------------------------------- | ---------------------------------------------------- |
-| `npm run dev`                     | Server development di port 3000                      |
+| `npm run dev`                     | Server development di port 3200                      |
 | `npm run build`                   | Build production                                     |
 | `npm run start`                   | Jalankan hasil build                                 |
 | `npm run lint`                    | ESLint                                               |

@@ -1,0 +1,18 @@
+{
+  "code": "WRITING-TASK1-GT-004",
+  "title": "Semi-formal Letter: Telling a Neighbour About Building Work",
+  "taskType": "TASK1_GENERAL_TRAINING",
+  "level": "B1",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "You are going to have some building work done at your home next month.\n\nWrite a letter to your neighbour. In your letter:\n- explain what building work you are having done and why\n- describe how the work might affect your neighbour\n- say what you will do to reduce any inconvenience\n\nWrite at least 150 words.\n\nYou do NOT need to write any addresses.\n\nBegin your letter as follows:\n\nDear ...,",
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "Dear Mr Hartono,\n\nI hope you and Mrs Hartono are both well. I'm writing to let you know that we are going to have some building work done on our house next month, and I wanted to give you plenty of notice.\n\nAs you may know, our kitchen is quite old, and the roof above it has started to leak whenever there is heavy rain. We have therefore decided to replace that part of the roof and extend the kitchen slightly into the back garden. The builders will start on Monday 3rd March, and they expect the work to take about three weeks.\n\nI'm afraid there is likely to be some noise, especially during the first week, when they will be knocking down the old back wall. A small truck will also be delivering materials on several mornings, which may make it a little difficult to get past on our narrow lane.\n\nTo keep the disruption to a minimum, I have asked the builders to work only between 8 a.m. and 4 p.m. on weekdays, and never at weekends. They have also promised to sweep the lane at the end of every day. If anything causes you a problem, please don't hesitate to knock on our door or send me a message at any time.\n\nThank you very much for your understanding.\n\nKind regards,\nBudi",
+  "checklistItems": [
+    "Task Achievement: Apakah saya menjawab ketiga poin (jenis pekerjaan dan alasannya, dampaknya bagi tetangga, langkah untuk mengurangi gangguan) dengan detail yang konkret seperti tanggal, durasi dan jam kerja?",
+    "Task Achievement: Apakah nada surat saya semi-formal secara konsisten: sopan dan hangat kepada orang yang saya kenal (Dear Mr Hartono ... Kind regards / Best wishes), bukan sekaku 'Dear Sir or Madam ... Yours faithfully' dan bukan sesantai 'Hi mate ... Love'?",
+    "Coherence & Cohesion: Apakah setiap poin ada di paragraf sendiri, dengan pembuka yang menyapa dan langsung menyatakan tujuan, serta penutup yang berterima kasih dan mengundang tetangga menghubungi saya?",
+    "Lexical Resource: Apakah saya memakai ungkapan sopan yang pas untuk situasi ini (give you plenty of notice, I'm afraid..., keep the disruption to a minimum, don't hesitate to...) alih-alih hanya 'sorry' berulang kali?",
+    "Grammatical Range & Accuracy: Apakah saya memakai bentuk 'have something done' (we are going to have some building work done), future continuous (they will be knocking down...) dan modal kemungkinan (may, is likely to) dengan benar?"
+  ]
+}

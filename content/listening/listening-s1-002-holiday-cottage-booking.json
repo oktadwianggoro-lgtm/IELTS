@@ -324,6 +324,50 @@
         "travel-tourism"
       ],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S1-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Contact phone number: ____",
+        "instructions": "Tulis nomor telepon persis seperti yang disebutkan (angka saja)."
+      },
+      "answerKey": "07700 900461",
+      "acceptedAnswers": [
+        "07700900461",
+        "07700 900 461",
+        "0770 0900 461",
+        "077 0090 0461",
+        "07700-900461",
+        "07700-900-461"
+      ],
+      "explanation": "Penelepon menyebut \"oh seven seven double oh, nine double oh, four six one\". \"Oh\" = angka 0, dan \"double oh\" = 00 (angka yang sama dua kali). Jadi 0-7-7-0-0-9-0-0-4-6-1 = 07700 900461 (11 digit). Kesalahan umum: menulis \"double oh\" hanya sebagai satu angka 0.",
+      "evidence": "Caller: \"Yes, it's oh seven seven double oh, nine double oh, four six one.\"",
+      "topics": [
+        "personal-information"
+      ],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "LISTENING-S1-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Confirmation will be sent by ____ within a few days.",
+        "instructions": "Tulis SATU KATA SAJA."
+      },
+      "answerKey": "post",
+      "acceptedAnswers": [
+        "letter"
+      ],
+      "explanation": "Di akhir percakapan agen berkata \"You'll receive your confirmation in the post within a few days.\" Sebelumnya agen juga meminta alamat \"for the confirmation letter\", jadi \"letter\" juga diterima. Nomor telepon yang baru diberikan bukan cara pengiriman konfirmasi, dan email tidak disebut sama sekali.",
+      "evidence": "Agent: \"You'll receive your confirmation in the post within a few days.\"",
+      "topics": [
+        "travel-tourism"
+      ],
+      "estimatedSeconds": 30
     }
   ]
 }

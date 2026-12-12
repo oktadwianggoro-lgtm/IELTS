@@ -1,0 +1,24 @@
+{
+  "code": "SPEAKING-PART3-004",
+  "title": "Part 3 — People and Nature",
+  "part": "PART3",
+  "level": "B2",
+  "topic": "People and nature",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun. Lanjutan dari SPEAKING-PART2-004 (tempat alam yang indah).",
+  "promptText": "We've been talking about a beautiful natural place you have visited. I'd like to discuss with you some more general questions about people and nature.",
+  "followUpQuestions": [
+    "Why do you think people who live in cities feel the need to spend time in nature?",
+    "Do you think children today spend enough time outdoors? Why or why not?",
+    "Is it more important to protect natural areas or to use the land for housing and economic development?",
+    "How do you think the relationship between people and nature might change in the future?"
+  ],
+  "prepSeconds": 0,
+  "responseSeconds": 240,
+  "modelAnswer": "I think it's mainly about escaping stress. City life is noisy, crowded and fast, and most of us spend the whole day staring at screens, so being somewhere green and quiet gives your mind a chance to switch off. There's quite a lot of research suggesting that even a short walk in a park can lower stress levels and improve your mood. But I'd say there's a more basic reason too: for most of human history, people lived surrounded by nature, so maybe we still have a kind of instinctive need for it. You can see that in how packed places like the botanical gardens in Bogor get at weekends – families drive for hours just to sit under the trees.\n\nGenerally, no – at least not in big cities. When my parents were young, kids played in the rice fields or by the river after school until it got dark, but nowadays a lot of children go straight from school to extra tutoring and then home to their phones or games. Part of the problem is that parents are more worried about safety, especially with all the traffic, and there simply isn't much public green space in many urban areas. That's a pity, because playing outside isn't just about exercise; it teaches children to take small risks, solve problems and get along with other kids without an adult organising everything. Having said that, things may be improving slightly, as some schools now run outdoor activities and nature clubs.\n\nThat's a really tough trade-off, especially in a country with a growing population like Indonesia, where people genuinely need homes and jobs, so I don't think protection should automatically win. However, I'd argue that we often underestimate what natural areas do for us economically. Mangrove forests, for example, protect coastal towns from flooding and erosion, and when they're cleared, the cost of dealing with disasters later can be enormous. So the sensible approach, in my view, is careful planning: building upwards in cities rather than spreading outwards, redeveloping land that's already been used, and strictly protecting areas that are ecologically irreplaceable. Once a rainforest is gone, you can't really get it back, whereas housing can always be planned differently.\n\nI can see it going in two directions at once. On the one hand, as cities keep growing, more and more people – particularly children – may have very little direct contact with wild places, and that could make them care less about protecting them. On the other hand, climate change is forcing people to pay attention. When you experience floods or heatwaves yourself, nature stops being something abstract. I also suspect we'll see far more green design in cities – rooftop gardens, urban forests, plants growing up the sides of buildings – partly because they help keep temperatures down. So perhaps in the future, nature won't just be somewhere we travel to at weekends, but something that's built into the places where we live.",
+  "checklistItems": [
+    "Fluency & Coherence: Setiap jawaban saya dimulai dengan posisi yang jelas (Generally, no / That's a really tough trade-off), lalu dikembangkan dengan alasan, contoh dan nuansa, tanpa jeda panjang meskipun tidak ada waktu persiapan.",
+    "Lexical Resource: Saya memakai kosakata abstrak tentang alam dan pembangunan yang presisi (switch off, instinctive need, trade-off, erosion, ecologically irreplaceable, urban areas) dan bisa memberi contoh lokal (Kebun Raya Bogor, hutan mangrove).",
+    "Grammatical Range & Accuracy: Saya memakai struktur untuk membandingkan masa lalu dan sekarang (When my parents were young... but nowadays...), menimbang (whereas, Having said that, On the one hand...), dan berspekulasi tentang masa depan (may, could, I suspect we'll see..., won't just be...) dengan akurat.",
+    "Pronunciation: Saya memakai intonasi untuk menandai kontras dan pergantian sudut pandang (However..., On the other hand...) serta mengelompokkan kata per frasa (chunking) agar jawaban panjang tetap mudah diikuti."
+  ]
+}

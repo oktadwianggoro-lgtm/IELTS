@@ -15,6 +15,7 @@ import {
   uploadRecordingAction,
   type SpeakingSubmissionDraft,
 } from "@/app/(app)/speaking-lab/[promptCode]/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 type Phase =
   | "not-started"
@@ -73,6 +74,7 @@ export function SpeakingPromptWorkspace({
   revealedModelAnswer: string | null;
   revealedChecklist: string[] | null;
 }) {
+  const tr = useTr();
   const [submission, setSubmission] = useState(initialSubmission);
   const [phase, setPhase] = useState<Phase>(() => initialPhase(initialSubmission));
   const [fallbackText, setFallbackText] = useState(initialSubmission?.fallbackText ?? "");
@@ -120,7 +122,12 @@ export function SpeakingPromptWorkspace({
   function beginRecording() {
     const stream = streamRef.current;
     if (!stream) {
-      setMicErrorMessage("Mikrofon tidak tersedia lagi. Coba mulai ulang.");
+      setMicErrorMessage(
+        tr(
+          "Mikrofon tidak tersedia lagi. Coba mulai ulang.",
+          "The microphone is no longer available. Try starting again.",
+        ),
+      );
       setPhase("mic-error");
       return;
     }
@@ -129,7 +136,12 @@ export function SpeakingPromptWorkspace({
     try {
       recorder = new MediaRecorder(stream);
     } catch {
-      setMicErrorMessage("Perangkat ini tidak mendukung perekaman audio di browser.");
+      setMicErrorMessage(
+        tr(
+          "Perangkat ini tidak mendukung perekaman audio di browser.",
+          "This device does not support audio recording in the browser.",
+        ),
+      );
       setPhase("mic-error");
       return;
     }
@@ -200,7 +212,10 @@ export function SpeakingPromptWorkspace({
       }
     } catch {
       setMicErrorMessage(
-        "Izin mikrofon ditolak atau tidak tersedia. Anda tetap bisa menulis jawaban secara manual.",
+        tr(
+          "Izin mikrofon ditolak atau tidak tersedia. Anda tetap bisa menulis jawaban secara manual.",
+          "Microphone permission was denied or is unavailable. You can still type your answer instead.",
+        ),
       );
       setPhase("mic-error");
     }
@@ -250,7 +265,10 @@ export function SpeakingPromptWorkspace({
     setStarting(true);
     startSpeakingSubmissionAction(promptCode)
       .then((result) => {
-        if ("error" in result) return;
+        if ("error" in result) {
+          setCompleteError(result.error);
+          return;
+        }
         setSubmission({ ...result, selfAssessment: null });
         setFallbackText("");
         setRecording(null);
@@ -284,7 +302,14 @@ export function SpeakingPromptWorkspace({
 
   function handleDeleteRecording() {
     if (!submission || !recording) return;
-    if (!window.confirm("Hapus rekaman ini secara permanen? Tindakan ini tidak bisa dibatalkan.")) {
+    if (
+      !window.confirm(
+        tr(
+          "Hapus rekaman ini secara permanen? Tindakan ini tidak bisa dibatalkan.",
+          "Delete this recording permanently? This cannot be undone.",
+        ),
+      )
+    ) {
       return;
     }
     deleteRecordingAction(submission.id).then((result) => {
@@ -304,10 +329,18 @@ export function SpeakingPromptWorkspace({
       <Card>
         <CardContent className="space-y-3 py-6 text-center">
           <p className="text-muted-foreground text-sm">
-            Belum ada attempt untuk prompt ini. Mulai kapan saja — rekaman bersifat opsional.
+            {tr(
+              "Belum ada attempt untuk prompt ini. Mulai kapan saja — rekaman bersifat opsional.",
+              "No attempt for this prompt yet. Start any time — recording is optional.",
+            )}
           </p>
+          {completeError ? (
+            <p role="alert" className="text-destructive text-sm">
+              {completeError}
+            </p>
+          ) : null}
           <Button type="button" onClick={handleStart} disabled={starting}>
-            {starting ? "Memulai..." : "Mulai Latihan"}
+            {starting ? tr("Memulai...", "Starting...") : tr("Mulai Latihan", "Start practice")}
           </Button>
         </CardContent>
       </Card>
@@ -343,20 +376,25 @@ export function SpeakingPromptWorkspace({
         <Card>
           <CardContent className="space-y-3 py-6 text-center">
             <p className="text-muted-foreground text-sm">
-              Rekaman bersifat opsional. Jika diizinkan, kami akan mengakses mikrofon Anda hanya
-              untuk sesi ini — Anda bisa menghapus rekaman kapan saja setelahnya.
+              {tr(
+                "Rekaman bersifat opsional. Jika diizinkan, kami akan mengakses mikrofon Anda hanya untuk sesi ini — Anda bisa menghapus rekaman kapan saja setelahnya.",
+                "Recording is optional. If you allow it, we only access your microphone for this session — you can delete the recording at any time afterwards.",
+              )}
             </p>
             <p className="text-muted-foreground text-xs">
               {prepSeconds > 0
-                ? `${prepSeconds}s persiapan, lalu ${responseSeconds}s untuk bicara.`
-                : `${responseSeconds}s untuk bicara.`}
+                ? tr(
+                    `${prepSeconds}s persiapan, lalu ${responseSeconds}s untuk bicara.`,
+                    `${prepSeconds}s preparation, then ${responseSeconds}s to speak.`,
+                  )
+                : tr(`${responseSeconds}s untuk bicara.`, `${responseSeconds}s to speak.`)}
             </p>
             <div className="flex flex-wrap justify-center gap-2">
               <Button type="button" onClick={handleRequestMic}>
-                Izinkan Mikrofon &amp; Rekam
+                {tr("Izinkan Mikrofon & Rekam", "Allow microphone & record")}
               </Button>
               <Button type="button" variant="outline" onClick={handleChooseFallback}>
-                Lewati, tulis jawaban saja
+                {tr("Lewati, tulis jawaban saja", "Skip, just type my answer")}
               </Button>
             </div>
           </CardContent>
@@ -366,7 +404,7 @@ export function SpeakingPromptWorkspace({
       {phase === "requesting-mic" ? (
         <Card>
           <CardContent className="text-muted-foreground py-6 text-center text-sm">
-            Meminta izin mikrofon...
+            {tr("Meminta izin mikrofon...", "Requesting microphone permission...")}
           </CardContent>
         </Card>
       ) : null}
@@ -374,13 +412,15 @@ export function SpeakingPromptWorkspace({
       {phase === "mic-error" ? (
         <Card>
           <CardContent className="space-y-3 py-6 text-center">
-            <p className="text-destructive text-sm">{micErrorMessage}</p>
+            <p role="alert" className="text-destructive text-sm">
+              {micErrorMessage}
+            </p>
             <div className="flex flex-wrap justify-center gap-2">
               <Button type="button" variant="outline" onClick={handleRequestMic}>
-                Coba Lagi
+                {tr("Coba Lagi", "Try again")}
               </Button>
               <Button type="button" onClick={handleChooseFallback}>
-                Tulis Jawaban Saja
+                {tr("Tulis Jawaban Saja", "Type my answer")}
               </Button>
             </div>
           </CardContent>
@@ -391,9 +431,18 @@ export function SpeakingPromptWorkspace({
         <Card>
           <CardContent className="space-y-2 py-6 text-center">
             <p className="text-muted-foreground text-sm">
-              Waktu persiapan — rekaman segera dimulai
+              {tr(
+                "Waktu persiapan — rekaman segera dimulai",
+                "Preparation time — recording starts soon",
+              )}
             </p>
-            <p className="text-3xl font-semibold tabular-nums">{formatTime(secondsLeft)}</p>
+            <p
+              role="timer"
+              aria-label={tr("Sisa waktu persiapan", "Preparation time remaining")}
+              className="text-3xl font-semibold tabular-nums"
+            >
+              {formatTime(secondsLeft)}
+            </p>
           </CardContent>
         </Card>
       ) : null}
@@ -402,11 +451,18 @@ export function SpeakingPromptWorkspace({
         <Card>
           <CardContent className="space-y-3 py-6 text-center">
             <p className="text-destructive flex items-center justify-center gap-2 text-sm">
-              <span className="bg-destructive h-2 w-2 animate-pulse rounded-full" /> Merekam...
+              <span className="bg-destructive h-2 w-2 animate-pulse rounded-full" aria-hidden />{" "}
+              {tr("Merekam...", "Recording...")}
             </p>
-            <p className="text-3xl font-semibold tabular-nums">{formatTime(secondsLeft)}</p>
+            <p
+              role="timer"
+              aria-label={tr("Sisa waktu bicara", "Speaking time remaining")}
+              className="text-3xl font-semibold tabular-nums"
+            >
+              {formatTime(secondsLeft)}
+            </p>
             <Button type="button" variant="outline" onClick={stopRecordingEarly}>
-              Selesai Rekam
+              {tr("Selesai Rekam", "Stop recording")}
             </Button>
           </CardContent>
         </Card>
@@ -415,17 +471,25 @@ export function SpeakingPromptWorkspace({
       {phase === "review-recording" ? (
         <Card>
           <CardHeader>
-            <CardTitle className="text-sm font-medium">Tinjau Rekaman</CardTitle>
+            <CardTitle className="text-sm font-medium">
+              {tr("Tinjau Rekaman", "Review recording")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             {previewUrl ? <audio controls src={previewUrl} className="w-full" /> : null}
-            {uploadError ? <p className="text-destructive text-sm">{uploadError}</p> : null}
+            {uploadError ? (
+              <p role="alert" className="text-destructive text-sm">
+                {uploadError}
+              </p>
+            ) : null}
             <div className="flex gap-2">
               <Button type="button" onClick={handleUpload} disabled={uploading}>
-                {uploading ? "Mengirim..." : "Kirim Rekaman"}
+                {uploading
+                  ? tr("Mengirim...", "Uploading...")
+                  : tr("Kirim Rekaman", "Submit recording")}
               </Button>
               <Button type="button" variant="outline" onClick={handleRetryRecording}>
-                Rekam Ulang
+                {tr("Rekam Ulang", "Record again")}
               </Button>
             </div>
           </CardContent>
@@ -435,7 +499,9 @@ export function SpeakingPromptWorkspace({
       {phase === "has-recording" ? (
         <Card>
           <CardHeader>
-            <CardTitle className="text-sm font-medium">Rekaman Anda</CardTitle>
+            <CardTitle className="text-sm font-medium">
+              {tr("Rekaman Anda", "Your recording")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             {recording ? (
@@ -443,13 +509,19 @@ export function SpeakingPromptWorkspace({
             ) : null}
             <div className="flex flex-wrap gap-2">
               <Button type="button" onClick={handleComplete} disabled={completing}>
-                {completing ? "Mengirim..." : "Selesai & Lihat Contoh Jawaban"}
+                {completing
+                  ? tr("Mengirim...", "Submitting...")
+                  : tr("Selesai & Lihat Contoh Jawaban", "Finish & see model answer")}
               </Button>
               <Button type="button" variant="outline" onClick={handleRetryRecording}>
-                Rekam Ulang
+                {tr("Rekam Ulang", "Record again")}
               </Button>
             </div>
-            {completeError ? <p className="text-destructive text-sm">{completeError}</p> : null}
+            {completeError ? (
+              <p role="alert" className="text-destructive text-sm">
+                {completeError}
+              </p>
+            ) : null}
           </CardContent>
         </Card>
       ) : null}
@@ -457,11 +529,15 @@ export function SpeakingPromptWorkspace({
       {phase === "fallback-text" ? (
         <Card>
           <CardHeader>
-            <CardTitle className="text-sm font-medium">Jawaban Tertulis</CardTitle>
+            <CardTitle className="text-sm font-medium">
+              {tr("Jawaban Tertulis", "Written answer")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3">
             <p className="text-muted-foreground text-xs">
-              {saving ? "Menyimpan draft..." : "Draft tersimpan otomatis"}
+              {saving
+                ? tr("Menyimpan draft...", "Saving draft...")
+                : tr("Draft tersimpan otomatis", "Draft saves automatically")}
             </p>
             <Textarea
               value={fallbackText}
@@ -469,7 +545,11 @@ export function SpeakingPromptWorkspace({
                 setFallbackText(e.target.value);
                 scheduleFallbackSave(submission.id, e.target.value);
               }}
-              placeholder="Tulis apa yang ingin Anda katakan di sini..."
+              aria-label={tr("Jawaban Tertulis", "Written answer")}
+              placeholder={tr(
+                "Tulis apa yang ingin Anda katakan di sini...",
+                "Type what you would say here...",
+              )}
               rows={8}
             />
             <div className="flex flex-wrap gap-2">
@@ -478,13 +558,19 @@ export function SpeakingPromptWorkspace({
                 onClick={handleComplete}
                 disabled={completing || fallbackText.trim().length === 0}
               >
-                {completing ? "Mengirim..." : "Selesai & Lihat Contoh Jawaban"}
+                {completing
+                  ? tr("Mengirim...", "Submitting...")
+                  : tr("Selesai & Lihat Contoh Jawaban", "Finish & see model answer")}
               </Button>
               <Button type="button" variant="outline" onClick={handleRequestMic}>
-                Coba Rekam Saja
+                {tr("Coba Rekam Saja", "Try recording instead")}
               </Button>
             </div>
-            {completeError ? <p className="text-destructive text-sm">{completeError}</p> : null}
+            {completeError ? (
+              <p role="alert" className="text-destructive text-sm">
+                {completeError}
+              </p>
+            ) : null}
           </CardContent>
         </Card>
       ) : null}
@@ -494,7 +580,9 @@ export function SpeakingPromptWorkspace({
           {recording ? (
             <Card>
               <CardHeader>
-                <CardTitle className="text-sm font-medium">Rekaman Anda</CardTitle>
+                <CardTitle className="text-sm font-medium">
+                  {tr("Rekaman Anda", "Your recording")}
+                </CardTitle>
               </CardHeader>
               <CardContent className="space-y-3">
                 <audio
@@ -503,14 +591,16 @@ export function SpeakingPromptWorkspace({
                   className="w-full"
                 />
                 <Button type="button" variant="outline" size="sm" onClick={handleDeleteRecording}>
-                  Hapus Rekaman
+                  {tr("Hapus Rekaman", "Delete recording")}
                 </Button>
               </CardContent>
             </Card>
           ) : submission.fallbackText ? (
             <Card>
               <CardHeader>
-                <CardTitle className="text-sm font-medium">Jawaban Tertulis Anda</CardTitle>
+                <CardTitle className="text-sm font-medium">
+                  {tr("Jawaban Tertulis Anda", "Your written answer")}
+                </CardTitle>
               </CardHeader>
               <CardContent className="text-sm whitespace-pre-line">
                 {submission.fallbackText}
@@ -536,7 +626,10 @@ export function SpeakingPromptWorkspace({
                   </label>
                 ))}
                 <p className="text-muted-foreground text-xs">
-                  Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.
+                  {tr(
+                    "Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.",
+                    "This is a self-reflection, not an automatic assessment or an official IELTS score.",
+                  )}
                 </p>
               </CardContent>
             </Card>
@@ -545,7 +638,7 @@ export function SpeakingPromptWorkspace({
           {modelAnswer ? (
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">Contoh Jawaban</CardTitle>
+                <CardTitle className="text-base">{tr("Contoh Jawaban", "Model answer")}</CardTitle>
               </CardHeader>
               <CardContent className="text-muted-foreground text-sm whitespace-pre-line">
                 {modelAnswer}
@@ -555,9 +648,11 @@ export function SpeakingPromptWorkspace({
 
           <div className="flex gap-2">
             <Button type="button" onClick={handleStart} disabled={starting} variant="outline">
-              {starting ? "Memulai..." : "Coba Lagi"}
+              {starting ? tr("Memulai...", "Starting...") : tr("Coba Lagi", "Try again")}
             </Button>
-            <Button render={<Link href="/speaking-lab">Kembali ke Speaking Lab</Link>} />
+            <Button render={<Link href="/speaking-lab" />}>
+              {tr("Kembali ke Speaking Lab", "Back to Speaking Lab")}
+            </Button>
           </div>
         </>
       ) : null}

@@ -2,7 +2,7 @@ import "dotenv/config";
 import { test, expect } from "@playwright/test";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { registerAndLandOnDashboard } from "./helpers";
+import { registerAndLandOnDashboard, signOut } from "./helpers";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -90,6 +90,12 @@ test.describe("Admin CMS — Fase 13", () => {
     // Answer everything minimally just to reach the checked/result state
     // where the report button lives.
     const main = page.locator("main");
+    // The workspace renders its questions client-side; `.all()` doesn't wait,
+    // so wait for the first answer control before collecting them.
+    await main
+      .locator('[role="radiogroup"], input[placeholder]')
+      .first()
+      .waitFor({ state: "visible", timeout: 15_000 });
     for (const inp of await main.locator('input:not([type="radio"])').all()) await inp.fill("x");
     for (const g of await main.locator('[role="radiogroup"]').all()) {
       await g.locator('[role="radio"]').first().click();
@@ -126,6 +132,8 @@ test.describe("Admin CMS — Fase 13", () => {
     await prisma.user.update({ where: { email }, data: { role: "TEACHER" } });
 
     // Role takes effect on next sign-in — re-authenticate.
+    // /login now redirects signed-in users to /dashboard, so sign out first.
+    await signOut(page);
     await page.goto("/login");
     await page.getByLabel("Email").fill(email);
     await page.getByLabel("Password").fill("Password123");

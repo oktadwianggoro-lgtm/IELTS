@@ -133,6 +133,73 @@
       "evidence": "Teks B: \"Please bring an apron and a container to take your food home.\"",
       "topics": ["everyday-services"],
       "estimatedSeconds": 35
+    },
+    {
+      "code": "READING-GT-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "What change has been made to the lockers in the changing rooms at Parkside Leisure Centre?"
+      },
+      "options": [
+        { "id": "A", "text": "Members must now collect a key from reception." },
+        { "id": "B", "text": "Users now set their own four-number code each time." },
+        { "id": "C", "text": "The lockers are closed until the main pool opens again." },
+        { "id": "D", "text": "Users must now pay to use a locker." }
+      ],
+      "answerKey": "B",
+      "explanation": "Teks A: loker \"no longer use keys\" dan pengguna \"choose your own four-number code each time you use a locker\". \"Set their own code\" = parafrase \"choose your own code\", jadi B. Opsi A justru kebalikannya (kunci tidak dipakai lagi; reception disebut hanya untuk meminta gym pass). Opsi C tertukar dengan kolam utama yang ditutup, dan biaya (D) tidak disebut sama sekali.",
+      "evidence": "Teks A: \"the lockers in the changing rooms no longer use keys. You now choose your own four-number code each time you use a locker.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 1,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Notes on the cooking classes (Text B): classes are held every Tuesday and ____ evening.",
+        "instructions": "Lengkapi catatan dengan SATU KATA DAN/ATAU SEBUAH ANGKA dari teks."
+      },
+      "answerKey": "Thursday",
+      "acceptedAnswers": ["Thursdays"],
+      "explanation": "Teks B: \"Classes take place every Tuesday and Thursday\". Hari Selasa sudah ada di soal, jadi jawabannya Thursday. Jangan tertukar dengan Saturday, yaitu hari les renang anak di Teks A.",
+      "evidence": "Teks B: \"Classes take place every Tuesday and Thursday from 6.30 pm to 8.30 pm, starting on 5 September.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "READING-GT-002-Q11",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Notes on the cooking classes (Text B): the first class is on ____ September.",
+        "instructions": "Lengkapi catatan dengan SATU KATA DAN/ATAU SEBUAH ANGKA dari teks."
+      },
+      "answerKey": "5",
+      "acceptedAnswers": ["5th", "fifth", "the 5th", "the fifth", "five"],
+      "explanation": "Teks B: kelas dimulai \"starting on 5 September\". Angka lain di kalimat yang sama (6.30 dan 8.30) adalah jam kelas, bukan tanggal; angka 1 dan 14 adalah tanggal penutupan kolam di Teks A.",
+      "evidence": "Teks B: \"Classes take place every Tuesday and Thursday from 6.30 pm to 8.30 pm, starting on 5 September.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "READING-GT-002-Q12",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Notes on the cooking classes (Text B): maximum number of people in each class: ____",
+        "instructions": "Lengkapi catatan dengan SATU KATA DAN/ATAU SEBUAH ANGKA dari teks."
+      },
+      "answerKey": "12",
+      "acceptedAnswers": ["twelve"],
+      "explanation": "Teks B: \"There are only 12 places in each class\". \"Maximum number of people\" = parafrase \"only 12 places\". Angka enam (six) adalah lama kursus dalam minggu, bukan jumlah peserta.",
+      "evidence": "Teks B: \"There are only 12 places in each class, so book early.\"",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "code": "SPEAKING-PART1-004",
+  "title": "Part 1 — Introduction: Work or Study and Your Home",
+  "part": "PART1",
+  "level": "A2",
+  "topic": "Introduction: work or study and home",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun. Mengikuti alur pembukaan Part 1 resmi: examiner memperkenalkan diri, menanyakan nama dan memeriksa identitas, lalu bertanya tentang pekerjaan/studi dan tempat tinggal sebelum pindah ke topik umum lain.",
+  "promptText": "At the start of the test, the examiner introduces themselves, asks for your full name and checks your identification. Then they ask about what you do – your work or studies – and where you live, before moving on to other familiar topics. Answer each question naturally in two to four sentences – give a direct answer, then add a reason, detail or example.",
+  "followUpQuestions": [
+    "Let's talk about what you do. Do you work or are you a student?",
+    "Why did you choose that job or that subject?",
+    "What do you find most difficult about your work or studies?",
+    "Now let's talk about where you live. Do you live in a house or an apartment?",
+    "Which room in your home do you like best? Why?",
+    "Would you like to move to a different home in the future?"
+  ],
+  "prepSeconds": 0,
+  "responseSeconds": 150,
+  "modelAnswer": "I'm a student at the moment. I'm in my final year at a university in Bandung, studying civil engineering, and I also do a bit of private maths tutoring at weekends to earn some extra money.\n\nMainly because I've always been fascinated by how things are built. When I was a kid, I used to watch the construction workers near my house for hours. And to be honest, my parents encouraged me too, because engineers are in quite high demand in Indonesia these days.\n\nProbably the workload. This semester I'm writing my thesis and doing an internship at the same time, so there are weeks when I barely get any sleep. Some subjects, like structural analysis, are pretty tough as well – you really can't afford to fall behind.\n\nRight now I'm living in a rented room near the campus – what we call a kos. It's just one room with a tiny bathroom, but it's cheap and it's only a ten-minute walk to my classes. My family home is a house in Cirebon, though, and I go back there about once a month.\n\nAt my parents' place, it's definitely the living room. That's where everyone ends up in the evening, chatting or watching TV together, so it's where I feel most at home. In my kos, well, there's only one room, so I don't have much choice!\n\nYes, definitely. Once I've graduated and found a full-time job, I'd like to rent a small apartment with a proper kitchen, because at the moment I mostly live on instant noodles and street food. In the long run, I'd love to design and build my own house – that's every engineer's dream, I think.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya langsung menjawab pertanyaan pembuka (I'm a student / I work as...) lalu menambahkan satu-dua detail, tanpa menghafal 'perkenalan diri' panjang yang tidak ditanyakan examiner.",
+    "Lexical Resource: Saya memakai kosakata yang tepat untuk studi/pekerjaan dan tempat tinggal (final year, workload, internship, fall behind, rented room, feel at home), dan bisa menjelaskan istilah lokal seperti 'kos' dengan bahasa Inggris sederhana.",
+    "Grammatical Range & Accuracy: Saya membedakan present simple untuk fakta tetap (I live..., I go back once a month), present continuous untuk keadaan sementara (I'm living in a rented room, I'm writing my thesis), 'used to' untuk kebiasaan masa kecil, dan 'I'd like to / I'd love to' untuk rencana.",
+    "Pronunciation: Saya mengucapkan kata-kata kunci tentang diri saya dengan jelas (engineering, university, apartment) dengan tekanan suku kata yang benar, dan memakai kontraksi alami (I'm, it's, that's) agar terdengar seperti percakapan."
+  ]
+}

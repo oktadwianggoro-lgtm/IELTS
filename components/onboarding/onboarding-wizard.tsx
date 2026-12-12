@@ -20,10 +20,7 @@ import { Switch } from "@/components/ui/switch";
 import { completeOnboardingAction } from "@/app/onboarding/actions";
 import type { ActionState } from "@/app/(auth)/actions";
 import {
-  DAILY_STUDY_MINUTES_LABEL,
-  LEARNING_GOAL_LABEL,
-  SKILL_LABEL,
-  TEST_TYPE_LABEL,
+  onboardingLabels,
   dailyStudyMinutesValues,
   interfaceLanguageValues,
   learningGoalValues,
@@ -31,8 +28,27 @@ import {
   testTypeValues,
 } from "@/lib/validation/onboarding";
 import { cn } from "@/lib/utils";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 
-const STEPS = ["Tujuan", "Target", "Kebiasaan belajar"];
+/** Existing answers, so "Update study goals" edits instead of resetting them. */
+export type OnboardingInitialValues = {
+  goal?: string | null;
+  testType?: string | null;
+  targetOverallBand?: number | null;
+  targetListeningBand?: number | null;
+  targetReadingBand?: number | null;
+  targetWritingBand?: number | null;
+  targetSpeakingBand?: number | null;
+  /** yyyy-mm-dd */
+  testDate?: string | null;
+  hardestSkill?: string | null;
+  dailyStudyMinutes?: string | null;
+  timezone?: string | null;
+  interfaceLanguage?: string | null;
+  reminderEnabled?: boolean | null;
+  reminderTime?: string | null;
+};
+
 const TIMEZONES = [
   { value: "Asia/Jakarta", label: "WIB — Jakarta" },
   { value: "Asia/Makassar", label: "WITA — Makassar" },
@@ -57,70 +73,96 @@ function BackButton({ onClick, label }: { onClick: () => void; label: string }) 
 
 function SubmitButton() {
   const { pending } = useFormStatus();
+  const tr = useTr();
   return (
     <Button type="submit" disabled={pending}>
-      {pending ? "Menyimpan..." : "Selesai"}
+      {pending ? tr("Menyimpan...", "Saving...") : tr("Selesai", "Finish")}
     </Button>
   );
 }
 
-export function OnboardingWizard() {
+export function OnboardingWizard({ initial = {} }: { initial?: OnboardingInitialValues }) {
+  const tr = useTr();
+  const { locale } = useLocale();
+  const labels = onboardingLabels(locale);
+  const STEPS = [
+    tr("Tujuan", "Goal"),
+    tr("Target", "Target"),
+    tr("Kebiasaan belajar", "Study habits"),
+  ];
   const [state, formAction] = useActionState<ActionState, FormData>(completeOnboardingAction, null);
   const [step, setStep] = useState(0);
-  const [reminderEnabled, setReminderEnabled] = useState(false);
+  const [reminderEnabled, setReminderEnabled] = useState(Boolean(initial.reminderEnabled));
+  const bandDefault = (v: number | null | undefined) => (v == null ? undefined : v);
 
   const hasErrors = Boolean(state?.fieldErrors && Object.keys(state.fieldErrors).length > 0);
 
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Ceritakan tujuan belajar Anda</CardTitle>
+        <CardTitle>{tr("Ceritakan tujuan belajar Anda", "Tell us about your study goals")}</CardTitle>
         <CardDescription>
-          Langkah {step + 1} dari {STEPS.length}: {STEPS[step]}. Anda bisa melewati ini dan
-          mengisinya nanti dari halaman Beranda.
+          {tr(
+            `Langkah ${step + 1} dari ${STEPS.length}: ${STEPS[step]}. Anda bisa melewati ini dan mengisinya nanti dari halaman Beranda.`,
+            `Step ${step + 1} of ${STEPS.length}: ${STEPS[step]}. You can skip this and fill it in later from the Home page.`,
+          )}
         </CardDescription>
         <Progress value={((step + 1) / STEPS.length) * 100} className="mt-2" />
       </CardHeader>
       <CardContent>
         {hasErrors ? (
           <p className="text-destructive mb-4 text-sm">
-            Ada isian yang belum valid. Periksa kembali langkah sebelumnya.
+            {tr(
+              "Ada isian yang belum valid. Periksa kembali langkah sebelumnya.",
+              "Some answers are not valid yet. Please check the previous steps.",
+            )}
           </p>
         ) : null}
         <form action={formAction} className="space-y-6">
           {/* Step 0: Goal + test type */}
           <section className={cn("space-y-5", step !== 0 && "hidden")}>
             <div className="space-y-2">
-              <Label>Apa tujuan utama belajar IELTS Anda?</Label>
-              <RadioGroup name="goal" defaultValue="STUDY_SCHOLARSHIP" className="grid-cols-1">
+              <Label>{tr("Apa tujuan utama belajar IELTS Anda?", "What is your main reason for taking IELTS?")}</Label>
+              <RadioGroup
+                name="goal"
+                defaultValue={initial.goal ?? "STUDY_SCHOLARSHIP"}
+                className="grid-cols-1"
+              >
                 {learningGoalValues.map((value) => (
                   <label
                     key={value}
                     className="border-border has-[[data-checked]]:border-brand-navy flex items-center gap-2 rounded-md border p-2.5 text-sm"
                   >
                     <RadioGroupItem value={value} />
-                    {LEARNING_GOAL_LABEL[value]}
+                    {labels.learningGoal[value]}
                   </label>
                 ))}
               </RadioGroup>
             </div>
             <div className="space-y-2">
-              <Label>Tipe tes IELTS</Label>
-              <RadioGroup name="testType" defaultValue="UNDECIDED" className="grid-cols-1">
+              <Label>{tr("Tipe tes IELTS", "IELTS test type")}</Label>
+              <RadioGroup
+                name="testType"
+                defaultValue={initial.testType ?? "UNDECIDED"}
+                className="grid-cols-1"
+              >
                 {testTypeValues.map((value) => (
                   <label
                     key={value}
                     className="border-border has-[[data-checked]]:border-brand-navy flex items-center gap-2 rounded-md border p-2.5 text-sm"
                   >
                     <RadioGroupItem value={value} />
-                    {TEST_TYPE_LABEL[value]}
+                    {labels.testType[value]}
                   </label>
                 ))}
               </RadioGroup>
             </div>
             <div className="flex justify-between">
-              <Button render={<Link href="/dashboard">Lewati, isi nanti</Link>} variant="ghost" />
-              <NextButton onClick={() => setStep(1)} label={`Lanjut: ${STEPS[1]}`} />
+              <Button
+                render={<Link href="/dashboard">{tr("Lewati, isi nanti", "Skip for now")}</Link>}
+                variant="ghost"
+              />
+              <NextButton onClick={() => setStep(1)} label={`${tr("Lanjut", "Next")}: ${STEPS[1]}`} />
             </div>
           </section>
 
@@ -128,7 +170,9 @@ export function OnboardingWizard() {
           <section className={cn("space-y-5", step !== 1 && "hidden")}>
             <div className="grid grid-cols-2 gap-3">
               <div className="col-span-2 space-y-1.5">
-                <Label htmlFor="targetOverallBand">Target overall band (opsional)</Label>
+                <Label htmlFor="targetOverallBand">
+                  {tr("Target overall band (opsional)", "Target overall band (optional)")}
+                </Label>
                 <Input
                   id="targetOverallBand"
                   name="targetOverallBand"
@@ -136,12 +180,13 @@ export function OnboardingWizard() {
                   step={0.5}
                   min={1}
                   max={9}
-                  placeholder="mis. 6.5"
+                  defaultValue={bandDefault(initial.targetOverallBand)}
+                  placeholder={tr("mis. 6.5", "e.g. 6.5")}
                 />
               </div>
               {skillNameValues.map((skill) => (
                 <div key={skill} className="space-y-1.5">
-                  <Label htmlFor={`target${skill}Band`}>{SKILL_LABEL[skill]}</Label>
+                  <Label htmlFor={`target${skill}Band`}>{labels.skill[skill]}</Label>
                   <Input
                     id={`target${skill}Band`}
                     name={`target${skill[0]}${skill.slice(1).toLowerCase()}Band`}
@@ -149,43 +194,58 @@ export function OnboardingWizard() {
                     step={0.5}
                     min={1}
                     max={9}
-                    placeholder="opsional"
+                    defaultValue={bandDefault(
+                      {
+                        LISTENING: initial.targetListeningBand,
+                        READING: initial.targetReadingBand,
+                        WRITING: initial.targetWritingBand,
+                        SPEAKING: initial.targetSpeakingBand,
+                      }[skill],
+                    )}
+                    placeholder={tr("opsional", "optional")}
                   />
                 </div>
               ))}
             </div>
             <div className="space-y-1.5">
-              <Label htmlFor="testDate">Tanggal tes (opsional)</Label>
-              <Input id="testDate" name="testDate" type="date" />
+              <Label htmlFor="testDate">{tr("Tanggal tes (opsional)", "Test date (optional)")}</Label>
+              <Input
+                id="testDate"
+                name="testDate"
+                type="date"
+                defaultValue={initial.testDate ?? undefined}
+              />
             </div>
             <div className="space-y-2">
-              <Label>Skill yang paling Anda rasa sulit (opsional)</Label>
-              <Select name="hardestSkill">
+              <Label>
+                {tr("Skill yang paling Anda rasa sulit (opsional)", "The skill you find hardest (optional)")}
+              </Label>
+              <Select name="hardestSkill" defaultValue={initial.hardestSkill ?? undefined}>
                 <SelectTrigger className="w-full">
-                  <SelectValue placeholder="Pilih skill" />
+                  <SelectValue placeholder={tr("Pilih skill", "Choose a skill")} />
                 </SelectTrigger>
                 <SelectContent>
                   {skillNameValues.map((skill) => (
                     <SelectItem key={skill} value={skill}>
-                      {SKILL_LABEL[skill]}
+                      {labels.skill[skill]}
                     </SelectItem>
                   ))}
                 </SelectContent>
               </Select>
             </div>
             <div className="flex justify-between">
-              <BackButton onClick={() => setStep(0)} label={`Kembali: ${STEPS[0]}`} />
-              <NextButton onClick={() => setStep(2)} label={`Lanjut: ${STEPS[2]}`} />
+              <BackButton onClick={() => setStep(0)} label={`${tr("Kembali", "Back")}: ${STEPS[0]}`} />
+              <NextButton onClick={() => setStep(2)} label={`${tr("Lanjut", "Next")}: ${STEPS[2]}`} />
             </div>
           </section>
 
           {/* Step 2: Study habits */}
           <section className={cn("space-y-5", step !== 2 && "hidden")}>
             <div className="space-y-2">
-              <Label>Berapa lama Anda bisa belajar per hari?</Label>
+              <Label>{tr("Berapa lama Anda bisa belajar per hari?", "How long can you study each day?")}</Label>
               <RadioGroup
                 name="dailyStudyMinutes"
-                defaultValue="TWENTY"
+                defaultValue={initial.dailyStudyMinutes ?? "TWENTY"}
                 className="grid-cols-2 sm:grid-cols-3"
               >
                 {dailyStudyMinutesValues.map((value) => (
@@ -194,14 +254,14 @@ export function OnboardingWizard() {
                     className="border-border has-[[data-checked]]:border-brand-navy flex items-center gap-2 rounded-md border p-2.5 text-sm"
                   >
                     <RadioGroupItem value={value} />
-                    {DAILY_STUDY_MINUTES_LABEL[value]}
+                    {labels.dailyStudyMinutes[value]}
                   </label>
                 ))}
               </RadioGroup>
             </div>
             <div className="space-y-2">
-              <Label>Zona waktu</Label>
-              <Select name="timezone" defaultValue="Asia/Jakarta">
+              <Label>{tr("Zona waktu", "Time zone")}</Label>
+              <Select name="timezone" defaultValue={initial.timezone ?? "Asia/Jakarta"}>
                 <SelectTrigger className="w-full">
                   <SelectValue />
                 </SelectTrigger>
@@ -215,8 +275,12 @@ export function OnboardingWizard() {
               </Select>
             </div>
             <div className="space-y-2">
-              <Label>Bahasa antarmuka</Label>
-              <RadioGroup name="interfaceLanguage" defaultValue="ID" className="grid-cols-2">
+              <Label>{tr("Bahasa antarmuka", "Interface language")}</Label>
+              <RadioGroup
+                name="interfaceLanguage"
+                defaultValue={initial.interfaceLanguage ?? (locale === "en" ? "EN" : "ID")}
+                className="grid-cols-2"
+              >
                 {interfaceLanguageValues.map((value) => (
                   <label
                     key={value}
@@ -230,8 +294,10 @@ export function OnboardingWizard() {
             </div>
             <div className="border-border flex items-center justify-between rounded-md border p-3">
               <div>
-                <p className="text-sm font-medium">Pengingat belajar harian</p>
-                <p className="text-muted-foreground text-xs">Bisa dimatikan kapan saja.</p>
+                <p className="text-sm font-medium">{tr("Pengingat belajar harian", "Daily study reminder")}</p>
+                <p className="text-muted-foreground text-xs">
+                  {tr("Bisa dimatikan kapan saja.", "You can turn it off at any time.")}
+                </p>
               </div>
               <Switch
                 name="reminderEnabled"
@@ -241,13 +307,18 @@ export function OnboardingWizard() {
             </div>
             {reminderEnabled ? (
               <div className="space-y-1.5">
-                <Label htmlFor="reminderTime">Jam pengingat</Label>
-                <Input id="reminderTime" name="reminderTime" type="time" defaultValue="19:00" />
+                <Label htmlFor="reminderTime">{tr("Jam pengingat", "Reminder time")}</Label>
+                <Input
+                  id="reminderTime"
+                  name="reminderTime"
+                  type="time"
+                  defaultValue={initial.reminderTime ?? "19:00"}
+                />
               </div>
             ) : null}
             {state?.error ? <p className="text-destructive text-sm">{state.error}</p> : null}
             <div className="flex justify-between">
-              <BackButton onClick={() => setStep(1)} label={`Kembali: ${STEPS[1]}`} />
+              <BackButton onClick={() => setStep(1)} label={`${tr("Kembali", "Back")}: ${STEPS[1]}`} />
               <SubmitButton />
             </div>
           </section>

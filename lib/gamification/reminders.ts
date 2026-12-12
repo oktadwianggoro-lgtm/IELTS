@@ -1,6 +1,7 @@
 import "server-only";
 import { prisma } from "@/lib/db";
-import { sendMail, dailyReminderEmail } from "@/lib/email/mailer";
+import { makeTr, type Tr } from "@/lib/i18n/tr";
+import { trySendMail, dailyReminderEmail } from "@/lib/email/mailer";
 import { getUserStreak, hasActivityToday } from "./data";
 
 export type DashboardNotification = { id: string; message: string; href?: string };
@@ -8,7 +9,10 @@ export type DashboardNotification = { id: string; message: string; href?: string
 /** In-app banner messages, gated by the user's own preferences — "mudah
  * dimatikan" (Master Prompt §8.11). Never shows anything fictional: every
  * message is backed by a real count computed just above it. */
-export async function getDashboardNotifications(userId: string): Promise<DashboardNotification[]> {
+export async function getDashboardNotifications(
+  userId: string,
+  tr: Tr = makeTr("id"),
+): Promise<DashboardNotification[]> {
   const pref = await prisma.userPreference.findUnique({ where: { userId } });
   if (!pref) return [];
 
@@ -21,7 +25,10 @@ export async function getDashboardNotifications(userId: string): Promise<Dashboa
     if (dueCount > 0) {
       notifications.push({
         id: "review-due",
-        message: `${dueCount} soal di Buku Kesalahan siap direview hari ini.`,
+        message: tr(
+          `${dueCount} soal di Buku Kesalahan siap direview hari ini.`,
+          `${dueCount} Mistake Book question(s) are ready to review today.`,
+        ),
         href: "/buku-kesalahan",
       });
     }
@@ -35,7 +42,10 @@ export async function getDashboardNotifications(userId: string): Promise<Dashboa
     if (streak.currentStreakDays > 0 && !activeToday) {
       notifications.push({
         id: "streak-risk",
-        message: `Streak ${streak.currentStreakDays} hari Anda akan putus jika belum belajar hari ini.`,
+        message: tr(
+          `Streak ${streak.currentStreakDays} hari Anda akan putus jika belum belajar hari ini.`,
+          `Your ${streak.currentStreakDays}-day streak will break if you don't study today.`,
+        ),
         href: "/latihan-harian",
       });
     }
@@ -62,6 +72,11 @@ export async function maybeSendDailyReminder(userId: string, userEmail: string):
   }
 
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
-  await sendMail({ to: userEmail, ...dailyReminderEmail(`${baseUrl}/dashboard`) });
+  // Optional email: an SMTP failure must never crash the dashboard visit.
+  const { ok } = await trySendMail({
+    to: userEmail,
+    ...dailyReminderEmail(`${baseUrl}/dashboard`, pref.interfaceLanguage === "EN" ? "en" : "id"),
+  });
+  if (!ok) return;
   await prisma.userPreference.update({ where: { userId }, data: { lastReminderSentAt: now } });
 }

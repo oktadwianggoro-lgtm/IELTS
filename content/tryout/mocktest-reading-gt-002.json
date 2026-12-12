@@ -1,0 +1,19 @@
+{
+  "code": "MOCKTEST-READING-GT-002",
+  "title": "General Training Reading Full Mock — 3 Sections, 40 Questions",
+  "blueprint": {
+    "code": "BLUEPRINT-READING-GT-FULL-002",
+    "title": "General Training Reading Full Mock",
+    "examType": "GENERAL_TRAINING",
+    "kind": "FULL_MOCK",
+    "skill": "READING",
+    "description": "Simulasi penuh General Training Reading sesuai format resmi: total 40 soal dalam 60 menit, dibagi tiga section dengan tingkat kesulitan meningkat. Section 1 (soal 1-12): dua pengumuman pendek sehari-hari (kolam renang dan kelas memasak). Section 2 (soal 13-27): dua teks seputar pekerjaan (kebijakan daur ulang kantor dan buku panduan cuti staf). Section 3 (soal 28-40): satu teks panjang bertema umum (repair café). Seperti ujian sebenarnya, tidak ada waktu tambahan untuk memindahkan jawaban, jadi kerjakan Section 1 dengan cepat (sekitar 15 menit) agar tersisa waktu lebih banyak untuk Section 3. Mode ujian: timer berkelanjutan, navigator soal, flag/review, autosave, dan auto-submit saat waktu habis.",
+    "totalSeconds": 3600
+  },
+  "sections": [
+    { "order": 1, "readingPassageCode": "READING-GT-002" },
+    { "order": 2, "readingPassageCode": "READING-GT-001" },
+    { "order": 3, "readingPassageCode": "READING-GT-003" },
+    { "order": 4, "readingPassageCode": "READING-GT-004" }
+  ]
+}

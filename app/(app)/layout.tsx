@@ -12,6 +12,7 @@ export default async function AppGroupLayout({ children }: { children: React.Rea
       email: true,
       image: true,
       emailVerified: true,
+      role: true,
       profile: { select: { onboardingCompletedAt: true } },
     },
   });
@@ -27,6 +28,7 @@ export default async function AppGroupLayout({ children }: { children: React.Rea
       user={{ name: user.name, email: user.email, image: user.image }}
       emailVerified={Boolean(user.emailVerified)}
       onboardingCompleted={Boolean(user.profile?.onboardingCompletedAt)}
+      role={user.role}
     >
       {children}
     </AppShell>

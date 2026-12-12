@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 
 async function verifyToken(token: string): Promise<"verified" | "invalid"> {
   const record = await prisma.verificationToken.findUnique({ where: { token } });
@@ -29,20 +30,23 @@ export default async function VerifyEmailPage({
   searchParams: Promise<{ token?: string }>;
 }) {
   const { token } = await searchParams;
+  const { tr } = await getTr();
 
   if (!token) {
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Periksa email Anda</CardTitle>
+          <CardTitle>{tr("Periksa email Anda", "Check your email")}</CardTitle>
           <CardDescription>
-            Kami mengirim tautan verifikasi ke email Anda. Buka email tersebut dan klik tautannya
-            untuk memverifikasi akun.
+            {tr(
+              "Kami mengirim tautan verifikasi ke email Anda. Buka email tersebut dan klik tautannya untuk memverifikasi akun.",
+              "We sent a verification link to your email. Open that email and click the link to verify your account.",
+            )}
           </CardDescription>
         </CardHeader>
         <CardContent>
           <Button
-            render={<Link href="/dashboard">Lanjut ke Beranda</Link>}
+            render={<Link href="/dashboard">{tr("Lanjut ke Beranda", "Continue to Home")}</Link>}
             variant="outline"
             className="w-full"
           />
@@ -57,11 +61,16 @@ export default async function VerifyEmailPage({
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Email terverifikasi</CardTitle>
-          <CardDescription>Terima kasih, email Anda sudah terverifikasi.</CardDescription>
+          <CardTitle>{tr("Email terverifikasi", "Email verified")}</CardTitle>
+          <CardDescription>
+            {tr("Terima kasih, email Anda sudah terverifikasi.", "Thank you, your email has been verified.")}
+          </CardDescription>
         </CardHeader>
         <CardContent>
-          <Button render={<Link href="/dashboard">Lanjut ke Beranda</Link>} className="w-full" />
+          <Button
+            render={<Link href="/dashboard">{tr("Lanjut ke Beranda", "Continue to Home")}</Link>}
+            className="w-full"
+          />
         </CardContent>
       </Card>
     );
@@ -70,15 +79,17 @@ export default async function VerifyEmailPage({
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Tautan tidak valid</CardTitle>
+        <CardTitle>{tr("Tautan tidak valid", "Invalid link")}</CardTitle>
         <CardDescription>
-          Tautan verifikasi tidak valid, sudah kedaluwarsa, atau sudah dipakai. Jika email Anda
-          sudah terverifikasi, Anda bisa langsung masuk.
+          {tr(
+            "Tautan verifikasi tidak valid, sudah kedaluwarsa, atau sudah dipakai. Jika email Anda sudah terverifikasi, Anda bisa langsung masuk.",
+            "This verification link is invalid, has expired, or has already been used. If your email is already verified, you can sign in directly.",
+          )}
         </CardDescription>
       </CardHeader>
       <CardContent>
         <Button
-          render={<Link href="/login">Ke halaman masuk</Link>}
+          render={<Link href="/login">{tr("Ke halaman masuk", "Go to sign in")}</Link>}
           variant="outline"
           className="w-full"
         />

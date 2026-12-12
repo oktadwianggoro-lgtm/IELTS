@@ -1,3 +1,4 @@
+import { cloneElement, isValidElement, type ReactElement, type ReactNode } from "react";
 import { Button as ButtonPrimitive } from "@base-ui/react/button";
 import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "cn";
@@ -43,12 +44,38 @@ function Button({
   className,
   variant = "default",
   size = "default",
+  render,
+  nativeButton,
   ...props
 }: ButtonPrimitive.Props & VariantProps<typeof buttonVariants>) {
+  const classes = cn(
+    buttonVariants({ variant, size, className: typeof className === "string" ? className : "" }),
+  );
+
+  // `render={<Link href=… />}` (or any non-<button> element) is a link styled
+  // as a button. Render that element itself instead of going through Base
+  // UI's Button: with nativeButton it warns ("expected a native <button>"),
+  // and with nativeButton={false} it adds role="button", which makes screen
+  // readers announce a link as a button. A styled <a> keeps link semantics.
+  if (isValidElement(render) && render.type !== "button") {
+    const el = render as ReactElement<{ className?: string; children?: ReactNode }>;
+    const { children, disabled: _disabled, focusableWhenDisabled: _f, ...rest } = props;
+    void _disabled;
+    void _f;
+    return cloneElement(el, {
+      ...(rest as Record<string, unknown>),
+      "data-slot": "button",
+      className: cn(classes, el.props.className),
+      children: children ?? el.props.children,
+    } as Record<string, unknown>);
+  }
+
   return (
     <ButtonPrimitive
       data-slot="button"
-      className={cn(buttonVariants({ variant, size, className }))}
+      className={classes}
+      render={render}
+      nativeButton={nativeButton}
       {...props}
     />
   );

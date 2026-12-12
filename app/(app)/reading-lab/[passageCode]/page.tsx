@@ -7,6 +7,8 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/labels";
 import type { QuizQuestionPublic } from "@/components/content/question-input";
+import { getTr } from "@/lib/i18n/get-tr";
+import { sortQuestionsByCode } from "@/lib/content/sort-questions";
 
 export default async function ReadingPassagePage({
   params,
@@ -14,11 +16,12 @@ export default async function ReadingPassagePage({
   params: Promise<{ passageCode: string }>;
 }) {
   await requireUser();
+  const { tr } = await getTr();
   const { passageCode } = await params;
 
   const passage = await prisma.readingPassage.findUnique({
     where: { code: passageCode },
-    include: { questions: { where: { reviewStatus: "PUBLISHED" }, orderBy: { code: "asc" } } },
+    include: { questions: { where: { reviewStatus: "PUBLISHED" } } },
   });
 
   if (!passage || passage.reviewStatus !== "PUBLISHED") notFound();
@@ -28,7 +31,7 @@ export default async function ReadingPassagePage({
   // Never include `evidence`/`answerKey` here — those only reach the client
   // after checkReadingAnswersAction grades the attempt. See D-034.
   const publicQuestions: (QuizQuestionPublic & { wordLimit: number | null })[] =
-    passage.questions.map((q) => ({
+    sortQuestionsByCode(passage.questions).map((q) => ({
       code: q.code,
       type: q.type,
       prompt: q.prompt as { text: string; instructions?: string },
@@ -38,7 +41,10 @@ export default async function ReadingPassagePage({
 
   return (
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav className="text-muted-foreground flex items-center gap-1 text-xs">
+      <nav
+        aria-label={tr("Navigasi halaman", "Breadcrumb")}
+        className="text-muted-foreground flex items-center gap-1 text-xs"
+      >
         <Link href="/reading-lab" className="hover:underline">
           Reading Lab
         </Link>
@@ -54,14 +60,19 @@ export default async function ReadingPassagePage({
           <Badge variant="outline">{READING_EXAM_TYPE_LABEL[passage.examType]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[passage.level]}</Badge>
           <Badge variant="outline">{passage.topic}</Badge>
-          <Badge variant="outline">{passage.wordCount} kata</Badge>
+          <Badge variant="outline">
+            {passage.wordCount} {tr("kata", "words")}
+          </Badge>
         </CardContent>
       </Card>
 
       {publicQuestions.length === 0 ? (
         <Card>
           <CardContent className="text-muted-foreground py-6 text-center text-sm">
-            Belum ada soal untuk passage ini.
+            {tr(
+              "Belum ada soal untuk passage ini.",
+              "There are no questions for this passage yet.",
+            )}
           </CardContent>
         </Card>
       ) : (

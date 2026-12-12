@@ -11,6 +11,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { addSectionAction, removeSectionAction } from "@/app/(admin)/admin/test-builder/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function SectionManager({
   mockTestCode,
@@ -21,6 +22,7 @@ export function SectionManager({
   sections: { id: string; order: number; title: string; code: string }[];
   selectablePassages: { code: string; title: string }[];
 }) {
+  const tr = useTr();
   const [selected, setSelected] = useState<string | null>(null);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -54,7 +56,7 @@ export function SectionManager({
       </CardHeader>
       <CardContent className="space-y-3">
         {sections.length === 0 ? (
-          <p className="text-muted-foreground text-sm">Belum ada section.</p>
+          <p className="text-muted-foreground text-sm">{tr("Belum ada section.", "No sections yet.")}</p>
         ) : (
           <ol className="space-y-2">
             {sections.map((s) => (
@@ -72,7 +74,7 @@ export function SectionManager({
                   onClick={() => handleRemove(s.id)}
                   disabled={pending}
                 >
-                  Hapus
+                  {tr("Hapus", "Remove")}
                 </Button>
               </li>
             ))}
@@ -85,7 +87,7 @@ export function SectionManager({
           <div className="flex flex-wrap items-center gap-2 pt-2">
             <Select value={selected ?? undefined} onValueChange={(v) => setSelected(v)}>
               <SelectTrigger className="w-64">
-                <SelectValue placeholder="Pilih passage untuk ditambahkan" />
+                <SelectValue placeholder={tr("Pilih passage untuk ditambahkan", "Choose a passage to add")} />
               </SelectTrigger>
               <SelectContent>
                 {selectablePassages.map((p) => (
@@ -96,12 +98,15 @@ export function SectionManager({
               </SelectContent>
             </Select>
             <Button type="button" size="sm" onClick={handleAdd} disabled={pending || !selected}>
-              Tambah Section
+              {tr("Tambah Section", "Add Section")}
             </Button>
           </div>
         ) : (
           <p className="text-muted-foreground text-sm">
-            Tidak ada passage PUBLISHED lain yang bisa ditambahkan.
+            {tr(
+              "Tidak ada passage PUBLISHED lain yang bisa ditambahkan.",
+              "There are no other PUBLISHED passages to add.",
+            )}
           </p>
         )}
       </CardContent>

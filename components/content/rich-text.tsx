@@ -95,7 +95,7 @@ function renderLinks(text: string, keyPrefix: string): ReactNode[] {
 }
 
 export function renderInline(text: string, keyPrefix = "t"): ReactNode[] {
-  return text.split(/(\*\*[^*]+\*\*)/g).flatMap((part, i) => {
+  return text.split(/(\*\*[^*]+\*\*)/g).flatMap<ReactNode>((part, i) => {
     if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
       return [
         <strong key={`${keyPrefix}-b${i}`} className="text-foreground font-semibold">

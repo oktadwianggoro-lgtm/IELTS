@@ -2,17 +2,21 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
+import { intlLocale, type Tr } from "@/lib/i18n/tr";
 
-const ACTION_LABEL: Record<string, string> = {
-  content_status_transition: "Transisi status konten",
-  user_role_change: "Perubahan peran pengguna",
-  question_report_resolved: "Laporan soal diselesaikan",
-  mock_test_created: "Mock test dibuat",
-  mock_test_section_updated: "Section mock test diubah",
-};
+const actionLabels = (tr: Tr): Record<string, string> => ({
+  content_status_transition: tr("Transisi status konten", "Content status change"),
+  user_role_change: tr("Perubahan peran pengguna", "User role change"),
+  question_report_resolved: tr("Laporan soal diselesaikan", "Question report resolved"),
+  mock_test_created: tr("Mock test dibuat", "Mock test created"),
+  mock_test_section_updated: tr("Section mock test diubah", "Mock test section updated"),
+});
 
 export default async function AdminAuditLogPage() {
   await requireRole(["ADMIN"]);
+  const { tr, locale } = await getTr();
+  const ACTION_LABEL = actionLabels(tr);
 
   const logs = await prisma.auditLog.findMany({
     orderBy: { createdAt: "desc" },
@@ -28,7 +32,9 @@ export default async function AdminAuditLogPage() {
         </CardHeader>
         <CardContent className="space-y-2">
           {logs.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada tindakan sensitif tercatat.</p>
+            <p className="text-muted-foreground text-sm">
+              {tr("Belum ada tindakan sensitif tercatat.", "No sensitive actions recorded yet.")}
+            </p>
           ) : (
             logs.map((log) => (
               <div
@@ -38,7 +44,7 @@ export default async function AdminAuditLogPage() {
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <Badge variant="outline">{ACTION_LABEL[log.action] ?? log.action}</Badge>
                   <span className="text-muted-foreground text-xs">
-                    {log.createdAt.toLocaleString("id-ID")}
+                    {log.createdAt.toLocaleString(intlLocale(locale))}
                   </span>
                 </div>
                 <p className="text-muted-foreground text-xs">

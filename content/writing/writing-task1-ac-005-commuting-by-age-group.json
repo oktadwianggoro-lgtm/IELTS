@@ -1,0 +1,36 @@
+{
+  "code": "WRITING-TASK1-AC-005",
+  "title": "How People Travel to Work, by Age Group (2024 Survey)",
+  "taskType": "TASK1_ACADEMIC",
+  "level": "B1",
+  "sourceNotes": "Data survei fiktif dan naskah orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "prompt": "The table below shows the results of a survey carried out in 2024 into the main way that working people in one city travelled to work, divided into three age groups.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+  "visualData": {
+    "type": "table",
+    "headers": [
+      "Main way of travelling to work",
+      "Aged 18–29",
+      "Aged 30–49",
+      "Aged 50 and over"
+    ],
+    "rows": [
+      ["Motorbike", "46%", "38%", "21%"],
+      ["Car", "12%", "27%", "34%"],
+      ["Bus or train", "21%", "17%", "25%"],
+      ["Ride-hailing app", "13%", "8%", "6%"],
+      ["Walking or cycling", "3%", "4%", "9%"],
+      ["Working from home", "5%", "6%", "5%"],
+      ["Total", "100%", "100%", "100%"]
+    ]
+  },
+  "minWords": 150,
+  "suggestedMinutes": 20,
+  "sampleAnswer": "The table illustrates how working residents of one city in three different age groups usually travelled to their workplace, according to a survey conducted in 2024.\n\nThe most striking feature is that the motorbike was the dominant form of transport for younger and middle-aged commuters, but its popularity fell markedly with age. The car followed the opposite pattern and was the most common choice among those aged 50 and over. Working from home, meanwhile, was uncommon in all three groups.\n\nAlmost half of commuters aged 18–29 (46%) travelled by motorbike, compared with 38% of those in their thirties and forties and only 21% of the oldest group. Car use, by contrast, almost tripled across the age range, from 12% of the youngest workers to 27% and then 34%. Ride-hailing apps showed a similar downward trend to motorbikes, being used by 13% of young people but by just 6% of the over-50s.\n\nBuses and trains were used by between 17% and 25% of each group, with the middle group relying on them least and the oldest group most. Older commuters were also the most likely to walk or cycle (9%), whereas no more than 4% of younger workers did so. Finally, the proportion working from home remained steady at 5–6% regardless of age.",
+  "checklistItems": [
+    "Task Achievement: Apakah saya menyadari bahwa tabel ini TIDAK menunjukkan perubahan waktu, sehingga saya membandingkan kelompok usia (bukan menulis 'increased' atau 'decreased from 2018 to 2024')?",
+    "Task Achievement: Apakah overview saya menangkap pola utama (motor turun seiring usia, mobil naik seiring usia, kerja dari rumah kecil di semua kelompok) dan semua persentase yang saya kutip akurat?",
+    "Coherence & Cohesion: Apakah saya mengelompokkan moda transportasi yang polanya mirip (motor & ojek online turun; mobil naik; bus/kereta, jalan kaki, kerja dari rumah relatif kecil atau stabil) dalam paragraf yang sama?",
+    "Lexical Resource: Apakah saya memakai bahasa perbandingan antarkelompok yang bervariasi (compared with, by contrast, the opposite pattern, those in their thirties and forties, the over-50s) tanpa mengulang 'people' terus-menerus?",
+    "Grammatical Range & Accuracy: Apakah saya memakai past simple secara konsisten untuk hasil survei 2024, serta pola perbandingan dan kuantitas (almost half of, no more than 4%, the most likely to) dengan benar?"
+  ]
+}

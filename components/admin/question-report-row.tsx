@@ -6,6 +6,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { resolveQuestionReportAction } from "@/app/(admin)/admin/question-reports/actions";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
+import { intlLocale } from "@/lib/i18n/tr";
 
 export function QuestionReportRow({
   report,
@@ -20,6 +22,8 @@ export function QuestionReportRow({
     parentContentCode: string | null;
   };
 }) {
+  const tr = useTr();
+  const { locale } = useLocale();
   const [notes, setNotes] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -50,13 +54,15 @@ export function QuestionReportRow({
             href={`/admin/content/${report.parentContentCode}`}
             className="font-medium hover:underline"
           >
-            Soal {report.question.code}
+            {tr("Soal", "Question")} {report.question.code}
           </Link>
         ) : (
-          <span className="font-medium">Soal {report.question.code}</span>
+          <span className="font-medium">
+            {tr("Soal", "Question")} {report.question.code}
+          </span>
         )}
         <span className="text-muted-foreground text-xs">
-          {report.createdAt.toLocaleString("id-ID")}
+          {report.createdAt.toLocaleString(intlLocale(locale))}
         </span>
       </div>
       {prompt?.text ? (
@@ -65,12 +71,12 @@ export function QuestionReportRow({
       <Badge variant="outline">{report.reason}</Badge>
       {report.details ? <p>{report.details}</p> : null}
       <p className="text-muted-foreground text-xs">
-        Dilaporkan oleh: {report.reportedBy.name ?? report.reportedBy.email}
+        {tr("Dilaporkan oleh", "Reported by")}: {report.reportedBy.name ?? report.reportedBy.email}
       </p>
       <Textarea
         value={notes}
         onChange={(e) => setNotes(e.target.value)}
-        placeholder="Catatan penyelesaian (opsional)"
+        placeholder={tr("Catatan penyelesaian (opsional)", "Resolution notes (optional)")}
         rows={2}
       />
       {error ? <p className="text-destructive text-xs">{error}</p> : null}
@@ -81,7 +87,7 @@ export function QuestionReportRow({
           onClick={() => handleResolve("RESOLVED")}
           disabled={submitting}
         >
-          Tandai Selesai
+          {tr("Tandai Selesai", "Mark Resolved")}
         </Button>
         <Button
           type="button"
@@ -90,7 +96,7 @@ export function QuestionReportRow({
           onClick={() => handleResolve("DISMISSED")}
           disabled={submitting}
         >
-          Abaikan
+          {tr("Abaikan", "Dismiss")}
         </Button>
       </div>
     </div>

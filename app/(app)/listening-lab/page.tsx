@@ -3,19 +3,32 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
-import { LISTENING_SECTION_LABEL, PEDAGOGICAL_LEVEL_LABEL } from "@/lib/content/labels";
+import { getLabels } from "@/lib/content/labels";
 import type { ListeningSection } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
+
+export const metadata = { title: "Listening Lab" };
 
 const SECTION_ORDER: ListeningSection[] = ["SECTION_1", "SECTION_2", "SECTION_3", "SECTION_4"];
 
 export default async function ListeningLabPage() {
-  await requireUser();
+  const user = await requireUser();
+  const { tr, locale } = await getTr();
+  const labels = getLabels(locale);
 
   const passages = await prisma.listeningPassage.findMany({
     where: { reviewStatus: "PUBLISHED" },
     orderBy: [{ section: "asc" }, { title: "asc" }],
-    include: { _count: { select: { questions: true } } },
+    include: { _count: { select: { questions: { where: { reviewStatus: "PUBLISHED" } } } } },
   });
+
+  // Passages this user has already answered at least one question of.
+  const attempted = await prisma.questionAttempt.findMany({
+    where: { userId: user.id, question: { listeningPassageId: { not: null } } },
+    distinct: ["questionId"],
+    select: { question: { select: { listeningPassageId: true } } },
+  });
+  const donePassageIds = new Set(attempted.map((a) => a.question.listeningPassageId));
 
   const bySection = new Map<ListeningSection, typeof passages>();
   for (const p of passages) {
@@ -29,7 +42,10 @@ export default async function ListeningLabPage() {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Listening Lab</h1>
         <p className="text-muted-foreground mt-1 text-sm">
-          Latih Listening lewat audio asli dengan transkrip yang baru terbuka setelah Anda menjawab.
+          {tr(
+            "Latih Listening lewat audio asli dengan transkrip yang baru terbuka setelah Anda menjawab.",
+            "Practise Listening with real audio; the transcript only opens after you answer.",
+          )}
         </p>
       </div>
 
@@ -38,11 +54,13 @@ export default async function ListeningLabPage() {
         return (
           <Card key={section}>
             <CardHeader>
-              <CardTitle className="text-base">{LISTENING_SECTION_LABEL[section]}</CardTitle>
+              <CardTitle className="text-base">{labels.listeningSection[section]}</CardTitle>
             </CardHeader>
             <CardContent className="grid gap-2 lg:grid-cols-2">
               {items.length === 0 ? (
-                <p className="text-muted-foreground text-sm">Segera tersedia.</p>
+                <p className="text-muted-foreground text-sm">
+                  {tr("Segera tersedia.", "Coming soon.")}
+                </p>
               ) : (
                 items.map((p) => (
                   <Link
@@ -53,11 +71,15 @@ export default async function ListeningLabPage() {
                     <div>
                       <p className="font-medium">{p.title}</p>
                       <p className="text-muted-foreground text-xs">
-                        {PEDAGOGICAL_LEVEL_LABEL[p.level]} · {p.accent} ·{" "}
-                        {Math.round(p.durationSeconds / 60)} menit · {p._count.questions} soal
+                        {labels.level[p.level]} · {p.accent} · {Math.round(p.durationSeconds / 60)}{" "}
+                        {tr("menit", "min")} · {p._count.questions} {tr("soal", "questions")}
                       </p>
                     </div>
-                    <Badge variant="outline">Mulai</Badge>
+                    {donePassageIds.has(p.id) ? (
+                      <Badge variant="secondary">{tr("Sudah dikerjakan", "Done")}</Badge>
+                    ) : (
+                      <Badge variant="outline">{tr("Mulai", "Start")}</Badge>
+                    )}
                   </Link>
                 ))
               )}

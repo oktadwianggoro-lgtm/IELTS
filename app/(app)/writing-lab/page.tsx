@@ -5,11 +5,15 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, WRITING_TASK_TYPE_LABEL } from "@/lib/content/labels";
 import type { WritingTaskType } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
+
+export const metadata = { title: "Writing Lab" };
 
 const TASK_TYPE_ORDER: WritingTaskType[] = ["TASK1_ACADEMIC", "TASK1_GENERAL_TRAINING", "TASK2"];
 
 export default async function WritingLabPage() {
   const user = await requireUser();
+  const { tr } = await getTr();
 
   const [tasks, submissionCounts] = await Promise.all([
     prisma.writingTask.findMany({
@@ -39,8 +43,10 @@ export default async function WritingLabPage() {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Writing Lab</h1>
         <p className="text-muted-foreground mt-1 text-sm">
-          Latih Task 1 dan Task 2 dengan outline, timer, autosave draft, dan self-assessment
-          berbasis 4 kriteria IELTS Writing.
+          {tr(
+            "Latih Task 1 dan Task 2 dengan outline, timer, autosave draft, dan self-assessment berbasis 4 kriteria IELTS Writing.",
+            "Practise Task 1 and Task 2 with an outline, timer, draft autosave, and self-assessment based on the 4 IELTS Writing criteria.",
+          )}
         </p>
       </div>
 
@@ -53,7 +59,9 @@ export default async function WritingLabPage() {
             </CardHeader>
             <CardContent className="grid gap-2 lg:grid-cols-2">
               {items.length === 0 ? (
-                <p className="text-muted-foreground text-sm">Segera tersedia.</p>
+                <p className="text-muted-foreground text-sm">
+                  {tr("Segera tersedia.", "Coming soon.")}
+                </p>
               ) : (
                 items.map((t) => (
                   <Link
@@ -64,14 +72,21 @@ export default async function WritingLabPage() {
                     <div>
                       <p className="font-medium">{t.title}</p>
                       <p className="text-muted-foreground text-xs">
-                        {PEDAGOGICAL_LEVEL_LABEL[t.level]} · min. {t.minWords} kata ·{" "}
-                        {t.suggestedMinutes} menit
+                        {PEDAGOGICAL_LEVEL_LABEL[t.level]} · min. {t.minWords} {tr("kata", "words")}{" "}
+                        · {t.suggestedMinutes} {tr("menit", "min")}
                         {(submittedCountByTaskId.get(t.id) ?? 0) > 0
-                          ? ` · ${submittedCountByTaskId.get(t.id)}x dikerjakan`
+                          ? tr(
+                              ` · ${submittedCountByTaskId.get(t.id)}x dikerjakan`,
+                              ` · done ${submittedCountByTaskId.get(t.id)}x`,
+                            )
                           : ""}
                       </p>
                     </div>
-                    <Badge variant="outline">Mulai</Badge>
+                    {(submittedCountByTaskId.get(t.id) ?? 0) > 0 ? (
+                      <Badge variant="secondary">{tr("Sudah dikerjakan", "Done")}</Badge>
+                    ) : (
+                      <Badge variant="outline">{tr("Mulai", "Start")}</Badge>
+                    )}
                   </Link>
                 ))
               )}

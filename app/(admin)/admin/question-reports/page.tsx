@@ -1,10 +1,12 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 import { QuestionReportRow } from "@/components/admin/question-report-row";
 
 export default async function AdminQuestionReportsPage() {
   await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const reports = await prisma.questionReport.findMany({
     where: { status: "OPEN" },
@@ -27,11 +29,13 @@ export default async function AdminQuestionReportsPage() {
     <div className="page-container space-y-6">
       <Card>
         <CardHeader>
-          <CardTitle>Laporan Soal Bermasalah</CardTitle>
+          <CardTitle>{tr("Laporan Soal Bermasalah", "Problem Question Reports")}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
           {reports.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Tidak ada laporan terbuka saat ini.</p>
+            <p className="text-muted-foreground text-sm">
+              {tr("Tidak ada laporan terbuka saat ini.", "There are no open reports right now.")}
+            </p>
           ) : (
             reports.map((r) => (
               <QuestionReportRow

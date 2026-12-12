@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { logAuditEvent } from "@/lib/audit/log";
 import type { Role } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export type ChangeRoleResult = { error?: string } | null;
 
@@ -20,13 +21,19 @@ export async function changeUserRoleAction(
   newRole: Role,
 ): Promise<ChangeRoleResult> {
   const actor = await requireRole(["ADMIN"]);
+  const { tr } = await getTr();
 
   if (targetUserId === actor.id) {
-    return { error: "Tidak bisa mengubah peran akun sendiri." };
+    return {
+      error: tr(
+        "Tidak bisa mengubah peran akun sendiri.",
+        "You can't change your own account's role.",
+      ),
+    };
   }
 
   const target = await prisma.user.findUnique({ where: { id: targetUserId } });
-  if (!target) return { error: "Pengguna tidak ditemukan." };
+  if (!target) return { error: tr("Pengguna tidak ditemukan.", "User not found.") };
   if (target.role === newRole) return null;
 
   await prisma.user.update({ where: { id: targetUserId }, data: { role: newRole } });

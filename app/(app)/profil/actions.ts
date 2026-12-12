@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export type NotificationSettingsInput = {
   reminderEnabled: boolean;
@@ -18,12 +19,18 @@ export async function updateNotificationSettingsAction(
   input: NotificationSettingsInput,
 ): Promise<{ ok: true } | { error: string }> {
   const user = await requireUser();
+  const { tr } = await getTr();
 
   if (input.leaderboardOptIn && !input.leaderboardAlias?.trim()) {
-    return { error: "Nama samaran wajib diisi untuk ikut leaderboard." };
+    return {
+      error: tr(
+        "Nama samaran wajib diisi untuk ikut leaderboard.",
+        "An alias is required to join the leaderboard.",
+      ),
+    };
   }
   if (input.reminderTime && !/^([01]\d|2[0-3]):[0-5]\d$/.test(input.reminderTime)) {
-    return { error: "Format waktu pengingat tidak valid." };
+    return { error: tr("Format waktu pengingat tidak valid.", "Invalid reminder time format.") };
   }
 
   await prisma.userPreference.upsert({

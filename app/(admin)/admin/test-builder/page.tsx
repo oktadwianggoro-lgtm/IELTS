@@ -4,17 +4,12 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
-
-const STATUS_LABEL: Record<string, string> = {
-  DRAFT: "Draft",
-  IN_REVIEW: "Dalam Review",
-  APPROVED: "Disetujui",
-  PUBLISHED: "Diterbitkan",
-  ARCHIVED: "Diarsipkan",
-};
+import { getTr } from "@/lib/i18n/get-tr";
+import { contentStatusLabel } from "@/lib/content/labels";
 
 export default async function TestBuilderPage() {
   await requireRole(["ADMIN", "TEACHER"]);
+  const { tr, locale } = await getTr();
 
   const mockTests = await prisma.mockTest.findMany({
     orderBy: { title: "asc" },
@@ -28,14 +23,20 @@ export default async function TestBuilderPage() {
           <CardTitle className="flex items-center justify-between">
             Test Builder
             <Button
-              render={<Link href="/admin/test-builder/new">Buat Mock Test Baru</Link>}
+              render={
+                <Link href="/admin/test-builder/new">
+                  {tr("Buat Mock Test Baru", "Create New Mock Test")}
+                </Link>
+              }
               size="sm"
             />
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-1">
           {mockTests.length === 0 ? (
-            <p className="text-muted-foreground text-sm">Belum ada mock test.</p>
+            <p className="text-muted-foreground text-sm">
+              {tr("Belum ada mock test.", "No mock tests yet.")}
+            </p>
           ) : (
             mockTests.map((t) => (
               <Link
@@ -50,7 +51,7 @@ export default async function TestBuilderPage() {
                     section
                   </p>
                 </div>
-                <Badge variant="outline">{STATUS_LABEL[t.reviewStatus] ?? t.reviewStatus}</Badge>
+                <Badge variant="outline">{contentStatusLabel(t.reviewStatus, locale)}</Badge>
               </Link>
             ))
           )}

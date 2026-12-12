@@ -10,9 +10,13 @@ import {
   getNextRecommendedLesson,
 } from "@/lib/gamification/dashboard-data";
 import { getDashboardNotifications, maybeSendDailyReminder } from "@/lib/gamification/reminders";
+import { getTr } from "@/lib/i18n/get-tr";
+import { PEDAGOGICAL_LEVEL_LABEL } from "@/lib/content/labels";
+import type { PedagogicalLevel } from "@prisma/client";
 
 export default async function DashboardPage() {
   const sessionUser = await requireUser();
+  const { tr } = await getTr();
   const user = await prisma.user.findUniqueOrThrow({
     where: { id: sessionUser.id },
     select: {
@@ -28,7 +32,7 @@ export default async function DashboardPage() {
   const startOfTomorrow = new Date(startOfToday);
   startOfTomorrow.setDate(startOfTomorrow.getDate() + 1);
 
-  const [todayItems, streak, xp] = await Promise.all([
+  const [todayItems, streak, xp, diagnosticCount] = await Promise.all([
     prisma.studyPlanItem.findMany({
       where: {
         studyPlan: { userId: sessionUser.id, isActive: true },
@@ -39,6 +43,7 @@ export default async function DashboardPage() {
     }),
     getUserStreak(sessionUser.id),
     getUserXp(sessionUser.id),
+    prisma.diagnosticResult.count({ where: { userId: sessionUser.id, status: "COMPLETED" } }),
   ]);
 
   // Safe to run on every visit — idempotent (upsert, never re-awards or
@@ -52,13 +57,19 @@ export default async function DashboardPage() {
     await Promise.all([
       getUserAchievements(sessionUser.id),
       getWeeklyAccuracy(sessionUser.id),
-      getRecentActivity(sessionUser.id),
+      getRecentActivity(sessionUser.id, 10, tr),
       getLastTestResult(sessionUser.id),
       getNextRecommendedLesson(sessionUser.id),
-      getDashboardNotifications(sessionUser.id),
+      getDashboardNotifications(sessionUser.id, tr),
     ]);
 
-  await maybeSendDailyReminder(sessionUser.id, user.email);
+  // A reminder email must never take the dashboard down (SMTP outage,
+  // bad credentials…): log and carry on.
+  try {
+    await maybeSendDailyReminder(sessionUser.id, user.email);
+  } catch (err) {
+    console.error("[dashboard] daily reminder failed", err);
+  }
 
   return (
     <DashboardContent
@@ -76,8 +87,20 @@ export default async function DashboardPage() {
       weeklyAccuracy={weeklyAccuracy}
       recentActivity={recentActivity.map((a) => ({ ...a, at: a.at.toISOString() }))}
       lastTestResult={
-        lastTestResult ? { ...lastTestResult, at: lastTestResult.at.toISOString() } : null
+        lastTestResult
+          ? lastTestResult.kind === "diagnostic"
+            ? {
+                ...lastTestResult,
+                level: lastTestResult.level
+                  ? (PEDAGOGICAL_LEVEL_LABEL[lastTestResult.level as PedagogicalLevel] ??
+                    lastTestResult.level)
+                  : null,
+                at: lastTestResult.at.toISOString(),
+              }
+            : { ...lastTestResult, at: lastTestResult.at.toISOString() }
+          : null
       }
+      diagnosticCompleted={diagnosticCount > 0}
       nextLesson={nextLesson}
       notifications={notifications}
     />

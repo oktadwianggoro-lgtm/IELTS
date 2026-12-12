@@ -3,20 +3,24 @@ import { requireRole } from "@/lib/auth/rbac";
 import { Logo } from "@/components/layout/logo";
 import { SignOutButton } from "@/components/layout/sign-out-button";
 import { Button } from "@/components/ui/button";
+import { LanguageToggle } from "@/components/language-toggle";
+import { ThemeToggle } from "@/components/theme-toggle";
+import { getTr } from "@/lib/i18n/get-tr";
+import type { Tr } from "@/lib/i18n/tr";
 
-const NAV_ITEMS = [
+const navItemsFor = (tr: Tr) => [
   { href: "/admin", label: "Dashboard" },
-  { href: "/admin/content", label: "Konten" },
-  { href: "/admin/review-queue", label: "Antrean Review" },
+  { href: "/admin/content", label: tr("Konten", "Content") },
+  { href: "/admin/review-queue", label: tr("Antrean Review", "Review Queue") },
   { href: "/admin/test-builder", label: "Test Builder" },
-  { href: "/admin/question-reports", label: "Laporan Soal" },
-] as const;
+  { href: "/admin/question-reports", label: tr("Laporan Soal", "Question Reports") },
+];
 
-const ADMIN_ONLY_NAV_ITEMS = [
-  { href: "/admin/users", label: "Pengguna" },
+const adminOnlyNavItemsFor = (tr: Tr) => [
+  { href: "/admin/users", label: tr("Pengguna", "Users") },
   { href: "/admin/audit-log", label: "Audit Log" },
-  { href: "/admin/analytics", label: "Analitik" },
-] as const;
+  { href: "/admin/analytics", label: tr("Analitik", "Analytics") },
+];
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   // Broad gate for the whole /admin area (ADMIN + TEACHER can both reach the
@@ -25,7 +29,9 @@ export default async function AdminLayout({ children }: { children: React.ReactN
   // stay ADMIN-only (Master Prompt §11: "guru tidak boleh otomatis
   // mendapat akses admin penuh").
   const user = await requireRole(["ADMIN", "TEACHER"]);
-  const navItems = user.role === "ADMIN" ? [...NAV_ITEMS, ...ADMIN_ONLY_NAV_ITEMS] : NAV_ITEMS;
+  const { tr } = await getTr();
+  const navItems =
+    user.role === "ADMIN" ? [...navItemsFor(tr), ...adminOnlyNavItemsFor(tr)] : navItemsFor(tr);
 
   return (
     <div className="bg-background min-h-screen">
@@ -37,11 +43,20 @@ export default async function AdminLayout({ children }: { children: React.ReactN
           </span>
         </div>
         <div className="flex items-center gap-2">
-          <Button render={<Link href="/dashboard">Area siswa</Link>} variant="ghost" size="sm" />
+          <LanguageToggle label={tr("Bahasa", "Language")} />
+          <ThemeToggle label={tr("Tema", "Theme")} />
+          <Button
+            render={<Link href="/dashboard">{tr("Area siswa", "Student area")}</Link>}
+            variant="ghost"
+            size="sm"
+          />
           <SignOutButton />
         </div>
       </header>
-      <nav className="border-border bg-muted/30 flex flex-wrap gap-1 border-b px-4 py-2 sm:px-6">
+      <nav
+        aria-label={tr("Navigasi admin", "Admin navigation")}
+        className="border-border bg-muted/30 flex flex-wrap gap-1 border-b px-4 py-2 sm:px-6"
+      >
         {navItems.map((item) => (
           <Button
             key={item.href}

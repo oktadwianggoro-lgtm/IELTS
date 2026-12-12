@@ -4,7 +4,8 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
-import { onboardingSchema } from "@/lib/validation/onboarding";
+import { makeOnboardingSchema } from "@/lib/validation/onboarding";
+import { getTr } from "@/lib/i18n/get-tr";
 import { LOCALE_COOKIE } from "@/lib/i18n/dictionary";
 import type { ActionState } from "../(auth)/actions";
 
@@ -19,8 +20,9 @@ export async function completeOnboardingAction(
   formData: FormData,
 ): Promise<ActionState> {
   const user = await requireUser();
+  const { tr } = await getTr();
 
-  const parsed = onboardingSchema.safeParse({
+  const parsed = makeOnboardingSchema(tr).safeParse({
     goal: formData.get("goal"),
     testType: formData.get("testType"),
     targetOverallBand: numberOrUndefined(formData.get("targetOverallBand")),
@@ -43,36 +45,44 @@ export async function completeOnboardingAction(
 
   const data = parsed.data;
 
+  const profileData = {
+    goal: data.goal,
+    testType: data.testType,
+    targetOverallBand: data.targetOverallBand ?? null,
+    targetListeningBand: data.targetListeningBand ?? null,
+    targetReadingBand: data.targetReadingBand ?? null,
+    targetWritingBand: data.targetWritingBand ?? null,
+    targetSpeakingBand: data.targetSpeakingBand ?? null,
+    testDate: data.testDate ? new Date(data.testDate) : null,
+    hardestSkill: data.hardestSkill ?? null,
+    onboardingCompletedAt: new Date(),
+  };
+  const preferenceData = {
+    dailyStudyMinutes: data.dailyStudyMinutes,
+    timezone: data.timezone,
+    interfaceLanguage: data.interfaceLanguage,
+    reminderEnabled: data.reminderEnabled,
+    reminderTime: data.reminderEnabled ? (data.reminderTime ?? null) : null,
+  };
+
+  // Upsert, not update: seeded admins and OAuth sign-ups have no Profile /
+  // UserPreference row yet, and update() would throw P2025 for them.
   await prisma.$transaction([
-    prisma.profile.update({
+    prisma.profile.upsert({
       where: { userId: user.id },
-      data: {
-        goal: data.goal,
-        testType: data.testType,
-        targetOverallBand: data.targetOverallBand,
-        targetListeningBand: data.targetListeningBand,
-        targetReadingBand: data.targetReadingBand,
-        targetWritingBand: data.targetWritingBand,
-        targetSpeakingBand: data.targetSpeakingBand,
-        testDate: data.testDate ? new Date(data.testDate) : null,
-        hardestSkill: data.hardestSkill,
-        onboardingCompletedAt: new Date(),
-      },
+      update: profileData,
+      create: { userId: user.id, ...profileData },
     }),
-    prisma.userPreference.update({
+    prisma.userPreference.upsert({
       where: { userId: user.id },
-      data: {
-        dailyStudyMinutes: data.dailyStudyMinutes,
-        timezone: data.timezone,
-        interfaceLanguage: data.interfaceLanguage,
-        reminderEnabled: data.reminderEnabled,
-        reminderTime: data.reminderEnabled ? (data.reminderTime ?? null) : null,
-      },
+      update: preferenceData,
+      create: { userId: user.id, ...preferenceData },
     }),
   ]);
 
   const cookieStore = await cookies();
-  cookieStore.set(LOCALE_COOKIE, data.interfaceLanguage, {
+  // The cookie holds the app locale ("id"/"en"), not the DB enum ("ID"/"EN").
+  cookieStore.set(LOCALE_COOKIE, data.interfaceLanguage === "EN" ? "en" : "id", {
     path: "/",
     maxAge: 60 * 60 * 24 * 365,
     sameSite: "lax",

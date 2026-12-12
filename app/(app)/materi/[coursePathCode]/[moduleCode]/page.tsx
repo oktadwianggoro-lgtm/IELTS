@@ -1,12 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { CheckCircle2, ChevronRight, Clock, Construction, HelpCircle } from "lucide-react";
+import {
+  ArrowRight,
+  CheckCircle2,
+  ChevronRight,
+  Clock,
+  Construction,
+  HelpCircle,
+} from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { cn } from "@/lib/utils";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export default async function ModulePage({
   params,
@@ -14,6 +22,7 @@ export default async function ModulePage({
   params: Promise<{ coursePathCode: string; moduleCode: string }>;
 }) {
   const user = await requireUser();
+  const { tr } = await getTr();
   const { coursePathCode, moduleCode } = await params;
 
   const mod = await prisma.module.findUnique({
@@ -30,10 +39,17 @@ export default async function ModulePage({
 
   if (!mod || mod.coursePath.code !== coursePathCode) notFound();
 
-  const progress = await prisma.lessonProgress.findMany({
-    where: { userId: user.id, lessonId: { in: mod.lessons.map((l) => l.id) } },
-    select: { lessonId: true, status: true },
-  });
+  const [progress, nextModule] = await Promise.all([
+    prisma.lessonProgress.findMany({
+      where: { userId: user.id, lessonId: { in: mod.lessons.map((l) => l.id) } },
+      select: { lessonId: true, status: true },
+    }),
+    prisma.module.findFirst({
+      where: { coursePathId: mod.coursePathId, order: { gt: mod.order } },
+      orderBy: { order: "asc" },
+      select: { code: true, title: true },
+    }),
+  ]);
   const completed = new Set(
     progress.filter((p) => p.status === "COMPLETED").map((p) => p.lessonId),
   );
@@ -44,7 +60,11 @@ export default async function ModulePage({
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <div>
         <Button
-          render={<Link href={`/materi/${coursePathCode}`}>Kembali ke {mod.coursePath.title}</Link>}
+          render={
+            <Link href={`/materi/${coursePathCode}`}>
+              {tr("Kembali ke", "Back to")} {mod.coursePath.title}
+            </Link>
+          }
           variant="ghost"
           size="sm"
         />
@@ -56,10 +76,12 @@ export default async function ModulePage({
         <Card>
           <CardContent className="flex flex-col items-center gap-3 py-10 text-center">
             <Construction className="text-muted-foreground h-8 w-8" aria-hidden />
-            <p className="text-sm font-medium">Segera tersedia</p>
+            <p className="text-sm font-medium">{tr("Segera tersedia", "Coming soon")}</p>
             <p className="text-muted-foreground max-w-sm text-sm">
-              Lesson untuk modul ini belum diterbitkan. Konten ditambahkan secara bertahap mengikuti
-              Fase 4 dan Fase 18 Master Prompt.
+              {tr(
+                "Lesson untuk modul ini sedang disiapkan dan ditinjau. Sementara itu, lanjutkan ke modul lain di jalur ini.",
+                "Lessons for this module are being prepared and reviewed. In the meantime, continue with another module in this path.",
+              )}
             </p>
           </CardContent>
         </Card>
@@ -68,7 +90,10 @@ export default async function ModulePage({
           <div className="space-y-1.5">
             <div className="flex justify-between text-xs">
               <span className="text-muted-foreground">
-                {doneCount} dari {mod.lessons.length} lesson selesai
+                {tr(
+                  `${doneCount} dari ${mod.lessons.length} lesson selesai`,
+                  `${doneCount} of ${mod.lessons.length} lessons completed`,
+                )}
               </span>
               <span className="font-medium">{pct}%</span>
             </div>
@@ -78,7 +103,7 @@ export default async function ModulePage({
               aria-valuenow={pct}
               aria-valuemin={0}
               aria-valuemax={100}
-              aria-label="Progres modul"
+              aria-label={tr("Progres modul", "Module progress")}
             >
               <div className="bg-success h-full rounded-full" style={{ width: `${pct}%` }} />
             </div>
@@ -114,7 +139,9 @@ export default async function ModulePage({
                     <div className="min-w-0 flex-1 space-y-1.5">
                       <p className="font-medium group-hover:underline">
                         {lesson.title}
-                        {done ? <span className="sr-only"> (selesai)</span> : null}
+                        {done ? (
+                          <span className="sr-only"> {tr("(selesai)", "(completed)")}</span>
+                        ) : null}
                       </p>
                       {objectives[0] ? (
                         <p className="text-muted-foreground line-clamp-2 text-xs">
@@ -126,11 +153,12 @@ export default async function ModulePage({
                           <Badge variant="secondary">{lesson.targetBandRange}</Badge>
                         ) : null}
                         <Badge variant="outline" className="gap-1">
-                          <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes} menit
+                          <Clock className="h-3 w-3" aria-hidden /> {lesson.estimatedMinutes}{" "}
+                          {tr("menit", "min")}
                         </Badge>
                         <Badge variant="outline" className="gap-1">
                           <HelpCircle className="h-3 w-3" aria-hidden /> {lesson._count.questions}{" "}
-                          soal
+                          {tr("soal", "questions")}
                         </Badge>
                       </div>
                     </div>
@@ -144,6 +172,33 @@ export default async function ModulePage({
             })}
           </ol>
         </div>
+      )}
+
+      {nextModule ? (
+        <Link
+          href={`/materi/${coursePathCode}/${nextModule.code}`}
+          className="group bg-card hover:border-brand-navy flex items-center justify-between gap-3 rounded-xl border p-4 transition-colors"
+        >
+          <div className="min-w-0">
+            <p className="text-muted-foreground text-xs font-semibold tracking-wide uppercase">
+              {tr("Modul berikutnya", "Next module")}
+            </p>
+            <p className="font-medium group-hover:underline">{nextModule.title}</p>
+          </div>
+          <ArrowRight
+            className="text-muted-foreground h-4 w-4 shrink-0 transition-transform group-hover:translate-x-0.5"
+            aria-hidden
+          />
+        </Link>
+      ) : (
+        <Button
+          render={
+            <Link href={`/materi/${coursePathCode}`}>
+              {tr("Kembali ke", "Back to")} {mod.coursePath.title}
+            </Link>
+          }
+          variant="outline"
+        />
       )}
     </div>
   );

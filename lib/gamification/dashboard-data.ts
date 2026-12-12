@@ -1,5 +1,6 @@
 import "server-only";
 import { prisma } from "@/lib/db";
+import { makeTr, type Tr } from "@/lib/i18n/tr";
 
 export type WeeklyAccuracyPoint = { week: string; accuracyPct: number; total: number };
 
@@ -52,7 +53,11 @@ export type ActivityItem = {
 /** Merges every real activity table into one chronological feed — never a
  * separate "activity log" that could fall out of sync with what actually
  * happened (same principle as streak/XP computation). */
-export async function getRecentActivity(userId: string, limit = 10): Promise<ActivityItem[]> {
+export async function getRecentActivity(
+  userId: string,
+  limit = 10,
+  tr: Tr = makeTr("id"),
+): Promise<ActivityItem[]> {
   const [lessons, writing, speaking, tryouts] = await Promise.all([
     prisma.lessonProgress.findMany({
       where: { userId, completedAt: { not: null } },
@@ -84,28 +89,34 @@ export async function getRecentActivity(userId: string, limit = 10): Promise<Act
     ...lessons.map((l) => ({
       id: `lesson-${l.id}`,
       type: "lesson" as const,
-      label: `Menyelesaikan lesson "${l.lesson.title}"`,
+      label: tr(`Menyelesaikan lesson "${l.lesson.title}"`, `Completed lesson "${l.lesson.title}"`),
       href: `/materi/${l.lesson.module.coursePath.code}/${l.lesson.module.code}/${l.lesson.code}`,
       at: l.completedAt!,
     })),
     ...writing.map((w) => ({
       id: `writing-${w.id}`,
       type: "writing" as const,
-      label: `Submit Writing "${w.writingTask.title}"`,
+      label: tr(
+        `Submit Writing "${w.writingTask.title}"`,
+        `Submitted Writing "${w.writingTask.title}"`,
+      ),
       href: `/writing-lab/${w.writingTask.code}`,
       at: w.submittedAt!,
     })),
     ...speaking.map((s) => ({
       id: `speaking-${s.id}`,
       type: "speaking" as const,
-      label: `Selesai Speaking "${s.speakingPrompt.title}"`,
+      label: tr(
+        `Selesai Speaking "${s.speakingPrompt.title}"`,
+        `Finished Speaking "${s.speakingPrompt.title}"`,
+      ),
       href: `/speaking-lab/${s.speakingPrompt.code}`,
       at: s.completedAt!,
     })),
     ...tryouts.map((a) => ({
       id: `tryout-${a.id}`,
       type: "tryout" as const,
-      label: `Submit Tryout "${a.mockTest.title}"`,
+      label: tr(`Submit Tryout "${a.mockTest.title}"`, `Submitted Tryout "${a.mockTest.title}"`),
       href: `/tryout/${a.mockTest.code}`,
       at: a.submittedAt!,
     })),

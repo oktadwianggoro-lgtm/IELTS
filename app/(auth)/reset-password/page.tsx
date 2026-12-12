@@ -8,18 +8,21 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useTr } from "@/lib/i18n/locale-provider";
 import { resetPasswordAction, type ActionState } from "../actions";
 
 function SubmitButton() {
   const { pending } = useFormStatus();
+  const tr = useTr();
   return (
     <Button type="submit" disabled={pending} className="w-full">
-      {pending ? "Menyimpan..." : "Simpan password baru"}
+      {pending ? tr("Menyimpan...", "Saving...") : tr("Simpan password baru", "Save new password")}
     </Button>
   );
 }
 
 export default function ResetPasswordPage() {
+  const tr = useTr();
   const [state, formAction] = useActionState<ActionState, FormData>(resetPasswordAction, null);
   const searchParams = useSearchParams();
   const token = searchParams.get("token") ?? "";
@@ -28,11 +31,16 @@ export default function ResetPasswordPage() {
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Password berhasil diubah</CardTitle>
-          <CardDescription>Silakan masuk dengan password baru Anda.</CardDescription>
+          <CardTitle>{tr("Password berhasil diubah", "Password changed")}</CardTitle>
+          <CardDescription>
+            {tr("Silakan masuk dengan password baru Anda.", "Please sign in with your new password.")}
+          </CardDescription>
         </CardHeader>
         <CardContent>
-          <Button render={<Link href="/login">Ke halaman masuk</Link>} className="w-full" />
+          <Button
+            render={<Link href="/login">{tr("Ke halaman masuk", "Go to sign in")}</Link>}
+            className="w-full"
+          />
         </CardContent>
       </Card>
     );
@@ -42,14 +50,19 @@ export default function ResetPasswordPage() {
     return (
       <Card>
         <CardHeader>
-          <CardTitle>Tautan tidak valid</CardTitle>
+          <CardTitle>{tr("Tautan tidak valid", "Invalid link")}</CardTitle>
           <CardDescription>
-            Buka tautan reset password dari email Anda, atau minta tautan baru.
+            {tr(
+              "Buka tautan reset password dari email Anda, atau minta tautan baru.",
+              "Open the password reset link from your email, or request a new one.",
+            )}
           </CardDescription>
         </CardHeader>
         <CardContent>
           <Button
-            render={<Link href="/forgot-password">Minta tautan reset</Link>}
+            render={
+              <Link href="/forgot-password">{tr("Minta tautan reset", "Request a reset link")}</Link>
+            }
             variant="outline"
             className="w-full"
           />
@@ -61,14 +74,16 @@ export default function ResetPasswordPage() {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Atur password baru</CardTitle>
-        <CardDescription>Pilih password baru untuk akun Anda.</CardDescription>
+        <CardTitle>{tr("Atur password baru", "Set a new password")}</CardTitle>
+        <CardDescription>
+          {tr("Pilih password baru untuk akun Anda.", "Choose a new password for your account.")}
+        </CardDescription>
       </CardHeader>
       <CardContent>
         <form action={formAction} className="space-y-4">
           <input type="hidden" name="token" value={token} />
           <div className="space-y-1.5">
-            <Label htmlFor="password">Password baru</Label>
+            <Label htmlFor="password">{tr("Password baru", "New password")}</Label>
             <Input
               id="password"
               name="password"
@@ -77,7 +92,10 @@ export default function ResetPasswordPage() {
               required
             />
             <p className="text-muted-foreground text-xs">
-              Minimal 8 karakter, mengandung huruf dan angka.
+              {tr(
+                "Minimal 8 karakter, mengandung huruf dan angka.",
+                "At least 8 characters, including a letter and a number.",
+              )}
             </p>
             {state?.fieldErrors?.password ? (
               <p className="text-destructive text-xs">{state.fieldErrors.password[0]}</p>

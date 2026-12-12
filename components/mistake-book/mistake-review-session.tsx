@@ -18,6 +18,7 @@ import {
   type MistakeCheckResult,
 } from "@/app/(app)/buku-kesalahan/actions";
 import { cn } from "@/lib/utils";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 type ReviewItem = { entryId: string; question: QuizQuestionPublic };
 type Feedback = Extract<MistakeCheckResult, { correct: boolean }>;
@@ -36,6 +37,7 @@ function ReviewCard({
   pending: boolean;
   onCheck: (submittedRaw: string, timeSpentMs: number) => void;
 }) {
+  const tr = useTr();
   const [value, setValue] = useState("");
   const startedAt = useRef(0);
 
@@ -54,9 +56,15 @@ function ReviewCard({
             <span className="flex-1">{question.prompt.text}</span>
             {feedback ? (
               feedback.correct ? (
-                <CheckCircle2 className="text-success h-4 w-4 shrink-0" aria-label="Benar" />
+                <CheckCircle2
+                  className="text-success h-4 w-4 shrink-0"
+                  aria-label={tr("Benar", "Correct")}
+                />
               ) : (
-                <XCircle className="text-destructive h-4 w-4 shrink-0" aria-label="Salah" />
+                <XCircle
+                  className="text-destructive h-4 w-4 shrink-0"
+                  aria-label={tr("Salah", "Incorrect")}
+                />
               )
             ) : null}
           </CardTitle>
@@ -70,12 +78,15 @@ function ReviewCard({
           {feedback ? (
             <div className="border-border bg-muted/40 space-y-1 rounded-md border p-3 text-sm">
               <p>
-                <span className="font-medium">Jawaban yang diharapkan:</span> {feedback.expected}
+                <span className="font-medium">
+                  {tr("Jawaban yang diharapkan:", "Expected answer:")}
+                </span>{" "}
+                {feedback.expected}
               </p>
               <p className="text-muted-foreground">{feedback.explanation}</p>
               {feedback.lessonHref ? (
                 <Link href={feedback.lessonHref} className="text-brand-navy underline">
-                  Buka lesson terkait
+                  {tr("Buka lesson terkait", "Open the related lesson")}
                 </Link>
               ) : null}
             </div>
@@ -89,7 +100,7 @@ function ReviewCard({
           onClick={() => onCheck(value, Date.now() - startedAt.current)}
           disabled={!value.trim() || pending}
         >
-          {pending ? "Memeriksa..." : "Periksa Jawaban"}
+          {pending ? tr("Memeriksa...", "Checking...") : tr("Periksa Jawaban", "Check Answer")}
         </Button>
       ) : null}
     </>
@@ -103,6 +114,7 @@ export function MistakeReviewSession({ items: initialItems }: { items: ReviewIte
   // plain numeric `index`, each successful rating would silently skip the
   // next card — the index would point one past where it should (see
   // docs/DECISIONS.md D-028). Working through a fixed batch avoids that.
+  const tr = useTr();
   const [items] = useState(initialItems);
   const [index, setIndex] = useState(0);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
@@ -132,15 +144,23 @@ export function MistakeReviewSession({ items: initialItems }: { items: ReviewIte
     return (
       <Card className="border-brand-navy/20 bg-brand-navy/5">
         <CardHeader>
-          <CardTitle>Review selesai</CardTitle>
+          <CardTitle>{tr("Review selesai", "Review complete")}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
           <p className="text-sm">
-            {items.length} kartu sudah direview. Jadwal review berikutnya sudah diperbarui otomatis.
+            {tr(
+              `${items.length} kartu sudah direview. Jadwal review berikutnya sudah diperbarui otomatis.`,
+              `${items.length} card(s) reviewed. Your next review dates have been updated automatically.`,
+            )}
           </p>
           <div className="flex gap-2">
-            <Button render={<Link href="/latihan-harian">Latihan Harian</Link>} variant="outline" />
-            <Button render={<Link href="/dashboard">Kembali ke Beranda</Link>} />
+            <Button
+              render={<Link href="/latihan-harian">{tr("Latihan Harian", "Daily Practice")}</Link>}
+              variant="outline"
+            />
+            <Button
+              render={<Link href="/dashboard">{tr("Kembali ke Beranda", "Back to Home")}</Link>}
+            />
           </div>
         </CardContent>
       </Card>
@@ -151,7 +171,7 @@ export function MistakeReviewSession({ items: initialItems }: { items: ReviewIte
     <div className="space-y-4">
       <Progress value={(index / items.length) * 100} />
       <p className="text-muted-foreground text-sm">
-        Kartu {index + 1} / {items.length}
+        {tr("Kartu", "Card")} {index + 1} / {items.length}
       </p>
 
       <ReviewCard
@@ -171,15 +191,15 @@ export function MistakeReviewSession({ items: initialItems }: { items: ReviewIte
               onClick={() => handleRate(3)}
               disabled={pending}
             >
-              Lumayan sulit
+              {tr("Lumayan sulit", "Fairly hard")}
             </Button>
             <Button type="button" onClick={() => handleRate(5)} disabled={pending}>
-              Mudah
+              {tr("Mudah", "Easy")}
             </Button>
           </div>
         ) : (
           <Button type="button" onClick={() => handleRate(0)} disabled={pending}>
-            Lanjut
+            {tr("Lanjut", "Next")}
           </Button>
         )
       ) : null}
