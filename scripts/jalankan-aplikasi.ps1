@@ -7,9 +7,17 @@
 # tetapi dengan folder data SENDIRI di .local\pgdata dan port SENDIRI, jadi tidak menyentuh
 # database aplikasi lain. Docker hanya dipakai bila PostgreSQL tidak terpasang.
 #
-# Opsi (untuk pengujian):  -TanpaServer   siapkan semuanya, tapi jangan jalankan server.
+# Mode PRODUKSI (default): `next build` sekali lalu `next start` - halaman terbuka dalam
+# puluhan milidetik. Build hanya diulang bila kode berubah. Langkah persiapan lain
+# (prisma generate, seed, impor materi) juga hanya diulang bila sumbernya berubah,
+# jadi membuka aplikasi kedua kalinya jauh lebih cepat.
+#
+# Opsi:
+#   -Dev          mode pengembangan (`next dev`, hot reload) - lebih lambat, untuk mengubah kode.
+#   -BuildUlang   paksa build produksi ulang.
+#   -TanpaServer  siapkan semuanya, tapi jangan jalankan server (untuk pengujian).
 
-param([switch]$TanpaServer)
+param([switch]$TanpaServer, [switch]$Dev, [switch]$BuildUlang)
 
 $ErrorActionPreference = 'Stop'
 
@@ -87,6 +95,36 @@ function Test-MilikSendiri([string]$cmdline) {
 
 function Test-Port([int]$port) { $null -ne (Get-PemilikPort $port) }
 
+# ---- Penanda "sudah dikerjakan" (.local\stamps) ----
+# Sebuah langkah dilewati bila waktu ubah terbaru dari semua file masukannya sama dengan
+# yang dicatat saat langkah itu terakhir berhasil.
+$stampDir = Join-Path $local 'stamps'
+New-Item -ItemType Directory -Force $stampDir | Out-Null
+
+function Get-SidikJari([string[]]$masukan) {
+  $terbaru = [datetime]::MinValue
+  foreach ($rel in $masukan) {
+    $path = Join-Path $root $rel
+    if (-not (Test-Path $path)) { continue }
+    $item = Get-Item $path
+    if ($item.PSIsContainer) {
+      $f = Get-ChildItem $path -Recurse -File -ErrorAction SilentlyContinue |
+        Sort-Object LastWriteTimeUtc -Descending | Select-Object -First 1
+      if ($f -and $f.LastWriteTimeUtc -gt $terbaru) { $terbaru = $f.LastWriteTimeUtc }
+    } elseif ($item.LastWriteTimeUtc -gt $terbaru) { $terbaru = $item.LastWriteTimeUtc }
+  }
+  return [string]$terbaru.Ticks
+}
+function Test-PerluUlang([string]$nama, [string]$sidik) {
+  $f = Join-Path $stampDir "$nama.txt"
+  if (-not (Test-Path $f)) { return $true }
+  return ((Get-Content $f -Raw).Trim() -ne $sidik)
+}
+function Set-Stamp([string]$nama, [string]$sidik) {
+  Set-Content -Path (Join-Path $stampDir "$nama.txt") -Value $sidik -Encoding ASCII
+}
+function Clear-Stamps { Get-ChildItem $stampDir -File -ErrorAction SilentlyContinue | Remove-Item -Force }
+
 function Find-PgBin {
   $cands = Get-ChildItem "$env:ProgramFiles\PostgreSQL\*\bin\pg_ctl.exe" -ErrorAction SilentlyContinue |
     Sort-Object { [int]($_.Directory.Parent.Name -replace '\D', '') } -Descending
@@ -105,15 +143,31 @@ Write-Host '   Log lengkap: storage\logs\launcher.log'
 Write-Host ''
 
 # ---------------- 0. Port aplikasi ----------------
-$pemilik = Get-PemilikPort $AppPort
+# (-TanpaServer tidak menjalankan server, jadi server yang sedang berjalan dibiarkan.)
+$pemilik = if ($TanpaServer) { $null } else { Get-PemilikPort $AppPort }
 if ($null -ne $pemilik) {
-  if (Test-MilikSendiri $pemilik) {
+  # `next dev` melayani lewat proses anak start-server.js; `next start` melayani sendiri.
+  $polaDev = 'next(\.js|\.cmd)?"?\s+dev|start-server\.js'
+  $berjalanDev = $pemilik -match $polaDev
+  if ((Test-MilikSendiri $pemilik) -and ($Dev -or -not $berjalanDev)) {
     Write-Host "[i] Aplikasi sudah berjalan di $AppUrl - membuka browser." -ForegroundColor Green
     Start-Process $AppUrl
     Start-Sleep 2
     exit 0
   }
-  Stop-Gagal "Port $AppPort sudah dipakai program lain. Ubah `$AppPort di scripts\jalankan-aplikasi.ps1 ke port yang kosong."
+  if (Test-MilikSendiri $pemilik) {
+    # Server lama aplikasi ini masih mode pengembangan (lambat) -> hentikan, ganti produksi.
+    Write-Host '[i] Menghentikan server mode pengembangan yang lama (diganti mode produksi) ...' -ForegroundColor Yellow
+    $rootLow = ($root.TrimEnd('\') + '\').ToLower()
+    Get-CimInstance Win32_Process -Filter "Name='node.exe'" -ErrorAction SilentlyContinue |
+      Where-Object { $_.CommandLine -and $_.CommandLine.Replace('/', '\').ToLower().Contains($rootLow) -and $_.CommandLine -match $polaDev } |
+      ForEach-Object { & taskkill.exe /T /F /PID $_.ProcessId 2>&1 | Out-Null }
+    for ($i = 0; $i -lt 15 -and (Test-Port $AppPort); $i++) { Start-Sleep 1 }
+    if (Test-Port $AppPort) { Stop-Gagal "Server lama di port $AppPort tidak bisa dihentikan. Tutup jendelanya lalu jalankan lagi." }
+  }
+  else {
+    Stop-Gagal "Port $AppPort sudah dipakai program lain. Ubah `$AppPort di scripts\jalankan-aplikasi.ps1 ke port yang kosong."
+  }
 }
 
 # ---------------- 1. Node.js ----------------
@@ -188,6 +242,7 @@ elseif ($pgBin) {
       Stop-Gagal 'Gagal membuat folder database (initdb).'
     }
     Add-Content -Path (Join-Path $pgData 'postgresql.conf') -Value "`nlisten_addresses = 'localhost'`nport = $DbPort"
+    Clear-Stamps  # database kosong: seed & materi wajib diisi ulang
   }
   Write-Host "[4/6] Menyalakan PostgreSQL (port $DbPort) ..."
   # Dijalankan terpisah & tersembunyi agar database tetap hidup walau jendela ini ditutup.
@@ -223,6 +278,7 @@ if ($pgBin -and (Test-MilikSendiri (Get-PemilikPort $DbPort))) {
   }
   if ($code -ne 0) { Add-Content -Path $log -Value "$ada"; Stop-Gagal 'Tidak bisa terhubung ke PostgreSQL.' }
   if ("$ada".Trim() -ne '1') {
+    Clear-Stamps
     Invoke-Wajib 'create database' $psql @('-h', 'localhost', '-p', "$DbPort", '-U', $DbUser, '-d', 'postgres', '-c', "CREATE DATABASE $DbName")
   }
   Remove-Item Env:\PGPASSWORD
@@ -230,31 +286,74 @@ if ($pgBin -and (Test-MilikSendiri (Get-PemilikPort $DbPort))) {
 
 # ---------------- 5. Prisma: client, migrasi, seed ----------------
 Write-Host '[5/6] Menyiapkan database (prisma generate, migrate, seed) ...'
-Invoke-Wajib 'prisma generate'       'npx.cmd' @('prisma', 'generate')
-Invoke-Wajib 'prisma migrate deploy' 'npx.cmd' @('prisma', 'migrate', 'deploy')
-Invoke-Wajib 'prisma db seed'        'npx.cmd' @('prisma', 'db', 'seed')
+$sidikGen = Get-SidikJari @('prisma\schema.prisma', 'package-lock.json')
+if ((Test-PerluUlang 'prisma-generate' $sidikGen) -or $needInstall) {
+  Invoke-Wajib 'prisma generate' 'npx.cmd' @('prisma', 'generate')
+  Set-Stamp 'prisma-generate' $sidikGen
+}
+# migrate deploy (~15 detik) hanya bila ada migrasi baru; stamp dihapus otomatis saat database baru dibuat.
+$sidikMigrasi = Get-SidikJari @('prisma\migrations', 'prisma\schema.prisma')
+if (Test-PerluUlang 'prisma-migrate' $sidikMigrasi) {
+  Invoke-Wajib 'prisma migrate deploy' 'npx.cmd' @('prisma', 'migrate', 'deploy')
+  Set-Stamp 'prisma-migrate' $sidikMigrasi
+}
+$sidikSeed = Get-SidikJari @('prisma')
+if (Test-PerluUlang 'prisma-seed' $sidikSeed) {
+  Invoke-Wajib 'prisma db seed' 'npx.cmd' @('prisma', 'db', 'seed')
+  Set-Stamp 'prisma-seed' $sidikSeed
+}
 
 # Materi tidak fatal: aplikasi tetap jalan dengan materi yang sudah ada.
-Write-Host '      Memuat dan menerbitkan materi pelajaran ...'
-$code = Invoke-Langkah 'content:import:publish' 'npm.cmd' @('run', 'content:import:publish')
-if ($code -ne 0) {
-  Write-Host '[!] Materi baru GAGAL dimuat - aplikasi tetap dijalankan dengan materi yang sudah ada.' -ForegroundColor Yellow
-  Write-Host '    Detail ada di storage\logs\launcher.log (cari "content:import").'
+$sidikMateri = Get-SidikJari @('content', 'scripts\content')
+if (Test-PerluUlang 'content-import' $sidikMateri) {
+  Write-Host '      Memuat dan menerbitkan materi pelajaran ...'
+  $code = Invoke-Langkah 'content:import:publish' 'npm.cmd' @('run', 'content:import:publish')
+  if ($code -ne 0) {
+    Write-Host '[!] Materi baru GAGAL dimuat - aplikasi tetap dijalankan dengan materi yang sudah ada.' -ForegroundColor Yellow
+    Write-Host '    Detail ada di storage\logs\launcher.log (cari "content:import").'
+  } else {
+    Set-Stamp 'content-import' $sidikMateri
+    Write-Host '      Materi siap.'
+  }
 } else {
-  Write-Host '      Materi siap.'
+  Write-Host '      Materi tidak berubah - dilewati.'
+}
+
+# ---------------- 5b. Build produksi (bila kode berubah) ----------------
+$next = Join-Path $root 'node_modules\.bin\next.cmd'
+if (-not $Dev) {
+  $sidikBuild = Get-SidikJari @('app', 'components', 'lib', 'types', 'public', 'prisma\schema.prisma',
+    'auth.ts', 'proxy.ts', 'next.config.ts', 'tsconfig.json', 'package-lock.json', '.env')
+  $adaBuild = Test-Path (Join-Path $root '.next\BUILD_ID')
+  if ($BuildUlang -or -not $adaBuild -or (Test-PerluUlang 'next-build' $sidikBuild)) {
+    Write-Host '      Membangun versi produksi (next build) - 1-3 menit, hanya bila kode berubah ...'
+    $ok = $false
+    # `next build` kadang berhenti sekali karena pengingat keamanan Next.js
+    # (SecurityFatalError); percobaan berikutnya berhasil - jadi coba ulang.
+    for ($coba = 1; $coba -le 3 -and -not $ok; $coba++) {
+      $code = Invoke-Langkah "next build (percobaan $coba)" $next @('build')
+      if ($code -eq 0) { $ok = $true }
+    }
+    if (-not $ok) { Stop-Gagal 'Build produksi gagal. Coba jalankan dengan opsi -Dev, atau lihat log.' }
+    Set-Stamp 'next-build' $sidikBuild
+    Write-Host '      Build produksi selesai.'
+  } else {
+    Write-Host '      Build produksi masih terbaru - dilewati.'
+  }
 }
 
 if ($TanpaServer) { Write-Host '[i] -TanpaServer: persiapan selesai, server tidak dijalankan.'; exit 0 }
 
 # ---------------- 6. Server + buka browser saat siap ----------------
-Write-Host "[6/6] Menjalankan server di $AppUrl" -ForegroundColor Green
+$mode = if ($Dev) { 'PENGEMBANGAN (next dev)' } else { 'PRODUKSI (next start)' }
+Write-Host "[6/6] Menjalankan server di $AppUrl - mode $mode" -ForegroundColor Green
 Write-Host '       Browser akan terbuka otomatis. Tutup jendela ini untuk menghentikan aplikasi.'
-Write-Host '       Jika muncul pertanyaan upgrade Next.js, pilih "Skip" atau "Dismiss".'
+if ($Dev) { Write-Host '       Jika muncul pertanyaan upgrade Next.js, pilih "Skip" atau "Dismiss".' }
 Write-Host ''
 $poll = "for(`$i=0;`$i -lt 150;`$i++){try{Invoke-WebRequest -UseBasicParsing -TimeoutSec 5 '$AppUrl/login' | Out-Null; Start-Process '$AppUrl'; break}catch{Start-Sleep 2}}"
 Start-Process powershell.exe -WindowStyle Hidden -ArgumentList '-NoProfile', '-Command', $poll
 
-& (Join-Path $root 'node_modules\.bin\next.cmd') dev -p $AppPort
+if ($Dev) { & $next dev -p $AppPort } else { & $next start -p $AppPort }
 
 Write-Host ''
 Write-Host ' Server berhenti.'

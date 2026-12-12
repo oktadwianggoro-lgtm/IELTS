@@ -362,7 +362,7 @@ soal listening tidak terikat lesson/module).
   "American (synthesized)" apa adanya, bukan diklaim British/Australian).
   `scripts/content/generate-listening-audio.ps1` adalah skrip authoring
   satu-kali (bukan bagian runtime aplikasi) yang membaca `content/listening/*.json`
-  dan menulis `public/audio/listening/*.wav`.
+  dan menulis `public/audio/listening/*.mp3` (WAV sementara → MP3 mono 64 kbps via ffmpeg bawaan).
 - **Reuse, bukan renderer baru:** sama seperti Fase 6, tidak ada
   grader/renderer soal baru — `gradeAnswer()` (Fase 3) dan `QuestionInput`
   (Fase 5) sudah menangani seluruh tipe soal Listening yang didukung

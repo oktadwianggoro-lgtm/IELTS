@@ -17,15 +17,9 @@ import {
   TrendingUp,
   Trophy,
 } from "lucide-react";
-import { Bar, BarChart, CartesianGrid, XAxis } from "recharts";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  ChartConfig,
-  ChartContainer,
-  ChartTooltip,
-  ChartTooltipContent,
-} from "@/components/ui/chart";
+import { LazyWeeklyAccuracyBar } from "@/components/charts/lazy";
 import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 import { intlLocale } from "@/lib/i18n/tr";
 import { achievementText } from "@/lib/gamification/catalog";
@@ -107,9 +101,6 @@ export function DashboardContent({
 }) {
   const { t, locale } = useLocale();
   const tr = useTr();
-  const chartConfig = {
-    accuracyPct: { label: tr("Akurasi (%)", "Accuracy (%)"), color: "var(--chart-1)" },
-  } satisfies ChartConfig;
 
   return (
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
@@ -274,24 +265,7 @@ export function DashboardContent({
             {weeklyAccuracy.length === 0 ? (
               <p className="text-muted-foreground text-sm">{t.dashboard.progressEmpty}</p>
             ) : (
-              <ChartContainer config={chartConfig} className="h-[180px] w-full">
-                <BarChart data={weeklyAccuracy}>
-                  <CartesianGrid vertical={false} />
-                  <XAxis
-                    dataKey="week"
-                    tickLine={false}
-                    axisLine={false}
-                    tickFormatter={(v: string) => v.slice(5)}
-                  />
-                  <ChartTooltip content={<ChartTooltipContent />} />
-                  <Bar
-                    dataKey="accuracyPct"
-                    fill="var(--color-accuracyPct)"
-                    radius={4}
-                    minPointSize={3}
-                  />
-                </BarChart>
-              </ChartContainer>
+              <LazyWeeklyAccuracyBar data={weeklyAccuracy} className="h-[180px] w-full" />
             )}
             <p className="text-muted-foreground mt-2 text-xs">
               {tr(

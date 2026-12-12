@@ -1,15 +1,23 @@
 import "server-only";
+import { cache } from "react";
 import { redirect } from "next/navigation";
 import { auth } from "@/auth";
 import type { Role } from "@prisma/client";
 
-export async function getSession() {
-  return auth();
-}
+/**
+ * One `auth()` per server request. Each `auth()` runs the jwt callback, which
+ * reads `sessionInvalidatedAt` from the DB; a typical page calls it from the
+ * group layout AND the page (often also a nested helper), so without this a
+ * single navigation paid for the same query 2–4 times. React `cache()` scopes
+ * the memo to the current request render, so it never leaks between users.
+ * (Outside a React server render — route handlers, server actions — it simply
+ * calls through.)
+ */
+export const getSession = cache(() => auth());
 
 /** Redirects to /login (with callbackUrl) if not authenticated. */
 export async function requireUser() {
-  const session = await auth();
+  const session = await getSession();
   if (!session?.user) {
     redirect("/login");
   }
