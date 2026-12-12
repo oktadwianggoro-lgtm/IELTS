@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Construction } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { prisma } from "@/lib/db";
 import { SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function CoursePathPage({
   params,
@@ -28,26 +30,24 @@ export default async function CoursePathPage({
   if (!coursePath) notFound();
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <Button
-          render={<Link href="/materi">{tr("Kembali ke Materi", "Back to Materials")}</Link>}
-          variant="ghost"
-          size="sm"
-        />
-        <h1 className="mt-2 text-2xl font-semibold tracking-tight">{coursePath.title}</h1>
-        <p className="text-muted-foreground mt-1 text-sm">{coursePath.description}</p>
-      </div>
+    <PageShell>
+      <PageHeader
+        breadcrumbs={[
+          { label: tr("Materi", "Materials"), href: "/materi" },
+          { label: coursePath.title },
+        ]}
+        title={coursePath.title}
+        description={coursePath.description}
+      />
 
       {coursePath.modules.length === 0 ? (
-        <Card>
-          <CardContent className="text-muted-foreground py-8 text-center text-sm">
-            {tr(
-              "Modul untuk jalur ini sedang disiapkan.",
-              "Modules for this path are being prepared.",
-            )}
-          </CardContent>
-        </Card>
+        <EmptyState
+          icon={Construction}
+          title={tr(
+            "Modul untuk jalur ini sedang disiapkan.",
+            "Modules for this path are being prepared.",
+          )}
+        />
       ) : null}
 
       <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
@@ -72,6 +72,6 @@ export default async function CoursePathPage({
           </Link>
         ))}
       </div>
-    </div>
+    </PageShell>
   );
 }

@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { requireUser } from "@/lib/auth/rbac";
 import { getTr } from "@/lib/i18n/get-tr";
 import { getPathsWithProgress } from "@/lib/learning-path/data";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 const MAIN_LEVEL_CODES = [
   "PATH-STARTER",
@@ -107,16 +108,14 @@ export default async function MateriCatalogPage() {
   }
 
   return (
-    <div className="page-container space-y-8 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">{tr("Materi", "Materials")}</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Jalur belajar berjenjang dari Starter/Pre-A1 hingga enrichment Band 7.5–9, plus jalur khusus Grammar, Vocabulary, Pronunciation, dan Strategi Tes.",
-            "Graded learning paths from Starter/Pre-A1 to Band 7.5–9 enrichment, plus dedicated Grammar, Vocabulary, Pronunciation, and Test Strategy tracks.",
-          )}
-        </p>
-      </div>
+    <PageShell className="space-y-8">
+      <PageHeader
+        title={tr("Materi", "Materials")}
+        description={tr(
+          "Jalur belajar berjenjang dari Starter/Pre-A1 hingga enrichment Band 7.5–9, plus jalur khusus Grammar, Vocabulary, Pronunciation, dan Strategi Tes.",
+          "Graded learning paths from Starter/Pre-A1 to Band 7.5–9 enrichment, plus dedicated Grammar, Vocabulary, Pronunciation, and Test Strategy tracks.",
+        )}
+      />
 
       <div className="flex flex-col gap-3 rounded-2xl bg-linear-to-br from-[#1e3a6b] to-[#0b756c] p-5 text-white sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-start gap-3">
@@ -164,6 +163,6 @@ export default async function MateriCatalogPage() {
           ))}
         </div>
       </section>
-    </div>
+    </PageShell>
   );
 }

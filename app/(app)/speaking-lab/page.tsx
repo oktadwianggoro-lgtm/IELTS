@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, SPEAKING_PART_LABEL } from "@/lib/content/labels";
 import type { SpeakingPart } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Speaking Lab" };
 
@@ -39,16 +40,14 @@ export default async function SpeakingLabPage() {
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Speaking Lab</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Latih Part 1, 2, dan 3 dengan timer persiapan/bicara, rekaman opsional, self-assessment, dan contoh jawaban berbasis 4 kriteria IELTS Speaking.",
-            "Practise Parts 1, 2 and 3 with preparation/speaking timers, optional recording, self-assessment, and model answers based on the 4 IELTS Speaking criteria.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title="Speaking Lab"
+        description={tr(
+          "Latih Part 1, 2, dan 3 dengan timer persiapan/bicara, rekaman opsional, self-assessment, dan contoh jawaban berbasis 4 kriteria IELTS Speaking.",
+          "Practise Parts 1, 2 and 3 with preparation/speaking timers, optional recording, self-assessment, and model answers based on the 4 IELTS Speaking criteria.",
+        )}
+      />
 
       {PART_ORDER.map((part) => {
         const items = byPart.get(part) ?? [];
@@ -94,6 +93,6 @@ export default async function SpeakingLabPage() {
           </Card>
         );
       })}
-    </div>
+    </PageShell>
   );
 }

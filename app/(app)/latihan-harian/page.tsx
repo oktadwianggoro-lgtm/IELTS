@@ -1,4 +1,4 @@
-import { Card, CardContent } from "@/components/ui/card";
+import { FileQuestion } from "lucide-react";
 import { PracticeSessionForm } from "@/components/practice/practice-session-form";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
@@ -7,6 +7,8 @@ import type { QuizQuestionPublic } from "@/components/content/question-input";
 import type { SkillArea } from "@prisma/client";
 import Link from "next/link";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
+import { EmptyState } from "@/components/ui/empty-state";
 
 const SET_SIZE = 15;
 
@@ -101,16 +103,18 @@ export default async function LatihanHarianPage({
     }));
 
   return (
-    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Latihan Harian", "Daily Practice")}
-          {focusSkill
-            ? ` — ${focusSkill === "TEST_STRATEGY" ? "Test Strategy" : focusSkill.charAt(0) + focusSkill.slice(1).toLowerCase()}`
-            : ""}
-        </h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {focusSkill
+    <PageShell width="narrow">
+      <PageHeader
+        title={
+          <>
+            {tr("Latihan Harian", "Daily Practice")}
+            {focusSkill
+              ? ` — ${focusSkill === "TEST_STRATEGY" ? "Test Strategy" : focusSkill.charAt(0) + focusSkill.slice(1).toLowerCase()}`
+              : ""}
+          </>
+        }
+        description={
+          focusSkill
             ? tr(
                 "Set latihan terfokus: semua soal dari satu area, diprioritaskan dari materi yang baru Anda pelajari dan review Buku Kesalahan yang jatuh tempo.",
                 "Focused set: every question comes from one area, prioritising what you studied recently and Mistake Book reviews that are due.",
@@ -118,11 +122,12 @@ export default async function LatihanHarianPage({
             : tr(
                 "Set latihan adaptif: campuran soal dari area kelemahan Anda, materi yang baru dipelajari, dan review Buku Kesalahan yang sudah jatuh tempo.",
                 "Adaptive set: a mix of questions from your weak areas, recently studied material, and Mistake Book reviews that are due.",
-              )}
-        </p>
+              )
+        }
+      >
         <nav
           aria-label={tr("Fokus latihan", "Practice focus")}
-          className="mt-3 flex flex-wrap gap-2 text-sm"
+          className="flex flex-wrap gap-2 text-sm"
         >
           {[
             {
@@ -161,20 +166,19 @@ export default async function LatihanHarianPage({
             </Link>
           ))}
         </nav>
-      </div>
+      </PageHeader>
 
       {publicQuestions.length === 0 ? (
-        <Card>
-          <CardContent className="text-muted-foreground py-6 text-center text-sm">
-            {tr(
-              "Belum ada soal yang bisa dipakai untuk latihan ini. Coba lagi nanti setelah lebih banyak materi diterbitkan.",
-              "There are no questions available for this practice yet. Try again once more material is published.",
-            )}
-          </CardContent>
-        </Card>
+        <EmptyState
+          icon={FileQuestion}
+          title={tr(
+            "Belum ada soal yang bisa dipakai untuk latihan ini. Coba lagi nanti setelah lebih banyak materi diterbitkan.",
+            "There are no questions available for this practice yet. Try again once more material is published.",
+          )}
+        />
       ) : (
         <PracticeSessionForm key={fokus ?? "mix"} questions={publicQuestions} />
       )}
-    </div>
+    </PageShell>
   );
 }

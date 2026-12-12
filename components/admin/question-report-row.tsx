@@ -47,7 +47,7 @@ export function QuestionReportRow({
   if (resolved) return null;
 
   return (
-    <div className="border-border space-y-2 rounded-md border p-3 text-sm">
+    <div className="space-y-2 px-4 py-4 text-sm">
       <div className="flex flex-wrap items-center justify-between gap-2">
         {report.parentContentCode ? (
           <Link

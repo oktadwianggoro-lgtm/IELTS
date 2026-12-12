@@ -12,6 +12,7 @@ import { SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { ProgressCharts } from "@/components/dashboard/progress-charts";
 import { getTr } from "@/lib/i18n/get-tr";
 import { intlLocale } from "@/lib/i18n/tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function ProgressPage() {
   const sessionUser = await requireUser();
@@ -30,18 +31,14 @@ export default async function ProgressPage() {
   const earnedCount = achievements.filter((a) => a.earned).length;
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Progress & Laporan", "Progress & Reports")}
-        </h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Ringkasan belajar berdasarkan aktivitas Anda yang sesungguhnya — estimasi untuk motivasi, bukan skor resmi IELTS.",
-            "A summary of your actual study activity — motivational estimates, not official IELTS scores.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title={tr("Progress & Laporan", "Progress & Reports")}
+        description={tr(
+          "Ringkasan belajar berdasarkan aktivitas Anda yang sesungguhnya — estimasi untuk motivasi, bukan skor resmi IELTS.",
+          "A summary of your actual study activity — motivational estimates, not official IELTS scores.",
+        )}
+      />
 
       <div className="grid gap-4 sm:grid-cols-3">
         <Card>
@@ -182,6 +179,6 @@ export default async function ProgressPage() {
           )}
         </CardContent>
       </Card>
-    </div>
+    </PageShell>
   );
 }

@@ -1,6 +1,8 @@
+import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -45,22 +47,35 @@ export default async function EditMockTestPage({ params }: { params: Promise<{ c
   const selectablePassages = availablePassages.filter((p) => !usedCodes.has(p.code));
 
   return (
-    <div className="page-container space-y-6">
-      <Card>
-        <CardHeader>
-          <CardTitle className="flex flex-wrap items-center gap-2">
-            {mockTest.title}
-            <Badge variant="outline">{mockTest.blueprint.examType}</Badge>
-            <Badge variant="outline">{mockTest.blueprint.skill}</Badge>
-            <Badge variant="outline">
-              {Math.round(mockTest.blueprint.totalSeconds / 60)} {tr("menit", "min")}
-            </Badge>
-          </CardTitle>
-        </CardHeader>
-        <CardContent className="text-muted-foreground text-sm">
-          {mockTest.blueprint.description}
-        </CardContent>
-      </Card>
+    <PageShell>
+      <PageHeader
+        breadcrumbs={[
+          { label: "Test Builder", href: "/admin/test-builder" },
+          { label: mockTest.title },
+        ]}
+        title={mockTest.title}
+        description={mockTest.blueprint.description}
+        actions={
+          <Button
+            render={
+              <Link href={`/admin/content/${mockTest.code}`}>
+                {tr("Status & review", "Status & review")}
+              </Link>
+            }
+            variant="outline"
+            size="sm"
+          />
+        }
+      >
+        <div className="flex flex-wrap items-center gap-2">
+          <Badge variant="outline">{mockTest.code}</Badge>
+          <Badge variant="outline">{mockTest.blueprint.examType}</Badge>
+          <Badge variant="outline">{mockTest.blueprint.skill}</Badge>
+          <Badge variant="outline">
+            {Math.round(mockTest.blueprint.totalSeconds / 60)} {tr("menit", "min")}
+          </Badge>
+        </div>
+      </PageHeader>
 
       <SectionManager
         mockTestCode={mockTest.code}
@@ -72,6 +87,6 @@ export default async function EditMockTestPage({ params }: { params: Promise<{ c
         }))}
         selectablePassages={selectablePassages}
       />
-    </div>
+    </PageShell>
   );
 }

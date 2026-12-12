@@ -85,3 +85,47 @@ test.describe("responsive navigation", () => {
     await expect(page.getByRole("link", { name: /^Beranda$/ })).toBeVisible();
   });
 });
+
+test("Ctrl+K command menu finds a page in either language and opens it", async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await registerAndLandOnDashboard(page, "cmdk");
+  await page.keyboard.press("Control+k");
+  const search = page.getByRole("combobox", { name: "Cari halaman" });
+  await expect(search).toBeVisible();
+  // English term while the UI is Indonesian — labels match in both languages.
+  await search.fill("mistake");
+  await page.keyboard.press("Enter");
+  await expect(page).toHaveURL(/\/buku-kesalahan$/);
+});
+
+test("Info IELTS and Privacy keep the app frame for signed-in users, public header for visitors", async ({
+  page,
+  browser,
+}) => {
+  await page.setViewportSize({ width: 1280, height: 900 });
+  await registerAndLandOnDashboard(page, "public-in-app");
+  const mainNav = page.getByRole("navigation", { name: "Navigasi utama" }).first();
+  await mainNav.getByRole("link", { name: "Info IELTS" }).click();
+  await expect(page).toHaveURL(/\/info-ielts$/);
+  // The sidebar and account menu must not disappear.
+  await expect(mainNav).toBeVisible();
+  await expect(mainNav.getByRole("link", { name: "Info IELTS" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await expect(page.getByRole("button", { name: "Menu akun" })).toBeVisible();
+
+  await page.goto("/privasi");
+  await expect(page.getByRole("heading", { level: 1, name: "Kebijakan Privasi" })).toBeVisible();
+  await expect(mainNav).toBeVisible();
+
+  // Signed-out visitors get the public header instead. A fresh context, not
+  // clearCookies(): in-flight prefetches from the signed-in page can re-set
+  // the session cookie right after a clear (the D-036 race).
+  const visitorContext = await browser.newContext();
+  const visitor = await visitorContext.newPage();
+  await visitor.goto("/info-ielts");
+  await expect(visitor.getByRole("navigation", { name: "Navigasi situs" })).toBeVisible();
+  await expect(visitor.getByRole("navigation", { name: "Navigasi utama" })).toHaveCount(0);
+  await visitorContext.close();
+});

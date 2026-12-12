@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { Disclaimer } from "@/components/disclaimer";
 import { requireUser } from "@/lib/auth/rbac";
@@ -11,6 +11,7 @@ import { PEDAGOGICAL_LEVEL_LABEL, SKILL_AREA_LABEL } from "@/lib/content/labels"
 import { generateStudyPlanAction } from "../actions";
 import { getTr } from "@/lib/i18n/get-tr";
 import type { Tr } from "@/lib/i18n/tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 function confidenceLabel(confidence: number, tr: Tr): string {
   if (confidence < 0.25) return tr("Rendah", "Low");
@@ -43,17 +44,20 @@ export default async function DiagnosticResultPage({
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
+    <PageShell>
+      <PageHeader
+        breadcrumbs={[
+          { label: tr("Mulai dari Sini", "Start Here"), href: "/mulai-dari-sini" },
+          { label: tr("Hasil Diagnostic Test", "Diagnostic Test Results") },
+        ]}
+        title={tr("Hasil Diagnostic Test", "Diagnostic Test Results")}
+        description={tr(
+          `${overallCorrect} dari ${overallTotal} jawaban benar secara keseluruhan.`,
+          `${overallCorrect} of ${overallTotal} answers correct overall.`,
+        )}
+      />
+
       <Card className="border-brand-navy/20 bg-brand-navy/5">
-        <CardHeader>
-          <CardTitle>{tr("Hasil Diagnostic Test", "Diagnostic Test Results")}</CardTitle>
-          <CardDescription>
-            {tr(
-              `${overallCorrect} dari ${overallTotal} jawaban benar secara keseluruhan.`,
-              `${overallCorrect} of ${overallTotal} answers correct overall.`,
-            )}
-          </CardDescription>
-        </CardHeader>
         <CardContent className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             <Badge>
@@ -108,6 +112,6 @@ export default async function DiagnosticResultPage({
       />
 
       <Disclaimer />
-    </div>
+    </PageShell>
   );
 }

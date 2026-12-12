@@ -2,6 +2,40 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 23 — Standarisasi UI/UX: satu bingkai, satu menu, satu pola laman
+
+### Diubah
+
+- **Panel Admin memakai bingkai yang sama dengan area siswa** (`AppShell` dengan
+  `area="admin"`). Baris tombol menu di atas diganti sidebar berkelompok: Ringkasan,
+  Kurikulum, Sistem. Item ber-ikon, ada penanda aktif, dan penghitung langsung untuk
+  Antrean Review dan Laporan Soal. Di ponsel menu admin terbuka sebagai drawer;
+  sebelumnya menu ini patah tiga baris dan tombol keluarnya terpotong.
+- **Menu siswa diberi label grup** (Utama, Belajar, Lab Skill, Ujian, Rencana &
+  Progres, Akun & Info). Sidebar lengket setinggi layar, jadi menu bawah tidak lagi
+  terpotong. "Lainnya" di ponsel memakai menu berkelompok yang sama.
+- **Header baru di semua laman yang memerlukan login**: judul bagian (Grup › Laman),
+  pencarian laman **Ctrl/⌘+K** yang cocok di dua bahasa, bahasa, tema, dan **menu
+  akun** (profil, pindah Area Siswa/Panel Admin, Keluar).
+- **Pola laman seragam**: `PageShell` + `PageHeader` (satu `h1`, deskripsi, aksi,
+  breadcrumb induk) di semua laman siswa dan admin. Tombol "Kembali ke…" di atas
+  laman diganti breadcrumb. Bagian kosong memakai `EmptyState`, angka KPI memakai
+  `StatCard`.
+- **Admin › Konten**: tab per jenis dengan jumlah, filter status, dan pencarian judul/kode
+  (`?jenis=&status=&q=`). Sebelumnya enam kartu bertumpuk berisi ±150 baris. Semua
+  daftar admin kini memakai pola baris yang sama.
+- **Dashboard admin**: kartu "Perlu tindakan" (menunggu review, laporan terbuka,
+  pengguna) dan pintasan yang seluruh kartunya bisa diklik.
+- **Info IELTS dan Privasi tidak lagi "keluar" dari aplikasi**: bagi pengguna yang
+  login, kedua laman ini kini tampil di dalam bingkai aplikasi (sidebar, header, menu
+  bawah) lewat `SiteFrame`. Sebelumnya mengeklik "Info IELTS" di menu membuat semua
+  menu hilang. Pengunjung tanpa login tetap mendapat header publik.
+- Laman publik (landing, Info IELTS, Privasi) memakai `PublicHeader`/`PublicFooter`
+  yang sama. Login, daftar, reset, dan onboarding memakai `CenteredLayout` dengan
+  kontrol bahasa dan tema.
+- Tema: teks antialiased, warna seleksi teks mengikuti brand, menghormati
+  `prefers-reduced-motion`.
+
 ## Fase 22 — Optimasi performa
 
 ### Diubah

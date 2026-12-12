@@ -8,6 +8,7 @@ import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL } from "@/lib/content/labels";
 import { startDiagnosticAction } from "./diagnostic/actions";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function StartHerePage() {
   const user = await requireUser();
@@ -26,18 +27,14 @@ export default async function StartHerePage() {
   ]);
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Mulai dari Sini", "Start Here")}
-        </h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Panduan singkat untuk memulai jalur belajar IELTS Anda di Success IELTS.",
-            "A short guide to starting your IELTS learning path on Success IELTS.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title={tr("Mulai dari Sini", "Start Here")}
+        description={tr(
+          "Panduan singkat untuk memulai jalur belajar IELTS Anda di Success IELTS.",
+          "A short guide to starting your IELTS learning path on Success IELTS.",
+        )}
+      />
 
       {!profile?.onboardingCompletedAt ? (
         <Card className="border-brand-amber/30 bg-brand-amber/5">
@@ -162,6 +159,6 @@ export default async function StartHerePage() {
           />
         </CardContent>
       </Card>
-    </div>
+    </PageShell>
   );
 }

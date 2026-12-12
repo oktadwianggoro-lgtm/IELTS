@@ -16,6 +16,7 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getTr } from "@/lib/i18n/get-tr";
 import { sortQuestionsByCode } from "@/lib/content/sort-questions";
+import { Breadcrumbs, PageShell } from "@/components/layout/page-header";
 
 export default async function LessonPage({
   params,
@@ -88,25 +89,17 @@ export default async function LessonPage({
   }));
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
+    <PageShell>
       <LessonViewTracker lessonCode={lesson.code} />
 
-      <nav
-        aria-label={tr("Lokasi lesson", "Lesson location")}
-        className="text-muted-foreground flex flex-wrap items-center gap-1 text-xs"
-      >
-        <Link href="/materi" className="hover:underline">
-          {tr("Materi", "Materials")}
-        </Link>
-        <span>/</span>
-        <Link href={`/materi/${coursePathCode}`} className="hover:underline">
-          {lesson.module.coursePath.title}
-        </Link>
-        <span>/</span>
-        <Link href={`/materi/${coursePathCode}/${moduleCode}`} className="hover:underline">
-          {lesson.module.title}
-        </Link>
-      </nav>
+      <Breadcrumbs
+        items={[
+          { label: tr("Materi", "Materials"), href: "/materi" },
+          { label: lesson.module.coursePath.title, href: `/materi/${coursePathCode}` },
+          { label: lesson.module.title, href: `/materi/${coursePathCode}/${moduleCode}` },
+          { label: lesson.title },
+        ]}
+      />
 
       {lesson.requires.length > 0 ? (
         <Card className="border-brand-amber/30 bg-brand-amber/5">
@@ -198,6 +191,6 @@ export default async function LessonPage({
           />
         </aside>
       </div>
-    </div>
+    </PageShell>
   );
 }

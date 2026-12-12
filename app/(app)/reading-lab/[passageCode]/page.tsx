@@ -1,7 +1,6 @@
-import Link from "next/link";
+import { FileQuestion } from "lucide-react";
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ReadingPassageWorkspace } from "@/components/reading/reading-passage-workspace";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
@@ -9,6 +8,8 @@ import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/
 import type { QuizQuestionPublic } from "@/components/content/question-input";
 import { getTr } from "@/lib/i18n/get-tr";
 import { sortQuestionsByCode } from "@/lib/content/sort-questions";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function ReadingPassagePage({
   params,
@@ -40,41 +41,29 @@ export default async function ReadingPassagePage({
     }));
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav
-        aria-label={tr("Navigasi halaman", "Breadcrumb")}
-        className="text-muted-foreground flex items-center gap-1 text-xs"
+    <PageShell>
+      <PageHeader
+        breadcrumbs={[{ label: "Reading Lab", href: "/reading-lab" }, { label: passage.title }]}
+        title={passage.title}
       >
-        <Link href="/reading-lab" className="hover:underline">
-          Reading Lab
-        </Link>
-        <span>/</span>
-        <span>{passage.title}</span>
-      </nav>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>{passage.title}</CardTitle>
-        </CardHeader>
-        <CardContent className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-1.5">
           <Badge variant="outline">{READING_EXAM_TYPE_LABEL[passage.examType]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[passage.level]}</Badge>
           <Badge variant="outline">{passage.topic}</Badge>
           <Badge variant="outline">
             {passage.wordCount} {tr("kata", "words")}
           </Badge>
-        </CardContent>
-      </Card>
+        </div>
+      </PageHeader>
 
       {publicQuestions.length === 0 ? (
-        <Card>
-          <CardContent className="text-muted-foreground py-6 text-center text-sm">
-            {tr(
-              "Belum ada soal untuk passage ini.",
-              "There are no questions for this passage yet.",
-            )}
-          </CardContent>
-        </Card>
+        <EmptyState
+          icon={FileQuestion}
+          title={tr(
+            "Belum ada soal untuk passage ini.",
+            "There are no questions for this passage yet.",
+          )}
+        />
       ) : (
         <ReadingPassageWorkspace
           passageCode={passage.code}
@@ -82,6 +71,6 @@ export default async function ReadingPassagePage({
           questions={publicQuestions}
         />
       )}
-    </div>
+    </PageShell>
   );
 }

@@ -1,10 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Disclaimer } from "@/components/disclaimer";
-import { Logo } from "@/components/layout/logo";
-import { getSession } from "@/lib/auth/rbac";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
+import { SiteFrame } from "@/components/layout/site-frame";
 import { getTr } from "@/lib/i18n/get-tr";
 import { intlLocale } from "@/lib/i18n/tr";
 
@@ -24,33 +23,21 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function PrivacyPage() {
-  const session = await getSession();
   const { tr, locale } = await getTr();
   const q = (id: string, en: string) => <>&ldquo;{tr(id, en)}&rdquo;</>;
 
   return (
-    <div className="flex min-h-screen flex-col">
-      <header className="border-border flex h-16 items-center justify-between border-b px-4 sm:px-6">
-        <Logo />
-        <Link
-          href={session?.user ? "/dashboard" : "/register"}
-          className="text-brand-navy text-sm font-medium hover:underline"
+    <SiteFrame>
+      <PageShell className="space-y-8">
+        <PageHeader
+          eyebrow={tr("Privasi", "Privacy")}
+          title={tr("Kebijakan Privasi", "Privacy Policy")}
+          description={tr(
+            "Ringkasan jujur tentang data apa yang benar-benar dikumpulkan aplikasi ini, untuk apa, dan bagaimana Anda mengatur atau menghapusnya sendiri — bukan boilerplate hukum generik.",
+            "An honest summary of what data this app actually collects, why, and how you can manage or delete it yourself — not generic legal boilerplate.",
+          )}
         >
-          {session?.user
-            ? tr("Ke Dashboard", "Go to Dashboard")
-            : tr("Mulai Belajar Gratis", "Start Learning for Free")}
-        </Link>
-      </header>
-
-      <main className="page-container flex-1 space-y-8 px-4 py-10 sm:px-6 lg:px-8">
-        <div>
-          <Badge variant="secondary" className="mb-3">
-            {tr("Privasi", "Privacy")}
-          </Badge>
-          <h1 className="text-3xl font-bold tracking-tight">
-            {tr("Kebijakan Privasi", "Privacy Policy")}
-          </h1>
-          <p className="text-muted-foreground mt-2 text-sm">
+          <p className="text-muted-foreground text-sm">
             {tr("Terakhir diperbarui", "Last updated")}:{" "}
             <time dateTime="2026-12-13">
               {LAST_UPDATED.toLocaleDateString(intlLocale(locale), {
@@ -61,13 +48,7 @@ export default async function PrivacyPage() {
               })}
             </time>
           </p>
-          <p className="text-muted-foreground mt-3 text-sm leading-relaxed">
-            {tr(
-              "Ringkasan jujur tentang data apa yang benar-benar dikumpulkan aplikasi ini, untuk apa, dan bagaimana Anda mengatur atau menghapusnya sendiri — bukan boilerplate hukum generik.",
-              "An honest summary of what data this app actually collects, why, and how you can manage or delete it yourself — not generic legal boilerplate.",
-            )}
-          </p>
-        </div>
+        </PageHeader>
 
         <Disclaimer />
 
@@ -127,7 +108,9 @@ export default async function PrivacyPage() {
 
         <Card>
           <CardHeader>
-            <CardTitle>{tr("Cookie dan penyimpanan browser", "Cookies and browser storage")}</CardTitle>
+            <CardTitle>
+              {tr("Cookie dan penyimpanan browser", "Cookies and browser storage")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm leading-relaxed">
             <p>
@@ -141,7 +124,9 @@ export default async function PrivacyPage() {
 
         <Card>
           <CardHeader>
-            <CardTitle>{tr("Hak Anda atas data sendiri", "Your rights over your own data")}</CardTitle>
+            <CardTitle>
+              {tr("Hak Anda atas data sendiri", "Your rights over your own data")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm leading-relaxed">
             <p>
@@ -156,7 +141,10 @@ export default async function PrivacyPage() {
             </p>
             <ul className="list-disc space-y-1 pl-5">
               <li>
-                {tr("Nonaktifkan analitik kapan saja lewat sakelar", "Turn analytics off at any time with the")}{" "}
+                {tr(
+                  "Nonaktifkan analitik kapan saja lewat sakelar",
+                  "Turn analytics off at any time with the",
+                )}{" "}
                 {q("Analitik penggunaan", "Usage analytics")}
                 {tr(".", " switch.")}
               </li>
@@ -169,7 +157,10 @@ export default async function PrivacyPage() {
                 {tr(".", " switch.")}
               </li>
               <li>
-                {tr("Hapus akun secara permanen lewat tombol", "Permanently delete your account with the")}{" "}
+                {tr(
+                  "Hapus akun secara permanen lewat tombol",
+                  "Permanently delete your account with the",
+                )}{" "}
                 {q("Hapus Akun", "Delete Account")}{" "}
                 {tr(
                   "— menghapus data akun dan data belajar Anda. Event analitik yang sudah tercatat dianonimkan (tautan ke akun Anda diputus), bukan ikut terhapus, supaya statistik agregat yang sudah ada tetap akurat untuk pengguna lain.",
@@ -195,14 +186,7 @@ export default async function PrivacyPage() {
         </Card>
 
         <Disclaimer />
-      </main>
-
-      <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-xs sm:px-6">
-        © {new Date().getFullYear()} Success IELTS ·{" "}
-        <Link href="/info-ielts" className="underline underline-offset-2">
-          Info IELTS
-        </Link>
-      </footer>
-    </div>
+      </PageShell>
+    </SiteFrame>
   );
 }

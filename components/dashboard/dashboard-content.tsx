@@ -24,6 +24,7 @@ import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 import { intlLocale } from "@/lib/i18n/tr";
 import { achievementText } from "@/lib/gamification/catalog";
 import { cn } from "@/lib/utils";
+import { PageShell } from "@/components/layout/page-header";
 
 const ACHIEVEMENT_ICONS: Record<string, LucideIcon> = {
   Compass,
@@ -103,7 +104,7 @@ export function DashboardContent({
   const tr = useTr();
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
+    <PageShell>
       {notifications.length > 0 ? (
         <div className="space-y-2">
           {notifications.map((n) => (
@@ -125,9 +126,9 @@ export function DashboardContent({
 
       <Card className="border-brand-navy/20 bg-brand-navy/5">
         <CardHeader>
-          <CardTitle className="text-xl">
+          <h1 className="text-xl font-semibold tracking-tight text-balance sm:text-2xl">
             {userName ? tr(`Halo, ${userName}!`, `Hi, ${userName}!`) : t.dashboard.welcomeTitle}
-          </CardTitle>
+          </h1>
         </CardHeader>
         <CardContent className="space-y-4">
           <p className="text-muted-foreground text-sm">{t.dashboard.welcomeBody}</p>
@@ -184,7 +185,7 @@ export function DashboardContent({
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
         <Card>
-          <CardHeader className="flex-row items-center gap-2 space-y-0">
+          <CardHeader className="flex items-center gap-2">
             <Flame
               className={cn(
                 "h-4 w-4",
@@ -208,7 +209,7 @@ export function DashboardContent({
         </Card>
 
         <Card>
-          <CardHeader className="flex-row items-center gap-2 space-y-0">
+          <CardHeader className="flex items-center gap-2">
             <Trophy className="text-muted-foreground h-4 w-4" aria-hidden />
             <CardTitle className="text-sm font-medium">Level {xp.level}</CardTitle>
           </CardHeader>
@@ -226,7 +227,7 @@ export function DashboardContent({
         </Card>
 
         <Card>
-          <CardHeader className="flex-row items-center gap-2 space-y-0">
+          <CardHeader className="flex items-center gap-2">
             <CalendarDays className="text-muted-foreground h-4 w-4" aria-hidden />
             <CardTitle className="text-sm font-medium">{t.dashboard.todayPlanTitle}</CardTitle>
           </CardHeader>
@@ -257,7 +258,7 @@ export function DashboardContent({
 
       <div className="grid gap-4 lg:grid-cols-2">
         <Card>
-          <CardHeader className="flex-row items-center gap-2 space-y-0">
+          <CardHeader className="flex items-center gap-2">
             <TrendingUp className="text-muted-foreground h-4 w-4" aria-hidden />
             <CardTitle className="text-sm font-medium">{t.dashboard.progressTitle}</CardTitle>
           </CardHeader>
@@ -277,7 +278,7 @@ export function DashboardContent({
         </Card>
 
         <Card>
-          <CardHeader className="flex-row items-center gap-2 space-y-0">
+          <CardHeader className="flex items-center gap-2">
             <Activity className="text-muted-foreground h-4 w-4" aria-hidden />
             <CardTitle className="text-sm font-medium">{t.dashboard.activityTitle}</CardTitle>
           </CardHeader>
@@ -390,6 +391,6 @@ export function DashboardContent({
           </Card>
         ) : null}
       </div>
-    </div>
+    </PageShell>
   );
 }

@@ -1,12 +1,11 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { WritingTaskWorkspace } from "@/components/writing/writing-task-workspace";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, WRITING_TASK_TYPE_LABEL } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function WritingTaskPage({
   params,
@@ -37,23 +36,12 @@ export default async function WritingTaskPage({
   const revealed = latestSubmission?.status === "SUBMITTED";
 
   return (
-    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav
-        aria-label={tr("Navigasi halaman", "Breadcrumb")}
-        className="text-muted-foreground flex items-center gap-1 text-xs"
+    <PageShell width="narrow">
+      <PageHeader
+        breadcrumbs={[{ label: "Writing Lab", href: "/writing-lab" }, { label: task.title }]}
+        title={task.title}
       >
-        <Link href="/writing-lab" className="hover:underline">
-          Writing Lab
-        </Link>
-        <span>/</span>
-        <span>{task.title}</span>
-      </nav>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>{task.title}</CardTitle>
-        </CardHeader>
-        <CardContent className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-1.5">
           <Badge variant="outline">{WRITING_TASK_TYPE_LABEL[task.taskType]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[task.level]}</Badge>
           <Badge variant="outline">
@@ -62,8 +50,8 @@ export default async function WritingTaskPage({
           <Badge variant="outline">
             {task.suggestedMinutes} {tr("menit", "min")}
           </Badge>
-        </CardContent>
-      </Card>
+        </div>
+      </PageHeader>
 
       <WritingTaskWorkspace
         taskCode={task.code}
@@ -87,6 +75,6 @@ export default async function WritingTaskPage({
         revealedSampleAnswer={revealed ? task.sampleAnswer : null}
         revealedChecklist={revealed ? (task.checklistItems as string[]) : null}
       />
-    </div>
+    </PageShell>
   );
 }

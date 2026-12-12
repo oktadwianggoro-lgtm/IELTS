@@ -15,6 +15,7 @@ import {
   pathForTargetBand,
   percent,
 } from "@/lib/learning-path/data";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Jalur Belajar / Learning Path" };
 
@@ -79,18 +80,14 @@ export default async function LearningPathPage() {
         : tr("Belum ditentukan", "Not decided yet");
 
   return (
-    <div className="page-container space-y-8 p-4 sm:p-6 lg:p-8">
-      <header>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Jalur Belajar", "Learning Path")}
-        </h1>
-        <p className="text-muted-foreground mt-1 max-w-3xl text-sm">
-          {tr(
-            "Peta perjalanan Anda dari dasar hingga Band 9. Setiap langkah berisi enam keterampilan (Grammar, Vocabulary, Listening, Reading, Writing, Speaking) yang disusun mengikuti level CEFR dan format resmi IELTS.",
-            "Your journey from the basics to Band 9. Every step covers six skills (Grammar, Vocabulary, Listening, Reading, Writing, Speaking), organised by CEFR level and the official IELTS format.",
-          )}
-        </p>
-      </header>
+    <PageShell className="space-y-8">
+      <PageHeader
+        title={tr("Jalur Belajar", "Learning Path")}
+        description={tr(
+          "Peta perjalanan Anda dari dasar hingga Band 9. Setiap langkah berisi enam keterampilan (Grammar, Vocabulary, Listening, Reading, Writing, Speaking) yang disusun mengikuti level CEFR dan format resmi IELTS.",
+          "Your journey from the basics to Band 9. Every step covers six skills (Grammar, Vocabulary, Listening, Reading, Writing, Speaking), organised by CEFR level and the official IELTS format.",
+        )}
+      />
 
       {/* Personal summary */}
       <section className="grid gap-3 md:grid-cols-3">
@@ -342,6 +339,6 @@ export default async function LearningPathPage() {
           </div>
         </section>
       ) : null}
-    </div>
+    </PageShell>
   );
 }

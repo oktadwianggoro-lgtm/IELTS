@@ -10,11 +10,12 @@ import {
 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { cn } from "@/lib/utils";
 import { getTr } from "@/lib/i18n/get-tr";
+import { EmptyState } from "@/components/ui/empty-state";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function ModulePage({
   params,
@@ -57,34 +58,26 @@ export default async function ModulePage({
   const pct = mod.lessons.length ? Math.round((doneCount / mod.lessons.length) * 100) : 0;
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <Button
-          render={
-            <Link href={`/materi/${coursePathCode}`}>
-              {tr("Kembali ke", "Back to")} {mod.coursePath.title}
-            </Link>
-          }
-          variant="ghost"
-          size="sm"
-        />
-        <h1 className="mt-2 text-2xl font-semibold tracking-tight">{mod.title}</h1>
-        <p className="text-muted-foreground mt-1 text-sm">{mod.description}</p>
-      </div>
+    <PageShell>
+      <PageHeader
+        breadcrumbs={[
+          { label: tr("Materi", "Materials"), href: "/materi" },
+          { label: mod.coursePath.title, href: `/materi/${coursePathCode}` },
+          { label: mod.title },
+        ]}
+        title={mod.title}
+        description={mod.description}
+      />
 
       {mod.lessons.length === 0 ? (
-        <Card>
-          <CardContent className="flex flex-col items-center gap-3 py-10 text-center">
-            <Construction className="text-muted-foreground h-8 w-8" aria-hidden />
-            <p className="text-sm font-medium">{tr("Segera tersedia", "Coming soon")}</p>
-            <p className="text-muted-foreground max-w-sm text-sm">
-              {tr(
-                "Lesson untuk modul ini sedang disiapkan dan ditinjau. Sementara itu, lanjutkan ke modul lain di jalur ini.",
-                "Lessons for this module are being prepared and reviewed. In the meantime, continue with another module in this path.",
-              )}
-            </p>
-          </CardContent>
-        </Card>
+        <EmptyState
+          icon={Construction}
+          title={tr("Segera tersedia", "Coming soon")}
+          description={tr(
+            "Lesson untuk modul ini sedang disiapkan dan ditinjau. Sementara itu, lanjutkan ke modul lain di jalur ini.",
+            "Lessons for this module are being prepared and reviewed. In the meantime, continue with another module in this path.",
+          )}
+        />
       ) : (
         <div className="space-y-4">
           <div className="space-y-1.5">
@@ -200,6 +193,6 @@ export default async function ModulePage({
           variant="outline"
         />
       )}
-    </div>
+    </PageShell>
   );
 }

@@ -50,10 +50,10 @@ export function UserRoleRow({
   }
 
   return (
-    <div className="border-border flex flex-wrap items-center justify-between gap-2 border-b py-2 text-sm last:border-0">
-      <div>
-        <p className="font-medium">{user.name ?? "—"}</p>
-        <p className="text-muted-foreground text-xs">{user.email}</p>
+    <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
+      <div className="min-w-0">
+        <p className="truncate font-medium">{user.name ?? "—"}</p>
+        <p className="text-muted-foreground truncate text-xs">{user.email}</p>
         {error ? <p className="text-destructive text-xs">{error}</p> : null}
       </div>
       <div className="flex items-center gap-2">
@@ -63,7 +63,9 @@ export function UserRoleRow({
           </Badge>
         ) : null}
         {isSelf ? (
-          <Badge variant="secondary">{ROLE_LABEL[role]} ({tr("Anda", "you")})</Badge>
+          <Badge variant="secondary">
+            {ROLE_LABEL[role]} ({tr("Anda", "you")})
+          </Badge>
         ) : (
           <Select value={role} onValueChange={handleChange} disabled={saving}>
             <SelectTrigger className="w-32">
