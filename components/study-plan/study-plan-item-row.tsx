@@ -6,6 +6,7 @@ import { Check } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { markStudyPlanItemDoneAction } from "@/app/(app)/rencana-belajar/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function StudyPlanItemRow({
   itemId,
@@ -24,6 +25,7 @@ export function StudyPlanItemRow({
   reason: string | null;
   status: "PENDING" | "DONE" | "SKIPPED";
 }) {
+  const tr = useTr();
   const [pending, startTransition] = useTransition();
   const done = status === "DONE";
 
@@ -35,7 +37,9 @@ export function StudyPlanItemRow({
         </Link>
         <div className="text-muted-foreground mt-1 flex flex-wrap items-center gap-1.5 text-xs">
           <Badge variant="outline">{skillLabel}</Badge>
-          <span>{estimatedMinutes} menit</span>
+          <span>
+            {estimatedMinutes} {tr("menit", "min")}
+          </span>
           {reason ? <span>· {reason}</span> : null}
         </div>
       </div>
@@ -47,7 +51,7 @@ export function StudyPlanItemRow({
         onClick={() => startTransition(() => markStudyPlanItemDoneAction(itemId))}
       >
         <Check className="h-4 w-4" />
-        {done ? "Selesai" : "Tandai"}
+        {done ? tr("Selesai", "Done") : tr("Tandai", "Mark done")}
       </Button>
     </div>
   );

@@ -5,6 +5,8 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { estimateDiagnostic, type AnsweredQuestion } from "@/lib/diagnostic/estimate";
 import { gradeAnswer } from "@/lib/content/grade-answer";
+import { getTr } from "@/lib/i18n/get-tr";
+import { sortQuestionsByCode } from "@/lib/content/sort-questions";
 
 const QUESTIONS_PER_GROUP = 2;
 
@@ -21,7 +23,8 @@ export async function sampleDiagnosticQuestions() {
   });
 
   const groups = new Map<string, typeof published>();
-  for (const q of published) {
+  // Natural order (Q2 before Q10) — the text sort above is only a tiebreak.
+  for (const q of sortQuestionsByCode(published)) {
     const key = `${q.skill}:${q.level}`;
     const group = groups.get(key) ?? [];
     group.push(q);
@@ -53,7 +56,10 @@ export async function submitDiagnosticAction(
 
   const result = await prisma.diagnosticResult.findUnique({ where: { id: resultId } });
   if (!result || result.userId !== user.id) {
-    return { error: "Sesi diagnostic test tidak ditemukan." };
+    const { tr } = await getTr();
+    return {
+      error: tr("Sesi diagnostic test tidak ditemukan.", "Diagnostic test session not found."),
+    };
   }
   if (result.status === "COMPLETED") {
     redirect(`/mulai-dari-sini/diagnostic/${resultId}/hasil`);

@@ -9,11 +9,13 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { generateStudyPlanAction } from "../actions";
+import { getTr } from "@/lib/i18n/get-tr";
+import type { Tr } from "@/lib/i18n/tr";
 
-function confidenceLabel(confidence: number): string {
-  if (confidence < 0.25) return "Rendah";
-  if (confidence < 0.45) return "Sedang-rendah";
-  return "Sedang";
+function confidenceLabel(confidence: number, tr: Tr): string {
+  if (confidence < 0.25) return tr("Rendah", "Low");
+  if (confidence < 0.45) return tr("Sedang-rendah", "Low-moderate");
+  return tr("Sedang", "Moderate");
 }
 
 export default async function DiagnosticResultPage({
@@ -22,6 +24,7 @@ export default async function DiagnosticResultPage({
   params: Promise<{ resultId: string }>;
 }) {
   const user = await requireUser();
+  const { tr } = await getTr();
   const { resultId } = await params;
 
   const result = await prisma.diagnosticResult.findUnique({
@@ -43,33 +46,39 @@ export default async function DiagnosticResultPage({
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <Card className="border-brand-navy/20 bg-brand-navy/5">
         <CardHeader>
-          <CardTitle>Hasil Diagnostic Test</CardTitle>
+          <CardTitle>{tr("Hasil Diagnostic Test", "Diagnostic Test Results")}</CardTitle>
           <CardDescription>
-            {overallCorrect} dari {overallTotal} jawaban benar secara keseluruhan.
+            {tr(
+              `${overallCorrect} dari ${overallTotal} jawaban benar secara keseluruhan.`,
+              `${overallCorrect} of ${overallTotal} answers correct overall.`,
+            )}
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">
           <div className="flex flex-wrap items-center gap-2">
             <Badge>
-              Estimasi level:{" "}
+              {tr("Estimasi level", "Estimated level")}:{" "}
               {result.estimatedLevel ? PEDAGOGICAL_LEVEL_LABEL[result.estimatedLevel] : "-"}
             </Badge>
             <Badge variant="outline">
-              Keyakinan: {confidenceLabel(result.confidence ?? 0)} (
+              {tr("Keyakinan", "Confidence")}: {confidenceLabel(result.confidence ?? 0, tr)} (
               {Math.round((result.confidence ?? 0) * 100)}%)
             </Badge>
           </div>
           <p className="text-muted-foreground text-sm">
-            Estimasi ini didasarkan pada {overallTotal} soal dari bank soal yang tersedia saat ini
-            dan akan semakin akurat seiring bertambahnya konten dan aktivitas belajar Anda. Ini{" "}
-            <strong>bukan</strong> skor resmi IELTS.
+            {tr(
+              `Estimasi ini didasarkan pada ${overallTotal} soal dari bank soal yang tersedia saat ini dan akan semakin akurat seiring bertambahnya konten dan aktivitas belajar Anda. Ini`,
+              `This estimate is based on ${overallTotal} questions from the current question bank and will become more accurate as content and your study activity grow. It is`,
+            )}{" "}
+            <strong>{tr("bukan", "not")}</strong>{" "}
+            {tr("skor resmi IELTS.", "an official IELTS score.")}
           </p>
         </CardContent>
       </Card>
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">Hasil per Skill</CardTitle>
+          <CardTitle className="text-base">{tr("Hasil per Skill", "Results by Skill")}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3">
           {result.skillEstimates.map((s) => (
@@ -88,12 +97,12 @@ export default async function DiagnosticResultPage({
 
       <form action={onGeneratePlan}>
         <Button type="submit" size="lg" className="w-full">
-          Buat Rencana Belajar Saya
+          {tr("Buat Rencana Belajar Saya", "Create My Study Plan")}
         </Button>
       </form>
 
       <Button
-        render={<Link href="/dashboard">Kembali ke Beranda</Link>}
+        render={<Link href="/dashboard">{tr("Kembali ke Beranda", "Back to Home")}</Link>}
         variant="outline"
         className="w-full"
       />

@@ -16,6 +16,7 @@ import {
 } from "@/app/(app)/reading-lab/[passageCode]/actions";
 import { cn } from "@/lib/utils";
 import { countWords as wordCount } from "@/lib/content/word-count";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 const TIME_BUDGET_SECONDS = 20 * 60;
 
@@ -67,7 +68,9 @@ export function ReadingPassageWorkspace({
   // localStorage here (rather than via setState inside an effect) avoids
   // the cascading-render lint rule and matches React's own recommended
   // pattern for hydrating state from an external synchronous source.
+  const tr = useTr();
   const [answers, setAnswers] = useState<Record<string, string>>(() => loadDraft(passageCode));
+  const [error, setError] = useState<string | null>(null);
   const [flagged, setFlagged] = useState<Set<string>>(new Set());
   const [highlighted, setHighlighted] = useState<Set<string>>(new Set());
   const [results, setResults] = useState<Results | null>(null);
@@ -123,7 +126,11 @@ export function ReadingPassageWorkspace({
     setPending(true);
     checkReadingAnswersAction(passageCode, payload, timeSpentMs)
       .then((result) => {
-        if ("error" in result) return;
+        if ("error" in result) {
+          setError(result.error);
+          return;
+        }
+        setError(null);
         setResults(result.results);
         clearDraft(passageCode);
       })
@@ -149,7 +156,10 @@ export function ReadingPassageWorkspace({
                   answered ? "border-brand-navy bg-brand-navy/10" : "border-border",
                   isFlagged && "border-brand-amber",
                 )}
-                aria-label={`Ke soal ${i + 1}${isFlagged ? " (ditandai)" : ""}`}
+                aria-label={
+                  tr(`Ke soal ${i + 1}`, `Go to question ${i + 1}`) +
+                  (isFlagged ? tr(" (ditandai)", " (flagged)") : "")
+                }
               >
                 {i + 1}
                 {isFlagged ? (
@@ -160,6 +170,8 @@ export function ReadingPassageWorkspace({
           })}
         </div>
         <span
+          role="timer"
+          aria-label={tr("Sisa waktu yang disarankan", "Suggested time remaining")}
           className={cn(
             "text-sm font-medium tabular-nums",
             secondsLeft < 120 && "text-destructive",
@@ -188,7 +200,10 @@ export function ReadingPassageWorkspace({
               </p>
             ))}
             <p className="text-muted-foreground text-xs">
-              Klik paragraf untuk menandai (highlight) bagian yang penting.
+              {tr(
+                "Klik paragraf untuk menandai (highlight) bagian yang penting.",
+                "Click a paragraph to highlight the important parts.",
+              )}
             </p>
           </CardContent>
         </Card>
@@ -215,7 +230,7 @@ export function ReadingPassageWorkspace({
                       {q.wordLimit ? (
                         <span className="text-muted-foreground font-normal">
                           {" "}
-                          (maks. {q.wordLimit} kata)
+                          ({tr("maks.", "max.")} {q.wordLimit} {tr("kata", "words")})
                         </span>
                       ) : null}
                     </span>
@@ -223,10 +238,13 @@ export function ReadingPassageWorkspace({
                       result.correct ? (
                         <CheckCircle2
                           className="text-success h-4 w-4 shrink-0"
-                          aria-label="Benar"
+                          aria-label={tr("Benar", "Correct")}
                         />
                       ) : (
-                        <XCircle className="text-destructive h-4 w-4 shrink-0" aria-label="Salah" />
+                        <XCircle
+                          className="text-destructive h-4 w-4 shrink-0"
+                          aria-label={tr("Salah", "Incorrect")}
+                        />
                       )
                     ) : (
                       <Button
@@ -238,7 +256,7 @@ export function ReadingPassageWorkspace({
                           flagged.has(q.code) && "text-brand-amber",
                         )}
                         onClick={() => toggleFlag(q.code)}
-                        aria-label="Tandai untuk ditinjau"
+                        aria-label={tr("Tandai untuk ditinjau", "Flag for review")}
                       >
                         <Flag className="h-4 w-4" />
                       </Button>
@@ -261,7 +279,8 @@ export function ReadingPassageWorkspace({
                         overLimit ? "text-destructive" : "text-muted-foreground",
                       )}
                     >
-                      {wc} / {q.wordLimit} kata{overLimit ? " — melebihi batas kata" : ""}
+                      {wc} / {q.wordLimit} {tr("kata", "words")}
+                      {overLimit ? tr(" — melebihi batas kata", " — over the word limit") : ""}
                     </p>
                   ) : null}
                   {result ? (
@@ -269,7 +288,8 @@ export function ReadingPassageWorkspace({
                       <p className="text-muted-foreground">{result.explanation}</p>
                       {result.evidence ? (
                         <p className="text-muted-foreground">
-                          <span className="font-medium">Bukti:</span> {result.evidence}
+                          <span className="font-medium">{tr("Bukti:", "Evidence:")}</span>{" "}
+                          {result.evidence}
                         </p>
                       ) : null}
                       <ReportQuestionButton questionCode={q.code} />
@@ -282,13 +302,19 @@ export function ReadingPassageWorkspace({
         </div>
       </div>
 
+      {error ? (
+        <p role="alert" className="text-destructive text-sm">
+          {error}
+        </p>
+      ) : null}
+
       {!locked ? (
         <Button type="button" onClick={handleSubmit} disabled={!allAnswered || pending}>
-          {pending ? "Memeriksa..." : "Periksa Jawaban"}
+          {pending ? tr("Memeriksa...", "Checking...") : tr("Periksa Jawaban", "Check answers")}
         </Button>
       ) : (
         <p className="text-muted-foreground text-sm">
-          {correctCount} / {questions.length} benar.
+          {correctCount} / {questions.length} {tr("benar", "correct")}.
         </p>
       )}
     </div>

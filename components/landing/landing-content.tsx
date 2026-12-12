@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { BarChart3, Compass, ShieldCheck } from "lucide-react";
+import { BarChart3, Compass, Languages, ShieldCheck, Timer } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -9,10 +9,11 @@ import { Disclaimer } from "@/components/disclaimer";
 import { LanguageToggle } from "@/components/language-toggle";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Logo } from "@/components/layout/logo";
-import { useLocale } from "@/lib/i18n/locale-provider";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 
 export function LandingContent() {
   const { t } = useLocale();
+  const tr = useTr();
 
   return (
     <div className="flex min-h-screen flex-col">
@@ -21,6 +22,17 @@ export function LandingContent() {
         <div className="flex items-center gap-2">
           <LanguageToggle label={t.common.language} />
           <ThemeToggle label={t.common.theme} />
+          <Button
+            render={<Link href="/login" />}
+            variant="ghost"
+            size="sm"
+            className="hidden sm:inline-flex"
+          >
+            {tr("Masuk", "Log in")}
+          </Button>
+          <Button render={<Link href="/register" />} size="sm">
+            {tr("Daftar", "Sign up")}
+          </Button>
         </div>
       </header>
 
@@ -36,13 +48,19 @@ export function LandingContent() {
             {t.landing.heroBody}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Button render={<Link href="/dashboard">{t.landing.ctaPrimary}</Link>} size="lg" />
+            <Button render={<Link href="/register">{t.landing.ctaPrimary}</Link>} size="lg" />
             <Button
               render={<Link href="/info-ielts">{t.landing.ctaSecondary}</Link>}
               size="lg"
               variant="outline"
             />
           </div>
+          <p className="text-muted-foreground mt-4 text-sm">
+            {tr("Sudah punya akun?", "Already have an account?")}{" "}
+            <Link href="/login" className="text-link-accent font-medium underline underline-offset-2">
+              {tr("Masuk", "Log in")}
+            </Link>
+          </p>
         </section>
 
         <section className="page-container px-4 py-12 sm:px-6 lg:px-8">
@@ -90,6 +108,42 @@ export function LandingContent() {
                 <p className="text-muted-foreground text-sm">{t.landing.honestyBody}</p>
               </CardContent>
             </Card>
+            <Card>
+              <CardHeader className="flex-row items-center gap-3 space-y-0">
+                <span className="bg-brand-navy/10 text-brand-navy flex h-10 w-10 items-center justify-center rounded-full">
+                  <Timer className="h-5 w-5" aria-hidden />
+                </span>
+                <CardTitle className="text-lg">
+                  {tr("Tryout bergaya ujian asli", "Exam-style mock tests")}
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-sm">
+                  {tr(
+                    "Mode ujian dengan timer mengikuti format resmi IELTS, lalu estimasi band dari tabel konversi skor mentah.",
+                    "Timed exam mode that follows the official IELTS format, with a band estimate from a raw-score conversion table.",
+                  )}
+                </p>
+              </CardContent>
+            </Card>
+            <Card>
+              <CardHeader className="flex-row items-center gap-3 space-y-0">
+                <span className="bg-brand-teal/10 text-brand-teal flex h-10 w-10 items-center justify-center rounded-full">
+                  <Languages className="h-5 w-5" aria-hidden />
+                </span>
+                <CardTitle className="text-lg">
+                  {tr("Dua bahasa: Indonesia & Inggris", "Bilingual: Indonesian & English")}
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-muted-foreground text-sm">
+                  {tr(
+                    "Tampilan bisa diganti ke Bahasa Indonesia atau English kapan saja. Penjelasan materi berbahasa Indonesia, soal dan teks latihan berbahasa Inggris seperti ujian aslinya.",
+                    "Switch the interface between Indonesian and English at any time. Lesson explanations are in Indonesian; questions and practice texts are in English, as in the real test.",
+                  )}
+                </p>
+              </CardContent>
+            </Card>
           </div>
         </section>
 
@@ -103,8 +157,12 @@ export function LandingContent() {
 
       <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-xs sm:px-6">
         © {new Date().getFullYear()} Success IELTS ·{" "}
+        <Link href="/info-ielts" className="underline underline-offset-2">
+          {t.nav.infoIelts}
+        </Link>{" "}
+        ·{" "}
         <Link href="/privasi" className="underline underline-offset-2">
-          Kebijakan Privasi
+          {tr("Kebijakan Privasi", "Privacy Policy")}
         </Link>
       </footer>
     </div>

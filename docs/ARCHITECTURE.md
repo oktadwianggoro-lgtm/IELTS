@@ -132,21 +132,30 @@ fitur jadi, tapi juga hindari tombol/menu yang tidak mengarah ke mana pun.
 
 ## 6. Internasionalisasi (i18n)
 
-Pendekatan Fase 0 sengaja sederhana (bukan `next-intl` penuh) karena cakupan teks
-masih kecil (chrome aplikasi + landing + dashboard shell):
+Seluruh tampilan aplikasi tersedia dalam **Bahasa Indonesia (default) dan English**.
 
-- `lib/i18n/dictionary.ts` — dictionary statis `id`/`en`, default `id`.
-- Preferensi disimpan di cookie `locale` (bukan hanya `localStorage`) supaya bisa
-  dibaca di server component (`getServerLocale()`) untuk `<html lang>` yang benar
-  sejak render pertama, dan juga tersedia di client lewat `LocaleProvider`.
-- `useLocale()` dipakai di client component yang butuh teks terjemahan.
-
-**Keterbatasan yang diketahui:** karena ini bukan middleware-based i18n routing,
-mengganti bahasa tidak mengubah URL (`/en/...`) dan konten yang di-render di server
-(selain `<html lang>` awal) butuh refresh untuk ikut berubah sampai semua halaman
-berupa client component atau memakai `getServerLocale()` sendiri. Ini cukup untuk
-fondasi; dipertimbangkan ulang jika volume konten bilingual membesar signifikan di
-fase konten (Fase 3–4).
+- Preferensi disimpan di cookie `locale` (`id`/`en`), dibaca di server lewat
+  `getServerLocale()` dan di client lewat `LocaleProvider`.
+- **Teks UI ditulis berdampingan** di tempat ia dipakai: `tr("Materi", "Materials")`.
+  Server component/server action: `const { tr, locale } = await getTr()`
+  (`lib/i18n/get-tr.ts`). Client component: `const tr = useTr()`
+  (`lib/i18n/locale-provider.tsx`); `useTrOptional()` untuk primitive UI yang
+  dirender di unit test tanpa provider. Dua bahasa satu halaman tidak bisa
+  saling tertinggal, dan menambah teks cukup satu edit.
+- `lib/i18n/dictionary.ts` (kunci `t.nav.*`, `t.landing.*`, dst.) tetap dipakai
+  untuk navigasi dan landing; teks baru memakai `tr()`.
+- Tanggal/angka: `intlLocale(locale)` (`en-GB` / `id-ID`).
+- Label enum: `getLabels(locale)` / `label(map, key, locale)` di
+  `lib/content/labels.ts`; pencapaian: `achievementText(code, locale, fallback)`;
+  alasan rencana belajar yang tersimpan di DB diterjemahkan saat render
+  (`localizePlanReason`); email memakai `locale` pengguna.
+- Mengganti bahasa memanggil `router.refresh()`, sehingga server component ikut
+  dirender ulang tanpa reload. Pengecualian: landing (`force-static`, D-045)
+  dikoreksi di client saat mount.
+- **Isi materi tetap satu bahasa (keputusan produk, Desember 2026):** penjelasan,
+  strategi, dan pembahasan lesson berbahasa Indonesia untuk pengguna di
+  Indonesia; materi ujian (passage, transkrip, soal, model answer) berbahasa
+  Inggris seperti tes aslinya. Skema DB tidak punya kolom dua bahasa.
 
 ## 7. Yang sengaja BELUM dibangun di Fase 0
 

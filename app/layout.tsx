@@ -17,15 +17,20 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"),
-  title: {
-    default: "Success IELTS",
-    template: "%s | Success IELTS",
-  },
-  description:
-    "Success IELTS adalah platform belajar IELTS independen dari dasar hingga mahir: Listening, Reading, Writing, Speaking, Grammar, dan Vocabulary dalam satu jalur belajar.",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const locale = await getServerLocale();
+  return {
+    metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000"),
+    title: {
+      default: "Success IELTS",
+      template: "%s | Success IELTS",
+    },
+    description:
+      locale === "en"
+        ? "Success IELTS is an independent IELTS learning platform from the basics to mastery: Listening, Reading, Writing, Speaking, Grammar, and Vocabulary in one learning path."
+        : "Success IELTS adalah platform belajar IELTS independen dari dasar hingga mahir: Listening, Reading, Writing, Speaking, Grammar, dan Vocabulary dalam satu jalur belajar.",
+  };
+}
 
 export const viewport: Viewport = {
   themeColor: "#1e3a6b",

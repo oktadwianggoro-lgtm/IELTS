@@ -5,6 +5,7 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { generateStudyPlan, type CandidateLesson } from "@/lib/study-plan/generate";
 import { resolvePlanHorizonDays } from "@/lib/study-plan/days-until";
+import { getTr } from "@/lib/i18n/get-tr";
 import type { DailyStudyMinutes } from "@prisma/client";
 
 const DAILY_MINUTES: Record<DailyStudyMinutes, number> = {
@@ -25,7 +26,10 @@ export async function generateStudyPlanAction(
     include: { skillEstimates: true },
   });
   if (!result || result.userId !== user.id || result.status !== "COMPLETED") {
-    return { error: "Diagnostic test belum selesai." };
+    const { tr } = await getTr();
+    return {
+      error: tr("Diagnostic test belum selesai.", "The diagnostic test isn't finished yet."),
+    };
   }
 
   const [profile, preference, lessons, progress] = await Promise.all([

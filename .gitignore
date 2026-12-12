@@ -57,3 +57,6 @@ next-env.d.ts
 # Prisma generated client (regenerate with `npx prisma generate`)
 /generated/
 
+
+# database lokal (PostgreSQL per-proyek, dibuat oleh Jalankan-Aplikasi.bat)
+/.local/

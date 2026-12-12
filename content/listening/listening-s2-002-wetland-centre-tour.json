@@ -183,6 +183,21 @@
       "evidence": "Guide: \"Members get free entry all year round, a quarterly magazine, and a ten percent discount in our shop.\"",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "LISTENING-S2-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "wordLimit": 2,
+      "prompt": {
+        "text": "Membership application forms are available at the ____.",
+        "instructions": "Tulis TIDAK LEBIH DARI DUA KATA."
+      },
+      "answerKey": "information desk",
+      "explanation": "Kalimat terakhir tentang keanggotaan: \"You'll find application forms at the information desk.\" Jangan tertukar dengan \"shop\" (tempat diskon anggota dan tempat membeli pakan burung) atau \"café\" (titik kumpul guided walk). Information desk juga tempat mendaftar guided walk, jadi tempat ini disebut dua kali dalam rekaman.",
+      "evidence": "Guide: \"You'll find application forms at the information desk.\"",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
     }
   ]
 }

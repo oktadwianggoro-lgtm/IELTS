@@ -2,7 +2,13 @@ import "dotenv/config";
 import { test, expect } from "@playwright/test";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { registerAndLandOnDashboard, uniqueEmail, register, skipOnboarding } from "./helpers";
+import {
+  registerAndLandOnDashboard,
+  uniqueEmail,
+  register,
+  skipOnboarding,
+  signOut,
+} from "./helpers";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -46,7 +52,9 @@ test.describe("Privacy page", () => {
   }) => {
     await page.goto("/privasi");
     await expect(page).toHaveURL(/\/privasi$/);
-    await expect(page.getByText(/bukan penyelenggara atau mitra resmi IELTS/i).first()).toBeVisible();
+    await expect(
+      page.getByText(/bukan penyelenggara atau mitra resmi IELTS/i).first(),
+    ).toBeVisible();
     await expect(page.getByText(/Analitik penggunaan/).first()).toBeVisible();
     await expect(page.getByText(/Hapus Akun/i).first()).toBeVisible();
   });
@@ -91,6 +99,8 @@ test.describe("Admin analytics", () => {
     await prisma.user.update({ where: { email }, data: { role: "ADMIN" } });
 
     // Role takes effect on next sign-in.
+    // /login now redirects signed-in users to /dashboard, so sign out first.
+    await signOut(page);
     await page.goto("/login");
     await page.getByLabel("Email").fill(email);
     await page.getByLabel("Password").fill("Password123");

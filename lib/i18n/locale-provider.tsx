@@ -1,7 +1,9 @@
 "use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { LOCALE_COOKIE, dictionary, locales, type Dictionary, type Locale } from "./dictionary";
+import { makeTr, type Tr } from "./tr";
 
 function readLocaleCookie(): Locale | null {
   const match = document.cookie.match(new RegExp(`(?:^|; )${LOCALE_COOKIE}=([^;]+)`));
@@ -46,10 +48,17 @@ export function LocaleProvider({
     // eslint-disable-next-line react-hooks/exhaustive-deps -- run once on mount only
   }, []);
 
-  const setLocale = useCallback((next: Locale) => {
-    setLocaleState(next);
-    persistLocale(next);
-  }, []);
+  const router = useRouter();
+  const setLocale = useCallback(
+    (next: Locale) => {
+      setLocaleState(next);
+      persistLocale(next);
+      // Server components read the locale cookie (getTr/getServerLocale):
+      // re-render them so the whole page switches, not just client parts.
+      router.refresh();
+    },
+    [router],
+  );
 
   const value = useMemo<LocaleContextValue>(
     () => ({ locale, setLocale, t: dictionary[locale] }),
@@ -59,10 +68,26 @@ export function LocaleProvider({
   return <LocaleContext.Provider value={value}>{children}</LocaleContext.Provider>;
 }
 
+/** Client-component bilingual helper: `const tr = useTr(); tr("Materi", "Materials")`. */
+export function useTr(): Tr {
+  const { locale } = useLocale();
+  return useMemo(() => makeTr(locale), [locale]);
+}
+
 export function useLocale() {
   const ctx = useContext(LocaleContext);
   if (!ctx) {
     throw new Error("useLocale must be used within a LocaleProvider");
   }
   return ctx;
+}
+
+/**
+ * Like `useTr()` but never throws outside a LocaleProvider (falls back to
+ * Indonesian) — for shared UI primitives (dialog/sheet) that tests may render
+ * without the provider.
+ */
+export function useTrOptional(): Tr {
+  const ctx = useContext(LocaleContext);
+  return makeTr(ctx?.locale ?? "id");
 }

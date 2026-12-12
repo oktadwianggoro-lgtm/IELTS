@@ -14,6 +14,8 @@ import { LessonQuiz, type QuizQuestionPublic } from "@/components/content/lesson
 import { LessonViewTracker } from "@/components/content/lesson-view-tracker";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
+import { sortQuestionsByCode } from "@/lib/content/sort-questions";
 
 export default async function LessonPage({
   params,
@@ -21,6 +23,7 @@ export default async function LessonPage({
   params: Promise<{ coursePathCode: string; moduleCode: string; lessonCode: string }>;
 }) {
   const user = await requireUser();
+  const { tr } = await getTr();
   const { coursePathCode, moduleCode, lessonCode } = await params;
 
   const lesson = await prisma.lesson.findUnique({
@@ -28,7 +31,11 @@ export default async function LessonPage({
     include: {
       module: { include: { coursePath: true } },
       questions: { where: { reviewStatus: "PUBLISHED" }, orderBy: { code: "asc" } },
-      requires: { include: { prerequisiteLesson: true } },
+      requires: {
+        include: {
+          prerequisiteLesson: { include: { module: { include: { coursePath: true } } } },
+        },
+      },
     },
   });
 
@@ -73,7 +80,7 @@ export default async function LessonPage({
     content: lesson.content as LessonViewData["content"],
   };
 
-  const publicQuestions: QuizQuestionPublic[] = lesson.questions.map((q) => ({
+  const publicQuestions: QuizQuestionPublic[] = sortQuestionsByCode(lesson.questions).map((q) => ({
     code: q.code,
     type: q.type,
     prompt: q.prompt as { text: string; instructions?: string },
@@ -84,9 +91,12 @@ export default async function LessonPage({
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <LessonViewTracker lessonCode={lesson.code} />
 
-      <nav className="text-muted-foreground flex flex-wrap items-center gap-1 text-xs">
+      <nav
+        aria-label={tr("Lokasi lesson", "Lesson location")}
+        className="text-muted-foreground flex flex-wrap items-center gap-1 text-xs"
+      >
         <Link href="/materi" className="hover:underline">
-          Materi
+          {tr("Materi", "Materials")}
         </Link>
         <span>/</span>
         <Link href={`/materi/${coursePathCode}`} className="hover:underline">
@@ -101,15 +111,32 @@ export default async function LessonPage({
       {lesson.requires.length > 0 ? (
         <Card className="border-brand-amber/30 bg-brand-amber/5">
           <CardContent className="py-3 text-sm">
-            <span className="font-medium">Prasyarat:</span>{" "}
-            {lesson.requires.map((r) => r.prerequisiteLesson.title).join(", ")}
+            <span className="font-medium">{tr("Prasyarat", "Prerequisites")}:</span>{" "}
+            {lesson.requires.map((r, i) => {
+              const p = r.prerequisiteLesson;
+              return (
+                <span key={p.id}>
+                  {i > 0 ? ", " : null}
+                  {p.reviewStatus === "PUBLISHED" ? (
+                    <Link
+                      href={`/materi/${p.module.coursePath.code}/${p.module.code}/${p.code}`}
+                      className="text-link-accent font-medium underline-offset-2 hover:underline"
+                    >
+                      {p.title}
+                    </Link>
+                  ) : (
+                    p.title
+                  )}
+                </span>
+              );
+            })}
           </CardContent>
         </Card>
       ) : null}
 
       <div className="grid gap-10 xl:grid-cols-[minmax(0,1fr)_15rem]">
         <div className="min-w-0 space-y-6">
-          <LessonView lesson={lessonView} />
+          <LessonView lesson={lessonView} tr={tr} />
 
           <Separator />
 
@@ -127,7 +154,10 @@ export default async function LessonPage({
             initialCompleted={progress?.status === "COMPLETED"}
           />
 
-          <nav aria-label="Navigasi lesson" className="grid gap-3 pt-2 sm:grid-cols-2">
+          <nav
+            aria-label={tr("Navigasi lesson", "Lesson navigation")}
+            className="grid gap-3 pt-2 sm:grid-cols-2"
+          >
             {prevLesson ? (
               <Link
                 href={`/materi/${coursePathCode}/${moduleCode}/${prevLesson.code}`}
@@ -135,7 +165,9 @@ export default async function LessonPage({
               >
                 <ChevronLeft className="text-muted-foreground h-5 w-5 shrink-0" aria-hidden />
                 <span className="min-w-0">
-                  <span className="text-muted-foreground block text-xs">Sebelumnya</span>
+                  <span className="text-muted-foreground block text-xs">
+                    {tr("Sebelumnya", "Previous")}
+                  </span>
                   <span className="block font-medium break-words">{prevLesson.title}</span>
                 </span>
               </Link>
@@ -148,7 +180,7 @@ export default async function LessonPage({
                 className="bg-brand-navy hover:bg-brand-navy/90 text-brand-navy-foreground flex items-center justify-end gap-3 rounded-xl p-4 text-right transition-colors"
               >
                 <span className="min-w-0">
-                  <span className="block text-xs opacity-80">Berikutnya</span>
+                  <span className="block text-xs opacity-80">{tr("Berikutnya", "Next")}</span>
                   <span className="block font-medium break-words">{nextLesson.title}</span>
                 </span>
                 <ChevronRight className="h-5 w-5 shrink-0" aria-hidden />
@@ -158,7 +190,11 @@ export default async function LessonPage({
         </div>
         <aside className="hidden xl:block">
           <LessonTocAside
-            items={[...lessonTocItems(lessonView.content), { id: "mini-quiz", label: "Mini-quiz" }]}
+            items={[
+              ...lessonTocItems(lessonView.content, tr),
+              { id: "mini-quiz", label: "Mini-quiz" },
+            ]}
+            tr={tr}
           />
         </aside>
       </div>

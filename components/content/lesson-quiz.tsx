@@ -12,10 +12,12 @@ import {
   type QuizQuestionPublic,
 } from "@/components/content/question-input";
 import { cn } from "@/lib/utils";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export type { QuizQuestionPublic };
 
 export function LessonQuiz({ questions }: { questions: QuizQuestionPublic[] }) {
+  const tr = useTr();
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [results, setResults] = useState<Record<string, QuizCheckResult>>({});
   const [checking, setChecking] = useState(false);
@@ -60,9 +62,15 @@ export function LessonQuiz({ questions }: { questions: QuizQuestionPublic[] }) {
                 <span className="flex-1">{q.prompt.text}</span>
                 {result ? (
                   result.correct ? (
-                    <CheckCircle2 className="text-success h-4 w-4 shrink-0" aria-label="Benar" />
+                    <CheckCircle2
+                      className="text-success h-4 w-4 shrink-0"
+                      aria-label={tr("Benar", "Correct")}
+                    />
                   ) : (
-                    <XCircle className="text-destructive h-4 w-4 shrink-0" aria-label="Salah" />
+                    <XCircle
+                      className="text-destructive h-4 w-4 shrink-0"
+                      aria-label={tr("Salah", "Incorrect")}
+                    />
                   )
                 ) : null}
               </CardTitle>
@@ -86,11 +94,11 @@ export function LessonQuiz({ questions }: { questions: QuizQuestionPublic[] }) {
 
       <div className="flex items-center justify-between">
         <Button type="button" onClick={handleCheck} disabled={!allAnswered || checking}>
-          {checking ? "Memeriksa..." : "Periksa Jawaban"}
+          {checking ? tr("Memeriksa...", "Checking...") : tr("Periksa Jawaban", "Check Answers")}
         </Button>
         {checkedCount > 0 ? (
           <p className="text-muted-foreground text-sm">
-            {correctCount} / {checkedCount} benar
+            {correctCount} / {checkedCount} {tr("benar", "correct")}
           </p>
         ) : null}
       </div>

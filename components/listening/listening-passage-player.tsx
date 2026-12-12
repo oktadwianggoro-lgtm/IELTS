@@ -15,6 +15,7 @@ import {
   type ListeningScriptTurn,
 } from "@/app/(app)/listening-lab/[passageCode]/actions";
 import { cn } from "@/lib/utils";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 type Mode = "practice" | "exam";
 type Results = Record<string, { correct: boolean; explanation: string }>;
@@ -28,7 +29,9 @@ export function ListeningPassagePlayer({
   audioUrl: string;
   questions: QuizQuestionPublic[];
 }) {
+  const tr = useTr();
   const [mode, setMode] = useState<Mode>("practice");
+  const [error, setError] = useState<string | null>(null);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [results, setResults] = useState<Results | null>(null);
   const [script, setScript] = useState<ListeningScriptTurn[] | null>(null);
@@ -53,7 +56,11 @@ export function ListeningPassagePlayer({
 
     startTransition(async () => {
       const result = await checkListeningAnswersAction(passageCode, payload, timeSpentMs, mode);
-      if ("error" in result) return;
+      if ("error" in result) {
+        setError(result.error);
+        return;
+      }
+      setError(null);
       setResults(result.results);
       setScript(result.script);
     });
@@ -76,7 +83,7 @@ export function ListeningPassagePlayer({
                 variant={mode === "practice" ? "default" : "outline"}
                 onClick={() => setMode("practice")}
               >
-                Mode Latihan
+                {tr("Mode Latihan", "Practice mode")}
               </Button>
               <Button
                 type="button"
@@ -84,7 +91,7 @@ export function ListeningPassagePlayer({
                 variant={mode === "exam" ? "default" : "outline"}
                 onClick={() => setMode("exam")}
               >
-                Mode Ujian
+                {tr("Mode Ujian", "Exam mode")}
               </Button>
             </div>
           ) : null}
@@ -95,7 +102,10 @@ export function ListeningPassagePlayer({
             <div className="space-y-2">
               <audio ref={audioRef} src={audioUrl} onPlay={() => setExamPlayed(true)} />
               <p className="text-muted-foreground text-xs">
-                Mode ujian: audio hanya bisa diputar satu kali, tanpa kontrol ulang.
+                {tr(
+                  "Mode ujian: audio hanya bisa diputar satu kali, tanpa kontrol ulang.",
+                  "Exam mode: the audio plays once only, with no replay controls — as in the real test.",
+                )}
               </p>
               <Button
                 type="button"
@@ -103,7 +113,9 @@ export function ListeningPassagePlayer({
                 disabled={examPlayed}
                 onClick={() => audioRef.current?.play()}
               >
-                {examPlayed ? "Audio sudah diputar" : "Putar Audio (satu kali)"}
+                {examPlayed
+                  ? tr("Audio sudah diputar", "Audio already played")
+                  : tr("Putar Audio (satu kali)", "Play audio (once)")}
               </Button>
             </div>
           )}
@@ -124,9 +136,15 @@ export function ListeningPassagePlayer({
                   <span className="flex-1">{q.prompt.text}</span>
                   {result ? (
                     result.correct ? (
-                      <CheckCircle2 className="text-success h-4 w-4 shrink-0" aria-label="Benar" />
+                      <CheckCircle2
+                        className="text-success h-4 w-4 shrink-0"
+                        aria-label={tr("Benar", "Correct")}
+                      />
                     ) : (
-                      <XCircle className="text-destructive h-4 w-4 shrink-0" aria-label="Salah" />
+                      <XCircle
+                        className="text-destructive h-4 w-4 shrink-0"
+                        aria-label={tr("Salah", "Incorrect")}
+                      />
                     )
                   ) : null}
                 </CardTitle>
@@ -152,20 +170,26 @@ export function ListeningPassagePlayer({
         })}
       </div>
 
+      {error ? (
+        <p role="alert" className="text-destructive text-sm">
+          {error}
+        </p>
+      ) : null}
+
       {!locked ? (
         <Button type="button" onClick={handleCheck} disabled={!canCheck || pending}>
-          {pending ? "Memeriksa..." : "Periksa Jawaban"}
+          {pending ? tr("Memeriksa...", "Checking...") : tr("Periksa Jawaban", "Check answers")}
         </Button>
       ) : (
         <p className="text-muted-foreground text-sm">
-          {correctCount} / {questions.length} benar.
+          {correctCount} / {questions.length} {tr("benar", "correct")}.
         </p>
       )}
 
       {script ? (
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">Transkrip</CardTitle>
+            <CardTitle className="text-base">{tr("Transkrip", "Transcript")}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-2 text-sm">
             {script.map((turn, i) => (
@@ -177,8 +201,10 @@ export function ListeningPassagePlayer({
         </Card>
       ) : locked && mode === "exam" ? (
         <p className="text-muted-foreground text-xs">
-          Transkrip tidak ditampilkan pada mode ujian. Ulangi dalam mode latihan untuk melihat
-          transkrip.
+          {tr(
+            "Transkrip tidak ditampilkan pada mode ujian. Ulangi dalam mode latihan untuk melihat transkrip.",
+            "The transcript is not shown in exam mode. Try again in practice mode to see it.",
+          )}
         </p>
       ) : null}
     </div>

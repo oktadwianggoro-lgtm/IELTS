@@ -8,31 +8,42 @@ test("landing page shows the brand, CTA, and the required IELTS disclaimer", asy
   await expect(page.getByText(/bukan penyelenggara atau mitra resmi IELTS/i)).toBeVisible();
 });
 
-test("primary CTA leads to login, then the dashboard shows honest empty states", async ({
+test("primary CTA leads to sign-up, then the dashboard shows honest empty states", async ({
   page,
 }) => {
   await page.goto("/");
+  // Header has the Masuk/Daftar links too, so scope to the hero CTA by name.
   await page.getByRole("link", { name: /mulai belajar gratis/i }).click();
-  // Not signed in yet, so the CTA should land on login (with dashboard as the
-  // post-login destination), not silently show a dashboard to a stranger.
-  await expect(page).toHaveURL(/\/login\?callbackUrl=%2Fdashboard/);
+  await expect(page).toHaveURL(/\/register$/);
 
   await registerAndLandOnDashboard(page, "landing-cta");
   await expect(page.getByText(/belum ada rencana belajar/i)).toBeVisible();
   await expect(page.getByText(/belum ada progress/i)).toBeVisible();
 });
 
-test("a not-yet-built section honestly says so instead of faking content", async ({ page }) => {
-  await registerAndLandOnDashboard(page, "coming-soon");
-  // /tryout (Fase 11), /progress (Fase 12), and /info-ielts (Fase 14) are
-  // all built now — /jalur-belajar is the next section still honestly
-  // showing "Segera tersedia" rather than faked content. Its own
-  // plannedPhase flag says "Fase 3" (stale — it was never actually built
-  // then; this is a distinct "learning path" feature from /materi's
-  // catalog, see Fase 12's investigation), so we only assert the honest
-  // empty state itself, not a specific phase number.
+test("unauthenticated visits to a protected page still land on login with a callback", async ({
+  page,
+}) => {
+  await page.goto("/dashboard");
+  await expect(page).toHaveURL(/\/login\?callbackUrl=%2Fdashboard/);
+});
+
+test("learning path and grammar & vocabulary hubs show real, progress-aware content", async ({
+  page,
+}) => {
+  await registerAndLandOnDashboard(page, "hubs");
+  // Both used to be <ComingSoon> stubs; they are now built on the published
+  // course paths and the user's LessonProgress.
   await page.goto("/jalur-belajar");
-  await expect(page.getByText(/segera tersedia/i)).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Jalur Belajar" })).toBeVisible();
+  await expect(page.getByText(/tujuh langkah/i)).toBeVisible();
+  await expect(page.getByText(/segera tersedia/i)).toHaveCount(0);
+
+  await page.goto("/grammar-vocabulary");
+  await expect(page.getByRole("heading", { level: 1, name: "Grammar & Vocabulary" })).toBeVisible();
+  await expect(page.getByRole("link", { name: /latihan grammar/i })).toBeVisible();
+  await page.getByRole("link", { name: /latihan grammar/i }).click();
+  await expect(page).toHaveURL(/\/latihan-harian\?fokus=grammar/);
 });
 
 test("landing page (statically cached since Fase 17/D-045) still honors a previously chosen locale cookie", async ({
@@ -48,9 +59,7 @@ test("landing page (statically cached since Fase 17/D-045) still honors a previo
     document.cookie = "locale=en; path=/; max-age=31536000; samesite=lax";
   });
   await page.reload();
-  await expect(
-    page.getByText("An IELTS learning platform from basics to mastery"),
-  ).toBeVisible();
+  await expect(page.getByText("An IELTS learning platform from basics to mastery")).toBeVisible();
 });
 
 test("language toggle switches dashboard copy to English", async ({ page }) => {

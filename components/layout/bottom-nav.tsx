@@ -3,15 +3,16 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu } from "lucide-react";
+import { Menu, ShieldCheck } from "lucide-react";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { allNavItems, mobilePrimaryHrefs, navGroups } from "@/lib/nav-config";
-import { useLocale } from "@/lib/i18n/locale-provider";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 import { cn } from "@/lib/utils";
 
-export function BottomNav() {
+export function BottomNav({ showAdmin = false }: { showAdmin?: boolean }) {
   const pathname = usePathname();
   const { t } = useLocale();
+  const tr = useTr();
   const [open, setOpen] = useState(false);
 
   const primaryItems = mobilePrimaryHrefs
@@ -25,7 +26,7 @@ export function BottomNav() {
   return (
     <nav
       className="border-border bg-card/95 fixed inset-x-0 bottom-0 z-40 border-t backdrop-blur lg:hidden"
-      aria-label="Navigasi utama"
+      aria-label={tr("Navigasi utama", "Main navigation")}
     >
       <ul className="grid grid-cols-5">
         {primaryItems.map((item) => {
@@ -84,6 +85,16 @@ export function BottomNav() {
                       </Link>
                     );
                   })}
+                {showAdmin ? (
+                  <Link
+                    href="/admin"
+                    onClick={() => setOpen(false)}
+                    className="border-border flex items-center gap-2 rounded-md border border-dashed px-3 py-2 text-sm font-medium"
+                  >
+                    <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden />
+                    <span className="truncate">{tr("Panel Admin", "Admin Panel")}</span>
+                  </Link>
+                ) : null}
               </div>
             </SheetContent>
           </Sheet>

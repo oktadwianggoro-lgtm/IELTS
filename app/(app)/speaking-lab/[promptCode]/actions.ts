@@ -4,6 +4,7 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { deleteRecording, saveRecording } from "@/lib/speaking/storage";
 import { TRANSCODED_MIME_TYPE, transcodeToOpus } from "@/lib/speaking/transcode";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export type SpeakingSubmissionDraft = {
   id: string;
@@ -18,7 +19,8 @@ export async function startSpeakingSubmissionAction(
   const user = await requireUser();
   const prompt = await prisma.speakingPrompt.findUnique({ where: { code: promptCode } });
   if (!prompt || prompt.reviewStatus !== "PUBLISHED") {
-    return { error: "Speaking prompt tidak ditemukan." };
+    const { tr } = await getTr();
+    return { error: tr("Speaking prompt tidak ditemukan.", "Speaking prompt not found.") };
   }
 
   const submission = await prisma.speakingSubmission.create({
@@ -38,8 +40,13 @@ export async function saveFallbackTextAction(
 ): Promise<{ ok: true } | { error: string }> {
   const user = await requireUser();
   const submission = await prisma.speakingSubmission.findUnique({ where: { id: submissionId } });
-  if (!submission || submission.userId !== user.id) return { error: "Submission tidak ditemukan." };
-  if (submission.status !== "IN_PROGRESS") return { error: "Submission sudah selesai." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Submission tidak ditemukan.", "Submission not found.") };
+  }
+  if (submission.status !== "IN_PROGRESS") {
+    return { error: tr("Submission sudah selesai.", "This submission is already completed.") };
+  }
 
   await prisma.speakingSubmission.update({ where: { id: submissionId }, data: { fallbackText } });
   return { ok: true };
@@ -55,13 +62,20 @@ export async function uploadRecordingAction(
 ): Promise<UploadRecordingResult> {
   const user = await requireUser();
   const submission = await prisma.speakingSubmission.findUnique({ where: { id: submissionId } });
-  if (!submission || submission.userId !== user.id) return { error: "Submission tidak ditemukan." };
-  if (submission.status !== "IN_PROGRESS") return { error: "Submission sudah selesai." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Submission tidak ditemukan.", "Submission not found.") };
+  }
+  if (submission.status !== "IN_PROGRESS") {
+    return { error: tr("Submission sudah selesai.", "This submission is already completed.") };
+  }
 
   const file = formData.get("audio");
   if (!(file instanceof File) || file.size === 0)
-    return { error: "Rekaman kosong atau tidak valid." };
-  if (file.size > MAX_RECORDING_BYTES) return { error: "Rekaman terlalu besar." };
+    return { error: tr("Rekaman kosong atau tidak valid.", "The recording is empty or invalid.") };
+  if (file.size > MAX_RECORDING_BYTES) {
+    return { error: tr("Rekaman terlalu besar.", "The recording is too large.") };
+  }
 
   const durationSeconds = Number(formData.get("durationSeconds") ?? 0);
   const originalBuffer = Buffer.from(await file.arrayBuffer());
@@ -111,7 +125,10 @@ export async function deleteRecordingAction(
     where: { id: submissionId },
     include: { recording: true },
   });
-  if (!submission || submission.userId !== user.id) return { error: "Submission tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Submission tidak ditemukan.", "Submission not found.") };
+  }
   if (!submission.recording) return { ok: true };
 
   await prisma.speakingSubmission.update({
@@ -139,7 +156,10 @@ export async function completeSpeakingSubmissionAction(
     where: { id: submissionId },
     include: { speakingPrompt: true },
   });
-  if (!submission || submission.userId !== user.id) return { error: "Submission tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Submission tidak ditemukan.", "Submission not found.") };
+  }
 
   if (submission.status === "COMPLETED") {
     return {
@@ -150,7 +170,12 @@ export async function completeSpeakingSubmissionAction(
 
   const trimmedFallback = fallbackText.trim();
   if (!submission.recordingId && trimmedFallback.length === 0) {
-    return { error: "Rekam jawaban Anda atau tulis jawaban terlebih dahulu." };
+    return {
+      error: tr(
+        "Rekam jawaban Anda atau tulis jawaban terlebih dahulu.",
+        "Record your answer or type it first.",
+      ),
+    };
   }
 
   await prisma.speakingSubmission.update({

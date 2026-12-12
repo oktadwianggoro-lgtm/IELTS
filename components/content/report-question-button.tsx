@@ -19,17 +19,32 @@ import {
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { reportQuestionAction } from "@/lib/question-reports/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
+import type { Tr } from "@/lib/i18n/tr";
 
-const REASONS = [
-  { value: "wrong_answer_key", label: "Kunci jawaban sepertinya salah" },
-  { value: "confusing_wording", label: "Pertanyaan membingungkan/ambigu" },
-  { value: "typo_or_formatting", label: "Salah ketik atau format rusak" },
-  { value: "other", label: "Lainnya" },
-];
+function reasons(tr: Tr) {
+  return [
+    {
+      value: "wrong_answer_key",
+      label: tr("Kunci jawaban sepertinya salah", "The answer key looks wrong"),
+    },
+    {
+      value: "confusing_wording",
+      label: tr("Pertanyaan membingungkan/ambigu", "The question is confusing/ambiguous"),
+    },
+    {
+      value: "typo_or_formatting",
+      label: tr("Salah ketik atau format rusak", "Typo or broken formatting"),
+    },
+    { value: "other", label: tr("Lainnya", "Other") },
+  ];
+}
 
 /** Shared by every lab's post-check result view (Master Prompt §11:
  * "laporan soal bermasalah") — one component, not duplicated per lab. */
 export function ReportQuestionButton({ questionCode }: { questionCode: string }) {
+  const tr = useTr();
+  const REASONS = reasons(tr);
   const [open, setOpen] = useState(false);
   const [reason, setReason] = useState("");
   const [details, setDetails] = useState("");
@@ -66,21 +81,24 @@ export function ReportQuestionButton({ questionCode }: { questionCode: string })
     >
       <Button type="button" variant="ghost" size="sm" onClick={() => setOpen(true)}>
         <Flag className="mr-1 h-3.5 w-3.5" aria-hidden />
-        Laporkan soal
+        {tr("Laporkan soal", "Report question")}
       </Button>
       <DialogContent>
         <DialogHeader>
-          <DialogTitle>Laporkan Soal Ini</DialogTitle>
+          <DialogTitle>{tr("Laporkan Soal Ini", "Report This Question")}</DialogTitle>
         </DialogHeader>
         {sent ? (
           <p className="text-success text-sm">
-            Terima kasih, laporan Anda sudah terkirim ke tim konten.
+            {tr(
+              "Terima kasih, laporan Anda sudah terkirim ke tim konten.",
+              "Thank you — your report has been sent to the content team.",
+            )}
           </p>
         ) : (
           <div className="space-y-3">
             <Select value={reason} onValueChange={(v) => setReason(v ?? "")}>
               <SelectTrigger className="w-full">
-                <SelectValue placeholder="Pilih alasan" />
+                <SelectValue placeholder={tr("Pilih alasan", "Choose a reason")} />
               </SelectTrigger>
               <SelectContent>
                 {REASONS.map((r) => (
@@ -93,7 +111,7 @@ export function ReportQuestionButton({ questionCode }: { questionCode: string })
             <Textarea
               value={details}
               onChange={(e) => setDetails(e.target.value)}
-              placeholder="Detail tambahan (opsional)"
+              placeholder={tr("Detail tambahan (opsional)", "Additional details (optional)")}
               rows={3}
             />
             {error ? <p className="text-destructive text-sm">{error}</p> : null}
@@ -102,7 +120,7 @@ export function ReportQuestionButton({ questionCode }: { questionCode: string })
         {!sent ? (
           <DialogFooter>
             <Button type="button" onClick={handleSubmit} disabled={submitting || !reason}>
-              {submitting ? "Mengirim..." : "Kirim Laporan"}
+              {submitting ? tr("Mengirim...", "Sending...") : tr("Kirim Laporan", "Send Report")}
             </Button>
           </DialogFooter>
         ) : null}

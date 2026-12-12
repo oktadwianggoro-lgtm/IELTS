@@ -11,6 +11,7 @@ import {
   type QuizQuestionPublic,
 } from "@/components/content/question-input";
 import { submitDiagnosticAction } from "@/app/(app)/mulai-dari-sini/diagnostic/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function DiagnosticQuizForm({
   resultId,
@@ -19,6 +20,7 @@ export function DiagnosticQuizForm({
   resultId: string;
   questions: QuizQuestionPublic[];
 }) {
+  const tr = useTr();
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [error, setError] = useState<string | null>(null);
   const [pending, startTransition] = useTransition();
@@ -44,7 +46,7 @@ export function DiagnosticQuizForm({
     <div className="space-y-4">
       <Progress value={(answeredCount / questions.length) * 100} />
       <p className="text-muted-foreground text-sm">
-        {answeredCount} / {questions.length} pertanyaan terjawab
+        {answeredCount} / {questions.length} {tr("pertanyaan terjawab", "questions answered")}
       </p>
 
       {questions.map((q, i) => (
@@ -71,7 +73,7 @@ export function DiagnosticQuizForm({
       {error ? <p className="text-destructive text-sm">{error}</p> : null}
 
       <Button type="button" onClick={handleSubmit} disabled={!allAnswered || pending} size="lg">
-        {pending ? "Menyimpan..." : "Lihat Hasil"}
+        {pending ? tr("Menyimpan...", "Saving...") : tr("Lihat Hasil", "See Results")}
       </Button>
     </div>
   );

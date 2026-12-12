@@ -8,25 +8,31 @@ import {
   ChartTooltip,
   ChartTooltipContent,
 } from "@/components/ui/chart";
-
-const chartConfig = {
-  accuracyPct: { label: "Akurasi (%)", color: "var(--chart-1)" },
-} satisfies ChartConfig;
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function ProgressCharts({
   weeklyAccuracy,
 }: {
   weeklyAccuracy: { week: string; accuracyPct: number; total: number }[];
 }) {
+  const tr = useTr();
+  const chartConfig = {
+    accuracyPct: { label: tr("Akurasi (%)", "Accuracy (%)"), color: "var(--chart-1)" },
+  } satisfies ChartConfig;
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="text-base">Tren Akurasi Mingguan</CardTitle>
+        <CardTitle className="text-base">
+          {tr("Tren Akurasi Mingguan", "Weekly Accuracy Trend")}
+        </CardTitle>
       </CardHeader>
       <CardContent>
         {weeklyAccuracy.length === 0 ? (
           <p className="text-muted-foreground text-sm">
-            Belum ada data — mulai berlatih untuk melihat tren akurasi Anda.
+            {tr(
+              "Belum ada data — mulai berlatih untuk melihat tren akurasi Anda.",
+              "No data yet — start practising to see your accuracy trend.",
+            )}
           </p>
         ) : (
           <ChartContainer config={chartConfig} className="h-[240px] w-full">
@@ -49,7 +55,10 @@ export function ProgressCharts({
           </ChartContainer>
         )}
         <p className="text-muted-foreground mt-2 text-xs">
-          Estimasi akurasi mingguan dari soal latihan — bukan skor resmi IELTS.
+          {tr(
+            "Estimasi akurasi mingguan dari soal latihan — bukan skor resmi IELTS.",
+            "Weekly accuracy estimate from practice questions — not an official IELTS score.",
+          )}
         </p>
       </CardContent>
     </Card>

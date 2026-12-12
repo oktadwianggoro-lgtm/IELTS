@@ -15,6 +15,7 @@ import {
 } from "@/app/(app)/writing-lab/[taskCode]/actions";
 import { cn } from "@/lib/utils";
 import { countWords as wordCount } from "@/lib/content/word-count";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 type VisualData = { type: "table"; headers: string[]; rows: string[][] } | null;
 
@@ -43,6 +44,7 @@ export function WritingTaskWorkspace({
   revealedSampleAnswer: string | null;
   revealedChecklist: string[] | null;
 }) {
+  const tr = useTr();
   const [submission, setSubmission] = useState(initialSubmission);
   const [outline, setOutline] = useState(initialSubmission?.outline ?? "");
   const [body, setBody] = useState(initialSubmission?.body ?? "");
@@ -81,7 +83,10 @@ export function WritingTaskWorkspace({
     setStarting(true);
     startWritingSubmissionAction(taskCode)
       .then((result) => {
-        if ("error" in result) return;
+        if ("error" in result) {
+          setSubmitError(result.error);
+          return;
+        }
         setSubmission({ ...result, selfAssessment: null });
         setOutline(result.outline);
         setBody(result.body);
@@ -130,10 +135,18 @@ export function WritingTaskWorkspace({
       <Card>
         <CardContent className="space-y-3 py-6 text-center">
           <p className="text-muted-foreground text-sm">
-            Belum ada draft untuk task ini. Mulai menulis kapan saja — draft tersimpan otomatis.
+            {tr(
+              "Belum ada draft untuk task ini. Mulai menulis kapan saja — draft tersimpan otomatis.",
+              "No draft for this task yet. Start writing any time — drafts save automatically.",
+            )}
           </p>
+          {submitError ? (
+            <p role="alert" className="text-destructive text-sm">
+              {submitError}
+            </p>
+          ) : null}
           <Button type="button" onClick={handleStart} disabled={starting}>
-            {starting ? "Memulai..." : "Mulai Menulis"}
+            {starting ? tr("Memulai...", "Starting...") : tr("Mulai Menulis", "Start writing")}
           </Button>
         </CardContent>
       </Card>
@@ -144,7 +157,7 @@ export function WritingTaskWorkspace({
     <div className="space-y-4">
       <Card>
         <CardHeader>
-          <CardTitle className="text-base">Soal</CardTitle>
+          <CardTitle className="text-base">{tr("Soal", "Task")}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-3 text-sm whitespace-pre-line">
           {prompt}
@@ -179,9 +192,13 @@ export function WritingTaskWorkspace({
         <>
           <div className="border-border bg-card flex items-center justify-between rounded-md border p-2 text-sm">
             <span className="text-muted-foreground">
-              {saving ? "Menyimpan draft..." : "Draft tersimpan"}
+              {saving
+                ? tr("Menyimpan draft...", "Saving draft...")
+                : tr("Draft tersimpan", "Draft saved")}
             </span>
             <span
+              role="timer"
+              aria-label={tr("Sisa waktu yang disarankan", "Suggested time remaining")}
               className={cn("font-medium tabular-nums", secondsLeft < 300 && "text-destructive")}
             >
               {formatTime(secondsLeft)}
@@ -190,7 +207,9 @@ export function WritingTaskWorkspace({
 
           <Card>
             <CardHeader>
-              <CardTitle className="text-sm font-medium">Brainstorm / Outline (opsional)</CardTitle>
+              <CardTitle className="text-sm font-medium">
+                {tr("Brainstorm / Outline (opsional)", "Brainstorm / Outline (optional)")}
+              </CardTitle>
             </CardHeader>
             <CardContent>
               <Textarea
@@ -199,7 +218,11 @@ export function WritingTaskWorkspace({
                   setOutline(e.target.value);
                   scheduleSave(submission.id, e.target.value, body);
                 }}
-                placeholder="Catat ide, poin utama, atau struktur paragraf di sini sebelum menulis..."
+                aria-label={tr("Brainstorm / Outline", "Brainstorm / Outline")}
+                placeholder={tr(
+                  "Catat ide, poin utama, atau struktur paragraf di sini sebelum menulis...",
+                  "Note your ideas, main points, or paragraph plan here before writing...",
+                )}
                 rows={4}
               />
             </CardContent>
@@ -207,7 +230,7 @@ export function WritingTaskWorkspace({
 
           <Card>
             <CardHeader>
-              <CardTitle className="text-sm font-medium">Jawaban</CardTitle>
+              <CardTitle className="text-sm font-medium">{tr("Jawaban", "Your answer")}</CardTitle>
             </CardHeader>
             <CardContent className="space-y-2">
               <Textarea
@@ -216,7 +239,8 @@ export function WritingTaskWorkspace({
                   setBody(e.target.value);
                   scheduleSave(submission.id, outline, e.target.value);
                 }}
-                placeholder="Tulis jawaban Anda di sini..."
+                aria-label={tr("Jawaban", "Your answer")}
+                placeholder={tr("Tulis jawaban Anda di sini...", "Write your answer here...")}
                 rows={16}
                 spellCheck
               />
@@ -226,22 +250,31 @@ export function WritingTaskWorkspace({
                   underMinimum ? "text-destructive" : "text-muted-foreground",
                 )}
               >
-                {wc} / {minWords} kata{underMinimum ? " — di bawah jumlah kata minimum" : ""}
+                {wc} / {minWords} {tr("kata", "words")}
+                {underMinimum
+                  ? tr(" — di bawah jumlah kata minimum", " — below the minimum word count")
+                  : ""}
               </p>
             </CardContent>
           </Card>
 
-          {submitError ? <p className="text-destructive text-sm">{submitError}</p> : null}
+          {submitError ? (
+            <p role="alert" className="text-destructive text-sm">
+              {submitError}
+            </p>
+          ) : null}
 
           <Button type="button" onClick={handleSubmit} disabled={submitting || wc === 0}>
-            {submitting ? "Mengirim..." : "Submit"}
+            {submitting ? tr("Mengirim...", "Submitting...") : "Submit"}
           </Button>
         </>
       ) : (
         <>
           <Card>
             <CardHeader>
-              <CardTitle className="text-base">Jawaban Anda ({wc} kata)</CardTitle>
+              <CardTitle className="text-base">
+                {tr("Jawaban Anda", "Your answer")} ({wc} {tr("kata", "words")})
+              </CardTitle>
             </CardHeader>
             <CardContent className="text-sm whitespace-pre-line">{body}</CardContent>
           </Card>
@@ -264,7 +297,10 @@ export function WritingTaskWorkspace({
                   </label>
                 ))}
                 <p className="text-muted-foreground text-xs">
-                  Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.
+                  {tr(
+                    "Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.",
+                    "This is a self-reflection, not an automatic assessment or an official IELTS score.",
+                  )}
                 </p>
               </CardContent>
             </Card>
@@ -273,7 +309,7 @@ export function WritingTaskWorkspace({
           {sampleAnswer ? (
             <Card>
               <CardHeader>
-                <CardTitle className="text-base">Contoh Jawaban</CardTitle>
+                <CardTitle className="text-base">{tr("Contoh Jawaban", "Sample answer")}</CardTitle>
               </CardHeader>
               <CardContent className="text-muted-foreground text-sm whitespace-pre-line">
                 {sampleAnswer}
@@ -283,9 +319,11 @@ export function WritingTaskWorkspace({
 
           <div className="flex gap-2">
             <Button type="button" onClick={handleStart} disabled={starting} variant="outline">
-              {starting ? "Memulai..." : "Tulis Lagi"}
+              {starting ? tr("Memulai...", "Starting...") : tr("Tulis Lagi", "Write again")}
             </Button>
-            <Button render={<Link href="/writing-lab">Kembali ke Writing Lab</Link>} />
+            <Button render={<Link href="/writing-lab" />}>
+              {tr("Kembali ke Writing Lab", "Back to Writing Lab")}
+            </Button>
           </div>
         </>
       )}

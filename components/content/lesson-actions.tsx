@@ -9,6 +9,7 @@ import {
   saveNoteAction,
   toggleBookmarkAction,
 } from "@/app/(app)/materi/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function LessonActions({
   lessonCode,
@@ -21,6 +22,7 @@ export function LessonActions({
   initialNote: string;
   initialCompleted: boolean;
 }) {
+  const tr = useTr();
   const [bookmarked, setBookmarked] = useState(initialBookmarked);
   const [note, setNote] = useState(initialNote);
   const [noteSaved, setNoteSaved] = useState(true);
@@ -30,7 +32,9 @@ export function LessonActions({
   return (
     <Card>
       <CardHeader className="flex-row items-center justify-between space-y-0">
-        <CardTitle className="text-sm font-medium">Progress Anda</CardTitle>
+        <CardTitle className="text-sm font-medium">
+          {tr("Progress Anda", "Your Progress")}
+        </CardTitle>
         <div className="flex gap-2">
           <Button
             type="button"
@@ -46,11 +50,11 @@ export function LessonActions({
           >
             {bookmarked ? (
               <>
-                <BookmarkCheck className="h-4 w-4" /> Tersimpan
+                <BookmarkCheck className="h-4 w-4" /> {tr("Tersimpan", "Saved")}
               </>
             ) : (
               <>
-                <Bookmark className="h-4 w-4" /> Simpan
+                <Bookmark className="h-4 w-4" /> {tr("Simpan", "Save")}
               </>
             )}
           </Button>
@@ -67,13 +71,16 @@ export function LessonActions({
             }
           >
             <CheckCircle2 className="h-4 w-4" />
-            {completed ? "Selesai" : "Tandai Selesai"}
+            {completed ? tr("Selesai", "Completed") : tr("Tandai Selesai", "Mark as Complete")}
           </Button>
         </div>
       </CardHeader>
       <CardContent>
         <label htmlFor="lesson-note" className="text-muted-foreground text-xs">
-          Catatan pribadi (hanya Anda yang bisa melihat)
+          {tr(
+            "Catatan pribadi (hanya Anda yang bisa melihat)",
+            "Private notes (only you can see them)",
+          )}
         </label>
         <textarea
           id="lesson-note"
@@ -92,7 +99,7 @@ export function LessonActions({
           }
         />
         <p className="text-muted-foreground mt-1 text-xs">
-          {noteSaved ? "Tersimpan" : "Menyimpan..."}
+          {noteSaved ? tr("Tersimpan", "Saved") : tr("Menyimpan...", "Saving...")}
         </p>
       </CardContent>
     </Card>

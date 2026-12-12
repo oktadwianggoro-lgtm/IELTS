@@ -1,0 +1,25 @@
+{
+  "code": "SPEAKING-PART2-004",
+  "title": "Part 2 — Describe a Beautiful Natural Place You Have Visited",
+  "part": "PART2",
+  "level": "B1",
+  "topic": "A beautiful natural place you visited",
+  "sourceNotes": "Prompt dan contoh jawaban orisinal tim Success IELTS; tidak diambil dari buku atau tes resmi manapun.",
+  "promptText": "Describe a beautiful natural place you have visited, such as a mountain, a lake, a beach or a forest.",
+  "cueCardPoints": [
+    "where it is",
+    "when you went there and who you went with",
+    "what you did there",
+    "and explain why you think this place is so special"
+  ],
+  "followUpQuestions": [],
+  "prepSeconds": 60,
+  "responseSeconds": 120,
+  "modelAnswer": "I'd like to talk about Lake Toba, in North Sumatra. It's a huge lake that formed inside the crater of an ancient volcano – I've read that it's the largest volcanic lake in the world – and right in the middle of it there's an island called Samosir, which is almost as big as Singapore.\n\nI went there two years ago, during the semester break, with three friends from university. We flew to Medan and then took a minibus for about five hours, which was exhausting, but the moment we came round the last bend and saw the lake below us, we all just went quiet.\n\nWe stayed for four days in a little guesthouse on Samosir, right by the water. Most mornings we rented motorbikes and rode around the island, stopping at small villages to look at the traditional Batak houses, which have these curved roofs that look a bit like boats. One afternoon we went swimming – the water was surprisingly cold – and in the evenings we just sat on the jetty, eating grilled fish and listening to some local guys playing guitar and singing.\n\nAs for why it's so special, I think it's partly the sheer scale of it. The lake is so big that it feels more like a sea surrounded by mountains, and the air is cool and fresh, which is a real change from the heat and traffic of the city where I live. But it's also the way nature and culture are mixed together. The Batak people have lived around the lake for centuries, and you can feel that history everywhere you go. It was the first time I'd been somewhere that made me feel completely calm, and I'd love to go back one day, maybe with my parents.",
+  "checklistItems": [
+    "Fluency & Coherence: Saya berbicara terus selama 1–2 menit dan membahas keempat poin cue card secara berurutan, memakai penanda lisan yang alami (I went there..., Most mornings..., One afternoon..., As for why it's so special...) agar pendengar tahu saya pindah ke poin berikutnya.",
+    "Lexical Resource: Saya memakai kosakata deskriptif yang spesifik untuk alam dan perjalanan (crater, the sheer scale of it, jetty, surrounded by mountains, cool and fresh), bukan hanya 'beautiful' dan 'nice' berulang kali.",
+    "Grammatical Range & Accuracy: Saya memakai past simple untuk cerita perjalanan, present perfect untuk sesuatu yang berlangsung sampai sekarang (The Batak people have lived... for centuries), past perfect setelah 'the first time' (the first time I'd been...), dan struktur 'so ... that'.",
+    "Pronunciation: Saya mengucapkan nama tempat dengan percaya diri, memberi tekanan pada kata yang membawa kesan (huge, exhausting, completely calm), dan mengatur jeda agar cerita terdengar hidup, bukan seperti teks yang dihafalkan."
+  ]
+}

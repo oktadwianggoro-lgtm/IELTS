@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { logAuditEvent } from "@/lib/audit/log";
 import type { QuestionReportStatus } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export async function resolveQuestionReportAction(
   reportId: string,
@@ -12,10 +13,13 @@ export async function resolveQuestionReportAction(
   resolutionNotes: string,
 ): Promise<{ error?: string } | null> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const report = await prisma.questionReport.findUnique({ where: { id: reportId } });
-  if (!report) return { error: "Laporan tidak ditemukan." };
-  if (report.status !== "OPEN") return { error: "Laporan ini sudah ditindaklanjuti." };
+  if (!report) return { error: tr("Laporan tidak ditemukan.", "Report not found.") };
+  if (report.status !== "OPEN") return {
+      error: tr("Laporan ini sudah ditindaklanjuti.", "This report has already been handled."),
+    };
 
   await prisma.questionReport.update({
     where: { id: reportId },

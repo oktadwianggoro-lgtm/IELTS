@@ -30,12 +30,13 @@
   "questions": [
     {
       "code": "READING-GT-001-Q1",
-      "type": "YES_NO_NOT_GIVEN",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 1,
       "prompt": {
-        "text": "The company's goal is to send at least 30% less waste to landfill by the end of the year."
+        "text": "The company's goal is to send at least 30% less waste to landfill by the end of the year.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
       },
-      "answerKey": "YES",
+      "answerKey": "TRUE",
       "explanation": "Paragraf A menyatakan tujuannya mengurangi sampah ke TPA sebesar minimal 30%.",
       "evidence": "Paragraf A: \"to reduce the amount of waste sent to landfill by at least thirty percent by the end of the year.\"",
       "topics": ["workplace"],
@@ -43,10 +44,13 @@
     },
     {
       "code": "READING-GT-001-Q2",
-      "type": "YES_NO_NOT_GIVEN",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 1,
-      "prompt": { "text": "Food waste should be placed in the green bin." },
-      "answerKey": "NO",
+      "prompt": {
+        "text": "Food waste should be placed in the green bin.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
       "explanation": "Paragraf B justru meminta sampah makanan dibuang ke tempat sampah HITAM, bukan hijau.",
       "evidence": "Paragraf B: \"Please make sure food waste is placed in the black bin, not the green one.\"",
       "topics": ["workplace"],
@@ -54,10 +58,13 @@
     },
     {
       "code": "READING-GT-001-Q3",
-      "type": "YES_NO_NOT_GIVEN",
+      "type": "TRUE_FALSE_NOT_GIVEN",
       "difficulty": 2,
-      "prompt": { "text": "Clearwaste Ltd. collects the electronic waste box every Monday." },
-      "answerKey": "NO",
+      "prompt": {
+        "text": "Clearwaste Ltd. collects the electronic waste box every Monday.",
+        "instructions": "Pilih TRUE jika pernyataan sesuai dengan teks, FALSE jika bertentangan, NOT GIVEN jika tidak ada informasinya."
+      },
+      "answerKey": "FALSE",
       "explanation": "Paragraf D menyebutkan kotak dikosongkan setiap hari Jumat, bukan Senin.",
       "evidence": "Paragraf D: \"which is emptied every Friday by our recycling partner, Clearwaste Ltd.\"",
       "topics": ["workplace"],

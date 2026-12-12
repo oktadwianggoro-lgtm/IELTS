@@ -4,6 +4,7 @@ import { revalidatePath } from "next/cache";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { recordQuestionAttempt } from "@/lib/practice/record-attempt";
+import { getTr } from "@/lib/i18n/get-tr";
 import type { ErrorReason } from "@prisma/client";
 
 export type PracticeCheckResult = { correct: boolean; explanation: string } | { error: string };
@@ -16,7 +17,10 @@ export async function checkPracticeAnswerAction(
   const user = await requireUser();
 
   const question = await prisma.question.findUnique({ where: { code: questionCode } });
-  if (!question) return { error: "Soal tidak ditemukan." };
+  if (!question) {
+    const { tr } = await getTr();
+    return { error: tr("Soal tidak ditemukan.", "Question not found.") };
+  }
 
   return recordQuestionAttempt(user.id, question, submitted, timeSpentMs, "ADAPTIVE_PRACTICE");
 }

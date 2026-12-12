@@ -14,6 +14,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { createMockTestAction } from "@/app/(admin)/admin/test-builder/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 const EXAM_TYPES = ["ACADEMIC", "GENERAL_TRAINING"] as const;
 const KINDS = ["SECTION_TEST", "MINI_MOCK", "FULL_MOCK"] as const;
@@ -23,6 +24,7 @@ const KINDS = ["SECTION_TEST", "MINI_MOCK", "FULL_MOCK"] as const;
 const SKILLS = ["LISTENING", "READING"] as const;
 
 export function CreateMockTestForm() {
+  const tr = useTr();
   const router = useRouter();
   const [form, setForm] = useState({
     mockTestCode: "",
@@ -59,7 +61,7 @@ export function CreateMockTestForm() {
   return (
     <div className="space-y-4 text-sm">
       <div className="space-y-1">
-        <Label htmlFor="mockTestCode">Kode Mock Test</Label>
+        <Label htmlFor="mockTestCode">{tr("Kode Mock Test", "Mock Test Code")}</Label>
         <Input
           id="mockTestCode"
           value={form.mockTestCode}
@@ -68,7 +70,7 @@ export function CreateMockTestForm() {
         />
       </div>
       <div className="space-y-1">
-        <Label htmlFor="mockTestTitle">Judul Mock Test</Label>
+        <Label htmlFor="mockTestTitle">{tr("Judul Mock Test", "Mock Test Title")}</Label>
         <Input
           id="mockTestTitle"
           value={form.mockTestTitle}
@@ -76,7 +78,7 @@ export function CreateMockTestForm() {
         />
       </div>
       <div className="space-y-1">
-        <Label htmlFor="blueprintCode">Kode Blueprint</Label>
+        <Label htmlFor="blueprintCode">{tr("Kode Blueprint", "Blueprint Code")}</Label>
         <Input
           id="blueprintCode"
           value={form.blueprintCode}
@@ -85,7 +87,7 @@ export function CreateMockTestForm() {
         />
       </div>
       <div className="space-y-1">
-        <Label htmlFor="blueprintTitle">Judul Blueprint</Label>
+        <Label htmlFor="blueprintTitle">{tr("Judul Blueprint", "Blueprint Title")}</Label>
         <Input
           id="blueprintTitle"
           value={form.blueprintTitle}
@@ -142,7 +144,7 @@ export function CreateMockTestForm() {
       </div>
 
       <div className="space-y-1">
-        <Label htmlFor="description">Deskripsi</Label>
+        <Label htmlFor="description">{tr("Deskripsi", "Description")}</Label>
         <Textarea
           id="description"
           value={form.description}
@@ -152,7 +154,7 @@ export function CreateMockTestForm() {
       </div>
 
       <div className="space-y-1">
-        <Label htmlFor="totalMinutes">Durasi (menit)</Label>
+        <Label htmlFor="totalMinutes">{tr("Durasi (menit)", "Duration (minutes)")}</Label>
         <Input
           id="totalMinutes"
           type="number"
@@ -165,7 +167,7 @@ export function CreateMockTestForm() {
 
       {error ? <p className="text-destructive text-sm">{error}</p> : null}
       <Button type="button" onClick={handleSubmit} disabled={submitting}>
-        {submitting ? "Membuat..." : "Buat Mock Test"}
+        {submitting ? tr("Membuat...", "Creating...") : tr("Buat Mock Test", "Create Mock Test")}
       </Button>
     </div>
   );

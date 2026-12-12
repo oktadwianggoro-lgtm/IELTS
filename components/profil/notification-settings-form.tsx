@@ -9,8 +9,10 @@ import {
   updateNotificationSettingsAction,
   type NotificationSettingsInput,
 } from "@/app/(app)/profil/actions";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function NotificationSettingsForm({ initial }: { initial: NotificationSettingsInput }) {
+  const tr = useTr();
   const [settings, setSettings] = useState(initial);
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -33,7 +35,7 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
           setError(result.error);
           return;
         }
-        setMessage("Preferensi tersimpan.");
+        setMessage(tr("Preferensi tersimpan.", "Preferences saved."));
       })
       .finally(() => setSaving(false));
   }
@@ -42,9 +44,12 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
     <div className="space-y-4 text-sm">
       <div className="flex items-center justify-between gap-2">
         <div>
-          <Label htmlFor="reminderEnabled">Pengingat belajar harian</Label>
+          <Label htmlFor="reminderEnabled">{tr("Pengingat belajar harian", "Daily study reminder")}</Label>
           <p className="text-muted-foreground text-xs">
-            Email pengingat dikirim sekali sehari saat Anda membuka dashboard.
+            {tr(
+              "Email pengingat dikirim sekali sehari saat Anda membuka dashboard.",
+              "A reminder email is sent once a day when you open the dashboard.",
+            )}
           </p>
         </div>
         <Switch
@@ -56,7 +61,7 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
 
       {settings.reminderEnabled ? (
         <div className="flex items-center justify-between gap-2 pl-4">
-          <Label htmlFor="reminderTime">Jam pengingat (24 jam)</Label>
+          <Label htmlFor="reminderTime">{tr("Jam pengingat (24 jam)", "Reminder time (24-hour)")}</Label>
           <Input
             id="reminderTime"
             type="time"
@@ -69,9 +74,14 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
 
       <div className="flex items-center justify-between gap-2">
         <div>
-          <Label htmlFor="reviewDueReminderEnabled">Pengingat review Buku Kesalahan</Label>
+          <Label htmlFor="reviewDueReminderEnabled">
+            {tr("Pengingat review Buku Kesalahan", "Mistake Book review reminder")}
+          </Label>
           <p className="text-muted-foreground text-xs">
-            Banner di dashboard saat ada soal yang siap direview.
+            {tr(
+              "Banner di dashboard saat ada soal yang siap direview.",
+              "A dashboard banner when questions are ready for review.",
+            )}
           </p>
         </div>
         <Switch
@@ -83,9 +93,14 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
 
       <div className="flex items-center justify-between gap-2">
         <div>
-          <Label htmlFor="streakRiskReminderEnabled">Pengingat streak akan putus</Label>
+          <Label htmlFor="streakRiskReminderEnabled">
+            {tr("Pengingat streak akan putus", "Streak-at-risk reminder")}
+          </Label>
           <p className="text-muted-foreground text-xs">
-            Banner di dashboard saat streak Anda berisiko putus hari ini.
+            {tr(
+              "Banner di dashboard saat streak Anda berisiko putus hari ini.",
+              "A dashboard banner when your streak is at risk of breaking today.",
+            )}
           </p>
         </div>
         <Switch
@@ -97,9 +112,12 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
 
       <div className="flex items-center justify-between gap-2">
         <div>
-          <Label htmlFor="leaderboardOptIn">Ikut leaderboard</Label>
+          <Label htmlFor="leaderboardOptIn">{tr("Ikut leaderboard", "Join the leaderboard")}</Label>
           <p className="text-muted-foreground text-xs">
-            Nama samaran Anda (bukan nama asli/email) tampil di leaderboard XP.
+            {tr(
+              "Nama samaran Anda (bukan nama asli/email) tampil di leaderboard XP.",
+              "Your alias (not your real name or email) is shown on the XP leaderboard.",
+            )}
           </p>
         </div>
         <Switch
@@ -111,23 +129,25 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
 
       {settings.leaderboardOptIn ? (
         <div className="flex items-center justify-between gap-2 pl-4">
-          <Label htmlFor="leaderboardAlias">Nama samaran</Label>
+          <Label htmlFor="leaderboardAlias">{tr("Nama samaran", "Alias")}</Label>
           <Input
             id="leaderboardAlias"
             className="w-40"
             value={settings.leaderboardAlias ?? ""}
             onChange={(e) => update("leaderboardAlias", e.target.value)}
-            placeholder="mis. Elang Biru"
+            placeholder={tr("mis. Elang Biru", "e.g. Blue Falcon")}
           />
         </div>
       ) : null}
 
       <div className="flex items-center justify-between gap-2">
         <div>
-          <Label htmlFor="analyticsOptOut">Analitik penggunaan</Label>
+          <Label htmlFor="analyticsOptOut">{tr("Analitik penggunaan", "Usage analytics")}</Label>
           <p className="text-muted-foreground text-xs">
-            Kunjungan halaman dicatat anonim untuk perbaikan aplikasi (lihat Kebijakan Privasi).
-            Matikan untuk berhenti sepenuhnya.
+            {tr(
+              "Kunjungan halaman dicatat anonim untuk perbaikan aplikasi (lihat Kebijakan Privasi). Matikan untuk berhenti sepenuhnya.",
+              "Page visits are recorded anonymously to improve the app (see the Privacy Policy). Turn this off to stop completely.",
+            )}
           </p>
         </div>
         <Switch
@@ -141,7 +161,7 @@ export function NotificationSettingsForm({ initial }: { initial: NotificationSet
       {message ? <p className="text-success text-sm">{message}</p> : null}
 
       <Button type="button" size="sm" onClick={handleSave} disabled={saving}>
-        {saving ? "Menyimpan..." : "Simpan Preferensi"}
+        {saving ? tr("Menyimpan...", "Saving...") : tr("Simpan Preferensi", "Save Preferences")}
       </Button>
     </div>
   );

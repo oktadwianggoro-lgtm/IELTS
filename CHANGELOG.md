@@ -2,6 +2,52 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 21 — Audit menyeluruh: dua bahasa, laman baru, standar format IELTS
+
+### Ditambahkan
+
+- **Jalur Belajar** (`/jalur-belajar`): titik mulai dari Diagnostic, target band,
+  tujuh langkah Starter → Band 9 dengan CEFR dan estimasi band (pemetaan CEFR
+  IELTS), progres per langkah/skill, tombol lanjutkan, jalur pendamping.
+- **Grammar & Vocabulary** (`/grammar-vocabulary`): semua lesson grammar dan
+  vocabulary per level dengan status, latihan terfokus, ringkasan band
+  descriptor Grammatical Range & Accuracy dan Lexical Resource (parafrase).
+- Latihan Harian terfokus: `?fokus=grammar|vocabulary|pronunciation|strategi`.
+- **Seluruh UI dua bahasa ID/EN** (auth, onboarding, profil, dashboard, materi,
+  lab, tryout, buku kesalahan, rencana belajar, progress, info IELTS, privasi,
+  admin, email). Lihat ARCHITECTURE §6.
+- Mock test baru: **Listening penuh** (4 part, 40 soal, 32 menit) dan
+  **Reading General Training penuh** (3 section, 40 soal, 60 menit).
+- Writing: 2 Task 2 opini, 1 Task 2 positive/negative development, 1 surat GT
+  semi-formal, 2 Task 1 tabel. Speaking: Part 1 pembuka (work/study, home),
+  2 cue card Part 2 beserta Part 3-nya.
+- Landing: tautan Masuk/Daftar, CTA ke pendaftaran, 4 kartu fitur.
+- Panel Admin bisa dibuka dari sidebar siswa untuk ADMIN/TEACHER; TEACHER bisa
+  membuka beranda admin.
+- `app/global-error.tsx`, error/loading boundary admin.
+
+### Diperbaiki
+
+- Peringatan Base UI `nativeButton` (7 issue) pada `Button render={<Link/>}`.
+- Onboarding crash (P2025) untuk akun tanpa Profile (admin seed, Google) — kini
+  upsert; wizard "Perbarui tujuan belajar" terisi data lama; bahasa onboarding
+  tersimpan dengan benar.
+- Audio mock Listening kini diputar satu kali (tidak bisa diulang/digeser).
+- Estimasi band tryout hanya untuk tes lengkap 40 soal; soal tryout hanya yang
+  PUBLISHED; section tanpa passage tidak lagi crash.
+- Urutan soal numerik (Q2 sebelum Q10) di tryout, lab, lesson, admin.
+- Email pengingat gagal tidak lagi membuat dashboard error.
+- Menyelesaikan lesson menandai item rencana belajar terkait selesai.
+- Soal Listening/Reading di Buku Kesalahan dialihkan ke lab-nya, dan jawaban
+  benar di lab memajukan jadwal SM-2 (sebelumnya jatuh tempo selamanya).
+- `reading-gt-001`: tiga soal fakta memakai Yes/No/Not Given → True/False/Not Given.
+- Rentang band jalur B1 (4.0–5.0) dan C1 (7.0–8.0) disamakan dengan pemetaan
+  CEFR IELTS; klaim "25 topik" Grammar Lab dan "flashcard" Vocab Builder diganti
+  dengan isi yang benar-benar ada.
+- Part 3 Speaking tanpa waktu persiapan (sesuai tes asli).
+- Launcher: berjalan tanpa Docker (PostgreSQL lokal per-proyek di `.local\pgdata`,
+  port 5434), aplikasi di port 3200.
+
 ## Fase 20 — Tampilan penuh layar & responsif di semua perangkat
 
 ### Diperbaiki

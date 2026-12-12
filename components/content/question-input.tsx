@@ -4,6 +4,7 @@ import { BookOpenText } from "lucide-react";
 import { RichText } from "@/components/content/rich-text";
 import { Input } from "@/components/ui/input";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
+import { useTrOptional } from "@/lib/i18n/locale-provider";
 
 export type QuizQuestionPublic = {
   code: string;
@@ -27,11 +28,13 @@ const YES_NO_OPTIONS = [
  * (`prompt.context` in content JSON). Shown above the question text in every
  * quiz surface so a question never refers to a text the learner can't see. */
 export function QuestionContext({ prompt }: { prompt: { context?: string } }) {
+  // Optional variant: unit tests render this without a LocaleProvider.
+  const tr = useTrOptional();
   if (!prompt.context?.trim()) return null;
   return (
     <div className="bg-muted/50 mb-2 max-h-80 overflow-y-auto rounded-lg border p-3 text-sm font-normal">
       <p className="text-muted-foreground mb-1.5 flex items-center gap-1.5 text-xs font-semibold tracking-wide uppercase">
-        <BookOpenText className="h-3.5 w-3.5" aria-hidden /> Teks
+        <BookOpenText className="h-3.5 w-3.5" aria-hidden /> {tr("Teks", "Text")}
       </p>
       <RichText text={prompt.context} />
     </div>
@@ -50,6 +53,7 @@ export function QuestionInput({
   value: string;
   onChange: (v: string) => void;
 }) {
+  const tr = useTrOptional();
   if (question.type === "MULTIPLE_CHOICE" || question.type === "MATCHING") {
     return (
       <RadioGroup value={value} onValueChange={onChange} className="grid-cols-1">
@@ -88,13 +92,20 @@ export function QuestionInput({
       <Input
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        placeholder="Tulis urutan dipisah koma, mis: A, B, C, D"
+        placeholder={tr(
+          "Tulis urutan dipisah koma, mis: A, B, C, D",
+          "Write the order separated by commas, e.g. A, B, C, D",
+        )}
       />
     );
   }
 
   return (
-    <Input value={value} onChange={(e) => onChange(e.target.value)} placeholder="Jawaban Anda" />
+    <Input
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      placeholder={tr("Jawaban Anda", "Your answer")}
+    />
   );
 }
 

@@ -7,27 +7,33 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { useTr } from "@/lib/i18n/locale-provider";
 import { forgotPasswordAction, type ActionState } from "../actions";
 
 function SubmitButton() {
   const { pending } = useFormStatus();
+  const tr = useTr();
   return (
     <Button type="submit" disabled={pending} className="w-full">
-      {pending ? "Mengirim..." : "Kirim tautan reset"}
+      {pending ? tr("Mengirim...", "Sending...") : tr("Kirim tautan reset", "Send reset link")}
     </Button>
   );
 }
 
 export default function ForgotPasswordPage() {
+  const tr = useTr();
   const [state, formAction] = useActionState<ActionState, FormData>(forgotPasswordAction, null);
   const submitted = Boolean(state?.success);
 
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Lupa password</CardTitle>
+        <CardTitle>{tr("Lupa password", "Forgot password")}</CardTitle>
         <CardDescription>
-          Masukkan email akun Anda. Jika terdaftar, kami kirim tautan reset password.
+          {tr(
+            "Masukkan email akun Anda. Jika terdaftar, kami kirim tautan reset password.",
+            "Enter your account email. If it is registered, we will send you a password reset link.",
+          )}
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -43,12 +49,15 @@ export default function ForgotPasswordPage() {
         </form>
         {submitted ? (
           <p className="text-muted-foreground mt-4 text-sm">
-            Jika email terdaftar, tautan reset password telah dikirim. Periksa kotak masuk Anda.
+            {tr(
+              "Jika email terdaftar, tautan reset password telah dikirim. Periksa kotak masuk Anda.",
+              "If the email is registered, a password reset link has been sent. Check your inbox.",
+            )}
           </p>
         ) : null}
         <p className="text-muted-foreground mt-4 text-center text-sm">
           <Link href="/login" className="underline underline-offset-2">
-            Kembali ke halaman masuk
+            {tr("Kembali ke halaman masuk", "Back to sign in")}
           </Link>
         </p>
       </CardContent>

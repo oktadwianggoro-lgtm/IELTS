@@ -13,8 +13,10 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 export function DeleteAccountButton({ email }: { email: string }) {
+  const tr = useTr();
   const [open, setOpen] = useState(false);
   const [confirmation, setConfirmation] = useState("");
   const [deleting, setDeleting] = useState(false);
@@ -45,14 +47,17 @@ export function DeleteAccountButton({ email }: { email: string }) {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger render={<Button variant="destructive" size="sm" />}>Hapus Akun</DialogTrigger>
+      <DialogTrigger render={<Button variant="destructive" size="sm" />}>
+        {tr("Hapus Akun", "Delete Account")}
+      </DialogTrigger>
       <DialogContent>
         <DialogHeader>
-          <DialogTitle>Hapus akun secara permanen?</DialogTitle>
+          <DialogTitle>{tr("Hapus akun secara permanen?", "Permanently delete your account?")}</DialogTitle>
           <DialogDescription>
-            Semua data akun dan data belajar Anda (submission, progress, bookmark, catatan, hasil
-            tryout) akan dihapus permanen dan tidak bisa dikembalikan. Ketik email Anda ({email})
-            untuk konfirmasi.
+            {tr(
+              `Semua data akun dan data belajar Anda (submission, progress, bookmark, catatan, hasil tryout) akan dihapus permanen dan tidak bisa dikembalikan. Ketik email Anda (${email}) untuk konfirmasi.`,
+              `All your account and learning data (submissions, progress, bookmarks, notes, mock test results) will be permanently deleted and cannot be recovered. Type your email (${email}) to confirm.`,
+            )}
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-1.5">
@@ -67,14 +72,16 @@ export function DeleteAccountButton({ email }: { email: string }) {
         {error ? <p className="text-destructive text-sm">{error}</p> : null}
         <DialogFooter>
           <Button variant="outline" onClick={() => setOpen(false)} disabled={deleting}>
-            Batal
+            {tr("Batal", "Cancel")}
           </Button>
           <Button
             variant="destructive"
             onClick={handleDelete}
             disabled={deleting || confirmation.trim().toLowerCase() !== email.toLowerCase()}
           >
-            {deleting ? "Menghapus..." : "Hapus Akun Permanen"}
+            {deleting
+              ? tr("Menghapus...", "Deleting...")
+              : tr("Hapus Akun Permanen", "Delete Account Permanently")}
           </Button>
         </DialogFooter>
       </DialogContent>

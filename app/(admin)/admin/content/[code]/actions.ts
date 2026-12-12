@@ -5,6 +5,7 @@ import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { logAuditEvent } from "@/lib/audit/log";
 import type { ContentStatus, Role } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
 
 type Transition = { to: ContentStatus; allowedRoles: Role[] };
 
@@ -34,16 +35,27 @@ export async function transitionLessonStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const lesson = await prisma.lesson.findUnique({ where: { code: lessonCode } });
-  if (!lesson) return { error: "Lesson tidak ditemukan." };
+  if (!lesson) return { error: tr("Lesson tidak ditemukan.", "Lesson not found.") };
 
   const allowed = TRANSITIONS[lesson.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${lesson.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${lesson.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${lesson.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";
@@ -87,16 +99,27 @@ export async function transitionListeningPassageStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const passage = await prisma.listeningPassage.findUnique({ where: { code: passageCode } });
-  if (!passage) return { error: "Listening passage tidak ditemukan." };
+  if (!passage) return { error: tr("Listening passage tidak ditemukan.", "Listening passage not found.") };
 
   const allowed = TRANSITIONS[passage.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${passage.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${passage.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${passage.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";
@@ -139,16 +162,27 @@ export async function transitionReadingPassageStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const passage = await prisma.readingPassage.findUnique({ where: { code: passageCode } });
-  if (!passage) return { error: "Reading passage tidak ditemukan." };
+  if (!passage) return { error: tr("Reading passage tidak ditemukan.", "Reading passage not found.") };
 
   const allowed = TRANSITIONS[passage.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${passage.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${passage.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${passage.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";
@@ -191,16 +225,27 @@ export async function transitionWritingTaskStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const task = await prisma.writingTask.findUnique({ where: { code: taskCode } });
-  if (!task) return { error: "Writing task tidak ditemukan." };
+  if (!task) return { error: tr("Writing task tidak ditemukan.", "Writing task not found.") };
 
   const allowed = TRANSITIONS[task.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${task.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${task.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${task.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";
@@ -231,16 +276,27 @@ export async function transitionSpeakingPromptStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
   const prompt = await prisma.speakingPrompt.findUnique({ where: { code: promptCode } });
-  if (!prompt) return { error: "Speaking prompt tidak ditemukan." };
+  if (!prompt) return { error: tr("Speaking prompt tidak ditemukan.", "Speaking prompt not found.") };
 
   const allowed = TRANSITIONS[prompt.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${prompt.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${prompt.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${prompt.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";
@@ -271,16 +327,63 @@ export async function transitionMockTestStatusAction(
   targetStatus: ContentStatus,
 ): Promise<ContentActionState> {
   const user = await requireRole(["ADMIN", "TEACHER"]);
+  const { tr } = await getTr();
 
-  const mockTest = await prisma.mockTest.findUnique({ where: { code: mockTestCode } });
-  if (!mockTest) return { error: "Mock test tidak ditemukan." };
+  const mockTest = await prisma.mockTest.findUnique({
+    where: { code: mockTestCode },
+    include: {
+      sections: {
+        include: {
+          listeningPassage: { select: { code: true, reviewStatus: true } },
+          readingPassage: { select: { code: true, reviewStatus: true } },
+        },
+      },
+    },
+  });
+  if (!mockTest) return { error: tr("Mock test tidak ditemukan.", "Mock test not found.") };
 
   const allowed = TRANSITIONS[mockTest.reviewStatus].find((t) => t.to === targetStatus);
   if (!allowed) {
-    return { error: `Tidak bisa pindah dari ${mockTest.reviewStatus} ke ${targetStatus}.` };
+    return {
+      error: tr(
+        `Tidak bisa pindah dari ${mockTest.reviewStatus} ke ${targetStatus}.`,
+        `Cannot move from ${mockTest.reviewStatus} to ${targetStatus}.`,
+      ),
+    };
   }
   if (!allowed.allowedRoles.includes(user.role)) {
-    return { error: "Anda tidak punya izin untuk tindakan ini." };
+    return {
+      error: tr(
+        "Anda tidak punya izin untuk tindakan ini.",
+        "You don't have permission for this action.",
+      ),
+    };
+  }
+
+  // A published mock test must be takeable: at least one section, and every
+  // referenced passage already PUBLISHED (students can't see unpublished
+  // passages, so the tryout would render empty or break mid-exam).
+  if (targetStatus === "PUBLISHED") {
+    if (mockTest.sections.length === 0) {
+      return {
+        error: tr(
+          "Mock test belum punya section — tambahkan minimal satu section di Test Builder sebelum diterbitkan.",
+          "This mock test has no sections — add at least one section in the Test Builder before publishing.",
+        ),
+      };
+    }
+    const unpublished = mockTest.sections
+      .map((s) => s.listeningPassage ?? s.readingPassage)
+      .filter((p) => !p || p.reviewStatus !== "PUBLISHED")
+      .map((p) => p?.code ?? "?");
+    if (unpublished.length > 0) {
+      return {
+        error: tr(
+          `Passage berikut belum diterbitkan: ${unpublished.join(", ")}. Terbitkan dulu sebelum menerbitkan mock test ini.`,
+          `These passages aren't published yet: ${unpublished.join(", ")}. Publish them before publishing this mock test.`,
+        ),
+      };
+    }
   }
 
   const isReviewDecision = targetStatus === "APPROVED" || targetStatus === "PUBLISHED";

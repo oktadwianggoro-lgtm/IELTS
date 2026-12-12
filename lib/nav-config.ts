@@ -1,10 +1,11 @@
 import {
   BarChart3,
-  BookMarked,
   BookOpenCheck,
+  BookOpenText,
   CalendarClock,
-  ClipboardList,
   Compass,
+  Dumbbell,
+  FileWarning,
   Headphones,
   Home,
   Info,
@@ -12,6 +13,7 @@ import {
   Mic,
   NotebookPen,
   PenSquare,
+  Timer,
   UserRound,
   type LucideIcon,
 } from "lucide-react";
@@ -23,8 +25,6 @@ export type NavItem = {
   href: string;
   key: NavKey;
   icon: LucideIcon;
-  /** Set once the matching Fase ships real content; used by the coming-soon stub. */
-  plannedPhase?: string;
 };
 
 export type NavGroup = {
@@ -43,22 +43,17 @@ export const navGroups: NavGroup[] = [
   {
     key: "learn",
     items: [
-      { href: "/jalur-belajar", key: "learningPath", icon: BookOpenCheck, plannedPhase: "Fase 3" },
-      { href: "/materi", key: "materials", icon: NotebookPen, plannedPhase: "Fase 3" },
-      { href: "/latihan-harian", key: "dailyPractice", icon: ClipboardList },
-      {
-        href: "/grammar-vocabulary",
-        key: "grammarVocabulary",
-        icon: Languages,
-        plannedPhase: "Fase 3",
-      },
+      { href: "/jalur-belajar", key: "learningPath", icon: BookOpenCheck },
+      { href: "/materi", key: "materials", icon: NotebookPen },
+      { href: "/latihan-harian", key: "dailyPractice", icon: Dumbbell },
+      { href: "/grammar-vocabulary", key: "grammarVocabulary", icon: Languages },
     ],
   },
   {
     key: "lab",
     items: [
       { href: "/listening-lab", key: "listeningLab", icon: Headphones },
-      { href: "/reading-lab", key: "readingLab", icon: BookMarked },
+      { href: "/reading-lab", key: "readingLab", icon: BookOpenText },
       { href: "/writing-lab", key: "writingLab", icon: PenSquare },
       { href: "/speaking-lab", key: "speakingLab", icon: Mic },
     ],
@@ -66,8 +61,8 @@ export const navGroups: NavGroup[] = [
   {
     key: "exam",
     items: [
-      { href: "/tryout", key: "tryout", icon: ClipboardList },
-      { href: "/buku-kesalahan", key: "mistakeBook", icon: BookMarked },
+      { href: "/tryout", key: "tryout", icon: Timer },
+      { href: "/buku-kesalahan", key: "mistakeBook", icon: FileWarning },
     ],
   },
   {
@@ -81,7 +76,7 @@ export const navGroups: NavGroup[] = [
     key: "other",
     items: [
       { href: "/info-ielts", key: "infoIelts", icon: Info },
-      { href: "/profil", key: "profile", icon: UserRound, plannedPhase: "Fase 1" },
+      { href: "/profil", key: "profile", icon: UserRound },
     ],
   },
 ];

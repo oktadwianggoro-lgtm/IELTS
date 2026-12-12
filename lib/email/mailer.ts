@@ -5,6 +5,8 @@
  * provider (Resend, SES, ...) when one is configured for production.
  */
 
+import type { Locale } from "@/lib/i18n/dictionary";
+
 type SendMailInput = {
   to: string;
   subject: string;
@@ -43,7 +45,32 @@ export async function sendMail(input: SendMailInput): Promise<void> {
   });
 }
 
-export function verificationEmail(url: string) {
+/**
+ * Like `sendMail` but never throws: an SMTP outage must not break the page or
+ * action that triggered an optional email (e.g. the dashboard's reminder).
+ * Logs the error and reports `{ ok: false }` instead.
+ */
+export async function trySendMail(input: SendMailInput): Promise<{ ok: boolean }> {
+  try {
+    await sendMail(input);
+    return { ok: true };
+  } catch (error) {
+    console.error(`[mailer] Failed to send "${input.subject}" to ${input.to}:`, error);
+    return { ok: false };
+  }
+}
+
+/** Emails follow the recipient's UI language; Indonesian is the default. */
+export type EmailLocale = Locale;
+
+export function verificationEmail(url: string, locale: EmailLocale = "id") {
+  if (locale === "en") {
+    return {
+      subject: "Verify your Success IELTS email",
+      text: `Verify your email by opening this link: ${url}\n\nThe link is valid for 24 hours.`,
+      html: `<p>Verify your email by opening the link below:</p><p><a href="${url}">${url}</a></p><p>The link is valid for 24 hours.</p>`,
+    };
+  }
   return {
     subject: "Verifikasi email Success IELTS Anda",
     text: `Verifikasi email Anda dengan membuka tautan ini: ${url}\n\nTautan berlaku 24 jam.`,
@@ -51,7 +78,14 @@ export function verificationEmail(url: string) {
   };
 }
 
-export function passwordResetEmail(url: string) {
+export function passwordResetEmail(url: string, locale: EmailLocale = "id") {
+  if (locale === "en") {
+    return {
+      subject: "Reset your Success IELTS password",
+      text: `Reset your password by opening this link: ${url}\n\nThe link is valid for 1 hour. Ignore this email if you did not request a password reset.`,
+      html: `<p>Reset your password by opening the link below:</p><p><a href="${url}">${url}</a></p><p>The link is valid for 1 hour. Ignore this email if you did not request a password reset.</p>`,
+    };
+  }
   return {
     subject: "Reset password Success IELTS",
     text: `Reset password Anda dengan membuka tautan ini: ${url}\n\nTautan berlaku 1 jam. Abaikan email ini jika Anda tidak meminta reset password.`,
@@ -61,7 +95,14 @@ export function passwordResetEmail(url: string) {
 
 /** Sent opportunistically on a dashboard visit (see D-039 — no background
  * scheduler exists yet), at most once per ~20h per user. */
-export function dailyReminderEmail(dashboardUrl: string) {
+export function dailyReminderEmail(dashboardUrl: string, locale: EmailLocale = "id") {
+  if (locale === "en") {
+    return {
+      subject: "Time to study on Success IELTS",
+      text: `Don't forget to set aside some study time today. Open your dashboard: ${dashboardUrl}\n\nYou can turn this reminder off at any time in Profile & Subscription.`,
+      html: `<p>Don't forget to set aside some study time today.</p><p><a href="${dashboardUrl}">Open your dashboard</a></p><p>You can turn this reminder off at any time in Profile &amp; Subscription.</p>`,
+    };
+  }
   return {
     subject: "Waktunya belajar di Success IELTS",
     text: `Jangan lupa luangkan waktu belajar hari ini. Buka dashboard Anda: ${dashboardUrl}\n\nAnda bisa mematikan pengingat ini kapan saja di Profil & Langganan.`,

@@ -6,6 +6,7 @@ import { WritingTaskWorkspace } from "@/components/writing/writing-task-workspac
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, WRITING_TASK_TYPE_LABEL } from "@/lib/content/labels";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export default async function WritingTaskPage({
   params,
@@ -13,6 +14,7 @@ export default async function WritingTaskPage({
   params: Promise<{ taskCode: string }>;
 }) {
   const user = await requireUser();
+  const { tr } = await getTr();
   const { taskCode } = await params;
 
   const task = await prisma.writingTask.findUnique({ where: { code: taskCode } });
@@ -36,7 +38,10 @@ export default async function WritingTaskPage({
 
   return (
     <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav className="text-muted-foreground flex items-center gap-1 text-xs">
+      <nav
+        aria-label={tr("Navigasi halaman", "Breadcrumb")}
+        className="text-muted-foreground flex items-center gap-1 text-xs"
+      >
         <Link href="/writing-lab" className="hover:underline">
           Writing Lab
         </Link>
@@ -51,8 +56,12 @@ export default async function WritingTaskPage({
         <CardContent className="flex flex-wrap gap-1.5">
           <Badge variant="outline">{WRITING_TASK_TYPE_LABEL[task.taskType]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[task.level]}</Badge>
-          <Badge variant="outline">min. {task.minWords} kata</Badge>
-          <Badge variant="outline">{task.suggestedMinutes} menit</Badge>
+          <Badge variant="outline">
+            min. {task.minWords} {tr("kata", "words")}
+          </Badge>
+          <Badge variant="outline">
+            {task.suggestedMinutes} {tr("menit", "min")}
+          </Badge>
         </CardContent>
       </Card>
 

@@ -3,6 +3,7 @@
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { countWords } from "@/lib/content/word-count";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export type SubmissionDraft = {
   id: string;
@@ -18,7 +19,8 @@ export async function startWritingSubmissionAction(
   const user = await requireUser();
   const task = await prisma.writingTask.findUnique({ where: { code: taskCode } });
   if (!task || task.reviewStatus !== "PUBLISHED") {
-    return { error: "Writing task tidak ditemukan." };
+    const { tr } = await getTr();
+    return { error: tr("Writing task tidak ditemukan.", "Writing task not found.") };
   }
 
   const submission = await prisma.writingSubmission.create({
@@ -43,8 +45,18 @@ export async function saveDraftAction(
 ): Promise<SaveDraftResult> {
   const user = await requireUser();
   const submission = await prisma.writingSubmission.findUnique({ where: { id: submissionId } });
-  if (!submission || submission.userId !== user.id) return { error: "Draft tidak ditemukan." };
-  if (submission.status !== "DRAFT") return { error: "Draft sudah disubmit, tidak bisa diedit." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Draft tidak ditemukan.", "Draft not found.") };
+  }
+  if (submission.status !== "DRAFT") {
+    return {
+      error: tr(
+        "Draft sudah disubmit, tidak bisa diedit.",
+        "This draft has already been submitted and can't be edited.",
+      ),
+    };
+  }
 
   const wordCount = countWords(body);
   const history = Array.isArray(submission.draftHistory)
@@ -86,7 +98,10 @@ export async function submitWritingAction(
     where: { id: submissionId },
     include: { writingTask: true },
   });
-  if (!submission || submission.userId !== user.id) return { error: "Draft tidak ditemukan." };
+  const { tr } = await getTr();
+  if (!submission || submission.userId !== user.id) {
+    return { error: tr("Draft tidak ditemukan.", "Draft not found.") };
+  }
 
   if (submission.status === "SUBMITTED") {
     return {
@@ -95,7 +110,12 @@ export async function submitWritingAction(
     };
   }
   if (body.trim().length === 0) {
-    return { error: "Tulisan masih kosong — tidak ada yang bisa disubmit." };
+    return {
+      error: tr(
+        "Tulisan masih kosong — tidak ada yang bisa disubmit.",
+        "Your answer is empty — there is nothing to submit.",
+      ),
+    };
   }
 
   await prisma.writingSubmission.update({

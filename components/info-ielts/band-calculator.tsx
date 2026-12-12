@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { calculateOverallBand } from "@/lib/scoring/overall-band";
+import { useTr } from "@/lib/i18n/locale-provider";
 
 const BAND_OPTIONS = Array.from({ length: 19 }, (_, i) => (i * 0.5).toFixed(1));
 
@@ -26,6 +27,7 @@ type SkillKey = (typeof SKILLS)[number]["key"];
  * four themselves (e.g. from a real test, or their own self-assessment).
  */
 export function BandCalculator() {
+  const tr = useTr();
   const [bands, setBands] = useState<Record<SkillKey, string>>({
     listening: "6.0",
     reading: "6.0",
@@ -72,20 +74,21 @@ export function BandCalculator() {
         ))}
       </div>
       <Button type="button" onClick={handleCalculate}>
-        Hitung Overall Band
+        {tr("Hitung Overall Band", "Calculate Overall Band")}
       </Button>
       {result !== null ? (
         <p className="text-sm">
-          Estimasi overall band:{" "}
+          {tr("Estimasi overall band:", "Estimated overall band:")}{" "}
           <span className="text-lg font-semibold" data-testid="band-calculator-result">
             {result}
           </span>
         </p>
       ) : null}
       <p className="text-muted-foreground text-xs">
-        Kalkulator ini hanya menerapkan rumus pembulatan resmi IELTS terhadap empat angka band yang
-        Anda masukkan sendiri — bukan menilai jawaban Anda. Masukkan band asli dari tes resmi, atau
-        estimasi Anda sendiri per skill, untuk melihat kemungkinan overall band.
+        {tr(
+          "Kalkulator ini hanya menerapkan rumus pembulatan resmi IELTS terhadap empat angka band yang Anda masukkan sendiri — bukan menilai jawaban Anda. Masukkan band asli dari tes resmi, atau estimasi Anda sendiri per skill, untuk melihat kemungkinan overall band.",
+          "This calculator only applies the official IELTS rounding rule to the four band scores you enter yourself — it does not assess your answers. Enter your real bands from an official test, or your own estimate for each skill, to see the likely overall band.",
+        )}
       </p>
     </div>
   );

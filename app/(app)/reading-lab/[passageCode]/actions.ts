@@ -3,6 +3,7 @@
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { recordQuestionAttempt } from "@/lib/practice/record-attempt";
+import { getTr } from "@/lib/i18n/get-tr";
 
 export type ReadingQuestionResult = {
   correct: boolean;
@@ -31,7 +32,10 @@ export async function checkReadingAnswersAction(
     where: { code: passageCode },
     include: { questions: { where: { reviewStatus: "PUBLISHED" } } },
   });
-  if (!passage) return { error: "Passage tidak ditemukan." };
+  if (!passage) {
+    const { tr } = await getTr();
+    return { error: tr("Passage tidak ditemukan.", "Passage not found.") };
+  }
 
   const results: Record<string, ReadingQuestionResult> = {};
   for (const q of passage.questions) {

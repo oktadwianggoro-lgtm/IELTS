@@ -4,23 +4,27 @@ import { useState, useTransition } from "react";
 import { Button } from "@/components/ui/button";
 import type { ContentActionState } from "@/app/(admin)/admin/content/[code]/actions";
 import type { ContentStatus } from "@prisma/client";
+import { useTr } from "@/lib/i18n/locale-provider";
+import type { Tr } from "@/lib/i18n/tr";
 
-const ACTIONS: Record<
-  ContentStatus,
-  { to: ContentStatus; label: string; variant?: "outline" | "default" }[]
-> = {
-  DRAFT: [{ to: "IN_REVIEW", label: "Kirim untuk Review" }],
-  IN_REVIEW: [
-    { to: "DRAFT", label: "Kembalikan ke Draft", variant: "outline" },
-    { to: "APPROVED", label: "Setujui" },
-  ],
-  APPROVED: [
-    { to: "DRAFT", label: "Kembalikan ke Draft", variant: "outline" },
-    { to: "PUBLISHED", label: "Terbitkan" },
-  ],
-  PUBLISHED: [{ to: "ARCHIVED", label: "Arsipkan", variant: "outline" }],
-  ARCHIVED: [{ to: "DRAFT", label: "Kembalikan ke Draft", variant: "outline" }],
-};
+function actionsFor(
+  tr: Tr,
+): Record<ContentStatus, { to: ContentStatus; label: string; variant?: "outline" | "default" }[]> {
+  const toDraft = tr("Kembalikan ke Draft", "Back to Draft");
+  return {
+    DRAFT: [{ to: "IN_REVIEW", label: tr("Kirim untuk Review", "Submit for Review") }],
+    IN_REVIEW: [
+      { to: "DRAFT", label: toDraft, variant: "outline" },
+      { to: "APPROVED", label: tr("Setujui", "Approve") },
+    ],
+    APPROVED: [
+      { to: "DRAFT", label: toDraft, variant: "outline" },
+      { to: "PUBLISHED", label: tr("Terbitkan", "Publish") },
+    ],
+    PUBLISHED: [{ to: "ARCHIVED", label: tr("Arsipkan", "Archive"), variant: "outline" }],
+    ARCHIVED: [{ to: "DRAFT", label: toDraft, variant: "outline" }],
+  };
+}
 
 export function StatusTransitionButtons({
   code,
@@ -31,10 +35,11 @@ export function StatusTransitionButtons({
   currentStatus: ContentStatus;
   onTransition: (code: string, targetStatus: ContentStatus) => Promise<ContentActionState>;
 }) {
+  const tr = useTr();
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState<string | null>(null);
 
-  const actions = ACTIONS[currentStatus] ?? [];
+  const actions = actionsFor(tr)[currentStatus] ?? [];
   if (actions.length === 0) return null;
 
   return (
@@ -54,7 +59,7 @@ export function StatusTransitionButtons({
               });
             }}
           >
-            {pending ? "Memproses..." : action.label}
+            {pending ? tr("Memproses...", "Processing...") : action.label}
           </Button>
         ))}
       </div>

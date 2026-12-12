@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { signOut } from "@/auth";
 import { getSession } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 
 /**
  * A Route Handler, not a Server Action — same reasoning as
@@ -21,8 +22,9 @@ import { prisma } from "@/lib/db";
  */
 export async function POST(request: Request) {
   const session = await getSession();
+  const { tr } = await getTr();
   if (!session?.user?.email) {
-    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+    return NextResponse.json({ error: tr("Anda harus masuk terlebih dahulu.", "You need to sign in first.") }, { status: 401 });
   }
   const user = session.user;
 
@@ -30,7 +32,7 @@ export async function POST(request: Request) {
   const confirmationEmail = typeof body?.confirmationEmail === "string" ? body.confirmationEmail : "";
 
   if (confirmationEmail.trim().toLowerCase() !== user.email?.toLowerCase()) {
-    return NextResponse.json({ error: "Email konfirmasi tidak cocok." }, { status: 400 });
+    return NextResponse.json({ error: tr("Email konfirmasi tidak cocok.", "The confirmation email does not match.") }, { status: 400 });
   }
 
   try {
@@ -38,8 +40,10 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json(
       {
-        error:
+        error: tr(
           "Akun tidak dapat dihapus karena masih memiliki konten (lesson/soal) yang Anda buat atau tinjau. Pindahkan kepemilikan konten tersebut ke admin lain terlebih dahulu.",
+          "This account cannot be deleted because it still owns content (lessons/questions) you created or reviewed. Transfer ownership of that content to another admin first.",
+        ),
       },
       { status: 409 },
     );

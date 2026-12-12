@@ -4,9 +4,9 @@ import { useLocale } from "@/lib/i18n/locale-provider";
 import type { Locale } from "@/lib/i18n/dictionary";
 import { cn } from "@/lib/utils";
 
-const OPTIONS: { value: Locale; label: string }[] = [
-  { value: "id", label: "ID" },
-  { value: "en", label: "EN" },
+const OPTIONS: { value: Locale; label: string; name: string }[] = [
+  { value: "id", label: "ID", name: "Bahasa Indonesia" },
+  { value: "en", label: "EN", name: "English" },
 ];
 
 export function LanguageToggle({ label }: { label: string }) {
@@ -23,6 +23,8 @@ export function LanguageToggle({ label }: { label: string }) {
           key={option.value}
           type="button"
           aria-pressed={locale === option.value}
+          aria-label={option.name}
+          lang={option.value}
           onClick={() => setLocale(option.value)}
           className={cn(
             "rounded-sm px-2 py-1 transition-colors",

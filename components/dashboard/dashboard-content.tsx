@@ -26,7 +26,9 @@ import {
   ChartTooltip,
   ChartTooltipContent,
 } from "@/components/ui/chart";
-import { useLocale } from "@/lib/i18n/locale-provider";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
+import { intlLocale } from "@/lib/i18n/tr";
+import { achievementText } from "@/lib/gamification/catalog";
 import { cn } from "@/lib/utils";
 
 const ACHIEVEMENT_ICONS: Record<string, LucideIcon> = {
@@ -76,13 +78,10 @@ export type DashboardLastTestResult =
     }
   | null;
 
-const chartConfig = {
-  accuracyPct: { label: "Akurasi (%)", color: "var(--chart-1)" },
-} satisfies ChartConfig;
-
 export function DashboardContent({
   userName,
   onboardingCompleted,
+  diagnosticCompleted = false,
   todayPlanItems,
   streak,
   xp,
@@ -95,6 +94,7 @@ export function DashboardContent({
 }: {
   userName: string | null;
   onboardingCompleted: boolean;
+  diagnosticCompleted?: boolean;
   todayPlanItems: TodayPlanItem[];
   streak: { currentStreakDays: number; longestStreakDays: number };
   xp: { xp: number; level: number; current: number; needed: number };
@@ -105,7 +105,11 @@ export function DashboardContent({
   nextLesson: { title: string; href: string } | null;
   notifications: { id: string; message: string; href?: string }[];
 }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const tr = useTr();
+  const chartConfig = {
+    accuracyPct: { label: tr("Akurasi (%)", "Accuracy (%)"), color: "var(--chart-1)" },
+  } satisfies ChartConfig;
 
   return (
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
@@ -120,7 +124,7 @@ export function DashboardContent({
               <span className="flex-1">{n.message}</span>
               {n.href ? (
                 <Link href={n.href} className="font-medium hover:underline">
-                  Lihat
+                  {tr("Lihat", "View")}
                 </Link>
               ) : null}
             </div>
@@ -131,7 +135,7 @@ export function DashboardContent({
       <Card className="border-brand-navy/20 bg-brand-navy/5">
         <CardHeader>
           <CardTitle className="text-xl">
-            {userName ? `Halo, ${userName}!` : t.dashboard.welcomeTitle}
+            {userName ? tr(`Halo, ${userName}!`, `Hi, ${userName}!`) : t.dashboard.welcomeTitle}
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
@@ -144,19 +148,41 @@ export function DashboardContent({
             )}
             <div>
               <p className="text-sm font-medium">
-                {onboardingCompleted ? "Onboarding selesai" : t.dashboard.nextStepTitle}
+                {onboardingCompleted
+                  ? tr("Onboarding selesai", "Onboarding complete")
+                  : t.dashboard.nextStepTitle}
               </p>
               <p className="text-muted-foreground mt-1 text-sm">
-                {onboardingCompleted
-                  ? "Kerjakan diagnostic test untuk mendapat rencana belajar personal."
-                  : t.dashboard.nextStepBody}
+                {!onboardingCompleted
+                  ? t.dashboard.nextStepBody
+                  : diagnosticCompleted
+                    ? tr(
+                        "Diagnostic test selesai. Ikuti rencana belajar dan jalur belajar Anda, lalu ukur kemajuan lewat Tryout.",
+                        "Diagnostic test done. Follow your study plan and learning path, then measure progress with a Tryout.",
+                      )
+                    : tr(
+                        "Kerjakan diagnostic test untuk mendapat rencana belajar personal.",
+                        "Take the diagnostic test to get a personal study plan.",
+                      )}
               </p>
             </div>
           </div>
           <Button
             render={
-              <Link href={onboardingCompleted ? "/mulai-dari-sini" : "/onboarding"}>
-                {onboardingCompleted ? t.common.learnMore : "Lengkapi onboarding"}
+              <Link
+                href={
+                  !onboardingCompleted
+                    ? "/onboarding"
+                    : diagnosticCompleted
+                      ? "/jalur-belajar"
+                      : "/mulai-dari-sini"
+                }
+              >
+                {!onboardingCompleted
+                  ? tr("Lengkapi onboarding", "Complete onboarding")
+                  : diagnosticCompleted
+                    ? tr("Buka Jalur Belajar", "Open Learning Path")
+                    : t.common.learnMore}
               </Link>
             }
             variant="outline"
@@ -175,12 +201,17 @@ export function DashboardContent({
               )}
               aria-hidden
             />
-            <CardTitle className="text-sm font-medium">Streak Belajar</CardTitle>
+            <CardTitle className="text-sm font-medium">
+              {tr("Streak Belajar", "Study Streak")}
+            </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-2xl font-semibold">{streak.currentStreakDays} hari</p>
+            <p className="text-2xl font-semibold">
+              {streak.currentStreakDays} {tr("hari", "days")}
+            </p>
             <p className="text-muted-foreground text-xs">
-              Rekor terpanjang: {streak.longestStreakDays} hari
+              {tr("Rekor terpanjang", "Longest streak")}: {streak.longestStreakDays}{" "}
+              {tr("hari", "days")}
             </p>
           </CardContent>
         </Card>
@@ -198,7 +229,7 @@ export function DashboardContent({
               />
             </div>
             <p className="text-muted-foreground text-xs">
-              {xp.current} / {xp.needed} XP menuju level {xp.level + 1}
+              {xp.current} / {xp.needed} XP {tr("menuju level", "to level")} {xp.level + 1}
             </p>
           </CardContent>
         </Card>
@@ -263,7 +294,10 @@ export function DashboardContent({
               </ChartContainer>
             )}
             <p className="text-muted-foreground mt-2 text-xs">
-              Estimasi akurasi mingguan dari soal latihan — bukan skor resmi IELTS.
+              {tr(
+                "Estimasi akurasi mingguan dari soal latihan — bukan skor resmi IELTS.",
+                "Weekly accuracy estimate from practice questions — not an official IELTS score.",
+              )}
             </p>
           </CardContent>
         </Card>
@@ -284,7 +318,7 @@ export function DashboardContent({
                       {item.label}
                     </Link>
                     <span className="text-muted-foreground ml-2 text-xs">
-                      {new Date(item.at).toLocaleDateString("id-ID")}
+                      {new Date(item.at).toLocaleDateString(intlLocale(locale))}
                     </span>
                   </li>
                 ))}
@@ -296,16 +330,17 @@ export function DashboardContent({
 
       <Card>
         <CardHeader>
-          <CardTitle className="text-sm font-medium">Pencapaian</CardTitle>
+          <CardTitle className="text-sm font-medium">{tr("Pencapaian", "Achievements")}</CardTitle>
         </CardHeader>
         <CardContent>
           <div className="flex flex-wrap gap-3">
             {achievements.map((a) => {
               const Icon = ACHIEVEMENT_ICONS[a.icon] ?? Trophy;
+              const text = achievementText(a.code, locale, a);
               return (
                 <div
                   key={a.code}
-                  title={a.description}
+                  title={text.description}
                   className={cn(
                     "flex w-24 flex-col items-center gap-1 rounded-md border p-2 text-center",
                     // Locked badges are de-emphasised with a dashed border and a faded
@@ -324,8 +359,10 @@ export function DashboardContent({
                     aria-hidden
                   />
                   <p className="text-xs font-medium">
-                    {a.title}
-                    {a.earned ? null : <span className="sr-only"> (belum diraih)</span>}
+                    {text.title}
+                    {a.earned ? null : (
+                      <span className="sr-only"> {tr("(belum diraih)", "(not yet earned)")}</span>
+                    )}
                   </p>
                 </div>
               );
@@ -338,19 +375,26 @@ export function DashboardContent({
         {lastTestResult ? (
           <Card>
             <CardHeader>
-              <CardTitle className="text-sm font-medium">Hasil Tes Terakhir</CardTitle>
+              <CardTitle className="text-sm font-medium">
+                {tr("Hasil Tes Terakhir", "Latest Test Result")}
+              </CardTitle>
             </CardHeader>
             <CardContent className="space-y-1 text-sm">
               {lastTestResult.kind === "diagnostic" ? (
-                <p>Diagnostic test — estimasi level: {lastTestResult.level ?? "—"}</p>
+                <p>
+                  Diagnostic test — {tr("estimasi level", "estimated level")}:{" "}
+                  {lastTestResult.level ?? "—"}
+                </p>
               ) : (
                 <p>
                   {lastTestResult.title} — {lastTestResult.rawScore}/{lastTestResult.maxRawScore}
-                  {lastTestResult.band !== null ? `, estimasi band ${lastTestResult.band}` : ""}
+                  {lastTestResult.band !== null
+                    ? `, ${tr("estimasi band", "estimated band")} ${lastTestResult.band}`
+                    : ""}
                 </p>
               )}
               <Link href={lastTestResult.href} className="text-xs hover:underline">
-                Lihat detail
+                {tr("Lihat detail", "View details")}
               </Link>
             </CardContent>
           </Card>
@@ -359,12 +403,14 @@ export function DashboardContent({
         {nextLesson ? (
           <Card>
             <CardHeader>
-              <CardTitle className="text-sm font-medium">Belajar Berikutnya</CardTitle>
+              <CardTitle className="text-sm font-medium">
+                {tr("Belajar Berikutnya", "Up Next")}
+              </CardTitle>
             </CardHeader>
             <CardContent className="space-y-1 text-sm">
               <p>{nextLesson.title}</p>
               <Link href={nextLesson.href} className="text-xs hover:underline">
-                Mulai lesson ini
+                {tr("Mulai lesson ini", "Start this lesson")}
               </Link>
             </CardContent>
           </Card>

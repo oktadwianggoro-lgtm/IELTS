@@ -2,6 +2,12 @@ import "server-only";
 import { prisma } from "@/lib/db";
 import { gradeAnswer } from "@/lib/content/grade-answer";
 import type { AttemptSource } from "@prisma/client";
+import { sm2Review } from "@/lib/srs/sm2";
+
+/** Passage-bound questions can't be reviewed as text-only cards in
+ * /buku-kesalahan (it links back to the lab instead), so a correct answer in
+ * the Listening/Reading Lab IS their review: it advances their SM-2 schedule. */
+const LAB_REVIEW_SOURCES: AttemptSource[] = ["LISTENING_PRACTICE", "READING_PRACTICE"];
 
 export type RecordedAttemptResult = { correct: boolean; explanation: string };
 
@@ -11,9 +17,10 @@ export type RecordedAttemptResult = { correct: boolean; explanation: string };
  * Kesalahan entry so it surfaces for review today. Shared by every surface
  * that grades a `Question` outside its own lesson mini-quiz (Latihan
  * Harian, Listening Lab, and future labs) so this logic lives in one place.
- * Spaced-repetition state (interval/ease/repetitions) is only ever advanced
- * by the dedicated review flow in /buku-kesalahan, not by regular
- * practice/lab attempts — see docs/DECISIONS.md D-026.
+ * Spaced-repetition state (interval/ease/repetitions) is advanced by the
+ * dedicated review flow in /buku-kesalahan (D-026) — except for Listening/
+ * Reading passage questions, whose review happens in their lab (see
+ * LAB_REVIEW_SOURCES), otherwise they would stay "due" forever.
  */
 export async function recordQuestionAttempt(
   userId: string,
@@ -54,6 +61,31 @@ export async function recordQuestionAttempt(
       },
       update: { lastSubmittedAnswer: submitted, nextReviewAt: now },
     });
+  } else if (LAB_REVIEW_SOURCES.includes(source)) {
+    const now = new Date();
+    const entry = await prisma.mistakeBookEntry.findUnique({
+      where: { userId_questionId: { userId, questionId: question.id } },
+    });
+    if (entry && entry.nextReviewAt <= now) {
+      const { state, nextReviewAt } = sm2Review(
+        {
+          intervalDays: entry.intervalDays,
+          easeFactor: entry.easeFactor,
+          repetitions: entry.repetitions,
+        },
+        4,
+        now,
+      );
+      await prisma.mistakeBookEntry.update({
+        where: { id: entry.id },
+        data: {
+          ...state,
+          nextReviewAt,
+          reviewCount: { increment: 1 },
+          lastReviewedAt: now,
+        },
+      });
+    }
   }
 
   return { correct, explanation: question.explanation };

@@ -5,17 +5,29 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/labels";
 import type { ReadingExamType } from "@prisma/client";
+import { getTr } from "@/lib/i18n/get-tr";
+
+export const metadata = { title: "Reading Lab" };
 
 const EXAM_TYPE_ORDER: ReadingExamType[] = ["ACADEMIC", "GENERAL_TRAINING"];
 
 export default async function ReadingLabPage() {
-  await requireUser();
+  const user = await requireUser();
+  const { tr } = await getTr();
 
   const passages = await prisma.readingPassage.findMany({
     where: { reviewStatus: "PUBLISHED" },
     orderBy: [{ examType: "asc" }, { title: "asc" }],
-    include: { _count: { select: { questions: true } } },
+    include: { _count: { select: { questions: { where: { reviewStatus: "PUBLISHED" } } } } },
   });
+
+  // Passages this user has already answered at least one question of.
+  const attempted = await prisma.questionAttempt.findMany({
+    where: { userId: user.id, question: { readingPassageId: { not: null } } },
+    distinct: ["questionId"],
+    select: { question: { select: { readingPassageId: true } } },
+  });
+  const donePassageIds = new Set(attempted.map((a) => a.question.readingPassageId));
 
   const byExamType = new Map<ReadingExamType, typeof passages>();
   for (const p of passages) {
@@ -29,8 +41,10 @@ export default async function ReadingLabPage() {
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">Reading Lab</h1>
         <p className="text-muted-foreground mt-1 text-sm">
-          Latih Reading lewat passage asli dengan navigasi paragraf, highlight, dan ulasan berbasis
-          bukti dari teks.
+          {tr(
+            "Latih Reading lewat passage asli dengan navigasi paragraf, highlight, dan ulasan berbasis bukti dari teks.",
+            "Practise Reading with authentic-style passages, paragraph navigation, highlighting, and evidence-based review from the text.",
+          )}
         </p>
       </div>
 
@@ -43,7 +57,9 @@ export default async function ReadingLabPage() {
             </CardHeader>
             <CardContent className="grid gap-2 lg:grid-cols-2">
               {items.length === 0 ? (
-                <p className="text-muted-foreground text-sm">Segera tersedia.</p>
+                <p className="text-muted-foreground text-sm">
+                  {tr("Segera tersedia.", "Coming soon.")}
+                </p>
               ) : (
                 items.map((p) => (
                   <Link
@@ -54,11 +70,15 @@ export default async function ReadingLabPage() {
                     <div>
                       <p className="font-medium">{p.title}</p>
                       <p className="text-muted-foreground text-xs">
-                        {PEDAGOGICAL_LEVEL_LABEL[p.level]} · {p.topic} · {p.wordCount} kata ·{" "}
-                        {p._count.questions} soal
+                        {PEDAGOGICAL_LEVEL_LABEL[p.level]} · {p.topic} · {p.wordCount}{" "}
+                        {tr("kata", "words")} · {p._count.questions} {tr("soal", "questions")}
                       </p>
                     </div>
-                    <Badge variant="outline">Mulai</Badge>
+                    {donePassageIds.has(p.id) ? (
+                      <Badge variant="secondary">{tr("Sudah dikerjakan", "Done")}</Badge>
+                    ) : (
+                      <Badge variant="outline">{tr("Mulai", "Start")}</Badge>
+                    )}
                   </Link>
                 ))
               )}

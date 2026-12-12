@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useTransition } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { CheckCircle2, XCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -23,7 +24,8 @@ import {
   checkPracticeAnswerAction,
   tagMistakeReasonAction,
 } from "@/app/(app)/latihan-harian/actions";
-import { ERROR_REASON_LABEL } from "@/lib/content/labels";
+import { getLabels } from "@/lib/content/labels";
+import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 import { cn } from "@/lib/utils";
 import type { ErrorReason } from "@prisma/client";
 
@@ -44,6 +46,7 @@ function PracticeCard({
   pending: boolean;
   onCheck: (submittedRaw: string, timeSpentMs: number) => void;
 }) {
+  const tr = useTr();
   const [value, setValue] = useState("");
   const startedAt = useRef(0);
 
@@ -60,9 +63,15 @@ function PracticeCard({
             <span className="flex-1">{question.prompt.text}</span>
             {result ? (
               result.correct ? (
-                <CheckCircle2 className="text-success h-4 w-4 shrink-0" aria-label="Benar" />
+                <CheckCircle2
+                  className="text-success h-4 w-4 shrink-0"
+                  aria-label={tr("Benar", "Correct")}
+                />
               ) : (
-                <XCircle className="text-destructive h-4 w-4 shrink-0" aria-label="Salah" />
+                <XCircle
+                  className="text-destructive h-4 w-4 shrink-0"
+                  aria-label={tr("Salah", "Incorrect")}
+                />
               )
             ) : null}
           </CardTitle>
@@ -82,7 +91,7 @@ function PracticeCard({
           onClick={() => onCheck(value, Date.now() - startedAt.current)}
           disabled={!value.trim() || pending}
         >
-          {pending ? "Memeriksa..." : "Periksa Jawaban"}
+          {pending ? tr("Memeriksa...", "Checking...") : tr("Periksa Jawaban", "Check Answer")}
         </Button>
       ) : null}
     </>
@@ -90,6 +99,10 @@ function PracticeCard({
 }
 
 export function PracticeSessionForm({ questions }: { questions: QuizQuestionPublic[] }) {
+  const tr = useTr();
+  const { locale } = useLocale();
+  const errorReasonLabel = getLabels(locale).errorReason;
+  const router = useRouter();
   const [index, setIndex] = useState(0);
   const [results, setResults] = useState<Record<string, CardResult>>({});
   const [reasons, setReasons] = useState<Record<string, ErrorReason | null>>({});
@@ -105,6 +118,15 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
       if ("error" in result) return;
       setResults((prev) => ({ ...prev, [current.code]: result }));
     });
+  }
+
+  /** "Latihan Lagi": a fresh adaptive set — reset this session and ask the
+   * server page for a newly sampled set (same URL, so ?fokus= is kept). */
+  function handleRestart() {
+    setIndex(0);
+    setResults({});
+    setReasons({});
+    startTransition(() => router.refresh());
   }
 
   function handleReasonChange(code: string, reason: ErrorReason) {
@@ -124,15 +146,21 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
       <div className="space-y-4">
         <Card className="border-brand-navy/20 bg-brand-navy/5">
           <CardHeader>
-            <CardTitle>Sesi latihan selesai</CardTitle>
+            <CardTitle>{tr("Sesi latihan selesai", "Practice session complete")}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-1">
             <p className="text-sm">
-              {correctCount} / {questions.length} jawaban benar.
+              {tr(
+                `${correctCount} / ${questions.length} jawaban benar.`,
+                `${correctCount} / ${questions.length} answers correct.`,
+              )}
             </p>
             {wrongCodes.length > 0 ? (
               <p className="text-muted-foreground text-sm">
-                {wrongCodes.length} soal ditambahkan ke Buku Kesalahan untuk direview nanti.
+                {tr(
+                  `${wrongCodes.length} soal ditambahkan ke Buku Kesalahan untuk direview nanti.`,
+                  `${wrongCodes.length} question(s) added to your Mistake Book to review later.`,
+                )}
               </p>
             ) : null}
           </CardContent>
@@ -141,7 +169,9 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
         {wrongCodes.length > 0 ? (
           <Card>
             <CardHeader>
-              <CardTitle className="text-base">Tandai alasan kesalahan (opsional)</CardTitle>
+              <CardTitle className="text-base">
+                {tr("Tandai alasan kesalahan (opsional)", "Tag why you got it wrong (optional)")}
+              </CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">
               {wrongCodes.map((code) => {
@@ -157,12 +187,12 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
                       onValueChange={(v) => handleReasonChange(code, v as ErrorReason)}
                     >
                       <SelectTrigger className="w-full sm:w-72">
-                        <SelectValue placeholder="Pilih alasan" />
+                        <SelectValue placeholder={tr("Pilih alasan", "Choose a reason")} />
                       </SelectTrigger>
                       <SelectContent>
-                        {(Object.keys(ERROR_REASON_LABEL) as ErrorReason[]).map((reason) => (
+                        {(Object.keys(errorReasonLabel) as ErrorReason[]).map((reason) => (
                           <SelectItem key={reason} value={reason}>
-                            {ERROR_REASON_LABEL[reason]}
+                            {errorReasonLabel[reason]}
                           </SelectItem>
                         ))}
                       </SelectContent>
@@ -174,13 +204,19 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
           </Card>
         ) : null}
 
-        <div className="flex gap-2">
-          <Button render={<Link href="/latihan-harian">Latihan Lagi</Link>} variant="outline" />
+        <div className="flex flex-wrap gap-2">
+          <Button type="button" variant="outline" onClick={handleRestart} disabled={pending}>
+            {tr("Latihan Lagi", "Practise Again")}
+          </Button>
           <Button
-            render={<Link href="/buku-kesalahan">Buka Buku Kesalahan</Link>}
+            render={
+              <Link href="/buku-kesalahan">{tr("Buka Buku Kesalahan", "Open Mistake Book")}</Link>
+            }
             variant="outline"
           />
-          <Button render={<Link href="/dashboard">Kembali ke Beranda</Link>} />
+          <Button
+            render={<Link href="/dashboard">{tr("Kembali ke Beranda", "Back to Home")}</Link>}
+          />
         </div>
       </div>
     );
@@ -192,7 +228,7 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
     <div className="space-y-4">
       <Progress value={(index / questions.length) * 100} />
       <p className="text-muted-foreground text-sm">
-        Soal {index + 1} / {questions.length}
+        {tr("Soal", "Question")} {index + 1} / {questions.length}
       </p>
 
       <PracticeCard
@@ -205,7 +241,9 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
 
       {result ? (
         <Button type="button" onClick={() => setIndex((i) => i + 1)}>
-          {index + 1 < questions.length ? "Lanjut" : "Lihat Ringkasan"}
+          {index + 1 < questions.length
+            ? tr("Lanjut", "Next")
+            : tr("Lihat Ringkasan", "See Summary")}
         </Button>
       ) : null}
     </div>

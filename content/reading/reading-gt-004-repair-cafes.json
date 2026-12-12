@@ -210,6 +210,58 @@
       "evidence": "Paragraf G: \"...and arranging insurance before the first event.\"",
       "topics": ["society-culture"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "READING-GT-004-Q11",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Summary: Not every item can be saved. For each repair attempt, organisers make a basic ____ showing what the item was, what was wrong with it and whether it was fixed.",
+        "instructions": "Lengkapi ringkasan dengan SATU KATA SAJA dari passage."
+      },
+      "answerKey": "record",
+      "explanation": "Paragraf D: penyelenggara \"keep a simple record of each repair attempt\", mencatat jenis barang, kerusakannya, dan apakah berhasil diperbaiki. \"Basic\" = parafrase \"simple\"; \"what was wrong with it\" = \"the fault\". Kata \"form\" (Paragraf E) tidak cocok karena formulir itu ditandatangani pengunjung untuk urusan jaminan, bukan catatan perbaikan.",
+      "evidence": "Paragraf D: \"Organisers keep a simple record of each repair attempt, noting the type of item, the fault and whether the repair succeeded.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q12",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 3,
+      "wordLimit": 1,
+      "prompt": {
+        "text": "Summary: When an item is beyond repair, it is frequently dismantled so that useful ____ can be saved and used to fix other things later.",
+        "instructions": "Lengkapi ringkasan dengan SATU KATA SAJA dari passage."
+      },
+      "answerKey": "components",
+      "explanation": "Paragraf D: barang yang tidak bisa diperbaiki \"are often taken apart so that useful components can be kept for future repairs\". \"Dismantled\" = \"taken apart\", \"saved\" = \"kept\". \"Spare parts\" juga muncul di Paragraf D, tetapi dalam konteks lain (suku cadang model lama sulit dicari) dan terdiri dari dua kata, melebihi batas SATU KATA. Gunakan bentuk jamak \"components\" sesuai teks.",
+      "evidence": "Paragraf D: \"Items that cannot be fixed are often taken apart so that useful components can be kept for future repairs.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "READING-GT-004-Q13",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "According to the passage, younger volunteers at repair cafés ...",
+        "instructions": "Pilih akhir kalimat (A-F) yang paling tepat. Ada lebih banyak pilihan daripada soal."
+      },
+      "options": [
+        { "id": "A", "text": "A. are asked to sign a form accepting that repairs cannot be guaranteed." },
+        { "id": "B", "text": "B. develop abilities that can help them when they apply for work." },
+        { "id": "C", "text": "C. must be accompanied by an adult at all times." },
+        { "id": "D", "text": "D. are responsible for testing all electrical items." },
+        { "id": "E", "text": "E. are trained to run workshops in local schools." },
+        { "id": "F", "text": "F. keep a written record of every repair attempt." }
+      ],
+      "answerKey": "B",
+      "explanation": "Paragraf F: relawan muda \"gain skills and experience that look good on a job application\". \"Develop abilities\" = \"gain skills\", \"help them when they apply for work\" = \"look good on a job application\". Jadi B. Opsi lain merujuk ke kelompok berbeda: A = pengunjung (Paragraf E), C = anak-anak (Paragraf E), D = relawan yang berkualifikasi (Paragraf E), F = penyelenggara (Paragraf D). Opsi E menjebak: Paragraf F memang menyebut workshop di sekolah, tetapi yang menjalankannya \"some groups\", dan tidak ada informasi bahwa relawan muda dilatih untuk itu.",
+      "evidence": "Paragraf F: \"while younger volunteers gain skills and experience that look good on a job application.\"",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 55
     }
   ]
 }

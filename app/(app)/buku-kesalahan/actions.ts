@@ -2,6 +2,7 @@
 
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { getTr } from "@/lib/i18n/get-tr";
 import { describeExpectedAnswer, gradeAnswer } from "@/lib/content/grade-answer";
 import { sm2Review, type SM2Quality, type SM2State } from "@/lib/srs/sm2";
 
@@ -28,7 +29,10 @@ export async function checkMistakeReviewAction(
       },
     },
   });
-  if (!entry || entry.userId !== user.id) return { error: "Kartu review tidak ditemukan." };
+  if (!entry || entry.userId !== user.id) {
+    const { tr } = await getTr();
+    return { error: tr("Kartu review tidak ditemukan.", "Review card not found.") };
+  }
 
   const correct = gradeAnswer(entry.question, submitted);
 

@@ -132,3 +132,23 @@ export function generateStudyPlan(input: GeneratePlanInput): StudyPlanItemDraft[
 
   return items;
 }
+
+/**
+ * `reason` is persisted in Indonesian (StudyPlanItem.reason); translate the
+ * known generator reasons at render time so existing plans follow the UI
+ * language too. Unknown text is returned unchanged.
+ */
+export function localizePlanReason(
+  reason: string,
+  tr: (id: string, en: string) => string,
+  skillLabel: (skill: string) => string = (s) => s,
+): string {
+  const weak = reason.match(/^Prioritas: area yang masih lemah \((\w+)\)$/);
+  if (weak) {
+    const label = skillLabel(weak[1]);
+    return tr(`Prioritas: area yang masih lemah (${label})`, `Priority: a weak area (${label})`);
+  }
+  if (reason === "Sesuai level Anda saat ini") return tr(reason, "Matches your current level");
+  if (reason === "Lanjutan jalur belajar") return tr(reason, "Next step in your learning path");
+  return reason;
+}
