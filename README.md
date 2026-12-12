@@ -21,7 +21,23 @@ atau di VS Code: _Terminal → Run Build Task_ / `Ctrl+Shift+B`). Skrip ini otom
 3. menjalankan migrasi + seed database,
 4. memuat semua materi dari `content/` dan **langsung menerbitkannya**
    (`npm run content:import:publish` — hanya konten repo yang masih DRAFT),
-5. menjalankan `npm run dev` dan membuka http://localhost:3200.
+5. membangun **versi produksi** (`next build`) lalu menjalankan `next start` dan
+   membuka http://localhost:3200.
+
+Langkah 3–5 hanya diulang bila sumbernya berubah (penanda di `.local\stamps`),
+jadi pembukaan kedua dan seterusnya hanya beberapa detik. Build pertama atau
+setelah kode berubah butuh ±1–3 menit. Mode produksi membuka halaman dalam
+puluhan milidetik, sedangkan mode pengembangan bisa beberapa detik per halaman.
+Bila server mode pengembangan lama dari aplikasi ini masih berjalan di port
+3200, launcher menghentikannya dan menggantinya dengan mode produksi.
+
+Opsi (jalankan dari terminal, mis. `Jalankan-Aplikasi.bat -Dev`):
+
+| Opsi           | Fungsi                                                         |
+| -------------- | -------------------------------------------------------------- |
+| `-Dev`         | Mode pengembangan (`next dev`, hot reload) untuk mengubah kode |
+| `-BuildUlang`  | Paksa build produksi ulang                                     |
+| `-TanpaServer` | Siapkan semuanya tanpa menjalankan server (pengujian)          |
 
 Tutup jendela hitamnya untuk menghentikan aplikasi (database tetap menyala di
 latar belakang dan dipakai lagi saat berikutnya). Semua logika launcher ada di

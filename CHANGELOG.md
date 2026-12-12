@@ -2,6 +2,28 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Fase 22 — Optimasi performa
+
+### Diubah
+
+- **Launcher memakai mode produksi** (`next build` + `next start`) secara
+  default. Halaman terbuka dalam ±20–250 ms (sebelumnya `next dev`: 0,6–14 detik
+  untuk kunjungan pertama). Build, `prisma generate`, migrasi, seed, dan impor materi
+  hanya diulang bila sumbernya berubah (`.local\stamps`), jadi pembukaan ulang
+  turun dari ±40 detik ke ±4 detik. Opsi baru `-Dev` dan `-BuildUlang`; server dev
+  lama di port 3200 diganti otomatis. `next build` dicoba ulang bila terhenti oleh
+  pengingat keamanan Next.js.
+- **Audio Listening WAV → MP3** (mono 64 kbps): 54 MB → 9,7 MB (±5× lebih kecil).
+  Durasi tidak berubah. `generate-listening-audio.ps1` kini langsung menghasilkan MP3
+  memakai ffmpeg bawaan.
+- **recharts dimuat terpisah (lazy)** di Dashboard, Progress, dan Admin Analytics
+  (`components/charts/lazy.tsx`, dengan skeleton seukuran grafik). JS awal (gzip):
+  Dashboard 355 KB → 256 KB, Progress 344 KB → 246 KB.
+- `auth()` di-cache per request (`getSession` memakai React `cache()`), jadi layout
+  dan halaman tidak lagi masing-masing membaca `sessionInvalidatedAt` dari DB.
+- `/audio/*` dikirim dengan `Cache-Control: public, max-age=604800,
+stale-while-revalidate=86400`; header `X-Powered-By` dihapus.
+
 ## Fase 21 — Audit menyeluruh: dua bahasa, laman baru, standar format IELTS
 
 ### Ditambahkan

@@ -1,5 +1,5 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { AnalyticsChart } from "@/components/admin/analytics-chart";
+import { LazyAnalyticsChart } from "@/components/charts/lazy";
 import { requireRole } from "@/lib/auth/rbac";
 import { getAnalyticsSummary, getDailyPageViews, getTopPaths } from "@/lib/analytics/stats";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -37,7 +37,9 @@ export default async function AdminAnalyticsPage() {
         </Card>
         <Card>
           <CardHeader>
-            <CardDescription>{tr("Pengunjung unik (anonim)", "Unique visitors (anonymous)")}</CardDescription>
+            <CardDescription>
+              {tr("Pengunjung unik (anonim)", "Unique visitors (anonymous)")}
+            </CardDescription>
             <CardTitle className="text-2xl">{summary.uniqueVisitors}</CardTitle>
           </CardHeader>
         </Card>
@@ -61,7 +63,7 @@ export default async function AdminAnalyticsPage() {
               {tr("Belum ada data analitik tercatat.", "No analytics data recorded yet.")}
             </p>
           ) : (
-            <AnalyticsChart data={daily} />
+            <LazyAnalyticsChart data={daily} />
           )}
         </CardContent>
       </Card>
