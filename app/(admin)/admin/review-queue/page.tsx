@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ChevronRight, ClipboardCheck } from "lucide-react";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
+import { Card } from "@/components/ui/card";
+import { EmptyState } from "@/components/ui/empty-state";
 import { requireRole } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -52,38 +55,49 @@ export default async function ReviewQueuePage() {
   ];
 
   return (
-    <div className="page-container space-y-6">
-      <Card>
-        <CardHeader>
-          <CardTitle>
-            {tr("Antrean Review", "Review Queue")} ({items.length})
-          </CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-1">
-          {items.length === 0 ? (
-            <p className="text-muted-foreground text-sm">
-              {tr(
-                "Tidak ada konten yang menunggu review saat ini.",
-                "There is no content awaiting review right now.",
-              )}
-            </p>
-          ) : (
-            items.map((item) => (
-              <Link
-                key={`${item.type}-${item.code}`}
-                href={`/admin/content/${item.code}`}
-                className="border-border hover:border-brand-navy flex flex-wrap items-center justify-between gap-2 rounded-md border p-3 text-sm"
-              >
-                <div>
-                  <p className="font-medium">{item.title}</p>
-                  <p className="text-muted-foreground text-xs">{item.code}</p>
-                </div>
-                <Badge variant="outline">{item.type}</Badge>
-              </Link>
-            ))
+    <PageShell>
+      <PageHeader
+        title={tr("Antrean Review", "Review Queue")}
+        description={tr(
+          "Semua konten berstatus Dalam Review, lintas jenis konten — buka untuk menyetujui atau mengembalikannya.",
+          "Everything currently In Review, across content types — open an item to approve or return it.",
+        )}
+      >
+        <Badge variant="secondary">
+          {items.length} {tr("menunggu", "waiting")}
+        </Badge>
+      </PageHeader>
+
+      {items.length === 0 ? (
+        <EmptyState
+          icon={ClipboardCheck}
+          title={tr("Antrean kosong", "Queue is empty")}
+          description={tr(
+            "Tidak ada konten yang menunggu review saat ini.",
+            "There is no content awaiting review right now.",
           )}
-        </CardContent>
-      </Card>
-    </div>
+        />
+      ) : (
+        <Card className="gap-0 py-0">
+          <ul className="divide-border divide-y">
+            {items.map((item) => (
+              <li key={`${item.type}-${item.code}`}>
+                <Link
+                  href={`/admin/content/${item.code}`}
+                  className="hover:bg-muted/50 focus-visible:bg-muted/50 flex items-center gap-3 px-4 py-3 text-sm transition-colors outline-none"
+                >
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate font-medium">{item.title}</p>
+                    <p className="text-muted-foreground truncate text-xs">{item.code}</p>
+                  </div>
+                  <Badge variant="outline">{item.type}</Badge>
+                  <ChevronRight className="text-muted-foreground h-4 w-4 shrink-0" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Card>
+      )}
+    </PageShell>
   );
 }

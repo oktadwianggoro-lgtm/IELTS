@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/labels";
 import type { ReadingExamType } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Reading Lab" };
 
@@ -37,16 +38,14 @@ export default async function ReadingLabPage() {
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Reading Lab</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Latih Reading lewat passage asli dengan navigasi paragraf, highlight, dan ulasan berbasis bukti dari teks.",
-            "Practise Reading with authentic-style passages, paragraph navigation, highlighting, and evidence-based review from the text.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title="Reading Lab"
+        description={tr(
+          "Latih Reading lewat passage asli dengan navigasi paragraf, highlight, dan ulasan berbasis bukti dari teks.",
+          "Practise Reading with authentic-style passages, paragraph navigation, highlighting, and evidence-based review from the text.",
+        )}
+      />
 
       {EXAM_TYPE_ORDER.map((examType) => {
         const items = byExamType.get(examType) ?? [];
@@ -86,6 +85,6 @@ export default async function ReadingLabPage() {
           </Card>
         );
       })}
-    </div>
+    </PageShell>
   );
 }

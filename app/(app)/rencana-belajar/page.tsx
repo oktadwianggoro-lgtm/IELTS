@@ -11,6 +11,7 @@ import { intlLocale, type Tr } from "@/lib/i18n/tr";
 import type { Locale } from "@/lib/i18n/dictionary";
 import { localizePlanReason } from "@/lib/study-plan/generate";
 import { regenerateStudyPlanAction } from "./actions";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 function formatDateHeading(date: Date, today: Date, tr: Tr, locale: Locale): string {
   const d = new Date(date.getFullYear(), date.getMonth(), date.getDate());
@@ -47,15 +48,14 @@ export default async function StudyPlanPage() {
 
   if (!plan || plan.items.length === 0) {
     return (
-      <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-        <div>
-          <h1 className="text-2xl font-semibold tracking-tight">
-            {tr("Rencana Belajar", "Study Plan")}
-          </h1>
-          <p className="text-muted-foreground mt-1 text-sm">
-            {tr("Belum ada rencana belajar aktif.", "You don't have an active study plan yet.")}
-          </p>
-        </div>
+      <PageShell>
+        <PageHeader
+          title={tr("Rencana Belajar", "Study Plan")}
+          description={tr(
+            "Belum ada rencana belajar aktif.",
+            "You don't have an active study plan yet.",
+          )}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="text-base">
@@ -89,7 +89,7 @@ export default async function StudyPlanPage() {
             />
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -105,18 +105,14 @@ export default async function StudyPlanPage() {
   const doneCount = plan.items.filter((i) => i.status === "DONE").length;
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Rencana Belajar", "Study Plan")}
-        </h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            `${doneCount} / ${plan.items.length} lesson selesai dalam rencana ini.`,
-            `${doneCount} / ${plan.items.length} lessons completed in this plan.`,
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title={tr("Rencana Belajar", "Study Plan")}
+        description={tr(
+          `${doneCount} / ${plan.items.length} lesson selesai dalam rencana ini.`,
+          `${doneCount} / ${plan.items.length} lessons completed in this plan.`,
+        )}
+      />
 
       {Array.from(grouped.entries()).map(([dateKey, items]) => (
         <Card key={dateKey}>
@@ -168,6 +164,6 @@ export default async function StudyPlanPage() {
           className="flex-1"
         />
       </div>
-    </div>
+    </PageShell>
   );
 }

@@ -1,15 +1,21 @@
+import { PageShell } from "@/components/layout/page-header";
 import { Skeleton } from "@/components/ui/skeleton";
 
+/** Mirrors the standard admin page: header block, KPI row, main card. */
 export default function AdminSegmentLoading() {
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <Skeleton className="h-10 w-64 rounded-lg" />
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <Skeleton className="h-28 w-full rounded-lg" />
-        <Skeleton className="h-28 w-full rounded-lg" />
-        <Skeleton className="h-28 w-full rounded-lg" />
+    <PageShell>
+      <div className="space-y-2">
+        <Skeleton className="h-8 w-56 rounded-lg" />
+        <Skeleton className="h-4 w-full max-w-xl rounded-md" />
       </div>
-      <Skeleton className="h-64 w-full rounded-lg" />
-    </div>
+      <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+        <Skeleton className="h-20 w-full rounded-xl" />
+        <Skeleton className="h-20 w-full rounded-xl" />
+        <Skeleton className="h-20 w-full rounded-xl" />
+        <Skeleton className="h-20 w-full rounded-xl" />
+      </div>
+      <Skeleton className="h-72 w-full rounded-xl" />
+    </PageShell>
   );
 }

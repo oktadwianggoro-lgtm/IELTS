@@ -2,34 +2,51 @@ import { BottomNav } from "@/components/layout/bottom-nav";
 import { SidebarNav } from "@/components/layout/sidebar-nav";
 import { SiteHeader } from "@/components/layout/site-header";
 import { AccountBanners } from "@/components/layout/account-banners";
+import type { NavBadges } from "@/components/layout/nav-list";
+import type { HeaderUser } from "@/components/layout/user-menu";
+import type { NavArea } from "@/lib/nav-config";
 import type { Role } from "@prisma/client";
 
-type HeaderUser = { name: string | null; email: string; image: string | null };
-
+/**
+ * The single application frame for signed-in pages. The student area and
+ * the admin panel both render through here — same sidebar, header, spacing
+ * and theme — differing only in which menu (`area`) is shown.
+ */
 export function AppShell({
   children,
   user,
-  emailVerified,
-  onboardingCompleted,
   role = "STUDENT",
+  area = "student",
+  badges,
+  emailVerified = true,
+  onboardingCompleted = true,
 }: {
   children: React.ReactNode;
   user: HeaderUser;
-  emailVerified: boolean;
-  onboardingCompleted: boolean;
-  /** ADMIN/TEACHER get an entry point to /admin in the navigation. */
   role?: Role;
+  area?: NavArea;
+  /** Live counters for admin menu items (pending reviews, open reports). */
+  badges?: NavBadges;
+  emailVerified?: boolean;
+  onboardingCompleted?: boolean;
 }) {
-  const showAdmin = role === "ADMIN" || role === "TEACHER";
   return (
-    <div className="bg-background flex min-h-screen">
-      <SidebarNav showAdmin={showAdmin} />
-      <div className="flex min-h-screen flex-1 flex-col">
-        <SiteHeader user={user} />
-        <AccountBanners emailVerified={emailVerified} onboardingCompleted={onboardingCompleted} />
-        <main className="flex flex-1 flex-col pb-20 lg:pb-0">{children}</main>
+    <div className="bg-background flex min-h-svh">
+      <SidebarNav area={area} role={role} badges={badges} />
+      <div className="flex min-h-svh min-w-0 flex-1 flex-col">
+        <SiteHeader user={user} role={role} area={area} badges={badges} />
+        {area === "student" ? (
+          <AccountBanners emailVerified={emailVerified} onboardingCompleted={onboardingCompleted} />
+        ) : null}
+        <main
+          className={
+            area === "student" ? "flex flex-1 flex-col pb-24 lg:pb-0" : "flex flex-1 flex-col"
+          }
+        >
+          {children}
+        </main>
       </div>
-      <BottomNav showAdmin={showAdmin} />
+      {area === "student" ? <BottomNav role={role} /> : null}
     </div>
   );
 }

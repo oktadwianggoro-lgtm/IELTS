@@ -5,6 +5,7 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getLabels } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Tryout IELTS" };
 
@@ -29,16 +30,14 @@ export default async function TryoutPage() {
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Tryout IELTS</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Sectional test dan mini mock dalam mode ujian: timer berkelanjutan, navigator soal, flag/review, autosave, dan auto-submit saat waktu habis.",
-            "Section tests and mini mocks in exam mode: a continuous timer, question navigator, flag/review, autosave, and auto-submit when time runs out.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title="Tryout IELTS"
+        description={tr(
+          "Sectional test dan mini mock dalam mode ujian: timer berkelanjutan, navigator soal, flag/review, autosave, dan auto-submit saat waktu habis.",
+          "Section tests and mini mocks in exam mode: a continuous timer, question navigator, flag/review, autosave, and auto-submit when time runs out.",
+        )}
+      />
 
       <Card>
         <CardContent className="space-y-2 py-4">
@@ -76,6 +75,6 @@ export default async function TryoutPage() {
           )}
         </CardContent>
       </Card>
-    </div>
+    </PageShell>
   );
 }

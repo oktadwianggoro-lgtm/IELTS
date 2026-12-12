@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, WRITING_TASK_TYPE_LABEL } from "@/lib/content/labels";
 import type { WritingTaskType } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Writing Lab" };
 
@@ -39,16 +40,14 @@ export default async function WritingLabPage() {
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Writing Lab</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Latih Task 1 dan Task 2 dengan outline, timer, autosave draft, dan self-assessment berbasis 4 kriteria IELTS Writing.",
-            "Practise Task 1 and Task 2 with an outline, timer, draft autosave, and self-assessment based on the 4 IELTS Writing criteria.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title="Writing Lab"
+        description={tr(
+          "Latih Task 1 dan Task 2 dengan outline, timer, autosave draft, dan self-assessment berbasis 4 kriteria IELTS Writing.",
+          "Practise Task 1 and Task 2 with an outline, timer, draft autosave, and self-assessment based on the 4 IELTS Writing criteria.",
+        )}
+      />
 
       {TASK_TYPE_ORDER.map((taskType) => {
         const items = byTaskType.get(taskType) ?? [];
@@ -94,6 +93,6 @@ export default async function WritingLabPage() {
           </Card>
         );
       })}
-    </div>
+    </PageShell>
   );
 }

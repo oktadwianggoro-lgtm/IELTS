@@ -1,63 +1,76 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { ShieldCheck } from "lucide-react";
+import { ArrowLeftRight } from "lucide-react";
+import type { Role } from "@prisma/client";
 import { Logo } from "@/components/layout/logo";
-import { navGroups } from "@/lib/nav-config";
-import { useLocale, useTr } from "@/lib/i18n/locale-provider";
-import { cn } from "@/lib/utils";
+import { NavList, type NavBadges } from "@/components/layout/nav-list";
+import { useTr } from "@/lib/i18n/locale-provider";
+import type { NavArea } from "@/lib/nav-config";
 
-export function SidebarNav({ showAdmin = false }: { showAdmin?: boolean }) {
-  const pathname = usePathname();
-  const { t } = useLocale();
+/** Link between the student area and the admin panel (staff only). */
+export function AreaSwitchLink({ area, onNavigate }: { area: NavArea; onNavigate?: () => void }) {
   const tr = useTr();
+  const toAdmin = area === "student";
+  return (
+    <Link
+      href={toAdmin ? "/admin" : "/dashboard"}
+      onClick={onNavigate}
+      className="border-sidebar-border text-sidebar-foreground/80 hover:bg-sidebar-accent/60 hover:text-sidebar-foreground flex items-center gap-3 rounded-lg border border-dashed px-3 py-2 text-sm font-medium transition-colors"
+    >
+      <ArrowLeftRight className="h-4 w-4 shrink-0 opacity-80" aria-hidden />
+      <span className="truncate">
+        {toAdmin ? tr("Panel Admin", "Admin Panel") : tr("Area Siswa", "Student Area")}
+      </span>
+    </Link>
+  );
+}
+
+export function AreaBadge({ area }: { area: NavArea }) {
+  if (area !== "admin") return null;
+  return (
+    <span className="bg-brand-navy text-brand-navy-foreground rounded-md px-1.5 py-0.5 text-[0.6875rem] font-semibold tracking-wide uppercase">
+      Admin
+    </span>
+  );
+}
+
+/** Desktop sidebar — identical structure for the student area and the admin panel. */
+export function SidebarNav({
+  area = "student",
+  role = "STUDENT",
+  badges,
+}: {
+  area?: NavArea;
+  role?: Role;
+  badges?: NavBadges;
+}) {
+  const tr = useTr();
+  const showSwitch = role === "ADMIN" || role === "TEACHER";
 
   return (
-    <aside className="border-sidebar-border bg-sidebar hidden w-64 shrink-0 border-r lg:flex lg:flex-col">
-      <div className="border-sidebar-border flex h-16 items-center border-b px-5">
-        <Logo />
+    <aside className="border-sidebar-border bg-sidebar sticky top-0 hidden h-svh w-64 shrink-0 flex-col border-r lg:flex">
+      <div className="border-sidebar-border flex h-16 shrink-0 items-center gap-2 border-b px-5">
+        <Logo href={area === "admin" ? "/admin" : "/dashboard"} />
+        <AreaBadge area={area} />
       </div>
-      <nav className="flex-1 space-y-5 overflow-y-auto px-3 py-5" aria-label={tr("Navigasi utama", "Main navigation")}>
-        {navGroups.map((group) => (
-          <div key={group.key}>
-            <ul className="space-y-1">
-              {group.items.map((item) => {
-                const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
-                const Icon = item.icon;
-                return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      aria-current={active ? "page" : undefined}
-                      className={cn(
-                        "flex items-center gap-3 rounded-md px-3 py-2 text-sm font-medium transition-colors",
-                        active
-                          ? "bg-sidebar-primary text-sidebar-primary-foreground"
-                          : "text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground",
-                      )}
-                    >
-                      <Icon className="h-4 w-4 shrink-0" aria-hidden />
-                      <span className="truncate">{t.nav[item.key]}</span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        ))}
-        {showAdmin ? (
-          <div>
-            <Link
-              href="/admin"
-              className="text-sidebar-foreground hover:bg-sidebar-accent hover:text-sidebar-accent-foreground flex items-center gap-3 rounded-md border border-dashed px-3 py-2 text-sm font-medium transition-colors"
-            >
-              <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden />
-              <span className="truncate">{tr("Panel Admin", "Admin Panel")}</span>
-            </Link>
-          </div>
-        ) : null}
-      </nav>
+      <div className="flex-1 overflow-y-auto px-3 py-5">
+        <NavList
+          area={area}
+          role={role}
+          badges={badges}
+          ariaLabel={
+            area === "admin"
+              ? tr("Navigasi admin", "Admin navigation")
+              : tr("Navigasi utama", "Main navigation")
+          }
+        />
+      </div>
+      {showSwitch ? (
+        <div className="border-sidebar-border shrink-0 border-t p-3">
+          <AreaSwitchLink area={area} />
+        </div>
+      ) : null}
     </aside>
   );
 }

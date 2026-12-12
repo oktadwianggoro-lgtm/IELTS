@@ -1,3 +1,4 @@
+import { CheckCircle2, FileWarning } from "lucide-react";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -7,6 +8,8 @@ import { prisma } from "@/lib/db";
 import { SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
 import type { SkillArea } from "@prisma/client";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
+import { EmptyState } from "@/components/ui/empty-state";
 
 const REVIEW_BATCH_SIZE = 20;
 
@@ -76,29 +79,31 @@ export default async function BukuKesalahanPage() {
     }));
 
   return (
-    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">
-          {tr("Buku Kesalahan", "Mistake Book")}
-        </h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Soal yang pernah Anda jawab salah dijadwalkan ulang otomatis lewat spaced repetition (SM-2) supaya muncul lagi tepat sebelum Anda lupa.",
-            "Questions you got wrong are rescheduled automatically with spaced repetition (SM-2) so they come back just before you forget them.",
-          )}
-        </p>
-      </div>
+    <PageShell width="narrow">
+      <PageHeader
+        title={tr("Buku Kesalahan", "Mistake Book")}
+        description={tr(
+          "Soal yang pernah Anda jawab salah dijadwalkan ulang otomatis lewat spaced repetition (SM-2) supaya muncul lagi tepat sebelum Anda lupa.",
+          "Questions you got wrong are rescheduled automatically with spaced repetition (SM-2) so they come back just before you forget them.",
+        )}
+      />
 
       {totalActive === 0 ? (
-        <Card>
-          <CardContent className="text-muted-foreground py-6 text-center text-sm">
-            {tr("Belum ada kesalahan tersimpan. Kerjakan", "No mistakes saved yet. Do some")}{" "}
-            <Link href="/latihan-harian" className="underline">
-              {tr("Latihan Harian", "Daily Practice")}
-            </Link>{" "}
-            {tr("untuk mulai mengisi Buku Kesalahan Anda.", "to start filling your Mistake Book.")}
-          </CardContent>
-        </Card>
+        <EmptyState
+          icon={FileWarning}
+          title={
+            <>
+              {tr("Belum ada kesalahan tersimpan. Kerjakan", "No mistakes saved yet. Do some")}{" "}
+              <Link href="/latihan-harian" className="underline">
+                {tr("Latihan Harian", "Daily Practice")}
+              </Link>{" "}
+              {tr(
+                "untuk mulai mengisi Buku Kesalahan Anda.",
+                "to start filling your Mistake Book.",
+              )}
+            </>
+          }
+        />
       ) : (
         <>
           <Card>
@@ -165,20 +170,19 @@ export default async function BukuKesalahanPage() {
 
           {reviewItems.length === 0 ? (
             labLinks.size > 0 ? null : (
-              <Card>
-                <CardContent className="text-muted-foreground py-6 text-center text-sm">
-                  {tr(
-                    "Tidak ada review yang jatuh tempo hari ini. Kembali lagi nanti.",
-                    "No reviews are due today. Come back later.",
-                  )}
-                </CardContent>
-              </Card>
+              <EmptyState
+                icon={CheckCircle2}
+                title={tr(
+                  "Tidak ada review yang jatuh tempo hari ini. Kembali lagi nanti.",
+                  "No reviews are due today. Come back later.",
+                )}
+              />
             )
           ) : (
             <MistakeReviewSession items={reviewItems} />
           )}
         </>
       )}
-    </div>
+    </PageShell>
   );
 }

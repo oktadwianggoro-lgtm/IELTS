@@ -1,21 +1,10 @@
 import { AppShell } from "@/components/layout/app-shell";
 import { requireUser } from "@/lib/auth/rbac";
-import { prisma } from "@/lib/db";
+import { getShellUser } from "@/lib/auth/shell-user";
 
 export default async function AppGroupLayout({ children }: { children: React.ReactNode }) {
   const sessionUser = await requireUser();
-
-  const user = await prisma.user.findUnique({
-    where: { id: sessionUser.id },
-    select: {
-      name: true,
-      email: true,
-      image: true,
-      emailVerified: true,
-      role: true,
-      profile: { select: { onboardingCompletedAt: true } },
-    },
-  });
+  const user = await getShellUser(sessionUser.id);
 
   // The session is valid but the user row is gone (e.g. deleted account);
   // middleware already guarantees auth, so this should be unreachable.

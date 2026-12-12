@@ -1,11 +1,10 @@
-import Link from "next/link";
 import type { Metadata } from "next";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Disclaimer } from "@/components/disclaimer";
-import { Logo } from "@/components/layout/logo";
+import { PageShell } from "@/components/layout/page-header";
+import { SiteFrame } from "@/components/layout/site-frame";
 import { BandCalculator } from "@/components/info-ielts/band-calculator";
-import { getSession } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getTr } from "@/lib/i18n/get-tr";
 import { intlLocale, type Tr } from "@/lib/i18n/tr";
@@ -189,7 +188,6 @@ function glossaryItems(tr: Tr) {
 }
 
 export default async function InfoIeltsPage() {
-  const session = await getSession();
   const { tr, locale } = await getTr();
   const SKILL_TILES = skillTiles(tr);
   const FAQ_ITEMS = faqItems(tr);
@@ -207,32 +205,18 @@ export default async function InfoIeltsPage() {
   };
 
   return (
-    <div className="flex min-h-screen flex-col">
+    <SiteFrame>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <header className="border-border bg-background/80 sticky top-0 z-20 border-b backdrop-blur">
-        <div className="page-container flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
-          <Logo />
-          <Link
-            href={session?.user ? "/dashboard" : "/register"}
-            className="bg-brand-navy text-brand-navy-foreground rounded-lg px-4 py-2 text-sm font-semibold transition-opacity hover:opacity-90"
-          >
-            {session?.user
-              ? tr("Ke Dashboard", "Go to Dashboard")
-              : tr("Mulai Belajar Gratis", "Start Learning for Free")}
-          </Link>
-        </div>
-      </header>
-
-      <main className="flex-1">
-        {/* Hero */}
-        <section className="bg-linear-to-br from-[#1e3a6b] to-[#0b756c] text-white">
-          <div className="page-container px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+      <PageShell className="space-y-10">
+        {/* Hero — same gradient card as the lesson hero, inside the standard page width. */}
+        <section className="rounded-2xl bg-linear-to-br from-[#1e3a6b] to-[#0b756c] text-white shadow-sm">
+          <div className="p-6 sm:p-10">
             <Badge className="mb-4 bg-white/15 text-white hover:bg-white/20">Info IELTS</Badge>
-            <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-balance sm:text-5xl">
+            <h1 className="max-w-4xl text-3xl font-bold tracking-tight text-balance sm:text-4xl">
               {tr("Panduan IELTS Independen", "Independent IELTS Guide")}
             </h1>
             <p className="mt-4 max-w-3xl text-lg leading-relaxed text-white/90">
@@ -241,7 +225,10 @@ export default async function InfoIeltsPage() {
                 "A summary of the IELTS format, scoring, and terminology, paraphrased from official sources to help you prepare — not a replacement for the official IELTS website.",
               )}
             </p>
-            <nav aria-label={tr("Isi halaman", "On this page")} className="mt-8 flex flex-wrap gap-2">
+            <nav
+              aria-label={tr("Isi halaman", "On this page")}
+              className="mt-8 flex flex-wrap gap-2"
+            >
               {[
                 ["#format", tr("Format & durasi", "Format & timing")],
                 ["#versi", "Academic vs GT"],
@@ -263,7 +250,7 @@ export default async function InfoIeltsPage() {
           </div>
         </section>
 
-        <div className="page-container space-y-10 px-4 py-10 sm:px-6 lg:px-8 lg:py-14">
+        <div className="space-y-10">
           <Disclaimer />
 
           {/* Format tiles */}
@@ -320,7 +307,9 @@ export default async function InfoIeltsPage() {
 
             <Card id="penilaian" className="scroll-mt-24">
               <CardHeader>
-                <CardTitle className="text-xl">{tr("Cara Penilaian", "How IELTS Is Scored")}</CardTitle>
+                <CardTitle className="text-xl">
+                  {tr("Cara Penilaian", "How IELTS Is Scored")}
+                </CardTitle>
               </CardHeader>
               <CardContent className="space-y-3 leading-relaxed">
                 <p>
@@ -432,14 +421,7 @@ export default async function InfoIeltsPage() {
 
           <Disclaimer />
         </div>
-      </main>
-
-      <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-sm sm:px-6">
-        © {new Date().getFullYear()} Success IELTS ·{" "}
-        <Link href="/privasi" className="underline underline-offset-2">
-          {tr("Kebijakan Privasi", "Privacy Policy")}
-        </Link>
-      </footer>
-    </div>
+      </PageShell>
+    </SiteFrame>
   );
 }

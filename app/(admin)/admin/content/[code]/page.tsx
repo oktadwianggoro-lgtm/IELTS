@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
@@ -72,7 +73,9 @@ function QuestionListPreview({
               {tr("Jawaban", "Answer")}: {JSON.stringify(q.answerKey)} — {q.explanation}
             </p>
             {q.evidence ? (
-              <p className="text-muted-foreground mt-1 text-xs">{tr("Bukti", "Evidence")}: {q.evidence}</p>
+              <p className="text-muted-foreground mt-1 text-xs">
+                {tr("Bukti", "Evidence")}: {q.evidence}
+              </p>
             ) : null}
             {stat ? (
               <p className="text-muted-foreground mt-2 text-xs">
@@ -133,28 +136,47 @@ export default async function AdminContentDetailPage({
     const questionStats = await getQuestionStats(lesson.questions.map((q) => q.id));
 
     return (
-      <div className="page-container space-y-6">
+      <PageShell>
+        <PageHeader
+          breadcrumbs={[
+            { label: tr("Konten", "Content"), href: "/admin/content" },
+            { label: "Lesson", href: "/admin/content" },
+            { label: lesson.code },
+          ]}
+          title={lesson.code}
+          description={lesson.title}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">
-              {lesson.code}
+              {tr("Status & Metadata", "Status & Metadata")}
               <Badge>{contentStatusLabel(lesson.reviewStatus, locale)}</Badge>
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm">
             <div className="text-muted-foreground grid grid-cols-2 gap-2">
-              <p>{tr("Jalur", "Path")}: {lesson.module.coursePath.title}</p>
+              <p>
+                {tr("Jalur", "Path")}: {lesson.module.coursePath.title}
+              </p>
               <p>Module: {lesson.module.title}</p>
-              <p>{tr("Versi konten", "Content version")}: {lesson.contentVersion}</p>
-              <p>{tr("Terakhir diperbarui", "Last updated")}: {lesson.lastUpdatedAt.toLocaleString(dl)}</p>
+              <p>
+                {tr("Versi konten", "Content version")}: {lesson.contentVersion}
+              </p>
+              <p>
+                {tr("Terakhir diperbarui", "Last updated")}:{" "}
+                {lesson.lastUpdatedAt.toLocaleString(dl)}
+              </p>
               {lesson.reviewedBy ? (
                 <p className="col-span-2">
-                  {tr("Ditinjau oleh", "Reviewed by")}: {lesson.reviewedBy.name ?? lesson.reviewedBy.email} {tr("pada", "on")}{" "}
+                  {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                  {lesson.reviewedBy.name ?? lesson.reviewedBy.email} {tr("pada", "on")}{" "}
                   {lesson.reviewedAt?.toLocaleString(dl)}
                 </p>
               ) : null}
               {lesson.sourceNotes ? (
-                <p className="col-span-2">{tr("Catatan sumber", "Source notes")}: {lesson.sourceNotes}</p>
+                <p className="col-span-2">
+                  {tr("Catatan sumber", "Source notes")}: {lesson.sourceNotes}
+                </p>
               ) : null}
             </div>
             <Separator />
@@ -185,7 +207,7 @@ export default async function AdminContentDetailPage({
             <QuestionListPreview questions={lesson.questions} stats={questionStats} tr={tr} />
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -202,11 +224,20 @@ export default async function AdminContentDetailPage({
     const questionStats = await getQuestionStats(passage.questions.map((q) => q.id));
 
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <PageShell width="narrow">
+        <PageHeader
+          breadcrumbs={[
+            { label: tr("Konten", "Content"), href: "/admin/content" },
+            { label: "Listening", href: "/admin/content?jenis=listening" },
+            { label: passage.code },
+          ]}
+          title={passage.code}
+          description={passage.title}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">
-              {passage.code}
+              {tr("Status & Metadata", "Status & Metadata")}
               <Badge>{contentStatusLabel(passage.reviewStatus, locale)}</Badge>
             </CardTitle>
           </CardHeader>
@@ -214,20 +245,31 @@ export default async function AdminContentDetailPage({
             <div className="text-muted-foreground grid grid-cols-2 gap-2">
               <p>Part: {L.listeningSection[passage.section]}</p>
               <p>Level: {L.level[passage.level]}</p>
-              <p>{tr("Aksen", "Accent")}: {passage.accent}</p>
               <p>
-                {tr("Durasi", "Duration")}: {Math.round(passage.durationSeconds / 60)} {tr("menit", "min")}
+                {tr("Aksen", "Accent")}: {passage.accent}
               </p>
-              <p>{tr("Versi konten", "Content version")}: {passage.contentVersion}</p>
-              <p>{tr("Terakhir diperbarui", "Last updated")}: {passage.lastUpdatedAt.toLocaleString(dl)}</p>
+              <p>
+                {tr("Durasi", "Duration")}: {Math.round(passage.durationSeconds / 60)}{" "}
+                {tr("menit", "min")}
+              </p>
+              <p>
+                {tr("Versi konten", "Content version")}: {passage.contentVersion}
+              </p>
+              <p>
+                {tr("Terakhir diperbarui", "Last updated")}:{" "}
+                {passage.lastUpdatedAt.toLocaleString(dl)}
+              </p>
               {passage.reviewedBy ? (
                 <p className="col-span-2">
-                  {tr("Ditinjau oleh", "Reviewed by")}: {passage.reviewedBy.name ?? passage.reviewedBy.email} {tr("pada", "on")}{" "}
+                  {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                  {passage.reviewedBy.name ?? passage.reviewedBy.email} {tr("pada", "on")}{" "}
                   {passage.reviewedAt?.toLocaleString(dl)}
                 </p>
               ) : null}
               {passage.sourceNotes ? (
-                <p className="col-span-2">{tr("Catatan sumber", "Source notes")}: {passage.sourceNotes}</p>
+                <p className="col-span-2">
+                  {tr("Catatan sumber", "Source notes")}: {passage.sourceNotes}
+                </p>
               ) : null}
             </div>
             <Separator />
@@ -241,7 +283,9 @@ export default async function AdminContentDetailPage({
 
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{tr("Audio & Transkrip", "Audio & Transcript")}</CardTitle>
+            <CardTitle className="text-base">
+              {tr("Audio & Transkrip", "Audio & Transcript")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm">
             <audio controls src={passage.audioUrl} className="w-full" />
@@ -265,7 +309,7 @@ export default async function AdminContentDetailPage({
             <QuestionListPreview questions={passage.questions} stats={questionStats} tr={tr} />
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -282,32 +326,51 @@ export default async function AdminContentDetailPage({
     const questionStats = await getQuestionStats(readingPassage.questions.map((q) => q.id));
 
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <PageShell width="narrow">
+        <PageHeader
+          breadcrumbs={[
+            { label: tr("Konten", "Content"), href: "/admin/content" },
+            { label: "Reading", href: "/admin/content?jenis=reading" },
+            { label: readingPassage.code },
+          ]}
+          title={readingPassage.code}
+          description={readingPassage.title}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">
-              {readingPassage.code}
-              <Badge>
-                {contentStatusLabel(readingPassage.reviewStatus, locale)}
-              </Badge>
+              {tr("Status & Metadata", "Status & Metadata")}
+              <Badge>{contentStatusLabel(readingPassage.reviewStatus, locale)}</Badge>
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm">
             <div className="text-muted-foreground grid grid-cols-2 gap-2">
               <p>Exam type: {readingPassage.examType}</p>
               <p>Level: {L.level[readingPassage.level]}</p>
-              <p>{tr("Topik", "Topic")}: {readingPassage.topic}</p>
-              <p>{tr("Jumlah kata", "Word count")}: {readingPassage.wordCount}</p>
-              <p>{tr("Versi konten", "Content version")}: {readingPassage.contentVersion}</p>
-              <p>{tr("Terakhir diperbarui", "Last updated")}: {readingPassage.lastUpdatedAt.toLocaleString(dl)}</p>
+              <p>
+                {tr("Topik", "Topic")}: {readingPassage.topic}
+              </p>
+              <p>
+                {tr("Jumlah kata", "Word count")}: {readingPassage.wordCount}
+              </p>
+              <p>
+                {tr("Versi konten", "Content version")}: {readingPassage.contentVersion}
+              </p>
+              <p>
+                {tr("Terakhir diperbarui", "Last updated")}:{" "}
+                {readingPassage.lastUpdatedAt.toLocaleString(dl)}
+              </p>
               {readingPassage.reviewedBy ? (
                 <p className="col-span-2">
-                  {tr("Ditinjau oleh", "Reviewed by")}: {readingPassage.reviewedBy.name ?? readingPassage.reviewedBy.email}{" "}
+                  {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                  {readingPassage.reviewedBy.name ?? readingPassage.reviewedBy.email}{" "}
                   {tr("pada", "on")} {readingPassage.reviewedAt?.toLocaleString(dl)}
                 </p>
               ) : null}
               {readingPassage.sourceNotes ? (
-                <p className="col-span-2">{tr("Catatan sumber", "Source notes")}: {readingPassage.sourceNotes}</p>
+                <p className="col-span-2">
+                  {tr("Catatan sumber", "Source notes")}: {readingPassage.sourceNotes}
+                </p>
               ) : null}
             </div>
             <Separator />
@@ -339,10 +402,14 @@ export default async function AdminContentDetailPage({
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
-            <QuestionListPreview questions={readingPassage.questions} stats={questionStats} tr={tr} />
+            <QuestionListPreview
+              questions={readingPassage.questions}
+              stats={questionStats}
+              tr={tr}
+            />
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -360,11 +427,20 @@ export default async function AdminContentDetailPage({
     const checklistItems = writingTask.checklistItems as string[];
 
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <PageShell width="narrow">
+        <PageHeader
+          breadcrumbs={[
+            { label: tr("Konten", "Content"), href: "/admin/content" },
+            { label: "Writing", href: "/admin/content?jenis=writing" },
+            { label: writingTask.code },
+          ]}
+          title={writingTask.code}
+          description={writingTask.title}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">
-              {writingTask.code}
+              {tr("Status & Metadata", "Status & Metadata")}
               <Badge>{contentStatusLabel(writingTask.reviewStatus, locale)}</Badge>
             </CardTitle>
           </CardHeader>
@@ -372,21 +448,31 @@ export default async function AdminContentDetailPage({
             <div className="text-muted-foreground grid grid-cols-2 gap-2">
               <p>Task type: {writingTask.taskType}</p>
               <p>Level: {L.level[writingTask.level]}</p>
-              <p>{tr("Min. kata", "Min. words")}: {writingTask.minWords}</p>
+              <p>
+                {tr("Min. kata", "Min. words")}: {writingTask.minWords}
+              </p>
               <p>
                 {tr("Durasi disarankan", "Suggested time")}: {writingTask.suggestedMinutes}{" "}
                 {tr("menit", "min")}
               </p>
-              <p>{tr("Versi konten", "Content version")}: {writingTask.contentVersion}</p>
-              <p>{tr("Terakhir diperbarui", "Last updated")}: {writingTask.lastUpdatedAt.toLocaleString(dl)}</p>
+              <p>
+                {tr("Versi konten", "Content version")}: {writingTask.contentVersion}
+              </p>
+              <p>
+                {tr("Terakhir diperbarui", "Last updated")}:{" "}
+                {writingTask.lastUpdatedAt.toLocaleString(dl)}
+              </p>
               {writingTask.reviewedBy ? (
                 <p className="col-span-2">
-                  {tr("Ditinjau oleh", "Reviewed by")}: {writingTask.reviewedBy.name ?? writingTask.reviewedBy.email} {tr("pada", "on")}{" "}
+                  {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                  {writingTask.reviewedBy.name ?? writingTask.reviewedBy.email} {tr("pada", "on")}{" "}
                   {writingTask.reviewedAt?.toLocaleString(dl)}
                 </p>
               ) : null}
               {writingTask.sourceNotes ? (
-                <p className="col-span-2">{tr("Catatan sumber", "Source notes")}: {writingTask.sourceNotes}</p>
+                <p className="col-span-2">
+                  {tr("Catatan sumber", "Source notes")}: {writingTask.sourceNotes}
+                </p>
               ) : null}
             </div>
             <Separator />
@@ -452,7 +538,7 @@ export default async function AdminContentDetailPage({
             </ul>
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -467,34 +553,52 @@ export default async function AdminContentDetailPage({
     const speakingChecklistItems = speakingPrompt.checklistItems as string[];
 
     return (
-      <div className="mx-auto max-w-3xl space-y-6">
+      <PageShell width="narrow">
+        <PageHeader
+          breadcrumbs={[
+            { label: tr("Konten", "Content"), href: "/admin/content" },
+            { label: "Speaking", href: "/admin/content?jenis=speaking" },
+            { label: speakingPrompt.code },
+          ]}
+          title={speakingPrompt.code}
+          description={speakingPrompt.title}
+        />
         <Card>
           <CardHeader>
             <CardTitle className="flex flex-wrap items-center gap-2">
-              {speakingPrompt.code}
-              <Badge>
-                {contentStatusLabel(speakingPrompt.reviewStatus, locale)}
-              </Badge>
+              {tr("Status & Metadata", "Status & Metadata")}
+              <Badge>{contentStatusLabel(speakingPrompt.reviewStatus, locale)}</Badge>
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-3 text-sm">
             <div className="text-muted-foreground grid grid-cols-2 gap-2">
               <p>Part: {L.speakingPart[speakingPrompt.part]}</p>
               <p>Level: {L.level[speakingPrompt.level]}</p>
-              <p>{tr("Topik", "Topic")}: {speakingPrompt.topic}</p>
               <p>
-                {tr("Persiapan/bicara", "Prep/speaking")}: {speakingPrompt.prepSeconds}s / {speakingPrompt.responseSeconds}s
+                {tr("Topik", "Topic")}: {speakingPrompt.topic}
               </p>
-              <p>{tr("Versi konten", "Content version")}: {speakingPrompt.contentVersion}</p>
-              <p>{tr("Terakhir diperbarui", "Last updated")}: {speakingPrompt.lastUpdatedAt.toLocaleString(dl)}</p>
+              <p>
+                {tr("Persiapan/bicara", "Prep/speaking")}: {speakingPrompt.prepSeconds}s /{" "}
+                {speakingPrompt.responseSeconds}s
+              </p>
+              <p>
+                {tr("Versi konten", "Content version")}: {speakingPrompt.contentVersion}
+              </p>
+              <p>
+                {tr("Terakhir diperbarui", "Last updated")}:{" "}
+                {speakingPrompt.lastUpdatedAt.toLocaleString(dl)}
+              </p>
               {speakingPrompt.reviewedBy ? (
                 <p className="col-span-2">
-                  {tr("Ditinjau oleh", "Reviewed by")}: {speakingPrompt.reviewedBy.name ?? speakingPrompt.reviewedBy.email}{" "}
+                  {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                  {speakingPrompt.reviewedBy.name ?? speakingPrompt.reviewedBy.email}{" "}
                   {tr("pada", "on")} {speakingPrompt.reviewedAt?.toLocaleString(dl)}
                 </p>
               ) : null}
               {speakingPrompt.sourceNotes ? (
-                <p className="col-span-2">{tr("Catatan sumber", "Source notes")}: {speakingPrompt.sourceNotes}</p>
+                <p className="col-span-2">
+                  {tr("Catatan sumber", "Source notes")}: {speakingPrompt.sourceNotes}
+                </p>
               ) : null}
             </div>
             <Separator />
@@ -550,7 +654,7 @@ export default async function AdminContentDetailPage({
             </ul>
           </CardContent>
         </Card>
-      </div>
+      </PageShell>
     );
   }
 
@@ -572,11 +676,20 @@ export default async function AdminContentDetailPage({
   if (!mockTest) notFound();
 
   return (
-    <div className="mx-auto max-w-3xl space-y-6">
+    <PageShell width="narrow">
+      <PageHeader
+        breadcrumbs={[
+          { label: tr("Konten", "Content"), href: "/admin/content" },
+          { label: "Mock Test", href: "/admin/content?jenis=mock" },
+          { label: mockTest.code },
+        ]}
+        title={mockTest.code}
+        description={mockTest.title}
+      />
       <Card>
         <CardHeader>
           <CardTitle className="flex flex-wrap items-center gap-2">
-            {mockTest.code}
+            {tr("Status & Metadata", "Status & Metadata")}
             <Badge>{contentStatusLabel(mockTest.reviewStatus, locale)}</Badge>
           </CardTitle>
         </CardHeader>
@@ -589,11 +702,17 @@ export default async function AdminContentDetailPage({
               {tr("Durasi", "Duration")}: {Math.round(mockTest.blueprint.totalSeconds / 60)}{" "}
               {tr("menit", "min")}
             </p>
-            <p>{tr("Versi konten", "Content version")}: {mockTest.contentVersion}</p>
-            <p>{tr("Terakhir diperbarui", "Last updated")}: {mockTest.lastUpdatedAt.toLocaleString(dl)}</p>
+            <p>
+              {tr("Versi konten", "Content version")}: {mockTest.contentVersion}
+            </p>
+            <p>
+              {tr("Terakhir diperbarui", "Last updated")}:{" "}
+              {mockTest.lastUpdatedAt.toLocaleString(dl)}
+            </p>
             {mockTest.reviewedBy ? (
               <p className="col-span-2">
-                {tr("Ditinjau oleh", "Reviewed by")}: {mockTest.reviewedBy.name ?? mockTest.reviewedBy.email} {tr("pada", "on")}{" "}
+                {tr("Ditinjau oleh", "Reviewed by")}:{" "}
+                {mockTest.reviewedBy.name ?? mockTest.reviewedBy.email} {tr("pada", "on")}{" "}
                 {mockTest.reviewedAt?.toLocaleString(dl)}
               </p>
             ) : null}
@@ -623,6 +742,6 @@ export default async function AdminContentDetailPage({
           })}
         </CardContent>
       </Card>
-    </div>
+    </PageShell>
   );
 }

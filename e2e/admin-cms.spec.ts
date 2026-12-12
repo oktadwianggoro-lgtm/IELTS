@@ -143,7 +143,12 @@ test.describe("Admin CMS — Fase 13", () => {
     // A teacher CAN reach the general CMS...
     await page.goto("/admin/content");
     await expect(page).toHaveURL(/\/admin\/content$/);
-    // ...but NOT user management or the audit log (ADMIN-only).
+    // ...the admin menu doesn't even offer the ADMIN-only pages...
+    const adminNav = page.getByRole("navigation", { name: "Navigasi admin" });
+    await expect(adminNav.getByRole("link", { name: "Konten" })).toBeVisible();
+    await expect(adminNav.getByRole("link", { name: "Pengguna" })).toHaveCount(0);
+    await expect(adminNav.getByRole("link", { name: "Audit Log" })).toHaveCount(0);
+    // ...and visiting them directly still bounces: NOT user management or the audit log (ADMIN-only).
     await page.goto("/admin/users");
     await expect(page).toHaveURL(/\/dashboard$/);
     await page.goto("/admin/audit-log");
@@ -168,5 +173,40 @@ test.describe("Admin CMS — Fase 13", () => {
         data: { reviewStatus: previousStatus },
       });
     }
+  });
+});
+
+test.describe("Admin shell — shared layout (Fase 23)", () => {
+  test.skip(!adminEmail || !adminPassword, "SEED_ADMIN_EMAIL/PASSWORD not set");
+
+  test("admin panel uses the grouped sidebar, a real page heading and the account menu", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await loginAsAdmin(page);
+    await page.goto("/admin");
+    await expect(page.getByRole("heading", { level: 1, name: "Panel Admin" })).toBeVisible();
+
+    const adminNav = page.getByRole("navigation", { name: "Navigasi admin" });
+    await adminNav.getByRole("link", { name: "Antrean Review" }).click();
+    await expect(page).toHaveURL(/\/admin\/review-queue$/);
+    await expect(page.getByRole("heading", { level: 1, name: /Antrean Review/ })).toBeVisible();
+    await expect(adminNav.getByRole("link", { name: /Antrean Review/ })).toHaveAttribute(
+      "aria-current",
+      "page",
+    );
+
+    await page.getByRole("button", { name: "Menu akun" }).click();
+    await page.getByRole("menuitem", { name: "Area Siswa" }).click();
+    await expect(page).toHaveURL(/\/dashboard$/);
+  });
+
+  test("admin menu opens as a drawer on mobile", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await loginAsAdmin(page);
+    await page.goto("/admin");
+    await page.getByRole("button", { name: "Buka menu" }).click();
+    await page.getByRole("dialog").getByRole("link", { name: "Konten" }).click();
+    await expect(page).toHaveURL(/\/admin\/content/);
   });
 });

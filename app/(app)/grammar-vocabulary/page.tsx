@@ -15,6 +15,7 @@ import {
   type ModuleProgress,
   type PathProgress,
 } from "@/lib/learning-path/data";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Grammar & Vocabulary" };
 
@@ -243,16 +244,14 @@ export default async function GrammarVocabularyPage() {
   const countOf = (s: SkillArea) => counts.find((c) => c.skill === s)?._count._all ?? 0;
 
   return (
-    <div className="page-container space-y-8 p-4 sm:p-6 lg:p-8">
-      <header>
-        <h1 className="text-2xl font-semibold tracking-tight">Grammar & Vocabulary</h1>
-        <p className="text-muted-foreground mt-1 max-w-3xl text-sm">
-          {tr(
-            "Fondasi untuk keempat skill IELTS. Di Writing dan Speaking, Grammatical Range & Accuracy dan Lexical Resource masing-masing adalah satu dari empat kriteria penilaian dengan bobot sama (25%). Di Listening dan Reading, keduanya menentukan seberapa cepat Anda memahami teks dan menjawab dengan ejaan yang benar.",
-            "The foundation for all four IELTS skills. In Writing and Speaking, Grammatical Range & Accuracy and Lexical Resource are each one of four equally weighted criteria (25%). In Listening and Reading they decide how quickly you understand the text and whether your answers are spelt correctly.",
-          )}
-        </p>
-      </header>
+    <PageShell className="space-y-8">
+      <PageHeader
+        title="Grammar & Vocabulary"
+        description={tr(
+          "Fondasi untuk keempat skill IELTS. Di Writing dan Speaking, Grammatical Range & Accuracy dan Lexical Resource masing-masing adalah satu dari empat kriteria penilaian dengan bobot sama (25%). Di Listening dan Reading, keduanya menentukan seberapa cepat Anda memahami teks dan menjawab dengan ejaan yang benar.",
+          "The foundation for all four IELTS skills. In Writing and Speaking, Grammatical Range & Accuracy and Lexical Resource are each one of four equally weighted criteria (25%). In Listening and Reading they decide how quickly you understand the text and whether your answers are spelt correctly.",
+        )}
+      />
 
       <div className="grid gap-6 lg:grid-cols-2">
         <SkillColumn
@@ -319,6 +318,6 @@ export default async function GrammarVocabularyPage() {
           </table>
         </div>
       </section>
-    </div>
+    </PageShell>
   );
 }

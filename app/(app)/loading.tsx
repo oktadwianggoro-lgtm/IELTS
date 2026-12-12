@@ -1,14 +1,19 @@
 import { Skeleton } from "@/components/ui/skeleton";
+import { PageShell } from "@/components/layout/page-header";
 
 export default function AppSegmentLoading() {
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <Skeleton className="h-32 w-full rounded-lg" />
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
-        <Skeleton className="h-28 w-full rounded-lg" />
-        <Skeleton className="h-28 w-full rounded-lg" />
-        <Skeleton className="h-28 w-full rounded-lg" />
+    <PageShell>
+      <div className="space-y-2">
+        <Skeleton className="h-8 w-64 max-w-full rounded-lg" />
+        <Skeleton className="h-4 w-96 max-w-full rounded-lg" />
       </div>
-    </div>
+      <Skeleton className="h-32 w-full rounded-xl" />
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+        <Skeleton className="h-28 w-full rounded-xl" />
+        <Skeleton className="h-28 w-full rounded-xl" />
+        <Skeleton className="h-28 w-full rounded-xl" />
+      </div>
+    </PageShell>
   );
 }

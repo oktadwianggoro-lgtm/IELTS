@@ -11,6 +11,7 @@ import { PAYMENTS_ENABLED } from "@/lib/config/features";
 import { onboardingLabels } from "@/lib/validation/onboarding";
 import { getTr } from "@/lib/i18n/get-tr";
 import Link from "next/link";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export async function generateMetadata() {
   const { tr } = await getTr();
@@ -41,7 +42,15 @@ export default async function ProfilePage() {
   const plan = await getUserPlan(user.id);
 
   return (
-    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
+    <PageShell width="narrow">
+      <PageHeader
+        title={tr("Profil & Langganan", "Profile & Subscription")}
+        description={tr(
+          "Kelola akun, tujuan belajar, notifikasi, privasi, dan langganan Anda.",
+          "Manage your account, study goals, notifications, privacy and subscription.",
+        )}
+      />
+
       <Card>
         <CardHeader>
           <CardTitle>{tr("Akun", "Account")}</CardTitle>
@@ -75,7 +84,10 @@ export default async function ProfilePage() {
           <CardTitle>{tr("Tujuan belajar", "Study goals")}</CardTitle>
           <CardDescription>
             {onboardingDone
-              ? tr("Hasil onboarding Anda. Ubah kapan saja.", "Your onboarding answers. Change them any time.")
+              ? tr(
+                  "Hasil onboarding Anda. Ubah kapan saja.",
+                  "Your onboarding answers. Change them any time.",
+                )
               : tr("Anda belum melengkapi onboarding.", "You haven't completed onboarding yet.")}
           </CardDescription>
         </CardHeader>
@@ -99,7 +111,9 @@ export default async function ProfilePage() {
                 <span className="font-medium">{user.profile.targetOverallBand ?? "—"}</span>
               </div>
               <div className="flex justify-between">
-                <span className="text-muted-foreground">{tr("Skill tersulit", "Hardest skill")}</span>
+                <span className="text-muted-foreground">
+                  {tr("Skill tersulit", "Hardest skill")}
+                </span>
                 <span className="font-medium">
                   {user.profile.hardestSkill ? labels.skill[user.profile.hardestSkill] : "—"}
                 </span>
@@ -190,7 +204,9 @@ export default async function ProfilePage() {
           <CardTitle>{tr("Langganan", "Subscription")}</CardTitle>
           <CardDescription>
             {tr("Paket Anda saat ini:", "Your current plan:")}{" "}
-            <Badge variant="secondary">{plan === "PREMIUM" ? "Premium" : tr("Gratis", "Free")}</Badge>
+            <Badge variant="secondary">
+              {plan === "PREMIUM" ? "Premium" : tr("Gratis", "Free")}
+            </Badge>
           </CardDescription>
         </CardHeader>
         <CardContent className="text-muted-foreground text-sm">
@@ -211,6 +227,6 @@ export default async function ProfilePage() {
           )}
         </CardContent>
       </Card>
-    </div>
+    </PageShell>
   );
 }

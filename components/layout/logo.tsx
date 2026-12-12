@@ -14,7 +14,7 @@ export function Logo({ className, href = "/" }: { className?: string; href?: str
       <span className="bg-brand-navy text-brand-navy-foreground flex h-8 w-8 items-center justify-center rounded-lg">
         <GraduationCap className="h-5 w-5" aria-hidden />
       </span>
-      <span className="text-lg leading-none">
+      <span className="text-lg leading-none whitespace-nowrap">
         Success <span className="text-brand-teal">IELTS</span>
       </span>
     </Link>

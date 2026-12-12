@@ -6,6 +6,7 @@ import { prisma } from "@/lib/db";
 import { getLabels } from "@/lib/content/labels";
 import type { ListeningSection } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export const metadata = { title: "Listening Lab" };
 
@@ -38,16 +39,14 @@ export default async function ListeningLabPage() {
   }
 
   return (
-    <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Listening Lab</h1>
-        <p className="text-muted-foreground mt-1 text-sm">
-          {tr(
-            "Latih Listening lewat audio asli dengan transkrip yang baru terbuka setelah Anda menjawab.",
-            "Practise Listening with real audio; the transcript only opens after you answer.",
-          )}
-        </p>
-      </div>
+    <PageShell>
+      <PageHeader
+        title="Listening Lab"
+        description={tr(
+          "Latih Listening lewat audio asli dengan transkrip yang baru terbuka setelah Anda menjawab.",
+          "Practise Listening with real audio; the transcript only opens after you answer.",
+        )}
+      />
 
       {SECTION_ORDER.map((section) => {
         const items = bySection.get(section) ?? [];
@@ -87,6 +86,6 @@ export default async function ListeningLabPage() {
           </Card>
         );
       })}
-    </div>
+    </PageShell>
   );
 }

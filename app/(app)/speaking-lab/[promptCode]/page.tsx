@@ -1,12 +1,11 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SpeakingPromptWorkspace } from "@/components/speaking/speaking-prompt-workspace";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { PEDAGOGICAL_LEVEL_LABEL, SPEAKING_PART_LABEL } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
+import { PageHeader, PageShell } from "@/components/layout/page-header";
 
 export default async function SpeakingPromptPage({
   params,
@@ -32,23 +31,12 @@ export default async function SpeakingPromptPage({
   const revealed = latestSubmission?.status === "COMPLETED";
 
   return (
-    <div className="page-container-narrow space-y-6 p-4 sm:p-6 lg:p-8">
-      <nav
-        aria-label={tr("Navigasi halaman", "Breadcrumb")}
-        className="text-muted-foreground flex items-center gap-1 text-xs"
+    <PageShell width="narrow">
+      <PageHeader
+        breadcrumbs={[{ label: "Speaking Lab", href: "/speaking-lab" }, { label: prompt.title }]}
+        title={prompt.title}
       >
-        <Link href="/speaking-lab" className="hover:underline">
-          Speaking Lab
-        </Link>
-        <span>/</span>
-        <span>{prompt.title}</span>
-      </nav>
-
-      <Card>
-        <CardHeader>
-          <CardTitle>{prompt.title}</CardTitle>
-        </CardHeader>
-        <CardContent className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-1.5">
           <Badge variant="outline">{SPEAKING_PART_LABEL[prompt.part]}</Badge>
           <Badge variant="outline">{PEDAGOGICAL_LEVEL_LABEL[prompt.level]}</Badge>
           {prompt.prepSeconds > 0 ? (
@@ -59,8 +47,8 @@ export default async function SpeakingPromptPage({
           <Badge variant="outline">
             {prompt.responseSeconds}s {tr("bicara", "speaking")}
           </Badge>
-        </CardContent>
-      </Card>
+        </div>
+      </PageHeader>
 
       <SpeakingPromptWorkspace
         promptCode={prompt.code}
@@ -89,6 +77,6 @@ export default async function SpeakingPromptPage({
         revealedModelAnswer={revealed ? prompt.modelAnswer : null}
         revealedChecklist={revealed ? (prompt.checklistItems as string[]) : null}
       />
-    </div>
+    </PageShell>
   );
 }

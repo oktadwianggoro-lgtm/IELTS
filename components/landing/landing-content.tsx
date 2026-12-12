@@ -6,9 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Disclaimer } from "@/components/disclaimer";
-import { LanguageToggle } from "@/components/language-toggle";
-import { ThemeToggle } from "@/components/theme-toggle";
-import { Logo } from "@/components/layout/logo";
+import { PublicFooter, PublicHeader } from "@/components/layout/public-header";
 import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 
 export function LandingContent() {
@@ -17,24 +15,7 @@ export function LandingContent() {
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="border-border flex h-16 items-center justify-between border-b px-4 sm:px-6">
-        <Logo />
-        <div className="flex items-center gap-2">
-          <LanguageToggle label={t.common.language} />
-          <ThemeToggle label={t.common.theme} />
-          <Button
-            render={<Link href="/login" />}
-            variant="ghost"
-            size="sm"
-            className="hidden sm:inline-flex"
-          >
-            {tr("Masuk", "Log in")}
-          </Button>
-          <Button render={<Link href="/register" />} size="sm">
-            {tr("Daftar", "Sign up")}
-          </Button>
-        </div>
-      </header>
+      <PublicHeader />
 
       <main className="flex-1">
         <section className="page-container px-4 py-16 text-center sm:px-6 sm:py-24 lg:px-8">
@@ -57,7 +38,10 @@ export function LandingContent() {
           </div>
           <p className="text-muted-foreground mt-4 text-sm">
             {tr("Sudah punya akun?", "Already have an account?")}{" "}
-            <Link href="/login" className="text-link-accent font-medium underline underline-offset-2">
+            <Link
+              href="/login"
+              className="text-link-accent font-medium underline underline-offset-2"
+            >
               {tr("Masuk", "Log in")}
             </Link>
           </p>
@@ -155,16 +139,7 @@ export function LandingContent() {
         </section>
       </main>
 
-      <footer className="border-border text-muted-foreground border-t px-4 py-6 text-center text-xs sm:px-6">
-        © {new Date().getFullYear()} Success IELTS ·{" "}
-        <Link href="/info-ielts" className="underline underline-offset-2">
-          {t.nav.infoIelts}
-        </Link>{" "}
-        ·{" "}
-        <Link href="/privasi" className="underline underline-offset-2">
-          {tr("Kebijakan Privasi", "Privacy Policy")}
-        </Link>
-      </footer>
+      <PublicFooter />
     </div>
   );
 }

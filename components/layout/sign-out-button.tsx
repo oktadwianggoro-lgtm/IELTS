@@ -23,17 +23,23 @@ import { useTr } from "@/lib/i18n/locale-provider";
  *    can also re-issue a session cookie that lands after sign-out's clear.
  *    A hard navigation makes the browser abort those in-flight requests.
  */
-export function SignOutButton() {
-  const tr = useTr();
+export function useSignOut() {
   const [pending, startTransition] = useTransition();
 
-  function handleSignOut() {
+  function signOut() {
     startTransition(async () => {
       await fetch("/api/auth-signout", { method: "POST" });
       // eslint-disable-next-line @next/next/no-location-assign-relative-destination -- intentional hard navigation, see comment above
       window.location.href = "/";
     });
   }
+
+  return { signOut, pending };
+}
+
+export function SignOutButton() {
+  const tr = useTr();
+  const { signOut: handleSignOut, pending } = useSignOut();
 
   return (
     <Button

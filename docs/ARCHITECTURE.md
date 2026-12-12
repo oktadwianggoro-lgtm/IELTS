@@ -104,7 +104,7 @@ Semua warna brand didefinisikan sebagai CSS custom properties di `app/globals.cs
 blok `@theme inline` sehingga bisa dipakai sebagai utility class biasa
 (`bg-brand-navy`, `text-brand-teal`, dll). Palet:
 
-- **Navy** (`--brand-navy`) — warna primer: tombol utama, sidebar aktif, header.
+- **Navy** (`--brand-navy`) — warna primer: tombol utama, penanda menu aktif, header.
 - **Teal** (`--brand-teal`) — aksen sekunder: progress positif, ikon fitur.
 - **Amber** (`--brand-amber`) — aksen hangat, dipakai terbatas (badge, highlight).
 - **Chart 1–5** — dipetakan ke navy/teal/amber/slate/rose untuk konsistensi grafik
@@ -116,19 +116,43 @@ mengikuti otomatis karena tidak ada warna yang di-hardcode di komponen.
 `--radius` diset lebih kecil (`0.5rem`) dibanding default shadcn agar kesan
 "tenang, profesional" sesuai Master Prompt §12, bukan tampilan playful.
 
-## 5. Navigasi dan "honest empty state"
+## 5. Sistem tampilan: satu bingkai, satu menu, satu pola laman (Fase 23)
 
-`lib/nav-config.ts` adalah satu sumber data untuk 16 menu pada Master Prompt §5
-(dikurangi menu admin, yang menyusul di Fase 13). Setiap item punya `plannedPhase`
-opsional yang dirender di halaman stub. Hanya **Beranda** yang punya halaman nyata
-pada Fase 0; 15 menu lainnya memakai komponen `<ComingSoon />` yang:
+Area siswa dan Panel Admin memakai **bingkai yang sama** (`components/layout/app-shell.tsx`,
+prop `area="student" | "admin"`): sidebar kiri, header lengket, dan lebar/padding laman
+yang sama. Yang berbeda hanya isi menunya.
 
-- secara eksplisit berlabel "Segera tersedia" + fase yang direncanakan,
-- TIDAK menampilkan data, statistik, atau skor palsu,
-- tetap merupakan route yang benar-benar ada dan bisa dinavigasi (bukan tombol mati).
+- **Data menu** — `lib/nav-config.ts` adalah satu-satunya sumber: `navGroups` (siswa)
+  dan `adminNavGroups` (admin), masing-masing berkelompok dengan label dua bahasa,
+  ikon, `exact` (untuk `/admin`), `adminOnly` (disembunyikan untuk TEACHER, Master
+  Prompt §11) dan `badgeKey` (penghitung langsung). `navGroupsFor(area, role)` menyaring
+  per peran; `findNavContext()` dipakai header untuk judul bagian.
+- **Permukaan menu** — semuanya merender `NavList` (`components/layout/nav-list.tsx`),
+  jadi gaya dan aturan aktifnya identik:
+  - desktop: `SidebarNav` (lengket setinggi layar, label grup, penanda aktif,
+    tautan pindah area untuk staf);
+  - siswa di ponsel: `BottomNav` (4 tujuan utama + "Lainnya" berisi menu berkelompok);
+  - admin di ponsel: drawer dari tombol menu di header (admin tidak punya bottom bar);
+  - `CommandMenu` (Ctrl/⌘+K): lompat ke laman mana pun yang boleh dibuka, pencarian
+    cocok di kedua bahasa.
+- **Header** (`site-header.tsx`) — kiri: judul bagian (Grup › Laman) di desktop, logo di
+  ponsel; kanan: pencarian, bahasa, tema, dan **menu akun** (`user-menu.tsx`: profil,
+  pindah Area Siswa/Panel Admin, Keluar). Penghitung admin (antrean review, laporan
+  soal terbuka) berasal dari `lib/admin/queue-counts.ts` (di-`cache()` per request,
+  dipakai bersama oleh layout dan dashboard admin).
+- **Pola laman** (`components/layout/page-header.tsx`) — setiap laman dimulai dengan
+  `<PageShell>` (lebar `page-container`/`-narrow`, padding, ritme vertikal) dan
+  `<PageHeader>` (breadcrumb opsional, eyebrow, satu-satunya `h1`, deskripsi, aksi
+  di kanan). Sub-bagian memakai `<SectionHeader>` (`h2`). Kosong → `<EmptyState>`,
+  angka KPI → `<StatCard>`, menu tarik-turun → `components/ui/dropdown-menu.tsx`.
+- **Laman publik sekaligus menu aplikasi** (Info IELTS, Privasi) dibungkus `SiteFrame`:
+  pengguna yang login tetap di dalam `AppShell`, pengunjung mendapat header publik.
+- **Laman publik** lainnya memakai `PublicHeader`/`PublicFooter`; login/daftar/reset/onboarding
+  memakai `CenteredLayout` (logo, kontrol bahasa/tema di kanan atas, satu kolom).
 
-Ini sesuai Master Prompt §1 aturan 3–4: hindari placeholder yang terasa seperti
-fitur jadi, tapi juga hindari tombol/menu yang tidak mengarah ke mana pun.
+Prinsip "honest empty state" tetap berlaku: tidak ada data, statistik, atau skor palsu;
+bagian yang belum berisi menjelaskan alasannya dan langkah berikutnya lewat `EmptyState`,
+bukan tombol mati.
 
 ## 6. Internasionalisasi (i18n)
 
@@ -709,8 +733,8 @@ login, dan dimaksudkan untuk diindeks mesin pencari (Master Prompt §16).
   `BandCalculator`'s combobox tanpa accessible name (Label tidak
   ter-`htmlFor`-kan — lihat D-042).
 - **Analitik first-party** — `AnalyticsEvent` (model baru) + `lib/analytics/
-  track.ts` (`recordPageView`, dipanggil dari `app/api/analytics/track/
-  route.ts`, SENGAJA Route Handler bukan Server Action — lihat alasan di
+track.ts` (`recordPageView`, dipanggil dari `app/api/analytics/track/
+route.ts`, SENGAJA Route Handler bukan Server Action — lihat alasan di
   bawah). `components/analytics/page-view-tracker.tsx` di root layout
   mengirim `fetch()` per navigasi. Anonim secara default (`anonymousId` di
   localStorage, bukan cookie), menghormati header `DNT` dan toggle
@@ -735,7 +759,7 @@ login, dan dimaksudkan untuk diindeks mesin pencari (Master Prompt §16).
   terukur). Diperbaiki dengan memindahkan KEDUA aksi itu ke Route Handler
   murni (`app/api/auth-signout`, `app/api/account/delete`), dipanggil
   lewat `fetch()` — pola yang sama seperti `app/api/speaking-recordings/
-  [id]/route.ts` sejak Fase 10 (Route Handler + `getSession()` + respons
+[id]/route.ts` sejak Fase 10 (Route Handler + `getSession()` + respons
   JSON manual, bukan Server Action) untuk endpoint yang tidak boleh memicu
   render ulang halaman. Setiap Server Action baru di masa depan yang (a)
   mengubah state autentikasi DAN (b) dipanggil dari halaman ber-sesi WAJIB
