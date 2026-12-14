@@ -8,24 +8,21 @@ test("landing page shows the brand, CTA, and the required IELTS disclaimer", asy
   await expect(page.getByText(/bukan penyelenggara atau mitra resmi IELTS/i)).toBeVisible();
 });
 
-test("primary CTA leads to sign-up, then the dashboard shows honest empty states", async ({
+test("primary CTA goes straight into the app (no sign-up), with honest empty states", async ({
   page,
 }) => {
   await page.goto("/");
-  // Header has the Masuk/Daftar links too, so scope to the hero CTA by name.
+  await expect(page.getByRole("link", { name: /^daftar$/i })).toHaveCount(0);
   await page.getByRole("link", { name: /mulai belajar gratis/i }).click();
-  await expect(page).toHaveURL(/\/register$/);
+  await expect(page).toHaveURL(/\/dashboard$/);
 
-  await registerAndLandOnDashboard(page, "landing-cta");
   await expect(page.getByText(/belum ada rencana belajar/i)).toBeVisible();
   await expect(page.getByText(/belum ada progress/i)).toBeVisible();
 });
 
-test("unauthenticated visits to a protected page still land on login with a callback", async ({
-  page,
-}) => {
+test("visiting an app page without a session needs no login", async ({ page }) => {
   await page.goto("/dashboard");
-  await expect(page).toHaveURL(/\/login\?callbackUrl=%2Fdashboard/);
+  await expect(page).toHaveURL(/\/dashboard$/);
 });
 
 test("learning path and grammar & vocabulary hubs show real, progress-aware content", async ({

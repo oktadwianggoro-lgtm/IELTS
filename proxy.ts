@@ -31,8 +31,11 @@ export default auth((req) => {
   }
 
   if (!req.auth?.user) {
-    const url = new URL("/login", req.nextUrl.origin);
-    url.searchParams.set("callbackUrl", pathname);
+    // Panel admin tetap butuh login staf; selain itu pengunjung otomatis
+    // dibuatkan akun tamu (tanpa daftar/login) lewat /api/tamu.
+    const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/");
+    const url = new URL(isAdmin ? "/login" : "/api/tamu", req.nextUrl.origin);
+    url.searchParams.set("callbackUrl", `${pathname}${req.nextUrl.search}`);
     return NextResponse.redirect(url);
   }
 

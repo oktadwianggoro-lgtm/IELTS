@@ -15,10 +15,18 @@ import {
 } from "@/components/ui/dialog";
 import { useTr } from "@/lib/i18n/locale-provider";
 
-export function DeleteAccountButton({ email }: { email: string }) {
+/**
+ * Akun tamu tidak punya email sungguhan, jadi konfirmasinya mengetik kata
+ * HAPUS / DELETE (keduanya diterima, juga di server).
+ */
+export function DeleteAccountButton({ email, guest = false }: { email: string; guest?: boolean }) {
   const tr = useTr();
   const [open, setOpen] = useState(false);
   const [confirmation, setConfirmation] = useState("");
+  const expected = guest ? tr("HAPUS", "DELETE") : email;
+  const confirmed = guest
+    ? ["HAPUS", "DELETE"].includes(confirmation.trim().toUpperCase())
+    : confirmation.trim().toLowerCase() === email.toLowerCase();
   const [deleting, setDeleting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -48,25 +56,30 @@ export function DeleteAccountButton({ email }: { email: string }) {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger render={<Button variant="destructive" size="sm" />}>
-        {tr("Hapus Akun", "Delete Account")}
+        {guest ? tr("Hapus Data Belajar", "Delete Learning Data") : tr("Hapus Akun", "Delete Account")}
       </DialogTrigger>
       <DialogContent>
         <DialogHeader>
           <DialogTitle>{tr("Hapus akun secara permanen?", "Permanently delete your account?")}</DialogTitle>
           <DialogDescription>
-            {tr(
-              `Semua data akun dan data belajar Anda (submission, progress, bookmark, catatan, hasil tryout) akan dihapus permanen dan tidak bisa dikembalikan. Ketik email Anda (${email}) untuk konfirmasi.`,
-              `All your account and learning data (submissions, progress, bookmarks, notes, mock test results) will be permanently deleted and cannot be recovered. Type your email (${email}) to confirm.`,
-            )}
+            {guest
+              ? tr(
+                  `Semua data belajar di perangkat ini (submission, progress, bookmark, catatan, hasil tryout) akan dihapus permanen dan tidak bisa dikembalikan. Ketik ${expected} untuk konfirmasi.`,
+                  `All learning data on this device (submissions, progress, bookmarks, notes, mock test results) will be permanently deleted and cannot be recovered. Type ${expected} to confirm.`,
+                )
+              : tr(
+                  `Semua data akun dan data belajar Anda (submission, progress, bookmark, catatan, hasil tryout) akan dihapus permanen dan tidak bisa dikembalikan. Ketik email Anda (${email}) untuk konfirmasi.`,
+                  `All your account and learning data (submissions, progress, bookmarks, notes, mock test results) will be permanently deleted and cannot be recovered. Type your email (${email}) to confirm.`,
+                )}
           </DialogDescription>
         </DialogHeader>
         <div className="space-y-1.5">
-          <Label htmlFor="delete-confirmation">Email</Label>
+          <Label htmlFor="delete-confirmation">{guest ? tr("Konfirmasi", "Confirmation") : "Email"}</Label>
           <Input
             id="delete-confirmation"
             value={confirmation}
             onChange={(e) => setConfirmation(e.target.value)}
-            placeholder={email}
+            placeholder={expected}
           />
         </div>
         {error ? <p className="text-destructive text-sm">{error}</p> : null}
@@ -77,11 +90,13 @@ export function DeleteAccountButton({ email }: { email: string }) {
           <Button
             variant="destructive"
             onClick={handleDelete}
-            disabled={deleting || confirmation.trim().toLowerCase() !== email.toLowerCase()}
+            disabled={deleting || !confirmed}
           >
             {deleting
               ? tr("Menghapus...", "Deleting...")
-              : tr("Hapus Akun Permanen", "Delete Account Permanently")}
+              : guest
+                ? tr("Hapus Data Permanen", "Delete Data Permanently")
+                : tr("Hapus Akun Permanen", "Delete Account Permanently")}
           </Button>
         </DialogFooter>
       </DialogContent>

@@ -260,6 +260,27 @@ else {
     Stop-Gagal 'PostgreSQL belum terpasang. Pasang PostgreSQL dari https://www.postgresql.org/download/windows/ lalu jalankan lagi.'
   }
   Write-Host '[4/6] PostgreSQL tidak terpasang, memakai Docker ...'
+  # Docker Desktop belum menyala -> nyalakan dan tunggu mesinnya siap (maks. 3 menit).
+  if ((Invoke-Langkah 'docker info' 'docker.exe' @('info')) -ne 0) {
+    $dd = Join-Path $env:ProgramFiles 'Docker\Docker\Docker Desktop.exe'
+    if (-not (Test-Path $dd)) {
+      Stop-Gagal 'Docker tidak berjalan dan Docker Desktop tidak ditemukan. Nyalakan Docker lalu jalankan lagi.'
+    }
+    Write-Host '      Menyalakan Docker Desktop, bisa 1-2 menit ...' -ForegroundColor Yellow
+    Start-Process $dd
+    $siap = $false
+    for ($i = 0; $i -lt 90; $i++) {
+      Start-Sleep 2
+      $eap = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+      & docker.exe info 2>&1 | Out-Null
+      $siap = ($LASTEXITCODE -eq 0)
+      $ErrorActionPreference = $eap
+      if ($siap) { break }
+    }
+    if (-not $siap) {
+      Stop-Gagal 'Docker Desktop tidak siap dalam 3 menit. Buka Docker Desktop, tunggu sampai "Engine running", lalu jalankan lagi.'
+    }
+  }
   Invoke-Wajib 'docker compose up' 'docker.exe' @('compose', '-f', 'docker-compose.dev.yml', 'up', '-d', '--wait')
 }
 

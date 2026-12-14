@@ -1,16 +1,8 @@
 import { redirect } from "next/navigation";
-import { auth } from "@/auth";
-import { getTr } from "@/lib/i18n/get-tr";
-import { RegisterForm } from "./register-form";
 
-export async function generateMetadata() {
-  const { tr } = await getTr();
-  return { title: tr("Daftar", "Sign up") };
-}
-
-export default async function RegisterPage() {
-  const session = await auth();
-  if (session?.user) redirect("/dashboard");
-
-  return <RegisterForm />;
+// Aplikasi boleh dipakai siapa saja tanpa daftar: pengunjung otomatis
+// mendapat akun tamu (lihat app/api/tamu/route.ts). Laman daftar lama
+// dialihkan agar tautan/bookmark lama tetap berfungsi.
+export default function RegisterPage() {
+  redirect("/dashboard");
 }

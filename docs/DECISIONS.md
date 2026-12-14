@@ -1534,3 +1534,33 @@ docker-compose.dev.yml up -d` untuk pengembangan lokal, sesuai stack Master
   dengan rencana jelas untuk membawa `prisma` CLI (copy
   `node_modules/prisma` + dependency-nya dari stage builder secara
   eksplisit) alih-alih mengandalkan tracing otomatis.
+
+### D-048: Aplikasi dipakai tanpa daftar/login — akun tamu otomatis per perangkat
+
+- **Keputusan:** Siswa tidak lagi mendaftar atau login. Pengunjung tanpa
+  sesi yang membuka halaman aplikasi diarahkan `proxy.ts` ke `/api/tamu`,
+  yang membuat akun tamu (`User` ber-role `STUDENT`, beserta `Profile` dan
+  `UserPreference` seperti pendaftaran lama) lewat provider Credentials
+  `guest` di `auth.ts`, memasang cookie sesi JWT, lalu kembali ke path
+  semula (path relatif saja — `safeCallbackPath`).
+- **Kenapa akun tamu, bukan menghapus auth sepenuhnya:** seluruh fitur
+  (progress, Buku Kesalahan, rencana belajar, tryout, XP) menyimpan data
+  per `userId`. Akun tamu mempertahankan semua itu tanpa migrasi skema
+  maupun perubahan di puluhan halaman/action yang memanggil
+  `requireUser()`.
+- **Penanda tamu:** kolom `email` wajib & unik, jadi tamu memakai
+  `tamu-<uuid>@tamu.invalid` (TLD `.invalid`, RFC 2606 — tidak pernah bisa
+  menerima email). `isGuestEmail()` (`lib/auth/guest.ts`) dipakai untuk
+  menyembunyikan banner verifikasi email, tombol Keluar, dan baris email
+  di Profil; "Hapus Akun" menjadi "Hapus Data Belajar" dengan konfirmasi
+  kata HAPUS/DELETE (dicek juga di server).
+- **Staf tetap login:** `/admin` tanpa sesi tetap ke `/login`; `/login`
+  tidak lagi dirujuk dari UI siswa (hanya teks "login hanya untuk staf"),
+  dan tamu boleh membukanya untuk masuk sebagai staf. Akun staf dibuat di
+  seed/DB (tidak ada laman daftar publik). `/register` dialihkan ke
+  `/dashboard`.
+- **Konsekuensi yang diterima:** progres terikat pada cookie browser —
+  hapus cookie/ganti perangkat = mulai dari awal (dijelaskan di Profil dan
+  Privasi). Setiap kunjungan pertama ke halaman aplikasi membuat satu baris
+  `users`; crawler hanya diizinkan ke laman publik (`robots.ts`), dan
+  pembersihan akun tamu yang lama tidak aktif belum dibangun.

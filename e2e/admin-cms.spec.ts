@@ -2,7 +2,12 @@ import "dotenv/config";
 import { test, expect } from "@playwright/test";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { registerAndLandOnDashboard, signOut } from "./helpers";
+import {
+  registerAndLandOnDashboard,
+  uniqueEmail,
+  createPasswordUser,
+  signInWithPassword,
+} from "./helpers";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -80,6 +85,8 @@ test.describe("Admin CMS — Fase 13", () => {
     page,
   }) => {
     await registerAndLandOnDashboard(page, "report-student");
+    // Unique per run: an earlier failed run can leave its unresolved report behind.
+    const reportText = `Verifikasi E2E Fase 13 (${Date.now()}).`;
 
     const passage = await prisma.readingPassage.findFirstOrThrow({
       where: { reviewStatus: "PUBLISHED" },
@@ -106,7 +113,7 @@ test.describe("Admin CMS — Fase 13", () => {
     await page.getByRole("button", { name: "Laporkan soal" }).first().click();
     await page.getByRole("combobox").click();
     await page.getByRole("option", { name: "Kunci jawaban sepertinya salah" }).click();
-    await page.getByPlaceholder("Detail tambahan (opsional)").fill("Verifikasi E2E Fase 13.");
+    await page.getByPlaceholder("Detail tambahan (opsional)").fill(reportText);
     await page.getByRole("button", { name: "Kirim Laporan" }).click();
     await expect(page.getByText("sudah terkirim")).toBeVisible({ timeout: 10_000 });
 
@@ -116,10 +123,19 @@ test.describe("Admin CMS — Fase 13", () => {
     const adminPage = await adminContext.newPage();
     await loginAsAdmin(adminPage);
     await adminPage.goto("/admin/question-reports");
-    await expect(adminPage.getByText("Verifikasi E2E Fase 13.")).toBeVisible();
+    await expect(adminPage.getByText(reportText)).toBeVisible();
 
-    await adminPage.getByRole("button", { name: "Tandai Selesai" }).first().click();
-    await expect(adminPage.getByText("Verifikasi E2E Fase 13.")).toHaveCount(0, {
+    // Resolve THIS report's row (the innermost container holding its text),
+    // not whichever unresolved report happens to be listed first.
+    const resolveButton = adminPage.getByRole("button", { name: "Tandai Selesai" });
+    await adminPage
+      .locator("div")
+      .filter({ hasText: reportText })
+      .filter({ has: resolveButton })
+      .last()
+      .getByRole("button", { name: "Tandai Selesai" })
+      .click();
+    await expect(adminPage.getByText(reportText)).toHaveCount(0, {
       timeout: 10_000,
     });
     await adminContext.close();
@@ -128,16 +144,9 @@ test.describe("Admin CMS — Fase 13", () => {
   test("user management is ADMIN-only; a TEACHER account is redirected away from it", async ({
     page,
   }) => {
-    const email = await registerAndLandOnDashboard(page, "teacher-access");
-    await prisma.user.update({ where: { email }, data: { role: "TEACHER" } });
-
-    // Role takes effect on next sign-in — re-authenticate.
-    // /login now redirects signed-in users to /dashboard, so sign out first.
-    await signOut(page);
-    await page.goto("/login");
-    await page.getByLabel("Email").fill(email);
-    await page.getByLabel("Password").fill("Password123");
-    await page.getByRole("button", { name: "Masuk" }).click();
+    const email = uniqueEmail("teacher-access");
+    await createPasswordUser(email, "Password123", "TEACHER");
+    await signInWithPassword(page, email, "Password123");
     await expect(page).toHaveURL(/\/dashboard$/);
 
     // A teacher CAN reach the general CMS...

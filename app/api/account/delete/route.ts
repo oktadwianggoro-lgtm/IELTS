@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { signOut } from "@/auth";
+import { isGuestEmail } from "@/lib/auth/guest";
 import { getSession } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -31,7 +32,10 @@ export async function POST(request: Request) {
   const body = (await request.json().catch(() => null)) as { confirmationEmail?: unknown } | null;
   const confirmationEmail = typeof body?.confirmationEmail === "string" ? body.confirmationEmail : "";
 
-  if (confirmationEmail.trim().toLowerCase() !== user.email?.toLowerCase()) {
+  const confirmed = isGuestEmail(user.email)
+    ? ["HAPUS", "DELETE"].includes(confirmationEmail.trim().toUpperCase())
+    : confirmationEmail.trim().toLowerCase() === user.email?.toLowerCase();
+  if (!confirmed) {
     return NextResponse.json({ error: tr("Email konfirmasi tidak cocok.", "The confirmation email does not match.") }, { status: 400 });
   }
 

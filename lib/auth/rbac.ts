@@ -15,11 +15,14 @@ import type { Role } from "@prisma/client";
  */
 export const getSession = cache(() => auth());
 
-/** Redirects to /login (with callbackUrl) if not authenticated. */
+/**
+ * Tanpa sesi -> /api/tamu (akun tamu otomatis; aplikasi tidak butuh login).
+ * proxy.ts biasanya sudah menangani ini; ini hanya jaring pengaman.
+ */
 export async function requireUser() {
   const session = await getSession();
   if (!session?.user) {
-    redirect("/login");
+    redirect("/api/tamu");
   }
   return session.user;
 }

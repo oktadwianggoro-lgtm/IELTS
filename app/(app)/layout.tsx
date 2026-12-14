@@ -1,5 +1,6 @@
 import { AppShell } from "@/components/layout/app-shell";
 import { requireUser } from "@/lib/auth/rbac";
+import { isGuestEmail } from "@/lib/auth/guest";
 import { prisma } from "@/lib/db";
 
 export default async function AppGroupLayout({ children }: { children: React.ReactNode }) {
@@ -23,10 +24,14 @@ export default async function AppGroupLayout({ children }: { children: React.Rea
     return null;
   }
 
+  // Akun tamu (tanpa login): tidak ada email untuk diverifikasi, dan tombol
+  // keluar disembunyikan karena keluar = kehilangan progres di perangkat ini.
+  const guest = isGuestEmail(user.email);
+
   return (
     <AppShell
-      user={{ name: user.name, email: user.email, image: user.image }}
-      emailVerified={Boolean(user.emailVerified)}
+      user={{ name: user.name, email: user.email, image: user.image, guest }}
+      emailVerified={guest || Boolean(user.emailVerified)}
       onboardingCompleted={Boolean(user.profile?.onboardingCompletedAt)}
       role={user.role}
     >

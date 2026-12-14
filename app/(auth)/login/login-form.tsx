@@ -66,9 +66,12 @@ export function LoginForm() {
             {tr("Lupa password?", "Forgot password?")}
           </Link>
           <p>
-            {tr("Belum punya akun?", "Don't have an account?")}{" "}
-            <Link href="/register" className="text-brand-navy underline underline-offset-2">
-              {tr("Daftar", "Sign up")}
+            {tr(
+              "Login hanya untuk staf (admin/guru). Untuk belajar tidak perlu login —",
+              "Login is for staff (admin/teacher) only. No login is needed to study —",
+            )}{" "}
+            <Link href="/dashboard" prefetch={false} className="text-brand-navy underline underline-offset-2">
+              {tr("langsung mulai", "start now")}
             </Link>
           </p>
         </div>

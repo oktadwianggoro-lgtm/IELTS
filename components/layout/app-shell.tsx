@@ -4,7 +4,7 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { AccountBanners } from "@/components/layout/account-banners";
 import type { Role } from "@prisma/client";
 
-type HeaderUser = { name: string | null; email: string; image: string | null };
+type HeaderUser = { name: string | null; email: string; image: string | null; guest?: boolean };
 
 export function AppShell({
   children,
