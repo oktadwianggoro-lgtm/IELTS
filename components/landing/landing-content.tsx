@@ -22,16 +22,8 @@ export function LandingContent() {
         <div className="flex items-center gap-2">
           <LanguageToggle label={t.common.language} />
           <ThemeToggle label={t.common.theme} />
-          <Button
-            render={<Link href="/login" />}
-            variant="ghost"
-            size="sm"
-            className="hidden sm:inline-flex"
-          >
-            {tr("Masuk", "Log in")}
-          </Button>
-          <Button render={<Link href="/register" />} size="sm">
-            {tr("Daftar", "Sign up")}
+          <Button render={<Link href="/dashboard" prefetch={false} />} size="sm">
+            {tr("Mulai Belajar", "Start Learning")}
           </Button>
         </div>
       </header>
@@ -48,7 +40,14 @@ export function LandingContent() {
             {t.landing.heroBody}
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Button render={<Link href="/register">{t.landing.ctaPrimary}</Link>} size="lg" />
+            <Button
+              render={
+                <Link href="/dashboard" prefetch={false}>
+                  {t.landing.ctaPrimary}
+                </Link>
+              }
+              size="lg"
+            />
             <Button
               render={<Link href="/info-ielts">{t.landing.ctaSecondary}</Link>}
               size="lg"
@@ -56,10 +55,10 @@ export function LandingContent() {
             />
           </div>
           <p className="text-muted-foreground mt-4 text-sm">
-            {tr("Sudah punya akun?", "Already have an account?")}{" "}
-            <Link href="/login" className="text-link-accent font-medium underline underline-offset-2">
-              {tr("Masuk", "Log in")}
-            </Link>
+            {tr(
+              "Tanpa daftar, tanpa login — langsung pakai. Progres tersimpan di perangkat ini.",
+              "No sign-up, no login — just start. Progress is saved on this device.",
+            )}
           </p>
         </section>
 

@@ -5,9 +5,8 @@ import { PrismaPg } from "@prisma/adapter-pg";
 import {
   registerAndLandOnDashboard,
   uniqueEmail,
-  register,
-  skipOnboarding,
-  signOut,
+  createPasswordUser,
+  signInWithPassword,
 } from "./helpers";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
@@ -75,13 +74,15 @@ test.describe("Account data controls", () => {
     await expect(page.getByRole("switch", { name: "Analitik penggunaan" })).not.toBeChecked();
   });
 
-  test("deleting the account removes the user row and signs them out", async ({ page }) => {
+  test("deleting a guest's learning data removes the user row and its session", async ({
+    page,
+  }) => {
     const email = await registerAndLandOnDashboard(page, "delete-account");
     await page.goto("/profil");
 
-    await page.getByRole("button", { name: "Hapus Akun" }).click();
-    await page.getByLabel("Email").fill(email);
-    await page.getByRole("button", { name: "Hapus Akun Permanen" }).click();
+    await page.getByRole("button", { name: "Hapus Data Belajar" }).click();
+    await page.getByLabel("Konfirmasi").fill("HAPUS");
+    await page.getByRole("button", { name: "Hapus Data Permanen" }).click();
 
     await expect(page).toHaveURL(/\/$/);
 
@@ -93,18 +94,8 @@ test.describe("Account data controls", () => {
 test.describe("Admin analytics", () => {
   test("is ADMIN-only and shows real, non-fabricated counts", async ({ page }) => {
     const email = uniqueEmail("admin-analytics");
-    await register(page, email, "Password123");
-    await expect(page).toHaveURL(/\/onboarding$/);
-    await skipOnboarding(page);
-    await prisma.user.update({ where: { email }, data: { role: "ADMIN" } });
-
-    // Role takes effect on next sign-in.
-    // /login now redirects signed-in users to /dashboard, so sign out first.
-    await signOut(page);
-    await page.goto("/login");
-    await page.getByLabel("Email").fill(email);
-    await page.getByLabel("Password").fill("Password123");
-    await page.getByRole("button", { name: "Masuk" }).click();
+    await createPasswordUser(email, "Password123", "ADMIN");
+    await signInWithPassword(page, email, "Password123");
     await expect(page).toHaveURL(/\/dashboard$/);
 
     await page.goto("/admin/analytics");

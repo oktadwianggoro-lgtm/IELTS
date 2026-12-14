@@ -7,7 +7,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { useLocale } from "@/lib/i18n/locale-provider";
 import { SignOutButton } from "@/components/layout/sign-out-button";
 
-type HeaderUser = { name: string | null; email: string; image: string | null };
+type HeaderUser = { name: string | null; email: string; image: string | null; guest?: boolean };
 
 function initials(name: string | null, email: string) {
   const source = name?.trim() || email;
@@ -26,7 +26,7 @@ export function SiteHeader({ user }: { user?: HeaderUser }) {
       <div className="flex items-center gap-2">
         <LanguageToggle label={t.common.language} />
         <ThemeToggle label={t.common.theme} />
-        {user ? (
+        {user?.guest ? null : user ? (
           <div className="ml-1 flex items-center gap-2">
             <Avatar size="sm">
               {user.image ? <AvatarImage src={user.image} alt="" /> : null}

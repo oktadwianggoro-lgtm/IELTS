@@ -217,7 +217,7 @@ export default async function InfoIeltsPage() {
         <div className="page-container flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
           <Logo />
           <Link
-            href={session?.user ? "/dashboard" : "/register"}
+            href="/dashboard"
             className="bg-brand-navy text-brand-navy-foreground rounded-lg px-4 py-2 text-sm font-semibold transition-opacity hover:opacity-90"
           >
             {session?.user

@@ -2,6 +2,19 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Belum dirilis — Tanpa login
+
+### Diubah
+
+- **Aplikasi bisa dipakai siapa saja tanpa daftar/login.** Pengunjung otomatis
+  mendapat akun tamu (`/api/tamu`), jadi progres tetap tersimpan di perangkat
+  itu. Tombol Masuk/Daftar di landing page diganti "Mulai Belajar"; `/register`
+  dialihkan ke `/dashboard`; banner verifikasi email dan tombol Keluar
+  disembunyikan untuk tamu; Profil menjelaskan bahwa progres terikat pada
+  browser. Login hanya untuk staf (admin/guru) di `/login`. Lihat D-048.
+- Launcher: bila PostgreSQL tidak terpasang dan Docker Desktop belum menyala,
+  launcher menyalakannya dan menunggu sampai siap (maks. 3 menit).
+
 ## Fase 22 — Optimasi performa
 
 ### Diubah

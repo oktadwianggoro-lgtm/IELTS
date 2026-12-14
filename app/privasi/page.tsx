@@ -33,7 +33,7 @@ export default async function PrivacyPage() {
       <header className="border-border flex h-16 items-center justify-between border-b px-4 sm:px-6">
         <Logo />
         <Link
-          href={session?.user ? "/dashboard" : "/register"}
+          href="/dashboard"
           className="text-brand-navy text-sm font-medium hover:underline"
         >
           {session?.user
@@ -79,8 +79,8 @@ export default async function PrivacyPage() {
             <p>
               <span className="font-medium">{tr("Data akun", "Account data")}</span> —{" "}
               {tr(
-                "nama, email, dan password (disimpan sebagai hash, tidak pernah dalam bentuk asli), untuk login dan identifikasi akun Anda.",
-                "your name, email, and password (stored as a hash, never in plain text), used to sign in and identify your account.",
+                "aplikasi ini bisa dipakai tanpa daftar atau login: pengunjung otomatis mendapat akun tamu anonim tanpa nama, email, atau password. Hanya akun staf (admin/guru) yang memakai email dan password (disimpan sebagai hash, tidak pernah dalam bentuk asli).",
+                "this app can be used without signing up or logging in: visitors automatically get an anonymous guest account with no name, email, or password. Only staff accounts (admin/teacher) use an email and password (stored as a hash, never in plain text).",
               )}
             </p>
             <p>
@@ -132,8 +132,8 @@ export default async function PrivacyPage() {
           <CardContent className="space-y-3 text-sm leading-relaxed">
             <p>
               {tr(
-                "Satu cookie sesi login (wajib, agar Anda tetap masuk) dan satu cookie preferensi bahasa/tema. Tidak ada cookie pelacakan iklan atau pihak ketiga. ID analitik anonim disimpan di localStorage (bukan cookie) sehingga tidak pernah ikut terkirim ke situs lain.",
-                "One login session cookie (required to keep you signed in) and one language/theme preference cookie. No advertising-tracking or third-party cookies. The anonymous analytics ID is kept in localStorage (not a cookie), so it is never sent to other sites.",
+                "Satu cookie sesi (wajib, menautkan perangkat ini ke akun tamu Anda agar progres tersimpan) dan satu cookie preferensi bahasa/tema. Tidak ada cookie pelacakan iklan atau pihak ketiga. ID analitik anonim disimpan di localStorage (bukan cookie) sehingga tidak pernah ikut terkirim ke situs lain.",
+                "One session cookie (required; it links this device to your guest account so your progress is saved) and one language/theme preference cookie. No advertising-tracking or third-party cookies. The anonymous analytics ID is kept in localStorage (not a cookie), so it is never sent to other sites.",
               )}
             </p>
           </CardContent>
@@ -169,8 +169,10 @@ export default async function PrivacyPage() {
                 {tr(".", " switch.")}
               </li>
               <li>
-                {tr("Hapus akun secara permanen lewat tombol", "Permanently delete your account with the")}{" "}
-                {q("Hapus Akun", "Delete Account")}{" "}
+                {tr("Hapus data secara permanen lewat tombol", "Permanently delete your data with the")}{" "}
+                {q("Hapus Data Belajar", "Delete Learning Data")}{" "}
+                {tr("(akun staf:", "(staff accounts:")} {q("Hapus Akun", "Delete Account")}
+                {tr(")", ")")}{" "}
                 {tr(
                   "— menghapus data akun dan data belajar Anda. Event analitik yang sudah tercatat dianonimkan (tautan ke akun Anda diputus), bukan ikut terhapus, supaya statistik agregat yang sudah ada tetap akurat untuk pengguna lain.",
                   "button — this deletes your account and learning data. Analytics events already recorded are anonymised (the link to your account is removed) rather than deleted, so existing aggregate statistics stay accurate for other users.",

@@ -2,7 +2,13 @@ import "dotenv/config";
 import { test, expect } from "@playwright/test";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
-import { uniqueEmail, register, skipOnboarding, signOut } from "./helpers";
+import {
+  uniqueEmail,
+  startAsGuest,
+  createPasswordUser,
+  signInWithPassword,
+  signOut,
+} from "./helpers";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -11,101 +17,112 @@ test.afterAll(async () => {
   await prisma.$disconnect();
 });
 
-test.describe("unauthenticated access", () => {
-  test("visiting a protected page redirects to /login with callbackUrl", async ({ page }) => {
-    await page.goto("/dashboard");
-    await expect(page).toHaveURL(/\/login\?callbackUrl=%2Fdashboard/);
+test.describe("tanpa login (akun tamu otomatis)", () => {
+  test("visiting an app page creates a guest session and lands on that page", async ({ page }) => {
+    const email = await startAsGuest(page, "/dashboard");
+    const user = await prisma.user.findUniqueOrThrow({ where: { email } });
+    expect(user.role).toBe("STUDENT");
+    expect(user.passwordHash).toBeNull();
+
+    // No email to verify, no sign-out button for a guest.
+    await expect(page.getByText(/email anda belum diverifikasi/i)).toHaveCount(0);
+    await expect(page.getByRole("button", { name: "Keluar" })).toHaveCount(0);
   });
 
-  test("visiting /admin while logged out redirects to /login", async ({ page }) => {
+  test("the original path and query survive the guest redirect", async ({ page }) => {
+    await page.goto("/materi?x=1");
+    await expect(page).toHaveURL(/\/materi\?x=1$/);
+  });
+
+  test("the guest keeps the same account across visits", async ({ page }) => {
+    const first = await startAsGuest(page, "/dashboard");
+    const second = await startAsGuest(page, "/progress");
+    expect(second).toBe(first);
+  });
+
+  test("/register no longer exists as a form and sends people straight into the app", async ({
+    page,
+  }) => {
+    await page.goto("/register");
+    await expect(page).toHaveURL(/\/dashboard$/);
+  });
+
+  test("/api/tamu ignores off-site callback URLs", async ({ page }) => {
+    await page.goto("/api/tamu?callbackUrl=//evil.example.com/x");
+    await expect(page).toHaveURL(/\/dashboard$/);
+  });
+
+  test("visiting /admin without a session still requires a staff login", async ({ page }) => {
     await page.goto("/admin");
     await expect(page).toHaveURL(/\/login/);
   });
 });
 
-test.describe("register, onboarding, sign out, sign in", () => {
-  test("full happy path", async ({ page }) => {
-    const email = uniqueEmail("happy");
-    const password = "Password123";
-
-    await register(page, email, password);
-    await expect(page).toHaveURL(/\/onboarding$/);
-
-    // Step 1: goal + test type (defaults are fine) -> Lanjut
+test.describe("onboarding sebagai tamu", () => {
+  test("a guest can complete onboarding", async ({ page }) => {
+    await startAsGuest(page);
+    await page.goto("/onboarding");
     await page.getByRole("button", { name: "Lanjut: Target" }).click();
-    // Step 2: targets (all optional) -> Lanjut
     await page.getByRole("button", { name: "Lanjut: Kebiasaan belajar" }).click();
-    // Step 3: study habits -> Selesai
     await page.getByRole("button", { name: "Selesai" }).click();
 
     await expect(page).toHaveURL(/\/dashboard$/);
     await expect(page.getByText(/onboarding selesai/i)).toBeVisible();
-    await expect(page.getByText(/email anda belum diverifikasi/i)).toBeVisible();
-
-    // Sign out
-    await signOut(page);
-
-    // Protected route now redirects again
-    await page.goto("/dashboard");
-    await expect(page).toHaveURL(/\/login/);
-
-    // Sign back in
-    await page.getByLabel("Email").fill(email);
-    await page.getByLabel("Password").fill(password);
-    await page.getByRole("button", { name: "Masuk" }).click();
-    await expect(page).toHaveURL(/\/dashboard$/);
   });
 
-  test("onboarding can be skipped and resumed from the profile page", async ({ page }) => {
-    const email = uniqueEmail("skip");
-    await register(page, email, "Password123");
-    await expect(page).toHaveURL(/\/onboarding$/);
-    await skipOnboarding(page);
+  test("onboarding can be resumed from the profile page", async ({ page }) => {
+    await startAsGuest(page);
     await expect(page.getByText(/lengkapi tujuan belajar anda/i)).toBeVisible();
 
     await page.goto("/profil");
     await expect(page.getByText(/anda belum melengkapi onboarding/i)).toBeVisible();
+    await expect(page.getByText(/anda memakai aplikasi tanpa login/i)).toBeVisible();
+  });
+});
+
+test.describe("login staf", () => {
+  test("staff sign in, sign out, and sign back in", async ({ page }) => {
+    const email = uniqueEmail("staff");
+    await createPasswordUser(email, "Password123", "TEACHER");
+
+    await signInWithPassword(page, email, "Password123");
+    await expect(page).toHaveURL(/\/dashboard$/);
+    await signOut(page);
+
+    await signInWithPassword(page, email, "Password123");
+    await expect(page).toHaveURL(/\/dashboard$/);
+  });
+
+  test("a guest can still open /login to sign in as staff", async ({ page }) => {
+    await startAsGuest(page);
+    await page.goto("/login");
+    await expect(page).toHaveURL(/\/login$/);
   });
 
   test("wrong password shows an error and does not sign in", async ({ page }) => {
     const email = uniqueEmail("wrongpw");
-    await register(page, email, "Password123");
-    await skipOnboarding(page);
-    await signOut(page);
+    await createPasswordUser(email, "Password123", "TEACHER");
 
-    await page.goto("/login");
-    await page.getByLabel("Email").fill(email);
-    await page.getByLabel("Password").fill("TotallyWrong1");
-    await page.getByRole("button", { name: "Masuk" }).click();
-
+    await signInWithPassword(page, email, "TotallyWrong1");
     await expect(page.getByText(/email atau password salah/i)).toBeVisible();
     await expect(page).toHaveURL(/\/login/);
-  });
-
-  test("registering with an already-used email shows a field error", async ({ page }) => {
-    const email = uniqueEmail("dupe");
-    await register(page, email, "Password123");
-    await skipOnboarding(page);
-    await signOut(page);
-
-    await register(page, email, "AnotherPass1");
-    await expect(page.getByText(/email sudah terdaftar/i)).toBeVisible();
   });
 });
 
 test.describe("email verification", () => {
   test("clicking the verification link clears the unverified banner", async ({ page }) => {
     const email = uniqueEmail("verify");
-    await register(page, email, "Password123");
-    await skipOnboarding(page);
-    await expect(page.getByText(/email anda belum diverifikasi/i)).toBeVisible();
-
-    const verification = await prisma.verificationToken.findFirstOrThrow({
-      where: { identifier: email },
-      orderBy: { expires: "desc" },
+    await createPasswordUser(email, "Password123", "TEACHER");
+    const token = `e2e-${Date.now()}-${Math.floor(Math.random() * 1e6)}`;
+    await prisma.verificationToken.create({
+      data: { identifier: email, token, expires: new Date(Date.now() + 60 * 60 * 1000) },
     });
 
-    await page.goto(`/verify-email?token=${verification.token}`);
+    await signInWithPassword(page, email, "Password123");
+    await expect(page).toHaveURL(/\/dashboard$/);
+    await expect(page.getByText(/email anda belum diverifikasi/i)).toBeVisible();
+
+    await page.goto(`/verify-email?token=${token}`);
     await expect(page.getByText(/email terverifikasi/i)).toBeVisible();
 
     await page.goto("/dashboard");
@@ -118,17 +135,14 @@ test.describe("email verification", () => {
   });
 });
 
-test.describe("forgot / reset password", () => {
+test.describe("forgot / reset password (staf)", () => {
   test("resetting the password via the emailed token allows signing in with the new password", async ({
     page,
   }) => {
     const email = uniqueEmail("reset");
     const oldPassword = "Password123";
     const newPassword = "NewPassword456";
-
-    await register(page, email, oldPassword);
-    await skipOnboarding(page);
-    await signOut(page);
+    await createPasswordUser(email, oldPassword, "TEACHER");
 
     await page.goto("/forgot-password");
     await page.getByLabel("Email").fill(email);
@@ -166,11 +180,8 @@ test.describe("forgot / reset password", () => {
 });
 
 test.describe("role-based access control", () => {
-  test("a student cannot reach /admin and is redirected to the dashboard", async ({ page }) => {
-    const email = uniqueEmail("student");
-    await register(page, email, "Password123");
-    await skipOnboarding(page);
-
+  test("a guest cannot reach /admin and is redirected to the dashboard", async ({ page }) => {
+    await startAsGuest(page);
     await page.goto("/admin");
     await expect(page).toHaveURL(/\/dashboard$/);
   });
@@ -180,10 +191,7 @@ test.describe("role-based access control", () => {
     const adminPassword = process.env.SEED_ADMIN_PASSWORD;
     test.skip(!adminEmail || !adminPassword, "SEED_ADMIN_EMAIL/PASSWORD not set");
 
-    await page.goto("/login");
-    await page.getByLabel("Email").fill(adminEmail!);
-    await page.getByLabel("Password").fill(adminPassword!);
-    await page.getByRole("button", { name: "Masuk" }).click();
+    await signInWithPassword(page, adminEmail!, adminPassword!);
     await expect(page).toHaveURL(/\/dashboard$/);
 
     await page.goto("/admin");

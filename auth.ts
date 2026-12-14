@@ -6,6 +6,9 @@ import { prisma } from "@/lib/db";
 import { verifyPassword } from "@/lib/auth/password";
 import { loginSchema } from "@/lib/validation/auth";
 import type { Role } from "@prisma/client";
+import { randomUUID } from "node:crypto";
+import { guestEmail } from "@/lib/auth/guest";
+import { getServerLocale } from "@/lib/i18n/get-locale";
 
 const googleConfigured = Boolean(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
 
@@ -20,6 +23,28 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     signIn: "/login",
   },
   providers: [
+    // Akun tamu otomatis (tanpa login) — dipanggil dari app/api/tamu/route.ts.
+    Credentials({
+      id: "guest",
+      name: "Guest",
+      credentials: {},
+      authorize: async () => {
+        const id = randomUUID();
+        // Same rows the old sign-up created: dashboard notifications and
+        // onboarding read profile/preference and stay empty without them.
+        const locale = await getServerLocale();
+        const user = await prisma.user.create({
+          data: {
+            email: guestEmail(id),
+            name: "Tamu",
+            role: "STUDENT",
+            profile: { create: {} },
+            preference: { create: { interfaceLanguage: locale === "en" ? "EN" : "ID" } },
+          },
+        });
+        return { id: user.id, name: user.name, email: user.email, role: user.role };
+      },
+    }),
     Credentials({
       credentials: {
         email: { label: "Email", type: "email" },

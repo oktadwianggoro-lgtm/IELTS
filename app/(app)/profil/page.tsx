@@ -5,6 +5,7 @@ import { NotificationSettingsForm } from "@/components/profil/notification-setti
 import { DeleteAccountButton } from "@/components/profil/delete-account-button";
 import { redirect } from "next/navigation";
 import { requireUser } from "@/lib/auth/rbac";
+import { isGuestEmail } from "@/lib/auth/guest";
 import { prisma } from "@/lib/db";
 import { getUserPlan } from "@/lib/subscription/get-plan";
 import { PAYMENTS_ENABLED } from "@/lib/config/features";
@@ -37,6 +38,7 @@ export default async function ProfilePage() {
     redirect("/");
   }
 
+  const guest = isGuestEmail(user.email);
   const onboardingDone = Boolean(user.profile?.onboardingCompletedAt);
   const plan = await getUserPlan(user.id);
 
@@ -49,20 +51,31 @@ export default async function ProfilePage() {
         <CardContent className="space-y-2 text-sm">
           <div className="flex justify-between">
             <span className="text-muted-foreground">{tr("Nama", "Name")}</span>
-            <span className="font-medium">{user.name ?? "—"}</span>
+            <span className="font-medium">{guest ? tr("Tamu", "Guest") : (user.name ?? "—")}</span>
           </div>
-          <div className="flex justify-between">
-            <span className="text-muted-foreground">Email</span>
-            <span className="font-medium">{user.email}</span>
-          </div>
-          <div className="flex justify-between">
-            <span className="text-muted-foreground">{tr("Status email", "Email status")}</span>
-            <Badge variant={user.emailVerified ? "secondary" : "outline"}>
-              {user.emailVerified
-                ? tr("Terverifikasi", "Verified")
-                : tr("Belum diverifikasi", "Not verified")}
-            </Badge>
-          </div>
+          {guest ? (
+            <p className="text-muted-foreground pt-1">
+              {tr(
+                "Anda memakai aplikasi tanpa login. Progres belajar tersimpan di browser/perangkat ini; jika cookie browser dihapus atau Anda berganti perangkat, progres tidak ikut terbawa.",
+                "You are using the app without signing in. Your progress is saved in this browser/device; clearing browser cookies or switching devices will not carry it over.",
+              )}
+            </p>
+          ) : (
+            <>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">Email</span>
+                <span className="font-medium">{user.email}</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">{tr("Status email", "Email status")}</span>
+                <Badge variant={user.emailVerified ? "secondary" : "outline"}>
+                  {user.emailVerified
+                    ? tr("Terverifikasi", "Verified")
+                    : tr("Belum diverifikasi", "Not verified")}
+                </Badge>
+              </div>
+            </>
+          )}
           <div className="flex justify-between">
             <span className="text-muted-foreground">{tr("Peran", "Role")}</span>
             <Badge variant="secondary">{ROLE_LABEL[user.role]}</Badge>
@@ -181,7 +194,7 @@ export default async function ProfilePage() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <DeleteAccountButton email={user.email} />
+          <DeleteAccountButton email={user.email} guest={guest} />
         </CardContent>
       </Card>
 
