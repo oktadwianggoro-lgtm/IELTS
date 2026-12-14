@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon bertema (Android 13+): satu warna, diwarnai sistem. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="#FFFFFFFF" android:pathData="M37,56 L37,67 C37,74 71,74 71,67 L71,56 L54,63.5 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M54,33 L84,46.5 L54,60 L24,46.5 Z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2.4" android:strokeLineCap="round" android:pathData="M54,46.5 L80,48 L80,66" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M77,64 L83,64 L84.5,73 L75.5,73 Z" />
+</vector>

@@ -1,0 +1,15 @@
+node_modules
+dist
+# Dihasilkan oleh scripts/build-content.mjs dari ../content dan ../public/audio
+public/data
+public/audio
+# Hasil build Android
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+android/app/src/main/assets/public
+android/capacitor-cordova-android-plugins
+*.apk
+hasil-apk/
+tests-e2e/shots/

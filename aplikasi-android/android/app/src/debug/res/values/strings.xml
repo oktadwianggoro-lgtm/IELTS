@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Build debug terpasang berdampingan dengan rilis (.debug), labelnya dibedakan. -->
+    <string name="title_activity_main">Oxford (Debug)</string>
+    <string name="app_name">Oxford (Debug)</string>
+</resources>

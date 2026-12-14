@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Topi wisuda emas (Oxford gold) — lapisan depan ikon adaptif. Konten berada
+     di dalam zona aman 66dp di tengah kanvas 108dp. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- badan topi -->
+    <path
+        android:fillColor="#A8842E"
+        android:pathData="M37,56 L37,67 C37,74 71,74 71,67 L71,56 L54,63.5 Z" />
+    <!-- papan atas -->
+    <path
+        android:fillColor="#C8A24A"
+        android:pathData="M54,33 L84,46.5 L54,60 L24,46.5 Z" />
+    <!-- kancing -->
+    <path
+        android:fillColor="#F2D98C"
+        android:pathData="M54,44 m-3,0 a3,2 0,1 0,6 0 a3,2 0,1 0,-6 0" />
+    <!-- tali & rumbai -->
+    <path
+        android:strokeColor="#C8A24A"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M54,46.5 L80,48 L80,66" />
+    <path
+        android:fillColor="#C8A24A"
+        android:pathData="M77,64 L83,64 L84.5,73 L75.5,73 Z" />
+</vector>

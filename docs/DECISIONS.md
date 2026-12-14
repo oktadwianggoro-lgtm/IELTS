@@ -1564,3 +1564,15 @@ docker-compose.dev.yml up -d` untuk pengembangan lokal, sesuai stack Master
   Privasi). Setiap kunjungan pertama ke halaman aplikasi membuat satu baris
   `users`; crawler hanya diizinkan ke laman publik (`robots.ts`), dan
   pembersihan akun tamu yang lama tidak aktif belum dibangun.
+
+### D-049: Aplikasi Android offline penuh (Capacitor + Preact), bukan pembungkus situs web
+
+**Konteks.** Pemilik ingin belajar setiap hari di HP dan meminta aplikasi "tanpa server".
+**Keputusan.** `aplikasi-android/` adalah aplikasi terpisah yang mengemas seluruh konten
+(`content/` + audio Listening) ke dalam APK; progres di `localStorage`/IndexedDB HP.
+Penilai jawaban, SM-2, streak, XP, dan tabel band IDP disalin dari aplikasi web agar hasilnya
+identik. Tidak ada login, API, atau koneksi database; sinkronisasi diganti cadangan/pulihkan manual.
+**Alternatif ditolak.** WebView ke server Next.js (butuh server selalu hidup & internet);
+React Native/Flutter/Compose (menulis ulang semua UI & logika); Unity (berat, tanpa kebutuhan 3D).
+**Konsekuensi.** Progres Android dan web tidak tersinkron. Konten Android diperbarui dengan
+`npm run content` + build APK baru. Detail: `aplikasi-android/ANDROID_ARCHITECTURE.md`.

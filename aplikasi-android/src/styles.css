@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+/* Mode gelap via kelas .dark di <html> (diatur lib/native.ts: ikut sistem / terang / gelap). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Okta Goes to Oxford — palet "Oxford Blue" + emas. Font sistem Android
+   (Roboto / Noto Serif): tanpa unduhan font, langsung tampil. */
+@theme {
+  --color-ox: #002147;
+  --color-ox-2: #0a3567;
+  --color-ox-3: #164b8a;
+  --color-gold: #c8a24a;
+  --color-gold-2: #a8842e;
+  --color-gold-soft: #f7efd9;
+  --color-paper: #f4f6fa;
+  --color-surface: #ffffff;
+  --color-bar: #002147;
+  --color-ink: #0f172a;
+  --color-muted: #64748b;
+  --color-line: #e5e9f0;
+  --color-ok: #15803d;
+  --color-ok-soft: #e8f6ed;
+  --color-bad: #c2410c;
+  --color-bad-soft: #fdeee6;
+  --font-sans: system-ui, Roboto, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --radius-card: 1.25rem;
+  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.05);
+  --shadow-lift: 0 8px 28px rgb(0 33 71 / 0.18);
+}
+
+:root {
+  --sat: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --sab: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+  color-scheme: light;
+}
+
+html,
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+  text-rendering: optimizeSpeed;
+}
+body {
+  min-height: 100dvh;
+}
+button,
+a {
+  touch-action: manipulation;
+  -webkit-user-select: none;
+  user-select: none;
+}
+input,
+textarea {
+  font-size: 16px; /* cegah zoom otomatis */
+}
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 2px;
+}
+
+.pt-safe {
+  padding-top: var(--sat);
+}
+.pb-safe {
+  padding-bottom: var(--sab);
+}
+.pb-nav {
+  padding-bottom: calc(5rem + var(--sab));
+}
+
+/* Di layer components agar utilitas Tailwind (bg-*, gradien) pada kartu tetap menang. */
+@layer components {
+  .card {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+}
+.press {
+  transition:
+    transform 120ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+.press:active {
+  transform: scale(0.98);
+}
+
+/* Teks materi: nyaman dibaca lama. */
+.prose-lesson {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.prose-lesson strong {
+  color: var(--color-ox);
+  font-weight: 650;
+}
+
+.fade-in {
+  animation: fade-in 180ms ease-out both;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.pop {
+  animation: pop 260ms cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+}
+@keyframes pop {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+.skeleton {
+  background: linear-gradient(90deg, #e9edf3 25%, #f3f5f9 37%, #e9edf3 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.2s ease infinite;
+  border-radius: 0.75rem;
+}
+@keyframes shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}
+/* ---------- Mode gelap ----------
+   Langkah warna dipilih sendiri untuk latar gelap (bukan sekadar dibalik):
+   teks utama ≥ 12:1, teks redup ≥ 6:1 terhadap permukaan. */
+.dark {
+  color-scheme: dark;
+  --color-paper: #0b1220;
+  --color-surface: #141d2f;
+  --color-bar: #6f9ee0;
+  --color-ink: #e7ecf4;
+  --color-muted: #9aa8bd;
+  --color-line: #263249;
+  --color-gold-2: #dcbc68;
+  --color-gold-soft: #332c1a;
+  --color-ok: #3fb56f;
+  --color-ok-soft: #12301f;
+  --color-bad: #f0753f;
+  --color-bad-soft: #3a1e12;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3);
+}
+/* Biru Oxford sebagai WARNA TEKS/garis tidak terbaca di latar gelap → biru muda.
+   Sebagai latar (tombol, kartu hero) tetap biru Oxford. */
+.dark .text-ox,
+.dark .prose-lesson strong {
+  color: #a9c8f5;
+}
+/* Di atas emas, biru Oxford tetap paling kontras. */
+.dark .bg-gold.text-ox,
+.dark .bg-gold .text-ox,
+.dark .from-gold .text-ox,
+.dark .bg-gold > svg {
+  color: #002147;
+}
+.dark .border-ox {
+  border-color: #6f9ee0;
+}
+.dark .text-ox-3 {
+  color: #8fb6ee;
+}
+.dark .bg-ox\/\[0\.05\],
+.dark .bg-ox\/\[0\.06\],
+.dark .bg-ox\/\[0\.07\] {
+  background-color: rgb(169 200 245 / 0.1);
+}
+.dark .bg-ox {
+  background-color: #1a4b8c;
+}
+.dark .bg-slate-100,
+.dark .bg-slate-200\/60 {
+  background-color: rgb(255 255 255 / 0.08);
+}
+.dark .bg-blue-50,
+.dark .bg-purple-50,
+.dark .bg-rose-50,
+.dark .bg-teal-50,
+.dark .bg-amber-50,
+.dark .bg-orange-50,
+.dark .bg-green-50,
+.dark .bg-emerald-50,
+.dark .bg-sky-50,
+.dark .bg-indigo-50 {
+  background-color: rgb(255 255 255 / 0.07);
+}
+.dark .text-slate-300 {
+  color: #4b5a73;
+}
+.dark .active\:bg-black\/5:active {
+  background-color: rgb(255 255 255 / 0.08);
+}
+.dark .skeleton {
+  background: linear-gradient(90deg, #172036 25%, #1e2a43 37%, #172036 63%);
+  background-size: 400% 100%;
+}
+.dark .bg-ink {
+  background-color: #e7ecf4;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

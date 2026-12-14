@@ -2,6 +2,19 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Belum dirilis — Aplikasi Android "Okta Goes to Oxford"
+
+### Ditambahkan
+
+- **Aplikasi Android offline** di `aplikasi-android/` (Capacitor 9 + Preact + Vite):
+  semua lesson, soal, audio Listening, Reading, Writing, Speaking, Latihan Harian,
+  Buku Kesalahan (SM-2), tryout dengan timer tahan-tutup, tes penempatan, progres &
+  pencapaian, mode gelap, pengingat harian lokal, cadangan/pulihkan. Tanpa server
+  dan tanpa login — konten diambil dari `content/` yang sama dengan aplikasi web.
+  Lihat `aplikasi-android/README.md` dan lima dokumen `ANDROID_*.md` di sana.
+- Root `tsconfig.json`, `eslint.config.mjs`, dan `app/globals.css` mengabaikan
+  folder `aplikasi-android/` agar build web tidak ikut memproses proyek Android.
+
 ## Belum dirilis — Tanpa login
 
 ### Diubah
