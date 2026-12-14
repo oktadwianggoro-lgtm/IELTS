@@ -1,0 +1,33 @@
+{
+  "name": "okta-goes-to-oxford",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "dev": "npm run content && vite",
+    "build": "npm run content && tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "android": "node scripts/build-android.mjs",
+    "android:debug": "node scripts/build-android.mjs debug",
+    "qa": "node tests-e2e/qa-menu.cjs"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@preact/preset-vite": "^2.10.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "preact": "^11.3.0"
+  }
+}

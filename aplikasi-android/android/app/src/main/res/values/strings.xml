@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Okta Goes to Oxford</string>
+    <string name="title_activity_main">Okta Goes to Oxford</string>
+    <string name="package_name">id.okta.goestooxford</string>
+    <string name="custom_url_scheme">id.okta.goestooxford</string>
+</resources>

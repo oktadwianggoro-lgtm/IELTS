@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Aplikasi Android offline punya config/lint sendiri.
+    "aplikasi-android/**",
   ]),
 ]);
 
