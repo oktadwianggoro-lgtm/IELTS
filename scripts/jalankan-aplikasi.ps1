@@ -82,7 +82,10 @@ function Get-PemilikPort([int]$port) {
   $c = Get-NetTCPConnection -LocalPort $port -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1
   if (-not $c) { return $null }
   $p = Get-CimInstance Win32_Process -Filter "ProcessId=$($c.OwningProcess)" -ErrorAction SilentlyContinue
-  if ($p -and $p.CommandLine) { return [string]$p.CommandLine }
+  # Nama proses ikut disertakan: wslrelay.exe (port Docker/WSL) punya baris
+  # perintah tanpa namanya sendiri, jadi deteksi Docker butuh namanya.
+  if ($p -and $p.CommandLine) { return "$($p.Name) $([string]$p.CommandLine)" }
+  if ($p) { return [string]$p.Name }
   return ''
 }
 
@@ -123,6 +126,9 @@ function Test-PerluUlang([string]$nama, [string]$sidik) {
 function Set-Stamp([string]$nama, [string]$sidik) {
   Set-Content -Path (Join-Path $stampDir "$nama.txt") -Value $sidik -Encoding ASCII
 }
+# Masukan build produksi (dipakai di langkah 0 dan 5b).
+$buildMasukan = @('app', 'components', 'lib', 'types', 'public', 'prisma\schema.prisma',
+  'auth.ts', 'proxy.ts', 'next.config.ts', 'tsconfig.json', 'package-lock.json', '.env')
 function Clear-Stamps { Get-ChildItem $stampDir -File -ErrorAction SilentlyContinue | Remove-Item -Force }
 
 function Find-PgBin {
@@ -149,7 +155,10 @@ if ($null -ne $pemilik) {
   # `next dev` melayani lewat proses anak start-server.js; `next start` melayani sendiri.
   $polaDev = 'next(\.js|\.cmd)?"?\s+dev|start-server\.js'
   $berjalanDev = $pemilik -match $polaDev
-  if ((Test-MilikSendiri $pemilik) -and ($Dev -or -not $berjalanDev)) {
+  # Server produksi yang berjalan memakai build lama bila kodenya sudah berubah
+  # (mis. setelah git pull) -> jangan cuma buka browser, tapi ganti servernya.
+  $buildBasi = (-not $Dev) -and (-not $berjalanDev) -and (Test-PerluUlang 'next-build' (Get-SidikJari $buildMasukan))
+  if ((Test-MilikSendiri $pemilik) -and ($Dev -or -not $berjalanDev) -and -not $buildBasi) {
     Write-Host "[i] Aplikasi sudah berjalan di $AppUrl - membuka browser." -ForegroundColor Green
     Start-Process $AppUrl
     Start-Sleep 2
@@ -157,10 +166,15 @@ if ($null -ne $pemilik) {
   }
   if (Test-MilikSendiri $pemilik) {
     # Server lama aplikasi ini masih mode pengembangan (lambat) -> hentikan, ganti produksi.
-    Write-Host '[i] Menghentikan server mode pengembangan yang lama (diganti mode produksi) ...' -ForegroundColor Yellow
+    if ($buildBasi) {
+      Write-Host '[i] Kode aplikasi berubah - menghentikan server lama agar versi terbaru dibangun ...' -ForegroundColor Yellow
+    } else {
+      Write-Host '[i] Menghentikan server mode pengembangan yang lama (diganti mode produksi) ...' -ForegroundColor Yellow
+    }
+    $polaServer = 'next(\.js|\.cmd)?"?\s+(dev|start)|start-server\.js'
     $rootLow = ($root.TrimEnd('\') + '\').ToLower()
     Get-CimInstance Win32_Process -Filter "Name='node.exe'" -ErrorAction SilentlyContinue |
-      Where-Object { $_.CommandLine -and $_.CommandLine.Replace('/', '\').ToLower().Contains($rootLow) -and $_.CommandLine -match $polaDev } |
+      Where-Object { $_.CommandLine -and $_.CommandLine.Replace('/', '\').ToLower().Contains($rootLow) -and $_.CommandLine -match $polaServer } |
       ForEach-Object { & taskkill.exe /T /F /PID $_.ProcessId 2>&1 | Out-Null }
     for ($i = 0; $i -lt 15 -and (Test-Port $AppPort); $i++) { Start-Sleep 1 }
     if (Test-Port $AppPort) { Stop-Gagal "Server lama di port $AppPort tidak bisa dihentikan. Tutup jendelanya lalu jalankan lagi." }
@@ -343,8 +357,7 @@ if (Test-PerluUlang 'content-import' $sidikMateri) {
 # ---------------- 5b. Build produksi (bila kode berubah) ----------------
 $next = Join-Path $root 'node_modules\.bin\next.cmd'
 if (-not $Dev) {
-  $sidikBuild = Get-SidikJari @('app', 'components', 'lib', 'types', 'public', 'prisma\schema.prisma',
-    'auth.ts', 'proxy.ts', 'next.config.ts', 'tsconfig.json', 'package-lock.json', '.env')
+  $sidikBuild = Get-SidikJari $buildMasukan
   $adaBuild = Test-Path (Join-Path $root '.next\BUILD_ID')
   if ($BuildUlang -or -not $adaBuild -or (Test-PerluUlang 'next-build' $sidikBuild)) {
     Write-Host '      Membangun versi produksi (next build) - 1-3 menit, hanya bila kode berubah ...'
