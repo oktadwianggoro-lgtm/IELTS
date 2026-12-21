@@ -1,7 +1,7 @@
 {
   "name": "okta-goes-to-oxford",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "content": "node scripts/build-content.mjs",
@@ -11,7 +11,7 @@
     "preview": "vite preview",
     "android": "node scripts/build-android.mjs",
     "android:debug": "node scripts/build-android.mjs debug",
-    "qa": "node tests-e2e/qa-menu.cjs"
+    "qa": "node tests-e2e/qa-menu.cjs && node tests-e2e/qa-paket.cjs"
   },
   "devDependencies": {
     "@capacitor/cli": "^9.2.0",

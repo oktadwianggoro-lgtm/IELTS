@@ -35,12 +35,16 @@ biasa dan tidak diubah perilakunya oleh aplikasi Android ini.
 public/data/index.json      katalog ringan (49 KB): jalur, modul, lesson, lab, tryout, tabel band
 public/data/qbank.json      bank soal lesson (529 KB) — Latihan Harian & tes penempatan
 public/data/lessons/*.json  satu file per lesson / listening / reading / writing / speaking
-public/audio/*.mp3          audio Listening (9,8 MB)
+public/data/packs/*.json    30 paket tryout (grafik Writing sudah dirender ke SVG)
+public/audio/**/*.mp3       audio Listening Lab dan paket (110 MB)
    │  vite build → dist/ → npx cap sync → android/app/src/main/assets/public
    ▼
 APK  →  WebView memuat file lokal (https://localhost dilayani dari assets, bukan internet)
 ```
 
+- Paket dibaca dari `../content/paket` memakai `lib/content/expand-pack.ts` milik web,
+  jadi soal dan kuncinya selalu sama. Deskripsi band dan penilaian diri juga dipakai
+  bersama; karena itu `npm install` di folder utama wajib dijalankan sekali.
 - File konten dimuat **saat dibutuhkan** (`src/lib/data.ts`) dan disimpan di LRU 8 item.
 - Halaman selain Beranda dipecah per halaman (code-splitting): bundle awal 31 KB gzip.
 
@@ -56,6 +60,8 @@ src/
     logic.ts          SM-2, streak, XP/level, band IDP, diagnostik, set latihan adaptif
     ordering.ts       potongan soal ORDERING yang bisa diketuk
     curriculum.ts     jalur belajar, lesson berikutnya
+    packs.ts          progres paket, band terbaru per skill
+    modes.ts          11 mode Latihan Harian
     data.ts           pemuat konten + cache
     native.ts         haptic, toast, tema (gelap/terang/sistem + status bar), pengingat harian
     recordings.ts     rekaman Speaking (IndexedDB)
@@ -64,7 +70,8 @@ src/
                       Skeleton, Empty, ErrorBox…), Question, QuizRunner, PassageQuestions,
                       AudioPlayer, RichText, icons (SVG inline)
   pages/              Home, Materi, PathDetail, Lesson, PracticeHub, DailyPractice, Mistakes,
-                      Listening, Reading, Writing, Speaking, Tryout, Diagnostic, Progress,
+                      Listening, Reading, Writing, Speaking, Tryout, Pack (paket, ujian
+                      Writing/Speaking), Score (penjelasan skor), Diagnostic, Progress,
                       Profile, Onboarding
 android/              proyek native Capacitor (ikon & splash vektor, izin, signing)
 tests/                Vitest: logika, store, dan integritas seluruh konten nyata

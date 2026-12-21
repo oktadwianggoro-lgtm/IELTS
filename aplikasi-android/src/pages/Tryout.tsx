@@ -10,8 +10,11 @@ import { EXAM_LABEL, relativeDay } from "../lib/labels";
 import { FULL_TEST_QUESTIONS, formatClock, rawToBand } from "../lib/logic";
 import { haptic, toast } from "../lib/native";
 import { navigate, type Route } from "../lib/router";
-import { getState, recordAnswer, uid, update, useAppState, type TryoutEntry } from "../lib/store";
+import { getState, recordAnswer, uid, update, useAppState, type ExamMode, type TryoutEntry, type TryoutRun } from "../lib/store";
 import type { ContentIndex, ListeningFile, Question, ReadingFile, TryoutInfo } from "../lib/types";
+import { GroupHeader } from "../components/GroupHeader";
+import { packProgress, TIER_LABEL, TIERS } from "../lib/packs";
+import Pack, { ModeCards, PackMissing } from "./Pack";
 import { PassageText } from "./Reading";
 
 const KIND_LABEL = { SECTION_TEST: "Tes section", MINI_MOCK: "Mini mock", FULL_MOCK: "Full mock" } as const;
@@ -22,6 +25,10 @@ export default function Tryout({ route }: { route: Route }) {
   if (error) return <Page title="Tryout"><ErrorBox message={error} /></Page>;
   if (!idx) return <Page title="Tryout"><Skeleton /></Page>;
   if (!code) return <ListPage idx={idx} />;
+  if (code.startsWith("PAKET-")) {
+    const p = idx.packs.find((x) => x.code === code);
+    return p ? <Pack p={p} step={route.parts[2]} /> : <PackMissing />;
+  }
   const t = idx.tryouts.find((x) => x.code === code);
   if (!t) return <Page title="Tryout"><ErrorBox message="Tryout tidak ditemukan." /></Page>;
   return <TryoutFlow t={t} idx={idx} key={t.code} />;
@@ -31,22 +38,50 @@ function ListPage({ idx }: { idx: ContentIndex }) {
   const s = useAppState();
   const run = s.tryoutRun;
   return (
-    <Page title="Tryout" subtitle="Simulasi ujian dengan timer">
+    <Page title="Tryout" subtitle="30 paket lengkap dan tes pendek">
       {run ? (
         <Card onClick={() => navigate(`/tryout/${run.code}`)} class="mb-4 border border-gold/50 bg-gold-soft/70 p-4">
           <p class="text-[13px] font-bold uppercase tracking-wider text-gold-2">Sedang berjalan</p>
           <p class="mt-1 font-semibold text-ink">{idx.tryouts.find((t) => t.code === run.code)?.title}</p>
           <p class="text-[13px] text-muted">
-            {run.deadline <= Date.now() ? "Waktu habis · ketuk untuk melihat hasil" : `Sisa waktu ${formatClock((run.deadline - Date.now()) / 1000)} · ketuk untuk melanjutkan`}
+            {run.mode === "PRACTICE" ? "Mode latihan · ketuk untuk melanjutkan" : run.deadline <= Date.now() ? "Waktu habis · ketuk untuk melihat hasil" : `Sisa waktu ${formatClock((run.deadline - Date.now()) / 1000)} · ketuk untuk melanjutkan`}
           </p>
         </Card>
       ) : null}
+      <button type="button" onClick={() => navigate("/skor")} class="press mb-4 px-1 text-[14px] font-semibold text-ox underline underline-offset-2">
+        Apa arti band 0–9 dan dari mana angkanya?
+      </button>
+      {TIERS.map((tier) => (
+        <section key={tier} class="mb-5">
+          <h2 class="mb-2 px-1 text-[15px] font-bold text-ink">{TIER_LABEL[tier]}</h2>
+          <List>
+            {idx.packs
+              .filter((p) => p.tier === tier)
+              .map((p) => {
+                const r = packProgress(s, p);
+                return (
+                  <Row
+                    key={p.code}
+                    href={`/tryout/${p.code}`}
+                    icon={<span class="text-[17px] font-bold tabular-nums">{Number(p.code.slice(-2))}</span>}
+                    iconBg={r.done === 4 ? "bg-ok-soft" : "bg-gold-soft"}
+                    iconColor={r.done === 4 ? "text-ok" : "text-gold-2"}
+                    title={p.title.replace(/^Paket \d+ — /, "")}
+                    subtitle={`Sasaran band ${p.targetBand}${r.done ? ` · ${r.done}/4 skill selesai` : ""}`}
+                    right={r.overall !== null ? <span class="text-lg font-bold tabular-nums text-ox">{r.overall.toFixed(1)}</span> : undefined}
+                  />
+                );
+              })}
+          </List>
+        </section>
+      ))}
+      <SectionTitle>Tes pendek</SectionTitle>
       {(["LISTENING", "READING"] as const).map((skill) => (
         <section key={skill} class="mb-4">
           <h2 class="mb-2 px-1 text-[13px] font-bold uppercase tracking-wider text-muted">{skill === "LISTENING" ? "Listening" : "Reading"}</h2>
           <List>
             {idx.tryouts
-              .filter((t) => t.skill === skill)
+              .filter((t) => t.skill === skill && !t.pack)
               .map((t) => {
                 const best = s.tryouts.filter((x) => x.code === t.code).sort((a, b) => b.raw - a.raw)[0];
                 return (
@@ -77,6 +112,7 @@ function ListPage({ idx }: { idx: ContentIndex }) {
                     <p class="truncate text-[14px] font-semibold text-ink">{idx.tryouts.find((t) => t.code === r.code)?.title ?? r.code}</p>
                     <p class="text-xs text-muted">
                       {relativeDay(r.at)} · {formatClock(r.seconds)}
+                      {r.mode === "PRACTICE" ? " · latihan" : ""}
                     </p>
                   </div>
                   <div class="text-right">
@@ -122,16 +158,16 @@ function TryoutFlow({ t, idx }: { t: TryoutInfo; idx: ContentIndex }) {
 function Intro({ t }: { t: TryoutInfo }) {
   const s = useAppState();
   const other = s.tryoutRun && s.tryoutRun.code !== t.code ? s.tryoutRun : null;
-  const start = () => {
+  const start = (mode: ExamMode) => {
     update((st) => ({
       ...st,
-      tryoutRun: { code: t.code, startedAt: Date.now(), deadline: Date.now() + t.seconds * 1000, answers: {}, flags: [], section: 0, played: [] },
+      tryoutRun: { code: t.code, startedAt: Date.now(), deadline: Date.now() + t.seconds * 1000, answers: {}, flags: [], section: 0, played: [], mode, checked: [] },
     }));
     haptic("tap");
     window.scrollTo(0, 0);
   };
   return (
-    <Page title={t.title} subtitle={`${KIND_LABEL[t.kind]} · ${EXAM_LABEL[t.examType]}`}>
+    <Page title={t.title} subtitle={`${t.pack ? "Paket 4 skill" : KIND_LABEL[t.kind]} · ${EXAM_LABEL[t.examType]}`}>
       <div class="card p-5">
         <div class="mb-4 grid grid-cols-3 gap-2 text-center">
           <div class="rounded-2xl bg-paper py-3">
@@ -149,22 +185,19 @@ function Intro({ t }: { t: TryoutInfo }) {
         </div>
         <p class="text-[14.5px] leading-relaxed text-ink/90">{t.description}</p>
         <ul class="mt-4 space-y-1.5 text-[13.5px] text-muted">
-          <li>• Timer terus berjalan walau aplikasi ditutup — seperti ujian asli.</li>
-          <li>• Jawaban tersimpan otomatis; bisa dilanjutkan kapan saja sebelum waktu habis.</li>
-          {t.skill === "LISTENING" ? <li>• Setiap rekaman hanya bisa diputar satu kali.</li> : null}
-          <li>• Jawaban dikirim otomatis saat waktu habis.</li>
-          {t.q === FULL_TEST_QUESTIONS ? <li>• Tes 40 soal: hasil disertai perkiraan band (tabel IDP).</li> : <li>• Tes ini kurang dari 40 soal: hasil berupa skor, bukan band.</li>}
+          <li>• Jawaban tersimpan otomatis di HP ini.</li>
+          {t.q === FULL_TEST_QUESTIONS ? <li>• Mode ujian 40 soal: hasil disertai perkiraan band (tabel IDP).</li> : <li>• Tes ini kurang dari 40 soal: hasil berupa skor, bukan band.</li>}
         </ul>
       </div>
       {other ? <p class="mt-3 px-1 text-[13px] font-semibold text-bad">Tryout lain sedang berjalan. Memulai yang ini akan membatalkan tryout tersebut.</p> : null}
-      <div class="h-24" />
-      <div class="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-line/70 bg-surface/95 backdrop-blur-md">
-        <div class="mx-auto max-w-xl p-3">
-          <Button block size="lg" variant="gold" onClick={start}>
-            Mulai tryout
-          </Button>
-        </div>
+      <div class="mt-4">
+        <ModeCards
+          onStart={start}
+          exam={`${Math.round(t.seconds / 60)} menit. Timer tetap berjalan walau aplikasi ditutup${t.skill === "LISTENING" ? ", rekaman hanya diputar sekali" : ""}, dan jawaban dikirim otomatis saat waktu habis.`}
+          practice={`Tanpa timer. Periksa jawaban per soal${t.skill === "LISTENING" ? " dan putar ulang rekaman" : ""}. Hasilnya tidak menjadi band.`}
+        />
       </div>
+      <div class="h-6" />
     </Page>
   );
 }
@@ -182,17 +215,21 @@ function submit(t: TryoutInfo, idx: ContentIndex, sections: Section[], auto: boo
     const a = run.answers[q.code] ?? "";
     const ok = gradeRaw(q, a);
     if (ok) raw++;
+    // Yang sudah diperiksa di mode latihan sudah tercatat saat itu.
+    if (run.checked?.includes(q.code)) continue;
     recordAnswer({ code: q.code, skill: kind === "listening" ? "LISTENING" : "READING", correct: ok, submitted: a || "(kosong)", src: kind, ref: passage });
   }
-  const band = qs.length === FULL_TEST_QUESTIONS ? rawToBand(raw, idx.bandTables[t.skill][t.examType]) : null;
+  const practice = run.mode === "PRACTICE";
+  const band = !practice && qs.length === FULL_TEST_QUESTIONS ? rawToBand(raw, idx.bandTables[t.skill][t.examType]) : null;
   const entry: TryoutEntry = {
     id: uid(),
     code: t.code,
     raw,
     total: qs.length,
     band,
-    seconds: Math.round((Math.min(Date.now(), run.deadline) - run.startedAt) / 1000),
+    seconds: Math.round(((practice ? Date.now() : Math.min(Date.now(), run.deadline)) - run.startedAt) / 1000),
     at: Date.now(),
+    mode: practice ? "PRACTICE" : "EXAM",
   };
   update((s) => ({ ...s, tryouts: [...s.tryouts, entry].slice(-100), tryoutRun: null }));
   if (auto) toast("Waktu habis — jawaban dikirim otomatis.");
@@ -208,7 +245,16 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
   const [readTab, setReadTab] = useState<"text" | "q">("text");
   // Section yang audionya diputar di sesi ini: pemutar tetap tampil sampai pindah section.
   const [live, setLive] = useState<number[]>([]);
+  const practice = run.mode === "PRACTICE";
   const left = Math.max(0, Math.ceil((run.deadline - now) / 1000));
+  const check = (q: Question) => {
+    const a = run.answers[q.code] ?? "";
+    if (!a.trim() || run.checked?.includes(q.code)) return;
+    const correct = gradeRaw(q, a);
+    haptic(correct ? "ok" : "bad");
+    update((st) => (st.tryoutRun ? { ...st, tryoutRun: { ...st.tryoutRun, checked: [...(st.tryoutRun.checked ?? []), q.code] } } : st));
+    recordAnswer({ code: q.code, skill: cur.kind === "listening" ? "LISTENING" : "READING", correct, submitted: a, src: cur.kind, ref: cur.file.code });
+  };
   const qs = allQuestions(sections);
   const answered = qs.filter(({ q }) => (run.answers[q.code] ?? "").trim()).length;
   const cur = sections[run.section];
@@ -224,7 +270,7 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
     };
   }, []);
   useEffect(() => {
-    if (left === 0) {
+    if (left === 0 && !practice) {
       const r = submit(t, idx, sections, true);
       if (r) onDone(r);
     }
@@ -261,9 +307,13 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
           <button type="button" onClick={() => history.back()} class="press rounded-full px-2 py-1.5 text-sm font-semibold text-muted active:bg-black/5">
             Jeda
           </button>
-          <div class={cx("mx-auto flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[15px] font-bold tabular-nums", left <= 300 ? "bg-bad text-white" : "bg-ox text-white")}>
-            <IconClock size={16} /> {formatClock(left)}
-          </div>
+          {practice ? (
+            <div class="mx-auto text-[15px] font-bold text-ox">Mode latihan</div>
+          ) : (
+            <div role="timer" class={cx("mx-auto flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-[15px] font-bold tabular-nums", left <= 300 ? "bg-bad text-white" : "bg-ox text-white")}>
+              <IconClock size={16} /> {formatClock(left)}
+            </div>
+          )}
           <button type="button" onClick={() => setNavOpen(true)} class="press flex items-center gap-1 rounded-full px-2.5 py-1.5 text-sm font-semibold text-ox active:bg-black/5">
             <IconLayers size={18} /> {answered}/{qs.length}
           </button>
@@ -287,14 +337,14 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
       <main class="fade-in mx-auto max-w-xl px-4 pt-4" key={run.section}>
         {cur.kind === "listening" ? (
           <>
-            {run.played.includes(run.section) && !live.includes(run.section) ? (
+            {!practice && run.played.includes(run.section) && !live.includes(run.section) ? (
               <div class="mb-4 rounded-2xl bg-ox/[0.06] p-3 text-[13px] text-muted">Rekaman {sectionLabel(run.section)} sudah diputar. Selesaikan jawaban Anda.</div>
             ) : (
               <div class="mb-4">
                 <AudioPlayer
                   key={run.section}
                   src={cur.file.audio}
-                  once
+                  once={!practice}
                   onStart={() => {
                     setLive((l) => [...l, run.section]);
                     markPlayed();
@@ -303,7 +353,7 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
                 />
               </div>
             )}
-            <QuestionsWithFlags qs={cur.file.questions} startNumber={startNumber} run={run} onChange={setAnswer} onFlag={toggleFlag} />
+            <QuestionsWithFlags qs={cur.file.questions} startNumber={startNumber} run={run} onChange={setAnswer} onFlag={toggleFlag} onCheck={practice ? check : undefined} />
           </>
         ) : (
           <>
@@ -314,7 +364,7 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
                 </button>
               ))}
             </div>
-            {readTab === "text" ? <PassageText p={cur.file} /> : <QuestionsWithFlags qs={cur.file.questions} startNumber={startNumber} run={run} onChange={setAnswer} onFlag={toggleFlag} />}
+            {readTab === "text" ? <PassageText p={cur.file} /> : <QuestionsWithFlags qs={cur.file.questions} startNumber={startNumber} run={run} onChange={setAnswer} onFlag={toggleFlag} onCheck={practice ? check : undefined} />}
           </>
         )}
         <div class="h-28" />
@@ -364,7 +414,7 @@ function Runner({ t, idx, sections, onDone }: { t: TryoutInfo; idx: ContentIndex
       <Sheet open={confirm} onClose={() => setConfirm(false)}>
         <p class="font-serif text-xl font-bold text-ox">Kirim jawaban sekarang?</p>
         <p class="mt-1 text-sm text-muted">
-          {answered} dari {qs.length} soal dijawab{run.flags.length ? ` · ${run.flags.length} ditandai` : ""}. Sisa waktu {formatClock(left)}.
+          {answered} dari {qs.length} soal dijawab{run.flags.length ? ` · ${run.flags.length} ditandai` : ""}.{practice ? "" : ` Sisa waktu ${formatClock(left)}.`}
         </p>
         <div class="mt-5 grid grid-cols-2 gap-2">
           <Button variant="outline" onClick={() => setConfirm(false)}>
@@ -394,28 +444,52 @@ function QuestionsWithFlags({
   run,
   onChange,
   onFlag,
+  onCheck,
 }: {
   qs: Question[];
   startNumber: number;
-  run: { answers: Record<string, string>; flags: string[] };
+  run: TryoutRun;
   onChange: (c: string, v: string) => void;
   onFlag: (c: string) => void;
+  /** Mode latihan: periksa satu soal. */
+  onCheck?: (q: Question) => void;
 }) {
   return (
     <div class="space-y-3">
-      {qs.map((q, i) => (
-        <div key={q.code} id={`q-${q.code}`} class="card relative p-4">
-          <button
-            type="button"
-            onClick={() => onFlag(q.code)}
-            aria-label="Tandai soal"
-            class={cx("press absolute right-2 top-2 grid h-9 w-9 place-items-center rounded-full", run.flags.includes(q.code) ? "bg-gold-soft text-gold-2" : "text-slate-300")}
-          >
-            <IconFlag size={18} />
-          </button>
-          <QuestionView q={q} number={startNumber + i} value={run.answers[q.code] ?? ""} onChange={(v) => onChange(q.code, v)} state={{ checked: false }} />
-        </div>
-      ))}
+      {qs.map((q, i) => {
+        const checked = run.checked?.includes(q.code) ?? false;
+        const value = run.answers[q.code] ?? "";
+        const flagged = run.flags.includes(q.code);
+        return (
+          <div key={q.code}>
+            <GroupHeader questions={qs} index={i} startNumber={startNumber} />
+            <div id={`q-${q.code}`} class="card relative p-4">
+              <button
+                type="button"
+                onClick={() => onFlag(q.code)}
+                aria-label="Tandai soal"
+                aria-pressed={flagged}
+                class={cx("press absolute right-1 top-1 grid h-11 w-11 place-items-center rounded-full", flagged ? "bg-gold-soft text-gold-2" : "text-slate-400")}
+              >
+                <IconFlag size={18} />
+              </button>
+              <QuestionView
+                q={q}
+                number={startNumber + i}
+                value={value}
+                onChange={(v) => onChange(q.code, v)}
+                state={{ checked, correct: checked ? gradeRaw(q, value) : undefined }}
+                grouped={q.prompt.group !== undefined}
+              />
+              {onCheck && !checked ? (
+                <Button size="sm" variant="soft" class="mt-3" disabled={!value.trim()} onClick={() => onCheck(q)}>
+                  Periksa
+                </Button>
+              ) : null}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -434,7 +508,9 @@ function ResultView({ t, idx, sections, result }: { t: TryoutInfo; idx: ContentI
         </p>
       </div>
       <p class="mt-3 px-1 text-[12px] leading-relaxed text-muted">
-        {entry.band !== null
+        {entry.mode === "PRACTICE"
+          ? "Hasil mode latihan. Kerjakan mode ujian untuk mendapat perkiraan band."
+          : entry.band !== null
           ? `Perkiraan dari skor mentah memakai tabel konversi ${idx.bandTables.source[t.skill]}. Ini bukan skor resmi IELTS.`
           : entry.total === FULL_TEST_QUESTIONS
             ? `Skor ${entry.raw} berada di bawah rentang tabel konversi ${idx.bandTables.source[t.skill]}, jadi band tidak diperkirakan. Terus berlatih — skor akan naik.`
@@ -455,14 +531,30 @@ function ResultView({ t, idx, sections, result }: { t: TryoutInfo; idx: ContentI
               </Badge>
             </div>
             <PassageQuestions questions={sec.file.questions} answers={answers} onChange={() => undefined} checked startNumber={start} />
+            <details class="card mt-3 p-4">
+              <summary class="font-semibold text-ox">{sec.kind === "listening" ? "Transkrip rekaman" : "Teks bacaan"}</summary>
+              <div class="mt-3">
+                {sec.kind === "listening" ? (
+                  <div class="space-y-2 text-[15px] leading-relaxed text-ink">
+                    {sec.file.script.map((l, k) => (
+                      <p key={k}>
+                        <b>{l.speaker}:</b> {l.text}
+                      </p>
+                    ))}
+                  </div>
+                ) : (
+                  <PassageText p={sec.file} />
+                )}
+              </div>
+            </details>
           </section>
         );
       })}
       <div class="h-24" />
       <div class="pb-safe fixed inset-x-0 bottom-0 z-30 border-t border-line/70 bg-surface/95 backdrop-blur-md">
         <div class="mx-auto max-w-xl p-3">
-          <Button block size="lg" onClick={() => navigate("/tryout", { replace: true })}>
-            Selesai
+          <Button block size="lg" onClick={() => navigate(t.pack ? `/tryout/${t.pack}` : "/tryout", { replace: true })}>
+            {t.pack ? "Kembali ke paket" : "Selesai"}
           </Button>
         </div>
       </div>

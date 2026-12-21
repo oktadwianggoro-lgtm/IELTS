@@ -1,10 +1,10 @@
 # Okta Goes to Oxford — aplikasi Android
 
 Aplikasi belajar IELTS untuk HP Android yang **berjalan tanpa internet dan tanpa server**.
-Semua materi (106 lesson, 750+ soal), audio Listening, Reading, Writing, Speaking, dan
-tryout ada di dalam APK; progres tersimpan di HP.
+Semua materi (106 lesson, 1.069 soal), Lab, dan 30 paket tryout empat skill beserta
+audionya ada di dalam APK; progres tersimpan di HP.
 
-**Pasang di HP:** salin `hasil-apk/OktaGoesToOxford-1.0.0.apk` ke HP lalu buka → Instal
+**Pasang di HP:** salin `hasil-apk/OktaGoesToOxford-1.1.0.apk` (112 MB) ke HP lalu buka → Instal
 (izinkan "instal aplikasi tidak dikenal" bila diminta).
 
 | Dokumen | Isi |
@@ -18,6 +18,7 @@ tryout ada di dalam APK; progres tersimpan di HP.
 Perintah cepat (dari folder ini):
 
 ```bash
+(cd .. && npm install)      # sekali: pembaca paket & tipe dipakai bersama aplikasi web
 npm install && npm test     # pasang dependensi & uji
 npm run dev                 # pratinjau di browser (http://localhost:5300)
 npm run android             # APK debug + APK rilis + AAB → hasil-apk/

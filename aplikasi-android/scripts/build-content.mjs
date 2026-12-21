@@ -7,7 +7,8 @@
 // Tidak ada data yang diubah isinya — hanya dipecah agar memori tetap kecil.
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { runnerImport } from "vite";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const appRoot = path.resolve(here, "..");
@@ -33,6 +34,11 @@ const writeJson = (rel, data) => {
   fs.writeFileSync(f, JSON.stringify(data));
   return fs.statSync(f).size;
 };
+
+// Kode bersama dengan web (TypeScript tanpa dependensi), supaya isi paket sama persis.
+const shared = async (rel) => (await runnerImport(pathToFileURL(path.join(webRoot, rel)).href, { configFile: false, logLevel: "error" })).module;
+const { expandPack } = await shared("lib/content/expand-pack.ts");
+const { renderTaskVisual } = await shared("lib/tryout/task-visual.ts");
 
 fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
@@ -100,20 +106,14 @@ lessons.sort((a, b) => a.order - b.order || (a.code < b.code ? -1 : 1));
 fs.rmSync(audioOut, { recursive: true, force: true });
 fs.mkdirSync(audioOut, { recursive: true });
 const listening = [];
-for (const f of jsonFiles(path.join(contentDir, "listening"))) {
-  const p = readJson(f);
+const qCount = new Map();
+function writeListening(p) {
   const src = path.join(audioSrc, p.audioFile);
+  const out = path.join(audioOut, p.audioFile);
+  fs.mkdirSync(path.dirname(out), { recursive: true });
   if (!fs.existsSync(src)) errors.push(`${p.code}: audio ${p.audioFile} tidak ada`);
-  else fs.copyFileSync(src, path.join(audioOut, p.audioFile));
-  listening.push({
-    code: p.code,
-    title: p.title,
-    section: p.section,
-    level: p.level,
-    accent: p.accent,
-    seconds: p.durationSeconds,
-    q: p.questions.length,
-  });
+  else fs.copyFileSync(src, out);
+  qCount.set(p.code, p.questions.length);
   writeJson(`listening/${p.code}.json`, {
     code: p.code,
     title: p.title,
@@ -126,9 +126,34 @@ for (const f of jsonFiles(path.join(contentDir, "listening"))) {
     questions: p.questions,
   });
 }
+for (const f of jsonFiles(path.join(contentDir, "listening"))) {
+  const p = readJson(f);
+  listening.push({
+    code: p.code,
+    title: p.title,
+    section: p.section,
+    level: p.level,
+    accent: p.accent,
+    seconds: p.durationSeconds,
+    q: p.questions.length,
+  });
+  writeListening(p);
+}
 
 // ---- Reading ----
 const reading = [];
+function writeReading(p) {
+  qCount.set(p.code, p.questions.length);
+  writeJson(`reading/${p.code}.json`, {
+    code: p.code,
+    title: p.title,
+    examType: p.examType,
+    level: p.level,
+    topic: p.topic,
+    paragraphs: p.paragraphs,
+    questions: p.questions,
+  });
+}
 for (const f of jsonFiles(path.join(contentDir, "reading"))) {
   const p = readJson(f);
   reading.push({
@@ -139,15 +164,7 @@ for (const f of jsonFiles(path.join(contentDir, "reading"))) {
     topic: p.topic,
     q: p.questions.length,
   });
-  writeJson(`reading/${p.code}.json`, {
-    code: p.code,
-    title: p.title,
-    examType: p.examType,
-    level: p.level,
-    topic: p.topic,
-    paragraphs: p.paragraphs,
-    questions: p.questions,
-  });
+  writeReading(p);
 }
 
 // ---- Writing & Speaking ----
@@ -167,20 +184,13 @@ for (const f of jsonFiles(path.join(contentDir, "speaking"))) {
 }
 
 // ---- Tryout ----
-const listeningCodes = new Set(listening.map((l) => l.code));
-const readingCodes = new Set(reading.map((r) => r.code));
-const qCount = new Map([...listening, ...reading].map((p) => [p.code, p.q]));
-const tryouts = jsonFiles(path.join(contentDir, "tryout"))
-  .map(readJson)
-  .map((t) => {
+const tryoutInfo = (t) => {
     const sections = [...t.sections]
       .sort((a, b) => a.order - b.order)
       .map((s) => {
         const code = s.listeningPassageCode ?? s.readingPassageCode;
         const kind = s.listeningPassageCode ? "listening" : "reading";
-        if (!(kind === "listening" ? listeningCodes : readingCodes).has(code)) {
-          errors.push(`${t.code}: passage ${code} tidak ada`);
-        }
+        if (!qCount.has(code)) errors.push(`${t.code}: passage ${code} tidak ada`);
         return { kind, code };
       });
     return {
@@ -193,6 +203,38 @@ const tryouts = jsonFiles(path.join(contentDir, "tryout"))
       seconds: t.blueprint.totalSeconds,
       sections,
       q: sections.reduce((n, s) => n + (qCount.get(s.code) ?? 0), 0),
+    };
+};
+const tryouts = jsonFiles(path.join(contentDir, "tryout")).map(readJson).map(tryoutInfo);
+
+// ---- 30 paket tryout 4 skill ----
+// Passage paket sengaja tidak masuk daftar Lab; hanya filenya yang ditulis.
+const packDir = path.join(contentDir, "paket");
+const audioSeconds = readJson(path.join(packDir, "audio", "durasi.json"));
+const packs = fs
+  .readdirSync(packDir)
+  .filter((f) => /^paket-\d\d\.json$/.test(f))
+  .sort()
+  .map((f) => {
+    const x = expandPack(readJson(path.join(packDir, f)), audioSeconds);
+    x.listeningPassages.forEach(writeListening);
+    x.readingPassages.forEach(writeReading);
+    for (const t of x.mockTests) tryouts.push({ ...tryoutInfo(t), pack: x.pack.code });
+    const { visual, ...task1 } = x.pack.writing.task1;
+    writeJson(`packs/${x.pack.code}.json`, {
+      code: x.pack.code,
+      title: x.pack.title,
+      writing: { task1: { ...task1, visualHtml: renderTaskVisual(visual) }, task2: x.pack.writing.task2 },
+      speaking: x.pack.speaking,
+    });
+    return {
+      code: x.pack.code,
+      title: x.pack.title,
+      description: x.pack.description,
+      tier: x.pack.tier,
+      targetBand: x.pack.targetBand,
+      listening: x.listeningTestCode,
+      reading: x.readingTestCode,
     };
   });
 
@@ -226,12 +268,13 @@ const indexSize = writeJson("index.json", {
   writing,
   speaking,
   tryouts,
+  packs,
   bandTables,
 });
 const qbankSize = writeJson("qbank.json", qbank);
 console.log(
   `[content] ${paths.length} jalur, ${modules.length} modul, ${lessons.length} lesson, ` +
     `${qbank.length} soal lesson, ${listening.length} listening, ${reading.length} reading, ` +
-    `${writing.length} writing, ${speaking.length} speaking, ${tryouts.length} tryout. ` +
+    `${writing.length} writing, ${speaking.length} speaking, ${tryouts.length} tryout, ${packs.length} paket. ` +
     `index.json ${(indexSize / 1024).toFixed(0)} KB, qbank.json ${(qbankSize / 1024).toFixed(0)} KB.`,
 );

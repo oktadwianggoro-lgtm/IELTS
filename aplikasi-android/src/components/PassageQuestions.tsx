@@ -1,5 +1,6 @@
 import { gradeRaw } from "../lib/grade";
 import type { Question } from "../lib/types";
+import { GroupHeader } from "./GroupHeader";
 import { QuestionView } from "./Question";
 
 /** Semua soal sebuah passage dalam satu daftar (Listening/Reading/Tryout). */
@@ -21,7 +22,9 @@ export function PassageQuestions({
   return (
     <div class="space-y-3">
       {questions.map((q, i) => (
-        <div key={q.code} id={`q-${q.code}`} class="card p-4">
+        <div key={q.code}>
+          <GroupHeader questions={questions} index={i} startNumber={startNumber} />
+        <div id={`q-${q.code}`} class="card p-4">
           <QuestionView
             q={q}
             number={startNumber + i}
@@ -29,8 +32,10 @@ export function PassageQuestions({
             onChange={(v) => onChange(q.code, v)}
             state={{ checked, correct: checked ? gradeRaw(q, answers[q.code] ?? "") : undefined }}
             hideFeedback={hideFeedback}
+            grouped={q.prompt.group !== undefined}
           />
           {checked && !hideFeedback && !(answers[q.code] ?? "").trim() ? <p class="mt-2 text-xs font-semibold text-bad">Tidak dijawab</p> : null}
+        </div>
         </div>
       ))}
     </div>

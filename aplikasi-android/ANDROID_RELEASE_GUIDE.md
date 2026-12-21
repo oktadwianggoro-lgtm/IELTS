@@ -5,7 +5,7 @@
 |---|---|
 | Nama | Okta Goes to Oxford |
 | Application ID | `id.okta.goestooxford` (debug: `id.okta.goestooxford.debug`, label "Oxford (Debug)") |
-| Versi | `versionName 1.0.0`, `versionCode 1` (`android/app/build.gradle`) |
+| Versi | `versionName 1.1.0`, `versionCode 2` (`android/app/build.gradle`) |
 | minSdk / targetSdk / compileSdk | 26 (Android 8.0) / 37 / 37 |
 | Izin | INTERNET (WebView), RECORD_AUDIO, MODIFY_AUDIO_SETTINGS (Speaking), POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, WAKE_LOCK (pengingat), VIBRATE (haptic). `SCHEDULE_EXACT_ALARM` dihapus. |
 

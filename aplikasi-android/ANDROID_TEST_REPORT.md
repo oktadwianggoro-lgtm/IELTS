@@ -1,6 +1,6 @@
 # ANDROID_TEST_REPORT
 
-Tanggal: 14 Desember 2026 · Versi: 1.0.0 (versionCode 1) · Mesin: Windows 11, tanpa HP/emulator Android.
+Tanggal: 21 Desember 2026 · Versi: 1.1.0 (versionCode 2) · Mesin: Windows 11, tanpa HP/emulator Android.
 
 Laporan ini hanya mencantumkan yang **benar-benar dijalankan**. Yang belum bisa diuji ditulis
 terang-terangan di bagian 5.
@@ -10,8 +10,9 @@ terang-terangan di bagian 5.
 | Pengujian | Hasil |
 |---|---|
 | Typecheck (`tsc --noEmit`, strict) | Lulus, 0 error |
-| Unit + integritas konten (`npm test`, Vitest) | **23/23 lulus** |
+| Unit + integritas konten (`npm test`, Vitest) | **26/26 lulus** |
 | QA end-to-end semua menu (`tests-e2e/qa-menu.cjs`, Playwright Chromium, viewport HP 393×851, build produksi) | **27/27 lulus**, 0 error JavaScript, 0 request gagal |
+| QA paket tryout, skor, dan mode latihan (`tests-e2e/qa-paket.cjs`, dengan axe) | **36/36 lulus** |
 | Tata letak 360×640 dan 800×1280 | Tanpa scroll horizontal di 6 halaman utama |
 | Build Gradle: APK debug, APK rilis, AAB | **Berhasil** |
 | Tanda tangan APK rilis (`apksigner verify`) | Lulus (APK Signature Scheme v2) |
@@ -72,7 +73,7 @@ diimplementasikan dan ter-build:
 - Performa nyata (waktu buka, RAM) di HP kelas menengah.
 
 ### Daftar uji manual di HP (±10 menit)
-1. Pasang `hasil-apk/OktaGoesToOxford-1.0.0.apk` → ikon topi wisuda emas muncul, buka → splash biru.
+1. Pasang `hasil-apk/OktaGoesToOxford-1.1.0.apk` → ikon topi wisuda emas muncul, buka → splash biru.
 2. Onboarding → tes penempatan → Beranda (foto, nama).
 3. Listening: putar audio, geser, ubah kecepatan; tekan Home lalu kembali → audio berhenti, posisi tetap.
 4. Speaking: tekan Mulai → izinkan mikrofon → rekam → putar ulang terdengar.

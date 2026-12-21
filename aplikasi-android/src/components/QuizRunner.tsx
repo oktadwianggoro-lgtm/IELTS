@@ -1,6 +1,7 @@
 import type { ComponentChildren } from "preact";
-import { useState } from "preact/hooks";
+import { useEffect, useState } from "preact/hooks";
 import { gradeRaw } from "../lib/grade";
+import { formatClock } from "../lib/logic";
 import { haptic } from "../lib/native";
 import type { Question } from "../lib/types";
 import { IconX } from "./icons";
@@ -20,6 +21,7 @@ export function QuizRunner({
   onQuit,
   header,
   showFeedback = true,
+  seconds,
 }: {
   questions: Question[];
   onAnswer?: (r: QuizResult) => void;
@@ -28,11 +30,23 @@ export function QuizRunner({
   header?: ComponentChildren;
   /** false = langsung lanjut tanpa pembahasan (mis. tes penempatan). */
   showFeedback?: boolean;
+  /** Batas waktu sesi; habis = langsung ke hasil. */
+  seconds?: number;
 }) {
   const [i, setI] = useState(0);
   const [raw, setRaw] = useState("");
   const [checked, setChecked] = useState(false);
   const [results, setResults] = useState<QuizResult[]>([]);
+  const [deadline] = useState(() => (seconds ? Date.now() + seconds * 1000 : null));
+  const [left, setLeft] = useState(seconds ?? 0);
+  useEffect(() => {
+    if (!deadline) return;
+    const id = setInterval(() => setLeft(Math.max(0, Math.ceil((deadline - Date.now()) / 1000))), 500);
+    return () => clearInterval(id);
+  }, [deadline]);
+  useEffect(() => {
+    if (deadline && left === 0) onFinish(results);
+  }, [left === 0]);
   const q = questions[i];
   if (!q) return null;
   const last = i === questions.length - 1;
@@ -72,6 +86,7 @@ export function QuizRunner({
           <div class="flex-1">
             <ProgressBar value={i + (checked ? 1 : 0)} max={questions.length} color="var(--color-gold)" h={10} />
           </div>
+          {deadline ? <span class={left < 60 ? "text-sm font-bold tabular-nums text-bad" : "text-sm font-bold tabular-nums text-ox"}>{formatClock(left)}</span> : null}
           <span class="w-12 text-right text-sm font-semibold tabular-nums text-muted">
             {i + 1}/{questions.length}
           </span>

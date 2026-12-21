@@ -50,6 +50,7 @@ const P = {
   writing: () => import("./pages/Writing"),
   speaking: () => import("./pages/Speaking"),
   tryout: () => import("./pages/Tryout"),
+  skor: () => import("./pages/Score"),
   diagnostic: () => import("./pages/Diagnostic"),
   progres: () => import("./pages/Progress"),
   profil: () => import("./pages/Profile"),
@@ -83,6 +84,8 @@ function pick(route: Route): Loader | "home" {
       return P.speaking;
     case "tryout":
       return P.tryout;
+    case "skor":
+      return P.skor;
     case "diagnostic":
       return P.diagnostic;
     case "progres":
@@ -133,10 +136,10 @@ function BottomNav({ active }: { active: string }) {
               class="press flex flex-1 flex-col items-center justify-center gap-0.5"
               aria-current={on ? "page" : undefined}
             >
-              <span class={cx("grid h-8 w-14 place-items-center rounded-full transition-colors", on ? "bg-ox text-white" : "text-slate-400")}>
+              <span class={cx("grid h-8 w-14 place-items-center rounded-full transition-colors", on ? "bg-ox text-white" : "text-muted")}>
                 <Icon size={21} stroke={on ? 2.2 : 2} />
               </span>
-              <span class={cx("text-[11px] font-semibold", on ? "text-ox" : "text-slate-400")}>{label}</span>
+              <span class={cx("text-[11px] font-semibold", on ? "text-ox" : "text-muted")}>{label}</span>
             </button>
           );
         })}

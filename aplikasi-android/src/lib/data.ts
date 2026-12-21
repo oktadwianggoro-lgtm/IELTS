@@ -2,6 +2,7 @@ import type {
   BankQuestion,
   ContentIndex,
   LessonFile,
+  PackFile,
   ListeningFile,
   ReadingFile,
   SpeakingFile,
@@ -50,3 +51,4 @@ export const getListening = (code: string) => load<ListeningFile>(`listening/${c
 export const getReading = (code: string) => load<ReadingFile>(`reading/${code}.json`);
 export const getWriting = (code: string) => load<WritingFile>(`writing/${code}.json`);
 export const getSpeaking = (code: string) => load<SpeakingFile>(`speaking/${code}.json`);
+export const getPack = (code: string) => load<PackFile>(`packs/${code}.json`);

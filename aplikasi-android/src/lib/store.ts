@@ -1,6 +1,7 @@
 import { useEffect, useState } from "preact/hooks";
 import { computeStreak, computeXp, dayKey, levelOf, SM2_INITIAL, sm2Review } from "./logic";
 import type { SM2Quality } from "./logic";
+import type { CriterionKey } from "../../../lib/scoring/self-assessment";
 import type { Level, Skill } from "./types";
 
 // Semua data belajar disimpan di HP (localStorage, satu kunci JSON kecil).
@@ -47,6 +48,28 @@ export type TryoutEntry = {
   band: number | null;
   seconds: number;
   at: number;
+  /** Kosong pada data lama = ujian. */
+  mode?: ExamMode;
+};
+export type ExamMode = "EXAM" | "PRACTICE";
+export type Scores = Partial<Record<CriterionKey, number>>;
+export type PackPart = "part1" | "part2" | "part3";
+/** Writing/Speaking dari paket 4 skill. Band hanya dari penilaian diri. */
+export type PackAttempt = {
+  id: string;
+  pack: string;
+  skill: "WRITING" | "SPEAKING";
+  mode: ExamMode;
+  startedAt: number;
+  /** null = tanpa batas waktu. */
+  deadline: number | null;
+  /** null = masih dikerjakan. */
+  at: number | null;
+  texts?: { task1: string; task2: string };
+  /** Detik per bagian; suaranya ada di IndexedDB dengan kunci `id:part`. */
+  recs?: Partial<Record<PackPart, number>>;
+  scores: { task1?: Scores; task2?: Scores; all?: Scores };
+  band: number | null;
 };
 export type AnswerLog = { c: string; s: Skill; ok: 0 | 1; t: number };
 /** Tryout yang sedang berjalan — disimpan agar tetap utuh saat aplikasi
@@ -60,6 +83,9 @@ export type TryoutRun = {
   section: number;
   /** Section Listening yang audionya sudah diputar (hanya sekali). */
   played: number[];
+  mode?: ExamMode;
+  /** Mode latihan: soal yang sudah diperiksa. */
+  checked?: string[];
 };
 export type Settings = {
   theme: "system" | "light" | "dark";
@@ -76,7 +102,8 @@ export type State = {
   lastLesson: string | null;
   /** Riwayat jawaban terbaru (dibatasi) untuk akurasi per skill. */
   answers: AnswerLog[];
-  totals: { answered: number; correct: number };
+  /** repeat: jawaban benar yang diulang di hari yang sama (tidak menambah XP). */
+  totals: { answered: number; correct: number; repeat?: number };
   /** Hari aktif → jumlah soal/aktivitas pada hari itu. */
   days: Record<string, number>;
   mistakes: Record<string, Mistake>;
@@ -87,6 +114,7 @@ export type State = {
   speaking: SpeakingEntry[];
   tryouts: TryoutEntry[];
   tryoutRun: TryoutRun | null;
+  packs: PackAttempt[];
   bookmarks: string[];
   settings: Settings;
   diagnostic: {
@@ -118,6 +146,7 @@ export function initialState(): State {
     speaking: [],
     tryouts: [],
     tryoutRun: null,
+    packs: [],
     bookmarks: [],
     settings: { theme: "system", reminder: false, reminderTime: "19:00", haptics: true },
     diagnostic: null,
@@ -129,7 +158,7 @@ function normalize(parsed: Partial<State>): State {
   if (!parsed || typeof parsed !== "object" || Array.isArray(parsed) || parsed.v !== 1) throw new Error("Bukan data cadangan Okta Goes to Oxford.");
   const base = initialState();
   const out = { ...base, ...parsed, profile: { ...base.profile, ...parsed.profile }, settings: { ...base.settings, ...parsed.settings }, v: 1 as const };
-  for (const k of ["answers", "writing", "speaking", "tryouts", "bookmarks"] as const) if (!Array.isArray(out[k])) throw new Error(`Data "${k}" rusak.`);
+  for (const k of ["answers", "writing", "speaking", "tryouts", "packs", "bookmarks"] as const) if (!Array.isArray(out[k])) throw new Error(`Data "${k}" rusak.`);
   for (const k of ["lessons", "days", "mistakes", "listening", "reading", "writingDrafts", "totals"] as const)
     if (!out[k] || typeof out[k] !== "object" || Array.isArray(out[k])) throw new Error(`Data "${k}" rusak.`);
   return out;
@@ -216,6 +245,8 @@ export function recordAnswer(input: {
   ref: string;
 }) {
   update((s) => {
+    const today = dayKey();
+    const repeat = input.correct && s.answers.some((a) => a.ok && a.c === input.code && dayKey(new Date(a.t)) === today);
     const answers = [...s.answers, { c: input.code, s: input.skill, ok: input.correct ? 1 : 0, t: Date.now() } as AnswerLog];
     if (answers.length > MAX_ANSWERS) answers.splice(0, answers.length - MAX_ANSWERS);
     const mistakes = { ...s.mistakes };
@@ -242,6 +273,7 @@ export function recordAnswer(input: {
       totals: {
         answered: s.totals.answered + 1,
         correct: s.totals.correct + (input.correct ? 1 : 0),
+        ...(repeat || s.totals.repeat ? { repeat: (s.totals.repeat ?? 0) + (repeat ? 1 : 0) } : {}),
       },
       days: bumpDay(s.days),
     };
@@ -315,7 +347,10 @@ export function stats(s: State) {
     Object.values(s.reading).reduce((n, l) => n + l.count, 0) +
     s.writing.length +
     s.speaking.length;
-  const xp = computeXp({ lessons: lessonsDone, correct: s.totals.correct, labs, tryouts: s.tryouts.length });
+  // Mode latihan bukan tryout; jawabannya yang benar tetap dapat XP.
+  const packsDone = s.packs.filter((p) => p.at !== null);
+  const tryouts = s.tryouts.filter((t) => t.mode !== "PRACTICE").length + packsDone.length;
+  const xp = computeXp({ lessons: lessonsDone, correct: s.totals.correct - (s.totals.repeat ?? 0), labs, tryouts });
   const now = Date.now();
   const due = Object.values(s.mistakes).filter((m) => m.next <= now).length;
   return {
@@ -346,15 +381,16 @@ export function skillAccuracy(s: State): Partial<Record<Skill, { pct: number; n:
 
 export function achievements(s: State) {
   const st = stats(s);
+  const donePack = (skill: PackAttempt["skill"]) => s.packs.some((p) => p.skill === skill && p.at !== null);
   return [
     { code: "ONBOARD", title: "Langkah Pertama", desc: "Mengisi tujuan belajar.", ok: s.onboarded },
     { code: "DIAG", title: "Kenali Levelmu", desc: "Menyelesaikan tes penempatan.", ok: !!s.diagnostic },
     { code: "LESSON5", title: "Rajin Membaca", desc: "Menyelesaikan 5 lesson.", ok: st.lessonsDone >= 5 },
     { code: "STREAK7", title: "Seminggu Beruntun", desc: "Belajar 7 hari berturut-turut.", ok: st.streak.longest >= 7 },
     { code: "Q100", title: "100 Soal", desc: "Menjawab 100 soal.", ok: s.totals.answered >= 100 },
-    { code: "WRITE", title: "Penulis Pemula", desc: "Menyelesaikan latihan Writing.", ok: s.writing.length > 0 },
-    { code: "SPEAK", title: "Pembicara Pemula", desc: "Menyelesaikan latihan Speaking.", ok: s.speaking.length > 0 },
-    { code: "TRYOUT", title: "Tryout Pertama", desc: "Menyelesaikan satu tryout.", ok: s.tryouts.length > 0 },
+    { code: "WRITE", title: "Penulis Pemula", desc: "Menyelesaikan latihan Writing.", ok: s.writing.length > 0 || donePack("WRITING") },
+    { code: "SPEAK", title: "Pembicara Pemula", desc: "Menyelesaikan latihan Speaking.", ok: s.speaking.length > 0 || donePack("SPEAKING") },
+    { code: "TRYOUT", title: "Tryout Pertama", desc: "Menyelesaikan satu tryout.", ok: s.tryouts.length > 0 || s.packs.some((p) => p.at !== null) },
     { code: "STREAK30", title: "Sebulan Konsisten", desc: "Belajar 30 hari berturut-turut.", ok: st.streak.longest >= 30 },
   ];
 }

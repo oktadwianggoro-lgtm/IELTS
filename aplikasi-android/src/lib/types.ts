@@ -21,7 +21,8 @@ export type Question = {
   skill?: Skill;
   level?: Level;
   difficulty?: number;
-  prompt: { text: string; instructions?: string; context?: string };
+  /** group/heading: kelompok soal paket ("Questions 1–5"). */
+  prompt: { text: string; instructions?: string; context?: string; group?: number; heading?: string };
   options?: Option[];
   answerKey: string | string[];
   acceptedAnswers?: string[];
@@ -97,6 +98,18 @@ export type TryoutInfo = {
   seconds: number;
   sections: { kind: "listening" | "reading"; code: string }[];
   q: number;
+  /** Kode paket bila tes ini bagian dari paket 4 skill. */
+  pack?: string;
+};
+export type PackTier = "FOUNDATION" | "PRE_INTERMEDIATE" | "INTERMEDIATE" | "UPPER_INTERMEDIATE" | "ADVANCED" | "EXPERT";
+export type PackInfo = {
+  code: string;
+  title: string;
+  description: string;
+  tier: PackTier;
+  targetBand: string;
+  listening: string;
+  reading: string;
 };
 export type BandRow = { min: number; max: number; band: number };
 
@@ -109,6 +122,7 @@ export type ContentIndex = {
   writing: WritingInfo[];
   speaking: SpeakingInfo[];
   tryouts: TryoutInfo[];
+  packs: PackInfo[];
   bandTables: {
     source: Record<"LISTENING" | "READING", string>;
     LISTENING: Record<ExamType, BandRow[]>;
@@ -187,4 +201,15 @@ export type SpeakingFile = {
   responseSeconds: number;
   modelAnswer: string;
   checklistItems: string[];
+};
+type PackTask = { title: string; prompt: string; sampleAnswer: string; sampleNotes: string; visualHtml?: string };
+export type PackFile = {
+  code: string;
+  title: string;
+  writing: { task1: PackTask; task2: PackTask };
+  speaking: {
+    part1: { topics: { topic: string; questions: string[] }[]; modelAnswer: string };
+    part2: { promptText: string; points: string[]; modelAnswer: string };
+    part3: { topic: string; questions: string[]; modelAnswer: string };
+  };
 };

@@ -56,7 +56,7 @@ export default function Onboarding() {
               <p class="mt-8 text-[11px] font-semibold uppercase tracking-[0.25em] text-gold">Okta Goes to Oxford</p>
               <h1 class="mt-2 font-serif text-[30px] font-bold leading-tight">Belajar IELTS setiap hari, dari HP.</h1>
               <p class="mt-3 max-w-xs text-[15px] leading-relaxed text-white/75">
-                106 lesson, 750+ soal, Listening, Reading, Writing, Speaking, dan tryout — semuanya offline.
+                106 lesson, 1.000+ soal latihan, dan 30 paket tryout empat skill. Semuanya offline.
               </p>
               <div class="mt-8 w-full text-left">
                 <label for="nm" class="text-[13px] font-semibold text-white/70">

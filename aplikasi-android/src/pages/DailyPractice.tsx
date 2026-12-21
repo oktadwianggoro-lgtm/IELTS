@@ -5,11 +5,11 @@ import { Button, ErrorBox, Skeleton, useAsync } from "../components/ui";
 import { getQbank } from "../lib/data";
 import { SKILL_LABEL } from "../lib/labels";
 import { generatePracticeSet, LEVEL_ORDER, shuffle } from "../lib/logic";
-import { navigate } from "../lib/router";
+import { levelForBand, PRACTICE_MODES, type PracticeMode } from "../lib/modes";
+import { navigate, type Route } from "../lib/router";
 import { getState, recordAnswer, reviewMistake, skillAccuracy, type State } from "../lib/store";
 import type { BankQuestion, Level, Skill } from "../lib/types";
 
-const SET_SIZE = 10;
 const CORE_SKILLS: Skill[] = ["GRAMMAR", "VOCABULARY", "LISTENING", "READING", "WRITING", "SPEAKING", "PRONUNCIATION", "TEST_STRATEGY"];
 
 /** Level yang pantas dilatih: level lesson yang sudah selesai + level hasil
@@ -29,9 +29,16 @@ function allowedLevels(s: State, bank: BankQuestion[]): Set<Level> {
   return out;
 }
 
-export function buildDailySet(s: State, bank: BankQuestion[]): BankQuestion[] {
+export function buildDailySet(s: State, all: BankQuestion[], mode: PracticeMode = PRACTICE_MODES[0]): BankQuestion[] {
   const now = Date.now();
-  const levels = allowedLevels(s, bank);
+  const bank = mode.filter ? all.filter(mode.filter) : all;
+  if (mode.random) {
+    const level = levelForBand(s.profile.targetBand);
+    return shuffle(mode.challenge ? bank.filter((q) => q.level === level) : bank).slice(0, mode.size);
+  }
+  let levels = allowedLevels(s, all);
+  // Fokus tertentu bisa kosong di level awal: pakai semua level daripada tanpa soal.
+  if (bank.filter((q) => levels.has(q.level)).length < mode.size) levels = new Set(LEVEL_ORDER);
   const due = new Set(Object.values(s.mistakes).filter((m) => m.src === "lesson" && m.next <= now).map((m) => m.code));
   const pool = shuffle(bank.filter((q) => levels.has(q.level) || due.has(q.code)));
 
@@ -54,17 +61,18 @@ export function buildDailySet(s: State, bank: BankQuestion[]): BankQuestion[] {
     weakSkillsAscending: weak,
     recentLessons,
     dueReview: due,
-    size: SET_SIZE,
+    size: mode.size,
   });
   const byCode = new Map(bank.map((q) => [q.code, q]));
   return shuffle(chosen.map((c) => byCode.get(c.code)!));
 }
 
-export default function DailyPractice() {
+export default function DailyPractice({ route }: { route: Route }) {
+  const mode = PRACTICE_MODES.find((m) => m.key === (route.query.get("fokus") ?? "")) ?? PRACTICE_MODES[0];
   const { data: bank, error } = useAsync(getQbank, "qbank");
   const [round, setRound] = useState(0);
   const [results, setResults] = useState<QuizResult[] | null>(null);
-  const set = useMemo(() => (bank ? buildDailySet(getState(), bank) : null), [bank, round]);
+  const set = useMemo(() => (bank ? buildDailySet(getState(), bank, mode) : null), [bank, round, mode]);
 
   if (error) return <div class="pt-safe p-4"><ErrorBox message={error} /></div>;
   if (!set) return <div class="pt-safe mx-auto max-w-xl px-4 pt-20"><Skeleton /></div>;
@@ -81,11 +89,11 @@ export default function DailyPractice() {
     return (
       <QuizSummary
         results={results}
-        title="Latihan Harian"
+        title={mode.key ? mode.label : "Latihan Harian"}
         actions={
           <>
             <Button block size="lg" onClick={() => { setResults(null); setRound(round + 1); }}>
-              <IconRepeat size={18} /> 10 soal lagi
+              <IconRepeat size={18} /> {mode.size} soal lagi
             </Button>
             <Button block size="lg" variant="outline" onClick={() => navigate("/", { replace: true })}>
               Selesai
@@ -109,7 +117,8 @@ export default function DailyPractice() {
 
   return (
     <QuizRunner
-      key={round}
+      key={`${mode.key}-${round}`}
+      seconds={mode.seconds}
       questions={set}
       onQuit={() => history.back()}
       onAnswer={(r) => {

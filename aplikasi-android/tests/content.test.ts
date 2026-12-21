@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { orderingChips } from "../src/lib/ordering";
 import { gradeRaw } from "../src/lib/grade";
-import type { ContentIndex, Question } from "../src/lib/types";
+import type { ContentIndex, PackFile, Question } from "../src/lib/types";
 
 const DATA = join(__dirname, "..", "public", "data");
 const read = <T>(p: string) => JSON.parse(readFileSync(join(DATA, p), "utf8")) as T;
@@ -74,7 +74,7 @@ describe.skipIf(!hasData)("konten offline", () => {
   const qs = hasData ? allQuestions() : [];
 
   it("memuat semua soal (lesson + listening + reading)", () => {
-    expect(qs.length).toBeGreaterThan(800);
+    expect(qs.length).toBeGreaterThanOrEqual(1069 + 2400);
   });
 
   it("setiap soal bisa dijawab benar lewat input UI", () => {
@@ -100,6 +100,24 @@ describe.skipIf(!hasData)("konten offline", () => {
 
   it("jawaban kosong selalu salah", () => {
     expect(qs.filter(({ q }) => gradeRaw(q, "") || gradeRaw(q, "   ")).length).toBe(0);
+  });
+
+  it("30 paket lengkap: 40+40 soal, Writing dan Speaking, dan tidak muncul di Lab", () => {
+    const idx = read<ContentIndex>("index.json");
+    expect(idx.packs).toHaveLength(30);
+    const labs = new Set([...idx.listening, ...idx.reading].map((x) => x.code));
+    for (const p of idx.packs) {
+      for (const code of [p.listening, p.reading]) {
+        const t = idx.tryouts.find((x) => x.code === code)!;
+        expect(t.q, code).toBe(40);
+        expect(t.pack).toBe(p.code);
+        expect(t.sections.some((s) => labs.has(s.code))).toBe(false);
+      }
+      const f = read<PackFile>(`packs/${p.code}.json`);
+      expect(f.writing.task1.visualHtml).toMatch(/<(svg|table)/);
+      expect(f.writing.task2.sampleAnswer.length).toBeGreaterThan(700);
+      expect(f.speaking.part1.topics.length).toBeGreaterThanOrEqual(2);
+    }
   });
 
   it("indeks konsisten: tryout, audio, dan tabel band", () => {

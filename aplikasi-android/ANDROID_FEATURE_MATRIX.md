@@ -4,7 +4,7 @@ Status: **Working** = diimplementasikan dan diuji otomatis (Playwright, viewport
 build produksi) · **Needs Fix** · **Not Implemented** · **Blocked** = sudah diimplementasikan
 tetapi belum bisa diverifikasi karena butuh HP/emulator Android (tidak tersedia di mesin build).
 
-Pengujian: lihat ANDROID_TEST_REPORT.md. Tanggal: 14 Desember 2026.
+Pengujian: lihat ANDROID_TEST_REPORT.md. Tanggal: 21 Desember 2026.
 
 ## Menu & halaman
 
@@ -24,13 +24,18 @@ Pengujian: lihat ANDROID_TEST_REPORT.md. Tanggal: 14 Desember 2026.
 | 12 | Reading Lab (8 bacaan): tab Teks/Soal, periksa, bukti di teks, ulangi | Working | QA |
 | 13 | Writing Lab (17 tugas): editor, hitung kata, timer, draf tersimpan otomatis, bandingkan dengan contoh, checklist nilai diri, riwayat | Working | QA |
 | 14 | Speaking Lab (14 topik): kartu soal, persiapan, rekam, putar ulang, jawaban model, checklist, riwayat rekaman | Working | QA dengan mikrofon virtual Chromium |
-| 15 | Tryout (6 tes): timer tenggat, navigator soal, tandai soal, section, audio sekali putar, kirim, skor/band, pembahasan, riwayat | Working | QA: jawaban tetap ada setelah dibuka ulang; terkirim otomatis bila waktu habis saat aplikasi ditutup |
+| 15 | Mini tryout (6 tes): timer tenggat, navigator soal, tandai soal, section, audio sekali putar, kirim, skor/band, pembahasan, riwayat | Working | QA: jawaban tetap ada setelah dibuka ulang; terkirim otomatis bila waktu habis saat aplikasi ditutup |
 | 16 | Perkiraan band (tabel IDP, hanya tes 40 soal; di bawah rentang tabel → tidak ditebak) | Working | Unit test + uji tabel |
 | 17 | Progres: streak, level, akurasi, grafik aktivitas 14 hari, akurasi per skill, ringkasan, tryout terakhir, 9 pencapaian | Working | QA; semua angka dari data nyata pengguna |
 | 18 | Profil & Pengaturan: nama, target band/harian, tanggal ujian, tema, getar, pengingat, cadangan, pulihkan, hapus data | Working (web) | QA: tema gelap, salin cadangan, tolak teks salah, pulihkan, dialog hapus |
 | 19 | Mode gelap / terang / ikuti sistem | Working | QA + tangkapan layar |
 | 20 | Toast, dialog konfirmasi, skeleton, empty state, error state | Working | QA |
 | 21 | Tata letak 360 px – 800 px (HP kecil s/d tablet) tanpa scroll horizontal | Working | QA |
+| 21a | 30 paket tryout empat skill, mode Ujian dan Latihan | Working | `qa-paket.cjs` |
+| 21b | Ujian Writing dan Speaking: timer, rekaman, contoh jawaban, penilaian diri | Working | `qa-paket.cjs`; mikrofon virtual |
+| 21c | Skor IELTS: arti band, tabel, contoh Band 5–9, kalkulator | Working | `qa-paket.cjs` |
+| 21d | 11 mode Latihan Harian | Working | `qa-paket.cjs` |
+| 21e | Aksesibilitas otomatis (axe), terang dan gelap | Working | `qa-paket.cjs` |
 
 ## Native Android
 

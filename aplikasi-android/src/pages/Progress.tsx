@@ -103,6 +103,7 @@ export default function Progress() {
                     <p class="truncate text-[14px] font-semibold text-ink">{idx?.tryouts.find((t) => t.code === r.code)?.title ?? r.code}</p>
                     <p class="text-xs text-muted">
                       {relativeDay(r.at)} · {formatClock(r.seconds)}
+                      {r.mode === "PRACTICE" ? " · latihan" : ""}
                     </p>
                   </div>
                   <p class="text-right font-bold tabular-nums text-ox">
@@ -114,16 +115,44 @@ export default function Progress() {
         </>
       ) : null}
 
+      {s.packs.some((p) => p.at !== null) ? (
+        <>
+          <SectionTitle>Writing dan Speaking paket</SectionTitle>
+          <div class="card divide-y divide-line/70">
+            {[...s.packs]
+              .reverse()
+              .filter((p) => p.at !== null)
+              .slice(0, 5)
+              .map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => navigate(`/tryout/${p.pack}`)}
+                  class="press flex w-full items-center justify-between gap-3 px-4 py-3 text-left"
+                >
+                  <span class="min-w-0">
+                    <span class="block truncate text-[14px] font-semibold text-ink">
+                      {SKILL_LABEL[p.skill]} · {idx?.packs.find((x) => x.code === p.pack)?.title ?? p.pack}
+                    </span>
+                    <span class="text-xs text-muted">{relativeDay(p.at!)}</span>
+                  </span>
+                  <span class="shrink-0 text-right font-bold tabular-nums text-ox">{p.band !== null ? `${p.band.toFixed(1)} (diri)` : "Belum dinilai"}</span>
+                </button>
+              ))}
+          </div>
+        </>
+      ) : null}
+
       <SectionTitle>
         Pencapaian · {ach.filter((a) => a.ok).length}/{ach.length}
       </SectionTitle>
       <div class="grid grid-cols-3 gap-2.5">
         {ach.map((a) => (
-          <div key={a.code} class={cx("card flex flex-col items-center px-2 py-3.5 text-center", !a.ok && "opacity-45")}>
+          <div key={a.code} class={cx("card flex flex-col items-center px-2 py-3.5 text-center", !a.ok && "!bg-transparent !shadow-none ring-1 ring-line")}>
             <div class={cx("mb-2 grid h-11 w-11 place-items-center rounded-full", a.ok ? "bg-gold-soft text-gold-2" : "bg-paper text-muted")}>
               <IconTrophy size={20} />
             </div>
-            <p class="text-[12px] font-bold leading-tight text-ink">{a.title}</p>
+            <p class="text-[12px] font-bold leading-tight text-ink">{a.title}{a.ok ? "" : <span class="sr-only"> (belum tercapai)</span>}</p>
             <p class="mt-0.5 text-[10.5px] leading-tight text-muted">{a.desc}</p>
           </div>
         ))}

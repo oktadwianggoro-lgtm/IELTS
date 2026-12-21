@@ -15,6 +15,7 @@ import { nextLesson } from "../lib/curriculum";
 import { getIndex } from "../lib/data";
 import { LEVEL_LABEL, LEVEL_TO_PATH, PATH_LEVEL_INFO, SKILL_COLOR, SKILL_LABEL } from "../lib/labels";
 import { XP_PER_LEVEL } from "../lib/logic";
+import { latestBands, type PackSkill } from "../lib/packs";
 import { navigate } from "../lib/router";
 import { stats, useAppState } from "../lib/store";
 
@@ -144,6 +145,8 @@ export default function Home() {
           <div class="skeleton h-[92px]" />
         )}
 
+        {idx ? <BandSummary bands={latestBands(s, idx.packs)} target={s.profile.targetBand} /> : null}
+
         {/* Aksi cepat */}
         <SectionTitle>Latihan cepat</SectionTitle>
         <div class="grid grid-cols-2 gap-3">
@@ -158,11 +161,11 @@ export default function Home() {
             title="Buku Kesalahan"
             sub={st.due > 0 ? `${st.due} siap direview` : st.mistakes > 0 ? `${st.mistakes} soal tersimpan` : "Masih kosong"}
             icon={<IconRepeat size={22} />}
-            color="bg-rose-500 text-white"
+            color="bg-rose-600 text-white"
             badge={st.due}
             onClick={() => navigate("/buku-kesalahan")}
           />
-          <Quick title="Listening" sub="Audio asli" icon={<IconHeadphones size={22} />} color="bg-blue-600 text-white" onClick={() => navigate("/listening")} />
+          <Quick title="Listening" sub="Rekaman & transkrip" icon={<IconHeadphones size={22} />} color="bg-blue-600 text-white" onClick={() => navigate("/listening")} />
           <Quick title="Reading" sub="Bacaan IELTS" icon={<IconOpenBook size={22} />} color="bg-teal-600 text-white" onClick={() => navigate("/reading")} />
         </div>
 
@@ -197,13 +200,41 @@ export default function Home() {
   );
 }
 
+/** Band tryout terakhir per skill dan langkah berikutnya, dari data nyata saja. */
+function BandSummary({ bands, target }: { bands: Record<PackSkill, number | null>; target: number }) {
+  const list = Object.entries(bands) as [PackSkill, number | null][];
+  const weakest = list.filter((x): x is [PackSkill, number] => x[1] !== null).sort((a, b) => a[1] - b[1])[0];
+  return (
+    <>
+      <SectionTitle>Band dari tryout</SectionTitle>
+      <Card onClick={() => navigate("/tryout")} class="p-4">
+        <div class="grid grid-cols-4 gap-2 text-center">
+          {list.map(([k, b]) => (
+            <div key={k}>
+              <p class={cx("text-xl font-bold tabular-nums", b !== null && b >= target ? "text-ok" : "text-ox")}>{b?.toFixed(1) ?? "–"}</p>
+              <p class="text-[12px] text-muted">{SKILL_LABEL[k]}</p>
+            </div>
+          ))}
+        </div>
+        <p class="mt-3 text-[13px] leading-snug text-muted">
+          {!weakest
+            ? "Belum ada hasil. Mulai dari Paket 1 untuk melihat posisi Anda."
+            : weakest[1] < target
+              ? `${SKILL_LABEL[weakest[0]]} masih ${(target - weakest[1]).toFixed(1)} di bawah target ${target.toFixed(1)}. Dahulukan skill ini.`
+              : `Hasil terakhir sudah mencapai target ${target.toFixed(1)}. Coba paket yang lebih sulit.`}
+        </p>
+      </Card>
+    </>
+  );
+}
+
 function Quick({ title, sub, icon, color, onClick, badge }: { title: string; sub: string; icon: ComponentChildren; color: string; onClick: () => void; badge?: number }) {
   return (
     <Card onClick={onClick} class="relative p-4">
       <div class={cx("mb-3 grid h-11 w-11 place-items-center rounded-2xl", color)}>{icon}</div>
       <p class="text-[15px] font-semibold text-ink">{title}</p>
       <p class="text-[12.5px] text-muted">{sub}</p>
-      {badge ? <span class="absolute right-3 top-3 grid h-6 min-w-6 place-items-center rounded-full bg-rose-500 px-1.5 text-xs font-bold text-white">{badge}</span> : null}
+      {badge ? <span class="absolute right-3 top-3 grid h-6 min-w-6 place-items-center rounded-full bg-rose-600 px-1.5 text-xs font-bold text-white">{badge}</span> : null}
     </Card>
   );
 }

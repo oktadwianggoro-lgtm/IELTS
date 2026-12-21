@@ -148,6 +148,7 @@ export function QuestionView({
   state,
   onEnter,
   hideFeedback,
+  grouped,
 }: {
   q: Question;
   number?: number;
@@ -157,13 +158,32 @@ export function QuestionView({
   onEnter?: () => void;
   /** Mode ujian: jawaban terkunci tetapi pembahasan ditampilkan nanti. */
   hideFeedback?: boolean;
+  /** Instruksi dan daftar opsi sudah tampil di judul kelompok. */
+  grouped?: boolean;
 }) {
   const checked = state.checked && !hideFeedback;
   const locked = state.checked;
   const key = Array.isArray(q.answerKey) ? q.answerKey : [q.answerKey];
 
   let input;
-  if (q.type === "MULTIPLE_CHOICE" || q.type === "MATCHING") {
+  if (grouped && q.type === "MATCHING") {
+    input = (
+      <select
+        value={value}
+        disabled={locked}
+        aria-label={number !== undefined ? `Jawaban soal ${number}` : "Jawaban"}
+        onChange={(e) => onChange((e.target as HTMLSelectElement).value)}
+        class="h-12 w-full rounded-2xl border-2 border-line bg-surface px-3 text-[15px] text-ink outline-none focus:border-ox disabled:opacity-70"
+      >
+        <option value="">Pilih jawaban…</option>
+        {(q.options ?? []).map((o) => (
+          <option key={o.id} value={o.id}>
+            {o.id}. {o.text}
+          </option>
+        ))}
+      </select>
+    );
+  } else if (q.type === "MULTIPLE_CHOICE" || q.type === "MATCHING") {
     input = (
       <div class="space-y-2">
         {(q.options ?? []).map((o) => {
@@ -215,7 +235,7 @@ export function QuestionView({
         <span>{QTYPE_LABEL[q.type] ?? q.type}</span>
         {q.wordLimit ? <span>· maks. {q.wordLimit} kata</span> : null}
       </div>
-      {q.prompt.instructions ? <p class="mb-1.5 text-[13px] italic leading-snug text-muted">{q.prompt.instructions}</p> : null}
+      {q.prompt.instructions && !grouped ? <p class="mb-1.5 text-[13px] italic leading-snug text-muted">{q.prompt.instructions}</p> : null}
       <div class="prose-lesson mb-4 text-[16.5px] font-medium text-ink">
         <RichText text={q.prompt.text} />
       </div>
@@ -227,7 +247,7 @@ export function QuestionView({
 
 export function Feedback({ q, correct }: { q: Question; correct: boolean }) {
   const [showEvidence, setShowEvidence] = useState(false);
-  const showKey = !correct || (q.type !== "MULTIPLE_CHOICE" && q.type !== "MATCHING" && !q.type.endsWith("NOT_GIVEN"));
+  const showKey = !correct || q.prompt.group !== undefined || (q.type !== "MULTIPLE_CHOICE" && q.type !== "MATCHING" && !q.type.endsWith("NOT_GIVEN"));
   return (
     <div class={cx("pop mt-4 rounded-2xl p-4", correct ? "bg-ok-soft" : "bg-bad-soft")}>
       <p class={cx("flex items-center gap-2 font-bold", correct ? "text-ok" : "text-bad")}>

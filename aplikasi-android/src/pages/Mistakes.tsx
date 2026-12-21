@@ -29,7 +29,7 @@ function Overview() {
   return (
     <Page title="Buku Kesalahan">
       <div class="card mb-4 flex items-center gap-4 p-4">
-        <div class="grid h-14 w-14 place-items-center rounded-2xl bg-rose-500 text-white">
+        <div class="grid h-14 w-14 place-items-center rounded-2xl bg-rose-600 text-white">
           <IconRepeat size={26} />
         </div>
         <div class="flex-1">
