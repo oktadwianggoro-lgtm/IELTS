@@ -75,7 +75,7 @@
         "note": "Pelajar sering panik mencatat dan melewatkan kata 'actually' atau 'sorry, I mean'."
       },
       {
-        "mistake": "Menulis bentuk tunggal padahal catatan membutuhkan jamak ('several specie' / 'species').",
+        "mistake": "Menulis bentuk tunggal padahal catatan membutuhkan jamak ('several method', seharusnya 'several methods').",
         "correction": "Periksa determiner (a, several, many) dan perhatikan bunyi -s di akhir kata.",
         "note": "Bahasa Indonesia tidak menandai jamak dengan akhiran, sehingga bunyi -s sering terlewat."
       },
@@ -241,6 +241,56 @@
       "explanation": "Ejaan benar: 'government' (ada huruf n sebelum m). Di IELTS Listening, ejaan salah = jawaban salah.",
       "topics": ["government-law", "test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-LIST-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Note: For its first thousand years, glass was valued mainly as ______.",
+        "context": "Lecturer: Turning now to early glass, most of us picture windows and bottles. In fact, for roughly its first thousand years, glass was prized above all as jewellery; containers came much later, and windows later still.",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "jewellery",
+      "acceptedAnswers": ["jewelry"],
+      "wordLimit": 1,
+      "explanation": "'Prized above all as' = 'valued mainly as' → jewellery (ejaan Amerika 'jewelry' juga diterima). 'Windows', 'bottles', dan 'containers' adalah distractor: 'In fact' menolak dugaan umum, dan containers baru muncul kemudian.",
+      "topics": ["science", "society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-LIST-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Note: Most seeds in this forest are carried by ______ (e.g. ants). What should you write?",
+        "context": "Lecturer: Some plants rely on wind, but most species in this forest depend on insects to carry their seeds. Ants are the best-known case, although beetles do the job too."
+      },
+      "options": [
+        { "id": "A", "text": "wind" },
+        { "id": "B", "text": "beetles" },
+        { "id": "C", "text": "ants" },
+        { "id": "D", "text": "insects" }
+      ],
+      "answerKey": "D",
+      "explanation": "Catatan sudah memberi contoh '(e.g. ants)', jadi yang diminta adalah KATEGORI-nya: insects. Beetles adalah contoh lain, bukan kategori, sedangkan wind hanya berlaku untuk 'some plants' dan digugurkan oleh 'but'.",
+      "topics": ["science", "environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-LIST-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Note: The team placed several ______ on the sea floor.",
+        "context": "Lecturer: The original plan was to use divers, but the water was simply too cold. So what the team did was lower a camera onto the sea floor, and then another, until they had eight of them in place.",
+        "instructions": "Write ONE WORD ONLY. Sesuaikan bentuk kata dengan tata bahasa catatan."
+      },
+      "answerKey": "cameras",
+      "wordLimit": 1,
+      "explanation": "Dosen mengucapkan 'a camera', lalu menjelaskan jumlahnya menjadi delapan; setelah 'several' catatan membutuhkan noun jamak → cameras. 'Camera' tanpa -s dianggap salah, dan 'divers' adalah rencana awal yang dibatalkan.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
     }
   ]
 }

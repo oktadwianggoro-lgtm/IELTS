@@ -97,7 +97,7 @@
       },
       {
         "prompt": "Gabungkan dengan past perfect: 'I arrived at the cinema. The film started 20 minutes earlier.'",
-        "hint": "When I arrived at the cinema, the film had already started 20 minutes earlier."
+        "hint": "When I arrived at the cinema, the film had started 20 minutes earlier."
       },
       {
         "prompt": "Tulis kalimat refleksi untuk cerita tentang tersesat di kota asing.",
@@ -216,7 +216,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "While we ____ (walk) along the beach, we suddenly heard someone shouting for help.",
-        "instructions": "Tulis bentuk kata kerja yang tepat."
+        "instructions": "Tulis bentuk kata kerja (2 kata) yang menggambarkan aksi latar yang sedang berlangsung."
       },
       "answerKey": "were walking",
       "explanation": "Aksi latar yang sedang berlangsung ketika kejadian lain menyela → past continuous 'were walking'.",
@@ -238,6 +238,52 @@
       "explanation": "Kata kunci per tahap cerita membantu alur tetap jelas tanpa membuat Anda membaca naskah secara datar.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-SPEAK-001-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Turn this into a reflection with a third conditional: \"I missed the bus, so I met my best friend.\"",
+        "instructions": "Mulai dengan 'If I hadn't missed the bus, I…'."
+      },
+      "answerKey": "If I hadn't missed the bus, I wouldn't have met my best friend.",
+      "acceptedAnswers": ["If I hadn't missed the bus, I would not have met my best friend.", "If I hadn't missed the bus, I would never have met my best friend.", "If I hadn't missed the bus, I might not have met my best friend.", "If I hadn't missed the bus, I might never have met my best friend.", "If I had not missed the bus, I would not have met my best friend.", "If I had not missed the bus, I wouldn't have met my best friend."],
+      "explanation": "Kedua kejadian sudah berlalu dan sama-sama dibalik: missed → hadn't missed, met → wouldn't have met. Pola ini cocok untuk menutup cerita Part 2. 'I wouldn't meet' salah karena pertemuannya terjadi di masa lalu.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-SPEAK-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the story: \"By the time the rescue team reached us, we ____ (wait) on the mountain for six hours.\"",
+        "instructions": "Tulis bentuk kata kerja yang tepat."
+      },
+      "answerKey": "had been waiting",
+      "acceptedAnswers": ["had waited", "'d been waiting", "'d waited"],
+      "explanation": "Menunggu dimulai sebelum tim datang, jadi butuh bentuk past perfect. 'Had been waiting' paling alami karena menekankan durasi (for six hours); 'had waited' juga benar. 'Were waiting' tidak tepat karena tidak menyatakan lamanya waktu sebelum titik lampau itu.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-SPEAK-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "A candidate says: \"The food was very good and I was happy.\" Which version improves it most with specific detail and feeling?"
+      },
+      "options": [
+        { "id": "A", "text": "The food was very, very good and I was very, very happy." },
+        { "id": "B", "text": "The food was extremely nice and delicious, and I felt so good." },
+        { "id": "C", "text": "My aunt's beef soup was so spicy that my eyes watered, but I was thrilled to be home again." },
+        { "id": "D", "text": "Food is an important part of our culture, and it makes everyone happy." }
+      ],
+      "answerKey": "C",
+      "explanation": "C memberi detail spesifik (siapa yang memasak, rasa, reaksi tubuh) dan kosakata perasaan yang tepat ('thrilled'). A dan B hanya menumpuk kata penguat atau sinonim umum tanpa informasi baru. D berubah menjadi pernyataan umum, bukan cerita.",
+      "topics": ["personal-information", "society-culture"],
+      "estimatedSeconds": 50
     }
   ]
 }

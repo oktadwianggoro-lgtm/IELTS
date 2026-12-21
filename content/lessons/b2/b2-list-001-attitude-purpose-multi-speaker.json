@@ -33,7 +33,7 @@
       {
         "correct": "Tutor: 'I'd originally recommended the textbook, but the online articles are more up to date.' → Tutor now recommends the online articles.",
         "incorrect": "Memilih 'textbook' karena disebut pertama.",
-        "reason": "Pola change of mind: pendapat terakhir ('now') yang menjadi jawaban."
+        "reason": "Pola change of mind: pendapat setelah 'but' yang menjadi jawaban ('originally' menandai rekomendasi lama)."
       }
     ],
     "realWorldExample": "Dalam rapat kerja, atasan berkata: 'Your proposal is very creative. I'm just wondering whether our budget can stretch that far.' Ia tidak berkata 'tidak', tetapi makna tersiratnya: proposal ini terlalu mahal. Kemampuan menangkap implikasi seperti ini sangat penting di kampus dan tempat kerja berbahasa Inggris.",
@@ -230,6 +230,59 @@
       "explanation": "Sara tidak menolak secara langsung, tetapi dengan menyebut bahwa mahasiswa baru memakai Lab 2 sepanjang Senin pagi, ia menyiratkan lab itu tidak tersedia (sebaiknya pilih waktu/tempat lain). C memakai kata 'first-years' dari audio tetapi maknanya tidak disebut; D terlalu ekstrem — ia hanya keberatan dengan waktunya, bukan eksperimennya.",
       "topics": ["education", "science"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-LIST-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What do the speakers finally agree to do with the history section?",
+        "context": "Nadia: I think we should cut out the history section; it's far too long. Ben: I'd rather keep it, though I agree it drags on. Tutor: Trimming it might be wiser than losing it completely. Nadia: OK, I can live with that. Ben: Me too."
+      },
+      "options": [
+        { "id": "A", "text": "remove it" },
+        { "id": "B", "text": "keep it as it is" },
+        { "id": "C", "text": "make it shorter" },
+        { "id": "D", "text": "move it to the end" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Trimming it' = make it shorter. Usul tutor diterima Nadia ('I can live with that') dan Ben ('Me too'). A hanya usul awal Nadia, sedangkan B salah karena Ben pun mengakui bagian itu terlalu panjang ('drags on').",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-LIST-001-Q8",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What is the main purpose of the tutor's comment?",
+        "context": "Tutor: I take your point about the small sample, and you were right to mention it in the report. Still, twelve interviews can tell us a great deal if they're analysed carefully.",
+        "instructions": "Pilih tujuan ucapan yang paling tepat."
+      },
+      "options": [
+        { "id": "A", "text": "to criticise the way the report was written" },
+        { "id": "B", "text": "to ask the student to explain the sample" },
+        { "id": "C", "text": "to suggest collecting more interviews" },
+        { "id": "D", "text": "to reassure the student that the data is useful" }
+      ],
+      "answerKey": "D",
+      "explanation": "Tutor mengakui kekhawatiran mahasiswa ('I take your point'), lalu 'Still' membawa pesan utamanya: dua belas wawancara tetap bernilai → menenangkan. C menjebak karena sampelnya kecil, tetapi tutor tidak meminta wawancara tambahan; ia justru menganggapnya cukup.",
+      "topics": ["academic-discussion", "education"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B2-LIST-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: Omar has no doubts about holding the interviews online.",
+        "context": "Leila: Let's do the interviews online. It'll save us hours of travel. Omar: I suppose it could work. I'm just wondering how comfortable older people will feel on camera.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'I suppose it could work' adalah persetujuan ragu, dan 'I'm just wondering…' mengungkapkan kekhawatiran secara halus. Jadi Omar punya keraguan → FALSE. Jawaban TRUE muncul jika Anda berhenti pada 'it could work'.",
+      "topics": ["academic-discussion", "technology"],
+      "estimatedSeconds": 50
     }
   ]
 }

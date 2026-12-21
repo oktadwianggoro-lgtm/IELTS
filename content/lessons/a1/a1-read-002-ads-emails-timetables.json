@@ -270,6 +270,57 @@
       "explanation": "'Approx.' adalah singkatan dari 'approximately' (kira-kira).",
       "topics": ["everyday-services"],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-READ-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Why is Maya writing this email?",
+        "context": "Subject: Friday's computer training\n\nHi everyone,\n\nFriday's training will now be in Room 5, not Room 2, because Room 2 is being painted. The time is the same: 2 pm to 4 pm. Please bring your own laptop, and let me know by Wednesday if you can't come.\n\nThanks,\nMaya"
+      },
+      "options": [
+        { "id": "A", "text": "To tell staff about a change of room" },
+        { "id": "B", "text": "To give a new time for the training" },
+        { "id": "C", "text": "To cancel the training on Friday" },
+        { "id": "D", "text": "To ask staff to paint a room" }
+      ],
+      "answerKey": "A",
+      "explanation": "Informasi baru di kalimat pertama adalah ruangannya: 'will now be in Room 5, not Room 2'. B salah karena 'The time is the same', C salah karena pelatihan tetap berjalan, dan D salah karena pengecatan hanya alasan perubahan, bukan permintaan kepada staf.",
+      "evidence": "Friday's training will now be in Room 5, not Room 2",
+      "topics": ["workplace"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-READ-002-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What must staff take with them to the training?",
+        "instructions": "ONE WORD ONLY.",
+        "context": "Subject: Friday's computer training\n\nHi everyone,\n\nFriday's training will now be in Room 5, not Room 2, because Room 2 is being painted. The time is the same: 2 pm to 4 pm. Please bring your own laptop, and let me know by Wednesday if you can't come.\n\nThanks,\nMaya"
+      },
+      "answerKey": "laptop",
+      "explanation": "'Take with them' adalah paraphrase dari 'bring', dan yang diminta adalah 'your own laptop'. Karena batasnya ONE WORD ONLY, tulis 'laptop' saja; 'own laptop' sudah dua kata.",
+      "evidence": "Please bring your own laptop",
+      "wordLimit": 1,
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "A1-READ-002-Q11",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: Staff who are unable to attend should contact Maya.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN.",
+        "context": "Subject: Friday's computer training\n\nHi everyone,\n\nFriday's training will now be in Room 5, not Room 2, because Room 2 is being painted. The time is the same: 2 pm to 4 pm. Please bring your own laptop, and let me know by Wednesday if you can't come.\n\nThanks,\nMaya"
+      },
+      "answerKey": "TRUE",
+      "explanation": "'Unable to attend' = 'can't come', dan 'contact Maya' = 'let me know' (penulis emailnya Maya). Maknanya sama → TRUE, walaupun kata-katanya berbeda. Jangan memilih NOT GIVEN hanya karena kata 'attend' tidak ada di teks.",
+      "evidence": "let me know by Wednesday if you can't come",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
     }
   ]
 }

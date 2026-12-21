@@ -172,7 +172,7 @@
       "difficulty": 1,
       "prompt": {
         "text": "I usually ____ breakfast at 6:30.",
-        "instructions": "Isi dengan satu kata kerja."
+        "instructions": "Isi dengan satu kata kerja. Arti kalimat: 'Saya biasanya sarapan jam 6:30.'"
       },
       "answerKey": "have",
       "acceptedAnswers": ["eat"],
@@ -256,6 +256,52 @@
       "explanation": "Pasangan kata (kolokasi) yang benar adalah 'do homework'. 'Make homework' adalah terjemahan langsung dari 'membuat PR' dan tidak dipakai dalam bahasa Inggris. 'Work my homework' dan 'take my homework' juga salah.",
       "topics": ["education"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "My aunt's daughter is my ____.",
+        "instructions": "Isi dengan satu kata."
+      },
+      "answerKey": "cousin",
+      "explanation": "Anak dari bibi atau paman adalah 'cousin' (sepupu). Kata ini dipakai untuk laki-laki dan perempuan. 'Sister' salah, karena itu saudara kandung, yaitu anak dari orang tua Anda sendiri.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the wrong word for \"adik laki-laki\": \"My small brother is taller than me.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My younger brother is taller than me.",
+      "acceptedAnswers": ["My little brother is taller than me.", "My younger brother is taller than I am."],
+      "explanation": "Untuk 'adik', pakai 'younger' (atau informal 'little'), bukan 'small'. 'Small' menggambarkan ukuran badan, sehingga 'small brother' terdengar aneh, apalagi adik ini justru lebih tinggi.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-VOCAB-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What does Sari do between coming home and having dinner?",
+        "context": "On weekdays, Sari gets up at 5 a.m. She takes a shower, has breakfast and goes to work. She comes home at 5 p.m. and does the housework before dinner."
+      },
+      "options": [
+        { "id": "A", "text": "She does jobs like cleaning and washing clothes." },
+        { "id": "B", "text": "She does exercises for school." },
+        { "id": "C", "text": "She takes a shower." },
+        { "id": "D", "text": "She goes to bed." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Does the housework' = mengerjakan pekerjaan rumah tangga, misalnya membersihkan rumah atau mencuci baju. B menjebak: tugas sekolah adalah 'homework', bukan 'housework'. Sari mandi pada pagi hari (C), dan waktu tidurnya tidak disebut (D).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
     }
   ]
 }

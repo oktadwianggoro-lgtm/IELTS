@@ -1,0 +1,397 @@
+{
+  "code": "PAKET-20",
+  "order": 20,
+  "title": "Paket 20 — Kota, Warna, dan Tawa",
+  "description": "Tes lengkap tingkat menengah atas tentang menyewa apartemen sementara, bank makanan, tugas statistik, sejarah anestesi, rubah kota, zat warna, dan cara kerja humor. Melatih pencarian detail, pencocokan informasi, dan pemahaman argumen.",
+  "tier": "UPPER_INTERMEDIATE",
+  "targetBand": "6.0–7.0",
+  "level": "B2",
+  "listening": [
+    {
+      "title": "Subletting an apartment",
+      "topic": "cities-housing",
+      "voices": { "Nadia": "f", "Daniel": "m" },
+      "script": [
+        ["Nadia", "Hello, Nadia speaking."],
+        ["Daniel", "Oh, hi. My name's Daniel Frost. I saw your notice about subletting an apartment, and I was wondering if it was still available."],
+        ["Nadia", "Yes, it is. I've had a couple of calls, but nobody's signed anything yet. What would you like to know?"],
+        ["Daniel", "Well, first of all, where is it exactly? The notice only said 'near the university'."],
+        ["Nadia", "It's Flat nine, Penhale Court. That's P, E, N, H, A, L, E. It's the brick building behind the art gallery."],
+        ["Daniel", "I know the one. And when would I be able to move in? I start a new job on the fifteenth of September."],
+        ["Nadia", "I originally put the first of September, but my flight's been changed, so I'll be here a bit longer. It'll be free from the twelfth of September, and I'd need it back at the end of February."],
+        ["Daniel", "That would just work, actually. And what about the rent? Somebody told me nine hundred and twenty pounds a month."],
+        ["Nadia", "That was with the parking space, but I've let my neighbour have that. So without it, the rent's eight hundred and seventy."],
+        ["Daniel", "I don't have a car, so that's perfect. Does that cover the bills as well?"],
+        ["Nadia", "Some of them. Heating and water are included, and so is the internet, but you'd have to pay for your own electricity. It's usually about forty pounds a month."],
+        ["Daniel", "OK. And it's furnished, isn't it?"],
+        ["Nadia", "Yes. There's a double bed, a sofa, a dining table, everything in the kitchen. The one thing I'm taking out is the desk, because I've promised it to my cousin. So if you work from home, you'd need to bring one."],
+        ["Daniel", "I do sometimes, so I'll look for a cheap one. How would I get into the city centre from there?"],
+        ["Nadia", "Lots of people cycle. The railway station's a good twenty minutes on foot, but there's a tram stop just round the corner, and that takes you straight to the main square."],
+        ["Daniel", "Great. Do you mind if I ask why you're leaving? There's nothing wrong with the place, is there?"],
+        ["Nadia", "No, not at all! I've lived here for four years and I'm definitely coming back. I'm a biologist, and I've got a chance to spend the winter collecting data in Chile. My company's keeping my job open for me here."],
+        ["Daniel", "That sounds amazing. So is there anything I should know about the apartment? Any problems?"],
+        ["Nadia", "I'll be honest with you. The building's very quiet in the evenings, and people always worry about damp in these old places, but it's completely dry. The only thing is that there's a bakery on the ground floor, and their delivery van comes at five in the morning. The first week it woke me up every day. Now I don't notice it."],
+        ["Daniel", "I'm a heavy sleeper, so I'll probably survive. Would you want me to look after anything while you're away?"],
+        ["Nadia", "Well, my cat's going to stay with my mother, so you needn't worry about him. And a cleaner does the stairs and windows. But I've got quite a collection of plants on the balcony, and I'd be really grateful if you'd water those a couple of times a week."],
+        ["Daniel", "No problem at all. My parents run a garden centre, so I ought to be able to manage that. What happens next, if I want to take it?"],
+        ["Nadia", "Come and see it first, of course. How about Saturday at eleven? Then, if you're happy, I need to get the landlord's agreement. He's very relaxed, and he won't ask for bank statements or anything like that. He'd just like a letter from someone you've rented from before, saying you were a good tenant."],
+        ["Daniel", "My last landlady would do that for me. I'll ask her tonight, and I'll see you on Saturday."],
+        ["Nadia", "Lovely. Ring the top bell when you get here. Bye for now."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Apartment to sublet",
+          "limit": 2,
+          "items": [
+            { "q": "Address: Flat 9, ____ Court", "key": "Penhale", "ex": "Nama gedung dieja P-E-N-H-A-L-E.", "ev": "That's P, E, N, H, A, L, E." },
+            { "q": "Available from: ____", "key": "12 September", "alt": ["12th September", "September 12", "September 12th", "twelfth September"], "ex": "Awalnya 1 September, tetapi jadwal terbang Nadia berubah menjadi 12 September. Tanggal 15 adalah hari pertama kerja Daniel.", "ev": "It'll be free from the twelfth of September" },
+            { "q": "Monthly rent: £____", "key": "870", "ex": "£920 berlaku bila memakai tempat parkir; tanpa parkir sewanya £870.", "ev": "So without it, the rent's eight hundred and seventy." },
+            { "q": "Rent includes heating, water and ____", "key": "internet", "alt": ["the internet"], "ex": "Internet termasuk dalam sewa, sedangkan listrik dibayar sendiri.", "ev": "Heating and water are included, and so is the internet" },
+            { "q": "Tenant needs to provide a ____", "key": "desk", "ex": "Semua perabot tersedia kecuali meja kerja, karena akan diberikan kepada sepupu Nadia.", "ev": "The one thing I'm taking out is the desk" },
+            { "q": "Nearest public transport: ____ stop", "key": "tram", "ex": "Halte trem ada di dekat situ; stasiun kereta 20 menit berjalan kaki.", "ev": "there's a tram stop just round the corner" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why is Nadia leaving the apartment?", "options": [["A", "She has been offered a permanent job abroad."], ["B", "She will be doing research in another country."], ["C", "She wants to live closer to her family."]], "key": "B", "ex": "Nadia mengumpulkan data di Chile selama musim dingin, lalu kembali; pekerjaannya di sini tetap disimpan.", "ev": "I've got a chance to spend the winter collecting data in Chile" },
+            { "q": "What disadvantage of the apartment does Nadia mention?", "options": [["A", "It suffers from damp."], ["B", "The neighbours are noisy in the evening."], ["C", "There is noise early in the morning."]], "key": "C", "ex": "Mobil pengantar toko roti datang pukul lima pagi. Malam hari sepi dan bangunannya kering.", "ev": "their delivery van comes at five in the morning" },
+            { "q": "What does Nadia ask Daniel to do while she is away?", "options": [["A", "take care of her plants"], ["B", "feed her cat"], ["C", "clean the windows"]], "key": "A", "ex": "Tanaman di balkon perlu disiram. Kucing dititipkan ke ibunya dan jendela dibersihkan petugas.", "ev": "I'd be really grateful if you'd water those a couple of times a week" },
+            { "q": "What will Daniel have to give the landlord?", "options": [["A", "a copy of his bank statement"], ["B", "a letter from his employer"], ["C", "a reference from a previous landlord"]], "key": "C", "ex": "Pemilik hanya meminta surat dari orang yang pernah menyewakan rumah kepada Daniel, bukan rekening bank atau surat kantor.", "ev": "He'd just like a letter from someone you've rented from before" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volunteering at a food bank",
+      "topic": "society-culture",
+      "voices": { "Martin": "m" },
+      "script": [
+        ["Martin", "Good morning, and thank you all for giving up part of your Saturday. I'm Martin, and I manage the Eastbrook Food Bank. I'll tell you a little about what we do, and then describe the jobs that need volunteers at the moment."],
+        ["Martin", "We've been here for eleven years now. People often think that we were set up by the council, or by one of the churches, because we use a church hall. In fact, it began with a teacher at the local primary school, who noticed that some of her pupils were arriving without breakfast. She started keeping cereal in a cupboard, other parents joined in, and it grew from there. The council does help with the electricity bill now, but that came much later."],
+        ["Martin", "So where does the food come from? We're lucky to have a farm nearby which sends vegetables in the autumn, and two supermarkets give us bread at the end of the day. But if you weigh everything that comes through the door, well over half is given by ordinary people, who drop a tin or two into the collection boxes around the town. That's what keeps us going."],
+        ["Martin", "If you've visited a food bank before, you may remember people being handed a bag that had already been packed. We used to do it that way too. It was quick, but we found that a lot of food was wasted, because families were given things that they couldn't eat or didn't know how to cook. So since last spring we've laid the hall out like a small shop. Visitors walk round with a basket and pick what they want, up to a certain number of items. It takes longer, but nobody wants to go back to the old system."],
+        ["Martin", "People ask me all the time what they should give. Please, no more pasta! We have enough to last until next Christmas. Baby food is always welcome, and we've got a reasonable amount just now. What we've nearly run out of is tinned fish, so if you're going shopping this week, that's the thing to buy. Looking ahead, we'd thought about opening on a second day, but we don't have the staff. What we have got is the money to build a small kitchen at the back, so from January, visitors will be able to sit down and have a hot meal with us."],
+        ["Martin", "Now, the jobs. Each one is a bit different, so listen for the one that suits you. First, sorting. That means checking dates and putting food on the right shelves. Anybody can learn it in ten minutes, but I should warn you that the boxes come in weighing fifteen kilos or more, so you do have to be strong enough to pick them up. Then there's the welcome desk. You'd be the first person that visitors meet. We've got plenty of friendly people, but many of our visitors are new to the country. So for this job I'm looking for somebody who speaks another language, particularly Arabic or Portuguese."],
+        ["Martin", "Next, home deliveries, for people who can't get here. You don't need a car, because we have our own van, and an ordinary licence is fine. The problem is the insurance company. They won't cover anybody under twenty-five, so I'm afraid the younger ones among you will have to choose something else. Then, cooking. This starts in January, as I said. You don't have to be a professional chef, but the law says that you must have done a one-day course in food safety, and I'll need to see the certificate before you begin."],
+        ["Martin", "And finally, there's collecting. That's going round the shops and offices to empty our boxes. The boxes are light, and you can go on foot or by bike. But the shops don't want us getting in the way of their customers, so it all has to be done after six o'clock. If you're busy after work, it's not the job for you. Right, there are forms on the table, and coffee as well, so please help yourselves."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The food bank was started by", "options": [["A", "someone who worked in a school."], ["B", "a church group."], ["C", "the local council."]], "key": "A", "ex": "Seorang guru SD memulainya dengan menyimpan sereal. Gereja hanya meminjamkan aula dan pemerintah kota baru membantu kemudian.", "ev": "it began with a teacher at the local primary school" },
+            { "q": "Most of the food comes from", "options": [["A", "supermarkets."], ["B", "a nearby farm."], ["C", "members of the public."]], "key": "C", "ex": "Lebih dari separuh berat makanan disumbang warga biasa lewat kotak pengumpulan.", "ev": "well over half is given by ordinary people" },
+            { "q": "What changed at the food bank last spring?", "options": [["A", "Food parcels became larger."], ["B", "Visitors began to select their own food."], ["C", "The waiting time became shorter."]], "key": "B", "ex": "Kini pengunjung berkeliling membawa keranjang dan memilih sendiri; prosesnya malah lebih lama.", "ev": "Visitors walk round with a basket and pick what they want" },
+            { "q": "Which item does the food bank need most at present?", "options": [["A", "pasta"], ["B", "tinned fish"], ["C", "baby food"]], "key": "B", "ex": "Ikan kaleng hampir habis, pasta berlebih, dan persediaan makanan bayi cukup.", "ev": "What we've nearly run out of is tinned fish" },
+            { "q": "What will happen in January?", "options": [["A", "Hot meals will be served."], ["B", "The food bank will open on another day."], ["C", "More staff will be employed."]], "key": "A", "ex": "Dapur kecil akan dibangun sehingga pengunjung bisa makan makanan hangat. Rencana hari kedua batal karena kurang staf.", "ev": "from January, visitors will be able to sit down and have a hot meal with us" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What is required for each of the following volunteer jobs? Choose FIVE answers from the box and write the correct letter, A–H, next to Questions 16–20.",
+          "options": [["A", "being physically strong"], ["B", "having your own vehicle"], ["C", "being free in the evenings"], ["D", "having completed a course"], ["E", "being above a certain age"], ["F", "speaking more than one language"], ["G", "having experience of shop work"], ["H", "being good with computers"]],
+          "items": [
+            { "q": "sorting", "key": "A", "ex": "Kotaknya berbobot 15 kilo atau lebih sehingga relawan harus kuat mengangkat.", "ev": "you do have to be strong enough to pick them up" },
+            { "q": "welcome desk", "key": "F", "ex": "Banyak pengunjung pendatang baru, jadi dicari orang yang menguasai bahasa lain.", "ev": "I'm looking for somebody who speaks another language" },
+            { "q": "home deliveries", "key": "E", "ex": "Asuransi tidak menanggung pengemudi di bawah 25 tahun. Mobil sendiri tidak perlu karena ada van.", "ev": "They won't cover anybody under twenty-five" },
+            { "q": "cooking", "key": "D", "ex": "Hukum mewajibkan pelatihan keamanan pangan satu hari.", "ev": "you must have done a one-day course in food safety" },
+            { "q": "collecting", "key": "C", "ex": "Pengumpulan dilakukan setelah pukul enam sore, jadi relawan harus longgar pada malam hari.", "ev": "it all has to be done after six o'clock" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Working on a statistics assignment",
+      "topic": "academic-discussion",
+      "voices": { "Priya": "f", "Tom": "m" },
+      "script": [
+        ["Priya", "Hi, Tom. Shall we make a start on this statistics assignment? We've got to choose a set of data by Friday."],
+        ["Tom", "Yes, let's. I've been looking at the list. There's one on house prices, one on hospital waiting times, and one on whether buses in the city run on time. I like the buses."],
+        ["Priya", "Me too. I nearly suggested house prices, because the file's already tidy, but I think half the class will do that one. With the buses, at least we'd be saying something that nobody else is."],
+        ["Tom", "That's what I thought. It isn't the easiest, but it'll stand out. So what's our question? I'd put 'Are the buses late?'"],
+        ["Priya", "Well, we know they are! Dr Lowe said our question last time was too broad, and I don't want to hear that again. What about whether rain makes them later?"],
+        ["Tom", "Good. That's something we can really test. We'd need weather records, but those are free on the airport's website."],
+        ["Priya", "Now, how much data do we use? The full file has three years in it."],
+        ["Tom", "I tried to open it last night and my laptop simply gave up. I'd say we take one year. If we used only a month, we might not get enough wet days."],
+        ["Priya", "Agreed, one year. And do we do all sixty routes?"],
+        ["Tom", "I wondered about picking our five favourites, but that wouldn't be a fair sample, would it?"],
+        ["Priya", "No, she'd pounce on that. We should let the computer choose ten at random."],
+        ["Tom", "Fine. By the way, did you understand the comments on our last piece of work? I thought the calculations were right."],
+        ["Priya", "They were. And she liked the graphs. What she said was that we'd given lots of numbers without saying what they meant. We just wrote 'the result is significant' and stopped."],
+        ["Tom", "OK, so this time we explain things in plain English. Let's plan the steps, then. First we download the two files, and then what?"],
+        ["Priya", "Then we have to clean the data. There are some strange entries. One bus is supposed to have arrived nine hundred minutes early."],
+        ["Tom", "Ha! So we remove any obvious errors. After that we need to join the two files together. What do they have in common?"],
+        ["Priya", "The date. Each bus journey has one, and so does each weather record, so we can match them up like that."],
+        ["Tom", "Right. Then we split the journeys into two groups, wet days and dry days."],
+        ["Priya", "Yes, and before we calculate anything, I think we should draw a graph of each group. If there are a few huge delays, we'll see them straight away."],
+        ["Tom", "Good point. And that'll help us decide which average to use. If there are extreme values, the mean will be misleading."],
+        ["Priya", "Exactly, so then it would be safer to compare the median for each group."],
+        ["Tom", "And then the test itself, to see whether the difference could just be the result of chance."],
+        ["Priya", "Yes. And even if it isn't, we have to be careful. It rains more in winter, and there's more traffic in winter as well. So it might not be the rain that's causing the delay."],
+        ["Tom", "So we should have a section at the end on the limits of the study. I think she'd like that."],
+        ["Priya", "She'd love it. Shall I write to her today and tell her our topic?"],
+        ["Tom", "Please. And I'll get the weather file tonight."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why do the students choose the data on buses?", "options": [["A", "The file is well organised."], ["B", "It will make their work different from other students'."], ["C", "It is the easiest topic to analyse."]], "key": "B", "ex": "Keduanya ingin karyanya menonjol. Data yang rapi adalah data harga rumah, dan Tom mengakui topik bus bukan yang termudah.", "ev": "at least we'd be saying something that nobody else is" },
+            { "q": "What does Priya say about Tom's suggested question?", "options": [["A", "It is not specific enough."], ["B", "It has been used before."], ["C", "It would require too much data."]], "key": "A", "ex": "Priya mengingatkan bahwa pertanyaan mereka dulu dinilai terlalu luas, sehingga ia mengusulkan pertanyaan tentang hujan.", "ev": "Dr Lowe said our question last time was too broad, and I don't want to hear that again." },
+            { "q": "Which data will the students use?", "options": [["A", "three years of data for all the routes"], ["B", "one month of data for five routes"], ["C", "one year of data for ten routes"]], "key": "C", "ex": "Mereka sepakat memakai satu tahun dan sepuluh rute yang dipilih acak oleh komputer.", "ev": "Agreed, one year. ... We should let the computer choose ten at random." },
+            { "q": "What was the weakness of the students' previous assignment?", "options": [["A", "The calculations contained mistakes."], ["B", "The graphs were difficult to read."], ["C", "The results were not explained."]], "key": "C", "ex": "Banyak angka diberikan tanpa penjelasan maknanya. Perhitungannya benar dan grafiknya disukai.", "ev": "we'd given lots of numbers without saying what they meant" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Plan for the assignment",
+          "limit": 1,
+          "items": [
+            { "q": "Step 1: Download both files and remove any ____ in the data", "key": "errors", "ex": "Data dibersihkan dari kesalahan yang jelas, misalnya bus yang tiba 900 menit lebih awal.", "ev": "So we remove any obvious errors." },
+            { "q": "Step 2: Join the two files, using the ____ to match the records", "key": "date", "alt": ["dates"], "ex": "Kedua berkas sama-sama memuat tanggal, sehingga tanggal dipakai untuk mencocokkan.", "ev": "The date. Each bus journey has one, and so does each weather record" },
+            { "q": "Step 3: Divide the journeys into two groups and draw a ____ of each", "key": "graph", "ex": "Sebelum menghitung, Priya ingin membuat grafik tiap kelompok agar keterlambatan ekstrem terlihat.", "ev": "I think we should draw a graph of each group" },
+            { "q": "Step 4: If there are extreme values, compare the ____ of each group", "key": "median", "ex": "Nilai ekstrem membuat rata-rata (mean) menyesatkan, jadi median lebih aman.", "ev": "it would be safer to compare the median for each group" },
+            { "q": "Step 5: Carry out a test to see if the difference is due to ____", "key": "chance", "ex": "Uji statistik memeriksa apakah perbedaan hanya terjadi karena kebetulan.", "ev": "to see whether the difference could just be the result of chance" },
+            { "q": "Step 6: Write a final section on the ____ of the study", "key": "limits", "ex": "Bagian akhir membahas keterbatasan penelitian, misalnya pengaruh lalu lintas musim dingin.", "ev": "we should have a section at the end on the limits of the study" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The history of anaesthesia",
+      "topic": "health",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "In today's lecture I'd like to look at something that most of us take for granted: the idea that a surgeon can operate on us while we feel nothing at all. For most of human history, that wasn't possible. Patients were given alcohol, or perhaps opium, and strong assistants held them down. Under those conditions, the quality that people valued most in a surgeon was speed. A good one could remove a leg in a couple of minutes. And of course it meant that long, delicate operations inside the body were out of the question."],
+        ["Lecturer", "There were exceptions. In Japan in eighteen hundred and four, the surgeon Hanaoka Seishu removed a tumour from a woman who was unconscious after drinking a mixture made from plants. It was a remarkable achievement, but Japan had little contact with the outside world at that time, so it had no influence in Europe or America."],
+        ["Lecturer", "In the West, the story begins with gases, and oddly enough, with parties. Around eighteen hundred, the chemist Humphry Davy breathed in nitrous oxide, or laughing gas, and noticed that it took away the pain of a bad tooth. He even wrote that it might be used in surgery, but nobody followed this up. Instead, for the next forty years, the gas was mainly used for entertainment. People paid to watch volunteers breathe it and then stagger about on a stage."],
+        ["Lecturer", "It was at a show of this kind, in eighteen forty-four, that an American dentist, Horace Wells, saw a man injure his leg badly and not even notice. Wells realised what this could mean, and soon he was using the gas on his own patients. But when he gave a public demonstration in Boston, the patient cried out, probably because the gas had been removed too soon. The audience laughed at him, and his career never recovered. His former partner, William Morton, tried a different substance, ether. In October eighteen forty-six he used it on a patient at a hospital in Boston while a surgeon operated on the man's neck. This time there was silence. Within weeks, the news had crossed the Atlantic by ship, and by the end of the year ether was being used in London."],
+        ["Lecturer", "Ether worked, but it was far from perfect. It had an unpleasant smell, it irritated the lungs, and it could easily catch fire, which was a serious matter in rooms lit by candles. So the search continued. In Edinburgh, the doctor James Simpson tested various chemicals on himself and his friends after dinner. In eighteen forty-seven they tried chloroform, and woke up some time later under the table. It was pleasant to breathe, and it acted quickly. Unfortunately, it was also more dangerous. The difference between a useful dose and a fatal one was small, and some healthy patients died."],
+        ["Lecturer", "This brings me to somebody who I think deserves more credit than he gets, the London doctor John Snow. He's famous for his work on cholera, but he also turned anaesthesia into something like a science. Others simply poured the liquid on to a handkerchief and hoped for the best. Snow measured how temperature affected the strength of the vapour, and designed an inhaler which controlled exactly how much the patient received. When he gave chloroform to Queen Victoria during the birth of a child in eighteen fifty-three, many people who had been against the whole idea quietly changed their minds. After all, if it was acceptable to the Queen, it was hard to call it improper."],
+        ["Lecturer", "So did surgery immediately become safe? I'm afraid not. It's a point that students often miss. With a sleeping patient, surgeons could take their time and attempt far more ambitious operations. But the connection between germs and infection wasn't yet understood, so more people were being cut open, for longer, with dirty instruments. In some hospitals the death rate may actually have gone up. It took another discovery, antiseptics, before the full benefit was felt."],
+        ["Lecturer", "And what about today? Modern anaesthetists use a combination of drugs: one for sleep, one for pain, and another to relax the muscles. But if you ask them what has saved the most lives in the last fifty years, few of them will name a drug. They'll point to the machines that constantly check a patient's oxygen, and warn the team at the first sign of trouble. What still puzzles researchers is how these drugs switch off consciousness at all. We can use them safely, but we can't yet fully explain them."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The development of anaesthesia",
+          "limit": 1,
+          "items": [
+            { "q": "Before anaesthesia, the most important quality in a surgeon was ____", "key": "speed", "ex": "Pasien masih sadar, jadi kecepatan ahli bedah paling dihargai.", "ev": "the quality that people valued most in a surgeon was speed" },
+            { "q": "Japan, 1804: Hanaoka used a drink prepared from ____", "key": "plants", "ex": "Pasien pingsan setelah minum ramuan dari tumbuhan.", "ev": "after drinking a mixture made from plants" },
+            { "q": "For forty years, nitrous oxide was used mostly for ____", "key": "entertainment", "ex": "Saran Davy untuk pembedahan diabaikan; gas itu dipakai sebagai hiburan di panggung.", "ev": "the gas was mainly used for entertainment" },
+            { "q": "1844: Horace Wells, who worked as a ____, saw that the gas prevented pain", "key": "dentist", "ex": "Wells adalah dokter gigi Amerika yang melihat pria terluka tanpa merasa sakit.", "ev": "an American dentist, Horace Wells, saw a man injure his leg badly and not even notice" },
+            { "q": "Ether had a bad smell, irritated the lungs and could cause a ____", "key": "fire", "ex": "Eter mudah terbakar, berbahaya di ruangan yang diterangi lilin.", "ev": "it could easily catch fire" },
+            { "q": "1847: chloroform acted quickly, but it was easy to give a fatal ____", "key": "dose", "ex": "Selisih antara dosis yang berguna dan yang mematikan sangat kecil.", "ev": "The difference between a useful dose and a fatal one was small" },
+            { "q": "John Snow designed an ____ to control the amount of vapour", "key": "inhaler", "ex": "Snow merancang alat hirup yang mengatur jumlah uap yang diterima pasien.", "ev": "designed an inhaler which controlled exactly how much the patient received" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What was the result of Queen Victoria's use of chloroform?", "options": [["A", "Its price increased."], ["B", "Opposition to anaesthesia became weaker."], ["C", "Doctors began to use smaller amounts."]], "key": "B", "ex": "Banyak penentang diam-diam berubah pikiran setelah Ratu memakainya.", "ev": "many people who had been against the whole idea quietly changed their minds" },
+            { "q": "According to the lecturer, what do students often fail to realise?", "options": [["A", "Anaesthesia did not make operations safer at first."], ["B", "Antiseptics were discovered before anaesthetics."], ["C", "Surgeons were slow to accept anaesthetics."]], "key": "A", "ex": "Operasi lebih lama dengan alat kotor membuat angka kematian mungkin naik; antiseptik baru datang kemudian.", "ev": "So did surgery immediately become safe? I'm afraid not. It's a point that students often miss." },
+            { "q": "What do modern anaesthetists consider the greatest recent improvement?", "options": [["A", "drugs that relax the muscles"], ["B", "a better understanding of consciousness"], ["C", "equipment that monitors the patient"]], "key": "C", "ex": "Mereka menunjuk mesin pemantau oksigen, bukan obat. Kesadaran justru masih menjadi teka-teki.", "ev": "They'll point to the machines that constantly check a patient's oxygen" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Fox at the End of the Garden",
+      "topic": "environment",
+      "paragraphs": [
+        "On a winter night in almost any British city, a careful observer has a good chance of seeing a fox. It may be trotting along a railway line, investigating an overturned bin, or simply sitting in the middle of a quiet road. Many residents assume that these animals have been driven out of the countryside by hunting or by the loss of woodland. The evidence suggests something different. Foxes are not refugees in the city; they have settled there because it suits them.",
+        "The movement seems to have begun between the two world wars, when British cities expanded rapidly. The new suburbs were not made up of high blocks of flats but of houses built in pairs, each with a fairly long garden. For a fox, this was an ideal landscape. There were hedges and sheds to hide under, lawns full of worms, and few people about after dark. From these outer districts the animals gradually worked their way inwards, often following railway embankments, and by the end of the century they were established in the centre of London and many other towns.",
+        "A fox can live almost anywhere because it will eat almost anything. Studies of the stomachs and droppings of city foxes have found earthworms, beetles, rats, pigeons, fallen fruit and a good deal of food that human beings have thrown away or put out on purpose. The popular image of a fox living entirely from dustbins is misleading, however. Where bins are securely closed, foxes manage perfectly well without them. In some districts the most important source of food is people who deliberately leave out scraps for them each evening.",
+        "Because food is concentrated in a small area, a city fox does not need to travel far. Its territory may cover less than half a square kilometre, while a fox living on a bare hillside may need an area many times larger. A territory is usually held by a pair, sometimes with one or two grown-up daughters who help to look after the cubs. These are born in spring, typically four or five to a litter, in a den which is as likely to be under a garden shed as in a hole in the ground. By autumn the young are fully grown, and many of them, especially the males, set off to find a place of their own.",
+        "It is a risky journey. A fox can live for nine years or more in captivity, but few in the city reach the age of three, and the largest single cause of death is the motor car. Disease can be even more destructive. In the mid-1990s an outbreak of mange, a skin infection caused by a tiny parasite, swept through the foxes of Bristol, which had been studied by scientists for many years. Within about two years the great majority had died. The population did recover, but only slowly.",
+        "Living beside people may even be altering the animal itself. When researchers examined a large collection of fox skulls kept in a museum in Scotland, they noticed that those from London tended to have shorter, wider noses than those from the surrounding countryside. A shorter nose may give a stronger bite, useful for an animal that has to pull food from packets and containers, whereas a long one closes faster and is better for catching prey that moves quickly. The differences are small, and they do not mean that a new species is appearing. They do suggest that the city favours certain individuals over others.",
+        "Not everybody is delighted to share a street with foxes. They dig up flower beds, kill pet rabbits, and scream loudly in the mating season. Some local authorities used to employ people to shoot or trap them, but the policy was largely given up, chiefly because it achieved so little. As soon as one fox was removed, another moved in to take over the empty territory. Most experts now advise householders to concentrate on prevention: closing the gaps beneath sheds, keeping small pets in strong cages, and not leaving food outside. Foxes will not go away. But it is possible to persuade them to spend the night in somebody else's garden."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Foxes came to British cities because they could no longer survive in the countryside.", "key": "FALSE", "ex": "Itu anggapan umum; bukti menunjukkan rubah menetap di kota karena cocok, bukan karena terusir.", "ev": "Foxes are not refugees in the city; they have settled there because it suits them." },
+            { "q": "The design of new suburbs between the wars was favourable to foxes.", "key": "TRUE", "ex": "Rumah berpasangan dengan kebun panjang adalah lingkungan ideal bagi rubah.", "ev": "For a fox, this was an ideal landscape." },
+            { "q": "City foxes cannot survive in areas where bins are kept closed.", "key": "FALSE", "ex": "Rubah tetap hidup baik-baik saja tanpa tempat sampah.", "ev": "Where bins are securely closed, foxes manage perfectly well without them." },
+            { "q": "City foxes generally have more cubs than foxes in the countryside.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut empat atau lima anak per kelahiran, tanpa membandingkan kota dan desa.", "ev": "These are born in spring, typically four or five to a litter" },
+            { "q": "A fox in the city usually controls a smaller area than one living on open hills.", "key": "TRUE", "ex": "Wilayah rubah kota kurang dari setengah kilometer persegi, sedangkan di perbukitan jauh lebih luas.", "ev": "Its territory may cover less than half a square kilometre" },
+            { "q": "More foxes in cities die from disease than in road accidents.", "key": "FALSE", "ex": "Penyebab kematian tunggal terbesar adalah mobil. Penyakit bisa lebih merusak hanya saat terjadi wabah.", "ev": "the largest single cause of death is the motor car" },
+            { "q": "The Bristol outbreak of mange was brought there by foxes from another city.", "key": "NOT GIVEN", "ex": "Teks menjelaskan wabah dan akibatnya, tetapi tidak menyebut asalnya.", "ev": "an outbreak of mange, a skin infection caused by a tiny parasite, swept through the foxes of Bristol" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What did foxes often follow as they moved from the suburbs towards city centres?", "key": "railway embankments", "alt": ["embankments"], "ex": "Paragraf B: rubah bergerak ke pusat kota mengikuti tanggul rel kereta.", "ev": "often following railway embankments" },
+            { "q": "Which members of the family sometimes help a pair of foxes to raise their cubs?", "key": "grown-up daughters", "alt": ["daughters", "their daughters"], "ex": "Paragraf D: satu atau dua anak betina yang sudah dewasa ikut merawat anak rubah.", "ev": "sometimes with one or two grown-up daughters who help to look after the cubs" },
+            { "q": "What part of the body did scientists compare in animals from London and the countryside?", "key": "skulls", "alt": ["skull", "fox skulls", "noses", "nose", "the skulls", "the noses"], "ex": "Paragraf F: peneliti membandingkan tengkorak rubah, khususnya bentuk moncongnya.", "ev": "researchers examined a large collection of fox skulls kept in a museum in Scotland" },
+            { "q": "What does a short nose probably give a fox?", "key": "stronger bite", "alt": ["strong bite"], "ex": "Paragraf F: moncong pendek mungkin menghasilkan gigitan lebih kuat.", "ev": "A shorter nose may give a stronger bite" },
+            { "q": "What did a new fox quickly occupy when another fox was shot or trapped?", "key": "empty territory", "alt": ["territory", "the territory", "its territory"], "ex": "Paragraf G: rubah lain segera menempati wilayah yang kosong.", "ev": "another moved in to take over the empty territory" },
+            { "q": "Where are householders advised to keep small pets?", "key": "strong cages", "alt": ["cages", "in cages"], "ex": "Paragraf G: hewan peliharaan kecil sebaiknya ditaruh di kandang yang kuat.", "ev": "keeping small pets in strong cages" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Price of Colour",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Anyone can now buy a purple shirt for the price of a sandwich. This would have astonished a citizen of ancient Rome, where purple cloth was so expensive that it became a mark of the highest rank, and rulers passed laws to limit who could wear it. The dye came from the bodies of certain sea snails found in the Mediterranean, and thousands of them were needed to colour a single garment. Heaps of crushed shells can still be found near the ancient workshops, which were kept well away from the better parts of town because the process smelled so bad.",
+        "Before going further, it is worth separating two words that are often confused. A dye dissolves in liquid and passes into the fibres of a cloth, so that the colour becomes part of the material. A pigment does not dissolve. It is a powder of tiny solid particles, which has to be mixed with something sticky, such as oil or egg, so that it will stay on a surface. This is why painters and clothmakers, though both were hunting for bright and lasting colours, usually bought from different merchants and guarded different secrets.",
+        "Some of those secrets were extremely valuable. When the Spanish arrived in Mexico in the sixteenth century, they found markets selling a red dye far stronger than any known in Europe. It was made from cochineal, small insects that feed on a type of cactus. The dried insects became one of the most profitable goods shipped across the Atlantic. For a long time, foreign buyers were unsure whether they were looking at an animal, a seed or a berry, and Spain, which wished to protect its monopoly, was in no hurry to explain.",
+        "Blue had its own story. The best-known blue dye, indigo, can be obtained from several plants, which explains why people in Asia, Africa and the Americas were all using it long before they were in contact with one another. The method is curious. The leaves are soaked until they ferment, and cloth that is dipped in the resulting liquid comes out a yellowish green. Only when it meets the air does it slowly turn blue. By the nineteenth century, India was growing the crop on a huge scale for European factories, often under conditions that were deeply unfair to the farmers, some of whom rose in revolt in 1859.",
+        "The world of natural colour was overturned by a teenager. In 1856 William Perkin, an eighteen-year-old chemistry student in London, was trying to make quinine, a medicine for malaria, from a substance found in coal tar. He failed. While cleaning out his glassware, however, he saw that the dark waste stained a cloth a brilliant purple, and that the colour did not wash out. He left college, opened a factory with help from his father, and called his product mauve. It became fashionable within a few years, and made its inventor a wealthy man.",
+        "Others were quick to follow. German firms employed teams of trained chemists, and by the end of the century they were able to produce artificial versions of both the red dye taken from the madder root and, after nearly two decades of effort, indigo. The consequences for growers were severe. Fields in southern France and in India that had supplied the dyers of Europe lost most of their value in a very short time. The benefits reached far beyond fashion, though. Several of the companies that began with dyes used the same knowledge to develop medicines, and some of their names are still found on boxes in every chemist's shop.",
+        "New colours brought new dangers. A bright green containing arsenic was popular in the nineteenth century for wallpaper, artificial flowers and even sweets, and doctors eventually linked it to illness in both workers and customers. Modern products are tested more carefully, but the search for perfect colours goes on. In 2009 a research group in the United States, which was looking for materials for use in electronics, took a sample out of a furnace and found that it had turned an intense blue. Like Perkin, they had been trying to make something else."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "an explanation of why colour needs a sticky substance in order to be used in painting", "key": "B", "ex": "Paragraf B menjelaskan pigmen tidak larut sehingga harus dicampur minyak atau telur agar menempel.", "ev": "has to be mixed with something sticky, such as oil or egg, so that it will stay on a surface" },
+            { "q": "a reference to an industry that grew out of the manufacture of dyes", "key": "F", "ex": "Perusahaan pewarna memakai pengetahuannya untuk mengembangkan obat.", "ev": "Several of the companies that began with dyes used the same knowledge to develop medicines" },
+            { "q": "a mention of legal controls on the use of a colour", "key": "A", "ex": "Penguasa Romawi membatasi lewat hukum siapa yang boleh memakai ungu.", "ev": "rulers passed laws to limit who could wear it" },
+            { "q": "an example of buyers not knowing what a dye was made from", "key": "C", "ex": "Pembeli asing tidak tahu apakah cochineal itu hewan, biji, atau buah beri.", "ev": "foreign buyers were unsure whether they were looking at an animal, a seed or a berry" },
+            { "q": "a reason why the same dye was used by peoples who had never met", "key": "D", "ex": "Indigo dapat diperoleh dari beberapa tumbuhan, jadi dipakai di berbagai benua secara terpisah.", "ev": "can be obtained from several plants, which explains why people in Asia, Africa and the Americas were all using it" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of colouring materials below. Match each statement with the correct material, A–F.",
+          "options": [["A", "Roman purple"], ["B", "cochineal"], ["C", "indigo"], ["D", "mauve"], ["E", "arsenic green"], ["F", "the blue found in 2009"]],
+          "items": [
+            { "q": "It changes colour when it comes into contact with air.", "key": "C", "ex": "Kain yang dicelup indigo keluar hijau kekuningan lalu membiru setelah terkena udara.", "ev": "Only when it meets the air does it slowly turn blue." },
+            { "q": "It was discovered by someone who was attempting to make a medicine.", "key": "D", "ex": "Perkin sedang mencoba membuat kina (obat malaria) ketika menemukan mauve. Biru 2009 ditemukan saat mencari bahan elektronik.", "ev": "was trying to make quinine, a medicine for malaria" },
+            { "q": "It was used in products that people ate.", "key": "E", "ex": "Hijau berarsenik dipakai bahkan pada permen.", "ev": "was popular in the nineteenth century for wallpaper, artificial flowers and even sweets" },
+            { "q": "It was produced in places that were some distance from wealthy districts.", "key": "A", "ex": "Bengkel ungu dijauhkan dari kawasan kota yang bagus karena baunya.", "ev": "kept well away from the better parts of town because the process smelled so bad" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "From natural to artificial colour",
+          "limit": 1,
+          "items": [
+            { "q": "Perkin noticed that the waste from a failed experiment left a lasting purple stain on a ____.", "key": "cloth", "ex": "Limbah gelap itu mewarnai kain menjadi ungu cemerlang dan tidak luntur.", "ev": "the dark waste stained a cloth a brilliant purple" },
+            { "q": "He set up a ____ with his father's support and became rich.", "key": "factory", "ex": "Perkin berhenti kuliah dan membuka pabrik dengan bantuan ayahnya.", "ev": "opened a factory with help from his father" },
+            { "q": "Later in the century, German ____ created artificial forms of a red dye and of indigo.", "key": "firms", "alt": ["chemists", "companies"], "ex": "Perusahaan Jerman, melalui tim ahli kimianya, membuat versi buatan pewarna madder dan indigo.", "ev": "German firms employed teams of trained chemists" },
+            { "q": "As a result, ____ in France and India who had supplied natural dyes suffered heavy losses.", "key": "growers", "ex": "Akibatnya berat bagi para petani penanam karena nilai ladang mereka jatuh.", "ev": "The consequences for growers were severe." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Exactly Is So Funny?",
+      "topic": "science",
+      "paragraphs": [
+        "Few subjects are less amusing than the theory of humour. The American writer who compared analysing a joke to dissecting a frog, a process in which the frog dies, has been quoted by almost everybody who has written about it since. Yet the subject deserves better than an apology. Laughter is found in every human society ever described, it appears in babies before they can speak, and it takes up a surprising share of our conversation. Something so widespread and so apparently useless ought to make a biologist curious. That it has so often been left to philosophers and comedians says more about academic snobbery than about the importance of the question.",
+        "The oldest explanation is also the least flattering. For Plato, and later for the English philosopher Thomas Hobbes, we laugh because we suddenly feel superior to somebody else: the man who slips on the ice, the politician who forgets his speech. No one who has been to school will deny that such laughter exists. As a general account, however, it will not do. It has nothing to say about puns, which make no one look foolish except perhaps the speaker, and it cannot explain why we laugh, often with real affection, at ourselves.",
+        "A second school, associated with Immanuel Kant among others, puts the emphasis on surprise. A joke leads us confidently towards one conclusion and then delivers another. This idea of incongruity, a clash between what we expect and what we get, is the one that most researchers now take as their starting point, and rightly so. But it is only a starting point. If I open my fridge and find my shoes inside, my expectations have certainly been upset, but I am more likely to worry about my memory than to laugh. Clashes of this kind are everywhere. The great majority of them are merely puzzling, and some are terrifying.",
+        "What is missing? One promising suggestion, put forward in 2010 by the psychologists Peter McGraw and Caleb Warren, is that a thing is funny when it breaks a rule and at the same time seems harmless. Tickling is a mock attack by someone we trust. A rude remark is hilarious from an old friend, and an insult from a stranger. The theory also accounts for the role of distance: a disaster that is still too painful to mention today may be the subject of comedy in twenty years, whereas a very small misfortune is funniest while it is fresh. I find this more convincing than its rivals, though I notice that 'harmless' is doing a great deal of work. Two people in the same audience can disagree completely about whether a joke is safe, and the theory tells us only that they will react differently, not which of them has judged correctly.",
+        "All of these accounts share an assumption, which is that laughter is a response to something funny. In the 1990s the psychologist Robert Provine decided to test this in the simplest possible way, by listening. He and his students recorded what people had said immediately before others laughed, in shopping centres, on pavements and at parties. Only a small minority of the remarks were anything like a joke. Most were phrases such as 'I'll see you later' or 'Are you sure?' Provine also reported that people were about thirty times more likely to laugh in company than when they were alone. Laughter, it seems, is less a verdict on what has been said than a signal about the relationship between the people in the room.",
+        "This makes better sense of the biology. Apes make a panting sound when they play, and even rats, when tickled, produce high-pitched chirps which human ears cannot detect without special equipment. In such animals the message is presumably something like 'this is only a game'. If our own laughter has its roots here, then the joke is a late arrival, a clever device for setting off a reaction that existed long before there were words. We did not begin to laugh because someone invented comedy. Comedy was invented because we already laughed.",
+        "Where does that leave the unfortunate frog? I do not believe that a single formula for humour will ever be found, and I am wary of the companies which claim that their software can now predict what an audience will enjoy. A program can learn the pattern of a pun. What it cannot do is belong to the group, know who is nervous this evening, and sense that the moment has come to be silly. That is not a mystical claim about the human spirit. It follows directly from what the research shows: much of what we call a sense of humour is really a sense of other people."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What point does the writer make about humour in the first paragraph?", "options": [["A", "It cannot be studied without being destroyed."], ["B", "It has been unfairly neglected by scientists."], ["C", "It is more important to babies than to adults."], ["D", "It is best understood by comedians."]], "key": "B", "ex": "Penulis menilai humor pantas diteliti ahli biologi dan menyalahkan kesombongan akademik. A adalah kiasan katak yang justru ia tolak sebagai alasan.", "ev": "That it has so often been left to philosophers and comedians says more about academic snobbery than about the importance of the question." },
+            { "q": "The writer mentions finding shoes in a fridge in order to show that", "options": [["A", "people often laugh when they are worried."], ["B", "forgetful people have a better sense of humour."], ["C", "jokes work best when they describe ordinary objects."], ["D", "something unexpected is not necessarily amusing."]], "key": "D", "ex": "Sepatu di kulkas mengejutkan tetapi lebih memicu kekhawatiran daripada tawa, jadi kejutan saja tidak cukup.", "ev": "my expectations have certainly been upset, but I am more likely to worry about my memory than to laugh" },
+            { "q": "What weakness does the writer see in McGraw and Warren's theory?", "options": [["A", "It does not settle who is right when people disagree about a joke."], ["B", "It ignores the effect of time on our sense of humour."], ["C", "It applies only to jokes between friends."], ["D", "It is based on a very small number of examples."]], "key": "A", "ex": "Teori itu hanya mengatakan dua orang akan bereaksi berbeda, bukan siapa yang benar. Pengaruh waktu justru dijelaskan oleh teori ini.", "ev": "the theory tells us only that they will react differently, not which of them has judged correctly" },
+            { "q": "What did Provine's research suggest about laughter?", "options": [["A", "It is more common in public than at home."], ["B", "It is usually caused by a well-told joke."], ["C", "It is mainly a form of social communication."], ["D", "It is often used to hide embarrassment."]], "key": "C", "ex": "Tawa lebih merupakan sinyal hubungan antarorang daripada penilaian atas ucapan. Perbandingannya adalah bersama orang lain dan sendirian, bukan di tempat umum dan di rumah.", "ev": "Laughter, it seems, is less a verdict on what has been said than a signal about the relationship between the people in the room." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "The theory of superiority fails to explain every type of laughter.", "key": "YES", "ex": "Menurut penulis teori ini tidak memadai sebagai penjelasan umum karena gagal menjelaskan permainan kata.", "ev": "As a general account, however, it will not do." },
+            { "q": "Puns are the least successful type of joke.", "key": "NOT GIVEN", "ex": "Permainan kata hanya dijadikan contoh yang tak terjelaskan; mutunya dibanding lelucon lain tidak dinilai.", "ev": "It has nothing to say about puns, which make no one look foolish except perhaps the speaker" },
+            { "q": "Researchers are wrong to base their work on the idea of incongruity.", "key": "NO", "ex": "Penulis menulis 'and rightly so', artinya setuju dengan titik awal tersebut meski belum lengkap.", "ev": "is the one that most researchers now take as their starting point, and rightly so" },
+            { "q": "Laughter existed before people began to make jokes.", "key": "YES", "ex": "Lelucon adalah pendatang baru yang memicu reaksi yang sudah ada sebelum bahasa.", "ev": "Comedy was invented because we already laughed." },
+            { "q": "Computers will eventually be able to judge what an audience will find funny.", "key": "NO", "ex": "Penulis ragu terhadap klaim itu dan menyatakan program tidak bisa menjadi bagian kelompok atau merasakan momen yang tepat.", "ev": "I am wary of the companies which claim that their software can now predict what an audience will enjoy" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Theories of humour",
+          "limit": 1,
+          "items": [
+            { "q": "According to Plato and Hobbes, people laugh when they feel ____ to others.", "key": "superior", "ex": "Teori tertua: kita tertawa karena tiba-tiba merasa lebih unggul.", "ev": "we laugh because we suddenly feel superior to somebody else" },
+            { "q": "Kant and others stressed the importance of ____, as a joke does not end in the way we predict.", "key": "surprise", "alt": ["incongruity"], "ex": "Aliran kedua menekankan kejutan: lelucon mengarah ke satu simpulan lalu memberi yang lain.", "ev": "puts the emphasis on surprise" },
+            { "q": "McGraw and Warren believe that something is funny if it breaks a ____ but does no damage.", "key": "rule", "ex": "Sesuatu lucu bila melanggar aturan sekaligus tampak tidak berbahaya.", "ev": "a thing is funny when it breaks a rule and at the same time seems harmless" },
+            { "q": "Their theory also shows why a ____ may become a suitable subject for comedy only after many years.", "key": "disaster", "ex": "Bencana yang hari ini terlalu menyakitkan bisa menjadi bahan komedi dua puluh tahun kemudian.", "ev": "a disaster that is still too painful to mention today may be the subject of comedy in twenty years" },
+            { "q": "In animals, sounds similar to laughter are heard during ____.", "key": "play", "alt": ["tickling"], "ex": "Kera mengeluarkan suara terengah saat bermain, dengan pesan 'ini hanya permainan'.", "ev": "Apes make a panting sound when they play" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Teachers and class sizes in four regions",
+      "prompt": "The table below shows the number of primary school teachers and the average class size in four regions of one country in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "table",
+        "title": "Primary school teachers and average class size, 2010 and 2020",
+        "headers": ["Region", "Teachers 2010", "Teachers 2020", "Pupils per class 2010", "Pupils per class 2020"],
+        "rows": [
+          ["North", "42,000", "48,000", "26", "22"],
+          ["East", "35,000", "36,000", "24", "24"],
+          ["South", "51,000", "44,000", "25", "30"],
+          ["West", "18,000", "27,000", "31", "23"]
+        ]
+      },
+      "sampleAnswer": "The table gives information about how many primary teachers worked in four regions of a country, and how large their classes were on average, in 2010 and 2020.\n\nOverall, the regions in which the number of teachers rose noticeably saw their classes become smaller, whereas the only region that lost teachers experienced the opposite. The West underwent the greatest change.\n\nIn 2010, the West had by far the fewest teachers, at 18,000, and also the most crowded classrooms, with 31 pupils in each. Ten years later its workforce had grown by half to 27,000, and the average class had fallen to 23. A similar but less dramatic pattern can be seen in the North, where 6,000 additional teachers were accompanied by a drop from 26 to 22 pupils, the lowest figure in the table.\n\nThe South moved in the other direction. Although it employed the most teachers in 2010, at 51,000, this number had declined to 44,000 by 2020, leaving it behind the North. Over the same period, its classes grew from 25 pupils to 30, making them the largest of all. Figures for the East, meanwhile, were almost unchanged, with around 35,000 teachers and a constant 24 pupils per class.",
+      "sampleNotes": "Task Achievement: ikhtisar menangkap hubungan utama (guru bertambah, kelas mengecil) dan data pendukung akurat. Coherence & Cohesion: wilayah dikelompokkan menurut arah perubahan, bukan dibaca baris demi baris. Lexical Resource: 'by far the fewest', 'grown by half', 'accompanied by a drop'. Grammar: past simple dan past perfect dipakai tepat untuk membandingkan dua tahun."
+    },
+    "task2": {
+      "title": "Prison and rehabilitation",
+      "essayType": "Discuss both views and give your opinion",
+      "prompt": "Some people believe that the best way to deal with criminals is to send them to prison for a long time. Others think that education and job training are more effective in reducing crime.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "When a serious crime is reported, many people demand a long sentence, while others ask what will happen when the offender is eventually released. Both reactions are understandable, but I believe that training and education do more to keep society safe in most cases.\n\nThose who favour long sentences usually make two points. Firstly, a person who is locked up cannot rob another house or attack another victim, so the public is protected for as long as the sentence lasts. Secondly, a severe punishment sends a message. Victims feel that the harm done to them has been recognised, and others who might be tempted to break the law may think again. For violent and dangerous offenders, these arguments are difficult to reject.\n\nThe case for rehabilitation starts from a simple fact: nearly all prisoners come out one day. If somebody spends eight years in a cell and leaves with no qualifications, no savings and no contacts except other criminals, it would hardly be surprising if he returned to his old life. By contrast, a man who has learned to repair engines or to read properly has a realistic alternative. Work provides not only an income but also a routine and a reason to stay out of trouble. Such programmes cost money, yet they are likely to be cheaper than keeping the same person in prison again and again.\n\nIn my opinion, the two approaches should not be seen as opposites. Prison is necessary for those who are a danger to others, but the time spent there ought to be used for preparation rather than simply for waiting. For people who have committed minor offences, training combined with community work would often be a better choice than prison.\n\nTo conclude, although long sentences offer protection and a sense of justice, they only postpone the problem unless offenders are given the chance to change.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas seimbang dan pendapat pribadi jelas sejak pembuka sampai penutup. Coherence & Cohesion: tiap paragraf punya fungsi tersendiri, dengan penanda alami seperti 'By contrast' dan 'In my opinion'. Lexical Resource: kosakata topik tepat ('offenders', 'a severe punishment', 'minor offences'). Grammar: pengandaian, klausa relatif, dan struktur 'not only … but also' digunakan luwes dan akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your neighbourhood", "questions": ["How long have you lived in your neighbourhood?", "What do you like about it?", "Do you know many of your neighbours?", "Is there anything you'd like to change about the area?"] },
+        { "topic": "Colours", "questions": ["What's your favourite colour?", "Do you prefer to wear bright or dark colours?", "What colour are the walls in your home?", "Did you like the same colours when you were a child?"] },
+        { "topic": "Laughing", "questions": ["What kinds of things make you laugh?", "Do you enjoy watching comedies?", "Are you good at telling jokes?", "Who is the funniest person you know?"] }
+      ],
+      "modelAnswer": "Do you know many of your neighbours?\nI know the people on my floor quite well, because our children play together in the corridor. The rest I only recognise from the lift, to be honest. We nod at each other and complain about the weather, but I couldn't tell you their names.\n\nAre you good at telling jokes?\nNo, I'm hopeless. I either forget the ending or I start laughing before I get there, which ruins it for everybody. My sister, on the other hand, can make a whole table laugh just by describing her journey to work."
+    },
+    "part2": {
+      "promptText": "Describe a quiet place that you like to go to.",
+      "points": ["where it is", "how you found it", "what you do there", "and explain why you like this quiet place"],
+      "modelAnswer": "The place I'm going to describe is a small garden behind the old post office in my city. You'd never guess that it's there. There's a narrow passage between two shops, and at the end you come out into this square with four big trees, a few benches and a little stone fountain that hasn't worked for years.\n\nI found it completely by accident. It was about three years ago, when I'd just started working in the centre. I was looking for somewhere to make a phone call, because the street was so noisy that I couldn't hear a word. So I went down the passage and there it was. I remember thinking that somebody had turned the volume down.\n\nI go there two or three times a week now, normally at lunchtime. I'll take a sandwich and a book, although quite often I don't read at all. I just sit and watch the pigeons. There's an old man who comes to feed them, and we've got into the habit of saying hello, but we've never had a proper conversation. I rather like that.\n\nAs for why it means so much to me, I suppose it's the contrast. My office is open-plan, with thirty people on the phone, and by midday my head is absolutely full. Twenty minutes in the garden is enough to empty it again. It isn't silent, exactly. You can hear the traffic, but it sounds a long way off, as if it's got nothing to do with you. I've only told two friends about it, because if everybody knew, it wouldn't be quiet any more. So I probably shouldn't have told you, either!"
+    },
+    "part3": {
+      "topic": "Noise and quiet in modern life",
+      "questions": ["Why do some people find it difficult to be in a silent place?", "Is it harder to find peace and quiet in cities now than it was in the past?", "What kinds of noise annoy people the most?", "Should there be stricter rules about noise at night?", "Do you think that people work better in silence or with some background sound?", "How might cities be designed so that they are less noisy?"],
+      "modelAnswer": "Why do some people find it difficult to be in a silent place?\nI think it's mostly a question of habit. If you've grown up with the television on all day, silence feels as though something's wrong. And also, when it's quiet you're left alone with your own thoughts, and that isn't always comfortable. You start remembering the things you haven't done. So people put on some music, not really to listen to it, but to keep themselves company.\n\nShould there be stricter rules about noise at night?\nIn residential areas, yes, I'd support that. Sleep affects everything, your health, your work, your temper. But I'd be careful about it, because a city needs some life in the evening as well. If you closed every café at nine o'clock, it would be peaceful but rather sad. Perhaps the answer is to have different rules for different districts, so that people know what to expect when they move in."
+    }
+  }
+}

@@ -16,7 +16,7 @@
     "Memahami perubahan makna pada stop, remember, forget, try"
   ],
   "content": {
-    "explanationId": "Ketika dua kata kerja berurutan dalam bahasa Inggris, kata kerja kedua harus berbentuk **gerund** (verb-ing: swimming, reading) atau **infinitive** (to + verb: to swim, to read). Bahasa Indonesia cukup berkata 'Saya suka berenang' atau 'Saya ingin berenang' tanpa perubahan bentuk, sehingga penutur Indonesia sering menulis 'I want go' atau 'I enjoy to swim'. Keduanya salah.\n\nBentuk mana yang dipakai ditentukan oleh **kata kerja pertama**. Beberapa kata kerja selalu diikuti gerund, misalnya **enjoy, finish, avoid, mind, suggest, consider, keep, practise, admit, deny**: 'I enjoy cooking.' 'She avoided answering.' Kata kerja lain selalu diikuti infinitive, misalnya **want, need, decide, plan, hope, agree, refuse, promise, learn, expect, afford**: 'I decided to study abroad.' 'They can't afford to buy a house.' Ada juga yang bisa diikuti keduanya dengan makna hampir sama: **like, love, hate, prefer, start, begin, continue**: 'It started raining / to rain.'\n\nTiga aturan penting lain:\n- **Setelah preposisi** (in, on, at, about, of, for, without, before, after) selalu gunakan gerund: 'I'm interested **in learning** Japanese.' 'Thank you **for helping** me.' Termasuk frasa 'look forward to' — di sini 'to' adalah preposisi: 'I look forward to **hearing** from you.'\n- **Sebagai subjek kalimat**, gerund lebih umum: '**Learning** a language takes time.'\n- Untuk menyatakan **tujuan** (untuk/agar), gunakan infinitive: 'I went to the library **to borrow** a book.' (bukan 'for borrow').\n\nBeberapa kata kerja **berubah makna**:\n- **stop doing** = berhenti melakukan; **stop to do** = berhenti (dari kegiatan lain) untuk melakukan. 'He stopped smoking' (tidak merokok lagi) vs 'He stopped to smoke' (berhenti sejenak untuk merokok).\n- **remember/forget doing** = ingat/lupa sesuatu yang sudah terjadi; **remember/forget to do** = ingat/lupa melakukan tugas. 'Remember to lock the door.'\n- **try doing** = mencoba sebagai eksperimen; **try to do** = berusaha keras melakukan sesuatu yang sulit.\nDi IELTS Speaking, pola ini sangat sering muncul saat membicarakan hobi dan rencana ('I enjoy...', 'I'm planning to...', 'I'm thinking about...').",
+    "explanationId": "Ketika dua kata kerja berurutan dalam bahasa Inggris, kata kerja kedua biasanya berbentuk **gerund** (verb-ing: swimming, reading) atau **infinitive** (to + verb: to swim, to read). (Pengecualian: setelah modal seperti can, should, dan will, pakai bentuk dasar tanpa 'to': 'I can swim'.) Bahasa Indonesia cukup berkata 'Saya suka berenang' atau 'Saya ingin berenang' tanpa perubahan bentuk, sehingga penutur Indonesia sering menulis 'I want go' atau 'I enjoy to swim'. Keduanya salah.\n\nBentuk mana yang dipakai ditentukan oleh **kata kerja pertama**. Beberapa kata kerja selalu diikuti gerund, misalnya **enjoy, finish, avoid, mind, suggest, consider, keep, practise, admit, deny**: 'I enjoy cooking.' 'She avoided answering.' Kata kerja lain selalu diikuti infinitive, misalnya **want, need, decide, plan, hope, agree, refuse, promise, learn, expect, afford**: 'I decided to study abroad.' 'They can't afford to buy a house.' Ada juga yang bisa diikuti keduanya dengan makna hampir sama: **like, love, hate, prefer, start, begin, continue**: 'It started raining / to rain.'\n\nTiga aturan penting lain:\n- **Setelah preposisi** (in, on, at, about, of, for, without, before, after) selalu gunakan gerund: 'I'm interested **in learning** Japanese.' 'Thank you **for helping** me.' Termasuk frasa 'look forward to' — di sini 'to' adalah preposisi: 'I look forward to **hearing** from you.'\n- **Sebagai subjek kalimat**, gerund lebih umum: '**Learning** a language takes time.'\n- Untuk menyatakan **tujuan** (untuk/agar), gunakan infinitive: 'I went to the library **to borrow** a book.' (bukan 'for borrow').\n\nBeberapa kata kerja **berubah makna**:\n- **stop doing** = berhenti melakukan; **stop to do** = berhenti (dari kegiatan lain) untuk melakukan. 'He stopped smoking' (tidak merokok lagi) vs 'He stopped to smoke' (berhenti sejenak untuk merokok).\n- **remember/forget doing** = ingat/lupa sesuatu yang sudah terjadi; **remember/forget to do** = ingat/lupa melakukan tugas. 'Remember to lock the door.'\n- **try doing** = mencoba sebagai eksperimen; **try to do** = berusaha keras melakukan sesuatu yang sulit.\nDi IELTS Speaking, pola ini sangat sering muncul saat membicarakan hobi dan rencana ('I enjoy...', 'I'm planning to...', 'I'm thinking about...').",
     "coreConcept": "Verb + gerund (-ing): enjoy, finish, avoid, mind, suggest, consider, keep, practise.\nVerb + infinitive (to + verb): want, need, decide, plan, hope, agree, refuse, afford, learn.\nVerb + both (similar meaning): like, love, hate, prefer, start, begin, continue.\n- Preposition + gerund: interested in learning, look forward to meeting.\n- Gerund as subject: Swimming is good exercise.\n- Purpose = to + verb: I came here to study (NOT for study).\n- Meaning changes: stop / remember / forget / try + -ing vs + to.",
     "examples": [
       {
@@ -191,7 +191,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "____ (exercise) regularly can reduce stress.",
-        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat. Tulis SATU kata."
       },
       "answerKey": "Exercising",
       "acceptedAnswers": ["exercising"],
@@ -208,7 +208,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Many students go abroad to get a better education.",
-      "acceptedAnswers": ["Many students go abroad to get a better education"],
+      "acceptedAnswers": ["Many students go abroad to get a better education", "Many students go abroad in order to get a better education."],
       "explanation": "Untuk menyatakan tujuan, gunakan 'to + verb', bukan 'for + verb'.",
       "topics": ["education"],
       "estimatedSeconds": 30
@@ -241,6 +241,52 @@
       "explanation": "'Remember to do' dipakai untuk tugas yang harus dilakukan di masa depan.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the correct option: \"... so she stopped ____ to him.\"",
+        "context": "Rina was walking home. She saw an old friend, so she stopped ____ to him."
+      },
+      "options": [
+        { "id": "A", "text": "to talk" },
+        { "id": "B", "text": "talking" },
+        { "id": "C", "text": "talk" },
+        { "id": "D", "text": "for talk" }
+      ],
+      "answerKey": "A",
+      "explanation": "Rina berhenti berjalan dengan tujuan mengobrol, jadi 'stopped to talk'. 'Stopped talking' (B) berarti ia berhenti mengobrol, kebalikan dari cerita. C tidak punya 'to', dan D memakai 'for' + bentuk dasar, yang salah untuk menyatakan tujuan.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"She is thinking about to change her job.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "She is thinking about changing her job.",
+      "acceptedAnswers": ["She is thinking about changing jobs.", "She's thinking about changing her job.", "She is thinking of changing her job."],
+      "explanation": "'About' adalah preposisi, jadi kata kerja sesudahnya berbentuk -ing: 'about changing'. 'About to change' memang ada ('She is about to change'), tetapi artinya 'akan segera', dan tidak dipakai setelah 'thinking'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-004-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the second sentence so it means the same: \"He did not answer my question on purpose.\" → \"He avoided ____ my question.\"",
+        "instructions": "Tulis satu kata (bentuk dari 'answer')."
+      },
+      "answerKey": "answering",
+      "explanation": "'Avoid' selalu diikuti gerund, jadi 'avoided answering'. 'To answer' salah karena 'avoid' tidak masuk kelompok 'want/decide/plan' yang diikuti infinitive. Kata 'not' tidak perlu diulang karena 'avoid' sudah berarti menghindari.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
     }
   ]
 }

@@ -208,7 +208,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "In the meeting, we discussed the new timetable.",
-      "acceptedAnswers": ["In the meeting we discussed the new timetable.", "In the meeting, we discussed the new timetable"],
+      "acceptedAnswers": ["In the meeting we discussed the new timetable.", "In the meeting, we discussed the new timetable", "In the meeting, we talked about the new timetable.", "In the meeting we talked about the new timetable."],
       "explanation": "'Discuss' langsung diikuti objek tanpa 'about'.",
       "topics": ["education"],
       "estimatedSeconds": 30
@@ -256,6 +256,45 @@
       "explanation": "Sebelum noun 'problems' dibutuhkan adjective: 'economic', bukan noun 'economy'.",
       "topics": ["economy-business"],
       "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-GRAM-003-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Combine into one sentence: \"Dr Hartono has written three books. He teaches at our university.\"",
+        "instructions": "Mulai dengan 'Dr Hartono, who…'. Letakkan informasi tentang mengajar di dalam relative clause dan perhatikan komanya."
+      },
+      "answerKey": "Dr Hartono, who teaches at our university, has written three books.",
+      "explanation": "Nama orang sudah jelas, jadi informasinya hanya tambahan → non-defining clause dengan koma di KEDUA sisi. 'He' dihapus karena sudah digantikan 'who'. Jangan lupa koma kedua sebelum 'has'.",
+      "topics": ["education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-GRAM-003-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The museum's new campaign was surprisingly ____ (SUCCEED): visitor numbers doubled within a month.",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "successful",
+      "explanation": "Setelah 'was' + adverb 'surprisingly' dibutuhkan adjective → 'successful'. 'Success' adalah noun, sedangkan 'successfully' adalah adverb yang menjelaskan verb, misalnya 'was successfully launched'.",
+      "topics": ["media"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-GRAM-003-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix TWO errors: \"The project, that is funded by the city, focuses in clean water.\"",
+        "instructions": "Tulis ulang seluruh kalimat; ganti HANYA dua kata yang salah."
+      },
+      "answerKey": "The project, which is funded by the city, focuses on clean water.",
+      "explanation": "(1) Klausa dengan koma adalah non-defining, jadi 'that' harus menjadi 'which'. (2) Collocation yang benar adalah 'focus on', bukan 'focus in'.",
+      "topics": ["environment", "government-law"],
+      "estimatedSeconds": 60
     }
   ]
 }

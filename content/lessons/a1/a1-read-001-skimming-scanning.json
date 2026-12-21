@@ -229,6 +229,56 @@
       "explanation": "Urutan scanning: baca pertanyaan → garis bawahi kata kunci → temukan kata kunci di teks → baca kalimat itu dengan teliti.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-READ-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Skim the text. What is its main purpose?",
+        "context": "LAKESIDE LIBRARY — SUMMER READING CLUB\nThe club is for children aged 7 to 12. It meets every Wednesday from 3 pm to 4.30 pm. The club is free, but parents must register online before 25 June. Each child who reads six books gets a certificate and a small prize."
+      },
+      "options": [
+        { "id": "A", "text": "To ask people to give old books to the library" },
+        { "id": "B", "text": "To explain how to read books online" },
+        { "id": "C", "text": "To tell parents about an activity for their children" },
+        { "id": "D", "text": "To sell children's books" }
+      ],
+      "answerKey": "C",
+      "explanation": "Judul 'SUMMER READING CLUB' dan kalimat pertama menunjukkan tujuan utamanya: memberi tahu orang tua tentang kegiatan untuk anak. A dan D tidak disebut sama sekali. B hanya mengambil kata 'online' dari teks, padahal yang dilakukan online adalah pendaftaran, bukan membaca buku.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-READ-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: Parents have to pay when their child joins the club.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN.",
+        "context": "LAKESIDE LIBRARY — SUMMER READING CLUB\nThe club is for children aged 7 to 12. It meets every Wednesday from 3 pm to 4.30 pm. The club is free, but parents must register online before 25 June. Each child who reads six books gets a certificate and a small prize."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Scan kata yang berhubungan dengan 'pay': teks berkata 'The club is free' (gratis), kebalikan dari pernyataan → FALSE. Bukan NOT GIVEN, karena teks memang membahas biayanya. Yang wajib dilakukan orang tua adalah mendaftar, bukan membayar.",
+      "evidence": "The club is free, but parents must register online before 25 June.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-READ-001-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "How many books must a child finish to receive a certificate?",
+        "instructions": "Tulis angka saja.",
+        "context": "LAKESIDE LIBRARY — SUMMER READING CLUB\nThe club is for children aged 7 to 12. It meets every Wednesday from 3 pm to 4.30 pm. The club is free, but parents must register online before 25 June. Each child who reads six books gets a certificate and a small prize."
+      },
+      "answerKey": "6",
+      "acceptedAnswers": ["six", "6 books", "six books"],
+      "explanation": "'Finish' dan 'receive' adalah paraphrase dari 'reads' dan 'gets': 'Each child who reads six books gets a certificate'. Angka lain adalah jebakan: 7 dan 12 adalah umur, 25 adalah tanggal batas pendaftaran.",
+      "evidence": "Each child who reads six books gets a certificate and a small prize.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
     }
   ]
 }

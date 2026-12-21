@@ -239,6 +239,57 @@
       "explanation": "Lesson menganjurkan 1-2 detail terpilih yang dikembangkan, bukan kronologi panjang yang tidak penting.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-SPEAK-002-Q8",
+      "type": "ORDERING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Put these parts of a Part 2 answer in the most effective order (context → key moment → development → reflection). Write the letters in order, e.g. A, B, C, D.",
+        "context": "A. Looking back, that evening taught me to accept help more easily.\nB. The main thing I remember is the moment all the lights went out halfway through my talk.\nC. I'd like to tell you about the first presentation I gave at work, about three years ago.\nD. I just froze, until a colleague switched on her phone torch and told me to carry on."
+      },
+      "answerKey": "C-B-D-A",
+      "acceptedAnswers": [
+        "CBDA",
+        "C, B, D, A",
+        "C B D A"
+      ],
+      "explanation": "C memberi konteks, B menonjolkan satu momen kunci, D mengembangkan momen itu (reaksi dan bantuan rekan), dan A menutup dengan refleksi. 'That evening' dan 'accept help' di A baru jelas setelah D, jadi A harus terakhir.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "ENR-SPEAK-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which wrap-up best completes this Part 3 answer?",
+        "context": "Examiner: Should children learn to cook at school?\nCandidate: Yes, I think so. A lot of parents get home too late to teach them, so school may be the only place they ever pick it up. My cousin learned to make soup in class, and now he cooks for the whole family. ____"
+      },
+      "options": [
+        { "id": "A", "text": "So overall, I'd say it's less about recipes than about giving children some independence." },
+        { "id": "B", "text": "In conclusion, firstly, cooking is a good subject." },
+        { "id": "C", "text": "And my cousin is also good at swimming, by the way." },
+        { "id": "D", "text": "Yeah, so that's all I can say." }
+      ],
+      "answerKey": "A",
+      "explanation": "A kembali ke pertanyaan dan merangkum contoh menjadi satu gagasan (kemandirian) dengan bahasa lisan yang alami. B memakai penanda esai yang kacau, C melebar dari topik, dan D membuat jawaban menggantung.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-SPEAK-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Living in a big city is exciting and full of opportunity. The other ____ of it, though, is that you hardly know your neighbours.",
+        "instructions": "Isi dengan satu kata untuk melengkapi signpost kontras."
+      },
+      "answerKey": "side",
+      "wordLimit": 1,
+      "explanation": "'The other side of it is…' adalah signpost lisan untuk memperkenalkan sisi yang berlawanan. 'On the other hand' bermakna mirip, tetapi pola 'the other hand of it' tidak ada.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
     }
   ]
 }

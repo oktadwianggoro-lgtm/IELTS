@@ -183,7 +183,7 @@
         { "id": "D", "text": "To show that nature tourism creates well-paid jobs." }
       ],
       "answerKey": "B",
-      "explanation": "Penulis menerima argumen ekologis tetapi membantah janji ekonomi, lalu menyarankan keduanya dipisahkan ('treat the two arguments separately'). A terlalu ekstrem, C dan D bertentangan dengan teks.",
+      "explanation": "Penulis menerima argumen ekologis tetapi membantah janji ekonomi, lalu menyarankan keduanya dipisahkan ('treat the two arguments separately'). A terlalu ekstrem ('None of this means rewilding lacks value'). C bukan tujuan paragraf: 'high-profile cases' hanya disinggung, tidak dideskripsikan. D bertentangan dengan 'seasonal and poorly paid'.",
       "topics": ["environment"],
       "estimatedSeconds": 60
     },
@@ -247,6 +247,55 @@
       "explanation": "Teks secara eksplisit menyatakan hal ini 'far less clear'. Menyimpulkan bahwa kebijakan berhasil menjangkau kelompok berpenghasilan rendah adalah inferensi berlebihan → NOT GIVEN.",
       "topics": ["society-culture"],
       "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-READ-001-Q9",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The idea that open-plan offices encourage conversation sounds reasonable at first.",
+        "context": "Open-plan offices are routinely defended on the grounds that removing walls encourages colleagues to talk. The argument has an intuitive appeal, and the savings on floor space are real enough. Yet when two firms took part in a trial of the layout, face-to-face conversation fell sharply while email traffic grew. The researchers attribute this to a wish for privacy: people who cannot close a door put on headphones instead. It would be unwise to generalise from two companies. Even so, managers who present such offices as a way of boosting collaboration should, at the very least, be asked to produce their evidence.",
+        "instructions": "YES jika sesuai pendapat penulis, NO jika bertentangan, NOT GIVEN jika penulis tidak berpendapat."
+      },
+      "answerKey": "YES",
+      "evidence": "'The argument has an intuitive appeal'",
+      "explanation": "'Has an intuitive appeal' berarti sekilas masuk akal. Penulis mengakui hal ini (concession) sebelum membantahnya dengan data setelah 'Yet'. Bantahan itu menyangkut kebenaran idenya, bukan kesan awalnya, jadi NO salah.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "C1-READ-001-Q10",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The two firms' results can safely be applied to other companies.",
+        "context": "Open-plan offices are routinely defended on the grounds that removing walls encourages colleagues to talk. The argument has an intuitive appeal, and the savings on floor space are real enough. Yet when two firms took part in a trial of the layout, face-to-face conversation fell sharply while email traffic grew. The researchers attribute this to a wish for privacy: people who cannot close a door put on headphones instead. It would be unwise to generalise from two companies. Even so, managers who present such offices as a way of boosting collaboration should, at the very least, be asked to produce their evidence.",
+        "instructions": "YES jika sesuai pendapat penulis, NO jika bertentangan, NOT GIVEN jika penulis tidak berpendapat."
+      },
+      "answerKey": "NO",
+      "evidence": "'It would be unwise to generalise from two companies.'",
+      "explanation": "'It would be unwise to generalise' bertentangan langsung dengan 'can safely be applied'. Jangan terkecoh oleh 'Even so': penulis tetap menuntut bukti dari para manajer, tetapi tidak menarik kembali peringatannya.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "C1-READ-001-Q11",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "What is the function of the sentence 'It would be unwise to generalise from two companies'?",
+        "context": "Open-plan offices are routinely defended on the grounds that removing walls encourages colleagues to talk. The argument has an intuitive appeal, and the savings on floor space are real enough. Yet when two firms took part in a trial of the layout, face-to-face conversation fell sharply while email traffic grew. The researchers attribute this to a wish for privacy: people who cannot close a door put on headphones instead. It would be unwise to generalise from two companies. Even so, managers who present such offices as a way of boosting collaboration should, at the very least, be asked to produce their evidence."
+      },
+      "options": [
+        { "id": "A", "text": "To reject the researchers' findings altogether" },
+        { "id": "B", "text": "To report the view of the firms' managers" },
+        { "id": "C", "text": "To concede a limitation before returning to the writer's main point" },
+        { "id": "D", "text": "To introduce new evidence in favour of open-plan offices" }
+      ],
+      "answerKey": "C",
+      "explanation": "Kalimat ini mengakui kelemahan bukti, lalu 'Even so' mengembalikan pembaca ke poin utama: klaim kolaborasi perlu dibuktikan. A terlalu kuat karena temuan itu tetap dipakai. Kalimat ini juga suara penulis sendiri (bukan B) dan tidak memuat bukti baru (bukan D).",
+      "topics": ["workplace"],
+      "estimatedSeconds": 70
     }
   ]
 }

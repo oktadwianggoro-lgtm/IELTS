@@ -171,7 +171,7 @@
         "instructions": "Jawab TIDAK LEBIH DARI TIGA KATA."
       },
       "answerKey": "risk of stings",
-      "acceptedAnswers": ["stings", "being stung", "risk of being stung"],
+      "acceptedAnswers": ["stings", "being stung", "risk of being stung", "bee stings", "getting stung"],
       "explanation": "Paragraf D: pengelola sarang yang tidak terlatih bisa membuat tetangga berisiko disengat (\"at risk of stings\").",
       "evidence": "Paragraf D: \"untrained beekeepers can mishandle hives in ways that put neighbours at risk of stings.\"",
       "topics": ["environment"],

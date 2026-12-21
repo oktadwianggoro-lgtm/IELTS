@@ -1,0 +1,401 @@
+{
+  "code": "PAKET-05",
+  "order": 5,
+  "title": "Paket 05 — Hobi, Barang, dan Kebiasaan",
+  "description": "Tes lengkap tingkat dasar tentang kegiatan dan benda di sekitar kita: paduan suara, toko amal, pembuatan kaca, unta, sejarah pos, dan permainan papan.",
+  "tier": "FOUNDATION",
+  "targetBand": "4.0–5.0",
+  "level": "A2",
+  "listening": [
+    {
+      "title": "Joining a choir",
+      "topic": "personal-information",
+      "voices": { "Mark": "m", "Priya": "f" },
+      "script": [
+        ["Mark", "Hello, Greenhill Community Choir. This is Mark."],
+        ["Priya", "Oh, hi. I saw your poster at the bus station, and I'm thinking about joining the choir. Could you tell me a bit about it?"],
+        ["Mark", "Of course! We're always happy to have new singers. We're about forty people at the moment, all ages. Have you sung in a choir before?"],
+        ["Priya", "Only at school, and that was years ago. Is that a problem?"],
+        ["Mark", "Not at all. Half of our members can't even read music. We learn the songs together, just by listening."],
+        ["Priya", "That's a relief. So when do you meet? The poster said Monday evenings."],
+        ["Mark", "Ah, that must be one of our old posters. We used to meet on Mondays, but we changed to Wednesday in the spring, because a lot of people were busy on Mondays."],
+        ["Priya", "Wednesday's fine for me. And is it at Greenhill School?"],
+        ["Mark", "Yes, that's right. We normally sing in the main hall there, but workers are painting it at the moment, so we're in the library until the end of the year. It's on the ground floor, next to the office."],
+        ["Priya", "OK, in the library. What time do you start?"],
+        ["Mark", "The doors open at seven, so people can have a cup of tea and talk. Then we start singing at seven thirty, and we always finish by nine."],
+        ["Priya", "So I should be there for seven thirty. And how much does it cost?"],
+        ["Mark", "It's thirty-five pounds a term for adults. Students pay twenty. Are you a student?"],
+        ["Priya", "No, I finished college last year. I work in a travel agent's now. So thirty-five pounds. That's not bad for a whole term."],
+        ["Mark", "And your first evening is free, so you can see if you like it. Shall I put your name on the list?"],
+        ["Priya", "Yes, please. It's Priya Nayar."],
+        ["Mark", "How do you spell your surname?"],
+        ["Priya", "It's N, A, Y, A, R."],
+        ["Mark", "N, A, Y, A, R. Thank you. And do you know what kind of voice you have? I mean, are you happier singing the high part or the low part?"],
+        ["Priya", "At school they put me with the high voices, but I never liked it. It hurt my throat! I'm much better at the low part."],
+        ["Mark", "Great, I'll write down low. We really need more people for that part, so you'll be very popular."],
+        ["Priya", "That's good to hear! Do I need to bring anything with me? Should I buy a music book?"],
+        ["Mark", "No, don't buy anything. We'll give you all the music, and there's water in the room. Just bring a pencil, because people like to write little notes on their music."],
+        ["Priya", "A pencil. No problem. And do you give concerts?"],
+        ["Mark", "We do two a year. The summer one was in June, in the park. The next one is in December, in the town hall. We've got eight weeks to get ready for it."],
+        ["Priya", "Oh, that sounds exciting. Do people buy tickets?"],
+        ["Mark", "Yes, but we don't keep the money. Last year we gave it to an animal home, and this year it's going to the children's hospital. They need some new beds."],
+        ["Priya", "What a nice idea. My cousin was a patient there once."],
+        ["Mark", "Then you'll have a good reason to sing! Now, how will you get here? There's a bus from the station, but the last one back is at half past eight, I'm afraid."],
+        ["Priya", "Oh, that's too early. I don't drive, but I don't live far away. I'll come by bicycle."],
+        ["Mark", "Good idea. You can leave it inside the school gate, and it'll be quite safe there."],
+        ["Priya", "Perfect. Thanks very much, Mark. I'll see you next week."],
+        ["Mark", "See you then, Priya. Goodbye."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Greenhill Community Choir",
+          "limit": 2,
+          "items": [
+            { "q": "The choir now meets every ____ evening.", "key": "Wednesday", "ex": "Poster lama menulis Senin, tetapi sejak musim semi jadwal pindah ke Rabu.", "ev": "we changed to Wednesday in the spring" },
+            { "q": "Room at Greenhill School until the end of the year: the ____", "key": "library", "ex": "Aula utama sedang dicat, jadi latihan dipindah ke perpustakaan sekolah.", "ev": "we're in the library until the end of the year" },
+            { "q": "Singing begins at ____ p.m.", "key": "7.30", "alt": ["7:30", "seven thirty", "7 30", "19.30", "19:30"], "ex": "Pintu dibuka pukul 7, tetapi latihan menyanyi baru mulai pukul 7.30.", "ev": "Then we start singing at seven thirty" },
+            { "q": "Price for one term: £____", "key": "35", "alt": ["thirty-five", "thirty five"], "ex": "Orang dewasa membayar £35. Harga £20 hanya untuk mahasiswa, dan Priya sudah lulus.", "ev": "It's thirty-five pounds a term for adults." },
+            { "q": "New member's name: Priya ____", "key": "Nayar", "ex": "Priya mengeja nama belakangnya N-A-Y-A-R.", "ev": "It's N, A, Y, A, R." },
+            { "q": "Part she will sing: ____ voice", "key": "low", "ex": "Di sekolah ia ditempatkan di suara tinggi, tetapi ia lebih cocok di suara rendah, dan itulah yang dicatat Mark.", "ev": "Great, I'll write down low." }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What should Priya bring to her first evening?", "key": "pencil", "alt": ["a pencil"], "ex": "Yang perlu dibawa hanya pensil. Lembar musik dan air sudah disediakan.", "ev": "Just bring a pencil" },
+            { "q": "In which month is the next concert?", "key": "December", "alt": ["in December"], "ex": "Konser berikutnya bulan Desember. Juni adalah konser musim panas yang sudah lewat.", "ev": "The next one is in December, in the town hall." },
+            { "q": "Who will get the money from this year's tickets?", "key": "children's hospital", "alt": ["a hospital", "the hospital", "hospital", "childrens hospital"], "ex": "Tahun ini uangnya untuk rumah sakit anak. Penampungan hewan menerima uang tahun lalu.", "ev": "this year it's going to the children's hospital" },
+            { "q": "How will Priya travel to the choir?", "key": "bicycle", "alt": ["by bicycle", "bike", "by bike", "a bicycle"], "ex": "Bus terakhir terlalu awal dan ia tidak menyetir, sehingga ia akan naik sepeda.", "ev": "I'll come by bicycle." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Information for charity shop volunteers",
+      "topic": "workplace",
+      "voices": { "Manager": "f" },
+      "script": [
+        ["Manager", "Good evening, everyone, and thank you for coming. I'm Carol, and I'm the manager of the Open Door charity shop here in Weston Street. It's lovely to see so many people who want to be volunteers. I'm going to tell you a little about the shop, and then about the jobs you can do."],
+        ["Manager", "People give us things that they don't need any more, and we sell them at low prices. Some of you may know our other shop in the city, which sells only furniture. Here we sell mostly clothes, and we have some books and toys as well. All the money we make goes to help people who have nowhere to live. It pays for a warm place to sleep and a hot meal. We've been open for six years now, and last year was our best year ever."],
+        ["Manager", "So, how much time do we need from you? We know that you're busy people. Some volunteers come every day, and that's wonderful, but you don't have to do that. We only ask you to give us one morning or one afternoon a week. That's about four hours. If you can't come one week, please phone me the day before, so that I can find somebody else."],
+        ["Manager", "Now, before you start, there's a short training day next Saturday. You'll learn how to use the till and how to keep safe at work. You don't need to bring any papers with you, and we'll give you lunch. But please wear old clothes, because we'll be moving a lot of boxes and it can be dirty. After the training, we'll give you a blue T-shirt to wear in the shop."],
+        ["Manager", "People often ask me what they get from working here. Well, we can't pay you, of course. But if you see something in the shop that you'd like to buy, you'll get it at half price. We also have a small party every summer. And most of our volunteers tell me that they've made very good friends here."],
+        ["Manager", "Right, let me tell you about the different jobs, so you can think about which one you'd like. First, there's the job of sorting. That means opening the bags that people bring us and deciding what we can sell. This is done in the back room, and there are no customers there. So if you're a bit shy, or you like working quietly, this may be the job for you."],
+        ["Manager", "Next, there's working at the till. You'll take the money and talk to the customers. It isn't difficult, but it gets very busy at lunchtime, and you'll be standing all the time. So please don't choose it if you have a bad back or problems with your legs."],
+        ["Manager", "Then we have the shop window. We change it every two weeks, and we try to make it look different each time. Last month we had a beach, with real sand! We need somebody who enjoys art and has good ideas for this one."],
+        ["Manager", "Another job is driving the van. We go to people's houses and pick up large things, like boxes of books. For this, you need to be at least twenty-five years old, because of our insurance. I'm sorry about that, because I know that some of you are students and can already drive."],
+        ["Manager", "And the last job is our online shop. Sometimes people give us old or unusual things, and we can sell them for more money on the internet. You take photographs of them and write a few words about each one. The good thing is that you can do most of this at home, on your own computer. OK, now, there are some forms on the table by the door. Please write your name and the job that you like best. Does anyone have any questions?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the shop in Weston Street mainly sell?", "options": [["A", "furniture"], ["B", "books"], ["C", "clothes"]], "key": "C", "ex": "Toko ini terutama menjual pakaian; buku dan mainan hanya sebagian. Mebel dijual di toko lain di kota.", "ev": "Here we sell mostly clothes" },
+            { "q": "The money from the shop helps people who", "options": [["A", "do not have a home."], ["B", "are ill."], ["C", "cannot find a job."]], "key": "A", "ex": "Uangnya untuk orang yang tidak punya tempat tinggal, misalnya tempat tidur hangat dan makanan.", "ev": "All the money we make goes to help people who have nowhere to live." },
+            { "q": "How often do volunteers have to work?", "options": [["A", "every day"], ["B", "once a week"], ["C", "every two weeks"]], "key": "B", "ex": "Minimal satu pagi atau satu sore per minggu. Datang setiap hari boleh tetapi tidak wajib.", "ev": "We only ask you to give us one morning or one afternoon a week." },
+            { "q": "What should people do for the training day?", "options": [["A", "bring some food"], ["B", "wear old clothes"], ["C", "bring some papers"]], "key": "B", "ex": "Peserta diminta memakai pakaian lama karena akan memindahkan kotak. Makan siang disediakan dan dokumen tidak diperlukan.", "ev": "But please wear old clothes, because we'll be moving a lot of boxes" },
+            { "q": "What do volunteers get?", "options": [["A", "a small amount of pay"], ["B", "free clothes from the shop"], ["C", "lower prices in the shop"]], "key": "C", "ex": "Relawan membeli barang dengan setengah harga. Mereka tidak dibayar, dan barang toko tidak gratis.", "ev": "you'll get it at half price" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does the manager say about each of the following jobs? Choose the correct letter, A–G.",
+          "options": [["A", "It is good for creative people."], ["B", "It can be done at home."], ["C", "It is only for people over a certain age."], ["D", "It is the most popular job."], ["E", "It is good for quiet people."], ["F", "It is only needed at weekends."], ["G", "It is not good for people with some health problems."]],
+          "items": [
+            { "q": "Sorting", "key": "E", "ex": "Penyortiran dilakukan di ruang belakang tanpa pelanggan, cocok untuk orang pemalu atau yang suka bekerja dengan tenang.", "ev": "if you're a bit shy, or you like working quietly, this may be the job for you" },
+            { "q": "The till", "key": "G", "ex": "Karena harus berdiri terus, pekerjaan kasir tidak cocok untuk yang punya masalah punggung atau kaki.", "ev": "please don't choose it if you have a bad back or problems with your legs" },
+            { "q": "The shop window", "key": "A", "ex": "Dibutuhkan orang yang suka seni dan punya ide bagus, artinya orang kreatif.", "ev": "We need somebody who enjoys art and has good ideas for this one." },
+            { "q": "Driving the van", "key": "C", "ex": "Pengemudi harus berusia minimal 25 tahun karena aturan asuransi.", "ev": "you need to be at least twenty-five years old" },
+            { "q": "The online shop", "key": "B", "ex": "Sebagian besar pekerjaan toko daring bisa dilakukan di rumah dengan komputer sendiri.", "ev": "you can do most of this at home, on your own computer" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Comparing two textbooks",
+      "topic": "education",
+      "voices": { "Leo": "m", "Hana": "f" },
+      "script": [
+        ["Leo", "Hi, Hana. Did you look at the two history textbooks? We have to compare them for our teaching class on Friday."],
+        ["Hana", "Yes, I read both of them at the weekend. So, one is called World Stories, and the other one is Past and Present. They're both for children of eleven and twelve, aren't they?"],
+        ["Leo", "That's right. Let's talk about how they look first. I opened World Stories, and there were pictures on every page. It looked great."],
+        ["Hana", "I know. Past and Present only has a few photos, and they're all black and white. If I was eleven, I'd pick up World Stories first."],
+        ["Leo", "Me too. But when I started reading, I had a problem with it. The sentences are really long, and there are so many difficult words. I had to use a dictionary myself!"],
+        ["Hana", "Yes, that's strange, because it looks like an easy book. Past and Present is much easier to read. The sentences are short, and new words are explained at the side of the page."],
+        ["Leo", "I liked that. So, the language is easier in Past and Present. What about the questions at the end of each chapter?"],
+        ["Hana", "Well, they've both got them. In World Stories there are ten after each chapter, and in Past and Present there are about six. I think that's useful for a teacher."],
+        ["Leo", "I agree. Good, so both books have that. And did you see the maps?"],
+        ["Hana", "Yes! In World Stories there are some lovely big maps, so you can see where everything happened. I looked for some in Past and Present, but I couldn't find any."],
+        ["Leo", "No, there aren't any. That's a bad thing, I think, because children need to know where places are. Now, the price. Are they expensive?"],
+        ["Hana", "I checked online. World Stories is twenty-two pounds, and Past and Present is only fourteen."],
+        ["Leo", "That's a big difference if a school has to buy thirty of them. And what about a website? Many books have one now, with games and videos."],
+        ["Hana", "World Stories has a website, and I tried one of the games. It was fun. I thought Past and Present didn't have one, but then I found the address on the back cover. It's got some good videos."],
+        ["Leo", "Oh, I didn't see that. So they both have one. Great. Now, what are we going to say in class on Friday? We've got to give a talk, haven't we?"],
+        ["Hana", "Yes, but only a short one. The teacher said eight minutes. And we can't just read from a piece of paper. We need to show something."],
+        ["Leo", "Why don't we make a poster? We could draw a table on it, with one book on each side."],
+        ["Hana", "Good idea. That's easier than making slides. I've got some big paper at home. Could you write the text? Your writing's much better than mine."],
+        ["Leo", "OK. And I think we should ask some real children what they think. My sister is eleven. I could show her the books tonight."],
+        ["Hana", "Oh, that's an excellent idea! Ask her which one she likes, and why. The teacher will love that."],
+        ["Leo", "And at the end, we have to say which book we'd choose for a school. What do you think?"],
+        ["Hana", "It's hard. World Stories is more beautiful, but a book is no good if the children can't understand it. So I'd choose Past and Present."],
+        ["Leo", "Yes, I'd say the same. The teacher can always put a map on the wall! So, shall we meet again before Friday to practise?"],
+        ["Hana", "Yes, let's. I'm working on Wednesday, so how about Thursday? We could meet in the café at four o'clock."],
+        ["Leo", "The café's always noisy at that time. Let's go to the garden behind the library. Nobody sits there."],
+        ["Hana", "Fine, the garden. I hope it doesn't rain! See you on Thursday."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Which book has each of the following things? Choose the correct letter, A, B or C. You may choose any letter more than once.",
+          "options": [["A", "World Stories only"], ["B", "Past and Present only"], ["C", "both books"]],
+          "items": [
+            { "q": "many pictures", "key": "A", "ex": "World Stories punya gambar di setiap halaman, sedangkan Past and Present hanya beberapa foto hitam putih.", "ev": "I opened World Stories, and there were pictures on every page." },
+            { "q": "easy language", "key": "B", "ex": "Kalimat Past and Present pendek dan kata baru dijelaskan. World Stories tampak mudah, tetapi bahasanya sulit.", "ev": "Past and Present is much easier to read." },
+            { "q": "questions after each chapter", "key": "C", "ex": "Keduanya memiliki soal di akhir bab; yang berbeda hanya jumlahnya.", "ev": "Good, so both books have that." },
+            { "q": "maps", "key": "A", "ex": "Hanya World Stories yang memiliki peta. Hana mencari di buku lain dan tidak menemukannya.", "ev": "In World Stories there are some lovely big maps" },
+            { "q": "a low price", "key": "B", "ex": "Past and Present hanya £14, sedangkan World Stories £22.", "ev": "World Stories is twenty-two pounds, and Past and Present is only fourteen." },
+            { "q": "a website", "key": "C", "ex": "Hana semula mengira Past and Present tidak punya situs web, lalu menemukan alamatnya di sampul belakang. Jadi keduanya punya.", "ev": "So they both have one." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "For their talk, the students will make a ____ with a table on it.", "key": "poster", "ex": "Mereka memilih membuat poster karena lebih mudah daripada salindia.", "ev": "Why don't we make a poster?" },
+            { "q": "Leo is going to show the books to his ____ this evening.", "key": "sister", "ex": "Adik/kakak perempuan Leo berusia sebelas tahun, sesuai usia pembaca buku.", "ev": "My sister is eleven. I could show her the books tonight." },
+            { "q": "The students will meet to practise on ____.", "key": "Thursday", "ex": "Rabu Hana bekerja dan Jumat adalah hari presentasi, sehingga mereka bertemu Kamis.", "ev": "I'm working on Wednesday, so how about Thursday?" },
+            { "q": "They will meet in the ____ behind the library.", "key": "garden", "ex": "Leo menolak kafe karena bising, lalu mereka sepakat bertemu di taman belakang perpustakaan.", "ev": "Let's go to the garden behind the library." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How glass is made",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning. In this class we look at everyday materials, and today it's the turn of glass. Look around you. There's glass in the windows, in your phones, and maybe in the bottle on your desk. We see it, or see through it, all day long, but most people have no idea how it's made."],
+        ["Lecturer", "The first surprise is what it's made from. The main thing in glass is sand. Not just any sand, though. The yellow sand on most beaches is no good for making clear glass, because it has other things in it, such as iron, and iron makes the glass green. Factories need very clean, white sand. They mix it with two other things: a white powder called soda ash, and limestone, which is a common kind of rock. The soda ash helps the sand to melt more easily, so the factory uses less energy. And the limestone makes the glass strong. Without it, the glass would slowly break down in water."],
+        ["Lecturer", "There's one more thing that goes into the mix, and that's old glass. When you put a bottle in a recycling bin, it's broken into small pieces and used again. This is good for the planet, and it's good for the factory too, because old glass melts at a lower temperature than sand."],
+        ["Lecturer", "So, how does it all become a window? First, everything goes into a very large oven, called a furnace. The temperature inside is about fifteen hundred degrees. That's hotter than the lava from most volcanoes. The furnace runs day and night for many years, because it takes too long to heat it up again if you turn it off."],
+        ["Lecturer", "When the mix is liquid, it's time for a very clever idea. The hot glass flows out of the furnace onto a bath of liquid metal. The metal is tin. Glass is lighter than tin, so it stays on top, just like oil on water. It moves slowly across the metal and becomes perfectly flat. This way of making windows was developed in England in the nineteen fifties by a man called Alastair Pilkington. Before that, workers had to polish both sides of the glass by machine to make it smooth, and that was slow and expensive."],
+        ["Lecturer", "Next, the glass has to become cool. You might think that this is the easy part, but it's where things can go wrong. If glass cools too quickly, the outside becomes hard while the inside is still hot, and then it can break. So it travels slowly through a long tunnel, and the temperature goes down a little at a time. At the end, a machine checks the glass for mistakes, and then it's cut into large sheets. Any pieces that are left over go back to the beginning and are used again. Nothing is wasted."],
+        ["Lecturer", "Let me finish with a little history. People were making glass more than four thousand years ago, in the area that is now Iraq and Syria. At first they made only small things, such as beads for necklaces, because glass was as valuable as gold or jewels. Then, about two thousand years ago, people learned to blow air into hot glass through a long pipe. That changed everything. Suddenly you could make a cup in a few minutes, and ordinary people could buy one."],
+        ["Lecturer", "People sometimes tell me that glass is an old material, and that plastic has taken its place. I don't agree. Glass doesn't change the taste of food, it can be recycled again and again, and it's used in the thin cables that carry the internet around the world. So I think that it has a long future. Next week we'll look at paper, so please read chapter five before then."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Making glass for windows",
+          "limit": 1,
+          "items": [
+            { "q": "Clean white ____ is mixed with soda ash and limestone.", "key": "sand", "ex": "Bahan utama kaca adalah pasir putih yang sangat bersih, bukan pasir pantai biasa.", "ev": "Factories need very clean, white sand." },
+            { "q": "Old ____ is added, because it melts at a lower temperature.", "key": "glass", "ex": "Kaca bekas ditambahkan karena meleleh pada suhu lebih rendah daripada pasir.", "ev": "old glass melts at a lower temperature than sand" },
+            { "q": "The liquid glass flows onto a bath of ____ and becomes flat.", "key": "tin", "alt": ["metal"], "ex": "Kaca cair mengalir di atas timah cair, tetap mengapung, dan menjadi rata.", "ev": "The metal is tin. Glass is lighter than tin, so it stays on top" },
+            { "q": "The glass cools slowly in a long ____.", "key": "tunnel", "ex": "Kaca bergerak pelan melalui terowongan panjang agar suhunya turun sedikit demi sedikit dan tidak pecah.", "ev": "So it travels slowly through a long tunnel" },
+            { "q": "A ____ looks for mistakes in the glass.", "key": "machine", "ex": "Sebelum dipotong, kaca diperiksa oleh mesin untuk mencari cacat.", "ev": "At the end, a machine checks the glass for mistakes" },
+            { "q": "The glass is cut into large ____.", "key": "sheets", "ex": "Kaca dipotong menjadi lembaran besar. Sisa potongannya dipakai lagi dari awal.", "ev": "then it's cut into large sheets" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why does a glass factory use soda ash?", "options": [["A", "to make the glass strong"], ["B", "to give the glass a colour"], ["C", "to save energy"]], "key": "C", "ex": "Soda ash membuat pasir lebih mudah meleleh sehingga energi yang dipakai lebih sedikit. Yang membuat kaca kuat adalah batu kapur.", "ev": "The soda ash helps the sand to melt more easily, so the factory uses less energy." },
+            { "q": "Why is the furnace never turned off at night?", "options": [["A", "Heating it again takes a long time."], ["B", "The workers prefer the night."], ["C", "It would break if it became cold."]], "key": "A", "ex": "Tungku menyala siang malam karena pemanasan ulang terlalu lama. Yang bisa pecah bila cepat dingin adalah kaca, bukan tungku.", "ev": "it takes too long to heat it up again if you turn it off" },
+            { "q": "What happened after people learned to blow glass?", "options": [["A", "Glass became as valuable as gold."], ["B", "Glass cups became quick to make."], ["C", "People stopped making glass beads."]], "key": "B", "ex": "Dengan teknik tiup, sebuah cangkir bisa dibuat dalam beberapa menit. Kaca setara emas adalah keadaan sebelumnya.", "ev": "Suddenly you could make a cup in a few minutes" },
+            { "q": "What does the lecturer think about glass?", "options": [["A", "It will still be important in the future."], ["B", "Plastic is better for keeping food."], ["C", "It is too difficult to recycle."]], "key": "A", "ex": "Dosen tidak setuju bahwa plastik menggantikan kaca dan berpendapat kaca punya masa depan panjang.", "ev": "So I think that it has a long future." }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Camels: Made for the Desert",
+      "topic": "science",
+      "paragraphs": [
+        "When people think of a camel, they usually think of sand, sun and a long line of animals walking slowly across a desert. Camels have worked with people in dry places for thousands of years. They have carried food, salt, cloth and gold, and they have given their owners milk, meat and wool. It is hard to imagine a better animal for the job. But the story of the camel is full of surprises, and the first one is that camels did not come from the desert at all.",
+        "The first members of the camel family lived in North America more than forty million years ago. The earliest ones were small, not much bigger than a rabbit, and they had no hump. Over a very long time they became larger. A few million years ago, some of them walked into Asia, at a time when the two continents were joined by land in the far north. Others went south and became the llamas of South America. Later, the camels that had stayed in North America all died out.",
+        "Today there are three kinds of camel. The dromedary, which has one hump, lives in the hot deserts of Africa, the Middle East and South Asia. More than nine out of ten of the world's camels are of this kind. The Bactrian camel has two humps and lives in Central Asia, where the winters can be extremely cold, so it grows a thick coat. The third kind, the wild camel, also has two humps. It is found only in a few parts of China and Mongolia, and there are probably fewer than a thousand of them left.",
+        "Many people believe that a camel keeps water in its hump. This is not true. The hump is full of fat, and the camel uses it for energy when there is little food. After a long journey without enough to eat, the hump becomes smaller and may even fall to one side. When the animal eats well again, the hump slowly returns to its normal shape. Keeping the fat in one place is also useful in the heat, because fat all over the body would make it hard for the camel to stay cool.",
+        "So how does a camel live for so long without water? It has several tricks. The first is that it loses very little. People begin to sweat as soon as they are hot, but a camel lets its body become several degrees warmer during the day before it starts to sweat. At night, it cools down again. It also takes some water back from the air when it breathes out. In addition, a camel can lose much more water than other animals can without becoming ill. And when it finally reaches a well, it can drink more than a hundred litres in about fifteen minutes.",
+        "The rest of the body is just as clever. Two rows of long eyelashes keep sand out of the eyes, and the camel can close its nose between breaths. Its wide, soft feet do not go down into the sand. Its mouth is so tough that it can eat plants with sharp thorns, which other animals leave alone. Even its long legs help, because they keep its body away from the hot ground.",
+        "All this made the camel very valuable to traders. A strong camel can carry about two hundred kilos and walk around forty kilometres in a day. In the nineteenth century, people even took camels to Australia, where they helped to build roads and railways in the dry centre of the country. When cars and lorries arrived in the 1920s, the camels were not needed any more, and many of them were set free. They did very well. Now there are hundreds of thousands of wild camels there, and farmers complain that they break fences and drink the water that is meant for cows.",
+        "In other countries, lorries have also taken over most of the camel's old work. However, the animal is becoming important in a new way. Camel milk is popular in many places because it is healthy and contains a lot of vitamin C. As some parts of the world become hotter and drier, families who used to keep cows are changing to camels, which go on giving milk even when there is little rain. After so many years, the camel's story is not over yet."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "The first camels were very small animals.", "key": "TRUE", "ex": "Anggota paling awal keluarga unta tidak jauh lebih besar daripada kelinci.", "ev": "The earliest ones were small, not much bigger than a rabbit" },
+            { "q": "There are still some wild camels in North America today.", "key": "FALSE", "ex": "Semua unta yang tinggal di Amerika Utara sudah punah. Unta liar kini ada di Tiongkok, Mongolia, dan Australia.", "ev": "the camels that had stayed in North America all died out" },
+            { "q": "Most of the world's camels have one hump.", "key": "TRUE", "ex": "Dromedari berpunuk satu, dan lebih dari sembilan dari sepuluh unta di dunia termasuk jenis ini.", "ev": "More than nine out of ten of the world's camels are of this kind." },
+            { "q": "Bactrian camels can walk faster than dromedaries.", "key": "NOT GIVEN", "ex": "Teks membandingkan punuk, tempat hidup, dan bulunya, tetapi tidak membandingkan kecepatan kedua jenis.", "ev": "The Bactrian camel has two humps and lives in Central Asia" },
+            { "q": "The number of wild camels in China and Mongolia is growing.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut jumlahnya mungkin kurang dari seribu, tanpa keterangan apakah bertambah atau berkurang.", "ev": "there are probably fewer than a thousand of them left" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The camel's body",
+          "limit": 1,
+          "items": [
+            { "q": "A camel's hump contains ____, which gives the animal energy.", "key": "fat", "ex": "Punuk berisi lemak sebagai cadangan energi. Anggapan bahwa isinya air dinyatakan salah.", "ev": "The hump is full of fat, and the camel uses it for energy when there is little food." },
+            { "q": "In the daytime a camel becomes warmer before it begins to ____.", "key": "sweat", "ex": "Tubuh unta dibiarkan menghangat beberapa derajat sebelum mulai berkeringat, sehingga menghemat air.", "ev": "a camel lets its body become several degrees warmer during the day before it starts to sweat" },
+            { "q": "Its ____ stop sand from getting into its eyes.", "key": "eyelashes", "ex": "Dua baris bulu mata panjang menahan pasir. Hidung menutup untuk melindungi hidung sendiri.", "ev": "Two rows of long eyelashes keep sand out of the eyes" },
+            { "q": "Its strong mouth means that it can eat plants with ____.", "key": "thorns", "ex": "Mulutnya cukup kuat untuk memakan tanaman berduri tajam yang dihindari hewan lain.", "ev": "Its mouth is so tough that it can eat plants with sharp thorns" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why were many camels in Australia set free?", "options": [["A", "They became ill in the dry weather."], ["B", "Motor vehicles began to do their work."], ["C", "They were too expensive to feed."], ["D", "The roads and railways were finished."]], "key": "B", "ex": "Ketika mobil dan truk datang pada 1920-an, unta tidak lagi dibutuhkan. Selesainya jalan tidak disebut sebagai alasan.", "ev": "When cars and lorries arrived in the 1920s, the camels were not needed any more" },
+            { "q": "Why are some Australian farmers unhappy about camels?", "options": [["A", "They fight with cows."], ["B", "They eat farm plants."], ["C", "They stand on the roads."], ["D", "They damage fences."]], "key": "D", "ex": "Petani mengeluh karena unta merusak pagar dan meminum air untuk sapi, bukan karena berkelahi dengan sapi.", "ev": "farmers complain that they break fences and drink the water that is meant for cows" },
+            { "q": "Why are some families now keeping camels in place of cows?", "options": [["A", "Camels still give milk in dry times."], ["B", "Camels are cheaper to buy."], ["C", "Camel meat is becoming popular."], ["D", "Camels need less work than cows."]], "key": "A", "ex": "Unta tetap menghasilkan susu meskipun hujan sedikit. Harga beli, daging, dan beban kerja tidak dibandingkan.", "ev": "which go on giving milk even when there is little rain" },
+            { "q": "What is the main subject of the passage?", "options": [["A", "how to look after a camel"], ["B", "the problems that camels cause"], ["C", "the history, body and uses of camels"], ["D", "a journey across the desert by camel"]], "key": "C", "ex": "Bacaan membahas asal-usul, ciri tubuh, dan kegunaan unta. Masalah dengan petani hanya bagian kecil.", "ev": "But the story of the camel is full of surprises" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Story of the Post",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Today a message can travel around the world in less than a second. For most of history, however, news could only move as fast as a person, a horse or a ship. Kings and governments needed to send orders to places far away, and so the first postal services were made for them. About 2,500 years ago, the kings of Persia built a road of more than two thousand kilometres. Along it there were stations with fresh horses. One rider carried the messages to the next station, gave them to another rider, and rested. In this way a letter could travel the whole road in about nine days. A person on foot needed around three months.",
+        "The Romans had a similar system. They built excellent roads, and their messengers used them to carry letters to every part of the empire. But the service was only for the government. An ordinary Roman who wanted to write to a friend had to find someone who was travelling in the right direction. Rich families often sent a servant. Most other people never sent a letter in their lives, and in any case, many of them could not write.",
+        "In England, the king had his own messengers too. In 1635 King Charles the First decided that the public could use them as well, because he needed the money. This was the beginning of the Royal Mail. Still, there was a problem with the way it worked. The person who received the letter had to pay for it, not the person who sent it. The price depended on how far the letter had travelled and how many sheets of paper it had. A letter from another city could cost a worker most of a day's pay. Many people looked at the envelope, gave the letter back and did not pay anything. Some even put secret marks on the outside, so that the family could read the message for free.",
+        "A teacher called Rowland Hill thought that this was foolish. In 1837 he wrote a small book with a simple plan. The sender should pay, he said, and the price should be the same for every part of the country. It should also be so low that everyone could afford it. Some people in the government laughed at him, but shopkeepers and business owners liked the idea very much. In 1840 the plan began. For one penny, anybody could send a letter anywhere in Britain. To show that the penny was paid, you put a small piece of paper with a picture of the queen on the letter. It was the world's first postage stamp, and people called it the Penny Black.",
+        "The number of letters more than doubled in the first year. Other countries soon copied the idea, and Brazil was one of the first. People also needed somewhere to leave their letters, and so post boxes began to appear in the streets in the 1850s. The writer Anthony Trollope, who had a job with the Post Office, helped to bring them to Britain after he had seen something similar in France. But sending a letter to another country was still difficult, because each country had its own rules and prices. In 1874, twenty-two countries met in Switzerland and agreed to work together. From then on, a letter with one stamp from its own country could travel to all the others.",
+        "During the nineteenth century, the post also became much faster. In the United States, the famous Pony Express carried letters across the west of the country in about ten days, with young riders who changed horses every fifteen or twenty kilometres. It lasted only eighteen months. The telegraph, which sent messages along a wire, reached California in 1861, and the riders lost their jobs almost at once. After that, trains took over most of the work, and special workers sorted the letters on board while the train was moving. The next step was the plane. One of the first official flights with letters took place in India in 1911. It went only about ten kilometres, but it showed what was possible.",
+        "Since the arrival of email, people have written fewer letters every year. In some countries, the postman now comes only two or three days a week. Yet the post has not disappeared. We buy more and more things online, and somebody has to bring them to our doors, so the bags of letters have been replaced by vans full of boxes. And perhaps because letters are now so unusual, people enjoy them more. Nobody keeps an old email in a box under the bed."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a way in which people avoided paying for a message", "key": "C", "ex": "Paragraf C menyebut tanda rahasia di luar surat agar keluarga bisa membaca pesannya tanpa membayar.", "ev": "Some even put secret marks on the outside, so that the family could read the message for free." },
+            { "q": "a comparison of travel times on the same road", "key": "A", "ex": "Paragraf A membandingkan sembilan hari dengan sistem kuda dan sekitar tiga bulan berjalan kaki di jalan Persia.", "ev": "a letter could travel the whole road in about nine days. A person on foot needed around three months" },
+            { "q": "an agreement between different countries", "key": "E", "ex": "Paragraf E menceritakan pertemuan dua puluh dua negara di Swiss pada 1874.", "ev": "twenty-two countries met in Switzerland and agreed to work together" },
+            { "q": "a reason why the post is still needed today", "key": "G", "ex": "Paragraf G menjelaskan bahwa belanja daring membuat layanan pengantaran tetap dibutuhkan.", "ev": "We buy more and more things online, and somebody has to bring them to our doors" },
+            { "q": "a service that ended because of a new invention", "key": "F", "ex": "Paragraf F: Pony Express berhenti setelah telegraf mencapai California.", "ev": "the riders lost their jobs almost at once" },
+            { "q": "different opinions about a new plan", "key": "D", "ex": "Paragraf D: sebagian orang pemerintah menertawakan rencana Hill, sedangkan pemilik toko dan bisnis menyukainya.", "ev": "Some people in the government laughed at him, but shopkeepers and business owners liked the idea very much." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "On the Persian road, riders could find fresh ____ at the stations.", "key": "horses", "ex": "Di sepanjang jalan Persia ada pos dengan kuda-kuda segar.", "ev": "Along it there were stations with fresh horses." },
+            { "q": "In Roman times, the official postal service carried letters only for the ____.", "key": "government", "ex": "Layanan Romawi hanya untuk pemerintah; warga biasa harus menitipkan suratnya.", "ev": "But the service was only for the government." },
+            { "q": "Charles the First opened his service to the public because he wanted ____.", "key": "money", "ex": "Raja membuka layanan bagi umum karena membutuhkan uang.", "ev": "the public could use them as well, because he needed the money" },
+            { "q": "Rowland Hill believed that the ____ of a letter should pay for it.", "key": "sender", "ex": "Hill mengusulkan pengirimlah yang membayar, kebalikan dari sistem lama ketika penerima membayar.", "ev": "The sender should pay, he said" },
+            { "q": "The first stamp in the world had a picture of the ____ on it.", "key": "queen", "ex": "Penny Black adalah kertas kecil bergambar ratu yang ditempelkan pada surat.", "ev": "a small piece of paper with a picture of the queen on the letter" },
+            { "q": "Anthony Trollope saw a kind of post box in ____ before Britain had them.", "key": "France", "ex": "Trollope membantu membawa kotak pos ke Inggris setelah melihat yang serupa di Prancis.", "ev": "after he had seen something similar in France" },
+            { "q": "In 1911, letters were carried by ____ in India.", "key": "plane", "ex": "Penerbangan resmi pembawa surat berlangsung di India pada 1911, jadi suratnya dibawa dengan pesawat.", "ev": "The next step was the plane." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Board Games Are Back",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Ten years ago, a friend of mine opened a café where customers could play board games. I told her that it was a bad idea. Everyone had a phone, I said, and nobody would pay to sit around a table and move little pieces of wood. I was completely wrong. Her café is full almost every night, and most of the customers are under thirty. Since then, I have played a lot of games at her tables with my own friends, and I have tried to understand why such an old kind of fun has become popular again.",
+        "Board games are certainly old. People in Egypt were playing a game called senet about five thousand years ago, and boards have been found in the graves of kings and of ordinary people. We do not know the exact rules, but we know that two players moved pieces across thirty squares. Chess grew from a game that was played in India around the sixth century. Snakes and ladders came from India too. There it was not just for fun. It was used to teach children about good and bad behaviour: the ladders were good actions that took you up, and the snakes were bad ones that brought you down.",
+        "Many later games also had something to teach. In 1904 an American woman, Elizabeth Magie, produced a game about buying and renting land. She wanted to show that it was not fair when a few people owned everything while the others became poor. Her game was later changed, given a new name and sold by a big company as Monopoly. Millions of families played it, but her lesson was lost. In the new game, the aim was simply to become as rich as possible. I have always found this a little sad.",
+        "When I was a child, I did not really like board games. They often took too long, and one player was usually out of the game after an hour and had to watch the others. If you were unlucky with the dice, you could do nothing about it. The best modern games are different. Many of them finish in under an hour, and everybody plays until the end. In some of them, the players do not even fight each other. They work as a team, for example to stop a disease or to leave an island before it goes under the sea, and they all win or lose together. In my opinion, these better designs are the main reason for the new interest in games.",
+        "Of course, there are other explanations. Some people say that we are tired of screens, and that we want to hold something real in our hands. There is some truth in this, but I do not think that it is the whole answer. After all, the same young people who fill my friend's café also play video games at home, and they learn about new board games by watching videos online. Screens have helped board games more than they have hurt them.",
+        "What a board game gives us, I believe, is an easy way to be with other people. Talking to someone you do not know well can be hard. A game gives you something to do and something to talk about. You learn a lot about people when you play with them, too. I once discovered that a very quiet man in my office was the funniest person in the building, and it took only one evening and a pack of cards. Shy people often tell me that they hate parties but love game nights, and I understand them very well.",
+        "Parents and teachers sometimes ask if games are good for the brain. Children do practise counting, planning and waiting for their turn, and that is useful. But I become worried when people talk like this, because it makes a game sound like medicine. If we tell children to play because it is good for them, they will soon want to do something else. A game does not need a reason. It is enough that five people sat around a table for an hour, laughed, argued a little about the rules and forgot to look at their phones."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H, below.",
+          "options": [["A", "was made to show that something was unfair."], ["B", "was first played by kings only."], ["C", "is popular with young adults."], ["D", "was used to teach children how to behave."], ["E", "had a board with thirty squares."], ["F", "is too expensive for most families."], ["G", "asks the players to help each other."], ["H", "takes several days to finish."]],
+          "items": [
+            { "q": "The café that the writer's friend owns", "key": "C", "ex": "Sebagian besar pelanggan kafe berusia di bawah tiga puluh tahun.", "ev": "most of the customers are under thirty" },
+            { "q": "The Egyptian game senet", "key": "E", "ex": "Dalam senet, dua pemain menggerakkan bidak di tiga puluh kotak. Papannya ditemukan di makam raja maupun orang biasa, jadi B salah.", "ev": "two players moved pieces across thirty squares" },
+            { "q": "In India, the game of snakes and ladders", "key": "D", "ex": "Di India ular tangga dipakai mengajarkan perilaku baik dan buruk kepada anak-anak.", "ev": "It was used to teach children about good and bad behaviour" },
+            { "q": "Elizabeth Magie's game", "key": "A", "ex": "Magie ingin menunjukkan ketidakadilan ketika segelintir orang memiliki semuanya.", "ev": "She wanted to show that it was not fair when a few people owned everything" },
+            { "q": "A modern game about leaving an island", "key": "G", "ex": "Dalam permainan tersebut para pemain bekerja sebagai tim dan menang atau kalah bersama.", "ev": "They work as a team, for example to stop a disease or to leave an island before it goes under the sea" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Better game design is the most important reason why board games are popular again.", "key": "YES", "ex": "Penulis menyebut rancangan yang lebih baik sebagai alasan utama minat baru ini.", "ev": "In my opinion, these better designs are the main reason for the new interest in games." },
+            { "q": "Screens have been bad for board games.", "key": "NO", "ex": "Menurut penulis, layar justru lebih banyak membantu daripada merugikan permainan papan.", "ev": "Screens have helped board games more than they have hurt them." },
+            { "q": "Video games are more difficult to learn than board games.", "key": "NOT GIVEN", "ex": "Penulis menyebut anak muda memainkan keduanya, tetapi tidak membandingkan tingkat kesulitannya.", "ev": "the same young people who fill my friend's café also play video games at home" },
+            { "q": "Playing a game with someone can show you what that person is like.", "key": "YES", "ex": "Penulis menyatakan kita belajar banyak tentang orang saat bermain dengannya, dan memberi contoh rekan kantornya.", "ev": "You learn a lot about people when you play with them, too." },
+            { "q": "Schools should give more time to board games.", "key": "NOT GIVEN", "ex": "Guru hanya disebut bertanya apakah permainan baik bagi otak. Waktu di sekolah tidak dibahas.", "ev": "Parents and teachers sometimes ask if games are good for the brain." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What did the writer think when the café opened?", "options": [["A", "It would soon be full."], ["B", "It would not be successful."], ["C", "It should sell phones."], ["D", "It was too small for games."]], "key": "B", "ex": "Penulis menganggap itu ide buruk dan tak akan ada yang mau membayar, lalu mengakui dugaannya keliru.", "ev": "I told her that it was a bad idea." },
+            { "q": "What makes the writer sad about Monopoly?", "options": [["A", "It takes too long to play."], ["B", "Families do not play it now."], ["C", "Its first message has disappeared."], ["D", "The company did not become rich."]], "key": "C", "ex": "Pelajaran Magie tentang ketidakadilan hilang karena tujuan permainan baru hanyalah menjadi kaya.", "ev": "Millions of families played it, but her lesson was lost." },
+            { "q": "What did the writer dislike about board games as a child?", "options": [["A", "The rules were hard to understand."], ["B", "There were not enough players."], ["C", "His or her friends always won."], ["D", "Some players had to stop before the end."]], "key": "D", "ex": "Dahulu salah satu pemain biasanya tersingkir setelah satu jam dan hanya bisa menonton.", "ev": "one player was usually out of the game after an hour and had to watch the others" },
+            { "q": "What is the writer's main point in the last paragraph?", "options": [["A", "Fun is a good enough reason to play."], ["B", "Games can be used as a kind of medicine."], ["C", "Children should learn to count with games."], ["D", "Adults argue too much about rules."]], "key": "A", "ex": "Penulis mengakui manfaat belajar, tetapi menegaskan permainan tidak butuh alasan; bersenang-senang bersama sudah cukup.", "ev": "A game does not need a reason." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "How paper is made from trees",
+      "prompt": "The diagram below shows how paper is made from trees.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "process",
+        "title": "Making paper from trees",
+        "steps": ["Trees are cut down in the forest", "Logs are taken to the factory by lorry", "A machine removes the bark", "The wood is cut into small chips", "Chips are cooked with water and chemicals to make pulp", "The pulp is washed and made white", "Wet pulp is spread on a moving screen and water runs out", "Heavy rollers press the sheet", "Hot rollers dry the paper", "The paper is wound into large rolls and cut"]
+      },
+      "sampleAnswer": "The diagram shows the different steps in making paper from trees.\n\nOverall, the process has ten stages. It begins in the forest and ends with large rolls of paper, which are cut. The first stages prepare the wood, the middle ones turn it into a wet material called pulp, and the last ones change the pulp into dry paper.\n\nFirst, trees are cut down and the logs are taken to a factory by lorry. There, a machine removes the bark, which is the outside part of the tree. After that, the wood is cut into small chips.\n\nIn the next part of the process, the chips are cooked with water and chemicals until they become pulp. The pulp is then washed and made white. Once this has been done, it is spread on a moving screen, where the water runs out of it.\n\nThe final stages all use rollers or rolls. Heavy rollers press the wet sheet to make it flat, and then hot rollers dry it. Finally, the finished paper is wound into large rolls and cut.",
+      "sampleNotes": "Task Achievement: semua sepuluh tahap tercakup dan gambaran umum membagi proses menjadi tiga bagian besar. Coherence: urutan jelas lewat 'First', 'After that', 'Once this has been done', 'Finally'. Lexical Resource: memakai istilah diagram dengan tepat ('bark', 'pulp', 'rollers') dan menjelaskan istilah sulit secara singkat. Grammar: kalimat pasif present simple dipakai konsisten, sesuai jenis soal proses."
+    },
+    "task2": {
+      "title": "Should zoos be closed?",
+      "essayType": "Opinion (agree or disagree)",
+      "prompt": "Some people think that all zoos should be closed because it is wrong to keep wild animals in cages.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Many families enjoy a day at the zoo, but some people believe that zoos are cruel and should not exist. I understand this view, and I agree that bad zoos should be closed. However, I do not think that we should close all of them.\n\nIt is true that life in some zoos is terrible for animals. When I was a child, I visited a small zoo where a bear lived in a cage with a hard floor. It walked in circles all day, and it looked ill and unhappy. No animal should live like that just because people want to look at it. If a zoo cannot give its animals enough space, good food and something to do, the government should close it.\n\nOn the other hand, good zoos do important work. Firstly, they protect animals that are in danger. Some kinds of animals have almost disappeared because people have hunted them or destroyed their forests. Zoos can keep them safe, help them to have young and sometimes return them to the wild. The Arabian oryx, for example, was saved in this way.\n\nSecondly, zoos teach people about nature. Children can see elephants on television, but it is not the same as standing near a real one and hearing it breathe. A child who has this experience may want to protect animals later in life. In addition, the money from tickets can pay for projects in the countries where the animals come from.\n\nIn conclusion, I only partly agree with the statement. Zoos that treat animals badly should not be allowed to stay open, but well-managed zoos help both animals and people. In my opinion, we need strict rules for zoos, not a world without them.",
+      "sampleNotes": "Task Response: posisi jelas sejak awal (setuju sebagian) dan konsisten sampai kesimpulan, dengan contoh pribadi dan contoh nyata. Coherence: satu paragraf untuk sisi yang diakui dan dua untuk sisi yang didukung, dihubungkan 'On the other hand', 'Firstly', 'Secondly'. Lexical Resource: pilihan kata sederhana tetapi tepat, misalnya 'cruel', 'strict rules', 'well-managed'. Grammar: variasi kalimat 'if', klausa relatif, dan present perfect yang akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Free time", "questions": ["What do you usually do at the weekend?", "Do you prefer to spend free time alone or with friends?", "Do you have more free time now than when you were a child?", "What would you do if you had more free time?"] },
+        { "topic": "Music", "questions": ["What kind of music do you like?", "When do you usually listen to music?", "Can you play a musical instrument?", "Did you enjoy music lessons at school?"] },
+        { "topic": "Games", "questions": ["Do you like playing games?", "What games did you play when you were young?", "Do you play games on your phone?", "Do older people in your country play games?"] }
+      ],
+      "modelAnswer": "Q: What do you usually do at the weekend?\nOn Saturdays I normally clean my room and do some shopping, which is a bit boring. But on Sundays I always meet my cousins. We cook lunch together, and sometimes we go swimming.\n\nQ: When do you usually listen to music?\nMostly on the bus, because my journey to work takes about forty minutes. Music makes the time go faster. I also like to have some quiet music on when I'm cooking.\n\nQ: Do older people in your country play games?\nYes, they do. In my town you can see older men playing chess outside the coffee shops every evening. My grandfather is really good at it, and I've never beaten him!"
+    },
+    "part2": {
+      "promptText": "Describe a hobby that you enjoy.",
+      "points": ["what the hobby is", "when you started it", "how often you do it", "and explain why you enjoy it"],
+      "modelAnswer": "The hobby I'd like to tell you about is baking, and especially baking bread. It's quite a simple hobby, but I really love it.\n\nI started about four years ago. Before that, I'd never made bread in my life. I always bought it from the shop near my house. Then one day my neighbour, who's an older lady, gave me a loaf that she'd just made. It was still warm, and it was so much better than anything from the shop. I asked her how she did it, and she invited me to her kitchen the next weekend and showed me everything.\n\nMy first loaf was terrible, I have to say. It was as hard as a stone, and even my dog didn't want it! But I kept trying, and after a month or two it started to get better.\n\nNow I bake once a week, usually on Saturday morning. You can't hurry bread. You have to mix it, wait for an hour or two, and then put it in the oven. While I'm waiting, I read a book or clean the kitchen, so it's a very relaxing morning.\n\nThere are a few reasons why I enjoy it. First of all, I sit at a computer all week, so it's nice to do something with my hands. Secondly, the smell is wonderful. The whole flat smells of fresh bread, and everybody wakes up in a good mood. And finally, I can share it. I often make two loaves and give one to a friend or to that same neighbour. When people smile and ask for more, I feel really proud. It's a small thing, but it makes my week better."
+    },
+    "part3": {
+      "topic": "Hobbies and leisure time",
+      "questions": ["What hobbies are popular with young people in your country?", "Why do some people spend a lot of money on their hobbies?", "Is it better to have a hobby that you do alone or with other people?", "Do you think people have less free time now than in the past?", "Should schools help children to find a hobby? How?", "How has technology changed the way people spend their free time?"],
+      "modelAnswer": "Q: Do you think people have less free time now than in the past?\nThat's an interesting question. I think we actually have more free time than our grandparents did, because we have washing machines and things like that. My grandmother washed all the clothes by hand, and it took her a whole day. But it doesn't feel like that, because we take our work home on our phones. People answer messages from their boss at ten o'clock at night. So maybe we have more time, but we don't use it as well.\n\nQ: Should schools help children to find a hobby? How?\nYes, definitely. Not every family can pay for music lessons or sports clubs, so school is the only chance for some children. I think the best way is to have clubs after lessons, where children can try different things for a few weeks, like drawing, football or cooking. But teachers shouldn't give marks for it. If there's a test at the end, it isn't a hobby any more. It's just another lesson."
+    }
+  }
+}

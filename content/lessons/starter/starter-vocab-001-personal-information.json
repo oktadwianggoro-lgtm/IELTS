@@ -243,6 +243,52 @@
       "explanation": "'Engineer' dimulai dengan bunyi vokal (e), jadi pakai 'an'. A salah ('a' sebelum bunyi vokal), C tidak punya 'an', dan D berarti 'saya punya seorang insinyur'.",
       "topics": ["workplace"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-VOCAB-001-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"My brother has 30 years old.\"",
+        "instructions": "Tulis kalimat yang benar."
+      },
+      "answerKey": "My brother is 30 years old.",
+      "acceptedAnswers": ["My brother's 30 years old.", "My brother is 30.", "My brother is thirty years old."],
+      "explanation": "Umur memakai verb 'to be', bukan 'have'. Karena 'my brother' satu orang, pakai 'is': 'My brother is 30 years old.' 'Has' adalah terjemahan langsung dari 'punya umur'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-VOCAB-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Yuki is from Japan. She is ____.",
+        "instructions": "Isi dengan kata kebangsaan (satu kata)."
+      },
+      "answerKey": "Japanese",
+      "explanation": "Negara = Japan; kebangsaan = Japanese. 'She is Japan' salah karena Japan adalah nama negara. Akhirannya berbeda dari Indonesian: tidak semua kata kebangsaan berakhir dengan -an.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-VOCAB-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which sentence about Lina is true?",
+        "context": "Hi, I'm Lina. I live in Jakarta now, but my hometown is Padang. I'm an accountant, and my husband is a chef. We have one son."
+      },
+      "options": [
+        { "id": "A", "text": "She is a chef." },
+        { "id": "B", "text": "Her hometown is Jakarta." },
+        { "id": "C", "text": "She is single." },
+        { "id": "D", "text": "She is from Padang." }
+      ],
+      "answerKey": "D",
+      "explanation": "'My hometown is Padang' = 'She is from Padang'. Jakarta adalah tempat tinggalnya sekarang, bukan kota asalnya (B). Yang chef adalah suaminya (A), dan karena punya suami, ia tidak 'single' (C).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
     }
   ]
 }

@@ -20,6 +20,7 @@ import {
   type TopicFile,
   type WritingTaskFile,
 } from "./schema";
+import { expandPack, packFileSchema, type ExpandedPack } from "./pack-schema";
 
 export type ContentError = { file: string; message: string };
 
@@ -35,6 +36,8 @@ export type LoadedContent = {
   writingTasks: WritingTaskFile[];
   speakingPrompts: SpeakingPromptFile[];
   mockTests: MockTestFile[];
+  /** Paket tryout 4 skill; passage dan mock test-nya terpisah dari milik lab. */
+  packs: ExpandedPack[];
 };
 
 function walkJsonFiles(dir: string): string[] {
@@ -473,6 +476,41 @@ export function loadContent(contentRoot: string): LoadedContent {
     errors.push({ file: "tryout/", message: `Kode test blueprint duplikat: ${code}` });
   }
 
+  // ---- paket tryout 4 skill ----
+  const packs: ExpandedPack[] = [];
+  let audioSeconds: Record<string, number> = {};
+  try {
+    audioSeconds = readJson(
+      join(contentRoot, "paket", "audio", "durasi.json"),
+    ) as typeof audioSeconds;
+  } catch {
+    // Belum ada audio yang dibuat: durasi diperkirakan dari jumlah kata.
+  }
+  for (const file of walkJsonFiles(join(contentRoot, "paket"))) {
+    if (!/paket-\d\d\.json$/.test(file)) continue;
+    const parsed = packFileSchema.safeParse(readJson(file));
+    if (!parsed.success) {
+      errors.push({
+        file: rel(file),
+        message: parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; "),
+      });
+      continue;
+    }
+    if (packs.some((p) => p.pack.code === parsed.data.code || p.pack.order === parsed.data.order))
+      errors.push({ file: rel(file), message: `Paket ganda: ${parsed.data.code}` });
+    const pack = expandPack(parsed.data, audioSeconds);
+    for (const p of pack.listeningPassages)
+      if (p.questions.length !== 10)
+        errors.push({ file: rel(file), message: `${p.code}: harus 10 soal` });
+    if (pack.readingPassages.reduce((n, p) => n + p.questions.length, 0) !== 40)
+      errors.push({ file: rel(file), message: "Reading harus 40 soal" });
+    for (const p of [...pack.listeningPassages, ...pack.readingPassages])
+      for (const topic of p.questions[0]?.topics ?? [])
+        if (!topicCodes.has(topic))
+          errors.push({ file: rel(file), message: `${p.code}: topic "${topic}" tidak terdaftar` });
+    packs.push(pack);
+  }
+
   return {
     ok: errors.length === 0,
     errors,
@@ -485,5 +523,6 @@ export function loadContent(contentRoot: string): LoadedContent {
     writingTasks,
     speakingPrompts,
     mockTests,
+    packs,
   };
 }

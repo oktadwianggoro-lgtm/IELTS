@@ -272,6 +272,53 @@
       "explanation": "Pembicara yakin hal itu tidak mungkin terjadi → deduksi negatif masa lalu: can't/couldn't have seen.",
       "topics": ["personal-information"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-001-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite as a mixed conditional: \"I didn't learn to drive at school, so I depend on my brother now.\"",
+        "instructions": "Mulai dengan 'If I had learned to drive at school, I…' dan pertahankan 'now' di akhir."
+      },
+      "answerKey": "If I had learned to drive at school, I would not depend on my brother now.",
+      "acceptedAnswers": ["If I had learned to drive at school, I wouldn't depend on my brother now.", "If I had learnt to drive at school, I would not depend on my brother now.", "If I had learnt to drive at school, I wouldn't depend on my brother now.", "If I had learned to drive at school, I would not be depending on my brother now.", "If I had learned to drive at school, I wouldn't be depending on my brother now.", "If I had learned to drive at school, I would not have to depend on my brother now.", "If I had learned to drive at school, I wouldn't have to depend on my brother now."],
+      "explanation": "Kondisinya di masa lalu (had learned), tetapi akibatnya sekarang ('now') → would not + V1. 'Would not have depended' salah karena itu akibat di masa lalu (third conditional) dan bertentangan dengan 'now'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B2-GRAM-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the police note. Which sentence is the most logical deduction about last night?",
+        "context": "The alarm did not ring, no window was broken, and the door had been opened with a key."
+      },
+      "options": [
+        { "id": "A", "text": "The thief should have had a key." },
+        { "id": "B", "text": "The thief can't have had a key." },
+        { "id": "C", "text": "The thief must have a key last night." },
+        { "id": "D", "text": "The thief must have had a key." }
+      ],
+      "answerKey": "D",
+      "explanation": "Buktinya kuat, jadi deduksi yakin tentang masa lalu: must have + V3 ('must have had'). C salah bentuk karena 'must have a key' menunjuk ke masa kini, B bertentangan dengan bukti, dan 'should have had' berarti 'seharusnya punya', bukan deduksi.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-GRAM-001-Q11",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"If the company had listened to its customers in 2019, it would not have been in financial trouble today.\"",
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA bentuk kata kerja di klausa hasil."
+      },
+      "answerKey": "If the company had listened to its customers in 2019, it would not be in financial trouble today.",
+      "acceptedAnswers": ["If the company had listened to its customers in 2019, it wouldn't be in financial trouble today."],
+      "explanation": "'Today' menunjukkan akibat di masa kini, jadi klausa hasil memakai would not + be (mixed conditional). Bentuk 'would not have been' hanya cocok jika akibatnya juga di masa lalu, misalnya 'in 2020'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
     }
   ]
 }

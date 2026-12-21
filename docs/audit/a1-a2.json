@@ -1,0 +1,177 @@
+{
+  "pelajaran": 26,
+  "soalDiperiksa": 187,
+  "soalBaru": 78,
+  "klasifikasi": {
+    "benar": 169,
+    "salah": 3,
+    "ambigu": 11,
+    "tidakRelevan": 0,
+    "pembahasanKurang": 4,
+    "butuhReferensi": 0
+  },
+  "temuan": [
+    {
+      "kode": "A1-LIST-002-Q2",
+      "jenis": "salah",
+      "masalah": "Kunci \"between the bookshop and the cinema\" terdiri dari 6 kata, melanggar batas soal 5 kata.",
+      "tindakan": "diperbaiki: batas dan wordLimit menjadi 6 kata"
+    },
+    {
+      "kode": "A2-LIST-001-Q3",
+      "jenis": "salah",
+      "masalah": "Jawaban alternatif \"Wednesday the fourteenth\" (3 kata) diterima padahal melanggar batas 2 kata.",
+      "tindakan": "diperbaiki: alternatif dihapus, pembahasan menjelaskan batas kata"
+    },
+    {
+      "kode": "A2-READ-002-Q6",
+      "jenis": "salah",
+      "masalah": "Jawaban alternatif \"the first 30 minutes\" (3 kata + angka) diterima padahal melanggar batas 2 kata.",
+      "tindakan": "diperbaiki: alternatif dihapus"
+    },
+    {
+      "kode": "A1-GRAM-001-Q3",
+      "jenis": "ambigu",
+      "masalah": "\"She is working in a hospital\" juga perbaikan yang gramatikal.",
+      "tindakan": "diperbaiki: instruksi menyebut pekerjaan tetap"
+    },
+    {
+      "kode": "A1-LIST-002-Q4",
+      "jenis": "ambigu",
+      "masalah": "\"Pass the supermarket and turn right\" juga benar.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers dan dijelaskan"
+    },
+    {
+      "kode": "A1-SPEAK-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "Gap kedua tanpa kata kerja petunjuk; drove/travelled juga cocok.",
+      "tindakan": "diperbaiki: ditambah petunjuk (go)"
+    },
+    {
+      "kode": "A1-SPEAK-002-Q7",
+      "jenis": "ambigu",
+      "masalah": "\"find/get books\" juga masuk akal untuk perpustakaan.",
+      "tindakan": "diperbaiki: konteks \"and return them two weeks later\", pembahasan disesuaikan, \"read\" tidak lagi diterima"
+    },
+    {
+      "kode": "A1-WRIT-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "\"and\" juga gramatikal pada kalimat ini.",
+      "tindakan": "diperbaiki: instruksi meminta konjungsi yang paling jelas menunjukkan sebab-akibat"
+    },
+    {
+      "kode": "A1-WRIT-001-Q6",
+      "jenis": "ambigu",
+      "masalah": "Urutan \"Because ..., I like my school.\" benar tetapi ditolak.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "A1-WRIT-002-Q4",
+      "jenis": "ambigu",
+      "masalah": "Urutan B-C-D-A juga bisa dibaca logis.",
+      "tindakan": "diperbaiki: instruksi menyebut paragraf ditutup concluding sentence"
+    },
+    {
+      "kode": "A2-GRAM-002-Q3",
+      "jenis": "ambigu",
+      "masalah": "\"will melt\" juga gramatikal tanpa petunjuk jenis conditional.",
+      "tindakan": "diperbaiki: instruksi menyebut fakta umum (zero conditional)"
+    },
+    {
+      "kode": "A2-VOCAB-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "\"took/got a lot of exercise\" juga dipakai penutur asli.",
+      "tindakan": "diperbaiki: pilihan kata kerja dibatasi do/take/have, \"took\" diterima"
+    },
+    {
+      "kode": "A2-WRIT-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "Urutan B-A-D-C juga koheren.",
+      "tindakan": "diperbaiki: instruksi menyebut pola topic sentence, support, example, concluding sentence"
+    },
+    {
+      "kode": "A2-WRIT-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "\"Because it is quiet and clean, many people like this park.\" benar tetapi ditolak.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "A1-LIST-002-Q1",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Pembahasan tidak menjelaskan mengapa opsi lain salah.",
+      "tindakan": "diperbaiki: penjelasan pengecoh ditambahkan"
+    },
+    {
+      "kode": "A1-VOCAB-001-Q6",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Pembahasan tidak menjelaskan mengapa opsi lain salah.",
+      "tindakan": "diperbaiki: penjelasan pengecoh ditambahkan"
+    },
+    {
+      "kode": "A1-WRIT-002-Q6",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Pembahasan tidak menjelaskan mengapa opsi lain salah.",
+      "tindakan": "diperbaiki: penjelasan pengecoh ditambahkan"
+    },
+    {
+      "kode": "A2-VOCAB-001-Q2",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Tidak menjelaskan mengapa adjective \"educated\" salah.",
+      "tindakan": "diperbaiki: beda educational dan educated dijelaskan"
+    },
+    {
+      "kode": "A1-GRAM-003-Q4, A1-LIST-001-Q4, A1-SPEAK-002-Q3, A1-SPEAK-002-Q6, A2-GRAM-001-Q5, A2-GRAM-003-Q3, A2-WRIT-002-Q5, A2-WRIT-002-Q6",
+      "jenis": "variasi-jawaban",
+      "masalah": "Kunci benar, tetapi beberapa variasi jawaban wajar belum diterima (dihitung sebagai benar).",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "A1-LIST-001",
+      "jenis": "teks-pelajaran",
+      "masalah": "Tabel memberi kesan hanya seventy yang 3 suku kata (seventeen juga 3), dan \"fifdy\" bukan pelafalan fifty yang wajar.",
+      "tindakan": "diperbaiki: dua sel tabel"
+    },
+    {
+      "kode": "A1-GRAM-003",
+      "jenis": "teks-pelajaran",
+      "masalah": "Aturan comparative 2 suku kata bertentangan dengan contoh \"quieter\" di lesson yang sama.",
+      "tindakan": "diperbaiki: pengecualian quiet/narrow ditambahkan"
+    },
+    {
+      "kode": "A1-VOCAB-001",
+      "jenis": "teks-pelajaran",
+      "masalah": "\"eat breakfast\" disebut kurang natural, padahal benar dan umum.",
+      "tindakan": "diperbaiki: kalimat dilunakkan"
+    },
+    {
+      "kode": "A2-GRAM-001",
+      "jenis": "teks-pelajaran",
+      "masalah": "Contoh \"I have never tasted such good gudeg before!\" janggal di dalam cerita masa lalu.",
+      "tindakan": "diperbaiki: menjadi \"in my life\""
+    },
+    {
+      "kode": "A2-LIST-002",
+      "jenis": "teks-pelajaran",
+      "masalah": "\"I'm calling about...\" bukan sinyal khusus \"to inform\"; bisa membuka keluhan atau permintaan.",
+      "tindakan": "diperbaiki: menjadi \"I'm calling to tell you that...\""
+    },
+    {
+      "kode": "A2-SPEAK-002-Q6",
+      "jenis": "catatan",
+      "masalah": "Instruksi meminta \"really\", tetapi jawaban benar tanpa \"really\" tetap diterima.",
+      "tindakan": "dibiarkan: kelonggaran tidak merugikan peserta"
+    },
+    {
+      "kode": "A1-LIST-001-Q7",
+      "jenis": "catatan",
+      "masalah": "\"34,99\" (koma desimal gaya Indonesia) diterima walaupun bukan format Inggris.",
+      "tindakan": "dibiarkan: kelonggaran penilaian"
+    },
+    {
+      "kode": "A1-VOCAB-002-Q4",
+      "jenis": "catatan",
+      "masalah": "\"round trip ticket\" tanpa tanda hubung diterima walaupun terhitung 3 kata.",
+      "tindakan": "dibiarkan: kelonggaran ejaan untuk \"round-trip ticket\""
+    }
+  ]
+}

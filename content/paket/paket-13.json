@@ -1,0 +1,397 @@
+{
+  "code": "PAKET-13",
+  "order": 13,
+  "title": "Paket 13 — Jaringan, Perubahan, dan Kebosanan",
+  "description": "Tes lengkap tingkat menengah: melamar kerja di perkemahan musim panas, pusat kelautan, konflik kerja kelompok, jaringan jamur bawah tanah, desalinasi, dan sisi lain rasa bosan.",
+  "tier": "INTERMEDIATE",
+  "targetBand": "5.5–6.0",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Applying for a Summer Camp Job",
+      "topic": "workplace",
+      "voices": { "Karen": "f", "Daniel": "m" },
+      "script": [
+        ["Karen", "Good morning, Pinewood Summer Camps. Karen speaking. How can I help?"],
+        ["Daniel", "Oh, hello. I saw your advertisement for activity leaders on my university website, and I'd like to apply, if there are still places."],
+        ["Karen", "There are, yes. We have three left. I can take your details now and then arrange an interview. Is that all right?"],
+        ["Daniel", "Perfect. My name's Daniel Brannigan."],
+        ["Karen", "Could you spell your surname for me?"],
+        ["Daniel", "Sure. It's B, R, A, N, N, I, G, A, N."],
+        ["Karen", "Thank you. And how old are you, Daniel? Leaders have to be at least eighteen."],
+        ["Daniel", "I'm nineteen at the moment. I'll be twenty in September, but that's after the camp finishes."],
+        ["Karen", "That's fine. I just need your age today. And you said you're at university. What are you studying?"],
+        ["Daniel", "I started on a history course, actually, but I changed at Christmas, so now I'm doing geography. I'm much happier."],
+        ["Karen", "Good for you. Now, the camp opens to children on the eighth of July, but we need all our staff here a few days earlier for training. Could you start on the fourth of July?"],
+        ["Daniel", "The fourth? Yes, my last exam is at the end of June, so that's no problem."],
+        ["Karen", "Great. Next question. Have you had any experience of working with children?"],
+        ["Daniel", "A bit. I used to play a lot of football at school, but last year I helped to coach a junior hockey team in my home town. The children were between nine and eleven."],
+        ["Karen", "That's exactly the age group we have. And do you hold any certificates? Some people have a driving licence or a first aid certificate, for example."],
+        ["Daniel", "I haven't done first aid, I'm afraid. I do have a swimming certificate, though. It's the one for pool safety. I got it in March."],
+        ["Karen", "Oh, that's very useful, because we have a lake here. Don't worry about first aid. We teach that during the training days."],
+        ["Daniel", "Oh, good. Could I ask you a few questions about the job as well?"],
+        ["Karen", "Of course. Go ahead."],
+        ["Daniel", "What's the pay like?"],
+        ["Karen", "Last summer it was two hundred and sixty pounds a week, but it's gone up this year. It's now two hundred and eighty-five. And you don't pay anything for food or accommodation."],
+        ["Daniel", "That sounds fair. Where do the staff sleep? Is it in tents, like the children?"],
+        ["Karen", "No, the children love the tents, but our leaders are in cabins at the edge of the wood. There are four people in each one, and they have proper beds and hot showers."],
+        ["Daniel", "That's a relief! And what about free time?"],
+        ["Karen", "You work six days out of seven. Most people hope for Saturday or Sunday off, but those are our busiest days, when families arrive and leave. So everyone's day off is in the middle of the week, on Wednesday."],
+        ["Daniel", "Okay, I don't mind that. Is there anything special I should bring with me?"],
+        ["Karen", "We'll give you a uniform, that's two shirts and a jacket, and we have plenty of waterproof trousers to lend out. But please bring a torch. The paths aren't lit at night, and there's no shop nearby where you could buy one."],
+        ["Daniel", "I'll write that down. So what happens next?"],
+        ["Karen", "We'd like to talk to you by video call. It takes about half an hour. The camp director, Mister Lowe, does all the interviews himself. How about this Tuesday afternoon?"],
+        ["Daniel", "I'm sorry, I've got classes all afternoon on Tuesday. Could we do it later in the week? Thursday or Friday, maybe?"],
+        ["Karen", "He's away on Friday. Let's say Thursday at two o'clock, then. I'll send you the link by email."],
+        ["Daniel", "Lovely. Do I need to prepare anything?"],
+        ["Karen", "Yes, one small thing. He asks everybody to describe a game that they could play with a group of children on a rainy day. It needn't be anything complicated."],
+        ["Daniel", "A game. All right, I'll think of a good one. Thanks very much for your help, Karen."],
+        ["Karen", "You're welcome, Daniel. Good luck!"]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Pinewood Summer Camps – Application form",
+          "limit": 2,
+          "items": [
+            { "q": "Surname: ____", "key": "Brannigan", "ex": "Nama belakang dieja huruf demi huruf: B-R-A-N-N-I-G-A-N. Perhatikan dua huruf N di tengah.", "ev": "My name's Daniel Brannigan" },
+            { "q": "Age now: ____", "key": "19", "alt": ["nineteen"], "ex": "Daniel sekarang berusia 19 tahun. Angka 20 adalah usianya nanti pada bulan September, sedangkan 18 hanyalah usia minimum.", "ev": "I'm nineteen at the moment" },
+            { "q": "University subject: ____", "key": "geography", "ex": "Ia mulai di jurusan sejarah, tetapi pindah saat Natal dan kini belajar geografi.", "ev": "now I'm doing geography" },
+            { "q": "Can start work on: ____", "key": "4 July", "alt": ["4th July", "July 4", "July 4th", "fourth July"], "ex": "Staf harus datang tanggal 4 Juli untuk pelatihan. Tanggal 8 Juli adalah hari anak-anak datang.", "ev": "Could you start on the fourth of July" },
+            { "q": "Experience: helped to coach a junior ____ team", "key": "hockey", "ex": "Sepak bola adalah olahraga yang ia mainkan di sekolah; yang ia latih adalah tim hoki junior.", "ev": "I helped to coach a junior hockey team" },
+            { "q": "Certificate held: ____", "key": "swimming", "ex": "Daniel belum punya sertifikat P3K (first aid), tetapi memiliki sertifikat renang.", "ev": "I do have a swimming certificate" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Information about the job",
+          "limit": 2,
+          "items": [
+            { "q": "Weekly pay this summer: £____", "key": "285", "alt": ["£285"], "ex": "Bayaran tahun lalu 260 pound; tahun ini naik menjadi 285 pound per minggu.", "ev": "It's now two hundred and eighty-five" },
+            { "q": "Staff sleep in ____ near the wood", "key": "cabins", "ex": "Tenda (tents) hanya untuk anak-anak; para pemimpin kegiatan tidur di kabin.", "ev": "our leaders are in cabins at the edge of the wood" },
+            { "q": "Staff need to bring a ____", "key": "torch", "ex": "Seragam dan celana tahan air disediakan, tetapi senter harus dibawa sendiri karena jalan setapak gelap.", "ev": "But please bring a torch" },
+            { "q": "Day of video interview: ____", "key": "Thursday", "ex": "Selasa Daniel ada kelas dan Jumat direktur tidak ada, sehingga disepakati hari Kamis.", "ev": "Let's say Thursday at two o'clock" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Saltmarsh Point Marine Centre",
+      "topic": "travel-tourism",
+      "voices": { "Guide": "f" },
+      "script": [
+        ["Guide", "Good morning, everybody, and welcome to Saltmarsh Point Marine Centre. My name's Elaine, and before you go off and explore, I'd like to tell you a little about the building and explain what you can see today."],
+        ["Guide", "People often ask me about this lovely old stone building. Because we're next to the harbour, visitors usually guess that it was a fish market, or perhaps a place where boats were made. In fact, it was built as a lifeboat station. The crew kept their rescue boat in the big hall where you're standing now, and they pulled it down to the water through those wide doors behind you. The station moved further along the coast about forty years ago, and the building was empty until a group of local scientists took it over."],
+        ["Guide", "If you've been here before, you'll notice a change this year. We still have the same small café, and I'm afraid the car park is no bigger than it was. But thanks to a gift from a local family, we've been able to open a laboratory with glass walls, where you can watch our scientists while they work. It opened in April, and it's already very popular. By the way, a word about prices. Adults pay twelve pounds and children pay six. Students used to pay the full adult price, but now they get a reduction if they show a card. And for the first time, anyone who lives in the town can come in free of charge, on any day of the year. Just show something with your address on it."],
+        ["Guide", "Most visitors walk straight into the first room on the ground floor, and as a result it gets very crowded in the mornings. So here's my advice. Take the stairs to the top floor first, and then work your way down. You'll have much more space, and you'll finish near the café, which is a nice place to end."],
+        ["Guide", "Now, let me go through the main areas. On the top floor there's the Rooftop Terrace, where you can look for seals through our telescopes. You don't need a ticket for it, but do put on a coat before you go out. Even in summer there's a strong wind from the sea, and people are often surprised by how chilly it feels up there. One floor down is the Shark Gallery. You're welcome to take pictures there, as long as you turn off the flash on your camera or phone, because sudden bright light upsets the animals."],
+        ["Guide", "Next to that is the Seahorse Nursery, where we raise young seahorses. It's a tiny room, and only eight people can go in at a time, so you have to reserve a place. You can do that at the front desk or on our website, but please don't just turn up at the door. On the same floor is the Film Theatre. We show a wonderful film about life in the deep ocean, and it runs every hour. There is a charge of three pounds for this, as it isn't part of your entrance ticket."],
+        ["Guide", "On the ground floor you'll find the Touch Table, where you can hold starfish and crabs. The people who look after it aren't employees. They're retired teachers, fishermen and so on, who give up their free time to be here, and they know an amazing amount, so do ask them questions. And finally, outside in the yard, is the Rescue Pool, where we look after injured seals until they're strong enough to go back to the sea. You can visit it whenever you like, but I'd suggest you go at about four o'clock, just before we close. That's when the seals are fed, and they're much more active. In the morning they mostly sleep."],
+        ["Guide", "Right, that's everything from me. The toilets are behind the front desk, and we close at half past four. Enjoy your visit!"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What was the building originally used for?", "options": [["A", "selling fish"], ["B", "rescuing people at sea"], ["C", "building boats"]], "key": "B", "ex": "Gedung itu dibangun sebagai stasiun sekoci penyelamat (lifeboat station). Pasar ikan dan galangan kapal hanyalah tebakan pengunjung.", "ev": "it was built as a lifeboat station" },
+            { "q": "What is new at the centre this year?", "options": [["A", "a place to see scientists working"], ["B", "a larger café"], ["C", "extra parking spaces"]], "key": "A", "ex": "Yang baru adalah laboratorium berdinding kaca. Kafe masih sama kecilnya dan tempat parkir tidak bertambah luas.", "ev": "open a laboratory with glass walls, where you can watch our scientists while they work" },
+            { "q": "Who can now visit the centre without paying?", "options": [["A", "children"], ["B", "students"], ["C", "local residents"]], "key": "C", "ex": "Warga kota kini masuk gratis. Anak-anak membayar enam pound dan mahasiswa hanya mendapat potongan harga.", "ev": "anyone who lives in the town can come in free of charge" },
+            { "q": "What does the speaker advise visitors to do first?", "options": [["A", "have something to eat"], ["B", "go to the highest floor"], ["C", "see the first room downstairs"]], "key": "B", "ex": "Ia menyarankan naik ke lantai teratas dulu karena ruang pertama di lantai dasar penuh pada pagi hari; kafe cocok untuk akhir kunjungan.", "ev": "Take the stairs to the top floor first" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does the speaker say about each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [["A", "Children must be with an adult."], ["B", "It must be booked in advance."], ["C", "It is best to go there late in the day."], ["D", "Visitors have to pay extra."], ["E", "It is run by volunteers."], ["F", "Warm clothing is recommended."], ["G", "Camera flash is not permitted."], ["H", "It is closed on some days."]],
+          "items": [
+            { "q": "Rooftop Terrace", "key": "F", "ex": "Pengunjung diminta memakai mantel karena angin laut membuat teras terasa dingin.", "ev": "do put on a coat before you go out" },
+            { "q": "Shark Gallery", "key": "G", "ex": "Memotret boleh, tetapi lampu kilat harus dimatikan karena mengganggu hewan.", "ev": "as long as you turn off the flash on your camera or phone" },
+            { "q": "Seahorse Nursery", "key": "B", "ex": "Hanya delapan orang boleh masuk sekaligus sehingga tempat harus dipesan dulu.", "ev": "so you have to reserve a place" },
+            { "q": "Film Theatre", "key": "D", "ex": "Film dikenai biaya tiga pound yang tidak termasuk dalam tiket masuk.", "ev": "There is a charge of three pounds for this" },
+            { "q": "Touch Table", "key": "E", "ex": "Penjaganya bukan pegawai, melainkan orang yang menyumbangkan waktu luangnya, yaitu relawan.", "ev": "who give up their free time to be here" },
+            { "q": "Rescue Pool", "key": "C", "ex": "Waktu terbaik sekitar pukul empat, tepat sebelum tutup, saat anjing laut diberi makan.", "ev": "I'd suggest you go at about four o'clock, just before we close" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Problem in a Group Project",
+      "topic": "academic-discussion",
+      "voices": { "Priya": "f", "Dr Hale": "m" },
+      "script": [
+        ["Dr Hale", "Come in, Priya. Have a seat. Your email said there was some difficulty with your business project. Are you hoping for more time?"],
+        ["Priya", "No, the deadline's fine, Doctor Hale. And I don't want to leave the group or anything like that. It's just that we can't agree about who should be doing what, and I'd really like to know how you think we should handle it."],
+        ["Dr Hale", "I see. Well, that's what I'm here for. When did things start to go wrong? You all seemed very cheerful in the first week."],
+        ["Priya", "We were! We chose our topic quickly, a marketing plan for a small bakery, and everyone liked it. Then at the second meeting we shared out the tasks, but only by talking about it. Nobody made a note of anything. A week later we all remembered it differently, and two people had written the same section."],
+        ["Dr Hale", "Ah, yes. That's very common. You know, students often believe that a good group never argues. But in my experience, nearly every team goes through a stage like this near the beginning, and the ones that talk about it honestly often produce better work than groups where everybody is polite and says nothing."],
+        ["Priya", "That makes me feel a bit better. But we aren't really talking honestly. Most of it happens in our group chat, at night."],
+        ["Dr Hale", "And how is that going?"],
+        ["Priya", "Badly. People do answer, and quite fast, actually. The trouble is that a short message can sound rude when the person didn't mean it at all. Last Sunday somebody wrote, fine, do what you want, and it took two days to discover that he wasn't angry. He was just tired."],
+        ["Dr Hale", "Then I'd keep the chat for simple things, like times and places, and discuss anything serious face to face. Now, some tutors would tell you to elect a leader. I'm not sure that would help you at this point. It could make things worse. What I'd do is ask everybody to write down, on one page, what they've finished and what they still plan to do. Then compare the pages when you're together."],
+        ["Priya", "So we'd see the gaps and the parts we've done twice. Yes, I like that. I'll ask them all to do it before Thursday's meeting."],
+        ["Dr Hale", "Good. Now tell me about the other three. It helps to think about what each person is good at, not just what annoys you."],
+        ["Priya", "Okay. Well, there's Marcus. He has the best ideas of all of us. The plan to sell bread to local restaurants was his. But he comes late to every meeting, sometimes by half an hour, and then we have to explain everything again."],
+        ["Dr Hale", "Has anyone asked him why?"],
+        ["Priya", "No, we haven't. I think he has a job, but I'm not certain."],
+        ["Dr Hale", "It would be worth finding out. And Lena?"],
+        ["Priya", "Lena's really careful. She checks every number twice, and we'd have made some terrible mistakes with the costs without her. The problem is that she hardly speaks at meetings. Afterwards she tells me privately that she didn't agree with something, and by then it's too late."],
+        ["Dr Hale", "Some people need time to think before they speak. You could send round a list of questions the day before, so she can prepare."],
+        ["Priya", "That's a good idea. Then there's Tomasz. He's friendly, and he's done more work than anybody. But he rewrites other people's sections without asking them first. He changed my whole introduction last week, and I only found out when I opened the file."],
+        ["Dr Hale", "How did you feel about that?"],
+        ["Priya", "Honestly? I was upset. Although I have to admit, his version was clearer."],
+        ["Dr Hale", "Then perhaps you should use that skill. Why not make him the editor? He could improve the whole report at the end, with everyone's permission."],
+        ["Priya", "Oh, that would suit him perfectly. And who should give the presentation? I thought about doing it myself."],
+        ["Dr Hale", "Who's the most confident speaker?"],
+        ["Priya", "Marcus, definitely. He did some acting at school, and people listen to him. Tomasz gets very nervous, and Lena would hate it. She did offer to make the slides, though, because she took a design course last summer."],
+        ["Dr Hale", "There you are, then. You've nearly solved it yourself. Come and see me again after Thursday, and let me know how it went."],
+        ["Priya", "I will. Thanks very much, Doctor Hale."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why has Priya come to see Dr Hale?", "options": [["A", "to ask for a later deadline"], ["B", "to get advice about sharing the work"], ["C", "to request a move to another group"]], "key": "B", "ex": "Priya ingin tahu cara mengatasi ketidaksepakatan tentang pembagian tugas. Ia menolak secara jelas soal tenggat dan soal keluar dari kelompok.", "ev": "we can't agree about who should be doing what, and I'd really like to know how you think we should handle it" },
+            { "q": "The group's problems began because", "options": [["A", "they took too long to choose a topic."], ["B", "some members disliked the topic."], ["C", "they kept no record of what they had decided."]], "key": "C", "ex": "Tugas dibagi hanya secara lisan dan tidak dicatat. Topik justru dipilih cepat dan disukai semua orang.", "ev": "Nobody made a note of anything" },
+            { "q": "What does Dr Hale say about disagreement in groups?", "options": [["A", "It can lead to better results."], ["B", "It is a sign of a badly chosen team."], ["C", "It usually happens near the end of a project."]], "key": "A", "ex": "Kelompok yang membicarakan konflik secara jujur sering menghasilkan karya lebih baik. Ia menyebut konflik muncul di awal, bukan di akhir.", "ev": "the ones that talk about it honestly often produce better work" },
+            { "q": "What is the main problem with the group chat?", "options": [["A", "People reply too slowly."], ["B", "There are too many messages."], ["C", "People misunderstand each other's feelings."]], "key": "C", "ex": "Pesan pendek terdengar kasar padahal tidak dimaksudkan begitu. Balasan sebenarnya cepat, dan jumlah pesan tidak dikeluhkan.", "ev": "a short message can sound rude when the person didn't mean it at all" },
+            { "q": "What does Dr Hale recommend that the group should do next?", "options": [["A", "choose one person as leader"], ["B", "each write a summary of their own work"], ["C", "stop using the group chat completely"]], "key": "B", "ex": "Ia menyarankan setiap anggota menulis satu halaman tentang pekerjaan yang selesai dan yang direncanakan. Memilih ketua dianggap bisa memperburuk keadaan, dan chat masih boleh untuk hal sederhana.", "ev": "ask everybody to write down, on one page, what they've finished and what they still plan to do" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Which member of the group is described in each statement? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [["A", "Marcus"], ["B", "Lena"], ["C", "Tomasz"]],
+          "items": [
+            { "q": "This person often misses the start of meetings.", "key": "A", "ex": "Marcus selalu datang terlambat, kadang sampai setengah jam.", "ev": "he comes late to every meeting" },
+            { "q": "This person does not share disagreement openly.", "key": "B", "ex": "Lena hampir tidak bicara di rapat dan baru menyampaikan ketidaksetujuannya secara pribadi setelahnya.", "ev": "Afterwards she tells me privately that she didn't agree with something" },
+            { "q": "This person changes others' writing without permission.", "key": "C", "ex": "Tomasz menulis ulang bagian orang lain tanpa bertanya dulu.", "ev": "he rewrites other people's sections without asking them first" },
+            { "q": "This person would be the best at presenting the project.", "key": "A", "ex": "Marcus paling percaya diri berbicara karena pernah berakting di sekolah, sedangkan Tomasz gugup dan Lena tidak akan suka.", "ev": "Marcus, definitely. He did some acting at school, and people listen to him" },
+            { "q": "This person has studied a skill that is useful for making slides.", "key": "B", "ex": "Lena menawarkan diri membuat salindia karena pernah mengikuti kursus desain musim panas lalu.", "ev": "She did offer to make the slides, though, because she took a design course last summer" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The History of the Typewriter",
+      "topic": "technology",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. In this series on everyday machines, we've already looked at the camera and the telephone. Today I want to talk about a machine that most of you have probably never used, but whose influence is under your fingers every day. I mean the typewriter."],
+        ["Lecturer", "The idea is older than many people think. In seventeen fourteen, an English engineer called Henry Mill was given a patent for a machine that could print letters on paper, one after another. Unfortunately, we know almost nothing about it. There's no evidence that it was ever sold, and no drawing of it has survived, so we can only guess what it looked like. About a hundred years later, in Italy, Pellegrino Turri built a writing machine for a friend of his, a countess who was blind. She wanted to be able to write private letters without anybody's help. The machine itself has disappeared, but some of her letters still exist. Turri also needed a way to put marks on the page, and for this he used a kind of carbon paper, which supplied the ink."],
+        ["Lecturer", "So there were many attempts, but the first machine to be a real commercial success came from the United States. In the late eighteen sixties, Christopher Sholes and his partners in Milwaukee designed a model which they later sold to the Remington company. Remington was a good choice. It was known for making guns, but it also produced sewing machines, so its workers had plenty of experience with small moving metal parts. In fact, the first Remington typewriter even had flowers painted on it, and some had a foot pedal, exactly like the company's other machines."],
+        ["Lecturer", "This first model, sold from eighteen seventy-four, had some serious weaknesses. To begin with, it could only print capital letters, so every message looked as if the writer was shouting. And because the letters hit the paper from below, typists couldn't see what they had written until several lines later. It didn't sell well. The second model, four years later, was a big improvement. It introduced something we still have today, the shift key. This meant that each metal bar could carry two characters, a small letter and a large one. As a result, the machine didn't need so many keys, and that made it easier to learn."],
+        ["Lecturer", "Now, what about the famous arrangement of letters, beginning Q, W, E, R, T, Y? You may have heard that it was designed to slow typists down. There's little evidence for that. A more common explanation is that letters which were often used together were placed apart, in order to stop the metal bars from jamming when they moved up at the same time. Some historians now question this story too, and suggest that telegraph operators influenced the design. What's certain is that once people had learned this arrangement, nobody wanted to learn another one."],
+        ["Lecturer", "Let's turn to the effect on society. Before the typewriter, office letters were copied by hand, and nearly all of this work was done by men. By the early twentieth century, typing had become a job for women, and thousands of them entered offices for the first time. For many it meant independence. However, we shouldn't make this sound too perfect. They generally earned less than the male clerks they worked beside, and they were often expected to leave when they got married."],
+        ["Lecturer", "The machine continued to develop. Electric typewriters became common in offices in the middle of the twentieth century, and in nineteen sixty-one IBM introduced a very clever model called the Selectric. Instead of a set of separate bars, it had one small metal ball with all the letters on its surface. The ball turned and moved across the page, so typing became faster and smoother. But by the nineteen eighties, computers with word-processing programs were taking over, and one factory after another closed."],
+        ["Lecturer", "And yet the typewriter hasn't completely disappeared. There's a small but lively market for old machines, and some novelists still prefer them. It isn't because typewriters are cheaper or quicker. It's because a typewriter does only one thing. There's no email and no internet, so there are no distractions, and you just write. Next week, we'll look at how the keyboard moved from the desk to the phone in your pocket."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The history of the typewriter",
+          "limit": 1,
+          "items": [
+            { "q": "Henry Mill's machine (1714): its appearance is unknown because no ____ of it exists today", "key": "drawing", "alt": ["drawings"], "ex": "Dosen mengatakan tidak ada gambar mesin itu yang tersisa, jadi bentuknya hanya bisa ditebak.", "ev": "no drawing of it has survived, so we can only guess what it looked like" },
+            { "q": "Turri's machine: made for a friend who was ____", "key": "blind", "ex": "Mesin Turri dibuat untuk seorang countess tunanetra agar bisa menulis surat pribadi sendiri.", "ev": "a countess who was blind" },
+            { "q": "Turri used carbon paper to provide the ____", "key": "ink", "ex": "Kertas karbon berfungsi memasok tinta; 'provide' adalah parafrase dari 'supplied'.", "ev": "he used a kind of carbon paper, which supplied the ink" },
+            { "q": "Remington company: already made guns and ____ machines", "key": "sewing", "ex": "Selain senjata, Remington memproduksi mesin jahit sehingga pekerjanya terbiasa dengan komponen logam kecil.", "ev": "it also produced sewing machines" },
+            { "q": "First Remington model: every letter was printed as a ____", "key": "capital", "ex": "Model pertama hanya bisa mencetak huruf kapital.", "ev": "it could only print capital letters" },
+            { "q": "Second model: the shift key reduced the number of ____ needed", "key": "keys", "ex": "Karena satu batang logam memuat dua karakter, mesin tidak memerlukan begitu banyak tombol. Batang (bars) disebut memuat dua karakter, tetapi yang dinyatakan berkurang adalah tombol.", "ev": "the machine didn't need so many keys" },
+            { "q": "QWERTY layout: possibly intended to prevent the bars from ____", "key": "jamming", "ex": "Penjelasan yang umum: huruf yang sering berpasangan dipisah agar batang logam tidak macet.", "ev": "in order to stop the metal bars from jamming" },
+            { "q": "Women typists: usually paid less than male ____", "key": "clerks", "ex": "Pengetik perempuan umumnya dibayar lebih rendah daripada juru tulis laki-laki di kantor yang sama.", "ev": "They generally earned less than the male clerks they worked beside" },
+            { "q": "IBM Selectric (1961): letters were on a metal ____", "key": "ball", "ex": "Selectric mengganti batang-batang terpisah dengan satu bola logam kecil yang memuat semua huruf.", "ev": "it had one small metal ball with all the letters on its surface" },
+            { "q": "Today: some novelists like typewriters because they offer no ____", "key": "distractions", "ex": "Penulis menyukainya karena tidak ada email dan internet sehingga tidak ada gangguan; bukan karena lebih murah atau lebih cepat.", "ev": "There's no email and no internet, so there are no distractions" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Hidden Web Beneath the Forest",
+      "topic": "science",
+      "paragraphs": [
+        "Turn over a rotting log in almost any forest and you will probably see a mass of fine white threads. These threads, called hyphae, belong to a fungus. Most people think of a fungus as a mushroom, but a mushroom is only a temporary structure, produced for a short time in order to spread the next generation. The real body of the organism is the mycelium, a network of hyphae that spreads through soil and wood and may live for many years. In the American state of Oregon, a single honey fungus has been found to cover more than nine square kilometres, although a visitor walking across it would notice very little.",
+        "Many fungi live by breaking down dead material, but others have formed a partnership with living plants. This relationship was named in 1885 by the German botanist Albert Bernhard Frank. He had been asked to find out whether truffles, the expensive underground fungi eaten as a luxury, could be grown on farms. He did not succeed in farming them, but he noticed that the roots of nearby trees were covered in fungal threads, and that these trees appeared to be healthy. He called the combination of root and fungus a mycorrhiza, from the Greek words for fungus and root. Frank suggested that both partners benefited. Many of his colleagues, who regarded fungi as a cause of disease, refused to believe him, and the argument continued for decades.",
+        "Frank turned out to be right. We now know that the great majority of land plants have fungal partners. The arrangement is a kind of trade. Plants use sunlight to make sugars, and they pass some of these to the fungus, which cannot produce its own food. In return, the fungus supplies water and nutrients, especially phosphorus and nitrogen. It is well suited to this task because hyphae are far thinner than even the finest root, so they can reach into tiny gaps between grains of soil that a root could never enter. In effect, the fungus gives the plant a much larger root system at a low price.",
+        "Not all of these partnerships work in the same way. In the more common type, the fungus actually grows into the cells of the root, where it forms tiny branching structures that look like trees. Grasses, most garden vegetables and the majority of the world's food crops depend on this type. In the second type, the fungus wraps itself around the tips of the roots like a glove and grows between the cells without entering them. This is the usual arrangement for pines, oaks and birches, and it is these fungi that produce many of the mushrooms found on the forest floor in autumn.",
+        "A single fungus can be attached to several plants at once, and in the 1990s this fact led to a famous experiment. Researchers in Canada planted young birch and fir trees close together and gave each kind a different form of carbon that could be traced. They later found that some of the carbon from the birches had arrived in the firs, and the other way round. When the firs were kept in shade, and so were unable to make much sugar of their own, they gained more from their neighbours. The idea of a forest connected by an underground web quickly caught the public imagination, and soon books and films were describing trees that feed their young and send each other warnings.",
+        "Some scientists now feel that the story has run ahead of the facts. In recent reviews of the research, they point out that it is extremely difficult to map fungal connections in a real forest, and that this has been done for only a few species. They also note that carbon can move from one plant to another simply by passing through the soil, so an experiment must be designed with great care if it is to prove that a fungus carried it. None of this means that the networks do not exist. It means that nobody yet knows how important they are to a full-grown tree.",
+        "What is certain is that some plants take advantage of the system. The ghost plant, which grows in dark woods in North America and Asia, is completely white because it has no chlorophyll, the green substance that other plants use to capture light. Instead, it connects itself to a fungus that is already receiving sugar from a tree, and lives on what it takes. It appears to give nothing back.",
+        "Farmers, too, are beginning to take an interest in what lies under their fields. Ploughing cuts the threads of a fungal network to pieces, and it may need a long time to recover. Heavy use of phosphorus fertiliser has a different effect: a plant that can obtain this nutrient easily has less reason to feed a fungal partner. Companies now sell fungal powders that can be added to the ground, but the results of trials have been mixed, perhaps because the introduced species cannot always compete with the local ones. For the moment, simpler methods seem more reliable. Disturbing the soil as little as possible, and sowing cover crops so that fields are never left bare, allows the fungi that are already there to do their work."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "The mushroom is the part of a fungus that lasts the longest.", "key": "FALSE", "ex": "Jamur payung hanya struktur sementara; tubuh sebenarnya adalah miselium yang bisa hidup bertahun-tahun.", "ev": "a mushroom is only a temporary structure" },
+            { "q": "The honey fungus in Oregon has damaged a large number of trees.", "key": "NOT GIVEN", "ex": "Bacaan hanya menyebut luasnya dan bahwa pengunjung nyaris tidak menyadarinya. Kerusakan pada pohon tidak dibahas.", "ev": "a single honey fungus has been found to cover more than nine square kilometres" },
+            { "q": "Frank's discovery came from research into a type of food.", "key": "TRUE", "ex": "Frank semula diminta meneliti apakah truffle, jamur mahal yang dimakan, bisa dibudidayakan.", "ev": "He had been asked to find out whether truffles, the expensive underground fungi eaten as a luxury, could be grown on farms" },
+            { "q": "Other scientists of the time quickly accepted Frank's explanation.", "key": "FALSE", "ex": "Banyak rekannya menolak percaya dan perdebatan berlangsung puluhan tahun.", "ev": "refused to believe him, and the argument continued for decades" },
+            { "q": "Fungal threads can get into spaces that are too small for roots.", "key": "TRUE", "ex": "Hifa jauh lebih tipis daripada akar terhalus sehingga bisa masuk ke celah kecil di antara butir tanah.", "ev": "they can reach into tiny gaps between grains of soil that a root could never enter" },
+            { "q": "In most food crops, the fungus stays outside the root cells.", "key": "FALSE", "ex": "Sebagian besar tanaman pangan bergantung pada tipe pertama, yaitu jamur yang tumbuh masuk ke dalam sel akar. Tipe yang tetap di luar sel terdapat pada pinus, ek, dan birch.", "ev": "the fungus actually grows into the cells of the root ... the majority of the world's food crops depend on this type" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Fungal networks: evidence and uses",
+          "limit": 1,
+          "items": [
+            { "q": "Canadian experiment: ____ was followed as it moved between two kinds of tree", "key": "carbon", "ex": "Peneliti memberi tiap jenis pohon bentuk karbon berbeda yang bisa dilacak.", "ev": "gave each kind a different form of carbon that could be traced" },
+            { "q": "Firs received more when they were growing in ____", "key": "shade", "ex": "Saat ditempatkan di tempat teduh, pohon fir menerima lebih banyak dari tetangganya.", "ev": "When the firs were kept in shade ... they gained more from their neighbours" },
+            { "q": "Doubts: substances may pass through the ____ rather than through a fungus", "key": "soil", "ex": "Pengkritik mencatat bahwa karbon bisa berpindah hanya dengan melewati tanah.", "ev": "carbon can move from one plant to another simply by passing through the soil" },
+            { "q": "The ghost plant is white because it lacks ____", "key": "chlorophyll", "ex": "Tanaman hantu berwarna putih karena tidak punya klorofil.", "ev": "is completely white because it has no chlorophyll" },
+            { "q": "Networks in fields are physically broken by ____", "key": "ploughing", "ex": "Membajak memotong-motong benang jamur. Pupuk punya pengaruh lain, bukan memutus secara fisik.", "ev": "Ploughing cuts the threads of a fungal network to pieces" },
+            { "q": "Tests of fungal ____ sold by companies have not always been successful", "key": "powders", "alt": ["powder"], "ex": "Perusahaan menjual bubuk jamur, tetapi hasil ujinya beragam.", "ev": "Companies now sell fungal powders that can be added to the ground, but the results of trials have been mixed" },
+            { "q": "It is better to protect existing fungi, e.g. by planting ____ crops", "key": "cover", "ex": "Menabur tanaman penutup (cover crops) menjaga lahan tidak gundul sehingga jamur setempat tetap bekerja.", "ev": "sowing cover crops so that fields are never left bare" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fresh Water from the Sea",
+      "topic": "environment",
+      "paragraphs": [
+        "Almost all of the water on Earth is salty, and people have dreamed of drinking from the sea for a very long time. More than two thousand years ago, the Greek thinker Aristotle observed that when sea water evaporates and then becomes liquid again, it is no longer salty. Sailors later used this knowledge on long voyages, boiling sea water and collecting the steam. The method worked, but it needed so much wood or coal that it could provide only a few cups a day for each person. For centuries, removing salt from water remained a trick for emergencies, not a way of supplying a town.",
+        "This changed in the middle of the twentieth century, when engineers began to build distillation plants on an industrial scale. In the most common design, hot sea water flows through a series of chambers, each with a lower air pressure than the one before, so that some of the water turns to steam again and again. Most of the early giants were constructed around the Persian Gulf. The region had few rivers and fast-growing cities, but it had plenty of cheap oil and gas to heat the water. Many plants were built beside power stations so that the same heat could be used twice. For countries without such resources, however, the cost was simply too high.",
+        "The answer to this problem came from California. Around 1960, two researchers at a university there developed an artificial membrane, a thin film that let water molecules through but held back most of the salt. If enough force was applied to salty water on one side, fresh water came out on the other. No boiling was needed. This technique, called reverse osmosis, was at first suitable only for slightly salty water from under the ground, and the early membranes were easily damaged. But they improved steadily, and today most new desalination plants around the world use them.",
+        "Visitors to a modern plant are often surprised by how quiet and clean it is. Sea water first passes through screens that remove fish, seaweed and rubbish. It then sinks slowly through beds of sand, which catch smaller pieces of dirt that might block the membranes. After that, powerful pumps push the water into long tubes packed with tightly rolled membrane. A little less than half of it comes out as fresh water. This water is in fact too pure: it has an unpleasant flat taste, and it can damage metal pipes. For this reason, minerals such as calcium are added before it is sent to people's homes.",
+        "In the 1970s, the pumps in a plant like this used an enormous amount of electricity. Since then the figure has dropped sharply, partly because of better membranes and partly because of a simple but clever idea. The salty liquid that leaves the tubes is still under high pressure, and special devices now capture this pressure and use it to help push in the next load of sea water. As a result, desalinated water is several times cheaper than it was. Even so, engineers believe that further large savings are unlikely, because separating salt from water will always require a certain minimum of energy. Desalinated water is still usually more expensive than water from a river or lake, and if the electricity comes from coal or gas, it also adds to climate change. Some newer plants therefore buy their power from solar or wind farms.",
+        "There is also the question of what to do with everything that is left behind. For every litre of fresh water, a plant typically produces more than a litre of brine, which is about twice as salty as the ocean and may contain traces of cleaning chemicals. Because brine is heavier than ordinary sea water, it tends to sink and spread across the seabed, where it can reduce the amount of oxygen available to plants and animals. The usual solution is to release it through long pipes with many small nozzles, which shoot it upwards so that it mixes quickly with the surrounding water. Careful studies near well-run plants have found that the effects are limited to a small area, but not every plant is well run.",
+        "Desalination now supplies a large part of the drinking water in several dry countries, and for some small islands there is no realistic alternative. Yet many water experts argue that it should not be the first choice elsewhere. Repairing leaking pipes, persuading farmers to use less wasteful systems, and cleaning used water so that it can be used again usually cost less and do less harm. There is a danger, they say, that a shiny new plant will make people feel that the problem has been solved, and that they can go on using water carelessly. The sea may be endless, but the energy and money needed to drink from it are not."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "Dealing with a harmful waste product"], ["ii", "Ancient knowledge with limited practical use"], ["iii", "A series of steps from sea to tap"], ["iv", "Public complaints about the taste of water"], ["v", "Cheaper than before, but with limits"], ["vi", "A new material that removed the need for heat"], ["vii", "Reasons to try other solutions first"], ["viii", "Large plants in places with plentiful fuel"], ["ix", "The effect of desalination on the fishing industry"]],
+          "items": [
+            { "q": "Paragraph A", "key": "ii", "ex": "Paragraf A: prinsipnya sudah dikenal Aristoteles dan pelaut, tetapi hanya menghasilkan sedikit air untuk keadaan darurat.", "ev": "removing salt from water remained a trick for emergencies, not a way of supplying a town" },
+            { "q": "Paragraph B", "key": "viii", "ex": "Pabrik raksasa awal dibangun di sekitar Teluk Persia karena minyak dan gas di sana murah.", "ev": "it had plenty of cheap oil and gas to heat the water" },
+            { "q": "Paragraph C", "key": "vi", "ex": "Paragraf C membahas membran buatan yang memisahkan garam dengan tekanan, tanpa perlu mendidihkan air.", "ev": "developed an artificial membrane ... No boiling was needed" },
+            { "q": "Paragraph D", "key": "iii", "ex": "Paragraf D menguraikan tahap demi tahap: saringan, pasir, pompa, membran, lalu penambahan mineral. Rasa air hanya detail kecil, dan tidak ada keluhan masyarakat (iv).", "ev": "Sea water first passes through screens ... It then sinks slowly through beds of sand ... After that, powerful pumps push the water" },
+            { "q": "Paragraph E", "key": "v", "ex": "Biaya turun beberapa kali lipat, tetapi penghematan besar berikutnya kecil kemungkinannya karena ada batas minimum energi.", "ev": "desalinated water is several times cheaper than it was. Even so, engineers believe that further large savings are unlikely" },
+            { "q": "Paragraph F", "key": "i", "ex": "Paragraf F membahas air garam pekat (brine) sebagai limbah dan cara melepaskannya. Industri perikanan (ix) tidak disebut.", "ev": "There is also the question of what to do with everything that is left behind" },
+            { "q": "Paragraph G", "key": "vii", "ex": "Para ahli berpendapat perbaikan pipa, irigasi hemat, dan daur ulang air sebaiknya didahulukan.", "ev": "many water experts argue that it should not be the first choice elsewhere" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Inside a modern desalination plant",
+          "limit": 1,
+          "items": [
+            { "q": "After large objects have been taken out, the water moves through ____, which removes smaller dirt.", "key": "sand", "alt": ["beds"], "ex": "Setelah saringan, air meresap perlahan melalui lapisan pasir yang menangkap kotoran kecil.", "ev": "It then sinks slowly through beds of sand, which catch smaller pieces of dirt" },
+            { "q": "Pumps then force it through membranes, and ____ are put into the fresh water to improve its taste and protect pipes.", "key": "minerals", "ex": "Air terlalu murni sehingga rasanya hambar dan dapat merusak pipa; karena itu mineral ditambahkan.", "ev": "minerals such as calcium are added before it is sent to people's homes" },
+            { "q": "Energy use has been cut by devices that reuse the ____ in the salty liquid leaving the tubes.", "key": "pressure", "ex": "Alat khusus menangkap tekanan dari cairan asin yang keluar untuk mendorong air laut berikutnya.", "ev": "special devices now capture this pressure and use it to help push in the next load of sea water" },
+            { "q": "The remaining brine is heavy, so it can settle on the ____.", "key": "seabed", "ex": "Karena lebih berat daripada air laut biasa, brine tenggelam dan menyebar di dasar laut.", "ev": "it tends to sink and spread across the seabed" },
+            { "q": "There, living things may suffer from a lack of ____.", "key": "oxygen", "ex": "Brine dapat mengurangi oksigen yang tersedia bagi tumbuhan dan hewan.", "ev": "it can reduce the amount of oxygen available to plants and animals" },
+            { "q": "To avoid this, plants release the brine through pipes fitted with ____ that help it to mix with sea water.", "key": "nozzles", "ex": "Pipa panjang dengan banyak nosel kecil menyemprotkan brine ke atas sehingga cepat bercampur.", "ev": "release it through long pipes with many small nozzles" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In Defence of Boredom?",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Few feelings have a worse reputation than boredom. Parents apologise for it, teachers fear it and technology companies earn enormous sums by promising to remove it. Recently, however, boredom has found some unexpected friends. A growing number of books and articles tell us that it is good for us, that it makes us creative, and that we should welcome it into our lives. I have some sympathy with this view, but I believe that it is only half right, and that the missing half matters.",
+        "It helps to begin with what boredom is. It is often confused with laziness or with having nothing to do, but neither description fits. A lazy person is happy to do nothing, whereas a bored person is not. And it is perfectly possible to be bored while busy, as anyone who has filled in forms all afternoon will confirm. Psychologists usually define boredom as the uncomfortable experience of wanting to be mentally engaged but being unable to manage it. In other words, boredom is not an absence of desire. It is a desire that cannot find anything to attach itself to.",
+        "Seen in this way, boredom looks less like an illness and more like a signal. Hunger tells us that we need food, and pain tells us to take our hand off the stove. Boredom tells us that what we are doing is not a good use of our minds, and that we should look for something better. An animal that never grew tired of a single activity would be in serious trouble, because it would go on searching an empty bush for fruit. The feeling is unpleasant for a reason: if it were pleasant, we would ignore the message.",
+        "This is where the enthusiasts step in. They like to mention an experiment in which volunteers were asked to copy numbers out of a telephone directory. Afterwards, these volunteers were able to think of more uses for a pair of plastic cups than people who had not been given the dull task. The result is interesting, but it cannot carry the weight that is placed on it. Listing uses for a cup is a long way from writing a novel or solving a problem in engineering, and similar studies have not always produced similar results. Besides, millions of people do dull work every day, and there is little sign that it is turning them into artists.",
+        "What the enthusiasts forget is that a signal can be answered badly. In another well-known study, people were left alone in an empty room for up to fifteen minutes with nothing except their own thoughts and a button that would give them an electric shock. A surprising number, including some who had earlier said that they would pay to avoid the shock, chose to press it. People who say that they are often bored are also more likely to report problems with gambling, overeating and dangerous driving. Boredom pushes us to do something, but it does not tell us what. It is a push without a direction.",
+        "The direction has to come from elsewhere, and here I think that circumstances matter more than character. Think of two children on a wet Sunday. One has paper, tools, a garden and a parent who is willing to put up with some mess; the other has a small flat and a locked door. Both are bored, but only the first is likely to build something. When comfortable adults remember the long, empty summers that taught them to use their imagination, they tend to leave out the books on the shelf and the river at the end of the lane. To praise boredom without mentioning such things is to praise hunger to people who have no kitchen.",
+        "And what of the telephone in everyone's pocket? It is tempting to say that it has put an end to boredom, but this does not seem to be the case. Surveys of teenagers in several countries suggest that they feel more bored than earlier groups did, not less. My own explanation is that the phone switches off the signal without dealing with its cause. We feel the first touch of discomfort in a queue or on a train, and within seconds it has gone. We have not found anything worth doing; we have only stopped noticing that we needed to. It is rather like taking a painkiller for a broken leg and then going for a run.",
+        "So should we defend boredom? I would defend our ability to notice it, which is not the same thing. There is no special value in sitting through a dreadful meeting, and a school that bores its pupils is not doing them a secret favour. But when boredom comes, there is something to be gained by waiting a little before we chase it away, and by asking what it is trying to say. Sometimes the answer will be trivial. Sometimes it will be that we have outgrown a job, a habit or a way of spending our evenings. That is a message worth hearing, and we will not hear it if we always answer the phone first."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What is the writer's attitude in the first paragraph to recent praise of boredom?", "options": [["A", "It is completely mistaken."], ["B", "It is encouraged by technology companies."], ["C", "It tells only part of the story."], ["D", "It has come too late to be useful."]], "key": "C", "ex": "Penulis bersimpati tetapi menilai pandangan itu hanya separuh benar. Perusahaan teknologi justru menjanjikan penghapusan rasa bosan, bukan memujinya.", "ev": "I believe that it is only half right, and that the missing half matters" },
+            { "q": "The writer mentions filling in forms in order to show that", "options": [["A", "people can be bored even when they have work to do."], ["B", "office work has become less interesting."], ["C", "lazy people avoid simple tasks."], ["D", "boredom affects some professions more than others."]], "key": "A", "ex": "Contoh mengisi formulir membuktikan orang bisa bosan meski sibuk. Penulis tidak membandingkan profesi atau zaman.", "ev": "it is perfectly possible to be bored while busy, as anyone who has filled in forms all afternoon will confirm" },
+            { "q": "What does the writer say about the telephone directory experiment?", "options": [["A", "Its volunteers were not chosen carefully."], ["B", "It has been repeated many times with the same result."], ["C", "It proves that office workers are creative."], ["D", "Its importance has been exaggerated."]], "key": "D", "ex": "Hasilnya menarik, tetapi 'tidak sanggup menanggung beban' kesimpulan yang disandarkan padanya, artinya dibesar-besarkan. Studi serupa justru tidak selalu memberi hasil sama.", "ev": "it cannot carry the weight that is placed on it" },
+            { "q": "The writer compares two children on a wet Sunday to make the point that", "options": [["A", "parents should not worry about untidy homes."], ["B", "surroundings influence what boredom leads to."], ["C", "some children are born with more imagination."], ["D", "children today spend too little time outdoors."]], "key": "B", "ex": "Kedua anak sama-sama bosan, tetapi hanya yang punya alat dan ruang yang akan berkarya: keadaan lebih menentukan daripada watak, sehingga C bertentangan dengan teks.", "ev": "circumstances matter more than character" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Boredom would be less effective if it were an enjoyable feeling.", "key": "YES", "ex": "Penulis menyatakan perasaan itu sengaja tidak enak; jika menyenangkan, kita akan mengabaikan pesannya.", "ev": "if it were pleasant, we would ignore the message" },
+            { "q": "People who do dull jobs tend to become more creative as a result.", "key": "NO", "ex": "Menurut penulis, hampir tidak ada tanda bahwa pekerjaan membosankan mengubah orang menjadi seniman.", "ev": "there is little sign that it is turning them into artists" },
+            { "q": "The study with the electric shock button should not have been allowed.", "key": "NOT GIVEN", "ex": "Penulis hanya melaporkan hasil studi; ia tidak menilai apakah studi itu etis atau pantas dilakukan.", "ev": "a button that would give them an electric shock" },
+            { "q": "Adults give an incomplete picture when they describe their childhood holidays.", "key": "YES", "ex": "Orang dewasa cenderung tidak menyebut buku dan sungai yang sebenarnya membantu imajinasi mereka.", "ev": "they tend to leave out the books on the shelf and the river at the end of the lane" },
+            { "q": "Mobile phones have made boredom disappear.", "key": "NO", "ex": "Penulis menolak anggapan itu: survei menunjukkan remaja justru merasa lebih bosan.", "ev": "It is tempting to say that it has put an end to boredom, but this does not seem to be the case" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H, from the box below.",
+          "options": [["A", "without removing the reason for it."], ["B", "because they have no wish to be active."], ["C", "but gives no guidance about how to do so."], ["D", "if they have been trained to control it."], ["E", "because it warns us that our time could be better spent."], ["F", "when lessons are too difficult."], ["G", "but wants something to occupy the mind."], ["H", "before trying to get rid of it."]],
+          "items": [
+            { "q": "Unlike a lazy person, a bored person is not content", "key": "G", "ex": "Orang malas senang tidak berbuat apa-apa, sedangkan orang bosan ingin pikirannya terlibat tetapi tidak berhasil.", "ev": "the uncomfortable experience of wanting to be mentally engaged but being unable to manage it" },
+            { "q": "Boredom can be compared to hunger or pain", "key": "E", "ex": "Seperti lapar dan sakit, bosan adalah sinyal bahwa kegiatan kita bukan penggunaan pikiran yang baik.", "ev": "Boredom tells us that what we are doing is not a good use of our minds" },
+            { "q": "Boredom makes us want to take action", "key": "C", "ex": "Bosan mendorong kita berbuat sesuatu, tetapi tidak memberi tahu apa: dorongan tanpa arah.", "ev": "Boredom pushes us to do something, but it does not tell us what" },
+            { "q": "Using a phone stops the feeling of boredom", "key": "A", "ex": "Ponsel mematikan sinyal tanpa menangani penyebabnya, seperti obat pereda nyeri untuk kaki patah.", "ev": "the phone switches off the signal without dealing with its cause" },
+            { "q": "It is useful to think about what boredom means", "key": "H", "ex": "Penulis menyarankan menunggu sebentar sebelum mengusir rasa bosan dan bertanya apa maksudnya.", "ev": "there is something to be gained by waiting a little before we chase it away, and by asking what it is trying to say" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Exports of four countries",
+      "prompt": "The bar chart below shows the value of three types of exports from four countries in 2019.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Value of exports by type, 2019",
+        "unit": "US$ billion",
+        "categories": ["Thailand", "Portugal", "Morocco", "Chile"],
+        "series": [
+          { "name": "Food and farm products", "values": [45, 9, 8, 22] },
+          { "name": "Manufactured goods", "values": [190, 48, 27, 14] },
+          { "name": "Services", "values": [62, 41, 16, 10] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares how much Thailand, Portugal, Morocco and Chile earned in 2019 from exporting food and farm products, manufactured goods and services.\n\nOverall, Thailand was by far the largest exporter in every category. It is also clear that manufactured goods brought in the most money in three of the four countries, while Chile was the only one whose leading export was food.\n\nThailand's manufactured exports were worth $190 billion, which was roughly four times the figure for Portugal ($48 billion) and seven times that of Morocco ($27 billion). In Chile, by contrast, these goods earned only $14 billion, the lowest amount in this group.\n\nServices were the second most important export in Thailand, Portugal and Morocco, at $62 billion, $41 billion and $16 billion respectively. In Portugal, the gap between services and manufactured goods was just $7 billion.\n\nThe pattern for food and farm products was rather different. Although Thailand was again in first place with $45 billion, Chile came second with $22 billion, which was more than double the amounts recorded by Portugal ($9 billion) and Morocco ($8 billion).",
+      "sampleNotes": "Task Achievement: ada overview jelas (Thailand unggul di semua kategori; Chile satu-satunya yang ekspor utamanya pangan) dan semua angka cocok dengan grafik. Coherence: paragraf disusun per jenis ekspor, dengan penghubung 'by contrast' dan 'although'. Lexical Resource: variasi 'worth', 'earned', 'recorded', 'leading export'. Grammar: perbandingan akurat ('more than double', 'roughly four times'). Data grafik ini rekaan untuk latihan."
+    },
+    "task2": {
+      "title": "Free entry to museums",
+      "essayType": "Opinion (agree/disagree)",
+      "prompt": "Some people believe that all museums should be free for everyone, and that governments should pay the full cost of running them.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Museums protect a country's history and help people to understand the world, so it is often argued that nobody should have to pay to enter them. I agree that national museums should be free, but I do not think that this rule should apply to every museum or every visitor.\n\nThe strongest argument for free entry is fairness. The objects in a national museum belong to the whole population, and taxpayers have usually already paid for the building and its collection. When a family with three children has to buy five tickets, a visit becomes a luxury, and the people who miss out are often those who would benefit most. Free entry also changes the way that museums are used. In London, for example, visitors can walk into several major museums without paying, so they can drop in for half an hour to look at one room instead of feeling that they must see everything in a day.\n\nHowever, making all museums free would create problems. Governments have limited budgets, and money spent on museums cannot be spent on hospitals or schools. If a government paid the full cost, museums would also depend completely on politicians, and a small cut in funding could force them to close galleries. Furthermore, many museums are private or deal with narrow subjects, such as a football club or a brand of car. It is difficult to see why the general public should pay for these.\n\nA better solution, in my view, is a mixed system. The main collections of public museums could be open to everyone, while special exhibitions, cafés and guided tours would bring in extra income. Foreign tourists, who do not pay local taxes, could reasonably be charged a small fee.\n\nIn conclusion, I support free access to the museums that belong to the nation, but I believe that others should be allowed to charge, and that some independent income is healthy for all of them.",
+      "sampleNotes": "Task Response: posisi jelas dan konsisten (setuju sebagian: gratis untuk museum nasional saja), kedua sisi dikembangkan dengan contoh. Coherence & Cohesion: tiap paragraf punya satu gagasan utama dan penanda wacana wajar ('However', 'Furthermore', 'in my view'). Lexical Resource: kolokasi tepat ('limited budgets', 'drop in', 'guided tours'). Grammatical Range: kalimat kondisional, klausa relatif, dan pasif dipakai akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Work or studies", "questions": ["Do you work or are you a student?", "Why did you choose that job or subject?", "What do you usually do when you finish work or classes?", "Is there anything you would like to change about your work or studies?"] },
+        { "topic": "The sea", "questions": ["Do you live near the sea?", "What do you like doing when you are at the beach?", "Did you often go to the sea when you were a child?", "Would you like to travel by ship one day?"] },
+        { "topic": "Being bored", "questions": ["What kinds of things make you feel bored?", "What do you do when you have nothing to do?", "Did you get bored more easily when you were younger?", "Do you think it is ever good to be bored?"] }
+      ],
+      "modelAnswer": "Do you live near the sea? — Not really. My city's about two hours from the coast, so we only go a few times a year. When we do, we make a whole day of it and take food with us.\n\nWhat kinds of things make you feel bored? — Long meetings, definitely, especially when people repeat the same point again and again. I also find waiting at airports quite dull, although I usually have a book with me.\n\nWhat do you do when you have nothing to do? — To be honest, my first reaction is to pick up my phone, but I'm trying to change that. Lately I've been going for a short walk instead, and I feel much fresher afterwards."
+    },
+    "part2": {
+      "promptText": "Describe a change that made your life better.",
+      "points": ["what the change was", "when it happened", "why you made this change", "and explain how it made your life better"],
+      "modelAnswer": "I'd like to talk about a change I made about two years ago, which was that I stopped driving to work and started going by bicycle instead.\n\nIt might not sound very exciting, but it's made a real difference to me. At that time I was working in an office on the other side of the city, about seven kilometres from my house. Every morning I spent nearly an hour in traffic, and I usually arrived in a bad mood before the day had even started. Then one week my car broke down, and the garage said it would take ten days to repair. My brother had an old bike that he never used, so I borrowed it, really just because I had no other choice.\n\nThe first few days were terrible. My legs hurt, I got lost, and once I arrived completely wet because of the rain. But by the end of the second week I noticed that I was getting to work faster than before, because there's a path along the river with no cars on it at all. So when my car was finally ready, I decided to keep cycling.\n\nIt's made my life better in a few ways. The most obvious one is my health. I've lost some weight and I sleep much better than I used to. I also save quite a lot of money on petrol and parking. But I think the biggest benefit is the way I feel. That half an hour by the river is the only part of the day when nobody can call me or ask me for anything, so I have time to think.\n\nLooking back, I find it funny that such a good change happened because of a broken car. I probably never would've chosen it myself."
+    },
+    "part3": {
+      "topic": "Changes in people's lives and in society",
+      "questions": ["Why do some people find it difficult to change their habits?", "Do you think young people accept change more easily than older people?", "What are the biggest changes that have taken place in your country in recent years?", "How has technology changed the way families spend time together?", "Should governments try to slow down changes that harm traditional ways of life?", "Do you think life will change faster or more slowly in the future?"],
+      "modelAnswer": "Do you think young people accept change more easily than older people? — In general, yes, I'd say so, mainly because they have less to lose. If you've done something the same way for forty years, a new system can make you feel as if your experience is worth nothing. A teenager doesn't have that problem. But it does depend on the kind of change. My grandmother moved to a new city at seventy and made friends within a month, while my cousin, who's sixteen, was miserable when he had to change schools.\n\nShould governments try to slow down changes that harm traditional ways of life? — That's a difficult one. I don't think a government can really stop change, and people shouldn't be forced to live like their grandparents just so that tourists can take photos. On the other hand, some things disappear simply because nobody helps them to survive. So I think the government's role should be to give people a choice, for example by supporting small farmers or teaching local languages at school. After that, it's up to the community to decide what they want to keep."
+    }
+  }
+}

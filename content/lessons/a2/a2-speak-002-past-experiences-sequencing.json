@@ -241,6 +241,47 @@
       "explanation": "Penutup yang baik merangkum perasaan atau pendapat dan memakai tense yang benar. C memakai present tense, A dan D tidak memberi penutup yang bermakna.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-SPEAK-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The first restaurant was full, and the second one was closed. ____ the end, we cooked noodles at home, and it was a lovely evening.",
+        "instructions": "Tulis satu preposisi."
+      },
+      "answerKey": "In",
+      "explanation": "Kalimat ini menyatakan hasil akhir setelah beberapa masalah → 'In the end'. 'At the end' harus diikuti 'of' (mis. 'At the end of the evening') dan menunjuk titik waktu, bukan hasil akhir.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "A2-SPEAK-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"While we was waiting for the train, someone steal my bag.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "While we were waiting for the train, someone stole my bag.",
+      "acceptedAnswers": ["While we were waiting for the train someone stole my bag.", "Someone stole my bag while we were waiting for the train."],
+      "explanation": "Subjek 'we' memakai 'were', bukan 'was'. Kejadian singkat di masa lalu memakai past simple, dan 'steal' tidak beraturan: steal → stole ('stealed' tidak ada).",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-SPEAK-002-Q10",
+      "type": "ORDERING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Put the story in order: (A) Luckily, a farmer stopped and helped us to change it. (B) Two years ago, I drove to Dieng with my brother. (C) While we were driving up the mountain, we got a flat tyre. (D) In the end, we arrived late, but I felt really proud of us. (E) First, we filled up the car and bought some snacks.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D-E."
+      },
+      "answerKey": "B-E-C-A-D",
+      "acceptedAnswers": ["BECAD", "B, E, C, A, D", "B E C A D"],
+      "explanation": "Setting (B) → langkah pertama (E, 'First') → masalah dengan past continuous (C) → penyelesaian (A) → hasil akhir + perasaan (D, 'In the end'). A tidak bisa mendahului C karena 'change it' merujuk pada ban kempes yang baru disebut di C.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 70
     }
   ]
 }

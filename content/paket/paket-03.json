@@ -1,0 +1,441 @@
+{
+  "code": "PAKET-03",
+  "order": 3,
+  "title": "Paket 03 — Sepeda, Garam, dan Persahabatan",
+  "description": "Tes lengkap tingkat dasar yang membahas penyewaan sepeda, sekolah memasak, kebun sekolah, penguin, sejarah garam dan sepeda, serta persahabatan sepanjang hidup.",
+  "tier": "FOUNDATION",
+  "targetBand": "4.0–5.0",
+  "level": "A2",
+  "listening": [
+    {
+      "title": "Renting a Bicycle",
+      "topic": "travel-tourism",
+      "voices": { "Rob": "m", "Emma": "f" },
+      "script": [
+        ["Rob", "Hello, and welcome to Rob's Bikes. Are you looking for something special?"],
+        ["Emma", "Hi. I'm on holiday here, and I'd like to rent a bicycle for a few days."],
+        ["Rob", "No problem. Let me write down some details first. What's your name?"],
+        ["Emma", "Emma Pryce. That's P, R, Y, C, E."],
+        ["Rob", "With a Y, not an I. Thanks. And where are you staying, Emma?"],
+        ["Emma", "Well, I was at the Castle Hostel, but it was very noisy. So this morning I moved to the Bridge Hotel."],
+        ["Rob", "Oh, that's a nice place. It's just round the corner. So, what kind of bicycle would you like? We've got mountain bikes, city bikes and electric bikes."],
+        ["Emma", "I don't think I need a mountain bike. It's quite flat here, isn't it?"],
+        ["Rob", "Yes, it's flat nearly everywhere. Most visitors take an electric bike, because it's less work."],
+        ["Emma", "No, I'd like to get some exercise! I'll take a city bike, please."],
+        ["Rob", "Good for you. And how many days do you need it for?"],
+        ["Emma", "Two days, I think. No, wait. My train home isn't until Sunday evening, so I can keep it for three days."],
+        ["Rob", "OK, three days, from today to Sunday. An electric bike is twenty pounds a day, but yours is only twelve."],
+        ["Emma", "Twelve pounds a day. That's not bad at all."],
+        ["Rob", "And that includes a lock and a helmet. Would you like anything else? We've got child seats, lights and baskets, and they're all free."],
+        ["Emma", "I'm travelling alone, so I don't need a seat. And I won't be out after dark. But a basket would be great. Then I can carry my lunch and my camera."],
+        ["Rob", "I'll put one on for you. Now, we need to keep something of yours while you have the bike."],
+        ["Emma", "Is a student card all right?"],
+        ["Rob", "I'm sorry, it isn't. It has to be your passport. We'll put it in a safe place in the office, and you'll get it back on Sunday."],
+        ["Emma", "OK, here it is. Now, could you tell me about a nice route for today? I'd like to see a bit of the countryside."],
+        ["Rob", "Sure. Here's a map. A lot of people take the road along the beach, but there are too many cars on it at this time of the year. I think it's better to follow the canal. There's a good path beside the water, and you'll see lots of birds."],
+        ["Emma", "That sounds lovely. Is there anywhere to eat on the way?"],
+        ["Rob", "Yes, after about ten kilometres you'll come to a village called Marston. There's a pub there, but it doesn't serve food on Fridays. The best place to stop is the old mill. They make their own bread, and you can sit outside."],
+        ["Emma", "Perfect. I love fresh bread. And how do I get back?"],
+        ["Rob", "You can cross the canal at Marston and come back through the forest. The whole trip is about twenty-five kilometres, so take your time. There are signs all the way, so it isn't easy to get lost."],
+        ["Emma", "And on Sunday, what time do I have to bring the bike back?"],
+        ["Rob", "The shop closes at seven, but we need some time to check the bike. So please be here before six thirty."],
+        ["Emma", "Six thirty is fine. My train leaves at eight."],
+        ["Rob", "Great. Come outside with me, and we'll make sure that the seat is the right height for you."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Rob's Bikes — Rental form",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Emma ____", "key": "Pryce", "ex": "Emma mengeja nama belakangnya P-R-Y-C-E, dengan Y dan bukan I.", "ev": "P, R, Y, C, E" },
+            { "q": "Staying at: the ____ Hotel", "key": "Bridge", "ex": "Sebelumnya ia menginap di Castle Hostel, tetapi pagi ini pindah ke Bridge Hotel.", "ev": "So this morning I moved to the Bridge Hotel" },
+            { "q": "Type of bicycle: ____ bike", "key": "city", "ex": "Ia menolak sepeda gunung dan sepeda listrik, lalu memilih sepeda kota.", "ev": "I'll take a city bike, please" },
+            { "q": "Number of days: ____", "key": "3", "alt": ["three", "three days", "3 days"], "ex": "Awalnya ia mengatakan dua hari, lalu mengoreksi menjadi tiga hari karena keretanya baru Minggu malam.", "ev": "so I can keep it for three days" },
+            { "q": "Price per day: £____", "key": "12", "alt": ["twelve", "12.00"], "ex": "Sepeda kota 12 pound per hari; 20 pound adalah harga sepeda listrik.", "ev": "Twelve pounds a day" },
+            { "q": "Extra thing for the bicycle: a ____", "key": "basket", "ex": "Ia tidak perlu kursi anak atau lampu, tetapi ingin keranjang untuk bekal dan kamera.", "ev": "But a basket would be great" },
+            { "q": "Emma must leave her ____ at the shop.", "key": "passport", "ex": "Kartu mahasiswa tidak diterima; yang ditinggalkan harus paspor.", "ev": "It has to be your passport" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Emma's trip",
+          "limit": 2,
+          "items": [
+            { "q": "Best route: take the path next to the ____", "key": "canal", "ex": "Jalan pantai terlalu ramai mobil, jadi Rob menyarankan jalur di sepanjang kanal.", "ev": "I think it's better to follow the canal" },
+            { "q": "Lunch in Marston: eat at the old ____", "key": "mill", "ex": "Pub tidak menyediakan makanan pada hari Jumat; tempat terbaik adalah kincir tua.", "ev": "The best place to stop is the old mill" },
+            { "q": "On Sunday: bring the bicycle back before ____ pm", "key": "6.30", "alt": ["6:30", "six thirty", "18.30", "18:30"], "ex": "Toko tutup pukul tujuh, tetapi sepeda harus kembali sebelum 6.30 untuk diperiksa.", "ev": "So please be here before six thirty" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Tour of a Cookery School",
+      "topic": "education",
+      "voices": { "Rosa": "f" },
+      "script": [
+        ["Rosa", "Hello, everyone, and welcome to our open day. I'm Rosa Bell, and this is my cookery school. In a minute we'll walk round the building, but first let me tell you what happens in each room, so that you don't get lost."],
+        ["Rosa", "We're standing in the hall now. The first door on your left is the Red Kitchen. You'll notice that the tables in there are quite low. That's because it's the room where we teach children, on Saturdays and in the school holidays. The knives are special too. They can cut a carrot, but not a finger! The next door is the Blue Kitchen. It's always warm in there, because it has six big ovens. That's where our students learn to make bread, and I'm sure you can smell it already."],
+        ["Rosa", "At the end of the hall is the Garden Room. There's nothing to cook on in there, only one long table and a lovely view of the trees. When a lesson is over, everybody sits down there together and eats the food that they've made. For me, that's the best part of the day."],
+        ["Rosa", "Upstairs there's only one room that you can visit, and that's the Studio. It used to be the office where our teachers had their meetings. Now it's full of lights and cameras, because we make short cooking films there for our website. More than a thousand people watch them every week. And under our feet is the Cellar. It's cool and dry, even in summer, so we keep our potatoes, cheese and oil there. Be careful on the stairs, please. They're very old."],
+        ["Rosa", "People often ask me how it all started. No, I never worked in a famous restaurant, and I didn't study cooking at college. I was a nurse. But my neighbours liked my food, and one day three of them asked me to teach them. So I gave my first lessons at home, in my own small kitchen. After two years there were so many students that I had to look for a bigger place."],
+        ["Rosa", "Now we have more than twenty different courses. Some last only one evening, and others take six weeks. You might think that cakes would be the most popular, and we do have a lot of people for those. But the course that is always full first is Quick Dinners. People are busy, and they want to make something good in thirty minutes. Our fish course is newer, and there are still some places on it."],
+        ["Rosa", "If you decide to join a course, here's some useful information. We give you everything you need for cooking, and that includes a clean apron. You don't have to buy a book either, because we'll send you the recipes by email. But please bring a box with you. There's often some food left, and it would be sad to throw it away. You can take it home for your family."],
+        ["Rosa", "One more thing. Please try to be on time. In the first fifteen minutes, the teacher explains how to use the kitchen safely, and we can't repeat that for one person. If you arrive after that, you'll have to wait outside until the first break. We won't send you home, but you will miss part of the lesson, and we can't give you any money back."],
+        ["Rosa", "Right, shall we begin? At the end of the tour, please come back to the hall. We wanted to give you some soup, but our cook is ill today. Instead, there's a small bag of our own mixed spices for each of you to take home, and it's free. If you'd like to join a course, my colleague Tim will be at the desk, and he can answer your questions about dates and prices."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What is each of the following rooms used for now? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "making bread"],
+            ["B", "eating meals"],
+            ["C", "teaching children"],
+            ["D", "keeping food"],
+            ["E", "making films"],
+            ["F", "selling kitchen tools"],
+            ["G", "meetings of teachers"]
+          ],
+          "items": [
+            { "q": "Red Kitchen", "key": "C", "ex": "Meja di Red Kitchen rendah karena ruang itu dipakai untuk mengajar anak-anak.", "ev": "it's the room where we teach children" },
+            { "q": "Blue Kitchen", "key": "A", "ex": "Blue Kitchen memiliki enam oven besar tempat siswa belajar membuat roti.", "ev": "That's where our students learn to make bread" },
+            { "q": "Garden Room", "key": "B", "ex": "Setelah pelajaran, semua orang duduk di Garden Room dan makan masakan mereka.", "ev": "everybody sits down there together and eats the food that they've made" },
+            { "q": "Studio", "key": "E", "ex": "Dulu Studio adalah ruang rapat guru (G), tetapi sekarang dipakai membuat film memasak.", "ev": "we make short cooking films there for our website" },
+            { "q": "Cellar", "key": "D", "ex": "Cellar sejuk dan kering, sehingga dipakai untuk menyimpan kentang, keju, dan minyak.", "ev": "so we keep our potatoes, cheese and oil there" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Where did Rosa first teach cooking?", "options": [["A", "in her own home"], ["B", "in a restaurant"], ["C", "at a college"]], "key": "A", "ex": "Pelajaran pertamanya diberikan di dapur rumahnya. Ia tidak pernah bekerja di restoran terkenal atau belajar memasak di kampus.", "ev": "So I gave my first lessons at home, in my own small kitchen" },
+            { "q": "Which course fills up first?", "options": [["A", "Cakes"], ["B", "Quick Dinners"], ["C", "Fish"]], "key": "B", "ex": "Quick Dinners selalu penuh lebih dulu. Kue memang banyak peminat dan kursus ikan masih punya tempat.", "ev": "But the course that is always full first is Quick Dinners" },
+            { "q": "What should students bring to a lesson?", "options": [["A", "an apron"], ["B", "a recipe book"], ["C", "a box"]], "key": "C", "ex": "Celemek disediakan dan resep dikirim lewat email; siswa hanya perlu membawa kotak untuk sisa makanan.", "ev": "But please bring a box with you" },
+            { "q": "What happens if a student arrives late?", "options": [["A", "The student must go home."], ["B", "The student has to wait before joining the lesson."], ["C", "The teacher repeats the information."]], "key": "B", "ex": "Siswa yang terlambat harus menunggu di luar sampai istirahat pertama; ia tidak disuruh pulang dan penjelasan tidak diulang.", "ev": "you'll have to wait outside until the first break" },
+            { "q": "What will visitors get at the end of the tour?", "options": [["A", "some soup"], ["B", "a cheaper course"], ["C", "some spices"]], "key": "C", "ex": "Sup batal karena juru masak sakit; sebagai gantinya pengunjung mendapat sekantong rempah gratis.", "ev": "there's a small bag of our own mixed spices for each of you to take home" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Planning a School Garden",
+      "topic": "academic-discussion",
+      "voices": { "Leo": "m", "Hana": "f" },
+      "script": [
+        ["Hana", "Hi, Leo. Thanks for coming. We need to finish the plan for our school garden project, and we only have two weeks before we start at Park Primary School."],
+        ["Leo", "I know. Our tutor wants to see who is doing each job. Shall we make a list?"],
+        ["Hana", "Good idea. First, somebody has to talk to the head teacher, Mrs Grant. We need to ask her which part of the playground we can use."],
+        ["Leo", "I can do that. I'll be at the school on Thursday anyway, because I'm helping with a sports day."],
+        ["Hana", "Perfect. Then there's the letter to the parents. We'd like some of them to come and help us with the heavy work."],
+        ["Leo", "I'm not very good at writing letters. You did a great one for our last project."],
+        ["Hana", "OK, leave it to me. I'll write it this evening. And what about visiting another school that already has a garden? Hill Road School has a beautiful one."],
+        ["Leo", "I'd love to see that. Do you want to go on your own, or shall we both go?"],
+        ["Hana", "I think we should go together. You'll notice different things from me."],
+        ["Leo", "Yes, all right. Next Monday afternoon, then. Now, we also need to know the size of the ground. Shall we do that together, too?"],
+        ["Hana", "It only takes ten minutes, so it's a job for one person. You'll be there on Thursday, so could you measure it?"],
+        ["Leo", "Sure, I'll take a tape with me. And the last thing is the prices. We've got a hundred and fifty pounds, and we need to know what we can buy with it."],
+        ["Hana", "My uncle has a garden shop. I'll phone him and ask how much everything costs. He may even give us something for free!"],
+        ["Leo", "That would be nice. OK, that's the list. Now let's think about the garden itself. What do we do first?"],
+        ["Hana", "Well, I had a quick look at the ground last week. There isn't much grass on it, but it's full of stones. We have to take those away before we do anything else."],
+        ["Leo", "The children can help with that. They can put them in buckets. Then, in the second week, we make the beds for the plants. Shall we use bricks?"],
+        ["Hana", "Bricks look nice, but they're heavy, and we don't have the money. Let's build the beds from wood. My uncle has some old pieces."],
+        ["Leo", "Good. After that, we fill them with soil. Is the garden safe then?"],
+        ["Hana", "Safe from the children, you mean?"],
+        ["Leo", "Ha! No, from the rabbits. There are lots of them in the park next door. They'll eat everything in one night."],
+        ["Hana", "Oh, I didn't think of that. Then we need to put up a fence before we plant anything. Not a high one, just about half a metre."],
+        ["Leo", "Yes. And what will the children plant? I thought carrots would be fun."],
+        ["Hana", "They would, but carrots grow very slowly, and you can't see what's happening under the ground. Small children aren't very patient. What about beans? They come up in about a week, and the children can measure them every day."],
+        ["Leo", "Beans, yes. That's good for their maths as well. They can make a little chart. And at the end of the project?"],
+        ["Hana", "In July, I'd like to invite the parents. The other group is planning a concert, so we can't do that."],
+        ["Leo", "Then let's have a lunch in the garden, with food that the children have grown."],
+        ["Hana", "I love that idea. They'll be so proud. OK, I'll type this up tonight and send it to you before I give it to our tutor."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Who will do each of the following jobs? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [
+            ["A", "Leo"],
+            ["B", "Hana"],
+            ["C", "both Leo and Hana"]
+          ],
+          "items": [
+            { "q": "speak to the head teacher", "key": "A", "ex": "Leo bersedia karena ia memang akan berada di sekolah pada hari Kamis.", "ev": "I can do that. I'll be at the school on Thursday anyway" },
+            { "q": "write a letter to the parents", "key": "B", "ex": "Leo merasa kurang pandai menulis surat, jadi Hana yang akan menulisnya malam ini.", "ev": "OK, leave it to me. I'll write it this evening" },
+            { "q": "visit another school", "key": "C", "ex": "Hana mengusulkan pergi bersama dan Leo setuju untuk Senin sore.", "ev": "I think we should go together" },
+            { "q": "measure the ground", "key": "A", "ex": "Leo sempat menawarkan mengerjakannya berdua, tetapi Hana meminta Leo melakukannya sendiri pada hari Kamis.", "ev": "You'll be there on Thursday, so could you measure it" },
+            { "q": "find out the prices", "key": "B", "ex": "Hana akan menelepon pamannya yang memiliki toko tanaman untuk menanyakan harga.", "ev": "I'll phone him and ask how much everything costs" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Steps in the garden project",
+          "limit": 1,
+          "items": [
+            { "q": "Step 1: Remove the ____ from the ground.", "key": "stones", "ex": "Tanahnya penuh batu yang harus disingkirkan dulu; rumputnya tidak banyak.", "ev": "it's full of stones. We have to take those away" },
+            { "q": "Step 2: Make the beds for the plants from ____.", "key": "wood", "ex": "Bata terlalu berat dan mahal, sehingga petak dibuat dari kayu.", "ev": "Let's build the beds from wood" },
+            { "q": "Step 3: Add the soil and put up a ____ to keep rabbits out.", "key": "fence", "ex": "Pagar rendah diperlukan agar kelinci dari taman sebelah tidak memakan tanaman.", "ev": "Then we need to put up a fence before we plant anything" },
+            { "q": "Step 4: Help the children to plant ____ and measure them every day.", "key": "beans", "ex": "Wortel tumbuh terlalu lambat, jadi mereka memilih kacang yang muncul dalam sekitar seminggu.", "ev": "What about beans" },
+            { "q": "Step 5: Invite the parents to a ____ in July.", "key": "lunch", "ex": "Konser sudah direncanakan kelompok lain, jadi mereka mengadakan makan siang di kebun.", "ev": "Then let's have a lunch in the garden" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Penguins Live with the Cold",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. Last week we talked about animals in hot deserts. Today we're going to the other end of the world, to the ice of Antarctica, and we'll look at a bird that lives there all year: the emperor penguin."],
+        ["Lecturer", "The emperor is the largest penguin in the world. It's more than a metre tall. And it does something very strange. Most birds in cold places have their young in spring, when food is easy to find. The emperor is the only penguin that lays its egg in the middle of the Antarctic winter. At that time it's dark for most of the day, and the temperature can fall below minus forty degrees. So how can this bird stay alive?"],
+        ["Lecturer", "Let's begin with its body. A penguin's feathers are short and hard, and they lie on top of each other like the tiles on a roof. Under them there are soft, small feathers, and these hold a lot of air close to the skin. That's very important, because air keeps heat inside, just like it does in a good winter coat. Then, under the skin, there's a thick layer of fat. It also keeps the bird warm, and it gives the bird energy when there's nothing to eat."],
+        ["Lecturer", "What about water? A wet bird is a cold bird. Penguins solve this problem with oil. They produce it in a small place near the tail, and they use their beaks to spread it over their feathers. As a result, water simply runs off them, and there's no time for ice to form."],
+        ["Lecturer", "Now, the feet are a more difficult problem, because they have no feathers and they stand on ice all day. Here, nature has found a clever answer. In the penguin's legs, the blood that goes down to the feet runs very close to the blood that is coming back. So the warm blood gives its heat to the cold blood before it reaches the ice. The feet stay just above zero, and the bird loses very little heat. And when it's extremely cold, emperors lift their toes off the ice. They stand on the backs of their feet, and they use the tail as a third leg, so that they don't fall over."],
+        ["Lecturer", "But a warm body isn't enough. Emperor penguins also need each other. In a storm, thousands of them stand close together in one big group. On the outside it's terribly cold, but inside the group it can be warmer than this room. And the interesting thing is that nobody has to stay outside for long. The birds take very small steps all the time, so each one slowly gets its turn in the middle."],
+        ["Lecturer", "Most of these birds are males, because it's the father who looks after the egg. He keeps it on top of his feet, under a warm fold of skin, for about two months. During this time he doesn't eat anything at all, and he loses almost half of his weight. The female has gone back to the sea to look for fish."],
+        ["Lecturer", "When she returns, there are thousands of birds on the ice, and they all look the same. So how does she find her own family? She can't use the place, because the group has moved. And the birds don't have any special marks. She calls, and she listens for the voice of her partner. Each penguin has its own call, and she can recognise it among all the others."],
+        ["Lecturer", "Finally, don't think that all penguins live on ice. There's one small kind that lives on the Galápagos Islands, almost on the equator. Its problem is the opposite one. It has to stay cool. Of course, it can't take off its coat of feathers, and there are very few trees to sit under. So it spends the hot hours of the day in the sea, where the water is surprisingly cold, and it comes back to land in the evening. Next time, we'll look at how whales sleep."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The emperor penguin",
+          "limit": 1,
+          "items": [
+            { "q": "It is unusual because it lays its egg in ____.", "key": "winter", "ex": "Kebanyakan burung bertelur pada musim semi, sedangkan penguin kaisar pada musim dingin Antartika.", "ev": "lays its egg in the middle of the Antarctic winter" },
+            { "q": "Small, soft feathers hold ____ near the skin.", "key": "air", "ex": "Bulu halus menahan udara dekat kulit, dan udara itulah yang menjaga panas.", "ev": "these hold a lot of air close to the skin" },
+            { "q": "A layer of ____ keeps the bird warm and gives it energy.", "key": "fat", "ex": "Lapisan lemak tebal di bawah kulit menjaga hangat sekaligus memberi energi.", "ev": "there's a thick layer of fat" },
+            { "q": "The bird uses its beak to put ____ on its feathers.", "key": "oil", "ex": "Penguin meratakan minyak dengan paruhnya supaya air tidak menempel di bulu.", "ev": "Penguins solve this problem with oil" },
+            { "q": "In the legs, warm blood gives its heat to the ____ blood.", "key": "cold", "ex": "Darah hangat yang turun memberikan panasnya kepada darah dingin yang naik kembali.", "ev": "So the warm blood gives its heat to the cold blood" },
+            { "q": "In extreme cold, it stands on the backs of its feet and its ____.", "key": "tail", "ex": "Ekornya dipakai seperti kaki ketiga agar burung tidak jatuh.", "ev": "they use the tail as a third leg" },
+            { "q": "In a group, the birds move slowly, so each one spends time in the ____.", "key": "middle", "alt": ["centre", "center"], "ex": "Burung-burung melangkah kecil terus-menerus sehingga setiap ekor mendapat giliran di tengah.", "ev": "each one slowly gets its turn in the middle" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the male penguin do while he looks after the egg?", "options": [["A", "He goes to the sea for fish."], ["B", "He lives without food."], ["C", "He makes a place for the egg in the ice."]], "key": "B", "ex": "Selama sekitar dua bulan ia tidak makan sama sekali. Yang pergi ke laut adalah betinanya, dan telur ditaruh di atas kakinya.", "ev": "During this time he doesn't eat anything at all" },
+            { "q": "How does the female find her partner?", "options": [["A", "by his voice"], ["B", "by the marks on his body"], ["C", "by the place where he stands"]], "key": "A", "ex": "Ia mengenali suara pasangannya. Kelompok sudah berpindah tempat dan tidak ada tanda khusus di tubuh.", "ev": "she listens for the voice of her partner" },
+            { "q": "How do the penguins on the Galápagos Islands stay cool?", "options": [["A", "They lose some of their feathers."], ["B", "They sit under trees."], ["C", "They stay in the water during the day."]], "key": "C", "ex": "Penguin itu menghabiskan jam-jam panas di laut. Bulu tidak bisa dilepas dan pohon sangat sedikit.", "ev": "So it spends the hot hours of the day in the sea" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Salt: A White Treasure",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Today salt is one of the cheapest things in the supermarket, and few people think about it. Yet nobody can live without it. Our bodies need a little salt every day so that our muscles and nerves can work. The first humans were hunters, and they got enough salt from the meat of the animals that they ate. When people became farmers, they ate more grain and vegetables and less meat, so they had to find salt somewhere else. For thousands of years after that, it was a precious product.",
+        "Salt was important for another reason. Before there were fridges, food went bad very quickly, especially in summer. People discovered that salt could stop this. If they covered meat or fish with it, they could keep the food for months. This made life in winter much safer, and it also made long journeys possible. Sailors who crossed the oceans lived on salted meat, hard bread and very little else. In many countries, people still eat salted fish today, not because they have to, but because they like the taste.",
+        "How did people get their salt? On warm coasts the answer was easy. They let sea water run into wide, shallow ponds and waited for the sun to dry it. The white salt stayed at the bottom. In colder places, people had to work under the ground. At Hallstatt, in the mountains of Austria, there are salt mines that are more than three thousand years old. The salt has protected many things that the workers left behind, such as leather bags, wooden stairs and even pieces of cloth. In China, salty water was found deep in the earth. It was brought up and carried away through long pipes that were made of bamboo.",
+        "Because everybody needed salt, it was carried over long distances. One of the oldest roads in Italy is called the Via Salaria, the 'salt road'. Towns grew rich on the trade, and some still have it in their names. Salzburg, in Austria, means 'salt castle'. The English word 'salary', the money that people receive for their work, also has its origin in the Latin word for salt. Many books say that Roman soldiers were paid in salt, but historians have found no clear proof of this. In Africa, long lines of camels brought heavy blocks of salt across the Sahara to the markets of Timbuktu, where it was exchanged for gold.",
+        "Kings and governments soon noticed that a tax on salt was an excellent way to make money, because no one could stop buying it. The most hated example was in France. In some parts of the country, people had to buy a fixed amount of salt every year, even if they did not need it, while in other areas the tax was low or did not exist at all. As a result, the price in one village could be many times higher than in the next. Thousands of people carried salt secretly from the cheap areas to the expensive ones, and those who were caught were punished severely. The tax was one of the reasons why ordinary people were so angry before the French Revolution.",
+        "Another famous story comes from India. In 1930, the country was ruled by Britain, and Indians were not allowed to collect or sell their own salt. They had to buy it and pay tax on it. Mahatma Gandhi decided to break this law in a peaceful way. He started to walk to the sea with a small group of his followers. The journey took twenty-four days, and more and more people joined him on the road. When he arrived at the beach, he picked up a little salt from the ground. It was a very simple action, but people all over India did the same. Newspapers around the world wrote about it, and India became independent seventeen years later.",
+        "Modern machines have made salt easy to produce, and it has lost its old power. In fact, only a small part of the salt that the world produces is eaten. Factories use most of it to make other products, such as glass, paper and plastic, and in cold countries it is put on the roads in winter to melt the ice. The problem of salt has changed as well. In the past, people worried that they did not have enough. Now doctors tell us that many of us eat too much of it, often without knowing, because it is hidden in bread, sauces and ready meals. The white treasure has become something that we have to be careful with."
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Salt in the past",
+          "limit": 1,
+          "items": [
+            { "q": "The first farmers needed more salt because they did not eat much ____.", "key": "meat", "ex": "Petani makan lebih sedikit daging, padahal daginglah sumber garam para pemburu.", "ev": "they ate more grain and vegetables and less meat" },
+            { "q": "Salt was used to keep meat and ____ for a long time.", "key": "fish", "ex": "Daging atau ikan yang dilapisi garam dapat disimpan berbulan-bulan.", "ev": "If they covered meat or fish with it, they could keep the food for months" },
+            { "q": "On warm coasts, the ____ dried sea water in ponds.", "key": "sun", "ex": "Air laut di kolam dangkal dikeringkan oleh matahari dan garamnya tertinggal.", "ev": "waited for the sun to dry it" },
+            { "q": "In the mines at Hallstatt, bags made of ____ have been found.", "key": "leather", "ex": "Garam mengawetkan barang para pekerja, antara lain tas kulit.", "ev": "such as leather bags, wooden stairs and even pieces of cloth" },
+            { "q": "In China, salty water travelled through pipes of ____.", "key": "bamboo", "ex": "Air asin dialirkan melalui pipa panjang dari bambu.", "ev": "long pipes that were made of bamboo" },
+            { "q": "The name of the city of ____ means 'salt castle'.", "key": "Salzburg", "ex": "Nama Salzburg di Austria berarti 'istana garam'. Hallstatt juga di Austria, tetapi arti namanya tidak dibahas.", "ev": "Salzburg, in Austria, means 'salt castle'" }
+          ]
+        },
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Historians are sure that Roman soldiers were paid in salt.", "key": "FALSE", "ex": "Banyak buku mengatakan demikian, tetapi sejarawan tidak menemukan bukti yang jelas.", "ev": "historians have found no clear proof of this" },
+            { "q": "In Timbuktu, people exchanged salt for gold.", "key": "TRUE", "ex": "Garam dibawa unta ke pasar Timbuktu dan ditukar dengan emas.", "ev": "to the markets of Timbuktu, where it was exchanged for gold" },
+            { "q": "In France, the tax on salt was different from one area to another.", "key": "TRUE", "ex": "Di sebagian wilayah pajaknya berat, di wilayah lain rendah atau bahkan tidak ada.", "ev": "while in other areas the tax was low or did not exist at all" },
+            { "q": "In France, most people who carried salt secretly were women.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut ribuan orang membawa garam secara rahasia, tanpa keterangan jenis kelamin.", "ev": "Thousands of people carried salt secretly from the cheap areas to the expensive ones" },
+            { "q": "Gandhi walked to the sea alone.", "key": "FALSE", "ex": "Ia berangkat bersama sekelompok kecil pengikut dan makin banyak orang bergabung di jalan.", "ev": "He started to walk to the sea with a small group of his followers" },
+            { "q": "The salt that is put on roads in winter damages cars.", "key": "NOT GIVEN", "ex": "Teks menyebut garam dipakai mencairkan es di jalan, tetapi tidak membahas akibatnya bagi mobil.", "ev": "it is put on the roads in winter to melt the ice" },
+            { "q": "Some people do not know how much salt they are eating.", "key": "TRUE", "ex": "Banyak orang makan terlalu banyak garam tanpa sadar karena tersembunyi dalam roti, saus, dan makanan siap saji.", "ev": "many of us eat too much of it, often without knowing" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Two Wheels: The Invention of the Bicycle",
+      "topic": "technology",
+      "paragraphs": [
+        "No single person invented the bicycle. It developed slowly, over about seventy years, and people in several countries added their ideas. The story usually begins in Germany in 1817 with Karl von Drais. He was looking for a way to travel without horses, which were expensive to feed. His machine had two wooden wheels, one behind the other, and a seat between them. It had no pedals. The rider sat on it and pushed it along with his feet on the ground, as if he were running. On a good road it was faster than walking, and Drais once travelled on it for more than an hour at the speed of a slow horse.",
+        "For a short time, the running machine was very fashionable, especially among rich young men in London and Paris. But the roads of that time were terrible, so riders preferred to use the smooth pavements, and people on foot were afraid of being hit. Several cities soon made it illegal to ride there. Without a good place to use the machine, most people lost interest in it. For the next forty years, inventors tried machines with three or four wheels, but these were heavy and slow.",
+        "The next important step was made in Paris in the 1860s. Somebody, and historians still argue about who it was, fixed pedals to the front wheel. Now the rider's feet did not have to touch the ground any more. The company of Pierre Michaux, who made parts for carriages, began to sell the new machine, and it was a great success. It was not very comfortable, however. The frame was made of iron, and so were the outsides of the wheels. On streets that were covered with stones, it shook the rider so badly that in England people called it the 'boneshaker'.",
+        "On these machines, one turn of the pedals meant one turn of the front wheel. So the bigger the wheel was, the further the rider went each time. In the 1870s, makers began to build bicycles with an enormous front wheel, sometimes one and a half metres high, and a tiny one at the back. They were light and very fast, and young men loved to race on them. But the rider sat high above the ground, almost over the front wheel. If he hit a stone or stopped too suddenly, he flew over the front and landed on his head. Most women, and most older people, did not even try to ride one.",
+        "What people needed was a bicycle that was both quick and safe. In 1885, John Kemp Starley, who had a factory in the English city of Coventry, showed the world his answer. His bicycle had two wheels of nearly the same size, and the rider sat between them, close enough to the ground to put a foot down. The pedals were no longer on the wheel. They were in the middle and turned the back wheel with a chain. Because of the chain, a small wheel could go just as fast as a big one. Starley's 'safety bicycle' looked very much like the ones that we see on the streets today.",
+        "One problem was left. The new bicycle was safe, but on rough roads it was still not pleasant to ride. The solution came from a man who was neither an engineer nor a cyclist. John Dunlop was a Scottish vet who worked in Belfast. His young son often complained that his three-wheeled cycle was uncomfortable. In 1888, Dunlop took some thin rubber, made it into tubes, filled them with air and fixed them around the wheels. The boy was delighted. Soon afterwards a racing cyclist used the new tyres and won easily, and within a few years nearly every bicycle had them.",
+        "In the 1890s, factories learned how to make bicycles in large numbers, and prices fell quickly. For the first time, ordinary workers could buy their own transport. They could live further from their jobs, visit friends in other villages and spend their Sundays in the countryside. Women in particular enjoyed the new freedom, and many of them began to wear more practical clothes for riding. The bicycle also helped other inventions. Before the Wright brothers built the first successful aeroplane, they had a bicycle shop, and they used many of the same tools and parts. Cars and planes later took most of the attention, but the bicycle never went away. It is quiet, cheap and clean, and nearly a hundred and fifty years after Starley, nobody has found a much better design."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of machines below. Match each statement with the correct machine, A, B, C or D. You may use any letter more than once.",
+          "options": [
+            ["A", "the running machine of Karl von Drais"],
+            ["B", "the 'boneshaker'"],
+            ["C", "the bicycle with a very big front wheel"],
+            ["D", "the 'safety bicycle'"]
+          ],
+          "items": [
+            { "q": "Its frame was made of iron.", "key": "B", "ex": "Rangka dan bagian luar roda boneshaker terbuat dari besi, sehingga sangat berguncang.", "ev": "The frame was made of iron" },
+            { "q": "It used a chain to turn the back wheel.", "key": "D", "ex": "Pada sepeda Starley, pedal di tengah memutar roda belakang dengan rantai.", "ev": "They were in the middle and turned the back wheel with a chain" },
+            { "q": "The rider had to push the ground with his feet.", "key": "A", "ex": "Mesin Drais tidak memiliki pedal, jadi pengendara mendorongnya dengan kaki di tanah.", "ev": "pushed it along with his feet on the ground" },
+            { "q": "If the rider stopped too quickly, he could fall over the front.", "key": "C", "ex": "Pengendara duduk tinggi hampir di atas roda depan sehingga dapat terlempar ke depan.", "ev": "stopped too suddenly, he flew over the front and landed on his head" },
+            { "q": "In some cities, people were not allowed to ride it on the pavement.", "key": "A", "ex": "Pengendara mesin Drais memakai trotoar dan beberapa kota lalu melarangnya.", "ev": "Several cities soon made it illegal to ride there" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Which animals did Karl von Drais want to travel without?", "key": "horses", "alt": ["horse"], "ex": "Drais mencari cara bepergian tanpa kuda karena biaya pakannya mahal.", "ev": "He was looking for a way to travel without horses" },
+            { "q": "What was John Dunlop's job?", "key": "vet", "alt": ["a vet", "Scottish vet"], "ex": "Dunlop adalah dokter hewan asal Skotlandia, bukan insinyur atau pesepeda.", "ev": "John Dunlop was a Scottish vet who worked in Belfast" },
+            { "q": "What did Dunlop put inside his rubber tubes?", "key": "air", "ex": "Tabung karet tipis itu diisi udara lalu dipasang di sekeliling roda.", "ev": "made it into tubes, filled them with air" },
+            { "q": "What kind of business did the Wright brothers have before they built a plane?", "key": "bicycle shop", "ex": "Sebelum membuat pesawat, Wright bersaudara memiliki toko sepeda.", "ev": "they had a bicycle shop" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did most people lose interest in the running machine?", "options": [["A", "It was too expensive to buy."], ["B", "It was slower than walking."], ["C", "There was no good place to ride it."], ["D", "Three-wheeled machines were better."]], "key": "C", "ex": "Jalanan buruk dan trotoar dilarang, sehingga tidak ada tempat yang baik untuk memakainya. Mesin beroda tiga justru berat dan lambat.", "ev": "Without a good place to use the machine, most people lost interest in it" },
+            { "q": "Why did makers in the 1870s build such a big front wheel?", "options": [["A", "It made the bicycle easier to stop."], ["B", "The rider travelled further with each turn of the pedals."], ["C", "The rider could see the road better."], ["D", "It was more comfortable on bad roads."]], "key": "B", "ex": "Satu putaran pedal sama dengan satu putaran roda, jadi roda besar membawa pengendara lebih jauh.", "ev": "So the bigger the wheel was, the further the rider went each time" },
+            { "q": "What happened to bicycles in the 1890s?", "options": [["A", "They became cheap enough for ordinary workers."], ["B", "They were used mainly by women."], ["C", "They were made by hand in small shops."], ["D", "They became less popular because of cars."]], "key": "A", "ex": "Produksi pabrik menurunkan harga sehingga pekerja biasa mampu membelinya. Mobil baru mengambil perhatian belakangan.", "ev": "For the first time, ordinary workers could buy their own transport" },
+            { "q": "What does the writer say about the bicycle today?", "options": [["A", "It needs a completely new design."], ["B", "It is less important than it was in the 1890s."], ["C", "It is safer than any other kind of transport."], ["D", "It is still very similar to Starley's bicycle."]], "key": "D", "ex": "Sepeda Starley sangat mirip dengan sepeda masa kini dan belum ada desain yang jauh lebih baik.", "ev": "looked very much like the ones that we see on the streets today ... nobody has found a much better design" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Friends for Life?",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Think about the songs that you hear on the radio. Hundreds of them are about falling in love, and quite a few are about mothers. Very few are about friends. This is odd, because most of us spend a large part of our lives with them. Perhaps the reason is that friendship has no rules. We are born into a family, and a marriage begins with a ceremony and a piece of paper. A friendship just starts, often without anyone noticing, and either person can walk away at any time. I would say that this freedom is both the best thing about friendship and its greatest weakness.",
+        "Our idea of a friend changes as we grow. For a child of three or four, a friend is simply the person who is here now and who shares his or her toys. Such a friendship can end and begin again in a single morning. By the age of about eight or nine, children expect more. A friend is now someone who is fair, who helps you and who can keep a secret. They also start to argue about these things, and adults often hurry to stop the argument. I think they should wait a little. When children solve a problem by themselves, they learn something that no teacher can explain.",
+        "For teenagers, friends can seem more important than anything else, and this worries many parents. They are not completely wrong. In one well-known experiment, people of different ages played a driving game on a computer. Teenagers took many more risks when their friends were watching than when they were alone. For adults, it made almost no difference. But friends can also push each other in a good direction. Teenagers join a sports team, study for a test or stop smoking because a friend does. Parents hear far too much about the first kind of influence and far too little about the second.",
+        "When do we have the most friends? Researchers who studied millions of phone calls found that the number of people we contact is highest at around the age of twenty-five. After that it slowly goes down. Work and children begin to fill the day, and there is less time for parties. Many people feel guilty about this, or think that something is wrong with them. I see it in a different way. At twenty we collect friends, and at thirty-five we choose them. A smaller number is not a sad thing if the people who stay are the right ones.",
+        "Still, adults who move to a new town often find it very hard to make friends. One reason is time. An American study suggested that two people need to spend about fifty hours together before they think of each other as friends, and around two hundred before they become close. At school or university, those hours come by themselves. For a busy adult, they do not. This is why I do not expect much from one big party. It is much better to join something that happens every week, such as a language class, a choir or a football team. You see the same faces again and again, and the hours slowly grow.",
+        "What about the friends we already have, but who live far away? Technology has made it easy to stay in contact. We can send a photo in a second and know what somebody had for dinner on the other side of the world. I am thankful for this, but we should not ask too much of it. A message can keep a friendship alive, but it cannot make it stronger. For that, people have to do things together: cook, travel, laugh at the same mistake. Good friends can be apart for years and still talk as if they had met yesterday, but only because they shared so much before.",
+        "In old age, friends become important in a new way. Many studies have found that older people with good friends are healthier and live longer than those who are alone. We must be careful here, because it is not easy to say which comes first. Perhaps friends keep us healthy, but it is also true that healthy people can go out more and meet their friends more often. It is clear, however, that older people know what they want. They lose some friends, which is painful, but they also stop spending time with people whom they do not really like. As a result, many of them say that they are more satisfied with their friendships than they were when they were young.",
+        "We plan our work, our holidays and even our exercise, but we seem to believe that friendship will look after itself. It will not. If you have not seen an old friend for a year, do not wait for the perfect moment. Choose a date and write it down. Towns can help too, with parks, cafés and clubs where people of all ages can meet without paying very much. Friendship is not a small extra that we can enjoy when all the serious work is done. It is one of the things that make the serious work worth doing."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information?",
+          "options": [
+            ["A", "Paragraph A"],
+            ["B", "Paragraph B"],
+            ["C", "Paragraph C"],
+            ["D", "Paragraph D"],
+            ["E", "Paragraph E"],
+            ["F", "Paragraph F"],
+            ["G", "Paragraph G"],
+            ["H", "Paragraph H"]
+          ],
+          "items": [
+            { "q": "the number of hours that people need to become friends", "key": "E", "ex": "Paragraf E menyebut sekitar 50 jam untuk menjadi teman dan 200 jam untuk menjadi dekat.", "ev": "two people need to spend about fifty hours together before they think of each other as friends" },
+            { "q": "an experiment in which some people behaved differently when others were watching", "key": "C", "ex": "Dalam permainan mengemudi, remaja lebih berani mengambil risiko ketika ditonton temannya.", "ev": "Teenagers took many more risks when their friends were watching than when they were alone" },
+            { "q": "how friendship is different from marriage", "key": "A", "ex": "Pernikahan dimulai dengan upacara dan surat, sedangkan persahabatan mulai begitu saja.", "ev": "a marriage begins with a ceremony and a piece of paper" },
+            { "q": "the age at which people are in contact with the most friends", "key": "D", "ex": "Penelitian panggilan telepon menunjukkan jumlah kontak tertinggi pada usia sekitar 25 tahun.", "ev": "the number of people we contact is highest at around the age of twenty-five" },
+            { "q": "two possible ways to explain the connection between friends and health", "key": "G", "ex": "Mungkin teman membuat sehat, atau orang sehat lebih sering keluar bertemu teman.", "ev": "Perhaps friends keep us healthy, but it is also true that healthy people can go out more" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Adults should quickly stop children's arguments with their friends.", "key": "NO", "ex": "Penulis menyarankan orang dewasa menunggu sebentar supaya anak belajar menyelesaikan masalah sendiri.", "ev": "I think they should wait a little" },
+            { "q": "Parents do not hear enough about the good influence of teenagers' friends.", "key": "YES", "ex": "Penulis berpendapat orang tua terlalu sedikit mendengar tentang pengaruh baik teman.", "ev": "far too little about the second" },
+            { "q": "It is a problem if people have fewer friends when they are older than twenty-five.", "key": "NO", "ex": "Menurut penulis, jumlah yang lebih kecil bukan hal menyedihkan asalkan orangnya tepat.", "ev": "A smaller number is not a sad thing if the people who stay are the right ones" },
+            { "q": "Women find it easier than men to make friends in a new town.", "key": "NOT GIVEN", "ex": "Paragraf E membahas kesulitan orang dewasa pada umumnya, tanpa membandingkan pria dan wanita.", "ev": "adults who move to a new town often find it very hard to make friends" },
+            { "q": "Messages alone are not enough to make a friendship stronger.", "key": "YES", "ex": "Pesan hanya menjaga persahabatan tetap hidup; untuk memperkuatnya orang harus melakukan sesuatu bersama.", "ev": "A message can keep a friendship alive, but it cannot make it stronger" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Friendship at different ages",
+          "limit": 1,
+          "items": [
+            { "q": "Very young children think that a friend is a person who shares ____ with them.", "key": "toys", "ex": "Bagi anak tiga atau empat tahun, teman adalah orang yang ada di situ dan berbagi mainan.", "ev": "the person who is here now and who shares his or her toys" },
+            { "q": "At eight or nine, they want a friend who does not tell a ____ to other people.", "key": "secret", "ex": "Pada usia delapan atau sembilan, teman diharapkan bisa menjaga rahasia.", "ev": "who can keep a secret" },
+            { "q": "After the age of twenty-five, people see fewer friends because ____ and children take their time.", "key": "work", "ex": "Pekerjaan dan anak mulai mengisi hari sehingga waktu untuk teman berkurang.", "ev": "Work and children begin to fill the day" },
+            { "q": "Many older people are more ____ with their friendships than in the past.", "key": "satisfied", "ex": "Banyak lansia mengaku lebih puas dengan persahabatan mereka daripada ketika muda.", "ev": "they are more satisfied with their friendships than they were when they were young" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Three ways of using a phone",
+      "prompt": "The line graph below shows the average number of minutes per day that adults in one country spent on three types of mobile phone use between 2008 and 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "line",
+        "title": "Average daily mobile phone use by adults",
+        "unit": "minutes per day",
+        "categories": ["2008", "2012", "2016", "2020", "2024"],
+        "series": [
+          { "name": "Voice calls", "values": [35, 32, 25, 20, 15] },
+          { "name": "Text messages", "values": [15, 30, 28, 22, 20] },
+          { "name": "Internet", "values": [5, 25, 60, 110, 150] }
+        ]
+      },
+      "sampleAnswer": "The line graph shows how much time adults in one country spent on voice calls, text messages and the internet on their mobile phones each day from 2008 to 2024.\n\nOverall, internet use increased dramatically and became by far the most common activity, while the time spent on calls went down. Text messaging rose at first but then fell slowly.\n\nIn 2008, adults spent 35 minutes a day on voice calls, which was more than on the other two activities together. This figure dropped steadily over the period and reached only 15 minutes in 2024. The internet showed the opposite trend. It started at just 5 minutes a day, but it passed both calls and messages between 2012 and 2016, when it stood at 60 minutes. It then continued to climb to 150 minutes at the end of the period.\n\nThe time spent on text messages doubled from 15 to 30 minutes between 2008 and 2012. After that, it decreased a little every four years and finished at 20 minutes. From 2016, however, people spent slightly more time on messages than on calls.",
+      "sampleNotes": "Task Achievement: overview menyebut tren utama ketiga garis dan titik persilangan; semua angka sesuai grafik. Coherence & Cohesion: garis yang berlawanan (calls dan internet) dibahas bersama, lalu text messages. Lexical Resource: bahasa tren bervariasi (dropped steadily, continued to climb, doubled, stood at). Grammatical Range & Accuracy: past simple konsisten dengan klausa which, when, dan while."
+    },
+    "task2": {
+      "title": "Online learning or classroom learning",
+      "essayType": "Discuss both views and give your opinion",
+      "prompt": "Some people think that it is better to study online, while others believe that students learn more in a traditional classroom.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Many courses can now be followed on a computer or a phone, so students often have a choice between learning at home and going to a class. Both ways have good points, but I believe that a real classroom is better for most learners, especially younger ones.\n\nPeople who prefer online study usually talk about freedom. They can watch a lesson early in the morning or late at night, and they can stop the video and play it again if they do not understand. This is very useful for adults who have a job or small children. Online courses are also cheaper, because students do not pay for transport or a room near the university. My aunt, for example, lives in a small village, and she studied accounting online without leaving her job.\n\nOn the other hand, there are strong reasons to learn in a classroom. A teacher can see at once when somebody is confused and can explain the idea in a different way. Students can also work in groups, ask each other questions and make friends. In addition, a timetable helps people who are not very organised. When I took an online English course, I often told myself that I would do the lesson tomorrow, and in the end I finished only half of it. In my evening class, I never missed a week.\n\nIn my opinion, online lessons are an excellent choice for adults who know exactly what they want and have little time. However, children and most young people need contact with a teacher and with other students in order to stay interested. For this reason, I think that schools should use online materials as a help, but not in place of the classroom.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas seimbang dan pendapat penulis jelas di pembuka serta penutup. Coherence & Cohesion: tiap paragraf memiliki kalimat topik; perpindahan gagasan wajar (on the other hand, in addition, for this reason). Lexical Resource: kosakata pendidikan yang tepat (timetable, confused, online materials). Grammatical Range & Accuracy: beragam klausa (if, when, who, because) dan kendali tenses yang baik saat memberi contoh pribadi."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your home", "questions": ["Do you live in a house or a flat?", "Which room do you like most?", "What can you see from your window?", "Would you like to live somewhere else in the future?"] },
+        { "topic": "Bicycles", "questions": ["Can you ride a bicycle?", "How old were you when you learned to ride?", "Do many people cycle in your town?", "Do you think that cycling is safe where you live?"] },
+        { "topic": "Friends", "questions": ["How often do you see your friends?", "What do you usually do together?", "Do you prefer to meet one friend or a large group?", "Are you still in contact with friends from your first school?"] }
+      ],
+      "modelAnswer": "Q: Which room do you like most?\nProbably the kitchen. It isn't very big, but it's the warmest room and there's always somebody in it. I usually do my homework at the kitchen table while my brother is cooking, so I can try the food as well!\n\nQ: How old were you when you learned to ride?\nI think I was about six. My dad ran behind me and held the seat, and then one day he just let go and didn't tell me. I rode straight into a bush, but I wasn't hurt, and after that I could do it.\n\nQ: Do you prefer to meet one friend or a large group?\nOne friend, or maybe two. In a big group everybody talks at the same time and you never really have a proper conversation. But for a birthday, of course, more people is more fun."
+    },
+    "part2": {
+      "promptText": "Describe a meal that you enjoyed very much. You should say:",
+      "points": ["when and where you had it", "who you were with", "what you ate", "and explain why you enjoyed it so much."],
+      "modelAnswer": "I'm going to talk about a meal that I had about two years ago, and it wasn't in a restaurant at all. It was on a beach, in the evening, on the last day of a family holiday.\n\nThere were nine of us: my parents, my two brothers, my aunt and uncle, their children and me. We'd planned to go to a nice restaurant near our hotel, but when we got there, it was closed, because the owner's daughter was getting married. We were all really hungry, and my little cousin started to cry. Then my uncle saw a fisherman who was coming back in his boat. He went to talk to him, and he came back with a huge bag of fresh fish.\n\nSo we made a fire on the beach. My mother ran to a small shop and bought some rice, lemons, salt and chillies, and we borrowed a big pot from the hotel. My brothers cooked the fish on the fire, and they burned some of it, to be honest. We didn't have any plates, so we ate with our hands from big green leaves.\n\nThe food was very simple, but I can still remember the taste. The fish was a bit smoky and the lemon was really sour, and it was perfect. I think I enjoyed it so much for two reasons. First, nobody had planned it, so it felt like an adventure. And second, everybody helped. Usually my mum does all the cooking, but that night we all did something. We sat there until it was completely dark, and we told stories and laughed. Since then I've eaten in some quite expensive places, but no meal has ever been as good as that one."
+    },
+    "part3": {
+      "topic": "Food and eating habits",
+      "questions": [
+        "What kinds of food are popular with young people in your country?",
+        "Why do many families eat together less often than in the past?",
+        "Is it important for children to learn how to cook?",
+        "Do you think that people waste too much food today?",
+        "Why do some people like to try food from other countries?",
+        "How might the food that we eat change in the future?"
+      ],
+      "modelAnswer": "Q: Why do many families eat together less often than in the past?\nI think it's mostly because of time. In a lot of families both parents work, and they come home at different hours. The children have sports or extra lessons in the evening, so one person eats at six and another at nine. Phones are a problem too. Even when people sit at the same table, they're sometimes looking at a screen. In my family we have one rule: on Sundays everybody has to be there, and there are no phones.\n\nQ: Is it important for children to learn how to cook?\nYes, definitely. If you can cook, you eat better and you spend less money, and you don't depend on other people. I also think that children are more interested in vegetables when they've cut them and cooked them themselves. They don't need to learn anything difficult. If a child can make eggs, rice and a simple soup by the age of twelve, that's already a very good start."
+    }
+  }
+}

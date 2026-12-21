@@ -1,0 +1,437 @@
+{
+  "code": "PAKET-23",
+  "order": 23,
+  "title": "Paket 23 — Alam, Kerja, dan Keyakinan",
+  "description": "Tes lengkap tingkat lanjut: navigasi hewan, hutan kelp, asal-usul akhir pekan, dan perdebatan tentang efek plasebo.",
+  "tier": "ADVANCED",
+  "targetBand": "7.0–8.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Booking a staff training course",
+      "topic": "workplace",
+      "voices": { "Grace": "f", "Owen": "m" },
+      "script": [
+        ["Grace", "Stonebridge Training, Grace speaking. How can I help?"],
+        ["Owen", "Hi there. I look after staff development for a transport firm, and I'd like to book one of your one-day courses for a group of our people."],
+        ["Grace", "Certainly. Let me open a new booking. What's the name of the company?"],
+        ["Owen", "It's Farrant Logistics. That's F, A, double R, A, N, T."],
+        ["Grace", "Thank you. And your own name?"],
+        ["Owen", "Owen Pryce."],
+        ["Grace", "Lovely. Now, which course were you thinking of, Mr Pryce? The one on giving presentations is very popular at the moment."],
+        ["Owen", "We looked at that last year, and it was good. But this time it's for the people who answer the phones, and what they find really difficult is dealing with complaints. I saw there was something on that in your brochure."],
+        ["Grace", "Yes, that's course number seven. It's a very practical day, with lots of role play. How many people will be coming?"],
+        ["Owen", "There are sixteen in the department, but two of them are on leave until the new year, so it'll be fourteen."],
+        ["Grace", "That's ideal. We don't go above fifteen for that one. And when would you like to hold it?"],
+        ["Owen", "We were hoping for the sixteenth of October, which is a Thursday."],
+        ["Grace", "Let me see. No, I'm sorry, both our trainers are out that day. I could offer you the following Thursday, the twenty-third?"],
+        ["Owen", "The twenty-third. Yes, that would work. In fact it's better, because the monthly figures will be finished."],
+        ["Grace", "Great. Now, would you like to use our rooms, or shall we come to you?"],
+        ["Owen", "If you could come to us, please. We'd normally use the meeting room, but it's being decorated that month. We thought we'd put everyone in the canteen. It's a good size, and it's quiet once breakfast is over."],
+        ["Grace", "That should be fine. The trainer will bring her own laptop. Is there a screen and a projector?"],
+        ["Owen", "Yes, we've got both of those."],
+        ["Grace", "Then the only other thing she'll need from you is a flipchart, with plenty of paper. They're too awkward to bring on the train."],
+        ["Owen", "We haven't got one, but I can easily buy one."],
+        ["Grace", "Thank you. And is there anything we should know about the people taking part? Any special requirements?"],
+        ["Owen", "Oh, yes, I'm glad you asked. One of my colleagues has poor eyesight. She can manage the slides if she sits at the front, but could she have her handouts in large print?"],
+        ["Grace", "Of course. I'll make a note for the trainer. Now, the price. For a group of that size it's nine hundred and twenty pounds for the day."],
+        ["Owen", "Okay. And does that cover everything? Lunch, for example?"],
+        ["Grace", "When we come to you, we leave the food to you, I'm afraid. And the trainer's train fare is charged separately, though it won't be much. But everyone who completes the day gets a certificate, and there's no extra charge for that."],
+        ["Owen", "That's good. They'll like that. And what happens if we have to cancel? I hope we won't, but we're in the middle of moving some teams around."],
+        ["Grace", "If you let us know at least two weeks before, there's nothing to pay. After that, we ask for half the fee, and if it's within three days, I'm afraid it's the full amount."],
+        ["Owen", "Right. I'd better put that in my diary."],
+        ["Grace", "So, I'll email you a confirmation this afternoon. There'll be an invoice with it, but you needn't pay that until after the course."],
+        ["Owen", "Fine. Do you want me to send you a list of names?"],
+        ["Grace", "Nearer the time will do for that. What would really help us now is this. We've got a short questionnaire about the sort of calls people find hardest. I'll attach it to the email. If you could pass it on to your staff this week, the trainer can build the day around their answers."],
+        ["Owen", "That's a great idea. I'll send it round as soon as it arrives."],
+        ["Grace", "Perfect. Thank you very much for booking with us, Mr Pryce."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Stonebridge Training: booking form",
+          "limit": 2,
+          "items": [
+            { "q": "Company: ____ Logistics", "key": "Farrant", "ex": "Nama perusahaan dieja F-A-R-R-A-N-T, dengan huruf R ganda.", "ev": "F, A, double R, A, N, T" },
+            { "q": "Subject of course: dealing with ____", "key": "complaints", "ex": "Staf penerima telepon kesulitan menangani keluhan. Kursus presentasi sudah pernah diambil tahun lalu.", "ev": "what they find really difficult is dealing with complaints" },
+            { "q": "Number of participants: ____", "key": "14", "alt": ["fourteen"], "ex": "Ada 16 orang di departemen, tetapi dua sedang cuti sehingga yang ikut 14. Angka 15 adalah batas maksimum.", "ev": "two of them are on leave until the new year, so it'll be fourteen" },
+            { "q": "Date: Thursday ____ October", "key": "23", "alt": ["23rd", "twenty-third", "twenty third"], "ex": "Tanggal 16 tidak bisa karena pelatih sibuk, sehingga disepakati Kamis berikutnya, tanggal 23.", "ev": "The twenty-third. Yes, that would work" },
+            { "q": "Room to be used: the ____", "key": "canteen", "ex": "Ruang rapat sedang dicat ulang, jadi kursus diadakan di kantin.", "ev": "We thought we'd put everyone in the canteen" },
+            { "q": "Equipment the company must provide in addition to screen and projector: a ____", "key": "flipchart", "alt": ["flip chart", "flip-chart"], "ex": "Pelatih membawa laptop sendiri; satu-satunya yang masih diperlukan dari perusahaan adalah flipchart.", "ev": "the only other thing she'll need from you is a flipchart" },
+            { "q": "Special requirement: one set of handouts in ____ print", "key": "large", "ex": "Seorang peserta berpenglihatan lemah meminta handout dengan cetakan besar.", "ev": "could she have her handouts in large print" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What is included in the price of the course?", "key": "B", "options": [["A", "lunch for the participants"], ["B", "a certificate for each person"], ["C", "the trainer's travel costs"]], "ex": "Sertifikat diberikan tanpa biaya tambahan. Makan siang diurus perusahaan dan ongkos kereta pelatih ditagih terpisah.", "ev": "everyone who completes the day gets a certificate, and there's no extra charge for that" },
+            { "q": "The company can cancel without paying anything if it gives", "key": "C", "options": [["A", "three days' notice."], ["B", "one week's notice."], ["C", "two weeks' notice."]], "ex": "Pembatalan paling lambat dua minggu sebelumnya gratis. Setelah itu dikenai setengah biaya, dan dalam tiga hari terakhir biaya penuh.", "ev": "If you let us know at least two weeks before, there's nothing to pay" },
+            { "q": "What does Grace ask Owen to do this week?", "key": "A", "options": [["A", "give his staff some questions to answer"], ["B", "send her a list of participants"], ["C", "pay the invoice"]], "ex": "Grace meminta kuesioner diteruskan ke staf minggu ini. Daftar nama bisa menyusul dan tagihan dibayar setelah kursus.", "ev": "If you could pass it on to your staff this week" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Visiting Carrow Island safely",
+      "topic": "travel-tourism",
+      "voices": { "Rhys": "m" },
+      "script": [
+        ["Rhys", "Good morning, and thank you all for stopping at the visitor centre before you head across. My name's Rhys, and I'm one of the wardens on Carrow Island. As most of you know, Carrow is only an island for about half of the day. The rest of the time you can reach it by the causeway, the road that runs over the sand. It's a magical place, but it does have a few rules, and I'd like to explain what they are and why we have them."],
+        ["Rhys", "First and foremost, the tide. The times when it's safe to cross are different every day, and they're shown on the board outside. Please go by that board and not by an app on your phone, because the apps don't take account of the wind. Walking across takes about half an hour, but the sand slows people down, so don't start out if there are less than forty-five minutes left before the closing time. Every summer somebody thinks they can beat the sea, and every summer we have to send out the lifeboat. If you ever do find yourself stuck in the middle, don't try to run for it. You'll see a small white hut standing on tall legs. Leave everything, climb the ladder, and wait there until help comes."],
+        ["Rhys", "Now, for those of you who are driving. You're welcome to take your car over, provided that you use the car park at the far end. But remember that it's salt water that covers that road twice a day, and there are always puddles. So when you get home this evening, do rinse your brakes with fresh water. The garage in town makes a good living out of people who forget. If you're walking on the island, you should know that there's hardly any phone signal once you're past the village. For that reason, we suggest that you carry a whistle. We sell them at the desk here for a pound. Six blasts means that you need assistance. And one last general point. There are no bins anywhere on Carrow, as the gulls simply empty them, so we ask you to bring all your rubbish back to the mainland with you."],
+        ["Rhys", "Right, let me tell you about some places you'll probably want to see. Most people go first to Seal Bay. There can be two hundred seals on the beach there, and they look wonderfully relaxed. They aren't. If you go too close, they'll rush into the water, and at this time of year the pups can get crushed. So please stay at least a hundred metres away. You can hire binoculars from the café. Next to the bay are the dunes. Those are very fragile, because the grass is all that holds them together, and once it's been trodden on, the wind does the rest. You can take a dog in there, as long as it's on a lead, but you mustn't leave the wooden walkway, which is marked with yellow posts."],
+        ["Rhys", "In the village itself, do look into the chapel. It's nearly eight hundred years old, and it's still used every day by the small community that lives beside it. You're very welcome to sit there for as long as you like. We'd just ask you to keep your cameras and phones in your bags, as people found it hard to concentrate with everyone taking pictures. There are postcards at the door if you want a souvenir."],
+        ["Rhys", "At the western end there's the lighthouse. Families love it, and children of any age are allowed up. But it only holds eight people at once, so you can't simply turn up. You need to reserve a place, either online or here at the desk, and I'd do that before you set off this morning. Finally, there are the north cliffs. Now, if you came in April, you'd find a gate across the path, because thousands of seabirds nest on those ledges and we keep everyone out until the end of July, when the young have flown. As it's now September, you're in luck, and the view from the top is the best on the island. All right. The causeway opens in ten minutes. Have a wonderful day, and please do keep an eye on the time."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Carrow Island: safety advice",
+          "limit": 2,
+          "items": [
+            { "q": "Do not start walking across with less than ____ minutes left before closing time", "key": "45", "alt": ["forty-five", "forty five"], "ex": "Penyeberangan memakan sekitar 30 menit, tetapi pengunjung diminta tidak berangkat bila sisa waktu kurang dari 45 menit.", "ev": "don't start out if there are less than forty-five minutes left before the closing time" },
+            { "q": "If trapped by the tide, climb up to the white ____", "key": "hut", "ex": "Di tengah jalan ada pondok putih kecil bertiang tinggi sebagai tempat berlindung.", "ev": "You'll see a small white hut standing on tall legs" },
+            { "q": "After driving across, wash the ____ of the car", "key": "brakes", "ex": "Air asin merusak rem, jadi rem harus dibilas dengan air tawar.", "ev": "do rinse your brakes with fresh water" },
+            { "q": "Because of the poor phone signal, take a ____", "key": "whistle", "ex": "Peluit disarankan untuk meminta bantuan karena sinyal telepon hampir tidak ada di luar desa.", "ev": "we suggest that you carry a whistle" },
+            { "q": "Take all ____ home, as the island has no bins", "key": "rubbish", "ex": "Tidak ada tempat sampah di pulau sehingga semua sampah harus dibawa kembali ke daratan.", "ev": "we ask you to bring all your rubbish back to the mainland with you" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What rule or restriction applies to each of the following places? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "Visits must be booked in advance."],
+            ["B", "It is closed for part of the year."],
+            ["C", "Visitors must stay on a marked route."],
+            ["D", "Taking photographs is not permitted."],
+            ["E", "Visitors must keep a certain distance away."],
+            ["F", "Dogs are not admitted."],
+            ["G", "Young children are not admitted."]
+          ],
+          "items": [
+            { "q": "Seal Bay", "key": "E", "ex": "Pengunjung harus menjaga jarak minimal seratus meter agar anjing laut tidak panik.", "ev": "please stay at least a hundred metres away" },
+            { "q": "the dunes", "key": "C", "ex": "Pengunjung tidak boleh keluar dari jalur kayu bertanda tiang kuning. Anjing boleh masuk asalkan diikat, jadi F salah.", "ev": "you mustn't leave the wooden walkway, which is marked with yellow posts" },
+            { "q": "the chapel", "key": "D", "ex": "Kamera dan ponsel harus disimpan di tas karena orang yang berdoa terganggu oleh pengambilan gambar.", "ev": "We'd just ask you to keep your cameras and phones in your bags" },
+            { "q": "the lighthouse", "key": "A", "ex": "Karena hanya muat delapan orang, tempat harus dipesan dulu. Anak segala umur boleh naik, jadi G salah.", "ev": "You need to reserve a place, either online or here at the desk" },
+            { "q": "the north cliffs", "key": "B", "ex": "Jalur ditutup selama musim burung laut bersarang sampai akhir Juli.", "ev": "we keep everyone out until the end of July" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rainwater harvesting project",
+      "topic": "academic-discussion",
+      "voices": { "Dr Hale": "m", "Leila": "f" },
+      "script": [
+        ["Dr Hale", "Come in, Leila. So, you're designing a rainwater harvesting system for one of the campus buildings. Remind me which one you picked in the end."],
+        ["Leila", "The sports centre. I was going to do the library, because it's got the biggest roof on campus. But then I spoke to the manager of the sports centre, and he's got water meter readings for every week of the last three years. The library could only give me an annual total."],
+        ["Dr Hale", "Then you made the right choice. You can't size a system without decent figures. How did you get on with your first estimate of how much rain you could collect?"],
+        ["Leila", "Not very well. I took the roof area and multiplied it by the average rainfall for the year, and it looked as though we'd have more than enough. Then I realised that an average tells you nothing about when it falls. We had five weeks without a drop last spring."],
+        ["Dr Hale", "Exactly. It's a very common mistake. So what did you do?"],
+        ["Leila", "I went back and used daily records instead. And I also allowed for some loss, because not every drop that lands on the roof reaches the pipe."],
+        ["Dr Hale", "Good. Which brings us to the tank. I see you've gone for forty thousand litres."],
+        ["Leila", "Yes, I thought we should have the biggest that'll fit, so as to get through those dry periods."],
+        ["Dr Hale", "Hmm. Have a look at your own graph, though. Up to about twenty thousand litres, every bit of extra space saves you a lot of water. Beyond that, the line's almost flat. You'd be paying twice as much for a tank that was hardly ever full."],
+        ["Leila", "Oh, I see what you mean. So a middle-sized one would actually give better value."],
+        ["Dr Hale", "I think so. Do the calculation and see. And what's the water going to be used for?"],
+        ["Leila", "At first I had it down for the showers, as they use the most. But it'd have to be treated to drinking water standard for that, and the cost was ridiculous. The grass pitches were another idea, but they've got their own supply from a well. So it's just going to flush the toilets. That's still about a third of what the building uses."],
+        ["Dr Hale", "Sensible. Now, you also did a survey of people who use the centre. I noticed that you've put that in an appendix."],
+        ["Leila", "Yes, I'm a bit embarrassed about it. I had plenty of replies, over a hundred and fifty, and ninety-four per cent were in favour. But when I read the form again, I saw that I'd asked, would you support an environmentally friendly system that reduces waste? Nobody's going to say no to that, are they?"],
+        ["Dr Hale", "No, they're not! Well, be open about it in your report. Say how you'd word it next time. You'll get credit for that."],
+        ["Leila", "Okay, I will."],
+        ["Dr Hale", "Right, let's go through your diagram of the system itself, because your reader has to be able to follow it. Take me through it from the top."],
+        ["Leila", "So, the rain lands on the roof and runs into the gutters. If it hasn't rained for a while, the first few minutes' worth goes straight to the drain. There's a special valve for that."],
+        ["Dr Hale", "And why's that? You'll need to say."],
+        ["Leila", "Because the first water washes off all the dust and the bird droppings. After that, it's much cleaner. Then the valve switches over and the water goes through a steel mesh, which is there to stop leaves. They'd block the pump otherwise."],
+        ["Dr Hale", "Fine. And then into the tank. I like the way you've drawn the pipe, with that bend at the bottom, so that the water comes in pointing upwards."],
+        ["Leila", "That's so that it enters gently. There's always a layer of sediment on the floor of the tank, and you don't want to stir it up."],
+        ["Dr Hale", "Good. And the tank's underground. Is that just to save space?"],
+        ["Leila", "Partly. But the main thing is that it's dark, so algae can't grow. In a tank that lets in the light, the water would be green within weeks."],
+        ["Dr Hale", "Do mention that. And the last stage?"],
+        ["Leila", "The water's pumped up to the building, and on the way it passes an ultraviolet lamp, which kills any bacteria. I looked at using chlorine, but then somebody has to store chemicals and measure them out, and the lamp only needs changing once a year."],
+        ["Dr Hale", "Excellent. Well, once you've looked at the tank again, I think you're ready to write it up."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did Leila choose the sports centre for her project?", "key": "C", "options": [["A", "It has a larger roof than the other buildings."], ["B", "It uses more water than the library."], ["C", "Detailed information about it was available."]], "ex": "Manajernya punya catatan meter mingguan selama tiga tahun. Atap terbesar justru milik perpustakaan, dan perbandingan pemakaian air tidak dibahas.", "ev": "he's got water meter readings for every week of the last three years" },
+            { "q": "What was wrong with Leila's first estimate?", "key": "B", "options": [["A", "She had measured the roof incorrectly."], ["B", "She had not considered how rainfall varies over time."], ["C", "She had used records from the wrong place."]], "ex": "Ia memakai rata-rata setahun, padahal rata-rata tidak menunjukkan kapan hujan turun. Luas atap tidak salah.", "ev": "Then I realised that an average tells you nothing about when it falls" },
+            { "q": "What does Dr Hale suggest about the tank?", "key": "A", "options": [["A", "A smaller one would be more economical."], ["B", "It will not hold enough for dry periods."], ["C", "It should be made of a cheaper material."]], "ex": "Di atas 20.000 liter tambahan ukuran hampir tidak menghemat air, sedangkan biayanya dua kali lipat. Bahan tangki tidak dibicarakan.", "ev": "You'd be paying twice as much for a tank that was hardly ever full" },
+            { "q": "The collected water will be used for", "key": "A", "options": [["A", "the toilets."], ["B", "the showers."], ["C", "the sports pitches."]], "ex": "Akhirnya air dipakai hanya untuk menyiram toilet. Pancuran butuh pengolahan mahal dan lapangan punya sumur sendiri.", "ev": "So it's just going to flush the toilets" },
+            { "q": "What is Leila embarrassed about in her survey?", "key": "C", "options": [["A", "the small number of people who replied"], ["B", "the number of people who opposed the plan"], ["C", "the way in which a question was worded"]], "ex": "Pertanyaannya mengarahkan jawaban karena tidak ada yang akan menolak sistem 'environmentally friendly'. Balasannya banyak dan 94 persen setuju.", "ev": "Nobody's going to say no to that, are they" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete the flow-chart of the rainwater system. Choose FIVE answers from the box and write the correct letter, A–H.",
+          "options": [
+            ["A", "algae"],
+            ["B", "bacteria"],
+            ["C", "chemicals"],
+            ["D", "dirt from the roof"],
+            ["E", "heat"],
+            ["F", "insects"],
+            ["G", "leaves"],
+            ["H", "sediment"]
+          ],
+          "items": [
+            { "q": "After a dry period, the first water is sent to the drain because it contains …", "key": "D", "ex": "Air pertama membawa debu dan kotoran burung dari atap, jadi dibuang dulu.", "ev": "Because the first water washes off all the dust and the bird droppings" },
+            { "q": "The water passes through a steel mesh, which removes …", "key": "G", "ex": "Jaring baja menahan daun agar pompa tidak tersumbat.", "ev": "the water goes through a steel mesh, which is there to stop leaves" },
+            { "q": "A bent pipe lets the water into the tank gently, to avoid disturbing …", "key": "H", "ex": "Ujung pipa menghadap ke atas supaya endapan di dasar tangki tidak teraduk.", "ev": "There's always a layer of sediment on the floor of the tank, and you don't want to stir it up" },
+            { "q": "The water is stored underground, where darkness prevents the growth of …", "key": "A", "ex": "Tanpa cahaya alga tidak bisa tumbuh; dalam tangki terang airnya akan hijau dalam beberapa minggu.", "ev": "it's dark, so algae can't grow" },
+            { "q": "As the water is pumped to the building, a lamp destroys …", "key": "B", "ex": "Lampu ultraviolet membunuh bakteri. Bahan kimia hanya disebut sebagai alternatif yang ditolak.", "ev": "it passes an ultraviolet lamp, which kills any bacteria" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How animals find their way",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. In this lecture I'm going to talk about navigation in animals. A bird weighing less than a letter can cross a continent and come back to the same garden, and it does so without a map, an instrument or, very often, a parent to follow. How? The short answer is that there isn't one single method. Animals use several, and they switch between them according to circumstances."],
+        ["Lecturer", "Let's start with the simplest strategy, which is to keep track of your own movements. The champion here is a desert ant that lives in the Sahara. It wanders in all directions looking for food, and then, as soon as it's found something, it runs home in a straight line. To do that, it has to know both the direction and the distance it has travelled. We've known for a long time that it takes its direction from the sky. But distance was a puzzle, until a team of researchers tried something rather comical. They caught ants that had just reached some food, and glued tiny stilts to their legs, so that every step was longer than usual. On the way home, those ants marched straight past the nest. Others, whose legs had been shortened, stopped too early. The conclusion was that the ants were, in some sense, counting their steps."],
+        ["Lecturer", "Next, the sun. Many birds and insects use it as a compass, but there's a complication, because the sun appears to move through the day. So an animal that uses it must also have a sense of time. We can demonstrate this by keeping pigeons for several days in a room where the lights go on and off six hours early. When they're released, they set off confidently, but in the wrong direction. Their internal clock has misled them. And on a cloudy day? Many insects can detect a pattern of polarised light, which is invisible to us, as long as there's a patch of blue sky somewhere."],
+        ["Lecturer", "At night, there are the stars. In a famous series of experiments in the nineteen sixties, young songbirds called indigo buntings were raised by hand and placed in a planetarium. It turned out that they aren't born with a picture of the night sky in their heads. What they do is learn, during their first summer, which part of the sky stays still while the rest appears to rotate around it. That point, of course, shows them where north is. Even dung beetles look up. On moonless nights they roll their balls of dung in a straight line by using the Milky Way. When scientists fitted the beetles with little cardboard caps, which blocked their view, they went round in circles."],
+        ["Lecturer", "Then there's smell. Salmon hatch in small streams, spend years at sea, and return to the same stream to breed. As young fish, they memorise the particular odour of their home water, and years later they follow it upstream. Some seabirds, too, seem to find their way across apparently empty ocean by means of scent."],
+        ["Lecturer", "And that brings me to the most mysterious sense of all, the one that detects the Earth's magnetic field. There's no doubt that it exists. Take loggerhead turtles. They hatch on beaches in Florida, scramble into the sea and begin a journey round the whole of the North Atlantic. Researchers put newly hatched turtles in a tank surrounded by electric coils, and reproduced the magnetic field found at different points along the route. Each time, the turtles swam in the direction that would have kept them on course at that place. They'd never been in the ocean, so they can't have learnt it. What we don't know is how the sense works. One theory involves tiny crystals of a magnetic mineral. Another proposes a chemical reaction in the eye, which might mean that birds literally see the field. Both have their supporters, and I'm afraid the evidence doesn't yet allow us to choose between them."],
+        ["Lecturer", "Now, it would be wrong to think of animals as perfect machines following an instinct. When pigeons were fitted with tiny satellite trackers, it was found that on familiar journeys many of them simply followed main roads, even turning at junctions, although that made the trip longer. It seems that a well-known route takes less mental effort, and leaves them free to watch for hawks."],
+        ["Lecturer", "Finally, why should any of this matter outside the laboratory? Well, if we know what signals animals depend on, we can see how we interfere with them. Baby turtles head for the brightest horizon, which used to be the sea and is now quite often a hotel. Here the solution is refreshingly simple. Nobody has to give up lighting altogether. On many beaches, lamps have been fitted with covers and changed to a dull red or amber colour during the nesting season, and far fewer turtles are lost. So, for next week, I'd like you to read the paper on turtles, and to think about how you'd design an experiment to test one of the two theories I mentioned."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Methods of navigation",
+          "limit": 1,
+          "items": [
+            { "q": "Desert ants: work out how far they have gone by counting their ____", "key": "steps", "ex": "Semut dengan kaki diperpanjang melewati sarangnya, sehingga disimpulkan mereka 'menghitung' langkah.", "ev": "the ants were, in some sense, counting their steps" },
+            { "q": "Pigeons: need a sense of ____ in order to use the sun as a compass", "key": "time", "ex": "Karena matahari tampak bergerak sepanjang hari, hewan yang memakainya harus mempunyai kesadaran waktu.", "ev": "an animal that uses it must also have a sense of time" },
+            { "q": "Indigo buntings: learn which part of the night sky does not appear to ____", "key": "rotate", "alt": ["move"], "ex": "Burung muda belajar bagian langit yang tetap diam sementara sisanya tampak berputar mengelilinginya.", "ev": "which part of the sky stays still while the rest appears to rotate around it" },
+            { "q": "Dung beetles: moved in circles when wearing ____ that hid the Milky Way", "key": "caps", "ex": "Topi karton kecil menghalangi pandangan kumbang ke Bima Sakti sehingga jalannya berputar-putar.", "ev": "When scientists fitted the beetles with little cardboard caps" },
+            { "q": "Salmon: remember the ____ of the stream where they hatched", "key": "odour", "alt": ["odor", "smell", "scent"], "ex": "Ikan muda menghafal bau khas air asalnya lalu mengikutinya ketika kembali untuk berkembang biak.", "ev": "they memorise the particular odour of their home water" },
+            { "q": "Loggerhead turtles: respond to a magnetic field created around a ____", "key": "tank", "ex": "Penyu yang baru menetas dimasukkan ke tangki yang dikelilingi kumparan listrik untuk meniru medan magnet di berbagai titik.", "ev": "Researchers put newly hatched turtles in a tank surrounded by electric coils" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The experiment with loggerhead turtles suggests that their response to magnetism is", "key": "C", "options": [["A", "learned from older turtles."], ["B", "stronger in warm water."], ["C", "present from birth."]], "ex": "Penyu itu belum pernah ke laut sehingga tidak mungkin mempelajarinya; artinya kemampuan itu bawaan.", "ev": "They'd never been in the ocean, so they can't have learnt it" },
+            { "q": "What does the lecturer say about the two theories of the magnetic sense?", "key": "B", "options": [["A", "The one involving the eye is more convincing."], ["B", "It is too early to decide between them."], ["C", "Neither has been accepted by many scientists."]], "ex": "Keduanya punya pendukung, tetapi buktinya belum cukup untuk memilih. Ia tidak memihak teori mata.", "ev": "the evidence doesn't yet allow us to choose between them" },
+            { "q": "According to the lecturer, pigeons probably follow roads because this", "key": "A", "options": [["A", "allows them to pay attention to danger."], ["B", "gives them the shortest way home."], ["C", "helps them to find food."]], "ex": "Rute yang dikenal menghemat tenaga pikiran sehingga burung bisa mengawasi elang. Jalurnya justru lebih panjang.", "ev": "a well-known route takes less mental effort, and leaves them free to watch for hawks" },
+            { "q": "How have many beaches reduced the loss of baby turtles?", "key": "B", "options": [["A", "by switching off all the lights at night"], ["B", "by altering the type of lighting used"], ["C", "by moving hotels away from the sea"]], "ex": "Lampu diberi penutup dan diganti warna merah atau kuning redup. Dosen menegaskan lampu tidak perlu dimatikan seluruhnya.", "ev": "lamps have been fitted with covers and changed to a dull red or amber colour" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Forests Beneath the Waves",
+      "topic": "environment",
+      "paragraphs": [
+        "When Charles Darwin sailed along the coast of Tierra del Fuego in the 1830s, it was not only the land that astonished him. He compared the great beds of seaweed offshore with the forests of the tropics, and judged that the loss of a forest in any country would destroy fewer kinds of animal than the loss of the kelp. Divers today understand what he meant. Sunlight falls in shafts between swaying columns that may be as tall as a ten-storey building, and fish, crabs, snails and seals move among them at every level from the seabed to the surface.",
+        "Despite appearances, kelp is not a plant but a large brown alga, and it is built quite differently from a tree. It has no roots. A tangled structure called a holdfast grips the rock but draws nothing from it; instead, the leaf-like blades absorb nutrients directly from the surrounding water. A flexible stem, known as a stipe, bends with the waves where wood would snap. In the largest species, giant kelp, small gas-filled floats at the base of each blade lift the whole structure towards the light. Under good conditions giant kelp can add as much as half a metre in a day, which places it among the fastest-growing organisms on Earth. Its needs are demanding, however: cold, clear water, a rocky bottom and a steady supply of nitrogen, much of it brought up from the deep by currents.",
+        "People have exploited this abundance for centuries. In eighteenth-century Scotland, thousands of islanders earned a living by burning seaweed on the beaches, because the ash contained chemicals that were needed for the manufacture of glass and soap. The trade collapsed when cheaper sources were found, leaving many families destitute. During the First World War, ships harvested kelp off California to obtain ingredients for explosives. Today the chief product is alginate, a substance that thickens foods such as ice cream and allows dentists to take impressions of their patients' teeth. In East Asia, meanwhile, kelp is farmed on a vast scale as a food in its own right.",
+        "The most famous lesson that kelp has taught ecologists concerns the animals that eat it. Sea urchins, spiny grazers no bigger than a fist, normally feed on fragments that drift down to them. Where nothing controls their numbers, however, they advance across the rock in ranks and chew through the holdfasts, so that entire columns float away. In much of the North Pacific the control is exercised by the sea otter, which must eat about a quarter of its own weight every day in order to keep warm. By the early twentieth century hunters had all but exterminated the otters for their fur; urchins multiplied, and many forests vanished. In the 1970s James Estes and John Palmisano compared Alaskan islands where otters had recovered with others where they had not. The first were surrounded by kelp, the second by rock that was almost bare.",
+        "Such areas, known as urchin barrens, are surprisingly durable. One might expect the urchins to starve once their food had run out, and the kelp then to return. Instead, they can survive for years in a shrunken state, ready to devour any young growth that appears. The change from forest to barren may take only months, while the reverse can take decades, and it usually requires the number of urchins to fall far below the level at which the forest originally collapsed.",
+        "Events on the coast of northern California show how several pressures may combine. In 2013 a mysterious disease began to kill sea stars, among them the sunflower star, an important predator of urchins in a region from which otters had long been absent. A year later an exceptional mass of warm water spread along the coast, and it did not fully disperse until 2016. Warm water holds few nutrients, so the kelp was weakened at the very moment when the urchins were released from their enemy. Within a few years more than nine-tenths of the region's kelp canopy had disappeared, and with it a popular fishery for abalone, a valuable shellfish that depends on kelp for food.",
+        "Attempts to reverse the damage vary in approach. In several countries volunteer divers have cleared urchins by hand, with encouraging results over small areas. Some firms collect the starving animals and fatten them in tanks for restaurants, which prize their rich orange roe. Researchers in Norway have grown young kelp on gravel in the laboratory and then scattered it from boats, a method that avoids the expense of divers. Claims that kelp could also slow climate change by locking away carbon should be treated with care, since most of the material rots or is eaten, and nobody knows with any accuracy how much of it reaches the deep sea. Its value as a home for other life is beyond dispute. The wisest course is surely to protect the forests that remain, together with the animals that guard them, because keeping a forest is a good deal easier than getting one back."
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Kelp: structure and uses",
+          "limit": 1,
+          "items": [
+            { "q": "The kelp is attached to the rock by a structure called a ____", "key": "holdfast", "ex": "Holdfast mencengkeram batu tetapi tidak menyerap apa pun darinya; stipe adalah batangnya.", "ev": "A tangled structure called a holdfast grips the rock" },
+            { "q": "The blades take in ____ from the sea water", "key": "nutrients", "ex": "Helai seperti daun menyerap nutrien langsung dari air di sekitarnya.", "ev": "the leaf-like blades absorb nutrients directly from the surrounding water" },
+            { "q": "In giant kelp, ____ containing gas raise the blades towards the light", "key": "floats", "ex": "Pelampung kecil berisi gas di pangkal helai mengangkat seluruh struktur ke arah cahaya.", "ev": "small gas-filled floats at the base of each blade lift the whole structure towards the light" },
+            { "q": "Eighteenth-century Scotland: seaweed ash was used in making soap and ____", "key": "glass", "ex": "Abu rumput laut mengandung bahan kimia untuk membuat kaca dan sabun.", "ev": "needed for the manufacture of glass and soap" },
+            { "q": "First World War: Californian kelp supplied materials for ____", "key": "explosives", "ex": "Kelp dipanen dengan kapal untuk memperoleh bahan peledak.", "ev": "ships harvested kelp off California to obtain ingredients for explosives" },
+            { "q": "Today: alginate is used to thicken food, and by dentists to make ____ of teeth", "key": "impressions", "ex": "Dokter gigi memakai alginat untuk mengambil cetakan gigi pasien ('take impressions').", "ev": "allows dentists to take impressions of their patients' teeth" }
+          ]
+        },
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Sea urchins usually live on pieces of kelp that have broken off.", "key": "TRUE", "ex": "Biasanya bulu babi memakan serpihan yang hanyut ke bawah; baru bila jumlahnya tak terkendali mereka menyerang holdfast.", "ev": "normally feed on fragments that drift down to them" },
+            { "q": "Sea otters need a large amount of food in order to maintain their body temperature.", "key": "TRUE", "ex": "Berang-berang laut makan sekitar seperempat berat tubuhnya setiap hari agar tetap hangat.", "ev": "must eat about a quarter of its own weight every day in order to keep warm" },
+            { "q": "In the 1970s the Alaskan islands without otters were surrounded by healthy kelp.", "key": "FALSE", "ex": "Yang dikelilingi kelp adalah pulau dengan berang-berang; pulau tanpa berang-berang dikelilingi batu hampir gundul.", "ev": "The first were surrounded by kelp, the second by rock that was almost bare" },
+            { "q": "Urchins die within a short time once a kelp forest has disappeared.", "key": "FALSE", "ex": "Bulu babi dapat bertahan bertahun-tahun dalam keadaan menyusut.", "ev": "they can survive for years in a shrunken state" },
+            { "q": "The disease that killed sea stars in 2013 was carried to California by ships.", "key": "NOT GIVEN", "ex": "Penyakit itu hanya disebut misterius; asalnya tidak dijelaskan sama sekali.", "ev": "In 2013 a mysterious disease began to kill sea stars" },
+            { "q": "Urchins that have been fattened in tanks cost more than those caught in the wild.", "key": "NOT GIVEN", "ex": "Teks menyebut restoran menghargai telurnya, tetapi tidak membandingkan harga.", "ev": "Some firms collect the starving animals and fatten them in tanks for restaurants" },
+            { "q": "The method used by researchers in Norway depends on the work of divers.", "key": "FALSE", "ex": "Kelp muda di atas kerikil ditebar dari kapal, justru untuk menghindari biaya penyelam.", "ev": "scattered it from boats, a method that avoids the expense of divers" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who Invented the Weekend?",
+      "topic": "society-culture",
+      "paragraphs": [
+        "The sun gives us the day, the moon suggested the month and the seasons mark out the year, but nothing in the sky explains the week, still less the two days at the end of it on which a large part of the world puts down its tools. A weekly day of rest is ancient, and has its roots in religion. The two-day weekend, by contrast, is younger than the steam engine, the bicycle and the telephone. Even the word was a novelty not so long ago. In the 1870s a contributor to an English magazine had to explain it to readers as an expression used in one part of the country by people who went to stay with friends from Saturday afternoon until the end of Sunday.",
+        "That does not mean that earlier workers never rested. Before the age of factories, craftsmen such as weavers, shoemakers and tailors were generally paid by the piece, and they arranged the week to suit themselves. Many worked furiously from Thursday to Saturday, collected their money, spent Sunday enjoying it, and took Monday off to recover. The custom was so well established that it was jokingly known as Saint Monday, as if it were a festival of the Church. Not everyone passed the day in a tavern, either. Theatres and boxing matches drew large Monday crowds, as did, in later years, cheap railway excursions and botanical gardens.",
+        "Factory owners, whose expensive machinery stood idle on such days, detested the habit, but fines and dismissals did little to end it. What proved more effective was a bargain. From the 1840s onwards, a growing number of employers offered to close early on Saturday, on the understanding that everyone would appear promptly on Monday. They were supported by religious groups, who hoped that a free afternoon for shopping and amusement would leave workers more willing to attend church on Sunday. In Britain a law of 1850 required textile mills to release women and young people at two o'clock on Saturdays. It did not apply to men, but since they could scarcely run the mills alone, many of them stopped too.",
+        "Commerce was quick to see what a few free hours shared by thousands of people might be worth. Football clubs fixed their matches for the middle of Saturday afternoon, which allowed supporters to finish work, eat and reach the ground. Theatres moved their best performances from Monday to Saturday, and railway companies sold special tickets to the seaside. Once this had happened, the old Monday holiday lost much of its appeal, for there was less to do and there were fewer people to do it with. The point is easily overlooked in debates about working hours: an afternoon off is worth a good deal more when one's friends have it too.",
+        "The step from a day and a half to two whole days was taken largely in the twentieth century. In the United States, a cotton mill in New England is often said to have led the way in 1908, when it closed on both Saturday and Sunday so that its Jewish employees could observe their own day of rest without having to work on the Christian one. The idea became famous in 1926, when Henry Ford shut his car factories for two days a week without reducing pay. Ford was no sentimentalist. He believed that rested employees would produce as much in five days as in six, and he pointed out that people with leisure would need more clothes, more food and, above all, more transport. In the depression of the 1930s a different argument appealed to governments, since shorter hours promised to share out what little work there was.",
+        "Experiments elsewhere pointed in the same direction. In the 1930s the British company Boots, which had opened a highly efficient new factory in Nottingham, found that it could make more than it could sell, and tried closing on Saturdays rather than dismissing staff. Output held up, less time was lost through sickness, and the arrangement became permanent. The Soviet Union went the other way. In 1929 it began to abolish the common day of rest altogether. Workers were divided into groups, each with a different day off, so that the machines would never stop. Production did not rise as hoped, because equipment wore out and nobody felt responsible for it, and people complained bitterly that husbands, wives and children were never free together. The scheme was soon modified, and by 1940 Sunday had returned.",
+        "The weekend, then, is neither natural nor universal. In many Muslim-majority countries Friday is the day kept free, and several governments have altered their arrangements in recent years to suit trading partners abroad. Shops, restaurants and hospitals everywhere depend on people who work precisely when others do not, and messages from the office now follow many employees home. Meanwhile, trials of a four-day week are being watched with interest, and their supporters make a claim that Ford would have recognised, namely that people can achieve the same in less time. Whether or not they are right, the past suggests two things. An arrangement that feels eternal may be only a few generations old, and reforms of this kind take root when employers, as well as the employed, have something to gain from them."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "options": [
+            ["A", "Paragraph A"],
+            ["B", "Paragraph B"],
+            ["C", "Paragraph C"],
+            ["D", "Paragraph D"],
+            ["E", "Paragraph E"],
+            ["F", "Paragraph F"],
+            ["G", "Paragraph G"]
+          ],
+          "items": [
+            { "q": "an example of a policy that made family life more difficult", "key": "F", "ex": "Sistem hari libur bergilir di Uni Soviet membuat suami, istri, dan anak tidak pernah libur bersama.", "ev": "people complained bitterly that husbands, wives and children were never free together" },
+            { "q": "evidence that a term was once unfamiliar to many people", "key": "A", "ex": "Pada 1870-an kata 'weekend' masih harus dijelaskan kepada pembaca majalah.", "ev": "a contributor to an English magazine had to explain it to readers" },
+            { "q": "a description of workers who decided for themselves when to work", "key": "B", "ex": "Pengrajin dibayar per hasil kerja dan mengatur minggu mereka sendiri.", "ev": "they arranged the week to suit themselves" },
+            { "q": "the suggestion that leisure is more valuable if it is taken at the same time as others", "key": "D", "ex": "Penulis menegaskan waktu libur lebih berharga bila teman-teman juga libur.", "ev": "an afternoon off is worth a good deal more when one's friends have it too" },
+            { "q": "a reference to an agreement intended to make workers more reliable", "key": "C", "ex": "Majikan menawarkan tutup lebih awal pada hari Sabtu dengan syarat semua hadir tepat waktu pada hari Senin.", "ev": "on the understanding that everyone would appear promptly on Monday" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did many men in textile mills stop work early on Saturdays after 1850?", "key": "D", "options": [["A", "The new law required them to do so."], ["B", "They wished to attend sports matches."], ["C", "Religious groups had asked for it."], ["D", "They could not easily work without the other employees."]], "ex": "Undang-undang tidak berlaku bagi pria, tetapi mereka hampir tidak bisa menjalankan pabrik sendirian. A bertentangan langsung dengan teks.", "ev": "It did not apply to men, but since they could scarcely run the mills alone, many of them stopped too" },
+            { "q": "What does the writer say about Henry Ford's decision to close for two days a week?", "key": "A", "options": [["A", "It was made for business reasons."], ["B", "It followed the example of a mill in New England."], ["C", "It was accompanied by a small reduction in wages."], ["D", "It was intended to provide work for the unemployed."]], "ex": "Ford bukan orang yang sentimental: ia berharap produksi tetap dan permintaan barang naik. Upah tidak dikurangi, dan pembagian kerja adalah alasan pemerintah pada 1930-an.", "ev": "Ford was no sentimentalist. He believed that rested employees would produce as much in five days as in six" },
+            { "q": "What does the writer conclude about changes to working time?", "key": "C", "options": [["A", "They usually begin with changes in religious practice."], ["B", "They are more difficult to introduce now than in the past."], ["C", "They are likely to last if both sides benefit."], ["D", "They should be adopted by all countries at once."]], "ex": "Kalimat terakhir menyatakan reformasi berakar ketika majikan dan pekerja sama-sama memperoleh keuntungan.", "ev": "reforms of this kind take root when employers, as well as the employed, have something to gain from them" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Two experiments",
+          "limit": 1,
+          "items": [
+            { "q": "In the 1930s the Boots company, whose new factory was producing too much, avoided job losses by closing on ____.", "key": "Saturdays", "alt": ["Saturday"], "ex": "Boots mencoba tutup pada hari Sabtu daripada memberhentikan staf.", "ev": "tried closing on Saturdays rather than dismissing staff" },
+            { "q": "The company found that output did not suffer and that absence because of ____ was reduced.", "key": "sickness", "ex": "Waktu yang hilang akibat sakit berkurang sementara hasil produksi bertahan.", "ev": "less time was lost through sickness" },
+            { "q": "In the Soviet Union, by contrast, workers were placed in ____ that rested on different days.", "key": "groups", "ex": "Pekerja dibagi menjadi kelompok, masing-masing dengan hari libur berbeda.", "ev": "Workers were divided into groups, each with a different day off" },
+            { "q": "The purpose of this was to keep the ____ running all the time.", "key": "machines", "ex": "Tujuannya agar mesin tidak pernah berhenti. 'Equipment' disebut sebagai yang aus, bukan dalam kalimat tujuan.", "ev": "so that the machines would never stop" },
+            { "q": "The policy proved unpopular, and by 1940 the traditional day of rest, ____, had been restored.", "key": "Sunday", "ex": "Skema itu diubah dan pada 1940 hari Minggu kembali menjadi hari libur.", "ev": "by 1940 Sunday had returned" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Medicine That Isn't There",
+      "topic": "health",
+      "paragraphs": [
+        "Few ideas in medicine have been so warmly embraced by the public as the placebo effect. The notion that a sugar pill can heal, provided the patient believes in it, flatters our sense that the mind is master of the body, and offers a pleasing rebuke to the arrogance of science. It has become a staple of popular books, in which readers are encouraged to think themselves well. I shall argue that the truth is at once less magical and more useful than this, and that the two camps which dominate the discussion, the enthusiasts and the debunkers, have each mistaken a part of the evidence for the whole.",
+        "The enthusiasts' favourite figure goes back to 1955, when the American anaesthetist Henry Beecher published a paper reporting that about a third of patients who were given dummy treatments improved. The number has been repeated ever since. What it measured, however, was simply how many patients got better, not how many got better because of the pill. Colds go away. Back pain comes and goes, and since people tend to consult a doctor when it is at its worst, they are likely to feel somewhat better a week later, whatever is done for them. Patients who have been treated kindly may also exaggerate their progress out of politeness. To discover what a placebo does, one must compare it not with a drug but with no treatment at all, and this Beecher had failed to do.",
+        "In 2001 two researchers in Denmark, Asbjørn Hróbjartsson and Peter Gøtzsche, did just that, gathering together more than a hundred trials that had included an untreated group. Their findings were sobering. Where results could be measured objectively, placebos had no significant effect. A modest benefit did appear in results that patients themselves reported, above all in pain. To the debunkers this settled the matter: the effect was an illusion, created by careless statistics and obliging patients. Yet the pain that a patient reports is not a poor substitute for some truer pain hidden within. It is the only kind there is, and to reduce it is to do precisely what the sufferer asked for.",
+        "There is, besides, good evidence that something happens in the body. In an experiment published in 1978, American researchers gave a placebo to people recovering from dental surgery, and some of them reported relief. When these patients were given naloxone, a drug that blocks the body's own opium-like painkillers, their pain increased again. The imaginary medicine had apparently prompted the brain to release a real one. Later work has shown that a painkiller injected by a doctor in full view of the patient works better than the same dose delivered by a hidden machine without the patient's knowledge. The drug is identical in the two cases; only the expectation differs. Every effective treatment, in other words, comes with a placebo effect attached.",
+        "How far does this power extend? A study of asthma published in 2011 gives as clear an answer as one could wish. Patients received a genuine inhaler, a dummy inhaler, pretend acupuncture or nothing. Asked how they felt, those given any of the three treatments reported a similar improvement, well ahead of the untreated group. Tests of their breathing told another story: only the genuine inhaler opened the lungs to any great extent. A person with asthma who feels better but is no better is in danger, since he may not go to hospital in time. Placebos, then, act on the experience of illness, and hardly at all on the disease that causes it. Nobody has been shown to mend a broken bone by optimism.",
+        "It has long been assumed that a placebo demands a lie, and this alone has kept it out of respectable practice, for doctors who deceive patients, even for their own good, soon forfeit the trust on which everything else depends. Here the most surprising findings are recent. In 2010 Ted Kaptchuk of Harvard and his colleagues gave patients with an irritable bowel some pills which, they were told quite openly, contained no drug. They improved noticeably more than patients who had been given nothing. Comparable results have since been reported for back pain. I would urge caution. Such trials are often small, they cannot conceal from patients which group they are in, and those who volunteer are unlikely to be sceptics. Even so, they raise the possibility that what helps is less a belief in a pill than the ritual of being cared for.",
+        "If that is so, the practical lesson is not that clinics should stock sugar pills. It is that the manner in which a treatment is given forms part of the treatment. A doctor who looks up from the screen, explains what a medicine does and speaks with justified confidence is not merely being pleasant; one who reads out a long list of side effects without any context may actually bring some of them about, an unwelcome phenomenon known as the nocebo effect. None of this costs much, though it does take time, which health services persist, quite wrongly, in treating as a luxury. The placebo effect has often been presented as a rival to scientific medicine. It is better regarded as a reminder of something that medicine knew when it had little else to offer, and has been in danger of forgetting ever since."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "In the first paragraph, the writer's main point is that", "key": "C", "options": [["A", "the public has been deliberately misled by scientists."], ["B", "popular books have made people healthier."], ["C", "both sides in the debate have an incomplete view."], ["D", "the placebo effect does not in fact exist."]], "ex": "Penulis menyatakan kedua kubu keliru menganggap sebagian bukti sebagai keseluruhan. D salah karena ia menyebut kebenarannya 'more useful', bukan tidak ada.", "ev": "have each mistaken a part of the evidence for the whole" },
+            { "q": "What is the writer's main objection to Beecher's figure?", "key": "A", "options": [["A", "It does not show that placebos were the cause of the improvement."], ["B", "It was based on patients with minor illnesses."], ["C", "It has been wrongly quoted by later writers."], ["D", "It was much lower than the figures found in other studies."]], "ex": "Angka itu hanya menghitung yang membaik, bukan yang membaik karena pil, sebab tidak ada kelompok tanpa perawatan sebagai pembanding.", "ev": "simply how many patients got better, not how many got better because of the pill" },
+            { "q": "How does the writer respond to the debunkers' view of the Danish findings?", "key": "D", "options": [["A", "The statistics had been calculated carelessly."], ["B", "The trials had not included enough patients."], ["C", "Objective measurements are more reliable than reports."], ["D", "A patient's own account is what counts in the case of pain."]], "ex": "Menurut penulis, nyeri yang dilaporkan pasien adalah satu-satunya nyeri yang ada, jadi menguranginya memang bermanfaat. A adalah klaim para debunker, bukan jawaban penulis.", "ev": "It is the only kind there is, and to reduce it is to do precisely what the sufferer asked for" },
+            { "q": "The comparison between open and hidden injections is used to show that", "key": "B", "options": [["A", "machines measure doses more accurately than doctors."], ["B", "expectation adds to the effect of genuine drugs."], ["C", "patients should be allowed to refuse painkillers."], ["D", "some painkillers contain no active substance."]], "ex": "Obat dan dosisnya sama, hanya harapan pasien yang berbeda, sehingga setiap pengobatan efektif membawa efek plasebo tambahan.", "ev": "The drug is identical in the two cases; only the expectation differs" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "The asthma study published in 2011 left the limits of the placebo effect uncertain.", "key": "NO", "ex": "Penulis menilai studi itu memberi jawaban sejelas yang bisa diharapkan tentang sejauh mana plasebo bekerja.", "ev": "gives as clear an answer as one could wish" },
+            { "q": "Doctors who mislead their patients with good intentions risk losing their confidence.", "key": "YES", "ex": "'Forfeit the trust' berarti kehilangan kepercayaan, dan 'even for their own good' mencakup niat baik.", "ev": "doctors who deceive patients, even for their own good, soon forfeit the trust on which everything else depends" },
+            { "q": "Kaptchuk's work has been criticised unfairly by other scientists.", "key": "NOT GIVEN", "ex": "Penulis sendiri mengingatkan agar hati-hati, tetapi tidak menyebut kritik ilmuwan lain ataupun menilai adil-tidaknya.", "ev": "I would urge caution. Such trials are often small" },
+            { "q": "The results of trials in which placebos are given openly can be accepted without reservation.", "key": "NO", "ex": "Penulis meminta kehati-hatian karena ujinya kecil, kelompoknya tidak bisa disamarkan, dan relawannya cenderung percaya.", "ev": "I would urge caution" },
+            { "q": "Health services are mistaken in their attitude to the time that doctors spend with patients.", "key": "YES", "ex": "Penulis mengatakan layanan kesehatan keliru memperlakukan waktu sebagai kemewahan.", "ev": "which health services persist, quite wrongly, in treating as a luxury" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H, below.",
+          "options": [
+            ["A", "may begin to suffer from the problems described."],
+            ["B", "felt better without any great physical change."],
+            ["C", "recovered sooner than those who took a genuine drug."],
+            ["D", "found that their symptoms returned when a second substance was given."],
+            ["E", "often do so at the point when it is most severe."],
+            ["F", "refused to continue once they had learned the facts."],
+            ["G", "benefited in spite of knowing the truth about their treatment."],
+            ["H", "are more likely to ask for a stronger medicine."]
+          ],
+          "items": [
+            { "q": "People who go to see a doctor about back pain", "key": "E", "ex": "Orang cenderung berkonsultasi saat nyeri paling parah, sehingga wajar bila kemudian membaik sendiri.", "ev": "people tend to consult a doctor when it is at its worst" },
+            { "q": "Dental patients who had been helped by a placebo", "key": "D", "ex": "Setelah diberi nalokson, zat kedua yang memblokir pereda nyeri alami tubuh, nyeri mereka meningkat lagi.", "ev": "When these patients were given naloxone, a drug that blocks the body's own opium-like painkillers, their pain increased again" },
+            { "q": "Asthma patients who used a dummy inhaler", "key": "B", "ex": "Mereka melaporkan perbaikan serupa, tetapi tes pernapasan menunjukkan hanya inhaler asli yang membuka paru-paru secara berarti.", "ev": "only the genuine inhaler opened the lungs to any great extent" },
+            { "q": "Patients with an irritable bowel who took part in the 2010 trial", "key": "G", "ex": "Mereka diberi tahu secara terbuka bahwa pilnya tanpa obat, namun tetap membaik lebih banyak daripada yang tidak diberi apa-apa. Tidak ada perbandingan dengan obat asli, jadi C salah.", "ev": "They improved noticeably more than patients who had been given nothing" },
+            { "q": "Patients who are read a long list of side effects", "key": "A", "ex": "Efek nosebo berarti daftar efek samping itu sendiri dapat memunculkan sebagian efek tersebut.", "ev": "may actually bring some of them about, an unwelcome phenomenon known as the nocebo effect" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Research and development spending by sector",
+      "prompt": "The bar chart below shows how much companies in five sectors spent on research and development in one European country in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Spending on research and development by sector, 2010 and 2020",
+        "unit": "billion euros",
+        "categories": ["Pharmaceuticals", "Vehicles", "Software", "Aerospace", "Agriculture"],
+        "series": [
+          { "name": "2010", "values": [4.2, 5.6, 2.1, 3.0, 0.8] },
+          { "name": "2020", "values": [6.3, 5.9, 6.8, 2.4, 0.9] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares the amounts of money that companies in five industries devoted to research and development in a European country in 2010 and 2020.\n\nOverall, spending rose in every sector except aerospace. The most striking change took place in software, which moved from fourth place to first, whereas agriculture remained by far the smallest investor in both years.\n\nIn 2010, vehicle manufacturers were the biggest spenders, at 5.6 billion euros, followed by pharmaceutical firms, at 4.2 billion. Aerospace companies invested 3 billion euros, and the software industry only 2.1 billion.\n\nTen years later the order was quite different. Software spending had more than tripled to 6.8 billion euros, making it the highest figure on the chart. Pharmaceuticals also saw substantial growth, of exactly a half, to reach 6.3 billion. As a result, both had overtaken vehicles, where the total had crept up by just 0.3 billion to 5.9 billion euros.\n\nBy contrast, investment in aerospace fell from 3 billion to 2.4 billion euros. Agricultural research, meanwhile, was almost unchanged, at slightly under one billion euros in each year.",
+      "sampleNotes": "Task Achievement: overview menyebut arah umum, pengecualian (aerospace), dan perubahan peringkat; angka terpilih akurat. Coherence: data dibagi menurut tahun, lalu kontras ditutup di paragraf akhir. Lexical Resource: variasi untuk perubahan dan perbandingan ('more than tripled', 'crept up', 'had overtaken'). Grammar: past perfect dan klausa relatif dipakai tepat untuk membandingkan dua waktu."
+    },
+    "task2": {
+      "title": "Globalisation and local culture",
+      "essayType": "Discuss both views and give your opinion",
+      "prompt": "Some people believe that globalisation is causing local cultures to disappear. Others think that it helps these cultures to survive and develop.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "As goods, people and ideas move ever more freely around the world, opinions differ as to whether local cultures are being swept away or given new life. I believe that globalisation does threaten some traditions, but that it can also be the means of saving them, provided that communities remain in control.\n\nThose who fear the disappearance of local culture can point to plenty of evidence. City centres on different continents now contain the same coffee shops and clothing brands, and teenagers everywhere follow the same celebrities. Language is perhaps the most serious case. When parents decide that a major international language will give their children better prospects, a smaller one may cease to be spoken within two generations, and with it go songs, jokes and stories that cannot be fully translated. Once lost in this way, a culture is very difficult to rebuild.\n\nOn the other hand, contact with the wider world may strengthen a tradition by giving it an audience. Indonesian batik is a good illustration. International recognition has encouraged young designers to learn a craft that was once associated mainly with their grandparents, and online sales allow workshops in small towns to earn a living from it. Similarly, people who have moved abroad can use the internet to take part in festivals and to teach their children the language of their relatives. It should also be remembered that cultures have always borrowed from one another, and that change is not the same thing as loss.\n\nIn my view, what matters is who makes the decisions. Where outside companies simply sell a tradition to tourists, it tends to become an empty performance. Where local people profit from it and pass it on themselves, global links are a source of strength. Governments should therefore support regional languages and small producers rather than attempt to shut the world out.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas berimbang dan opini penulis konsisten dari pembuka hingga penutup, dengan contoh spesifik (bahasa daerah, batik). Coherence: setiap paragraf punya satu fungsi jelas dan penghubung tidak berlebihan. Lexical Resource: ungkapan tepat seperti 'cease to be spoken' dan 'an empty performance'. Grammar: beragam struktur kompleks, termasuk participle clause dan 'where'-clause paralel, dengan akurasi tinggi."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Weekends", "questions": ["What do you usually do at weekends?", "Did you spend your weekends differently when you were a child?", "Do you prefer busy weekends or quiet ones?", "Would you like to have a three-day weekend?"] },
+        { "topic": "The sea", "questions": ["Do you live near the sea?", "What do you enjoy doing at the beach?", "Did you learn to swim when you were young?", "Would you like to work on a ship?"] },
+        { "topic": "Clothes for special occasions", "questions": ["When did you last wear formal clothes?", "Do people in your country wear traditional clothes nowadays?", "Do you like choosing clothes for special events?", "Have you ever worn something unsuitable for an occasion?"] }
+      ],
+      "modelAnswer": "Do you prefer busy weekends or quiet ones? — It depends on the week I've had. If work's been hectic, I want nothing more than a lie-in and a long breakfast. But two quiet weekends in a row make me restless, and then I'll ring round my friends and organise something.\n\nWould you like to have a three-day weekend? — Who wouldn't? Though I suspect I'd simply fill the extra day with jobs around the house. I'd be happy to work slightly longer days in exchange, to be fair.\n\nDo people in your country wear traditional clothes nowadays? — Yes, more than you might expect. A lot of offices have a batik day once a week, so you see it on the train as well as at weddings. Young people often mix it with jeans or trainers, which I think looks great."
+    },
+    "part2": {
+      "promptText": "Describe a tradition in your country that you like.",
+      "points": ["what the tradition is", "when and where it takes place", "who takes part in it", "and explain why you like it"],
+      "modelAnswer": "The tradition I'd like to describe is what we call mudik. It's the great journey home that millions of Indonesians make at the end of the fasting month, just before the festival of Eid.\n\nThe big cities are full of people who grew up somewhere else, in small towns or villages, and for most of the year they're too busy or too far away to visit. Then, in the last week of Ramadan, practically everybody sets off at once, by train, by bus, by ferry, or squeezed into a car with boxes tied to the roof. The capital, which is normally one long traffic jam, becomes strangely peaceful, and the jam simply moves on to the motorways.\n\nIn my own family, we all head for my grandmother's house. There are usually about twenty of us, from babies to great-aunts, and we sleep wherever there's a bit of floor. On the morning of the festival, we go round from the oldest to the youngest and ask each other to forgive anything we've done wrong during the year. Then we eat, and we carry on eating, more or less, until it's time to leave.\n\nWhy do I like it? Well, I won't pretend the journey's fun. I once spent nineteen hours on a bus that should have taken eight. But there's something very moving about the idea that all those people think it's worth the trouble. And that moment of asking for forgiveness really does clear the air. My cousin and I hadn't spoken properly for months after a silly argument, and it was over in about ten seconds. You can send a message on your phone, of course, but it's just not the same as turning up."
+    },
+    "part3": {
+      "topic": "Culture and tradition",
+      "questions": ["Why do some traditions disappear while others survive?", "How do young people in your country feel about traditional customs?", "Is it a good thing for festivals to become tourist attractions?", "Should schools teach children about the traditions of other countries?", "Do you think that people need traditions in modern life?", "How might technology change the way we celebrate important events?"],
+      "modelAnswer": "Why do some traditions disappear while others survive? — I think the ones that last are those that still do something for people. If a custom brings the family together or gives you a good meal, there's a reason to keep it up. Whereas something that depended on a particular way of life, say, a ceremony connected with the rice harvest, is bound to struggle once most people work in offices. Flexibility helps as well. Traditions that can be shortened, or moved to a weekend, tend to stand a much better chance.\n\nIs it a good thing for festivals to become tourist attractions? — Up to a point. The money can be a lifeline, and local people often feel prouder of a custom when they see that strangers have travelled a long way to watch it. The danger comes when the timetable's arranged for the cameras rather than for the community. I've been to a dance that used to last all night and had been cut to half an hour, with a man selling T-shirts in the middle of it. So I'd say visitors should be welcome, but as guests rather than as customers."
+    }
+  }
+}

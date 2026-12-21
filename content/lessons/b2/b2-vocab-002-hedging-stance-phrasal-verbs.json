@@ -207,7 +207,7 @@
         "instructions": "Tulis phrasal verb dalam bentuk past (2 kata)."
       },
       "answerKey": "came across",
-      "acceptedAnswers": ["stumbled upon", "stumbled across", "ran across", "happened upon", "chanced upon"],
+      "acceptedAnswers": ["stumbled upon", "stumbled across", "ran across", "happened upon", "chanced upon", "came upon", "stumbled on", "happened on"],
       "wordLimit": 2,
       "explanation": "'Come across' = menemukan secara tidak sengaja; bentuk lampaunya 'came across'.",
       "topics": ["personal-information"],
@@ -246,6 +246,51 @@
       "explanation": "Penulis mengakui satu poin dari pihak lawan → 'acknowledge' (atau admit/concede).",
       "topics": ["environment", "government-law"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-VOCAB-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Soften this claim: \"Employees who work from home feel lonely.\"",
+        "instructions": "Gunakan 'tend to' untuk melunakkan kata kerja utama (feel) dan jangan ubah kata lain."
+      },
+      "answerKey": "Employees who work from home tend to feel lonely.",
+      "explanation": "'Tend to' + V1 mengubah klaim mutlak menjadi kecenderungan umum. Letakkan sebelum verb utama ('feel'), bukan di dalam relative clause: 'who tend to work from home' melunakkan hal yang salah, yaitu tempat kerjanya.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-VOCAB-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the best stance verb: \"The factory owner ____ that the smoke causes some breathing problems, but he insists that closing the plant would hurt the town.\""
+      },
+      "options": [
+        { "id": "A", "text": "denies" },
+        { "id": "B", "text": "recommends" },
+        { "id": "C", "text": "doubts" },
+        { "id": "D", "text": "acknowledges" }
+      ],
+      "answerKey": "D",
+      "explanation": "Pemilik pabrik mengakui fakta yang merugikan posisinya sendiri sebelum membela diri ('but he insists') → acknowledges. 'Denies' dan 'doubts' tidak cocok karena 'but' membutuhkan pengakuan lebih dulu, dan 'recommends' tidak dipakai untuk menyatakan fakta.",
+      "topics": ["environment", "health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-VOCAB-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Fix the TWO phrasal verb errors: \"I kept putting my revision, so I ended up to study all night.\"",
+        "instructions": "Tulis ulang seluruh kalimat. Kesalahan 1: partikel untuk makna 'menunda' hilang. Kesalahan 2: bentuk kata kerja setelah 'ended up' salah."
+      },
+      "answerKey": "I kept putting off my revision, so I ended up studying all night.",
+      "acceptedAnswers": ["I kept putting my revision off, so I ended up studying all night.", "I kept putting off my revision so I ended up studying all night.", "I kept putting my revision off so I ended up studying all night."],
+      "explanation": "'Put off' (menunda) wajib memakai partikel 'off', yang boleh diletakkan sebelum atau sesudah objek. 'End up' diikuti V-ing, bukan to-infinitive: ended up studying.",
+      "topics": ["education"],
+      "estimatedSeconds": 60
     }
   ]
 }

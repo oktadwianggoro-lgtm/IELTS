@@ -261,12 +261,7 @@
         "instructions": "Isi dengan satu kata."
       },
       "answerKey": "use",
-      "acceptedAnswers": [
-        "need",
-        "carry",
-        "bring",
-        "take"
-      ],
+      "acceptedAnswers": ["need", "carry", "bring", "take", "hold", "open"],
       "explanation": "Frasa 'the thing you use when/for…' membantu menjelaskan benda yang namanya Anda lupa.",
       "topics": [
         "personal-information"
@@ -330,6 +325,7 @@
         "instructions": "Pertahankan HANYA filler pertama, hapus filler lainnya. Tulis kalimat lengkapnya."
       },
       "answerKey": "Well, I like swimming.",
+      "acceptedAnswers": ["Well I like swimming."],
       "explanation": "Cukup satu filler di awal ('Well,'), lalu langsung isi jawaban: 'Well, I like swimming.' Filler yang menumpuk (you know, actually, I mean) tidak menambah makna dan membuat jawaban terdengar dibuat-buat.",
       "topics": [
         "health"
@@ -341,19 +337,65 @@
       "type": "SHORT_ANSWER",
       "difficulty": 3,
       "prompt": {
-        "text": "You forgot the word 'library'. Complete the explanation: \"It's a place where you can ____ books.\"",
+        "text": "You forgot the word 'library'. Complete the explanation: \"It's a place where you can ____ books and return them two weeks later.\"",
         "instructions": "Tulis SATU kata kerja."
       },
       "answerKey": "borrow",
-      "acceptedAnswers": [
-        "read"
-      ],
-      "explanation": "Perpustakaan adalah tempat Anda bisa meminjam (borrow) atau membaca (read) buku. 'Buy' salah karena tempat membeli buku adalah bookshop. Pola 'a place where…' membuat Anda tetap berbicara tanpa jeda panjang saat lupa kata.",
+      "acceptedAnswers": ["take"],
+      "explanation": "Petunjuknya 'and return them two weeks later' (mengembalikan dua minggu kemudian), jadi kata kerjanya 'borrow' (meminjam). 'Buy' salah karena buku yang dibeli tidak dikembalikan; 'lend' juga salah karena berarti meminjamkan. Pola 'a place where…' membuat Anda tetap berbicara tanpa jeda panjang saat lupa kata.",
       "topics": [
         "education"
       ],
       "estimatedSeconds": 30,
       "wordLimit": 1
+    },
+    {
+      "code": "A1-SPEAK-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "You are speaking and you forget the word 'dentist'. What is the best way to continue?"
+      },
+      "options": [
+        { "id": "A", "text": "(Stop for six seconds and then say sorry.)" },
+        { "id": "B", "text": "It's a place where you buy toothpaste." },
+        { "id": "C", "text": "It's a person who looks after your teeth." },
+        { "id": "D", "text": "It's the thing you use to clean your teeth." }
+      ],
+      "answerKey": "C",
+      "explanation": "Dentist adalah orang, jadi pola yang tepat 'a person who…', dan penjelasannya jelas: orang yang merawat gigi. A membuat jeda panjang, B menjelaskan tempat (toko), dan D menjelaskan benda (sikat gigi).",
+      "topics": ["health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-SPEAK-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "You forgot the word 'bakery'. Complete: \"It's a ____ where they make and sell bread.\"",
+        "instructions": "Isi dengan satu kata umum dari pola 'a … where…'."
+      },
+      "answerKey": "place",
+      "acceptedAnswers": ["shop", "store"],
+      "explanation": "Bakery adalah tempat, jadi memakai pola 'a place where…'. 'Person' dipakai dengan 'who' untuk orang, dan 'thing' dipakai untuk benda ('the thing you use…'), jadi keduanya tidak cocok dengan 'where'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "A1-SPEAK-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which speaker corrects a mistake in the most fluent way?" },
+      "options": [
+        { "id": "A", "text": "\"Last week I go... sorry, sorry, my English is not good, sorry.\"" },
+        { "id": "B", "text": "\"Last week I go, I mean, I went to Bogor by train.\"" },
+        { "id": "C", "text": "\"Last week I go to Bogor by train.\"" },
+        { "id": "D", "text": "\"Last week I go... (silent for five seconds) ... went to Bogor.\"" }
+      ],
+      "answerKey": "B",
+      "explanation": "B memperbaiki sekali dengan cepat memakai 'I mean' lalu langsung melanjutkan cerita. A terlalu banyak meminta maaf sehingga jawabannya terhenti, C tidak memperbaiki 'go' menjadi 'went', dan D diam terlalu lama.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
     }
   ]
 }

@@ -115,7 +115,7 @@
     "strategy": "1. Pelajari 4-6 kata AWL per hari dari tabel, lengkap dengan collocation dan preposisinya.\n2. Buat kalimat sendiri tentang topik IELTS (education, environment, technology) untuk setiap kata.\n3. Saat membaca teks Academic Reading, garis bawahi kata AWL dan catat yang baru.\n4. Saat merevisi esai, cari kata sehari-hari (show, get, big, help) dan pertimbangkan padanan akademiknya.\n5. Cek preposisi dan bentuk kata (noun/verb/adjective) setiap kali memakai kata AWL.\n6. Gunakan kata AWL di Writing dan Speaking Part 3; tetap sederhana di Speaking Part 1.",
     "guidedPractice": [
       {
-        "prompt": "Ganti kata yang digarisbawahi dengan kata AWL: 'The graph shows that prices went down in 2023.'",
+        "prompt": "Ganti 'shows' dan 'went down' dengan kata AWL: 'The graph shows that prices went down in 2023.'",
         "hint": "The graph indicates that prices declined in 2023."
       },
       {
@@ -236,7 +236,7 @@
         "instructions": "Tulis kalimat lengkap."
       },
       "answerKey": "The number of farmers declined significantly.",
-      "acceptedAnswers": ["The number of farmers declined significantly", "There was a significant decline in the number of farmers.", "There was a significant decline in the number of farmers", "The number of farmers declined sharply.", "The number of farmers declined considerably.", "The number of farmers declined dramatically.", "The number of farmers declined substantially.", "There was a sharp decline in the number of farmers.", "There was a considerable decline in the number of farmers.", "There was a substantial decline in the number of farmers."],
+      "acceptedAnswers": ["The number of farmers declined significantly", "There was a significant decline in the number of farmers.", "There was a significant decline in the number of farmers", "The number of farmers declined sharply.", "The number of farmers declined considerably.", "The number of farmers declined dramatically.", "The number of farmers declined substantially.", "There was a sharp decline in the number of farmers.", "There was a considerable decline in the number of farmers.", "There was a substantial decline in the number of farmers.", "There was a dramatic decline in the number of farmers.", "The number of farmers has declined significantly.", "There has been a significant decline in the number of farmers."],
       "explanation": "'Went down a lot' → 'declined significantly' atau 'a significant decline in'.",
       "topics": ["economy-business"],
       "estimatedSeconds": 45
@@ -253,6 +253,48 @@
       "explanation": "Kata akademik cocok untuk Writing dan Speaking Part 3; di topik santai Part 1, kata yang terlalu formal bisa terdengar kaku.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "VBLD-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Many modern schools place great emphasis ____ group work.",
+        "instructions": "Tulis preposisi yang tepat."
+      },
+      "answerKey": "on",
+      "acceptedAnswers": ["upon"],
+      "explanation": "Pola yang benar adalah 'place emphasis on'. Penutur Indonesia mudah menulis 'emphasis to' karena menerjemahkan 'penekanan pada/kepada'. Hafalkan preposisinya bersama kata bendanya.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "VBLD-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"There are strong evidences that exercise improves memory.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "There is strong evidence that exercise improves memory.",
+      "acceptedAnswers": ["There's strong evidence that exercise improves memory."],
+      "explanation": "'Evidence' uncountable, jadi tidak punya bentuk jamak 'evidences' dan memakai kata kerja tunggal: 'There is strong evidence'. Memperbaiki noun saja ('There are strong evidence') belum cukup.",
+      "topics": ["health"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-002-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the second sentence so it means the same: \"Traffic affects air quality significantly.\" → \"Traffic has a significant ____ on air quality.\"",
+        "instructions": "Tulis satu kata benda."
+      },
+      "answerKey": "impact",
+      "acceptedAnswers": ["effect", "influence"],
+      "explanation": "Verb 'affect' diubah menjadi pola 'have a significant impact on'. 'Effect' dan 'influence' juga cocok dengan pola 'have a/an ... on'. 'Affect' tidak bisa dipakai di sini karena setelah 'a significant' dibutuhkan noun.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
     }
   ]
 }

@@ -1,0 +1,523 @@
+{
+  "code": "PAKET-11",
+  "order": 11,
+  "title": "Paket 11 — Suara, Tanda, dan Kepercayaan",
+  "description": "Tes lengkap tingkat menengah: pindah kantor, rumah sakit satwa liar, seminar tentang kebisingan kota, asal-usul angka pada jam, kelelawar, bahasa isyarat, dan ulasan konsumen di internet.",
+  "tier": "INTERMEDIATE",
+  "targetBand": "5.5–6.0",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Moving an office",
+      "topic": "workplace",
+      "voices": { "Greg": "m", "Helen": "f" },
+      "script": [
+        ["Greg", "Good afternoon, Swiftline Removals, Greg speaking."],
+        ["Helen", "Hi there. I'm calling because our company is moving to a new office, and I'd like to find out what you could do for us and roughly how it works."],
+        ["Greg", "Of course. We do several office moves a week. If I take a few details now, I can send you a written price tomorrow. What's the name of the company?"],
+        ["Helen", "It's Penhallow Design. I'd better spell that. It's P, E, N, H, A, double L, O, W."],
+        ["Greg", "Penhallow. Great, thanks. And how many people work there? I'm just looking at your website, and it says twenty-eight."],
+        ["Helen", "Ah, that's rather out of date. We've grown quite a lot this year, which is why we need more space. There are thirty-five of us now, and everybody has a desk, a chair and a computer."],
+        ["Greg", "Thirty-five. OK, so that's probably two lorries. And when are you hoping to move?"],
+        ["Helen", "Well, we have to be out of our present building by the end of March. I originally wanted the fifteenth, but the builders won't have finished painting the new place by then. So could we say the twenty-second of March?"],
+        ["Greg", "Let me check. Yes, we've got two teams free on the twenty-second. I'll hold that date for you for a week. Now, tell me about the building you're in at the moment. Which floor are you on?"],
+        ["Helen", "The third, I'm afraid. There is a lift, but it only holds four people, and our desks won't fit in it. When we moved in, everything had to come up the stairs."],
+        ["Greg", "Not to worry, we're used to that. I'll make a note that we need to use the stairs, because it means sending an extra person. Is there anything especially large or heavy?"],
+        ["Helen", "We used to have an enormous metal safe, but we sold it. The main thing now is a printer. It's not an ordinary one. We use it for making posters, and it weighs about two hundred kilos."],
+        ["Greg", "Right, we'll bring special equipment for the printer. And how about the new office? Is it easy to park there?"],
+        ["Helen", "Not on the main road, no. There's a bus lane right outside the front door. But I've spoken to the building manager, and he says lorries can stop behind the bank, which is next door. You can carry things in through the back entrance."],
+        ["Greg", "Behind the bank. Perfect. That's really all I need for the price."],
+        ["Helen", "Good. Can I ask what's actually included? For example, do we have to buy our own boxes?"],
+        ["Greg", "No, not at all. We'll deliver as many strong plastic boxes as you need two weeks before the move, and we collect them afterwards. You don't pay anything on top for those."],
+        ["Helen", "Oh, that's good. And would your people put everything in the boxes for us?"],
+        ["Greg", "They can do. Most of our customers ask their own staff to pack their desks, because it's cheaper. If you'd like our team to do it, it's an additional eighteen pounds an hour for each worker."],
+        ["Helen", "Hmm. I think we can manage that ourselves, then. What about the desks? They'll have to be taken apart, won't they?"],
+        ["Greg", "They will, if they're going down the stairs. Our team will do that, and put them together again at the other end. It's a normal part of the job, so it's already in the price."],
+        ["Helen", "Brilliant. I was worried about that. Now, there's one other thing. We've got about ten old cupboards that we may not have room for. Could you store them for us for a few months?"],
+        ["Greg", "I'm sorry, we can't. We had a warehouse until last year, but we closed it. I can give you the number of another company that does storage, if that helps."],
+        ["Helen", "Yes, please. That would be useful. Could you email it to me with the price?"],
+        ["Greg", "Certainly. You'll have both by tomorrow lunchtime."],
+        ["Helen", "Lovely. Thanks very much, Greg."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Swiftline Removals: customer enquiry",
+          "limit": 2,
+          "items": [
+            { "q": "Name of company: ____ Design", "key": "Penhallow", "ex": "Helen mengeja nama perusahaan; 'double L' berarti dua huruf L.", "ev": "P, E, N, H, A, double L, O, W" },
+            { "q": "Number of staff: ____", "key": "35", "alt": ["thirty-five", "thirty five"], "ex": "Angka 28 di situs web sudah usang; sekarang ada 35 orang.", "ev": "There are thirty-five of us now" },
+            { "q": "Date of move: ____ March", "key": "22", "alt": ["22nd", "twenty-second", "twenty second", "twenty-two"], "ex": "Tanggal 15 batal karena pengecatan belum selesai. Yang disepakati adalah 22 Maret.", "ev": "So could we say the twenty-second of March" },
+            { "q": "At the present building, furniture must be taken down the ____", "key": "stairs", "ex": "Lift terlalu kecil untuk meja, jadi semua barang harus lewat tangga.", "ev": "I'll make a note that we need to use the stairs" },
+            { "q": "Special equipment needed for a heavy ____", "key": "printer", "ex": "Brankas sudah dijual; barang berat yang tersisa adalah printer poster seberat 200 kilo.", "ev": "we'll bring special equipment for the printer" },
+            { "q": "At the new building, lorries can park behind the ____", "key": "bank", "ex": "Jalan depan adalah jalur bus, jadi truk berhenti di belakang bank di sebelah gedung.", "ev": "lorries can stop behind the bank, which is next door" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Greg say about each of the following services? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [["A", "It is included in the price."], ["B", "It costs extra."], ["C", "The company does not offer it."]],
+          "items": [
+            { "q": "providing boxes", "key": "A", "ex": "Kotak plastik diantar dan diambil lagi tanpa biaya tambahan.", "ev": "You don't pay anything on top for those" },
+            { "q": "packing the contents of desks", "key": "B", "ex": "Jika tim Greg yang mengemas, ada biaya tambahan per jam untuk setiap pekerja.", "ev": "it's an additional eighteen pounds an hour for each worker" },
+            { "q": "taking furniture apart", "key": "A", "ex": "Membongkar dan memasang kembali meja adalah bagian normal dari pekerjaan dan sudah termasuk harga.", "ev": "It's a normal part of the job, so it's already in the price" },
+            { "q": "storing furniture", "key": "C", "ex": "Gudangnya sudah ditutup tahun lalu; Greg hanya bisa memberi nomor perusahaan lain.", "ev": "We had a warehouse until last year, but we closed it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A visit to a wildlife hospital",
+      "topic": "environment",
+      "voices": { "Ravi": "m" },
+      "script": [
+        ["Ravi", "Hello, everybody, and welcome to Fernhill Wildlife Hospital. I'm Ravi, and I manage the place. Before we go round, I'll tell you a bit about what we do here, and what you can do if you ever find an animal that needs help. After that I'll introduce you to a few of our patients."],
+        ["Ravi", "We've been here for just over twenty-five years. As you can see, we've got a proper building now, with an operating room and an X-ray machine. But it all started with a local couple, Joan and Peter Adair, who looked after injured birds at home. First they used the kitchen, but that didn't last long, as you can imagine! So they cleared out the garage, and that was really our first hospital. In that first year they helped about sixty animals. These days we look after more than four thousand a year, and most of them arrive between April and July."],
+        ["Ravi", "People often ask me who pays for it all. We don't get any money from the government. Visitors like you are kind enough to give donations, and those are very welcome. But in fact, the biggest part of our income comes from our shop in the town centre, which sells second-hand clothes and books. So if you've got anything at home that you don't need, please think of us!"],
+        ["Ravi", "Now, suppose you're out walking and you come across an injured animal. What should you do? First, stay calm, and ring us for advice. If we ask you to bring it in, find a cardboard box, and put an old towel in the bottom. Make sure there are some holes in the lid so that the animal can breathe. Then keep the box somewhere warm, dark and quiet. Don't keep opening it to have a look. And what about food? Well, people always want to give a hungry hedgehog a dish of milk. Please don't! Hedgehogs love it, but it makes them very ill. A little water is fine, and we'll do the rest."],
+        ["Ravi", "Right, let's meet some of the animals. We'll keep our voices down as we go through. In this first room there's a hedgehog. We call him Biscuit. Hedgehogs like to sleep under piles of leaves and wood, and somebody lit a garden fire without checking what was underneath. He was lucky, because a child heard him, but you can see that the skin on his back is still very red. He'll be with us for another month."],
+        ["Ravi", "In the next room there's a tawny owl. When she was found, she couldn't stand up, and we thought she might have eaten a mouse that had been killed with poison. But the X-ray told us a different story. She had a broken wing, and we later heard that a lorry driver had seen her fly into the side of his lorry. The wing is getting better, and she'll soon be practising in our large flying area."],
+        ["Ravi", "Outside, on the pond, is a young swan. He stopped eating, and he was getting thinner every day. When our vet looked down his throat, she found a hook, with about a metre of line still tied to it. People who fish don't mean to hurt anything, but when they leave their things behind, this is what can happen."],
+        ["Ravi", "This little one is a fox cub. The lady who brought her in was sure that a dog had bitten her. In fact, there wasn't a mark on her. She was just cold and hungry, because her mother had been killed and there was no one to feed her. She's now living with three other cubs, and we try not to touch them too much, because we don't want them to get used to people."],
+        ["Ravi", "And finally, over there in the long grass, you can just see a young deer. She tried to jump into a field, and her back leg got caught in the wire fence. She was probably there all night. It's a very common accident with deer, I'm afraid. She's walking well now, and we hope to take her back to the forest on Friday. OK, if you'd like to follow me, we'll start with Biscuit."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Fernhill Wildlife Hospital",
+          "limit": 2,
+          "items": [
+            { "q": "The first hospital was in the owners' ____.", "key": "garage", "ex": "Dapur hanya dipakai sebentar; garasi yang dikosongkan menjadi rumah sakit pertama.", "ev": "they cleared out the garage, and that was really our first hospital" },
+            { "q": "The hospital now helps over ____ animals every year.", "key": "4,000", "alt": ["4000", "four thousand"], "ex": "Enam puluh adalah jumlah pada tahun pertama. Sekarang lebih dari empat ribu per tahun.", "ev": "These days we look after more than four thousand a year" },
+            { "q": "Most of the hospital's money comes from its ____.", "key": "shop", "ex": "Donasi membantu, tetapi bagian terbesar pendapatan berasal dari toko barang bekas.", "ev": "the biggest part of our income comes from our shop in the town centre" },
+            { "q": "If you put an injured animal in a box, there must be ____ in the lid.", "key": "holes", "ex": "Tutup kotak harus berlubang agar hewan bisa bernapas; handuk diletakkan di dasar kotak.", "ev": "Make sure there are some holes in the lid" },
+            { "q": "You should never give ____ to a hedgehog.", "key": "milk", "ex": "Susu membuat landak sakit parah, sedangkan sedikit air boleh diberikan.", "ev": "people always want to give a hungry hedgehog a dish of milk. Please don't" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Why was each of the following animals brought to the hospital? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "It was attacked by a pet."],
+            ["B", "It was trapped by a fence."],
+            ["C", "It was in an accident with a vehicle."],
+            ["D", "It ate something poisonous."],
+            ["E", "It swallowed fishing equipment."],
+            ["F", "It had lost its parent."],
+            ["G", "It was burned."]
+          ],
+          "items": [
+            { "q": "the hedgehog", "key": "G", "ex": "Seseorang menyalakan api unggun di atas tempat tidurnya, dan kulit punggungnya masih merah.", "ev": "somebody lit a garden fire without checking what was underneath" },
+            { "q": "the owl", "key": "C", "ex": "Racun hanya dugaan awal. Rontgen menunjukkan sayap patah karena menabrak truk.", "ev": "a lorry driver had seen her fly into the side of his lorry" },
+            { "q": "the swan", "key": "E", "ex": "Dokter hewan menemukan kail dan tali pancing di tenggorokannya.", "ev": "she found a hook, with about a metre of line still tied to it" },
+            { "q": "the fox cub", "key": "F", "ex": "Gigitan anjing hanya dugaan si pembawa. Anak rubah itu tidak terluka, tetapi induknya sudah mati.", "ev": "her mother had been killed and there was no one to feed her" },
+            { "q": "the deer", "key": "B", "ex": "Kaki belakangnya tersangkut pagar kawat ketika melompat.", "ev": "her back leg got caught in the wire fence" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preparing a seminar on city noise",
+      "topic": "academic-discussion",
+      "voices": { "Priya": "f", "Leo": "m" },
+      "script": [
+        ["Priya", "Hi, Leo. Have you got an hour now? We're leading the seminar on urban noise next Thursday, and we haven't really planned it yet."],
+        ["Leo", "Yes, let's do it. I've read all three articles. Have you?"],
+        ["Priya", "I have. What did you think of them?"],
+        ["Leo", "Well, I already knew that traffic noise is bad for you, and I wasn't surprised that it wakes people up. What I didn't expect was the part about people who live next to a busy road and say that they don't notice it any more. The researchers measured their hearts at night, and they still beat faster every time a lorry went past."],
+        ["Priya", "Yes, so they felt fine, but their bodies were still reacting. That's a good point for the discussion. I was more interested in how noise is measured. Most cities just publish an average figure for the whole day."],
+        ["Leo", "And you think that's a problem?"],
+        ["Priya", "I do. Imagine a street that's silent, except for ten motorbikes in the middle of the night. The average looks lovely, but nobody can sleep. The equipment is accurate enough. It's just that a single number for the day hides the moments that really annoy people."],
+        ["Leo", "I'd never thought of that, but you're right. Now, what about the survey in the second article, where they asked residents to name the worst noise in their area?"],
+        ["Priya", "That was strange, wasn't it? You'd think everyone would choose the loudest thing, like the trains. But a lot of them chose something much quieter, such as a neighbour's music."],
+        ["Leo", "And the writer explained why. If people believe that someone could stop a noise, but doesn't bother to, it makes them really angry. Nobody expects a train to be silent."],
+        ["Priya", "Exactly. So it's about control as much as volume. Oh, and I wanted to ask you about the phone app, the one that lets people record noise in their own street. Should we include it?"],
+        ["Leo", "I'm not sure. It's a nice idea, and it's free. But the people who use it are mostly the ones who are already unhappy, so the results don't show what the whole city thinks."],
+        ["Priya", "True. We could mention it in one sentence, then, and say exactly that. How shall we begin the seminar? We could show the map of noise levels, or ask everyone to read a short text."],
+        ["Leo", "People always look at their phones when there's a text. Why don't we play a recording? Two minutes of sound from a street corner, and everybody writes down what they hear."],
+        ["Priya", "Oh, I love that. And the map can come later. OK, so after that we move on to solutions. Let's go through them and decide what to say about each one. First, special road surfaces that make tyres quieter."],
+        ["Leo", "They work very well when they're new. But the surface has tiny holes in it, and these fill up with dirt. After a few years, the road is as noisy as it was before."],
+        ["Priya", "OK, I'll write that down. What about planting trees along the street? Everyone suggests that one."],
+        ["Leo", "A single line of trees blocks hardly any sound at all. Still, I wouldn't cut it from the list, because trees give shade in summer and clean the air a little, and people like walking there."],
+        ["Priya", "Good, so there are other reasons to do it. Next, walls beside big roads."],
+        ["Leo", "I've seen those near my parents' house. They're great if you live behind one. But some of the sound bounces back across the road, so the families on the other side complain that it's got louder."],
+        ["Priya", "So one group wins and another group loses. Right. Then there are lower speed limits. In the article, a city changed its limit from fifty to thirty kilometres an hour, and it made a clear difference."],
+        ["Leo", "And the thing I liked is that they only had to put up some new signs. Compared with building walls, that costs almost nothing."],
+        ["Priya", "Good point. And the last one is stopping deliveries at night, so no lorries in the centre between ten and six."],
+        ["Leo", "Residents were very happy with that. But the shop owners and restaurants were strongly against it, because they need fresh food before they open in the morning."],
+        ["Priya", "That'll start an argument, which is what we want in a seminar! Shall I make the slides, and you find the recording?"],
+        ["Leo", "Deal. I'll go out with my phone tomorrow morning."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "What surprised Leo in the articles?",
+              "options": [["A", "how many people are woken by traffic"], ["B", "how badly noise affects people's hearing"], ["C", "how noise affects people who think they are used to it"]],
+              "key": "C",
+              "ex": "Orang yang mengaku tidak lagi memperhatikan kebisingan ternyata jantungnya tetap berdetak lebih cepat. Terbangun karena lalu lintas tidak mengejutkan Leo.",
+              "ev": "say that they don't notice it any more ... they still beat faster every time a lorry went past"
+            },
+            {
+              "q": "Priya thinks that average noise figures",
+              "options": [["A", "do not show short periods of loud noise."], ["B", "are measured with poor equipment."], ["C", "should be published more often."]],
+              "key": "A",
+              "ex": "Satu angka untuk sehari menyembunyikan momen yang benar-benar mengganggu. Alatnya menurut Priya sudah cukup akurat.",
+              "ev": "a single number for the day hides the moments that really annoy people"
+            },
+            {
+              "q": "According to the survey, residents are most annoyed by noise that",
+              "options": [["A", "is louder than other sounds."], ["B", "they think could be prevented."], ["C", "comes from public transport."]],
+              "key": "B",
+              "ex": "Warga marah jika yakin seseorang bisa menghentikan suara itu tetapi tidak melakukannya. Kereta lebih keras, tetapi tidak dipilih banyak orang.",
+              "ev": "If people believe that someone could stop a noise, but doesn't bother to, it makes them really angry"
+            },
+            {
+              "q": "What does Leo say about the phone app?",
+              "options": [["A", "It is too expensive for most people."], ["B", "Its users do not represent the whole city."], ["C", "It is difficult to use."]],
+              "key": "B",
+              "ex": "Penggunanya kebanyakan orang yang memang sudah tidak puas sehingga hasilnya tidak mewakili seluruh kota. Aplikasinya gratis.",
+              "ev": "the results don't show what the whole city thinks"
+            },
+            {
+              "q": "How will the students begin the seminar?",
+              "options": [["A", "by playing some sounds"], ["B", "by showing a map"], ["C", "by giving out a text"]],
+              "key": "A",
+              "ex": "Mereka sepakat memutar rekaman suara dua menit. Peta ditampilkan belakangan dan ide teks ditolak.",
+              "ev": "Why don't we play a recording"
+            }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each of the following solutions? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "It is cheap to introduce."],
+            ["B", "It is only possible in new streets."],
+            ["C", "It stops working after some time."],
+            ["D", "It is unpopular with businesses."],
+            ["E", "It has not been tested yet."],
+            ["F", "Its main benefits are not about noise."],
+            ["G", "It can make the problem worse for some people."]
+          ],
+          "items": [
+            { "q": "quiet road surfaces", "key": "C", "ex": "Lubang kecil di permukaan jalan terisi kotoran sehingga setelah beberapa tahun jalan kembali bising.", "ev": "After a few years, the road is as noisy as it was before" },
+            { "q": "trees", "key": "F", "ex": "Pohon hampir tidak menahan suara, tetapi memberi keteduhan dan udara yang lebih bersih.", "ev": "A single line of trees blocks hardly any sound at all ... trees give shade in summer and clean the air a little" },
+            { "q": "walls beside roads", "key": "G", "ex": "Sebagian suara memantul ke seberang jalan sehingga keluarga di sana merasa lebih bising.", "ev": "the families on the other side complain that it's got louder" },
+            { "q": "lower speed limits", "key": "A", "ex": "Kota itu hanya perlu memasang rambu baru sehingga biayanya hampir nol.", "ev": "they only had to put up some new signs. Compared with building walls, that costs almost nothing" },
+            { "q": "a ban on night deliveries", "key": "D", "ex": "Pemilik toko dan restoran sangat menentang karena membutuhkan bahan segar sebelum buka.", "ev": "the shop owners and restaurants were strongly against it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The numbers on the clock",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. Look at the clock on the wall for a moment. It has twelve numbers, each hour has sixty minutes, and each minute has sixty seconds. Now, we count almost everything else in tens: money, metres, kilograms. So why not time? In today's lecture I'll try to answer that question, and then I'll say something about how the world agreed on what time it is."],
+        ["Lecturer", "We start in ancient Egypt, more than three thousand years ago. The Egyptians used sundials, on which the sun's shadow showed the time. They divided the period of bright sunlight into ten parts, and then they added one more part at each end of the day for twilight, that is, the time when the sun is below the horizon but there is still some light. Ten plus two makes twelve. Of course, a sundial is no use in the dark. So for the night, Egyptian priests watched the stars. They chose certain ones that came up one after another, and these divided the night into twelve parts as well."],
+        ["Lecturer", "You should notice that these were not the same as our hours. There were always twelve hours of daylight, whether the day was long or short. So in summer, an hour of the day lasted longer than it did in winter. That sounds strange to us, but if you're a farmer and you work while it's light, it makes good sense."],
+        ["Lecturer", "And the number sixty? That comes from Babylon, in what is now Iraq. Mathematicians there counted in sixties, not in tens. We aren't completely sure why, but sixty is useful because you can divide it by so many numbers: two, three, four, five, six and so on. There's also an idea that people counted twelve on one hand. If you look at your four fingers, you'll see that each one has three joints, and you can touch them one by one with your thumb. Four times three is twelve. Do that five times, once for each finger on the other hand, and you get sixty."],
+        ["Lecturer", "Let's jump forward to Europe in about the year thirteen hundred, when the first mechanical clocks appeared in churches and monasteries. If you saw one, you might not recognise it, because many of them had no face at all. They simply rang a bell to tell people when to pray or start work. Our word 'clock' actually comes from an old word for a bell. When faces were added, they had only one hand, which showed the hour. The clocks weren't very exact, so nobody needed more than that. The minute hand became common only at the end of the seventeenth century, after the invention of the pendulum had made clocks far more accurate."],
+        ["Lecturer", "Here's a small mystery. On many clocks with Roman numbers, the number four is written as four straight lines, and not in the usual way, as I, V. Some people say that a king ordered it, others that it looks better opposite the eight. You'll find a dozen stories like that on the internet. To be honest, there's no strong evidence for any of them, and we may never find out."],
+        ["Lecturer", "Has anyone tried to change the system? Yes. In 1793, during the Revolution, France introduced a day of ten hours, with a hundred minutes in each hour. Clockmakers were quite able to make the new clocks, and a few of them can be seen in museums. But ordinary people were happy with the old hours. They didn't see what they would gain by learning new ones, and the law was dropped after less than two years."],
+        ["Lecturer", "Finally, time zones. Until the nineteenth century, every town set its clocks by its own midday sun. Trains and the telegraph made that impossible, and in 1884 there was an international meeting in Washington to choose one line from which the world would measure time. The line through Greenwich, in London, won. It wasn't because the scientists there were better, or because the place is in any way special. The simple reason was that most of the world's ships already used maps based on it, so choosing another line would have caused more trouble."],
+        ["Lecturer", "In theory, the world was then divided into twenty-four equal zones with straight edges. But look at a real map, and you'll see that the lines bend all over the place. China is wide enough for five zones, but its government uses just one. Nepal is fifteen minutes different from its neighbour, India. So time zones may be based on the sun, but in the end, it's governments that draw them. Next week we'll turn to the calendar, which is an even longer story."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Where our hours come from",
+          "limit": 1,
+          "items": [
+            { "q": "Egypt: ten parts for sunlight and two parts for ____", "key": "twilight", "ex": "Satu bagian ditambahkan di awal dan akhir hari untuk twilight (saat remang), sehingga jumlahnya dua belas.", "ev": "they added one more part at each end of the day for twilight" },
+            { "q": "Egypt: priests used the ____ to divide the night", "key": "stars", "ex": "Jam matahari tidak berguna saat gelap, jadi para pendeta mengamati bintang.", "ev": "for the night, Egyptian priests watched the stars" },
+            { "q": "Egypt: the hours of the day were longer in ____", "key": "summer", "ex": "Siang selalu dibagi dua belas, jadi pada musim panas satu jam siang lebih panjang daripada pada musim dingin.", "ev": "in summer, an hour of the day lasted longer than it did in winter" },
+            { "q": "Babylon: people may have counted the ____ of their fingers", "key": "joints", "ex": "Empat jari masing-masing punya tiga ruas (joints), jadi menghasilkan dua belas.", "ev": "each one has three joints" },
+            { "q": "Europe, about 1300: many clocks had a ____ but no face", "key": "bell", "ex": "Jam mekanis awal hanya membunyikan lonceng dan tidak memiliki muka jam.", "ev": "They simply rang a bell" },
+            { "q": "Late 17th century: the ____ hand became common", "key": "minute", "ex": "Jarum jam sudah lebih dulu ada; jarum menit baru lazim setelah pendulum membuat jam lebih akurat.", "ev": "The minute hand became common only at the end of the seventeenth century" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "What does the lecturer say about the number four on some clocks?",
+              "options": [["A", "It was changed by order of a king."], ["B", "The reason for its form is not known."], ["C", "It was a mistake by early clockmakers."]],
+              "key": "B",
+              "ex": "Cerita tentang raja hanya salah satu dari banyak kisah tanpa bukti kuat. Kesalahan pembuat jam tidak disebut.",
+              "ev": "there's no strong evidence for any of them, and we may never find out"
+            },
+            {
+              "q": "Why did the French ten-hour day fail?",
+              "options": [["A", "The new clocks were hard to make."], ["B", "The government lost its power."], ["C", "People saw no advantage in it."]],
+              "key": "C",
+              "ex": "Rakyat biasa tidak melihat keuntungan mempelajari jam baru. Pembuat jam justru mampu membuatnya.",
+              "ev": "They didn't see what they would gain by learning new ones"
+            },
+            {
+              "q": "The line through Greenwich was chosen because",
+              "options": [["A", "it was already used by most ships."], ["B", "its scientists were the best."], ["C", "it was in a good geographical position."]],
+              "key": "A",
+              "ex": "Sebagian besar kapal sudah memakai peta berdasarkan garis Greenwich. Mutu ilmuwan dan keistimewaan tempat ditolak oleh dosen.",
+              "ev": "most of the world's ships already used maps based on it"
+            },
+            {
+              "q": "What is the lecturer's main point about time zones today?",
+              "options": [["A", "They should all be the same size."], ["B", "They depend on political decisions."], ["C", "There are too many of them."]],
+              "key": "B",
+              "ex": "Contoh Tiongkok dan Nepal menunjukkan bahwa pemerintahlah yang menentukan zona waktu.",
+              "ev": "in the end, it's governments that draw them"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Bats: Hunters of the Night",
+      "topic": "science",
+      "paragraphs": [
+        "Few animals have been as badly misunderstood as the bat. In stories and films it is a dirty, frightening creature that gets caught in people's hair. In fact, bats clean themselves as carefully as cats do, and they are very good at avoiding objects, including human heads. They are also one of the great success stories of nature. More than 1,400 species have been identified, which means that about one in every five kinds of mammal is a bat. They live on every continent except Antarctica, and they range from a tiny species in Thailand that weighs about two grams to fruit bats with wings that measure a metre and a half from tip to tip.",
+        "Some other mammals, such as flying squirrels, can glide from tree to tree, but bats are the only ones that can truly fly. Their wings are built in a completely different way from those of birds. The bones inside a bat's wing are the same as those in a human hand, but the fingers are extremely long, and a thin layer of skin is stretched between them. Because a bat can move each finger separately, it can change the shape of its wing from moment to moment. This allows it to turn sharply, to fly slowly and even to stop in the air, and engineers have studied it in the hope of building better flying robots.",
+        "For centuries, nobody understood how bats found their way in the dark. In the 1790s, an Italian scientist, Lazzaro Spallanzani, discovered that bats which could not see were still able to fly around a room without hitting anything. When their ears were covered, however, they crashed. Other scientists found this hard to believe, since the bats seemed to be flying in silence. The answer came only in the late 1930s, when an American student, Donald Griffin, used a new kind of microphone that could pick up very high sounds. The bats, it turned out, had been shouting all the time. They were producing sounds far too high for human ears, and listening for the echoes that came back.",
+        "This system, called echolocation, is amazingly exact. From the echo of its own voice, a bat can tell how far away an insect is, how large it is and in which direction it is moving. As it gets closer, it calls faster and faster, up to about two hundred times a second. Some insects have developed ways to fight back. Certain moths can hear the calls and drop to the ground, while others make clicking noises of their own that confuse the hunter. Not all bats use echolocation, however. Most of the large fruit bats of Africa, Asia and Australia find their food with their eyes and their excellent sense of smell. The popular belief that bats are blind is simply wrong.",
+        "Bats are useful to people in ways that are easy to overlook. Most species eat insects, and a small bat can catch hundreds in an hour. Many of these insects would otherwise damage crops, so farmers with bats on their land may need to spend less on chemicals. In warm countries, bats that feed on fruit and flowers do a different job. They carry pollen from plant to plant, and they drop seeds over wide areas, which helps forests to grow again after trees have been cut down. The durian, a fruit loved by many people in South-East Asia, depends heavily on bats for pollination.",
+        "For such small animals, bats live surprisingly long lives. A mouse is old at two, but some wild bats of a similar size have reached the age of thirty or more. Scientists hope that studying them will teach us something about growing old in good health. On the other hand, bats have very few young. Most females produce only one baby a year. As a result, when a large number of bats die, it can take many decades for the population to recover.",
+        "That is why recent events have been so worrying. In 2006, a white fungus was noticed on the noses of bats that were spending the winter in a cave in New York State. The fungus wakes the animals too often from their winter sleep. They use up the fat they have stored, and they die of hunger before spring brings the insects back. Millions of bats in North America have been lost in this way. Scientists believe that the fungus came from Europe, where bats seem able to live with it. People are now asked to wash their boots and equipment after visiting caves, so that they do not carry it from one to another. In other places, bats suffer because old buildings and hollow trees, in which they rest during the day, are disappearing. A wooden box fixed high on a wall is a simple way to give them a new home."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Bats take care to keep themselves clean.", "key": "TRUE", "ex": "Kelelawar membersihkan diri secermat kucing, berlawanan dengan citranya yang kotor.", "ev": "bats clean themselves as carefully as cats do" },
+            { "q": "Flying squirrels fly in the same way as bats.", "key": "FALSE", "ex": "Tupai terbang hanya melayang dari pohon ke pohon; hanya kelelawar yang benar-benar terbang.", "ev": "flying squirrels, can glide from tree to tree, but bats are the only ones that can truly fly" },
+            { "q": "Robots based on bat wings are already sold to the public.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut insinyur mempelajari sayap kelelawar dengan harapan membuat robot; penjualannya tidak dibahas.", "ev": "engineers have studied it in the hope of building better flying robots" },
+            { "q": "Spallanzani showed that bats need their ears in order to fly safely.", "key": "TRUE", "ex": "Kelelawar yang telinganya ditutup menabrak, sedangkan yang tidak bisa melihat tetap terbang dengan aman.", "ev": "When their ears were covered, however, they crashed" },
+            { "q": "Large fruit bats have poor eyesight.", "key": "FALSE", "ex": "Kebanyakan kelelawar buah besar mencari makan dengan mata dan penciumannya, dan anggapan bahwa kelelawar buta itu salah.", "ev": "find their food with their eyes and their excellent sense of smell" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Which insects can sometimes escape from bats because they hear them?", "key": "moths", "alt": ["certain moths"], "ex": "Ngengat tertentu mendengar panggilan kelelawar lalu menjatuhkan diri ke tanah.", "ev": "Certain moths can hear the calls and drop to the ground" },
+            { "q": "What might farmers buy less of if there are bats on their land?", "key": "chemicals", "ex": "Kelelawar memakan serangga perusak tanaman sehingga petani bisa mengurangi pengeluaran untuk bahan kimia.", "ev": "farmers with bats on their land may need to spend less on chemicals" },
+            { "q": "Which South-East Asian fruit needs the help of bats?", "key": "durian", "alt": ["the durian"], "ex": "Penyerbukan durian sangat bergantung pada kelelawar.", "ev": "The durian, a fruit loved by many people in South-East Asia, depends heavily on bats for pollination" },
+            { "q": "How many babies does a female bat usually have each year?", "key": "one", "alt": ["1", "only one", "one baby"], "ex": "Sebagian besar betina hanya melahirkan satu bayi per tahun.", "ev": "Most females produce only one baby a year" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How a disease harms bats in North America",
+          "limit": 1,
+          "items": [
+            { "q": "A white ____ grows on the bats' noses during the winter.", "key": "fungus", "ex": "Jamur putih terlihat pada hidung kelelawar yang melewatkan musim dingin di gua.", "ev": "a white fungus was noticed on the noses of bats" },
+            { "q": "The bats wake up too often and use the ____ in their bodies.", "key": "fat", "ex": "Karena sering terbangun, cadangan lemak kelelawar habis.", "ev": "They use up the fat they have stored" },
+            { "q": "There are no insects to eat, and the bats die of ____.", "key": "hunger", "ex": "Kelelawar mati kelaparan sebelum serangga muncul kembali pada musim semi.", "ev": "they die of hunger before spring brings the insects back" },
+            { "q": "To protect other bats, visitors to caves are asked to clean their equipment and their ____.", "key": "boots", "ex": "Pengunjung diminta mencuci sepatu bot dan peralatan agar jamur tidak terbawa ke gua lain.", "ev": "People are now asked to wash their boots and equipment after visiting caves" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Languages Without Sound",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Ask people who can hear what they know about sign language, and many will tell you that it is a single system of gestures, used by deaf people all over the world. Both parts of this answer are wrong. There are well over a hundred different sign languages, and possibly more than three hundred. They are not simply a way of showing spoken words with the hands, either. Britain and the United States share a spoken language, for example, but a deaf person from London and a deaf person from New York who meet for the first time will not understand much of each other's signing. British Sign Language and American Sign Language have separate histories, and even their alphabets are different: one uses two hands, the other only one.",
+        "Wherever deaf people have lived close together, they have created signs. For most of history, however, the majority were born into hearing families and never met another deaf person. This began to change in Paris in the 1760s, when a priest, Charles-Michel de l'Épée, opened a free school for deaf children. He did not invent sign language, although he is often said to have done so. He learned signs from his pupils, added others of his own to represent French grammar, and used the result in the classroom. The most important thing that he did was to bring deaf children together, because in the dormitories and playgrounds their own language could grow.",
+        "The Paris school had an influence far beyond France. In 1815, an American minister, Thomas Hopkins Gallaudet, travelled to Europe to find out how deaf children were taught there. He was impressed by one of the teachers in Paris, Laurent Clerc, who was deaf himself, and persuaded him to come to America. During the long sea voyage, Clerc taught Gallaudet to sign, and Gallaudet helped Clerc with his English. In 1817 they opened a school in the state of Connecticut. The French signs that Clerc brought with him mixed with those that the American pupils already used, and this is why American Sign Language is still closer to the French one than to the British.",
+        "Not everybody approved. Many hearing teachers believed that deaf children should learn to speak and to read lips, and that signing would make them lazy. In 1880, at an international meeting in Milan, teachers voted to remove signing from schools. Only one of the people who voted was deaf. For most of the following century, children in many countries were punished for using their hands to talk. Lip-reading is extremely difficult, because many sounds look the same on the mouth, and large numbers of deaf pupils left school hardly able to read. In the meantime, they continued to sign to each other when no teacher was watching.",
+        "A change in attitude began with William Stokoe, a hearing professor who arrived at a college for deaf students in Washington in 1955. He had been employed to teach English literature, and he knew almost nothing about signing. But as he watched his students, he became convinced that they were using a real language. In 1960 he showed that each sign is made up of smaller parts, such as the shape of the hand, its position and its movement, just as a spoken word is made up of sounds. Change one part, and you get a different sign. Some of his colleagues laughed at him at first, but his ideas are now accepted by language experts everywhere.",
+        "Later research has shown how rich these languages are. The face is as important as the hands. In American Sign Language, raising the eyebrows can turn a statement into a question, and signers use the space around them to show who did what to whom. Babies with deaf parents 'babble' with their hands at about the same age as hearing babies begin to babble with their voices. And when a signer suffers damage to the left side of the brain, he or she may lose the ability to sign correctly, just as a hearing person may lose the ability to speak. The brain, it seems, does not mind whether language arrives through the ear or the eye.",
+        "The most remarkable evidence comes from Nicaragua. Before the late 1970s, deaf people in that country had little contact with each other. Then the first large schools for them were opened in the capital, and hundreds of children came together. Their teachers tried, without much success, to teach them Spanish. In the playground, meanwhile, the children combined the simple gestures they had used at home. The youngest pupils, who learned this mixture from the older ones, turned it into something faster, more regular and more complete. Within a few years, a new language had been born, and for the first time experts were able to watch it happen. It seems that children do not only learn language. When there is none to learn, they are able to build it."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a decision that was harmful to the education of deaf people", "key": "D", "ex": "Pemungutan suara di Milan pada 1880 menghapus isyarat dari sekolah, dan banyak murid tuli lulus hampir tanpa bisa membaca.", "ev": "teachers voted to remove signing from schools" },
+            { "q": "an example of young children improving a way of communicating", "key": "G", "ex": "Di Nikaragua, murid termuda mengubah campuran isyarat menjadi lebih cepat, teratur, dan lengkap.", "ev": "The youngest pupils, who learned this mixture from the older ones, turned it into something faster, more regular and more complete" },
+            { "q": "a comparison of sign languages in two English-speaking countries", "key": "A", "ex": "Paragraf A membandingkan bahasa isyarat Inggris dan Amerika, termasuk alfabetnya.", "ev": "British Sign Language and American Sign Language have separate histories, and even their alphabets are different" },
+            { "q": "the effect of a physical injury on the ability to sign", "key": "F", "ex": "Kerusakan otak kiri dapat membuat seorang pengguna isyarat kehilangan kemampuan berisyarat dengan benar.", "ev": "when a signer suffers damage to the left side of the brain" },
+            { "q": "a journey on which two people taught each other", "key": "C", "ex": "Dalam pelayaran, Clerc mengajari Gallaudet isyarat, sedangkan Gallaudet membantu bahasa Inggris Clerc.", "ev": "During the long sea voyage, Clerc taught Gallaudet to sign, and Gallaudet helped Clerc with his English" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–D. You may use any letter more than once.",
+          "heading": "List of people",
+          "options": [["A", "Charles-Michel de l'Épée"], ["B", "Thomas Hopkins Gallaudet"], ["C", "Laurent Clerc"], ["D", "William Stokoe"]],
+          "items": [
+            { "q": "He was a teacher who could not hear.", "key": "C", "ex": "Clerc adalah guru di Paris yang juga tuli; Stokoe disebut sebagai profesor yang bisa mendengar.", "ev": "one of the teachers in Paris, Laurent Clerc, who was deaf himself" },
+            { "q": "He is sometimes given credit for something that he did not do.", "key": "A", "ex": "De l'Épée sering disebut penemu bahasa isyarat, padahal bukan.", "ev": "He did not invent sign language, although he is often said to have done so" },
+            { "q": "He proved that signs have a structure similar to that of spoken words.", "key": "D", "ex": "Stokoe menunjukkan bahwa isyarat tersusun dari bagian kecil seperti kata tersusun dari bunyi.", "ev": "each sign is made up of smaller parts ... just as a spoken word is made up of sounds" },
+            { "q": "He went abroad to learn about teaching methods.", "key": "B", "ex": "Gallaudet pergi ke Eropa untuk mempelajari cara anak tuli diajar. Clerc pergi ke Amerika untuk mengajar, bukan belajar metode.", "ev": "travelled to Europe to find out how deaf children were taught there" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "What modern research tells us",
+          "limit": 1,
+          "items": [
+            { "q": "Signers do not use only their hands. In American Sign Language, moving the ____ upwards may show that a question is being asked.", "key": "eyebrows", "ex": "Menaikkan alis dapat mengubah pernyataan menjadi pertanyaan.", "ev": "raising the eyebrows can turn a statement into a question" },
+            { "q": "The ____ around the signer is also used, to make clear who is doing an action.", "key": "space", "ex": "Pengguna isyarat memakai ruang di sekitarnya untuk menunjukkan siapa melakukan apa kepada siapa.", "ev": "signers use the space around them to show who did what to whom" },
+            { "q": "In Nicaragua, teachers at new schools tried to teach deaf children ____, but the results were poor.", "key": "Spanish", "ex": "Para guru mencoba mengajarkan bahasa Spanyol, tetapi tidak banyak berhasil.", "ev": "Their teachers tried, without much success, to teach them Spanish" },
+            { "q": "Outside lessons, the pupils joined together the ____ that they had used with their families, and a new language developed.", "key": "gestures", "ex": "Di tempat bermain, anak-anak menggabungkan gerakan sederhana yang dulu dipakai di rumah.", "ev": "the children combined the simple gestures they had used at home" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Five Stars: Can We Trust Online Reviews?",
+      "topic": "media",
+      "paragraphs": [
+        "A generation ago, a person who wanted to buy a kettle asked a friend or a shop assistant. Today the same person is likely to look at the opinions of hundreds of strangers. Surveys regularly find that a large majority of shoppers read online reviews before they buy, and many say that they trust them almost as much as advice from people they know. The effect on business is real. One study of restaurants in the American city of Seattle found that when a restaurant's average score went up by one star, its income rose by between 5 and 9 per cent. Interestingly, this was true only of independent restaurants. For large chains, which customers already knew, the stars made no difference.",
+        "It is easy to see why reviews are so attractive. An advertisement is paid for by the company, but a reviewer seems to have nothing to gain. A single writer may be mistaken, we tell ourselves, but five hundred people cannot all be wrong. This argument is a respectable one. When a large number of people guess the weight of an animal, for instance, the average of their guesses is often very close to the truth. But it works only under certain conditions. The guesses must come from many different kinds of people, and each person must make up his or her mind without knowing what the others have said. Online reviews break both of these rules.",
+        "Consider first who writes them. Most people who buy a kettle that boils water without any problems never think of telling the world about it. Those who take the trouble to write are usually delighted or furious. This is why the scores for so many products have the same odd pattern: a great many five-star reviews, a smaller group of one-star reviews, and very little in between. An average of four stars, then, does not mean that most customers found the product 'quite good'. It may mean that nearly everyone who wrote loved it, that a few hated it, and that we know nothing about the silent majority.",
+        "Next, consider what reviewers see before they begin. The existing score is usually shown at the top of the page, and it is hard to ignore. In one experiment, researchers worked with a website on which users could vote for or against each other's comments. They secretly gave some new comments a single positive vote. That one false vote made the next person noticeably more likely to vote for the comment as well, and by the end, the scores of these comments were about 25 per cent higher than those of the others. A lucky start, in other words, can turn into a lasting advantage that has nothing to do with quality.",
+        "There is also the problem of plain dishonesty. Companies have been caught paying for praise, offering gifts in exchange for five stars, or attacking their competitors under false names. Websites use computer programs to look for suspicious patterns, such as many reviews that appear on the same day, and they remove large numbers of them. But the cheats learn quickly, and it is now possible to produce thousands of natural-sounding comments in minutes without any human writer. Nobody can say exactly what share of reviews is false, and we should be careful with anyone who claims to know. What is certain is that the problem is large enough for several governments to have passed laws against it.",
+        "Even honest reviews may not tell us what we think they do. Most buyers can judge whether a child's car seat is easy to clean and whether it arrived on time. They cannot judge how well it would protect a child in an accident, because, fortunately, they never find out. When researchers compared the star ratings of more than a thousand products with the results of tests by independent experts, they found only a weak connection between the two. Ratings were also influenced by price and by the image of the brand. Readers, however, tended to treat the stars as a measure of quality, and seldom asked how the reviewer could have known.",
+        "Should we stop reading reviews, then? I think that would be foolish. They contain information that cannot be found anywhere else, such as the news that a hotel is next to a noisy building site or that a pair of shoes is smaller than the label says. The mistake is to look at the stars and ignore the words. In my experience, the most helpful reviews are often those in the middle, because a person who gives three stars has usually noticed both good and bad points. It is also worth asking whether the writer needs the same things from the product as you do. And for anything connected with safety or health, the opinion of one laboratory is worth more than that of a thousand happy customers."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "heading": "List of headings",
+          "options": [
+            ["i", "How early votes influence later ones"],
+            ["ii", "Why most customers are not heard"],
+            ["iii", "The best websites for reviews"],
+            ["iv", "Reviews that are written to deceive"],
+            ["v", "The power of the stars over buyers and businesses"],
+            ["vi", "How to use reviews sensibly"],
+            ["vii", "Things that customers are not able to judge"],
+            ["viii", "Why companies reply to complaints"],
+            ["ix", "A good argument that does not fit the facts"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "v", "ex": "Paragraf A menunjukkan pengaruh ulasan terhadap pembeli dan terhadap pendapatan restoran.", "ev": "when a restaurant's average score went up by one star, its income rose by between 5 and 9 per cent" },
+            { "q": "Paragraph B", "key": "ix", "ex": "Argumen 'orang banyak tidak mungkin salah' masuk akal, tetapi ulasan daring tidak memenuhi syaratnya.", "ev": "This argument is a respectable one ... Online reviews break both of these rules" },
+            { "q": "Paragraph C", "key": "ii", "ex": "Yang menulis biasanya sangat senang atau sangat marah; mayoritas pelanggan diam.", "ev": "we know nothing about the silent majority" },
+            { "q": "Paragraph D", "key": "i", "ex": "Satu suara positif palsu di awal membuat skor akhir sekitar 25 persen lebih tinggi.", "ev": "That one false vote made the next person noticeably more likely to vote for the comment as well" },
+            { "q": "Paragraph E", "key": "iv", "ex": "Paragraf E membahas ulasan bayaran, palsu, dan buatan komputer.", "ev": "There is also the problem of plain dishonesty" },
+            { "q": "Paragraph F", "key": "vii", "ex": "Pembeli tidak bisa menilai hal seperti keamanan kursi mobil anak saat kecelakaan.", "ev": "They cannot judge how well it would protect a child in an accident" },
+            { "q": "Paragraph G", "key": "vi", "ex": "Penulis memberi saran cara membaca ulasan: baca kata-katanya, cari ulasan tengah, dan percayai laboratorium untuk keamanan.", "ev": "The mistake is to look at the stars and ignore the words" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "q": "What did the study in Seattle show?",
+              "options": [["A", "Higher scores helped some types of restaurant only."], ["B", "Chain restaurants received the best reviews."], ["C", "Customers preferred independent restaurants."], ["D", "Restaurants with more reviews earned more money."]],
+              "key": "A",
+              "ex": "Kenaikan bintang hanya menaikkan pendapatan restoran independen; pada jaringan besar tidak ada pengaruhnya. Jumlah ulasan tidak dibahas.",
+              "ev": "this was true only of independent restaurants"
+            },
+            {
+              "q": "Why does the writer mention guessing the weight of an animal?",
+              "options": [["A", "to prove that people often make mistakes"], ["B", "to show that experts are better than ordinary people"], ["C", "to compare honest and dishonest opinions"], ["D", "to show when the opinions of a group can be reliable"]],
+              "key": "D",
+              "ex": "Contoh itu menunjukkan rata-rata tebakan banyak orang bisa sangat tepat, asalkan syarat tertentu terpenuhi.",
+              "ev": "the average of their guesses is often very close to the truth. But it works only under certain conditions"
+            },
+            {
+              "q": "According to the writer, an average of four stars",
+              "options": [["A", "shows that a product is quite good."], ["B", "can hide very different opinions."], ["C", "is lower than the average for most products."], ["D", "is usually the result of false reviews."]],
+              "key": "B",
+              "ex": "Rata-rata empat bintang bisa berarti hampir semua penulis sangat suka dan sebagian kecil sangat benci. Penulis menolak arti 'quite good'.",
+              "ev": "It may mean that nearly everyone who wrote loved it, that a few hated it"
+            }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "It is impossible to know the exact number of false reviews.", "key": "YES", "ex": "Penulis menyatakan tak seorang pun tahu persis berapa bagian ulasan yang palsu.", "ev": "Nobody can say exactly what share of reviews is false" },
+            { "q": "Laws against false reviews have been successful.", "key": "NOT GIVEN", "ex": "Teks menyebut beberapa pemerintah telah membuat undang-undang, tetapi tidak membahas hasilnya.", "ev": "several governments to have passed laws against it" },
+            { "q": "People would make better decisions if they stopped reading reviews.", "key": "NO", "ex": "Menurut penulis, berhenti membaca ulasan adalah tindakan bodoh karena ulasan memuat informasi yang tak ada di tempat lain.", "ev": "Should we stop reading reviews, then? I think that would be foolish" },
+            { "q": "Reviews with three stars are often more useful than very positive or very negative ones.", "key": "YES", "ex": "Ulasan di tengah sering paling membantu karena penulisnya melihat kelebihan dan kekurangan.", "ev": "the most helpful reviews are often those in the middle" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Student spending in Ireland and Malaysia",
+      "prompt": "The pie charts below show how university students in Ireland and Malaysia spent their money in one year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "pie",
+        "title": "Spending of university students in two countries (illustrative data)",
+        "unit": "%",
+        "charts": [
+          { "title": "Ireland", "slices": [["Accommodation", 42], ["Food", 20], ["Leisure", 16], ["Transport", 8], ["Study materials", 6], ["Other", 8]] },
+          { "title": "Malaysia", "slices": [["Accommodation", 25], ["Food", 32], ["Leisure", 10], ["Transport", 15], ["Study materials", 12], ["Other", 6]] }
+        ]
+      },
+      "sampleAnswer": "The two pie charts compare the spending of university students in Ireland and Malaysia over one year, divided into six categories.\n\nOverall, accommodation and food together made up more than half of all spending in both countries. However, housing was by far the largest expense for Irish students, whereas Malaysian students spent the most on food.\n\nIn Ireland, 42 per cent of students' money went on accommodation, compared with only a quarter in Malaysia. The opposite was true of food, which accounted for 32 per cent of the total in Malaysia but just 20 per cent in Ireland.\n\nThere were also clear differences in the smaller categories. Malaysian students spent 15 per cent of their money on transport and 12 per cent on study materials, and both of these figures were about twice as high as those in Ireland, at 8 and 6 per cent respectively. In contrast, leisure took a larger share in Ireland (16 per cent) than in Malaysia (10 per cent). The remaining spending, shown as 'other', was similar in the two countries, at 8 and 6 per cent.",
+      "sampleNotes": "Task Achievement: overview menyebut dua kategori terbesar dan perbedaan utama; semua angka cocok dengan diagram (42/25, 20/32, 16/10, 8/15, 6/12, 8/6). Coherence: kategori besar dibahas dulu, lalu kategori kecil. Lexical Resource: made up, accounted for, took a larger share, respectively. Grammar: struktur perbandingan bervariasi (whereas, compared with, twice as high as)."
+    },
+    "task2": {
+      "title": "Who is responsible for people's health?",
+      "essayType": "Discuss both views and give your opinion",
+      "prompt": "Some people believe that governments should be responsible for keeping people healthy. Others think that each person should look after his or her own health.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "People are living longer than before, but many of them suffer from illnesses connected with the way they live. For this reason, there is a debate about whether the state or the individual should take responsibility for good health. In my view, both have a part to play, but governments must act first.\n\nThose who believe in personal responsibility point out that nobody else can control what we do every day. A government cannot force people to go for a walk, to sleep for eight hours or to choose fruit instead of cake. They also argue that it is unfair to ask careful people to pay, through their taxes, for the treatment of others who smoke or eat badly. If people knew that their health was in their own hands, they might make better choices.\n\nOn the other hand, there are strong reasons for giving the government the main role. Many causes of illness are beyond the control of one person. A family that lives beside a busy road cannot clean the air, and a worker with a low salary may not be able to afford fresh food. Governments can solve problems like these with laws, taxes and public services. A good example is smoking. In many countries, people were told for years that it was dangerous, but large numbers only gave up after cigarettes became more expensive and smoking was banned in public places.\n\nI believe that these two views are not really in conflict. Individuals should make sensible decisions, but it is much easier to do so when healthy choices are cheap, safe and close to home. It is the duty of the government to create those conditions, for example by building parks and teaching children about food at school.\n\nIn conclusion, although we are all responsible for our own habits, I think that governments should take the lead, because only they can change the conditions in which we live.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas, pendapat jelas sejak pendahuluan dan konsisten sampai kesimpulan. Coherence: satu gagasan utama per paragraf dengan penghubung alami (On the other hand, For this reason). Lexical Resource: beyond the control of, take the lead, in conflict, afford fresh food. Grammar: kalimat pengandaian, klausa relatif, dan bentuk pasif dipakai dengan tepat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        {
+          "topic": "Reading",
+          "questions": ["Do you enjoy reading in your free time?", "What kind of things did you read as a child?", "Do you prefer printed books or reading on a screen?", "Do you ever read reviews before you buy something?"]
+        },
+        {
+          "topic": "Noise",
+          "questions": ["Is the area where you live noisy or quiet?", "What sounds do you enjoy hearing?", "Can you study when there is noise around you?", "Do you think towns are getting noisier?"]
+        },
+        {
+          "topic": "Wild animals",
+          "questions": ["Are there many wild animals or birds where you live?", "Which wild animal would you like to see?", "Did you learn about animals at school?", "Have you ever helped an animal?"]
+        }
+      ],
+      "modelAnswer": "Do you enjoy reading in your free time? – Yes, I do, although I don't read as much as I used to. I usually read for about twenty minutes before I go to sleep, mostly detective stories, because I like trying to guess the ending.\n\nIs the area where you live noisy or quiet? – It's pretty noisy, to be honest. There's a motorbike repair shop opposite my house, so I hear engines from about eight in the morning. I've got used to it, but my friends always notice it when they visit.\n\nHave you ever helped an animal? – Once, yes. I found a small bird that had flown into our kitchen window. I put it in a box with a towel, and after an hour or so it flew away. I was so relieved!"
+    },
+    "part2": {
+      "promptText": "Describe a book or a film with a story that you enjoyed.",
+      "points": ["what the book or film was", "when you read or watched it", "what the story was about", "and explain why you enjoyed the story"],
+      "modelAnswer": "I'm going to talk about a film called 'Coco'. It's an animated film, so people might think it's just for children, but I've seen it three times and I cry every time.\n\nI first watched it about five years ago, on a long bus journey to my grandmother's town. I'd downloaded it because my sister kept telling me about it, and I wasn't expecting very much.\n\nThe story is set in Mexico, and it's about a boy called Miguel who loves music. The trouble is that his family hates it, because, a long time ago, his great-great-grandfather left home to become a musician. During a festival when families remember their dead relatives, Miguel somehow finds himself in the land of the dead. He has to get home before the sun comes up, and on the way he discovers the truth about his family. I won't say any more, in case you haven't seen it.\n\nWhy did I enjoy it? Well, first of all, the ending really surprised me. I thought I knew who the good characters were, and I was completely wrong. The colours and the music are beautiful too. But I think the main reason is that it made me think about my own family. The film says that people aren't really gone as long as somebody remembers them. When I got off the bus, I asked my grandmother to tell me about her parents, and we looked at old photographs for the whole evening. She told me things that even my mother didn't know. So for me, it wasn't only a good story. It actually made me do something, and not many films can do that."
+    },
+    "part3": {
+      "topic": "Stories and why we tell them",
+      "questions": [
+        "What kinds of stories are popular with children in your country?",
+        "Why do people enjoy sad or frightening stories?",
+        "Is it better to read a book before you watch the film of it?",
+        "Can people learn about history from films?",
+        "Do you think older people should tell traditional stories to children?",
+        "How might technology change the way we tell stories in the future?"
+      ],
+      "modelAnswer": "Why do people enjoy sad or frightening stories? – I think it's because we can have strong feelings without any real danger. If I watch a horror film, my heart beats fast, but I know I'm safe on my sofa. Sad stories are a bit different. They let us cry about something, and afterwards we often feel lighter. They also help us to understand people whose lives are harder than ours.\n\nCan people learn about history from films? – Up to a point, yes. A film can make you interested in a period that seemed boring at school, because you see the clothes, the streets and ordinary people. But directors often change the facts to make the story more exciting. So I'd say a film is a good place to start, but if you really want to know what happened, you should read something afterwards."
+    }
+  }
+}

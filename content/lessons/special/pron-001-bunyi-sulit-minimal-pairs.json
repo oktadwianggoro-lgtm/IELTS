@@ -191,7 +191,7 @@
         { "id": "D", "text": "sit / sitting" }
       ],
       "answerKey": "A",
-      "explanation": "'Sit' /ɪ/ pendek dan 'seat' /iː/ panjang hanya berbeda panjang vokal.",
+      "explanation": "'Sit' /sɪt/ dan 'seat' /siːt/ hanya berbeda pada vokalnya: /ɪ/ pendek dan rileks, /iː/ panjang dan tegang. 'Sit / sat' (B) juga minimal pair, tetapi bukan pasangan vokal panjang/pendek. C dan D berbeda karena akhiran, bukan karena satu bunyi vokal.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 25
     },
@@ -237,6 +237,55 @@
       "explanation": "/v/ dibuat dengan gigi atas menyentuh bibir bawah dan pita suara bergetar.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The word 'help' has one syllable. How many syllables does 'helped' have?",
+        "instructions": "Tulis angkanya saja."
+      },
+      "answerKey": "1",
+      "acceptedAnswers": ["one", "one syllable", "1 syllable"],
+      "explanation": "'Helped' dibaca /helpt/, tetap satu suku kata, karena -ed setelah bunyi /p/ dibaca /t/. Suku kata baru (/ɪd/) hanya muncul setelah bunyi t atau d, misalnya 'needed' (dua suku kata).",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which sound did the speaker probably say incorrectly?",
+        "context": "A guest wants to say 'I'd like to leave here', but the receptionist hears 'I'd like to live here'."
+      },
+      "options": [
+        { "id": "A", "text": "the /l/ at the beginning of 'leave'" },
+        { "id": "B", "text": "the /v/ at the end of 'leave'" },
+        { "id": "C", "text": "the long vowel /iː/ in 'leave'" },
+        { "id": "D", "text": "the /h/ in 'here'" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Leave' /liːv/ dan 'live' /lɪv/ hanya berbeda pada vokalnya. Tamu mengucapkan vokal terlalu pendek, sehingga terdengar 'live'. Bunyi /l/ dan /v/ sama pada kedua kata, jadi bukan penyebab salah paham.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "PRON-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In which group do ALL the '-s' endings sound like /z/?" },
+      "options": [
+        { "id": "A", "text": "dogs, pens, plays" },
+        { "id": "B", "text": "books, maps, cats" },
+        { "id": "C", "text": "buses, watches, boxes" },
+        { "id": "D", "text": "cups, cars, laughs" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Dogs', 'pens', dan 'plays' punya bunyi bersuara sebelum -s (/g/, /n/, vokal), jadi -s dibaca /z/. Kelompok B semuanya /s/ dan C semuanya /ɪz/. D campuran: hanya 'cars' yang dibaca /z/.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
     }
   ]
 }

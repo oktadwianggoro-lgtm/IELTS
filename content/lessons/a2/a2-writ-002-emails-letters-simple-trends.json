@@ -209,7 +209,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "The number of tourists decreased in 2020.",
-      "acceptedAnswers": ["The number of tourists decreased in 2020", "The number of tourists fell in 2020.", "There was a decrease in the number of tourists in 2020."],
+      "acceptedAnswers": ["The number of tourists decreased in 2020", "The number of tourists fell in 2020.", "There was a decrease in the number of tourists in 2020.", "The number of tourists dropped in 2020.", "The number of tourists declined in 2020.", "The number of tourists went down in 2020."],
       "explanation": "'Decrease' dipakai sebagai kata kerja aktif: 'decreased', tanpa 'was'.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
@@ -223,7 +223,7 @@
         "instructions": "Tulis satu kata."
       },
       "answerKey": "fall",
-      "acceptedAnswers": ["drop", "decrease", "decline"],
+      "acceptedAnswers": ["drop", "decrease", "decline", "reduction"],
       "explanation": "Pola noun: 'There was a fall/drop/decrease in + hal yang berubah'.",
       "topics": ["economy-business"],
       "estimatedSeconds": 25
@@ -243,6 +243,58 @@
       "explanation": "'I am writing to…' adalah cara standar dan sopan untuk menyatakan tujuan email semi-formal. B terdengar seperti perintah, C terlalu santai, dan D tidak gramatikal.",
       "topics": ["education"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-WRIT-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite with a verb: \"There was a rise in rents between 2019 and 2022.\" → \"Rents ____ between 2019 and 2022.\"",
+        "instructions": "Tulis satu kata kerja dalam bentuk yang tepat."
+      },
+      "answerKey": "rose",
+      "acceptedAnswers": ["increased", "climbed", "grew"],
+      "explanation": "Pola noun 'a rise in…' diubah menjadi pola verb. Datanya masa lalu, jadi past simple: rise → 'rose' (bukan 'rised'). 'Was rise' juga salah karena 'rise' adalah kata kerja aktif.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-WRIT-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence describes the data correctly?",
+        "context": "City library visitors: 2019 – 4,000; 2020 – 1,500; 2021 – 1,500; 2022 – 3,000."
+      },
+      "options": [
+        { "id": "A", "text": "The number of visitors fell by 1,500 in 2020." },
+        { "id": "B", "text": "The number of visitors rose by 3,000 in 2022." },
+        { "id": "C", "text": "The number of visitors remained stable between 2020 and 2021." },
+        { "id": "D", "text": "The number of visitors rose every year from 2019 to 2022." }
+      ],
+      "answerKey": "C",
+      "explanation": "Angka 2020 dan 2021 sama (1,500), jadi 'remained stable'. A salah preposisi: jumlahnya turun TO 1,500, atau turun BY 2,500. B salah karena kenaikan 2022 adalah 1,500, dari 1,500 menjadi 3,000. D salah karena angkanya sempat turun tajam pada 2020.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "A2-WRIT-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which line has the wrong style for this semi-formal email?",
+        "context": "(1) Dear Ms Tan,\n(2) I am writing to ask about the car park behind our building.\n(3) I would be grateful if you could call me this week.\n(4) Catch you later,\nDaniel Reed"
+      },
+      "options": [
+        { "id": "A", "text": "Line 1" },
+        { "id": "B", "text": "Line 2" },
+        { "id": "C", "text": "Line 3" },
+        { "id": "D", "text": "Line 4" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Catch you later' adalah salam perpisahan yang sangat santai untuk teman; email semi-formal ditutup dengan 'Kind regards' atau 'Best regards'. Baris 1–3 sudah konsisten: Ms + nama keluarga, 'I am writing to…', dan 'I would be grateful if…'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
     }
   ]
 }

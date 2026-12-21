@@ -244,6 +244,55 @@
       "wordLimit": 2,
       "topics": ["science"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-GRAM-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "There is one obvious obstacle, and it is cost.\nRewrite as one sentence using a colon.",
+        "instructions": "Tulis kalimat lengkap yang dimulai dengan 'There is' dan berakhir dengan satu kata setelah colon."
+      },
+      "answerKey": "There is one obvious obstacle: cost.",
+      "explanation": "Klausa sebelum colon sudah lengkap ('There is one obvious obstacle'), jadi colon boleh memperkenalkan jawabannya. 'The obvious obstacle is: cost' salah karena colon memutus verb dari pelengkapnya.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-GRAM-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "What does the punctuation tell us in this sentence? 'The students, who had revised all weekend, passed the test.'" },
+      "options": [
+        { "id": "A", "text": "Only some of the students had revised, and only they passed." },
+        { "id": "B", "text": "Some students passed without revising." },
+        { "id": "C", "text": "All of the students referred to had revised, and all of them passed." },
+        { "id": "D", "text": "The students passed, but it is not clear whether they had revised." }
+      ],
+      "answerKey": "C",
+      "explanation": "Koma menandai non-defining clause: 'who had revised all weekend' hanya informasi tambahan tentang SELURUH kelompok. Tanpa koma, klausa itu membatasi kelompoknya, dan maknanya menjadi seperti A.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-GRAM-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the punctuation error: \"The trial was small, nevertheless, its findings have influenced national policy.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki. Pertahankan kata 'nevertheless'."
+      },
+      "answerKey": "The trial was small; nevertheless, its findings have influenced national policy.",
+      "acceptedAnswers": [
+        "The trial was small. Nevertheless, its findings have influenced national policy.",
+        "The trial was small; nevertheless its findings have influenced national policy.",
+        "The trial was small. Nevertheless its findings have influenced national policy.",
+        "The trial was small, but nevertheless its findings have influenced national policy.",
+        "The trial was small; its findings have nevertheless influenced national policy."
+      ],
+      "explanation": "'Nevertheless' adalah adverbia, bukan konjungsi, jadi tidak bisa menyambung dua klausa lengkap hanya dengan koma (comma splice). Pakai semicolon atau titik sebelumnya. Berbeda dengan 'but', yang memang konjungsi.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
     }
   ]
 }

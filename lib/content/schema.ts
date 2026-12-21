@@ -96,6 +96,9 @@ export const questionSchema = z
       text: z.string().min(1),
       instructions: z.string().optional(),
       context: z.string().optional(),
+      /** Paket tryout: nomor kelompok soal ("Questions 1–5") dan judul catatan/ringkasan. */
+      group: z.number().int().positive().optional(),
+      heading: z.string().optional(),
     }),
     options: z.array(optionSchema).optional(),
     answerKey: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]),

@@ -187,7 +187,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "If you heat butter, it ____ (melt).",
-        "instructions": "Tulis bentuk kata kerja yang tepat."
+        "instructions": "Ini fakta umum (zero conditional). Tulis bentuk kata kerja yang tepat."
       },
       "answerKey": "melts",
       "explanation": "Fakta umum yang selalu benar → zero conditional: present simple di kedua klausa. Subjek 'it' → 'melts' (jangan lupa -s). 'Will melt' kurang tepat karena ini fakta umum, bukan kemungkinan di masa depan.",
@@ -250,6 +250,53 @@
       "explanation": "B baru memutuskan membantu saat itu juga (keputusan spontan/tawaran) → will. 'Am going to' kurang tepat karena B tidak merencanakannya sebelumnya.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-GRAM-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the best option for the gap.",
+        "context": "A: \"Are you free on Saturday evening?\" B: \"Sorry, I ____ dinner with my boss at seven. We booked the table last week.\""
+      },
+      "options": [
+        { "id": "A", "text": "'ll have" },
+        { "id": "B", "text": "may have" },
+        { "id": "C", "text": "am having" },
+        { "id": "D", "text": "have had" }
+      ],
+      "answerKey": "C",
+      "explanation": "Mejanya sudah dipesan dan waktunya pasti, jadi ini janji temu pribadi → present continuous: 'am having'. ''ll have' (A) untuk keputusan spontan, 'may have' (B) untuk kemungkinan yang belum pasti, dan 'have had' (D) membicarakan pengalaman, bukan rencana.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-GRAM-002-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite with 'if': \"Take an umbrella, or you will get wet.\" → \"If you ____ an umbrella, you will get wet.\"",
+        "instructions": "Tulis bagian yang hilang. Pakai kata kerja 'take'."
+      },
+      "answerKey": "don't take",
+      "acceptedAnswers": ["do not take"],
+      "explanation": "'Take…, or…' berarti: kalau TIDAK membawa payung, Anda akan basah. Jadi klausa if-nya negatif dalam present simple: 'don't take'. 'Won't take' salah karena tidak ada 'will' di klausa if pada first conditional, dan 'take' tanpa 'don't' membalik maknanya.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-GRAM-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"If she will finish early, she cans join us for dinner.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "If she finishes early, she can join us for dinner.",
+      "acceptedAnswers": ["If she finishes early she can join us for dinner.", "She can join us for dinner if she finishes early."],
+      "explanation": "Klausa if memakai present simple: 'she finishes', bukan 'she will finish'. Modal tidak pernah ditambah -s, jadi 'can', bukan 'cans'. Klausa hasil pada first conditional boleh memakai can, may, atau should selain will.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 55
     }
   ]
 }

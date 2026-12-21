@@ -233,6 +233,62 @@
       "explanation": "Posisi harus konsisten dari pendahuluan sampai kesimpulan. Perubahan posisi seperti ini melemahkan task fulfilment.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 35
+    },
+    {
+      "code": "ENR-WRIT-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Which topic sentence is most consistent with the position and develops its condition?",
+        "context": "Position: I largely agree that city centres should be closed to private cars, provided that public transport is improved first."
+      },
+      "options": [
+        { "id": "A", "text": "The car is one of the most convenient inventions of the modern age." },
+        { "id": "B", "text": "There are many arguments for and against banning cars." },
+        { "id": "C", "text": "A ban introduced before buses and trains can absorb the extra passengers would simply move the problem elsewhere." },
+        { "id": "D", "text": "Closing city centres to cars would solve every transport problem immediately." }
+      ],
+      "answerKey": "C",
+      "explanation": "C mengembangkan syarat 'provided that public transport is improved first' dengan alasan yang spesifik, jadi tetap sejalan dengan posisi. D memang mendukung larangan, tetapi klaim mutlaknya menghapus syarat itu. A tidak menjawab prompt, dan B tidak berisi klaim.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-WRIT-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which part of a well-developed paragraph is missing here?",
+        "context": "Paragraph: Free school breakfasts improve learning. At one primary school, for example, test scores rose in the year after breakfasts were introduced. The effect is likely to be weaker where few pupils arrive hungry. For this reason, I support the policy mainly in low-income districts."
+      },
+      "options": [
+        { "id": "A", "text": "the claim" },
+        { "id": "B", "text": "the specific example" },
+        { "id": "C", "text": "the qualification" },
+        { "id": "D", "text": "the mechanism" }
+      ],
+      "answerKey": "D",
+      "explanation": "Paragraf langsung melompat dari klaim ke contoh tanpa menjelaskan BAGAIMANA sarapan memperbaiki belajar (misalnya murid yang kenyang lebih mudah berkonsentrasi). Klaim ada di kalimat 1, contoh di kalimat 2, qualification di kalimat 3, dan link di kalimat 4.",
+      "topics": ["education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-WRIT-001-Q10",
+      "type": "ORDERING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Put the sentences in order (claim → mechanism → qualification → link to position). Write the letters in order, e.g. A, B, C, D.",
+        "context": "A. This is not true of every job, since surgeons and shop staff cannot shift their hours so easily.\nB. Flexible starting times would ease rush-hour crowding.\nC. I therefore see them as a useful partial remedy rather than a complete one.\nD. When office workers can arrive at any time between seven and eleven, the same journeys are spread over four hours instead of one."
+      },
+      "answerKey": "B-D-A-C",
+      "acceptedAnswers": [
+        "BDAC",
+        "B, D, A, C",
+        "B D A C"
+      ],
+      "explanation": "B adalah klaim, D menjelaskan mekanismenya (perjalanan tersebar), A membatasi klaim, dan C menghubungkan kembali ke posisi. 'Partial remedy' di C baru masuk akal setelah batasan di A, jadi A harus mendahului C.",
+      "topics": ["workplace", "cities-housing"],
+      "estimatedSeconds": 65
     }
   ]
 }

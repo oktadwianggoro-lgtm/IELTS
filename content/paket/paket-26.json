@@ -1,0 +1,390 @@
+{
+  "code": "PAKET-26",
+  "order": 26,
+  "title": "Paket 26 — Risiko, Perhatian, dan Alam Liar",
+  "description": "Tes lengkap tingkat pakar: permohonan hibah, pemugaran teater, sengketa metodologi sosiologi, jamur lendir, ventilasi laut dalam, ekonomi perhatian, dan perdebatan rewilding.",
+  "tier": "EXPERT",
+  "targetBand": "8.0–9.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "A call about a grant application",
+      "topic": "economy-business",
+      "voices": { "Owen": "m", "Ingrid": "f" },
+      "script": [
+        ["Owen", "Tarnwick Foundation, grants team. Owen speaking."],
+        ["Ingrid", "Oh, hello. I'm ringing about your Community Skills Fund. I've read the guidance twice, and I'd like to check a few things before I commit myself to the form."],
+        ["Owen", "Very wise. Shall I open a record as we talk? It saves time later. Who am I speaking to?"],
+        ["Ingrid", "Ingrid Akermann. That's A, K, E, R, M, A, N, N. People tend to lose the second N at the end, and then nothing matches."],
+        ["Owen", "Double N, got it. And you're applying on behalf of a charity?"],
+        ["Ingrid", "That's what everybody assumes. We did look into becoming one, but our members all wanted an equal vote, so in the end we registered as a cooperative. Does that rule us out?"],
+        ["Owen", "Not at all. It's only private companies that are excluded. So what is it you're planning to do?"],
+        ["Ingrid", "We've been offered a building in Quay Street, between the old chapel and the bakery. It was a laundry until about ten years ago, and it's been empty ever since. We want to turn it into a workshop, where people can learn to mend furniture and small appliances."],
+        ["Owen", "And who'd be doing the learning? I ask because the fund gives priority to certain groups."],
+        ["Ingrid", "Well, in the evenings it would be open to anybody. But the daytime course, which is what the money's for, is meant for young carers. They've often missed so much school that an ordinary college won't take them. We did think about retired people, but there's plenty laid on for them locally."],
+        ["Owen", "That's just the kind of thing the trustees like. And how much would you be asking for?"],
+        ["Ingrid", "Twenty-one thousand, six hundred pounds. That includes three thousand two hundred for a second-hand van, so that we can collect donated furniture."],
+        ["Owen", "Ah, I'll have to stop you there. We can pay for tools, for tutors, even for rent at a pinch, but not for vehicles of any kind. It's in the small print, I'm afraid."],
+        ["Ingrid", "Oh, that's a pity. Still, we can probably borrow one. So if I take the van off, that leaves eighteen thousand, four hundred."],
+        ["Owen", "Which is comfortably inside our limit. Now, you do know that you'll have to raise part of the cost yourselves?"],
+        ["Ingrid", "Yes, twenty per cent, isn't it?"],
+        ["Owen", "It was, until last year's round. It's twenty-five now, although your volunteers' time can be counted towards it, so it isn't as bad as it sounds."],
+        ["Ingrid", "No, we should manage that. And what paperwork will you want?"],
+        ["Owen", "Your accounts, obviously, and a letter confirming that you'll have the use of the premises for at least three years. That has to come from the landlord. Last time we had somebody send in one from the council, saying that the building didn't need planning permission, and that isn't the same thing at all."],
+        ["Ingrid", "Understood. And the closing date's the end of February?"],
+        ["Owen", "That's when we stop accepting new registrations. As long as you've registered by then, you've got until noon on the fourth of March to complete the form and send it off. I wouldn't leave it until the last morning, mind you. The website gets terribly slow."],
+        ["Ingrid", "I'll bear that in mind. And then there's an interview, I suppose?"],
+        ["Owen", "There used to be, but we found that it favoured people who were good at interviews. What happens now is that every shortlisted project gets a visit from two of the trustees, usually in April. They simply want to look round and chat to the people involved. We'll ring you to fix a time, and the final decision follows by letter in May."],
+        ["Ingrid", "That sounds much less frightening. Thank you, Owen. I'll register this afternoon."],
+        ["Owen", "Do. And if you get stuck, ring me rather than guessing. Good luck."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Community Skills Fund: enquiry record",
+          "limit": 2,
+          "items": [
+            { "q": "Name of caller: Ingrid ____", "key": "Akermann", "ex": "Nama dieja A-K-E-R-M-A-N-N dengan dua huruf N di akhir; Ingrid memperingatkan bahwa N kedua sering hilang.", "ev": "That's A, K, E, R, M, A, N, N." },
+            { "q": "Legal status of organisation: registered as a ____", "key": "cooperative", "alt": ["co-operative"], "ex": "Mereka sempat mempertimbangkan bentuk charity, tetapi akhirnya terdaftar sebagai koperasi.", "ev": "in the end we registered as a cooperative" },
+            { "q": "Premises: a building formerly used as a ____", "key": "laundry", "ex": "Kapel dan toko roti hanya bangunan di sebelahnya; bangunan itu sendiri dulunya binatu.", "ev": "It was a laundry until about ten years ago" },
+            { "q": "The daytime course is intended for young ____", "key": "carers", "ex": "Kursus malam terbuka untuk umum, tetapi kursus siang yang dibiayai hibah ditujukan bagi young carers.", "ev": "is meant for young carers" },
+            { "q": "The fund does not pay for ____", "key": "vehicles", "alt": ["a vehicle", "any vehicles"], "ex": "Alat, tutor, dan bahkan sewa bisa dibiayai, tetapi tidak kendaraan jenis apa pun.", "ev": "but not for vehicles of any kind" },
+            { "q": "Amount to be requested: £____", "key": "18,400", "alt": ["18400", "£18,400", "£18400", "18.400"], "ex": "Jumlah awal 21.600 dikurangi 3.200 untuk mobil van yang tidak bisa dibiayai, menjadi 18.400.", "ev": "that leaves eighteen thousand, four hundred" },
+            { "q": "Share of the cost to be raised by the applicant: ____ per cent", "key": "25", "alt": ["twenty-five", "25%"], "ex": "Dua puluh persen berlaku sampai tahun lalu; sekarang dua puluh lima persen.", "ev": "It's twenty-five now" },
+            { "q": "Letter about use of the building must be written by the ____", "key": "landlord", "ex": "Surat harus dari pemilik bangunan. Surat dari council disebut sebagai contoh yang keliru.", "ev": "That has to come from the landlord." },
+            { "q": "Completed form must be submitted by noon on ____ March", "key": "4", "alt": ["4th", "fourth", "the fourth", "the 4th"], "ex": "Akhir Februari hanya batas pendaftaran; formulir lengkap diterima sampai tengah hari 4 Maret.", "ev": "you've got until noon on the fourth of March to complete the form and send it off" },
+            { "q": "Next stage for shortlisted projects: a ____ from two trustees", "key": "visit", "ex": "Wawancara sudah dihapus; sekarang dua trustee datang berkunjung.", "ev": "every shortlisted project gets a visit from two of the trustees" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The restoration of the Meridian Theatre",
+      "topic": "society-culture",
+      "voices": { "Gareth": "m" },
+      "script": [
+        ["Gareth", "Good morning, and welcome to the Meridian. I'm Gareth Pryce, and I've been managing the restoration here for the past six years. Before I let you loose in the building, I'll give you a little background, and then I'll tell you what to look out for. The Meridian opened in eighteen ninety-four and closed in nineteen sixty-three. You'll read in the guidebooks that television killed it. Well, television didn't help, but the accounts were still in balance. What finished it was a visit from the fire inspector, who gave the owners three months to put in new staircases. They hadn't got that kind of money, so they locked the doors."],
+        ["Gareth", "For the next twenty-odd years it was a carpet warehouse. People groan when I tell them that. But carpets have to be kept dry, so the firm mended the roof every single winter. The Regal, just up the road, stood empty over the same period, and by nineteen eighty there was nothing left of it worth saving. So if you'd like someone to thank, thank the carpet salesmen."],
+        ["Gareth", "When we took over, there was a long argument about which date we should be taking the building back to. The opening night? Or the nineteen twenties, when a good deal of it was altered? In the end we refused to choose. Where the later changes had some quality, they've stayed. Where something had vanished completely, we've put in new work, and if you look closely, you'll be able to tell that it's new. We didn't want to pretend that time had stopped. As for the cost, most of it was met by a national heritage grant, plus one very generous private donor. Then there were the twelve hundred local people who each paid to have their name on a seat. All together that came to less than a tenth of the total. But I've been told by the heritage people themselves that they'd never have said yes if the town hadn't shown that it cared."],
+        ["Gareth", "Now, what will you see? You're standing in the foyer, so do look at the walls beside you. When we got here, all this was brown. We scraped off eleven coats of paint, and underneath were these peacocks, on hand-painted tiles, that nobody alive had known about. Next you'll go into the auditorium. Everyone looks up at the ceiling, and quite right too. I should confess, though, that the original plaster was beyond saving. What you're admiring was made four years ago, and the only guide the craftsmen had was a photograph from a newspaper. The seating downstairs, in what we call the stalls, may strike you as generous. It used to take nine hundred, packed in like sardines. Today it's six hundred and forty. Audiences have grown, shall we say, and they expect somewhere to put their knees."],
+        ["Gareth", "After that you can go down to the area beneath the stage, which is my own favourite. There's a great wooden contraption there for making an actor shoot up through the floor in a puff of smoke. It hasn't moved since nineteen eleven, and our insurers would faint if anybody tried it. But only a handful survive in the whole country, so it's staying exactly where it is. Then, if your legs are up to it, climb to the upper gallery. Those were the cheapest places in the house, bare benches, with their own entrance in the alley, so that the better-off needn't meet the people who sat there. The view's dreadful, and the regulations would never let us sell tickets for it now. Instead, it's where the local schools come to rehearse."],
+        ["Gareth", "The one part I'm not going to show you is the dressing rooms. I'm afraid they're still bare brick with a bucket in the corner. The roof cost us a good deal more than we'd planned, so that part of the scheme will have to wait until we've raised another two hundred thousand pounds. There's a box by the door, if anybody feels moved. Right, please mind the step, and off we go."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "According to Gareth, the theatre closed in 1963 because", "options": [["A", "audiences had turned to television."], ["B", "it was running at a loss."], ["C", "essential safety work was too expensive."]], "key": "C", "ex": "Pemilik tidak punya uang untuk tangga baru yang diwajibkan pengawas kebakaran. Televisi disebut buku panduan, tetapi pembukuan masih seimbang.", "ev": "who gave the owners three months to put in new staircases. They hadn't got that kind of money" },
+            { "q": "Why does Gareth mention the Regal?", "options": [["A", "to show that commercial use protected the Meridian"], ["B", "to show that the town once had many theatres"], ["C", "to show how a building can be restored cheaply"]], "key": "A", "ex": "The Regal yang kosong hancur, sedangkan Meridian selamat karena perusahaan karpet merawat atapnya.", "ev": "stood empty over the same period, and by nineteen eighty there was nothing left of it worth saving" },
+            { "q": "What approach did the restorers take?", "options": [["A", "They returned the building to its original state."], ["B", "They kept evidence of different periods."], ["C", "They made new work look as old as possible."]], "key": "B", "ex": "Mereka tidak memilih satu tahun: perubahan lama yang bermutu dipertahankan dan bagian baru dapat dikenali sebagai baru.", "ev": "In the end we refused to choose. Where the later changes had some quality, they've stayed." },
+            { "q": "The contributions made by local people were important because they", "options": [["A", "influenced another source of funding."], ["B", "covered a large part of the cost."], ["C", "paid for the building's new seats."]], "key": "A", "ex": "Sumbangan warga kurang dari sepersepuluh, tetapi meyakinkan pemberi hibah warisan budaya bahwa kota itu peduli.", "ev": "they'd never have said yes if the town hadn't shown that it cared" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Gareth say about each of the following parts of the theatre? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [["A", "It accommodates fewer people than before."], ["B", "It was damaged during the restoration."], ["C", "It is now used for a different purpose."], ["D", "Its decoration had been forgotten."], ["E", "It was brought from another theatre."], ["F", "Work on it has been postponed."], ["G", "It is a modern copy."], ["H", "It contains equipment that is no longer operated."]],
+          "items": [
+            { "q": "foyer", "key": "D", "ex": "Ubin merak tersembunyi di bawah sebelas lapis cat dan tidak diketahui siapa pun yang masih hidup.", "ev": "that nobody alive had known about" },
+            { "q": "auditorium ceiling", "key": "G", "ex": "Plester asli tak bisa diselamatkan; yang terlihat dibuat empat tahun lalu berdasarkan foto koran.", "ev": "What you're admiring was made four years ago" },
+            { "q": "stalls", "key": "A", "ex": "Kapasitas turun dari sembilan ratus menjadi enam ratus empat puluh.", "ev": "It used to take nine hundred, packed in like sardines. Today it's six hundred and forty." },
+            { "q": "area beneath the stage", "key": "H", "ex": "Mesin kayu pengangkat aktor masih ada, tetapi tidak bergerak sejak 1911.", "ev": "It hasn't moved since nineteen eleven" },
+            { "q": "upper gallery", "key": "C", "ex": "Dulu tempat duduk termurah, sekarang menjadi ruang latihan sekolah setempat.", "ev": "Instead, it's where the local schools come to rehearse." },
+            { "q": "dressing rooms", "key": "F", "ex": "Pengerjaannya ditunda sampai terkumpul dua ratus ribu pound lagi.", "ev": "that part of the scheme will have to wait" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A methodological dispute in sociology",
+      "topic": "academic-discussion",
+      "voices": { "Felix": "m", "Nadia": "f" },
+      "script": [
+        ["Felix", "So, have you read both pieces for Thursday's seminar? I've got the chapter by Halloran here, and Brandt's reply."],
+        ["Nadia", "Twice. I'm supposed to present the dispute and you're supposed to respond, so we'd better agree on what it's about. Halloran worked in a call centre for eleven months without telling her colleagues that she was a researcher, and she concluded that staff quietly resist the management by dragging out their calls. Then Brandt surveyed forty call centres and found no sign of it."],
+        ["Felix", "And he more or less calls her a novelist. You know what I hadn't expected? How little he says about his own results. I was braced for pages of tables. Most of the reply is about the fact that nobody can go back and check her field notes, because she destroyed them."],
+        ["Nadia", "Yes, he makes that sound careless, but I looked into it, and her ethics committee had made it a condition of approval, to protect the staff. So I can't blame her for doing it. What I do hold against her is that you only find out from a footnote near the end. Something as serious as that belongs on the first page."],
+        ["Felix", "Agreed. Now, the survey. Forty centres, six thousand replies. It looks impressive."],
+        ["Nadia", "Until you ask how the questionnaire reached people. It was emailed round by their own managers. If you'd been stretching out your calls to annoy the boss, would you say so on a form that the boss had just sent you?"],
+        ["Felix", "Probably not. So the silence he found is exactly what Halloran would have predicted."],
+        ["Nadia", "Precisely. I'm going to make that the centre of my talk."],
+        ["Felix", "Then be careful how you put it. If staff say yes, she's right, and if they say no, that's because they're hiding it, so she's right again. What could anyone ever find that would count against her?"],
+        ["Nadia", "Hmm. That's a fair point. So I need to say what would. What about the companies' own records? They log the length of every single call. If calls got longer just after a pay dispute, say, that would back her up, and if they didn't, she'd be in trouble."],
+        ["Felix", "Oh, that's much better. It's sitting there on their computers, and neither of them thought of asking for it."],
+        ["Nadia", "Right, that can be my conclusion. What about the bigger issues? Do you think she ought to have told her colleagues what she was doing?"],
+        ["Felix", "I do. I know the argument, that people behave differently once they know. But they confided in her as a friend. I can't think of any finding that's worth that."],
+        ["Nadia", "I'd have said the same a year ago. But she'd never have seen anything otherwise, and nobody came to any harm. Provided it's properly supervised, I think it's acceptable. Anyway, what did you make of the way Brandt writes? Fiction with footnotes, he calls it."],
+        ["Felix", "It's a good line, but it has no place in a journal."],
+        ["Nadia", "None whatsoever. It made me want to disagree with him before I'd even got to his evidence."],
+        ["Felix", "Mind you, I had the opposite trouble with her. She writes so beautifully that you forget to ask how many people she's actually talking about. It's nine, by the way. I'd almost rather she were duller."],
+        ["Nadia", "Oh, I wouldn't. If nobody can read sociology with pleasure, nobody outside the department will read it at all. Now, the textbook would say, just put the two together. The survey tells you how many, and the fieldwork tells you why."],
+        ["Felix", "That's far too tidy. They don't even mean the same thing by resistance. For him it's something you'd admit to, and for her it's something you do almost without noticing. You can't add those up."],
+        ["Nadia", "Actually, you're right. I'd underlined that passage as good sense, but it wouldn't get us anywhere, would it? They're not measuring the same thing. I must say, reading all this has convinced me that the department should send everybody out to do some fieldwork, even people who are only ever going to work with numbers. A fortnight would be enough to make you humble."],
+        ["Felix", "In an ideal world, perhaps. But the degree's overcrowded as it is. I'd sooner we learned one method properly. Shall we get a coffee and sort out the slides?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What surprised Felix about Brandt's reply?", "options": [["A", "It includes a great deal of statistical detail."], ["B", "It pays little attention to Brandt's own findings."], ["C", "It accepts some of Halloran's conclusions."]], "key": "B", "ex": "Felix heran Brandt hampir tidak membahas hasilnya sendiri. Banyak tabel justru yang ia duga sebelumnya.", "ev": "How little he says about his own results." },
+            { "q": "What does Nadia criticise Halloran for?", "options": [["A", "destroying her field notes"], ["B", "ignoring the advice of a committee"], ["C", "failing to give a fact enough prominence"]], "key": "C", "ex": "Nadia tidak menyalahkan pemusnahan catatan karena itu syarat komite etik; yang ia kritik adalah fakta itu hanya muncul di catatan kaki.", "ev": "What I do hold against her is that you only find out from a footnote near the end." },
+            { "q": "According to Nadia, the survey may be unreliable because", "options": [["A", "respondents had a reason not to be truthful."], ["B", "too few people replied to it."], ["C", "the managers did not send it to everyone."]], "key": "A", "ex": "Kuesioner dikirim oleh manajer sendiri, sehingga karyawan enggan mengaku. Jumlah jawaban besar, dan tidak ada kabar bahwa sebagian terlewat.", "ev": "would you say so on a form that the boss had just sent you" },
+            { "q": "Felix warns Nadia that the argument she plans to use would", "options": [["A", "be unfair to the staff."], ["B", "make Halloran's claim impossible to disprove."], ["C", "repeat what Brandt has already said."]], "key": "B", "ex": "Jika jawaban ya maupun tidak sama-sama membenarkan Halloran, tidak ada temuan yang dapat membantahnya.", "ev": "What could anyone ever find that would count against her?" },
+            { "q": "The students think the disagreement could be settled by", "options": [["A", "interviewing staff after a pay dispute."], ["B", "repeating Halloran's fieldwork elsewhere."], ["C", "using information that companies already have."]], "key": "C", "ex": "Perusahaan sudah mencatat durasi setiap panggilan. Perselisihan upah hanya titik waktu pembanding, bukan alasan wawancara.", "ev": "It's sitting there on their computers, and neither of them thought of asking for it." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Who expresses each of the following opinions? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [["A", "Nadia only"], ["B", "Felix only"], ["C", "both Nadia and Felix"]],
+          "items": [
+            { "q": "Observing people without their knowledge can be justified.", "key": "A", "ex": "Nadia menerimanya bila diawasi dengan benar; Felix menganggap tidak ada temuan yang sepadan.", "ev": "Provided it's properly supervised, I think it's acceptable." },
+            { "q": "Brandt expresses himself in an inappropriate way.", "key": "C", "ex": "Felix mengatakan ungkapan itu tidak pantas di jurnal dan Nadia menegaskan sepenuhnya setuju.", "ev": "it has no place in a journal. ... None whatsoever." },
+            { "q": "An attractive style may hide the limits of a study.", "key": "B", "ex": "Felix khawatir gaya indah membuat pembaca lupa bertanya jumlah orang yang diteliti; Nadia membela tulisan yang enak dibaca.", "ev": "She writes so beautifully that you forget to ask how many people she's actually talking about." },
+            { "q": "Combining the two methods would not solve the problem.", "key": "C", "ex": "Felix menolak saran buku teks, lalu Nadia berubah pikiran dan setuju karena keduanya mengukur hal berbeda.", "ev": "You can't add those up. ... it wouldn't get us anywhere, would it? They're not measuring the same thing." },
+            { "q": "Fieldwork should be compulsory for all students.", "key": "A", "ex": "Hanya Nadia yang menginginkannya; Felix menilai program studi sudah terlalu padat.", "ev": "the department should send everybody out to do some fieldwork" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Slime moulds: solving problems without a brain",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning. Today's organism has no brain, no nerves and no muscles, and yet it has been the subject of some very serious papers on decision-making. I'm talking about slime moulds. The name is unfortunate, because they aren't moulds at all. For a long time they were classified with the fungi, on the grounds that they too reproduce by means of spores, but today they're placed much closer to the amoebae. The species I'll concentrate on is called Physarum polycephalum, and you can find it in damp woodland, creeping over rotting logs in search of bacteria. In its feeding stage it's a bright yellow network that may spread wider than a dinner plate, and the remarkable thing is that this entire network is a single cell. It contains an enormous number of nuclei, but there are no walls between them."],
+        ["Lecturer", "So how does it get about? The cell is full of fluid, which streams along a system of veins, first in one direction and then, after a minute or so, in the other. If the flow is slightly stronger one way, the whole body creeps in that direction, at a few centimetres an hour at the most. When some part of it touches food, the rhythm in that region quickens. The veins that lead to the food thicken, and those that lead nowhere gradually shrink and disappear. Notice that nothing is in charge. Each region responds only to its neighbours, and the shape of the whole is what results."],
+        ["Lecturer", "In the year two thousand, a Japanese team placed pieces of slime mould all over a maze, with food at two points. At first it occupied every corridor. Within hours it had withdrawn from the dead ends, leaving one thick tube along the shortest route. Ten years later came a more ambitious test. Oat flakes were laid out on a damp plate in the pattern of the cities around Tokyo. Real engineers, of course, have to go round mountains and lakes. Slime moulds avoid light, so the researchers used light to mark those areas. The network that grew looked strikingly like the region's actual railway system. Now, the newspapers announced that a slime mould had designed a railway. What it had really done was more modest, and to my mind more interesting. It had reached a sensible compromise between three things that pull against one another: keeping the cost down, moving material quickly, and what engineers call robustness, in other words, being able to carry on when one of the links is broken."],
+        ["Lecturer", "Can such a creature remember anything? In a sense it can. As it explores, it leaves a trail of slime behind it, and it tends not to enter ground where it finds that trail already. When researchers in Sydney covered a whole dish with slime in advance, the organism became far worse at finding its way out of a trap. So the trail seems to serve as a kind of memory, but one that's kept outside the body, rather as you or I might mark trees in a forest."],
+        ["Lecturer", "A group in Toulouse has gone further. To reach its food, each slime mould had to cross a little bridge coated with something bitter but harmless, either quinine or caffeine. On the first day they hung back, and crossed very slowly. After about five days they were crossing as fast as those with a clean bridge. You might say, perhaps they'd simply lost the ability to detect bitter things. But an individual that had grown used to caffeine still hesitated when it was offered quinine. So that explanation won't do. They seem to have learned that this particular substance could be ignored. And then there's the strangest result of all. If two slime moulds meet, they can fuse and become one. The group let a trained one fuse with an untrained one for a few hours, and then separated them again. And the one that had never met the substance before now crossed the bridge without delay."],
+        ["Lecturer", "Some of my colleagues are happy to call this intelligence. I hesitate. It isn't that I doubt the experiments, which have been done with great care. It's that the word brings so much luggage with it, awareness, for example, and intention, and nobody has shown us either of those. I'd rather ask which problems turn out not to need a brain. And finally, is any of this useful? You may have read about living computers. Forget it; the organism is hopelessly slow. What has proved valuable is the set of simple rules that it follows. These have been turned into software, and astronomers have even used it to trace the faint threads of gas that link the galaxies. Next time, we'll turn to ants."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Slime moulds",
+          "limit": 1,
+          "items": [
+            { "q": "Once grouped with fungi because both reproduce using ____", "key": "spores", "ex": "Pengelompokan lama didasarkan pada cara berkembang biak dengan spora.", "ev": "on the grounds that they too reproduce by means of spores" },
+            { "q": "Feeding stage: one huge cell in which no ____ separate the nuclei", "key": "walls", "ex": "Sel raksasa itu punya banyak inti tetapi tanpa dinding di antaranya.", "ev": "It contains an enormous number of nuclei, but there are no walls between them." },
+            { "q": "After contact with food, the veins connected to it ____ while others vanish", "key": "thicken", "ex": "Saluran menuju makanan menebal, sedangkan yang tidak menuju ke mana-mana menyusut dan hilang.", "ev": "The veins that lead to the food thicken" },
+            { "q": "Tokyo experiment: natural obstacles were represented by areas of ____", "key": "light", "ex": "Jamur lendir menghindari cahaya, jadi cahaya dipakai untuk menandai gunung dan danau.", "ev": "so the researchers used light to mark those areas" },
+            { "q": "The network achieved a balance between cost, speed and ____", "key": "robustness", "ex": "Unsur ketiga disebut robustness, yaitu kemampuan tetap berfungsi ketika satu sambungan putus.", "ev": "and what engineers call robustness" },
+            { "q": "The slime trail functions as an external form of ____", "key": "memory", "ex": "Jejak lendir berfungsi sebagai ingatan yang disimpan di luar tubuh.", "ev": "the trail seems to serve as a kind of memory, but one that's kept outside the body" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "In the Toulouse experiment, what did the test with quinine demonstrate?", "options": [["A", "Slime moulds find quinine more unpleasant than caffeine."], ["B", "Slime moulds had not simply lost their sensitivity to bitterness."], ["C", "Slime moulds need longer to get used to a second substance."]], "key": "B", "ex": "Individu yang sudah terbiasa dengan kafein tetap ragu pada kina, jadi kemampuan mendeteksi rasa pahit tidak hilang. Kedua zat tidak dibandingkan tingkat kepahitannya.", "ev": "But an individual that had grown used to caffeine still hesitated when it was offered quinine. So that explanation won't do." },
+            { "q": "What happened after a trained and an untrained slime mould had been joined and separated?", "options": [["A", "The untrained one behaved as if it had been trained."], ["B", "The trained one lost what it had learned."], ["C", "Both of them avoided the bridge."]], "key": "A", "ex": "Individu yang belum pernah bertemu zat itu langsung menyeberang tanpa ragu.", "ev": "And the one that had never met the substance before now crossed the bridge without delay." },
+            { "q": "Why is the lecturer reluctant to use the word “intelligence”?", "options": [["A", "She thinks the experiments were poorly designed."], ["B", "She believes that intelligence requires a brain."], ["C", "She feels that it implies qualities that have not been proved."]], "key": "C", "ex": "Kata itu membawa makna kesadaran dan niat yang belum pernah dibuktikan. Ia justru memuji ketelitian eksperimennya.", "ev": "It's that the word brings so much luggage with it, awareness, for example, and intention, and nobody has shown us either of those." },
+            { "q": "What practical use of slime moulds does the lecturer consider successful?", "options": [["A", "as components in living computers"], ["B", "as a model for computer programs"], ["C", "as a means of detecting gas"]], "key": "B", "ex": "Aturan sederhana yang diikuti organisme itu diubah menjadi perangkat lunak. Komputer hidup ditolak karena terlalu lambat; gas antargalaksi hanya objek yang dilacak perangkat lunak.", "ev": "What has proved valuable is the set of simple rules that it follows. These have been turned into software" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Life at the Vents",
+      "topic": "science",
+      "paragraphs": [
+        "In February 1977 an expedition of geologists sailed to the Galápagos Rift, a seam in the floor of the eastern Pacific along which two of the Earth's plates are being pulled apart. Theory predicted that seawater must seep into the cracked crust, be heated by the rock below and pour out again as hot springs, but nobody had ever seen one. A sledge carrying cameras was towed above the bottom. For hours it photographed bare lava. Then its thermometer registered a brief rise in temperature, and the frames taken at that moment showed hundreds of white clams. When three members of the expedition went down two and a half kilometres in the submersible Alvin, they found the springs and, around them, an oasis of mussels, crabs and tall, red-tipped worms. There was no biologist on board. Some of the specimens had to be preserved in vodka.",
+        "The find was startling because of where it was made. Sunlight fades to nothing in the upper part of the sea, and it had been assumed that the animals of the deep floor lived, thinly scattered, on scraps drifting down from the surface. Here was plenty in the dark. The explanation lay in the chemistry of the water. Vent fluid is laden with hydrogen sulphide, a gas smelling of rotten eggs that is poisonous to most creatures. Certain bacteria, however, can combine it with oxygen and use the energy released to build sugars from carbon dioxide, much as plants do with the aid of light. The process, known as chemosynthesis, had been described in the nineteenth century, but no one had suspected that it could support an entire community of large animals.",
+        "The giant tube worm carries this dependence to an extreme. It may grow to two metres, yet the adult has neither a mouth nor a gut. The puzzle was solved by Colleen Cavanaugh, then a graduate student, who heard a lecturer remark that crystals of sulphur had been found inside the animal's body and realised on the spot that it must be packed with bacteria. She was right. The worm's plume, which owes its red colour to haemoglobin, gathers sulphide and oxygen simultaneously; the blood delivers them to a spongy organ full of microbes, and the worm lives on what they manufacture. It is not, however, born with its tenants. Each larva has to be infected afresh, through the skin.",
+        "In 1979 dives farther north revealed something more violent: chimneys from which dark fluid gushed like smoke from a factory. The “smoke” consists of fine mineral particles, formed in the instant that liquid at 350 degrees or more meets water only just above freezing. Hot as it is, the fluid does not boil, because the immense weight of the ocean above will not allow it to turn to steam. The metals it deposits, including copper, zinc and a little gold, build chimneys that may lengthen by many centimetres in a single day and collapse just as suddenly.",
+        "Vents are as short-lived as they are lavish. An eruption may bury a whole field overnight, and a shift in the plumbing beneath can starve it within a few decades. Species found nowhere else must therefore be good travellers, and their larvae drift for weeks on deep currents. How they locate a suitable destination is still debated: chemical traces, sound and sheer luck have all been put forward. In 1991 scientists arrived at a site in the eastern Pacific just as an eruption was wiping it clean, and were able to return repeatedly to see what happened. Microbes coated the new lava almost at once; mobile animals arrived to graze on them; and within about two years giant tube worms were standing in dense thickets, having grown faster than almost any other invertebrate in the sea.",
+        "Not every vent is a furnace. In 2000 an expedition in the Atlantic came upon the Lost City, a field of pale towers up to sixty metres high. Here reactions between seawater and rock from deep in the Earth produce warm, alkaline fluid rich in hydrogen, and have done so for tens of thousands of years. Some researchers believe that life began in a setting of this type, since the tiny pores of the towers could have concentrated simple molecules while the chemical contrast between vent and ocean supplied energy. Others object that water tends to break up the long molecules on which life depends, and prefer to imagine shallow pools on land that dried out from time to time. What is agreed is that vents have widened the search beyond our own planet. Moons of Jupiter and Saturn appear to hide oceans beneath their ice, and the absence of sunlight no longer rules them out.",
+        "Nearer home, the metals have attracted companies. Licences to explore have been issued for long stretches of the ocean ridges, although a pioneering scheme off Papua New Guinea collapsed financially before commercial extraction had begun. Supporters argue that copper will be needed for electric vehicles, and that vents which have gone cold could be worked without harming the living ones. Biologists reply that these quiet sites have inhabitants of their own, which have hardly been studied; that a dead vent is not easily distinguished from one that is merely resting; and that clouds of disturbed sediment do not respect boundaries. In 2019 a snail with iron-coated scales on its foot, known from only three vent fields in the Indian Ocean, was officially classed as endangered on account of deep-sea mining. The mining had not yet started."
+      ],
+      "groups": [
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The discovery of life at the vents",
+          "limit": 1,
+          "items": [
+            { "q": "The geologists expected to find hot springs because they believed that seawater entered the Earth's ____ and was heated there.", "key": "crust", "ex": "Menurut teori, air laut merembes ke kerak yang retak lalu dipanaskan batuan di bawahnya.", "ev": "seawater must seep into the cracked crust, be heated by the rock below" },
+            { "q": "Pictures of clams were taken at the moment when the ____ on the sledge detected a change.", "key": "thermometer", "ex": "Termometer mencatat kenaikan suhu sesaat, dan foto pada saat itu memperlihatkan kerang.", "ev": "Then its thermometer registered a brief rise in temperature, and the frames taken at that moment showed hundreds of white clams." },
+            { "q": "As the expedition had not been planned for the study of animals, ____ was used to preserve some of them.", "key": "vodka", "ex": "Karena tidak ada ahli biologi di kapal, sebagian spesimen diawetkan dengan vodka.", "ev": "Some of the specimens had to be preserved in vodka." },
+            { "q": "The animals depend on bacteria that obtain energy from a gas which is ____ to most living things.", "key": "poisonous", "ex": "Hidrogen sulfida beracun bagi kebanyakan makhluk, tetapi menjadi sumber energi bakteri tertentu.", "ev": "a gas smelling of rotten eggs that is poisonous to most creatures" },
+            { "q": "In giant tube worms, the substances that the bacteria need are collected by a plume coloured by ____.", "key": "haemoglobin", "alt": ["hemoglobin"], "ex": "Warna merah plume cacing berasal dari hemoglobin.", "ev": "The worm's plume, which owes its red colour to haemoglobin, gathers sulphide and oxygen simultaneously" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a species thought to be at risk from an activity that had not begun", "key": "G", "ex": "Siput bersisik besi digolongkan terancam karena penambangan yang belum dimulai.", "ev": "was officially classed as endangered on account of deep-sea mining. The mining had not yet started." },
+            { "q": "the reason why extremely hot water remains liquid", "key": "D", "ex": "Berat lautan di atasnya mencegah cairan berubah menjadi uap.", "ev": "because the immense weight of the ocean above will not allow it to turn to steam" },
+            { "q": "competing ideas about the kind of place where life first appeared", "key": "F", "ex": "Paragraf F mempertentangkan ventilasi alkali dengan kolam dangkal di daratan.", "ev": "Some researchers believe that life began in a setting of this type ... prefer to imagine shallow pools on land that dried out from time to time" },
+            { "q": "several possible explanations of how young animals reach a new home", "key": "E", "ex": "Jejak kimia, suara, dan keberuntungan diajukan sebagai cara larva menemukan tempat baru.", "ev": "chemical traces, sound and sheer luck have all been put forward" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did the discovery of 1977 surprise scientists?", "options": [["A", "The water was much hotter than theory had predicted."], ["B", "Rich communities existed where food was thought to be scarce."], ["C", "The animals resembled species that live near the surface."], ["D", "Chemosynthesis had never been described before."]], "key": "B", "ex": "Dasar laut dalam dianggap hanya dihuni hewan yang tersebar jarang dan hidup dari sisa makanan. Kemosintesis sudah dikenal sejak abad kesembilan belas, jadi D salah.", "ev": "lived, thinly scattered, on scraps drifting down from the surface. Here was plenty in the dark." },
+            { "q": "What led Cavanaugh to her idea about the giant tube worm?", "options": [["A", "a comparison with other kinds of worm"], ["B", "an examination of its blood"], ["C", "a failed search for its mouth"], ["D", "a comment about its internal contents"]], "key": "D", "ex": "Ia mendengar dosen menyebut kristal belerang di dalam tubuh cacing dan langsung menyimpulkan adanya bakteri.", "ev": "who heard a lecturer remark that crystals of sulphur had been found inside the animal's body" },
+            { "q": "The eruption of 1991 was valuable to scientists because it", "options": [["A", "allowed them to follow the growth of a vent community from the start."], ["B", "showed that vent animals can survive an eruption."], ["C", "proved how larvae find their way to new vents."], ["D", "revealed several species that had been unknown."]], "key": "A", "ex": "Letusan menyapu bersih lokasi dan ilmuwan kembali berkali-kali untuk melihat urutan kedatangan makhluk hidup. Cara larva menemukan lokasi masih diperdebatkan.", "ev": "just as an eruption was wiping it clean, and were able to return repeatedly to see what happened" },
+            { "q": "What do biologists say about vents that are no longer hot?", "options": [["A", "They contain less metal than active vents."], ["B", "They are likely to become active again within decades."], ["C", "They may be home to little-known forms of life."], ["D", "They should be mined before active vents are touched."]], "key": "C", "ex": "Situs yang tenang memiliki penghuni sendiri yang hampir belum diteliti. Pilihan D adalah pandangan pendukung penambangan, bukan ahli biologi.", "ev": "these quiet sites have inhabitants of their own, which have hardly been studied" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Paying Attention",
+      "topic": "economy-business",
+      "paragraphs": [
+        "In 1971, when a computer could fill a room, the economist and psychologist Herbert Simon made an observation that has grown steadily more relevant. Information, he pointed out, consumes something, and what it consumes is the attention of those who receive it. An abundance of the one must therefore mean a scarcity of the other. Most designers of information systems, he complained, had misunderstood their task. They supposed that organisations were suffering from too little information, and built machines to supply more of it, when what was needed was a machine that would listen and think more than it spoke.",
+        "Long before Simon put the principle into words, there were people making money from it. In 1833 Benjamin Day, a young New York printer, launched a newspaper called the Sun at one cent a copy, when its established rivals cost six. He had seen that a large readership was itself a product, which could be sold to advertisers. To assemble the crowd he filled his pages with reports from the police court and, in 1835, with an entirely invented series about winged creatures living on the moon. Circulation soared, and it held up even after the hoax had been exposed. The bargain that Day struck, cheap or free content in return for attention, has since passed from newsprint to radio, to television and to the telephone in your pocket.",
+        "What the digital age has added is measurement. A Victorian merchant knew how many copies of a paper had been sold, but not whether anybody had looked at his notice. An online advertiser can learn within seconds whether it was seen, for how long, and what the viewer did next. Space on a web page is commonly sold in an auction held while the page is loading, each bid reflecting what is known about the person waiting for it. And because every variation can be tried out on thousands of users, design moves quickly towards whatever holds them. No one need have intended the result. A colour or a phrase that keeps people a moment longer survives, and the rest are discarded.",
+        "Economists have some difficulty in deciding what kind of good attention is. Like money, it can be spent only once. Unlike money, it cannot be saved, for an hour unused today cannot be added to tomorrow. Everyone receives much the same daily allowance. Nor is the exchange transparent. A shopper who hands over a coin knows the price; a person who opens an application to check the weather, and emerges forty minutes later, has paid a price that nobody announced. For this reason some scholars maintain that competition authorities should stop treating such services as free, and should regard the time they absorb as a cost.",
+        "The scarcity is felt inside organisations as well. An email costs its sender almost nothing but takes a little from everyone who receives it, so that a message copied to two hundred colleagues is a genuine expense that appears in no budget. An economist would call this an external cost, and would place it in the same category as smoke from a factory chimney, which is paid for by the neighbours. Remedies have included days without internal mail, a ceiling on the number of recipients and even a notional charge for each message sent. The results have been mixed. When traffic is restricted in one channel, it has a way of reappearing in another.",
+        "It is easy to be carried away by all this. The much-repeated assertion that the human attention span has shrunk until it is shorter than that of a goldfish has no scientific basis; no genuine study of either species has been found to support it. The same people who are supposed to be incapable of concentrating will watch a drama series for six hours at a stretch, or play chess online until dawn. Psychologists stress that there is no such thing as a fixed span. How long we attend to something depends on the task, on our motives and on what else is available. It is the last of these that has changed. The effort of turning to something different, once a walk to the library or at least to the next room, has fallen almost to zero.",
+        "What, if anything, should be done? One school of thought favours personal remedies, such as switching off alerts or leaving the telephone in another room. Advice of this kind is sensible enough, but it pits the resolve of one individual against the ingenuity of whole departments of engineers. A second school looks to regulation, which might insist that endless feeds should have stopping points, or that one video should not automatically follow another. Rules along these lines have begun to appear, in the first instance for the protection of children. A third puts its faith in different prices. If people paid for services directly, firms would have less reason to detain them, and subscriptions have indeed revived parts of the press. But this remedy raises the prospect of a divided public, in which those with money buy themselves peace while the rest go on paying, as before, with their time."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Simon felt that most system designers had correctly identified the needs of organisations.", "key": "FALSE", "ex": "Simon mengeluh bahwa para perancang salah memahami tugas mereka karena mengira organisasi kekurangan informasi.", "ev": "Most designers of information systems, he complained, had misunderstood their task." },
+            { "q": "When it was launched, the Sun was cheaper than its main competitors.", "key": "TRUE", "ex": "Harganya satu sen, sedangkan pesaing yang mapan enam sen.", "ev": "at one cent a copy, when its established rivals cost six" },
+            { "q": "The Sun lost a large number of readers when its story about the moon was found to be false.", "key": "FALSE", "ex": "Sirkulasi tetap tinggi meskipun kebohongan itu terbongkar.", "ev": "Circulation soared, and it held up even after the hoax had been exposed." },
+            { "q": "Online advertisers are willing to pay more to reach people with high incomes.", "key": "NOT GIVEN", "ex": "Teks hanya mengatakan tawaran lelang mencerminkan apa yang diketahui tentang seseorang; pendapatan tidak disebut.", "ev": "each bid reflecting what is known about the person waiting for it" },
+            { "q": "Features that keep users on a page may emerge without anyone having planned them.", "key": "TRUE", "ex": "Karena uji coba terus-menerus, unsur yang menahan pengguna bertahan dengan sendirinya tanpa niat siapa pun.", "ev": "No one need have intended the result." }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Which bodies, according to some scholars, should take account of the time that people give to “free” services?", "key": "competition authorities", "ex": "Para ahli berpendapat otoritas persaingan usaha harus menganggap waktu pengguna sebagai biaya.", "ev": "some scholars maintain that competition authorities should stop treating such services as free" },
+            { "q": "What form of pollution does the writer compare with unnecessary internal emails?", "key": "smoke", "alt": ["factory smoke", "the smoke"], "ex": "Surel yang disalin ke banyak orang disamakan dengan asap pabrik: biayanya ditanggung pihak lain.", "ev": "would place it in the same category as smoke from a factory chimney" },
+            { "q": "Which creature features in an unfounded claim about human concentration?", "key": "goldfish", "alt": ["a goldfish", "the goldfish"], "ex": "Klaim bahwa rentang perhatian manusia lebih pendek daripada ikan mas tidak punya dasar ilmiah.", "ev": "shorter than that of a goldfish has no scientific basis" },
+            { "q": "Which group of users were the first new rules on design meant to protect?", "key": "children", "ex": "Aturan tentang rancangan aplikasi mula-mula muncul untuk melindungi anak-anak.", "ev": "in the first instance for the protection of children" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [["A", "vary according to circumstances."], ["B", "may deepen the divide between richer and poorer users."], ["C", "have been shown to decline with age."], ["D", "tend to move the difficulty somewhere else."], ["E", "leave people to struggle alone against teams of experts."], ["F", "have reduced the profits of most large firms."], ["G", "are more popular with managers than with staff."]],
+          "items": [
+            { "q": "Limits on a single means of communication within a company", "key": "D", "ex": "Ketika satu saluran dibatasi, lalu lintas pesan muncul lagi di saluran lain.", "ev": "When traffic is restricted in one channel, it has a way of reappearing in another." },
+            { "q": "The periods for which people are able to concentrate", "key": "A", "ex": "Lamanya perhatian bergantung pada tugas, motif, dan pilihan lain. Pengaruh usia tidak dibahas.", "ev": "How long we attend to something depends on the task, on our motives and on what else is available." },
+            { "q": "Solutions based on changing personal habits", "key": "E", "ex": "Nasihat pribadi mengadu tekad satu orang dengan seluruh departemen insinyur.", "ev": "it pits the resolve of one individual against the ingenuity of whole departments of engineers" },
+            { "q": "Business models in which users pay directly for services", "key": "B", "ex": "Langganan dapat memecah publik: yang mampu membeli ketenangan, yang lain membayar dengan waktu.", "ev": "But this remedy raises the prospect of a divided public" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Letting Go: The Argument over Rewilding",
+      "topic": "environment",
+      "paragraphs": [
+        "Few words in conservation have travelled so far in so short a time. Coined in North America in the 1990s to describe networks of large reserves, linked by corridors and ruled by big predators, “rewilding” is now applied to the reintroduction of beavers, the abandonment of hill farms and the refusal of a suburban gardener to mow the lawn. A term that stretches so far is in danger of snapping. Yet beneath the untidy usage lies a fairly definite proposition: that instead of steering nature towards a target, we should restore certain missing processes, such as grazing, flooding and predation, and then let go. It is the letting go that causes the trouble.",
+        "The appeal of the idea is not hard to understand. Conventional conservation has been largely defensive, a matter of keeping a few prized species in a few fenced places by cutting, burning and planting, in a ceaseless effort to hold the landscape at a chosen moment. The expense is considerable, and so is the arbitrariness, for why should the countryside of 1850 be truer than that of 1950, or of 4000 BC? Each generation, moreover, tends to accept as natural the state of affairs it knew when it was young, so that losses accumulating over centuries go unnoticed. Rewilding at least obliges us to look beyond our own childhood. At its best, it replaces a museum with an experiment.",
+        "Experiments, however, have results, and these are not always the ones advertised. The return of wolves to Yellowstone in 1995 is the movement's favourite parable. The wolves, it is said, frightened the elk away from the valleys; willows and aspens recovered; beavers came back; and even the rivers changed their course. Parts of this account are well supported. But ecologists who have worked in the park for decades have found the recovery of the trees to be patchy, and have pointed out that elk were also being reduced by bears, by hunters and by drought. A system that had lacked its chief predator for seventy years did not simply spring back when the missing piece was replaced. The parable persists because it flatters us with the thought that great damage can be undone at a single bold stroke.",
+        "The Dutch reserve of Oostvaardersplassen offers a harsher lesson. Cattle, ponies and deer were introduced there, on land reclaimed from the water, and left to regulate their own numbers. For years scientists came to admire. But the site was fenced, and had neither predators nor any route by which the animals could move on when the grass ran out. In the winter of 2017–18 more than half of them died, most of them shot by rangers to spare them starvation, while protesters threw hay over the fence. Many have concluded that rewilding is inherently cruel. I draw a different moral. What failed there was not wildness but the lack of it. A population enclosed on every side, and without enemies, is not a natural system; it is a farm without a farmer.",
+        "The more serious objection concerns people. In the Scottish Highlands, where whole valleys were once emptied of their tenants to make way for sheep, it has an unhappy echo to be told by a wealthy landowner that one's home would be better without farming. Land that visitors perceive as wild is, to those who work it, full of names, walls and memories. Enthusiasts are apt to regard such feelings as an obstacle to be removed by better publicity. That is an error of principle as well as of tactics. Whoever determines that a place is to be left to itself has still made a decision about it, and those who will live with the consequences are entitled to a share in making it.",
+        "There is also the awkward matter of food. If land in Europe is taken out of production while appetites stay the same, the crops will be grown somewhere else, quite possibly where a forest now stands. Advocates answer that the farms in question are poor ones, kept alive by subsidy and yielding little. That is often true of hill grazing and much less so elsewhere. An honest programme would state, for each scheme, what was formerly produced and where the replacement is to come from. I have read a great many rewilding prospectuses, and can recall hardly any that did so.",
+        "Where does this leave the idea? Not, I think, in ruins. The strongest schemes are modest in their claims and generous in their invitations. Beavers in small valleys have slowed floods and created ponds rich in insects, and where they have blocked a farmer's drains, somebody has been paid to come and deal with it. On a number of former arable estates cattle roam at low densities, standing in for their extinct wild ancestors, and are in due course sold for beef, to the disgust of purists. The purists should be ignored. A landscape may have more freedom than it had before without being entirely free of us.",
+        "The deepest confusion, perhaps, lies in the hope that nature, once released, will return to what it was. It will not. The climate has altered, species have arrived from other continents, and others have gone for ever. What comes will be new, and we may not like all of it. To rewild is therefore not to turn back a clock but to surrender a measure of control over the future, and it calls less for nostalgia than for nerve. Those who want a guaranteed result should take up gardening, which is an honourable occupation. Those who cannot tolerate people in their wilderness might ask themselves who put up the fence."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer say about the word “rewilding” in the first paragraph?", "options": [["A", "It has a core meaning in spite of being used loosely."], ["B", "It should be limited to projects involving predators."], ["C", "It no longer conveys anything to conservationists."], ["D", "It was borrowed from ordinary speech."]], "key": "A", "ex": "Pemakaiannya memang tidak rapi, tetapi di baliknya ada gagasan yang cukup pasti. Pilihan C berlebihan: istilah itu baru terancam kehilangan makna.", "ev": "Yet beneath the untidy usage lies a fairly definite proposition" },
+            { "q": "Which criticism of conventional conservation does the writer make?", "options": [["A", "It has failed to protect rare species."], ["B", "It relies too heavily on fences."], ["C", "It ignores the opinions of younger people."], ["D", "It preserves a period that has been chosen without good reason."]], "key": "D", "ex": "Penulis mempertanyakan mengapa lanskap tahun 1850 dianggap lebih benar daripada masa lain (arbitrariness).", "ev": "so is the arbitrariness, for why should the countryside of 1850 be truer than that of 1950, or of 4000 BC" },
+            { "q": "The writer thinks the story of the Yellowstone wolves remains popular because", "options": [["A", "it has been confirmed by long-term research."], ["B", "it suggests that serious harm has a simple remedy."], ["C", "people have always been fascinated by wolves."], ["D", "it shows that nature can manage without human beings."]], "key": "B", "ex": "Kisah itu menyenangkan karena memberi kesan kerusakan besar dapat dipulihkan dengan satu tindakan berani. Penelitian jangka panjang justru menemukan pemulihan yang tidak merata.", "ev": "it flatters us with the thought that great damage can be undone at a single bold stroke" },
+            { "q": "What conclusion does the writer draw from events at Oostvaardersplassen?", "options": [["A", "Large animals should not be used in rewilding."], ["B", "The rangers ought not to have shot the animals."], ["C", "The conditions there were not genuinely wild."], ["D", "Public protest can damage good projects."]], "key": "C", "ex": "Menurut penulis, yang gagal bukan keliaran melainkan ketiadaannya: hewan dikurung tanpa pemangsa.", "ev": "What failed there was not wildness but the lack of it." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Local resistance to rewilding should be treated mainly as a problem of communication.", "key": "NO", "ex": "Penulis menyebut pandangan bahwa penolakan bisa dihilangkan dengan publisitas sebagai kesalahan prinsip dan taktik.", "ev": "Enthusiasts are apt to regard such feelings as an obstacle to be removed by better publicity. That is an error of principle as well as of tactics." },
+            { "q": "Choosing not to manage a piece of land is itself a decision about it.", "key": "YES", "ex": "Penulis menegaskan bahwa membiarkan suatu tempat tetap merupakan keputusan atas tempat itu.", "ev": "Whoever determines that a place is to be left to itself has still made a decision about it" },
+            { "q": "Governments should stop paying subsidies to hill farmers.", "key": "NOT GIVEN", "ex": "Subsidi hanya muncul dalam argumen pendukung rewilding; penulis tidak menyatakan apakah subsidi harus dihentikan.", "ev": "the farms in question are poor ones, kept alive by subsidy and yielding little" },
+            { "q": "Rewilding proposals generally explain how lost food production will be made up.", "key": "NO", "ex": "Penulis hampir tidak ingat satu pun prospektus yang menjelaskan asal pengganti produksi pangan.", "ev": "I have read a great many rewilding prospectuses, and can recall hardly any that did so." },
+            { "q": "It is acceptable for cattle on rewilded land to be sold for meat.", "key": "YES", "ex": "Kaum puris yang jijik terhadap penjualan daging sapi menurut penulis sebaiknya diabaikan.", "ev": "are in due course sold for beef, to the disgust of purists. The purists should be ignored." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete the summary using the list of words and phrases, A–H, below.",
+          "heading": "The case for an honest form of rewilding",
+          "options": [["A", "a changed climate"], ["B", "scientific agreement"], ["C", "natural processes"], ["D", "courage"], ["E", "patterns of consumption"], ["F", "early experience"], ["G", "stricter control"], ["H", "public funding"]],
+          "items": [
+            { "q": "Unlike traditional conservation, rewilding aims to bring back ____ rather than to achieve a fixed result.", "key": "C", "ex": "Rewilding memulihkan proses yang hilang seperti penggembalaan, banjir, dan pemangsaan, bukan mengejar target.", "ev": "instead of steering nature towards a target, we should restore certain missing processes" },
+            { "q": "It can correct the way in which our idea of what is natural is limited by ____.", "key": "F", "ex": "Setiap generasi menganggap alami keadaan yang dikenalnya saat muda.", "ev": "Each generation, moreover, tends to accept as natural the state of affairs it knew when it was young" },
+            { "q": "However, if farmland is given up without any alteration in ____, the damage may simply be moved to another part of the world.", "key": "E", "ex": "Bila selera makan tetap sama, tanaman akan ditanam di tempat lain, mungkin dengan mengorbankan hutan.", "ev": "taken out of production while appetites stay the same, the crops will be grown somewhere else" },
+            { "q": "A return to the past is in any case impossible, partly because of ____.", "key": "A", "ex": "Iklim yang sudah berubah adalah salah satu alasan alam tidak akan kembali seperti semula.", "ev": "The climate has altered, species have arrived from other continents, and others have gone for ever." },
+            { "q": "What rewilding demands is therefore not longing for a lost world but ____.", "key": "D", "ex": "Nerve berarti keberanian; penulis mempertentangkannya dengan nostalgia. Kendali yang lebih ketat justru kebalikannya.", "ev": "it calls less for nostalgia than for nerve" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Price indices of five commodities",
+      "prompt": "The line graph below shows the price indices of five commodities between 2010 and 2022. Prices in 2010 are represented by the figure 100.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "line",
+        "title": "Commodity price indices, 2010–2022",
+        "unit": "Index (2010 = 100)",
+        "categories": ["2010", "2012", "2014", "2016", "2018", "2020", "2022"],
+        "series": [
+          { "name": "Crude oil", "values": [100, 130, 122, 54, 84, 52, 138] },
+          { "name": "Wheat", "values": [100, 118, 104, 82, 90, 96, 148] },
+          { "name": "Copper", "values": [100, 98, 86, 64, 88, 92, 124] },
+          { "name": "Coffee", "values": [100, 92, 110, 88, 76, 84, 126] },
+          { "name": "Sugar", "values": [100, 88, 72, 84, 60, 66, 90] }
+        ]
+      },
+      "sampleAnswer": "The line graph traces changes in the prices of crude oil, wheat, copper, coffee and sugar from 2010 to 2022, using an index in which 2010 equals 100.\n\nOverall, all five commodities spent much of the period below their starting level before rising steeply at the end, and only sugar failed to finish above it. Oil was by far the most volatile.\n\nIn the first two years, oil and wheat became more expensive, reaching 130 and 118 respectively, whereas the other three edged down. By 2016, however, every price was below 100. The fall was most dramatic in the case of oil, which stood at just 54, less than half its 2012 figure, while copper had dropped to 64.\n\nThe following four years brought a modest recovery for wheat and copper, but oil rallied to 84 only to sink to a low of 52 in 2020. Coffee and sugar reached their own lowest points, 76 and 60, in 2018. Between 2020 and 2022 all the lines turned sharply upwards. Wheat ended highest, at 148, followed by oil at 138, with coffee and copper almost level at around 125. Sugar, despite a rise of 24 points, remained at 90.",
+      "sampleNotes": "Task Achievement: gambaran umum menangkap pola bersama (turun lalu melonjak) dan pengecualian (gula), lalu detail dipilih secara selektif. Coherence: uraian mengikuti tiga tahap waktu, bukan satu per satu komoditas, sehingga perbandingan muncul alami. Lexical Resource: traces, volatile, edged down, rallied only to sink menunjukkan ketepatan. Grammar: variasi klausa kontras (whereas, while, despite) dan bentuk past yang konsisten."
+    },
+    "task2": {
+      "title": "Spending on space exploration",
+      "essayType": "discuss both views",
+      "prompt": "Some people think that governments should spend large sums of money on space exploration. Others believe that this money would be better used to solve problems on Earth.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Few items of public expenditure divide opinion as sharply as space programmes. To their critics they are an expensive form of national vanity; to their supporters, an investment in knowledge. My own view is that the choice is partly a false one, although not every mission deserves public money.\n\nThose who object have a powerful moral argument. Where hospitals lack equipment and families lack clean water, it seems indefensible to spend billions on placing a handful of astronauts above the atmosphere. They add that the benefits usually claimed, such as new materials, might have been obtained more cheaply had the research been funded directly. For a poor country in particular, prestige is a weak reason for postponing the construction of schools.\n\nThe opposing case is stronger than it first appears, because much of what we know about the Earth comes from looking down at it. Satellites give warning of cyclones, measure the retreat of glaciers and help farmers to decide when to sow. None of this would exist if earlier generations had waited until poverty was abolished. Moreover, in most wealthy nations space accounts for a very small share of the budget, so cancelling it would do little for health or education, whose difficulties are often political rather than purely financial.\n\nIn my opinion, therefore, the useful question is not whether to spend but on what. Robotic probes and Earth observation yield a great deal of information at modest cost, and governments should support them, preferably by sharing the bill internationally. Crewed journeys to other planets are harder to justify, and could reasonably be left to later generations or to private investors.\n\nIn conclusion, while urgent needs must come first, a society that abandoned curiosity altogether would soon find itself less able to meet them.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas adil dan pendapat penulis jelas serta lebih tajam daripada sekadar setengah-setengah (membedakan misi robotik dan berawak). Coherence: tiap paragraf memajukan argumen; rujukan seperti None of this mengikat gagasan. Lexical Resource: national vanity, indefensible, sharing the bill tepat dan alami. Grammar: pengandaian campuran, inversi (had the research been funded), dan klausa relatif dikuasai."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Money", "questions": ["Were you good at saving money as a child?", "Do you prefer paying in cash or by card?", "What was the last thing you bought that you did not really need?", "Do you think it is easy to talk about money with friends?"] },
+        { "topic": "Theatre and live performance", "questions": ["When did you last see a live performance?", "Have you ever performed in front of an audience?", "Would you rather see a play or a film?", "Are theatres popular with young people where you live?"] },
+        { "topic": "Concentration", "questions": ["At what time of day do you concentrate best?", "What tends to distract you when you are working?", "Do you listen to music while you study?", "Has your ability to concentrate changed over the years?"] }
+      ],
+      "modelAnswer": "Were you good at saving money as a child? — Hopeless, really. My brother had a little tin with a lock, and he could tell you to the penny what was in it. I'd have spent mine on stickers before we'd left the market. Oddly enough, it's the other way round now: he's the one who's always broke.\n\nWould you rather see a play or a film? — It depends on my mood, but if somebody else is paying, a play. There's a sort of tension when you know that things could go wrong at any moment. I once saw an actor's beard fall off in the middle of a death scene, and you don't get that at the cinema.\n\nWhat tends to distract you when you are working? — My own curiosity, more than anything. I'll look up one word, and half an hour later I'm reading about the history of the lift."
+    },
+    "part2": {
+      "promptText": "Describe a risk that you took which had a good result.",
+      "points": ["what the risk was", "why you decided to take it", "what other people thought about it", "and explain why you think it turned out well"],
+      "modelAnswer": "The risk I'd like to describe is leaving a perfectly good job to open a bakery, which I did about four years ago with my cousin.\n\nI should say that I'm not a natural gambler. I was working in the accounts department of an insurance company, the pay was decent, and I could more or less have told you what I'd be doing on any given Tuesday for the next thirty years. I think that was the trouble, actually. My cousin had trained as a baker, she'd found a small shop with a working oven, and the lease was going cheap because the previous tenant had left in a hurry. We had ten days to make up our minds.\n\nReactions were mixed, to put it mildly. My father went very quiet, which is how you know he's worried. My colleagues said how brave I was, and I've since learned that brave is what people say when they mean foolish. The only person who asked a useful question was my aunt. She said, if it fails, what's the worst that can happen? So I sat down and worked it out, and the answer was that I'd lose my savings and have to look for another accounts job. That was unpleasant, but it wasn't a catastrophe.\n\nAnd I think that's why it turned out well. It wasn't that we were lucky, although we were, a bit. It's that we'd decided in advance how much we could afford to lose. The first winter was dreadful; I remember giving away more bread than we sold. But we've now got three staff and a queue on Saturdays. And even if it had closed, I don't believe I'd have regretted it, because at least I'd have stopped wondering."
+    },
+    "part3": {
+      "topic": "Risk-taking",
+      "questions": ["Why do some people enjoy taking risks more than others?", "Are children today protected too much from risk?", "Should people who take part in dangerous sports pay for their own rescue?", "Do successful businesses always depend on taking risks?", "How well do ordinary people judge how dangerous something is?", "In what circumstances should governments stop adults from taking risks?"],
+      "modelAnswer": "Are children today protected too much from risk? — In some ways, yes, although I'd be wary of sounding like my grandfather. What strikes me is that we've become very strict about the visible dangers, climbing trees, walking to school alone, and strangely relaxed about the invisible ones, such as what they come across online at midnight. The trouble with removing every small risk is that children never find out where their own limits are, so the first time they meet a serious one, they've had no practice.\n\nHow well do ordinary people judge how dangerous something is? — Pretty badly, I suspect, and I include myself. We're frightened by whatever's dramatic. Plenty of people grip the armrest when a plane takes off, having just driven to the airport while checking their messages, which was surely the more dangerous part of the day. I think it comes down to control. If I'm holding the wheel, it feels safe, whatever the figures say. That's why I'm not convinced that simply publishing more statistics would change anybody's behaviour."
+    }
+  }
+}

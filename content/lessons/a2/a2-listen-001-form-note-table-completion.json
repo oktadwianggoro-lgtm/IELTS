@@ -179,8 +179,8 @@
         "instructions": "Tulis NO MORE THAN TWO WORDS AND/OR A NUMBER."
       },
       "answerKey": "Wednesday 14",
-      "acceptedAnswers": ["14", "14th", "Wednesday 14th", "the 14th", "Wednesday the 14th", "Wednesday, 14", "Wednesday, 14th", "fourteenth", "the fourteenth", "Wednesday fourteenth", "Wednesday the fourteenth"],
-      "explanation": "Pembicara mengoreksi informasinya ('actually, no'). Tanggal yang benar adalah yang terakhir: Wednesday the 14th. 'Monday 12' adalah distractor — informasi pertama yang kemudian dibatalkan.",
+      "acceptedAnswers": ["14", "14th", "Wednesday 14th", "the 14th", "Wednesday the 14th", "Wednesday, 14", "Wednesday, 14th", "fourteenth", "the fourteenth", "Wednesday fourteenth"],
+      "explanation": "Pembicara mengoreksi informasinya ('actually, no'). Tanggal yang benar adalah yang terakhir: Wednesday the 14th. 'Monday 12' adalah distractor — informasi pertama yang kemudian dibatalkan. Tulis tanggal dengan digit: 'Wednesday the fourteenth' (tiga kata) melebihi batas dua kata.",
       "topics": ["education"],
       "estimatedSeconds": 30
     },
@@ -242,6 +242,56 @@
       "topics": ["travel-tourism"],
       "wordLimit": 1,
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-LIST-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the caller's family name?",
+        "instructions": "Tulis SATU KATA saja.",
+        "context": "Transcript: Receptionist: \"And your surname, please?\" Caller: \"It's Maddox. M-A-double D-O-X.\" Receptionist: \"So that's M-A-double D-O-C-K-S?\" Caller: \"No, just an X at the end.\""
+      },
+      "answerKey": "Maddox",
+      "explanation": "Penelepon mengeja M-A-D-D-O-X, lalu menolak ejaan resepsionis ('No, just an X at the end'). 'Maddocks' adalah distractor: dieja belakangan, tetapi langsung dibantah. 'Double D' berarti huruf D ditulis dua kali.",
+      "wordLimit": 1,
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-LIST-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Cost for members: £____",
+        "instructions": "Tulis angka saja.",
+        "context": "Transcript: \"The evening class is normally sixty pounds, but members get fifteen pounds off, so you'd pay forty-five.\""
+      },
+      "answerKey": "45",
+      "acceptedAnswers": ["£45", "45.00", "£45.00", "45 pounds", "forty-five"],
+      "explanation": "Yang ditanyakan adalah harga untuk anggota: 'you'd pay forty-five' (60 − 15 = 45). 60 adalah harga normal, sedangkan 15 adalah besar potongannya, bukan harga yang dibayar.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A2-LIST-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Notes: \"Meeting point: ____\". Which answer is correct for this gap?",
+        "instructions": "Instruksi soal: ONE WORD AND/OR A NUMBER.",
+        "context": "Transcript: \"We'll all meet at Gate Seven, just behind the car park, at half past eight.\""
+      },
+      "options": [
+        { "id": "A", "text": "behind car park" },
+        { "id": "B", "text": "gate" },
+        { "id": "C", "text": "8.30" },
+        { "id": "D", "text": "Gate 7" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Gate 7' = satu kata + satu angka, sesuai batas dan lengkap. A melebihi batas (tiga kata), B memenuhi batas tetapi tidak menunjukkan gerbang yang mana, dan C adalah waktu bertemu, bukan tempatnya.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
     }
   ]
 }

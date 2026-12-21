@@ -1,0 +1,440 @@
+{
+  "code": "PAKET-22",
+  "order": 22,
+  "title": "Paket 22 — Bahasa, Sejarah, dan Bumi",
+  "description": "Tes lengkap tingkat lanjut: dari penyaringan peserta riset dan danau glasial hingga sejarah karantina serta hubungan bahasa dan pikiran.",
+  "tier": "ADVANCED",
+  "targetBand": "7.0–8.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Screening call for a hearing study",
+      "topic": "personal-information",
+      "voices": { "Priya": "f", "Martin": "m" },
+      "script": [
+        ["Priya", "Good morning, Listening and Attention Laboratory, Priya speaking."],
+        ["Martin", "Oh, hello. I understand you're looking for volunteers for a study on hearing, and I wondered whether I'd be suitable."],
+        ["Priya", "Lovely, thank you for calling. I can go through the screening questions with you now, if you've got five minutes. First of all, can I ask how you heard about us? It helps us decide where to advertise."],
+        ["Martin", "Well, my wife says there was something in the local newspaper, but I missed that. I saw your poster when I was waiting in the pharmacy."],
+        ["Priya", "Right, I'll put that down. And could I have your full name?"],
+        ["Martin", "It's Martin Averill. That's A, V, E, R, I, double L."],
+        ["Priya", "Thanks, Martin. And your date of birth?"],
+        ["Martin", "The ninth of March, nineteen sixty-eight."],
+        ["Priya", "Good, that's within the age range we need. Next, what do you do for a living? We ask because some jobs involve a lot of noise."],
+        ["Martin", "I was a music teacher for nearly twenty years, but I gave that up. These days I work as a piano tuner, so I suppose I use my ears more than most people."],
+        ["Priya", "You certainly do! That's actually very interesting for us. Now, a few questions about your health. Do you use a hearing aid?"],
+        ["Martin", "No, nothing like that. I had one or two ear infections when I was small, but there's been no trouble since."],
+        ["Priya", "That's fine. And are you taking any medicines at the moment?"],
+        ["Martin", "I used to be on tablets for my blood pressure, but the doctor stopped those in the spring. The only thing I'm taking now is for an allergy. It's grass pollen, mostly, so I'll be finished with it by autumn."],
+        ["Priya", "Okay. That shouldn't be a problem, but I'll make a note of it. One more thing. The study involves listening to speech, so we need to know which languages you speak apart from English."],
+        ["Martin", "I did French at school, though I couldn't hold a conversation in it now. But I'm fluent in Welsh. My grandparents spoke nothing else at home."],
+        ["Priya", "Wonderful. In that case we'd put you in our bilingual group, which is the one we're struggling to fill. So yes, I'm happy to say you're eligible."],
+        ["Martin", "Excellent. So what would I have to do?"],
+        ["Priya", "You'd come in three times, about a week apart. You'd sit in a quiet booth, wearing headphones, and press a button when you hear certain words."],
+        ["Martin", "And how long does it take? I think the poster said an hour."],
+        ["Priya", "It did, but we've had to change that, because we've added a questionnaire at the end. Each visit is now ninety minutes, including a short break."],
+        ["Martin", "That's all right. Is there anything I should do beforehand?"],
+        ["Priya", "Just one rule, really. You can eat normally, but please don't have any coffee on the morning of a visit, as it can affect the results. Tea as well, I'm afraid, if it's strong. Water's fine."],
+        ["Martin", "I'll survive. And do I need to bring anything with me? My medical records, for example?"],
+        ["Priya", "No, we don't need those. But the first time you come, would you bring your passport? We have to check the identity of everyone who takes part, and a bus pass or a bank card won't do."],
+        ["Martin", "Fine, it's in a drawer somewhere. The poster mentioned that people are paid."],
+        ["Priya", "That's right. It's twenty-five pounds a visit, and there's an extra ten if you complete all three, so that comes to eighty-five pounds altogether. We send it in the form of a shopping voucher after the last session."],
+        ["Martin", "That's very generous. And where do I come? Is it the main university building?"],
+        ["Priya", "No, we've moved out of there. We're in the Tennant Building, on Castle Road. If you're coming by bus, get off at the hospital and you'll see us directly opposite."],
+        ["Martin", "Opposite the hospital. I know it. I can walk from my house, in fact."],
+        ["Priya", "Perfect. I'll email you an information sheet today. Please read it carefully, and if you're still happy to go ahead, we'll arrange the first date."],
+        ["Martin", "I'll look out for it. Thanks very much for your help."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Hearing study: volunteer screening form",
+          "limit": 2,
+          "items": [
+            { "q": "Heard about the study from: a poster in a ____", "key": "pharmacy", "ex": "Martin melihat poster itu saat menunggu di apotek. Koran lokal hanya disebut istrinya dan ia sendiri tidak melihatnya.", "ev": "I saw your poster when I was waiting in the pharmacy" },
+            { "q": "Name: Martin ____", "key": "Averill", "ex": "Nama keluarga dieja A-V-E-R-I-L-L; 'double L' berarti huruf L ditulis dua kali.", "ev": "A, V, E, R, I, double L" },
+            { "q": "Present occupation: piano ____", "key": "tuner", "ex": "Pekerjaannya sekarang adalah penyetem piano. Guru musik adalah pekerjaan yang sudah ditinggalkan.", "ev": "These days I work as a piano tuner" },
+            { "q": "Current medication: taken for an ____", "key": "allergy", "ex": "Obat yang masih diminum hanya untuk alergi. Tablet tekanan darah sudah dihentikan pada musim semi.", "ev": "The only thing I'm taking now is for an allergy" },
+            { "q": "Fluent in English and ____", "key": "Welsh", "ex": "Ia fasih berbahasa Welsh. Bahasa Prancis hanya pernah dipelajari di sekolah.", "ev": "But I'm fluent in Welsh" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Information for the volunteer",
+          "limit": 2,
+          "items": [
+            { "q": "Length of each visit: ____ minutes", "key": "90", "alt": ["ninety"], "ex": "Poster menyebut satu jam, tetapi waktunya diubah menjadi sembilan puluh menit karena ada tambahan kuesioner.", "ev": "Each visit is now ninety minutes" },
+            { "q": "On the morning of a visit: avoid strong tea and all ____", "key": "coffee", "ex": "Peserta diminta tidak minum kopi pada pagi hari kunjungan; makan seperti biasa dan minum air diperbolehkan.", "ev": "please don't have any coffee on the morning of a visit" },
+            { "q": "Bring to the first visit: ____", "key": "passport", "alt": ["a passport", "your passport"], "ex": "Paspor diperlukan untuk memeriksa identitas. Rekam medis, kartu bus, dan kartu bank tidak diperlukan atau tidak diterima.", "ev": "would you bring your passport" },
+            { "q": "Total payment for all three visits: £____", "key": "85", "alt": ["eighty-five", "eighty five"], "ex": "Tiga kali 25 pound ditambah bonus 10 pound menjadi 85 pound; 25 pound adalah bayaran per kunjungan.", "ev": "that comes to eighty-five pounds altogether" },
+            { "q": "Location: Tennant Building, opposite the ____", "key": "hospital", "ex": "Gedung itu tepat di seberang rumah sakit. Gedung utama universitas sudah tidak digunakan lagi.", "ev": "get off at the hospital and you'll see us directly opposite" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Thornbeck Mill",
+      "topic": "travel-tourism",
+      "voices": { "Alison": "f" },
+      "script": [
+        ["Alison", "Good morning, everyone, and welcome to Thornbeck Mill. I'm Alison Reeve, and I manage the site for the trust that owns it. Before you set off on your own, I'd like to say a little about the history of the place, what's been going on recently, and what you'll find where."],
+        ["Alison", "People often take this for an old flour mill, because that's what most of the surviving water mills in the valley were. There was indeed a flour mill on this spot in the seventeenth century, but nothing of it remains. The building you're standing in was put up in seventeen ninety-two to spin cotton, and it went on doing so for about eighty years. Only then was it bought by a family who made paper, and it was paper that was being produced here when the mill finally closed in nineteen sixty-four. Now, you'll sometimes read that it closed because of a flood. There was a flood, and it did damage the ground floor, but the owners had that repaired within months. Nor were they short of orders. The trouble was that a reservoir had been built further up the valley, and from then on the river simply didn't carry enough to turn the wheel all year round. Converting everything to electric power would have cost more than the family could raise."],
+        ["Alison", "The trust took over in nineteen eighty-seven. By then parts of the roof had fallen in, and you'd think that would have been the first job. In fact, the engineers were more worried about the channel that brings water to the wheel. It was completely blocked, and water was seeping under the foundations instead. So that was dug out before anything else was touched. The roof followed two years later, and the wheel itself didn't turn again until the late nineties."],
+        ["Alison", "I'm glad to say the wheel now earns its living. It's connected to a small generator, and we had great hopes of selling the electricity, or even supplying the cottages across the river. The quantities turned out to be too modest for either, but they're enough to run our own lights and the café kitchen, which has cut our bills by about a third. Those of you who've been before may notice another difference. We no longer offer guided tours at fixed times. We've got as many guides as ever, I should add. But people told us again and again that they felt hurried from room to room. So now there's a guide on every floor, and you can stay as long as you like and ask whatever you want."],
+        ["Alison", "So, where should you go? Directly behind me is the wheel house. The viewing gallery's very narrow, so we can't hold demonstrations there, but we do have a short film, which shows how the wheel was taken apart and put back together, piece by piece. It runs every fifteen minutes and it's well worth catching. One floor up is the carding room, where fibres were combed before spinning. Sadly, the original machines were sold as scrap metal. What you will find is a row of baskets containing cotton at each stage, from straight off the plant to ready for spinning, and we'd like you to pick it up and feel the difference for yourselves."],
+        ["Alison", "Right at the top is the drying loft, where sheets of paper once hung in their thousands. It's a wonderfully peaceful space. Take a seat on one of the benches, put on a headset, and you can listen to people who worked here in the forties and fifties describing their days. Then, across the yard, there's the counting house, where wages were paid out. It used to be our shop, but that's moved to the main entrance. In its place there's a miniature version of the entire site as it looked in eighteen fifty, which will help you make sense of the buildings that have disappeared. Finally, don't miss the engine shed. The steam engine itself has gone to a museum in the city, I'm afraid, but every afternoon from two o'clock there's a papermaker at work there, and she'll help you to produce a sheet of your own to take home. Right, that's quite enough from me. Enjoy your visit."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "When the present building opened, it was used for producing", "key": "B", "options": [["A", "flour."], ["B", "cotton."], ["C", "paper."]], "ex": "Bangunan yang ada sekarang didirikan pada 1792 untuk memintal kapas. Tepung berasal dari bangunan lama yang sudah tidak ada, dan kertas baru dibuat kemudian.", "ev": "The building you're standing in was put up in seventeen ninety-two to spin cotton" },
+            { "q": "What does the speaker say was the reason the mill closed?", "key": "C", "options": [["A", "It had been damaged by a flood."], ["B", "It was receiving fewer orders."], ["C", "It lacked a reliable supply of water."]], "ex": "Waduk di hulu membuat sungai tidak cukup kuat memutar kincir sepanjang tahun. Kerusakan akibat banjir sudah diperbaiki dan pesanan tidak berkurang.", "ev": "from then on the river simply didn't carry enough to turn the wheel all year round" },
+            { "q": "What was the first task carried out by the trust?", "key": "A", "options": [["A", "clearing a water channel"], ["B", "repairing the roof"], ["C", "getting the wheel to turn"]], "ex": "Saluran air yang tersumbat digali sebelum pekerjaan lain dimulai. Atap menyusul dua tahun kemudian dan kincir baru berputar akhir 1990-an.", "ev": "So that was dug out before anything else was touched" },
+            { "q": "The electricity generated by the wheel is", "key": "C", "options": [["A", "sold to a power company."], ["B", "supplied to nearby homes."], ["C", "used at the mill itself."]], "ex": "Listriknya hanya cukup untuk lampu dan dapur kafe milik kincir sendiri. Menjual listrik atau memasok rumah di seberang sungai hanya rencana yang tidak terwujud.", "ev": "they're enough to run our own lights and the café kitchen" },
+            { "q": "Why have guided tours at fixed times been stopped?", "key": "B", "options": [["A", "There were not enough guides."], ["B", "Visitors found them too rushed."], ["C", "The rooms became overcrowded."]], "ex": "Pengunjung berkali-kali mengatakan merasa diburu-buru dari satu ruangan ke ruangan lain. Jumlah pemandu tidak berkurang.", "ev": "people told us again and again that they felt hurried from room to room" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What can visitors do in each of the following parts of the mill? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "touch raw materials"],
+            ["B", "watch a film"],
+            ["C", "see original machinery working"],
+            ["D", "hear former workers' memories"],
+            ["E", "take part in a craft activity"],
+            ["F", "look at a model"],
+            ["G", "buy souvenirs"]
+          ],
+          "items": [
+            { "q": "wheel house", "key": "B", "ex": "Di rumah kincir diputar film pendek tentang pembongkaran dan pemasangan kembali kincir. Demonstrasi mesin tidak bisa diadakan karena galerinya sempit.", "ev": "we do have a short film, which shows how the wheel was taken apart" },
+            { "q": "carding room", "key": "A", "ex": "Pengunjung dipersilakan memegang kapas pada tiap tahap pengolahan. Mesin aslinya sudah dijual sebagai besi tua.", "ev": "we'd like you to pick it up and feel the difference for yourselves" },
+            { "q": "drying loft", "key": "D", "ex": "Dengan headset, pengunjung mendengar cerita orang yang bekerja di sana pada 1940-an dan 1950-an.", "ev": "you can listen to people who worked here in the forties and fifties describing their days" },
+            { "q": "counting house", "key": "F", "ex": "'A miniature version of the entire site' berarti maket. Toko memang pernah di sini, tetapi sudah pindah ke pintu masuk utama.", "ev": "there's a miniature version of the entire site as it looked in eighteen fifty" },
+            { "q": "engine shed", "key": "E", "ex": "Pembuat kertas membantu pengunjung membuat selembar kertas sendiri. Mesin uapnya sudah dipindahkan ke museum di kota.", "ev": "she'll help you to produce a sheet of your own to take home" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Peer review of a journal article",
+      "topic": "academic-discussion",
+      "voices": { "Naomi": "f", "Daniel": "m" },
+      "script": [
+        ["Naomi", "Daniel, have you got time to work on our peer review? Dr Lomax wants one joint report from each pair by Friday."],
+        ["Daniel", "Yes, let's do it now. I've got the article here, the one claiming that children who walk to school concentrate better. I've never reviewed anything before, though. What did you make of the instructions?"],
+        ["Naomi", "They weren't what I was expecting, to be honest. I'd imagined that reviewing meant hunting for mistakes. But she says that before anything else we should set out, in our own words, what the authors are arguing. Apparently editors find that more helpful than a list of faults, because it shows whether the message has come across."],
+        ["Daniel", "That makes sense. So let's start with something positive. Do we think it deserves to be published?"],
+        ["Naomi", "I'm not sure. There's been a whole stream of papers on walking and attention, so it's hardly a new question. And the effect they report is pretty small."],
+        ["Daniel", "True, but look at where the earlier work was done. It's practically all from big cities. These are village schools, where the journey's a completely different experience. Nobody's really looked at that."],
+        ["Naomi", "Oh, that's a good point. And they hardly mention it themselves! We should tell them to make more of it. Okay, what about the sample? Four hundred children sounds respectable."],
+        ["Daniel", "The number's fine. I was going to complain that they all came from just two schools."],
+        ["Naomi", "Hmm, that's worth a line, I suppose. What bothers me far more is that the families put themselves forward. Parents who sign up for a study about walking are probably keen on health to begin with, so their children might concentrate well for all kinds of other reasons."],
+        ["Daniel", "Yes, you're right, that's much more serious. Let's lead with yours. Now, the concentration test. It's a standard one, so I've no problem with that. But they only gave it at nine in the morning. If you've just had a brisk walk, of course you're alert at nine. There's no way of telling whether it lasts until lunchtime."],
+        ["Naomi", "So should we ask them for results from later in the day?"],
+        ["Daniel", "I don't think they've got any, and they can't very well go back and collect them now. It'd be more realistic to ask them to limit what they say. They could claim there's a benefit at the start of the day, and leave it there."],
+        ["Naomi", "Yes, that's fairer. Let's go with that. Now, can I say something about your comment on the statistics? You've written that the authors fail to understand basic methods."],
+        ["Daniel", "Well, they've used the wrong test! Do you think I should take it out?"],
+        ["Naomi", "No, no, you're quite right about the test, and they need to know. I'm just thinking how I'd feel if I received it. Why not say that they might like to consider a different test, and name one? Then it's advice rather than an attack."],
+        ["Daniel", "Fair enough. I'll reword it. Right, shall we go through the separate parts of the article? I've made some notes. First, the title. 'Walking makes pupils smarter.'"],
+        ["Naomi", "That made me wince. They measured attention, not intelligence. A journalist who saw that would get entirely the wrong idea."],
+        ["Daniel", "Exactly. Then there's the literature review. I'd half expected it to be out of date, but they've got sources from last year in there."],
+        ["Naomi", "The sources are fine. It just goes on and on. Six pages! They could have covered it in two."],
+        ["Daniel", "Agreed. What did you think of the method section? I found it a pleasure to read, actually, it's so clear."],
+        ["Naomi", "It's clear about what it does say. But suppose I wanted to repeat the study. There's nothing about how far the children walked, or who was in the room during the test."],
+        ["Daniel", "I hadn't noticed that. You're right, we have to ask for those details. Next, the results table. I've put a big question mark here, because it shows thirty children dropping out of the study, whereas in the abstract it's fifteen."],
+        ["Naomi", "Really? They can't both be right. Good spot. What's left?"],
+        ["Daniel", "The paragraph about the limitations of the study. I thought that was honest, and nicely brief."],
+        ["Naomi", "So did I, but did you see where it is? It's tucked away in the appendix, where nobody will ever look. It belongs in the discussion."],
+        ["Daniel", "Yes, let's recommend that. Okay, if you type up the general comments, I'll do the detailed ones."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What surprised Naomi about the instructions for the review?", "key": "B", "options": [["A", "the number of faults they were told to look for"], ["B", "the importance given to restating the authors' argument"], ["C", "the need to write to the editor of the journal"]], "ex": "Naomi mengira tugasnya mencari kesalahan, ternyata langkah pertama adalah menjelaskan argumen penulis dengan kata sendiri. Editor disebut hanya sebagai pihak yang terbantu.", "ev": "before anything else we should set out, in our own words, what the authors are arguing" },
+            { "q": "The students agree that the article is valuable because it", "key": "C", "options": [["A", "raises a question that has not been asked before."], ["B", "reports an unusually strong effect."], ["C", "deals with a setting that has been neglected."]], "ex": "Penelitian sebelumnya hampir semua di kota besar, sedangkan artikel ini tentang sekolah desa. Naomi menyebut pertanyaannya tidak baru dan efeknya kecil.", "ev": "These are village schools, where the journey's a completely different experience. Nobody's really looked at that" },
+            { "q": "Which problem with the sample will they present as the most serious?", "key": "A", "options": [["A", "The families chose to take part."], ["B", "Too few schools were involved."], ["C", "The number of children was too small."]], "ex": "Mereka sepakat mendahulukan masalah keluarga yang mendaftar sendiri karena bisa membuat hasil bias. Hanya dua sekolah dianggap kurang serius, dan jumlah anak dinilai cukup.", "ev": "What bothers me far more is that the families put themselves forward" },
+            { "q": "Regarding the concentration test, they decide to ask the authors to", "key": "B", "options": [["A", "use a more widely accepted test."], ["B", "make a more restricted claim."], ["C", "supply results from later in the day."]], "ex": "Daniel mengusulkan agar klaim dibatasi pada awal hari dan Naomi setuju. Meminta hasil siang hari ditolak karena datanya tidak mungkin dikumpulkan lagi.", "ev": "It'd be more realistic to ask them to limit what they say" },
+            { "q": "What does Naomi advise Daniel to do with his comment on the statistics?", "key": "C", "options": [["A", "leave it out of the report"], ["B", "check that it is accurate"], ["C", "express it as a suggestion"]], "ex": "Naomi menyarankan kalimat seperti 'might like to consider' agar menjadi saran, bukan serangan. Ia menolak menghapusnya dan mengakui isinya benar.", "ev": "Then it's advice rather than an attack" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What criticism do the students make of each part of the article? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "It relies on old sources."],
+            ["B", "It is longer than necessary."],
+            ["C", "It is inconsistent with another part."],
+            ["D", "It could mislead people."],
+            ["E", "It leaves out important information."],
+            ["F", "It is difficult to follow."],
+            ["G", "It should be placed elsewhere."]
+          ],
+          "items": [
+            { "q": "title", "key": "D", "ex": "Yang diukur adalah perhatian, bukan kecerdasan, sehingga judul itu bisa membuat jurnalis salah paham.", "ev": "A journalist who saw that would get entirely the wrong idea" },
+            { "q": "literature review", "key": "B", "ex": "Enam halaman dianggap berlebihan karena cukup dua. Sumbernya justru mutakhir, jadi A salah.", "ev": "It just goes on and on. Six pages! They could have covered it in two" },
+            { "q": "method section", "key": "E", "ex": "Jarak jalan kaki anak dan orang yang mengawasi tes tidak disebutkan. Bagian ini dipuji jelas, jadi F salah.", "ev": "There's nothing about how far the children walked, or who was in the room during the test" },
+            { "q": "results table", "key": "C", "ex": "Tabel menunjukkan 30 anak berhenti, sedangkan abstrak menyebut 15, jadi keduanya bertentangan.", "ev": "it shows thirty children dropping out of the study, whereas in the abstract it's fifteen" },
+            { "q": "paragraph on limitations", "key": "G", "ex": "Isinya jujur dan ringkas, tetapi letaknya di lampiran padahal seharusnya di bagian pembahasan.", "ev": "It's tucked away in the appendix, where nobody will ever look. It belongs in the discussion" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Glacial lakes: formation, records and risks",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. Last week we looked at how ice carves a landscape. Today I want to turn to what's left behind when the ice retreats, and that is very often water. Glacial lakes are growing, in both number and size, in most of the world's high mountain ranges. I'll talk about how they form, what we can learn from them, and why some of them are dangerous."],
+        ["Lecturer", "Let's begin with formation. The simplest type sits in a basin that the ice itself has dug. A small glacier high on a mountainside tends to rotate as it moves, and it grinds out a hollow rather like the seat of an armchair. When the ice has gone, water collects behind the raised front edge. Because that barrier is bedrock, these lakes are generally stable, and we needn't worry about them. The second type is held back by moraine, that is, the rubble a glacier pushes ahead of itself and abandons when it shrinks. A moraine may look solid, but it's a loose heap of boulders, gravel and sand, and hidden inside there may be a core of ice, which slowly melts and weakens the whole structure. In the third type, the glacier itself is the dam, typically because it blocks the mouth of a side valley. Lakes like that can fill and empty again and again, sometimes every year."],
+        ["Lecturer", "Now, if you've seen photographs, the first thing you'll have noticed is the colour, that extraordinary milky turquoise. It isn't caused by algae, as it might be in a lowland lake, and it isn't copper, which is another popular theory. It's produced by what we call rock flour. These are particles which the ice has ground so fine that they stay suspended in the water, and scatter mainly blue and green light back to your eyes."],
+        ["Lecturer", "The material that does sink to the bottom is remarkably useful. In summer, streams are powerful, and they wash in pale, fairly coarse silt. In winter, the surface freezes, the water beneath becomes perfectly still, and only then can the finest clay settle, forming a thin dark band. So one pale layer and one dark layer make one year. By counting these pairs, much as you'd count the rings of a tree, researchers in Scandinavia have been able to date the retreat of the ice sheet over thousands of years. The thickness is informative as well. An unusually thick summer layer generally points to a warm summer, with a great deal of melting."],
+        ["Lecturer", "Let's move on to the hazards. When a natural dam fails, a lake may empty within hours. The most spectacular examples happened at the end of the last ice age, in North America. A tongue of ice blocked a river valley and created Lake Missoula, which held more water than Lake Ontario does today. Each time the ice gave way, a flood swept across what's now eastern Washington, stripping away the soil and cutting deep channels into the rock underneath. When the geologist J Harlen Bretz proposed in the nineteen twenties that a gigantic flood was responsible for this landscape, most of his colleagues dismissed the idea, partly because he couldn't say where so much water had come from. It took decades for him to be proved right."],
+        ["Lecturer", "In our own time, the greatest concern is the moraine-dammed lakes of the Andes and the Himalayas. What sets off a flood there? Earthquakes and heavy rain can both do it, but the most common trigger is an avalanche. A mass of ice or rock drops into the lake, a wave spills over the dam, and the escaping water cuts down through that loose material with astonishing speed. In nineteen forty-one, a flood of this kind destroyed a large part of the city of Huaraz, in Peru. Since then, Peruvian engineers have become leaders in prevention, and they've lowered the level of dozens of lakes by cutting channels or boring tunnels. In parts of the Himalayas, where it's hard to bring in heavy machinery, some lakes have been lowered with siphons. These are simply long pipes that carry water up and over the dam without the need for a pump."],
+        ["Lecturer", "Not every lake can be drained, of course, so we also have to keep watch. Ordinary satellite images are excellent for measuring how fast a lake is growing. The trouble is that the danger is often greatest in the rainy season, and that's exactly when the view is blocked by cloud. For that reason, researchers are making increasing use of radar, which isn't affected. And finally, there are alarms in the valleys below. Experience shows that installing them is the easy part. The schemes that last are those in which local people are trained, and paid, to look after the equipment. We'll examine one of those schemes in detail next week."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Glacial lakes",
+          "limit": 1,
+          "items": [
+            { "q": "Lakes in hollows dug by ice: usually safe, as the barrier consists of ____", "key": "bedrock", "alt": ["rock"], "ex": "Danau jenis pertama stabil karena penghalangnya batuan dasar, berbeda dari morain yang hanya tumpukan lepas.", "ev": "Because that barrier is bedrock, these lakes are generally stable" },
+            { "q": "Lakes behind moraine: the dam may conceal a core of ____", "key": "ice", "ex": "Di dalam morain mungkin ada inti es yang perlahan mencair dan melemahkan bendungan.", "ev": "hidden inside there may be a core of ice" },
+            { "q": "The colour of the water is caused by rock ____", "key": "flour", "ex": "Istilahnya 'rock flour', yaitu partikel yang digiling sangat halus oleh es. Alga dan tembaga secara tegas ditolak.", "ev": "It's produced by what we call rock flour" },
+            { "q": "In winter a dark layer of ____ is deposited on the lake bed", "key": "clay", "ex": "Lapisan gelap musim dingin terbentuk dari lempung halus; lanau pucat (silt) terbawa pada musim panas.", "ev": "only then can the finest clay settle, forming a thin dark band" },
+            { "q": "A thick summer layer is evidence of a ____ summer", "key": "warm", "ex": "Lapisan musim panas yang tebal menunjukkan musim panas yang hangat dengan banyak pencairan.", "ev": "An unusually thick summer layer generally points to a warm summer" },
+            { "q": "Lake Missoula: repeated floods removed the ____ from a wide area", "key": "soil", "ex": "Banjir mengikis lapisan tanah ('stripping away the soil') lalu membentuk alur di batuan di bawahnya.", "ev": "stripping away the soil and cutting deep channels into the rock underneath" },
+            { "q": "Bretz's theory was rejected partly because he could not explain where all the ____ had come from", "key": "water", "ex": "Rekan-rekannya menolak gagasan itu antara lain karena ia tidak bisa mengatakan dari mana asal air sebanyak itu.", "ev": "he couldn't say where so much water had come from" },
+            { "q": "The most frequent cause of present-day floods is an ____", "key": "avalanche", "ex": "Pemicu paling umum adalah longsoran es atau batu ke dalam danau. Gempa dan hujan lebat juga bisa, tetapi tidak sesering itu.", "ev": "the most common trigger is an avalanche" },
+            { "q": "In parts of the Himalayas, lakes have been lowered by means of ____", "key": "siphons", "alt": ["siphon", "syphons", "syphon", "pipes"], "ex": "Karena alat berat sulit dibawa, digunakan sifon, yaitu pipa panjang yang mengalirkan air tanpa pompa. Terowongan dan saluran adalah cara di Peru.", "ev": "some lakes have been lowered with siphons" },
+            { "q": "Radar is useful because it is not affected by ____", "key": "cloud", "alt": ["clouds"], "ex": "Citra satelit biasa terhalang awan pada musim hujan, sedangkan radar tidak terpengaruh.", "ev": "that's exactly when the view is blocked by cloud" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Cork: The Bark That Grows Back",
+      "topic": "environment",
+      "paragraphs": [
+        "Most people meet cork only for the few seconds it takes to open a bottle, and few could say exactly what it is. The material is bark: specifically, the outer bark of the cork oak, Quercus suber, an evergreen tree native to south-western Europe and north-west Africa. Many trees develop a corky layer, but in this species it grows exceptionally thick and, crucially, it can be removed without killing the tree, which responds by producing more. The explanation usually offered for this unusual coat is fire. In the hot, dry summers of the western Mediterranean, blazes are frequent, and a cork oak whose leaves have been burnt away can put out fresh shoots from branches protected beneath the bark, while many neighbouring species must start again from seed or from the root.",
+        "The structure that makes the material so useful was first glimpsed in the seventeenth century, when the English scientist Robert Hooke placed a thin slice under a microscope and saw rows of tiny empty compartments. He called them cells, a term that biology has kept. A cubic centimetre of cork contains tens of millions of them, each sealed and filled with gas, so that most of the volume of a piece of cork is effectively air. The cell walls contain a waxy substance, suberin, which keeps out water and most gases. The structure also explains a peculiar mechanical property. Squeeze a rubber stopper from above and it bulges at the sides, jamming in the neck of the bottle; cork barely widens at all, so it can be pushed into a narrow opening, where it will press outwards against the glass for decades.",
+        "Harvesting calls for patience. A tree must be about twenty-five years old before its bark is stripped for the first time, and the law in Portugal, the leading producer, then requires an interval of at least nine years before the next stripping. The first two harvests yield an irregular material that is too rough for stoppers, and is ground up instead for products such as flooring. Only from the third, when the tree is past forty, is the bark smooth enough for bottles. A farmer who plants cork oaks is therefore working largely for his grandchildren, although a healthy tree may go on being harvested for a century and a half.",
+        "The work is done between May and August, when the tree is growing actively and the bark comes away easily. No machine has fully matched the skill of an experienced worker with an axe, who must cut deep enough to free the bark but not so deep as to wound the living layer underneath, since damage there may prevent cork from forming properly at that point again. The bark is levered off in long, curved planks, and a number is painted on the bare trunk to record the year. The planks are stacked outdoors for some months and then boiled, which cleans them, makes them more flexible and allows them to be flattened. Once they have been sorted by thickness and quality, the best are cut into strips, from which stoppers are punched. Almost nothing is thrown away: the strips, now full of holes, are ground into granules, and even the dust is burnt to heat the factory's boilers.",
+        "The open woodland in which the trees grow, known in Portugal as montado, is neither wild forest nor conventional farmland. The oaks are widely spaced, and between them farmers graze livestock, grow cereals or gather mushrooms and honey. The arrangement has existed for centuries, and it supports a remarkable variety of plants, as well as birds of prey and, in a few areas, the rare Iberian lynx. The roots of the oaks hold thin soils in place in regions threatened by desertification. None of this would survive for long if the trees did not pay their way, however, and for many owners it is bark, rather than meat or grain, that keeps the land in use.",
+        "For that reason the wine industry's change of heart at the end of the twentieth century caused alarm. A small proportion of natural corks contained a compound known as TCA, which gives wine a musty smell, and producers who were tired of complaints began turning to plastic stoppers and aluminium screw caps, notably in Australia and New Zealand. Cork makers, who had been slow to take the criticism seriously, responded with heavy investment in cleaning and testing, and the fault has become far less common. They also stressed the environmental case for a product harvested without felling a single tree. Cork has recovered much of the lost ground, particularly for expensive wines, although screw caps are now firmly established.",
+        "Meanwhile, manufacturers have been looking beyond the bottle. Because it is light, springy, slow to burn and a poor conductor of heat, cork has been used to protect parts of spacecraft from extreme temperatures, and architects have covered whole buildings with it. Blocks for insulation can be made without added glue, since hot steam causes the granules to release a natural resin that binds them together. Stoppers still account for most of the industry's income, but they use only a minority of the bark, so new markets matter. The greater worry now is the tree itself. Longer droughts have weakened many stands of oak, and since nobody who plants one today will see a good return for decades, persuading landowners to replace the old trees is far from easy."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "The cork oak is the only tree that has a layer of cork.", "key": "FALSE", "ex": "Teks menyatakan banyak pohon memiliki lapisan gabus; yang istimewa dari spesies ini adalah ketebalannya.", "ev": "Many trees develop a corky layer, but in this species it grows exceptionally thick" },
+            { "q": "After losing its leaves in a fire, a cork oak is able to grow again from its branches.", "key": "TRUE", "ex": "Tunas baru dapat muncul dari cabang yang terlindung kulit kayu, sedangkan banyak spesies lain harus mulai dari biji atau akar.", "ev": "a cork oak whose leaves have been burnt away can put out fresh shoots from branches protected beneath the bark" },
+            { "q": "Robert Hooke studied cork because he hoped to improve the design of bottle stoppers.", "key": "NOT GIVEN", "ex": "Teks hanya menceritakan apa yang dilihat Hooke lewat mikroskop, bukan alasan ia meneliti gabus.", "ev": "the English scientist Robert Hooke placed a thin slice under a microscope" },
+            { "q": "When pressed from above, cork spreads sideways less than rubber does.", "key": "TRUE", "ex": "Karet menggembung ke samping, sedangkan gabus hampir tidak melebar.", "ev": "Squeeze a rubber stopper from above and it bulges at the sides ... cork barely widens at all" },
+            { "q": "Bark from a tree's second harvest is suitable for making bottle stoppers.", "key": "FALSE", "ex": "Dua panen pertama terlalu kasar untuk sumbat; baru panen ketiga yang cukup halus.", "ev": "The first two harvests yield an irregular material that is too rough for stoppers" },
+            { "q": "The amount of bark obtained from a tree falls after its hundredth year.", "key": "NOT GIVEN", "ex": "Teks menyebut pohon sehat bisa dipanen selama satu setengah abad, tetapi tidak membahas perubahan jumlah hasilnya.", "ev": "a healthy tree may go on being harvested for a century and a half" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "From tree to stopper",
+          "limit": 1,
+          "items": [
+            { "q": "A skilled worker cuts the bark with an ____.", "key": "axe", "ex": "Pemotongan dilakukan pekerja berpengalaman dengan kapak; belum ada mesin yang sepenuhnya menyamai keterampilan itu.", "ev": "the skill of an experienced worker with an axe" },
+            { "q": "The year of the harvest is shown by a ____ painted on the trunk.", "key": "number", "ex": "Angka dicat pada batang yang terbuka untuk mencatat tahun panen.", "ev": "a number is painted on the bare trunk to record the year" },
+            { "q": "After being left outdoors, the planks are ____ to clean them and make them easier to bend.", "key": "boiled", "ex": "Papan ditumpuk di luar beberapa bulan lalu direbus agar bersih dan lentur. 'Easier to bend' memparafrase 'more flexible'.", "ev": "then boiled, which cleans them, makes them more flexible" },
+            { "q": "Once stoppers have been cut out, the remaining strips are ground up, and ____ is used as fuel.", "key": "dust", "ex": "Bahkan debunya dibakar untuk memanaskan ketel pabrik, jadi dipakai sebagai bahan bakar.", "ev": "even the dust is burnt to heat the factory's boilers" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Which uncommon mammal is found in some cork oak woodlands?", "key": "Iberian lynx", "alt": ["lynx", "the lynx"], "ex": "Lynx Iberia yang langka disebut hidup di beberapa daerah montado; burung pemangsa bukan mamalia.", "ev": "in a few areas, the rare Iberian lynx" },
+            { "q": "What do the roots of cork oaks prevent from being lost in dry regions?", "key": "thin soils", "alt": ["soils", "soil", "thin soil"], "ex": "Akar pohon menahan lapisan tanah tipis di wilayah yang terancam menjadi gurun.", "ev": "The roots of the oaks hold thin soils in place" },
+            { "q": "What natural substance holds the granules together in blocks of insulation?", "key": "resin", "alt": ["natural resin", "a resin"], "ex": "Uap panas membuat butiran gabus mengeluarkan resin alami yang mengikatnya, sehingga lem tidak diperlukan.", "ev": "hot steam causes the granules to release a natural resin that binds them together" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Forty Days: A History of Quarantine",
+      "topic": "society-culture",
+      "paragraphs": [
+        "In July 1377 the council of Ragusa, the Adriatic port now called Dubrovnik, passed a law that would have seemed strange a generation earlier. Anyone arriving from a place where plague was present was to spend a month in isolation nearby before entering the town. Bubonic plague had reached Europe thirty years before, and earlier responses had consisted mostly of shutting the gates or expelling the sick. Ragusa, however, lived by trade, and could afford neither to let the disease in nor to keep merchants out. What was novel about its solution was that it applied to travellers who appeared perfectly well. Without any knowledge of bacteria, the councillors had grasped that a person might carry an illness before showing it, and that time alone would reveal the truth.",
+        "The period was later lengthened to forty days, and it is from the Italian word for forty, quaranta, that the modern term derives. Why this number was chosen is not certain. Some historians point to medical theory inherited from the ancient Greeks, according to which an acute illness would declare itself within forty days; others stress the religious associations of the figure, which recurs in accounts of fasting and purification. A purely practical motive is also possible, since a month may simply have been judged too short. What can be said is that forty days is far longer than plague actually requires, as symptoms generally appear within about a week. The additional weeks were miserable for those detained, but they left a generous margin for error.",
+        "It was Venice that turned an emergency measure into an institution. In 1423 the republic set up a permanent hospital for plague victims on an island in its lagoon, and later in the century it opened a second for those who were merely under suspicion. Such places became known as lazarettos, and the model was copied in Genoa, Marseille and beyond. A lazaretto was as much a warehouse as a hospital. Cargo was believed to hold infection, so bales of wool and cotton were opened and aired for weeks, while letters were held over smoke or dipped in vinegar. Behind all this stood a body of health officials, and ships were expected to carry certificates stating whether their last port had been free of disease. Information, in other words, became as important as walls.",
+        "Isolation was not always imposed by the state. When plague broke out in the English village of Eyam in 1665, apparently brought by fleas in a parcel of cloth from London, the inhabitants were persuaded by their clergymen to stay within agreed boundaries so that the surrounding district might be spared. Food was left at marked points by people from outside, who collected coins that had been placed in vinegar or running water. The outbreak lasted for more than a year and killed a large part of the population, but it did not spread to neighbouring communities. The story is usually told as one of pure self-sacrifice. Some recent historians are more cautious, noting that several wealthier families left at the start, and that the poorer villagers had few other places to go.",
+        "By the nineteenth century the whole practice was under attack. Cholera had moved along the trade routes into Europe in spite of soldiers posted at the frontiers, and many doctors concluded that it arose not from contact but from foul air in filthy streets; on that view, money was better spent on drains than on detention. Merchants, for whom every idle ship meant a loss, were happy to agree. Nor were the rules applied evenly. The better-off could often pay for comfortable rooms, while poorer passengers were confined in crowded sheds, where a healthy person might well catch the very illness that the stay was intended to prevent.",
+        "Governments continued to go their own way, so that a captain might face a delay of ten days in one port and none in the next. In 1851 delegates from twelve states met in Paris to agree on common rules. The first International Sanitary Conference achieved little, as did several of those that followed, because the participants could not agree on how diseases travelled. Only when laboratory research had identified the organisms responsible for cholera and plague, in the 1880s and 1890s, did effective treaties begin to emerge. Detention could now be matched to the known development of each disease and, in many cases, replaced by inspection. The meetings themselves had a lasting effect, for the habit of exchanging information that they created led eventually to the international health bodies of the twentieth century.",
+        "After the Second World War, antibiotics and vaccines encouraged the belief that quarantine belonged in the history books. The most celebrated detainees of that era were the first astronauts to walk on the Moon, who were sealed off on their return in case they had carried home some unknown organism. Then in 2003 SARS, a new respiratory disease for which there was neither vaccine nor cure, was brought under control largely by tracing and isolating those who had been exposed, and in 2020 whole populations were asked to remain at home. The dilemmas that emerged would have been familiar in Ragusa: how long is long enough, who should bear the cost, and how far people may be restricted because of a danger that they may not even carry. The techniques have changed; the bargain between safety and freedom has not."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Reading Passage 2 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            ["i", "Scientific discovery opens the way to cooperation"],
+            ["ii", "A period whose length is hard to explain"],
+            ["iii", "Opposition from medicine and business"],
+            ["iv", "How the public learned to treat the sick"],
+            ["v", "An old remedy returns with its old problems"],
+            ["vi", "A compromise required by commerce"],
+            ["vii", "The disease that ended the practice"],
+            ["viii", "Temporary action becomes an organised system"],
+            ["ix", "A local decision open to more than one interpretation"],
+            ["x", "Why wealthy travellers were feared most"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "vi", "ex": "Ragusa hidup dari perdagangan sehingga tidak bisa menolak pedagang maupun membiarkan wabah masuk; isolasi menjadi jalan tengahnya.", "ev": "could afford neither to let the disease in nor to keep merchants out" },
+            { "q": "Paragraph B", "key": "ii", "ex": "Paragraf ini membahas beberapa kemungkinan alasan angka empat puluh dan menegaskan bahwa alasannya tidak pasti.", "ev": "Why this number was chosen is not certain" },
+            { "q": "Paragraph C", "key": "viii", "ex": "Venesia mengubah tindakan darurat menjadi lembaga tetap dengan rumah sakit, pejabat, dan sertifikat.", "ev": "It was Venice that turned an emergency measure into an institution" },
+            { "q": "Paragraph D", "key": "ix", "ex": "Warga Eyam mengisolasi diri tanpa perintah negara, dan sejarawan menafsirkan kisah itu secara berbeda.", "ev": "The story is usually told as one of pure self-sacrifice. Some recent historians are more cautious" },
+            { "q": "Paragraph E", "key": "iii", "ex": "Dokter menilai uang lebih baik untuk saluran air dan pedagang rugi bila kapal menganggur. Judul x keliru karena orang kaya justru diperlakukan lebih baik.", "ev": "Merchants, for whom every idle ship meant a loss, were happy to agree" },
+            { "q": "Paragraph F", "key": "i", "ex": "Perjanjian yang efektif baru muncul setelah laboratorium menemukan organisme penyebab kolera dan pes.", "ev": "Only when laboratory research had identified the organisms responsible for cholera and plague, in the 1880s and 1890s, did effective treaties begin to emerge" },
+            { "q": "Paragraph G", "key": "v", "ex": "Karantina kembali dipakai saat SARS dan 2020, dan dilemanya sama seperti di Ragusa. Judul vii salah karena praktik ini tidak berakhir.", "ev": "The dilemmas that emerged would have been familiar in Ragusa" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What was original about the law passed in Ragusa?", "key": "B", "options": [["A", "It punished people who concealed an illness."], ["B", "It affected people who had no signs of disease."], ["C", "It prevented foreign merchants from landing."], ["D", "It was based on a new theory of bacteria."]], "ex": "Yang baru adalah penerapannya pada pelancong yang tampak sehat. Pengetahuan tentang bakteri justru belum ada, dan pedagang tetap diterima.", "ev": "What was novel about its solution was that it applied to travellers who appeared perfectly well" },
+            { "q": "According to the writer, a stay of forty days", "key": "C", "options": [["A", "was recommended by religious authorities."], ["B", "was reduced when symptoms became better understood."], ["C", "was longer than the nature of plague made necessary."], ["D", "was found by experience to be too short."]], "ex": "Gejala pes umumnya muncul sekitar seminggu, jadi empat puluh hari jauh melebihi kebutuhan. Yang mungkin dianggap terlalu pendek adalah satu bulan, bukan empat puluh hari.", "ev": "forty days is far longer than plague actually requires" },
+            { "q": "What point does the writer make about nineteenth-century detention?", "key": "D", "options": [["A", "It was paid for mainly by merchants."], ["B", "It was successful in keeping cholera out of Europe."], ["C", "It treated all classes of passenger in the same way."], ["D", "It could expose healthy people to infection."]], "ex": "Penumpang miskin ditempatkan di bangsal sesak sehingga orang sehat bisa tertular. Kolera tetap masuk Eropa dan perlakuannya tidak merata.", "ev": "a healthy person might well catch the very illness that the stay was intended to prevent" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Inside a lazaretto",
+          "limit": 1,
+          "items": [
+            { "q": "Because goods were thought to harbour disease, bales of wool and cotton were unpacked and ____ for several weeks.", "key": "aired", "ex": "Bal wol dan katun dibuka lalu diangin-anginkan ('aired') selama berminggu-minggu.", "ev": "bales of wool and cotton were opened and aired for weeks" },
+            { "q": "Letters were treated with smoke or with ____ before being passed on.", "key": "vinegar", "ex": "Surat diasapi atau dicelupkan ke dalam cuka.", "ev": "letters were held over smoke or dipped in vinegar" },
+            { "q": "Ships were required to have ____ describing the state of health at their previous port.", "key": "certificates", "ex": "Kapal diharapkan membawa sertifikat yang menyatakan apakah pelabuhan terakhirnya bebas penyakit.", "ev": "ships were expected to carry certificates stating whether their last port had been free of disease" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Does Your Language Think for You?",
+      "topic": "academic-discussion",
+      "paragraphs": [
+        "In the 1930s Benjamin Lee Whorf, an American fire-prevention engineer who studied languages in his spare time, began to argue that the grammar of a language shapes the way its speakers perceive reality. The Hopi of Arizona, he claimed, had no words or constructions that referred directly to time, and therefore inhabited a mental world quite unlike that of Europeans. The idea was irresistible. It seemed to show that every language was a separate universe, and it spread from lecture halls into novels, management courses and political campaigns. It also turned out, in its original form, to be wrong. When the linguist Ekkehart Malotki published a detailed study of Hopi in the 1980s, he was able to fill hundreds of pages with the ways in which its speakers talk about time.",
+        "The collapse of the strong claim produced a reaction as extreme as the claim itself. For several decades many linguists treated any suggestion that language affects thought as the mark of an amateur. There were sound reasons for suspicion. Babies who cannot yet speak distinguish small quantities and expect hidden objects to go on existing; people who lose the power of speech after a brain injury may still play chess or plan a journey; and all of us have had the experience of knowing what we mean while failing to find the words. Thought, plainly, does not consist of sentences. But to show that thinking is possible without language is not to show that language leaves thinking untouched, and it was here, I believe, that the critics moved too fast.",
+        "The revival of the question owes much to better experiments. Russian has two basic words for blue, one for lighter and one for darker shades, and its speakers must choose between them just as English speakers choose between red and pink. In a study published in 2007, volunteers were shown a blue square and asked which of two others matched it. Russian speakers were quicker when the two candidates fell on different sides of their language's boundary; English speakers showed no such advantage. More revealing still, the benefit vanished when the Russians had to rehearse a string of numbers silently as they worked, but not when they were given a comparable task involving visual memory. Words, it appears, were taking part in the judgement while it was being made, rather than having permanently altered the eye.",
+        "A more dramatic case concerns space. Speakers of Guugu Yimithirr, an Aboriginal language of northern Queensland, traditionally do without everyday words for left and right. They say instead that a cup is to the north of a plate, or that there is an ant beside someone's western foot. To speak in this way, one must know at every moment which way one is facing, indoors or out, and Stephen Levinson and his colleagues found that such speakers do indeed keep track of direction with an accuracy that astonishes visitors. When they are shown a row of objects on one table, turned round, and asked to lay out the same row on another, they tend to preserve its compass order, and not the order as it looked from where they stood.",
+        "Does this prove that vocabulary created the skill? Not by itself. Sceptics have pointed out that people living in small communities in open country have every reason to attend to landmarks, whatever words they use, and that the language may simply reflect a habit formed by the environment. The objection is a fair one, but it draws too sharp a line. A child growing up in such a community is not consulted about whether direction matters; she is corrected, dozens of times a day, until it does. Whatever first gave rise to the convention, language is the means by which it is drilled into each new generation. To ask whether surroundings or vocabulary are responsible is rather like asking whether a path is made by the walkers who use it or by the map that sends them there.",
+        "What, then, should we make of the headlines that appear whenever a study of this kind is published? One announces that speakers of certain languages save more money because of their verb tenses; another, that a people without a word for some emotion cannot feel it. Such reports confuse three quite different things: what a language allows its speakers to say, what it obliges them to say, and what they are able to think. As Roman Jakobson observed, languages differ essentially in what they must convey, not in what they may. English lets me mention my neighbour without revealing whether the person is a man or a woman; in French or German I can scarcely avoid it. The absence of a word is rarely of much consequence, since it can be borrowed or explained. A compulsory distinction is another matter, because it has to be attended to all day long.",
+        "The psychologist Dan Slobin has coined a phrase that captures this more modest version of the theory: thinking for speaking. As we prepare to talk, we sort experience into the categories that our language will demand, and a lifetime of such sorting leaves habits behind. Habits are not walls. They can be suspended in a laboratory by a string of silent numbers, and extended by learning another language, which many bilinguals describe as gaining a second set of things to notice. Nobody is imprisoned by a mother tongue. Yet it would be odd if the tool we use more than any other left no mark on the hand that holds it. The interesting question is no longer whether language influences thought, but where, how strongly and for how long."
+      ],
+      "groups": [
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Whorf's theory, as he first presented it, has been shown to be mistaken.", "key": "YES", "ex": "Penulis menyatakan bahwa dalam bentuk aslinya gagasan itu terbukti salah, dengan studi Malotki sebagai bukti.", "ev": "It also turned out, in its original form, to be wrong" },
+            { "q": "The linguists who doubted that language affects thought had no good grounds for their doubts.", "key": "NO", "ex": "Penulis justru mengakui ada alasan yang kuat untuk curiga, misalnya kemampuan bayi dan pasien yang kehilangan bicara.", "ev": "There were sound reasons for suspicion" },
+            { "q": "People who lose the power of speech find planning harder than they did before their injury.", "key": "NOT GIVEN", "ex": "Penulis hanya mengatakan mereka mungkin masih bisa bermain catur atau merencanakan perjalanan, tanpa membandingkan tingkat kesulitannya dengan sebelumnya.", "ev": "people who lose the power of speech after a brain injury may still play chess or plan a journey" },
+            { "q": "Whorf's critics drew a conclusion that went beyond their evidence.", "key": "YES", "ex": "Bahwa berpikir bisa tanpa bahasa tidak membuktikan bahasa tidak berpengaruh; menurut penulis para pengkritik melangkah terlalu cepat.", "ev": "it was here, I believe, that the critics moved too fast" },
+            { "q": "When a language lacks a particular word, its speakers are at a serious disadvantage.", "key": "NO", "ex": "Penulis berpendapat ketiadaan satu kata jarang berdampak besar karena kata itu bisa dipinjam atau dijelaskan.", "ev": "The absence of a word is rarely of much consequence, since it can be borrowed or explained" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer conclude from the effect of silent numbers on the Russian volunteers?", "key": "B", "options": [["A", "Russian speakers are able to see more shades of blue than others."], ["B", "Language was being used at the moment the colours were compared."], ["C", "Visual memory is easily disturbed by a second task."], ["D", "Learning colour words brings about a lasting change in vision."]], "ex": "Keunggulan hilang saat kapasitas verbal dipakai menghafal angka, jadi kata berperan saat penilaian berlangsung. D ditolak langsung oleh 'rather than having permanently altered the eye'.", "ev": "Words, it appears, were taking part in the judgement while it was being made" },
+            { "q": "The experiment with two tables showed that speakers of Guugu Yimithirr", "key": "D", "options": [["A", "had difficulty in remembering a row of objects."], ["B", "were confused by being turned round."], ["C", "arranged objects according to their size."], ["D", "relied on fixed directions, not on their own viewpoint."]], "ex": "Mereka mempertahankan urutan menurut arah mata angin, bukan urutan seperti yang terlihat dari posisi tubuh.", "ev": "they tend to preserve its compass order, and not the order as it looked from where they stood" },
+            { "q": "The writer refers to a path and a map in order to suggest that", "key": "A", "options": [["A", "two possible causes cannot usefully be separated."], ["B", "the environment matters more than vocabulary."], ["C", "children learn directions by exploring their surroundings."], ["D", "sceptics have misunderstood how communities live."]], "ex": "Perbandingan itu menunjukkan lingkungan dan kosakata saling menguatkan, sehingga memilih salah satu tidak bermakna. Keberatan para skeptis disebut wajar, hanya terlalu memisahkan keduanya.", "ev": "The objection is a fair one, but it draws too sharp a line" },
+            { "q": "The example of the writer's neighbour is used to illustrate the fact that", "key": "C", "options": [["A", "some ideas cannot be translated from one language to another."], ["B", "English is less precise than it used to be."], ["C", "certain languages force speakers to supply particular details."], ["D", "newspapers often misreport research into language."]], "ex": "Dalam bahasa Prancis atau Jerman jenis kelamin tetangga hampir pasti harus disebut, sedangkan dalam bahasa Inggris tidak. Ini contoh hal yang diwajibkan suatu bahasa.", "ev": "in French or German I can scarcely avoid it" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A–F. There is one more researcher or group than you need.",
+          "options": [
+            ["A", "Benjamin Lee Whorf"],
+            ["B", "Ekkehart Malotki"],
+            ["C", "Stephen Levinson"],
+            ["D", "Roman Jakobson"],
+            ["E", "Dan Slobin"],
+            ["F", "the authors of the 2007 colour study"]
+          ],
+          "items": [
+            { "q": "The main contrast between languages lies in the information that they make compulsory.", "key": "D", "ex": "Jakobson menyatakan bahasa berbeda terutama dalam apa yang harus disampaikan, bukan yang boleh disampaikan.", "ev": "As Roman Jakobson observed, languages differ essentially in what they must convey, not in what they may" },
+            { "q": "The speakers of one language had no direct means of expressing a basic concept.", "key": "A", "ex": "Whorf mengklaim bahasa Hopi tidak punya kata atau konstruksi tentang waktu. Malotki justru membuktikan sebaliknya.", "ev": "The Hopi of Arizona, he claimed, had no words or constructions that referred directly to time" },
+            { "q": "People organise what they have experienced in readiness for putting it into words.", "key": "E", "ex": "Ini isi konsep Slobin 'thinking for speaking': pengalaman dipilah menurut kategori yang dituntut bahasa saat bersiap bicara.", "ev": "As we prepare to talk, we sort experience into the categories that our language will demand" },
+            { "q": "A language is rich in expressions that it had been said to lack.", "key": "B", "ex": "Malotki mengisi ratusan halaman dengan cara penutur Hopi membicarakan waktu, padahal sebelumnya diklaim tidak ada.", "ev": "he was able to fill hundreds of pages with the ways in which its speakers talk about time" },
+            { "q": "Members of one community are exceptionally aware of the way they are facing.", "key": "C", "ex": "Levinson dan rekan menemukan penutur Guugu Yimithirr melacak arah dengan ketepatan yang mengagumkan.", "ev": "such speakers do indeed keep track of direction with an accuracy that astonishes visitors" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Geothermal power generation",
+      "prompt": "The diagram below shows how electricity is produced in a geothermal power station.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "process",
+        "title": "Producing electricity from geothermal energy",
+        "steps": [
+          "Hot rock heats water in an underground reservoir to over 200 °C",
+          "Production well brings the hot water and steam to the surface",
+          "Separator divides the steam from the hot water",
+          "Steam turns the blades of a turbine",
+          "Turbine drives a generator, which produces electricity",
+          "Transformer raises the voltage; power lines carry electricity to homes",
+          "Used steam is cooled in a condenser and becomes water",
+          "Injection well returns the water to the reservoir"
+        ],
+        "cyclical": true
+      },
+      "sampleAnswer": "The diagram illustrates how heat from beneath the Earth's surface is used to generate electricity.\n\nOverall, the process consists of eight stages, which begin and end underground. It is cyclical, since the water that carries the heat is eventually returned to its source and can be used again.\n\nIn the first phase, water held in an underground reservoir is heated by hot rock to a temperature of more than 200 °C. This mixture of hot water and steam is then brought to the surface through a production well. Once there, it passes into a separator, where the steam is divided from the water.\n\nThe next phase takes place in the power station itself. The steam is directed at the blades of a turbine, causing them to turn, and the turbine in turn drives a generator, which produces electricity. Before this can be distributed, its voltage is raised by a transformer, after which power lines carry it to homes.\n\nMeanwhile, the steam that has passed through the turbine is not released. Instead, it is cooled in a condenser until it becomes water, and this is pumped down an injection well into the reservoir, where it is heated once more.",
+      "sampleNotes": "Task Achievement: ada overview yang menyebut jumlah tahap dan sifat siklus, lalu semua tahap dilaporkan tanpa tambahan opini. Coherence: tahap dikelompokkan menjadi bawah tanah, pembangkit, dan pengembalian air dengan penanda seperti 'Once there' dan 'Meanwhile'. Lexical Resource: parafrase label diagram tepat ('directed at', 'distributed'). Grammar: kalimat pasif present simple dan klausa relatif dipakai konsisten serta akurat."
+    },
+    "task2": {
+      "title": "The decline of reading for pleasure",
+      "essayType": "Two-part question",
+      "prompt": "In many countries, people read fewer books for pleasure than previous generations did.\n\nWhy is this the case? What can be done to encourage people to read more?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Reading a novel on the bus or before bed was once an ordinary habit, but in many societies it has become a minority interest. In my view, this is chiefly the result of competition for people's attention, and it can be reversed only if books are made both easier to reach and more enjoyable to talk about.\n\nThe most obvious cause is the smartphone. A book demands several minutes of effort before it begins to reward the reader, whereas a video or a message offers something new every few seconds. After a tiring day, most people understandably choose the option that asks less of them. A second and less visible cause lies in education. In many schools, literature is taught mainly as material for examinations, so pupils learn to search a text for answers rather than to lose themselves in it. Having associated books with assessment for a decade, they feel little desire to open one once they have left the classroom.\n\nSince the causes are matters of habit, the remedies must be too. Schools could set aside fifteen minutes a day in which children read whatever they like, including comics and sports magazines, without being tested on it. What matters at this stage is pleasure rather than prestige. For adults, convenience is crucial. Libraries that lend audiobooks and e-books through an application allow people to enjoy stories on the same device that currently distracts them. Finally, reading should be made more sociable. A friend of mine who had not finished a book in years now reads one every month, simply because her colleagues meet over lunch to discuss it.\n\nIn conclusion, people have turned away from books because screens are less demanding and because school has made reading feel like work. By giving readers freedom of choice, easy access and good company, we can help the habit to return.",
+      "sampleNotes": "Task Response: kedua pertanyaan dijawab seimbang, posisi jelas sejak pembuka, dan setiap ide dikembangkan dengan alasan serta contoh. Coherence: satu paragraf sebab dan satu paragraf solusi, dihubungkan oleh kalimat jembatan 'Since the causes are matters of habit'. Lexical Resource: kolokasi alami seperti 'minority interest', 'lose themselves in it', 'pleasure rather than prestige'. Grammar: variasi klausa partisip, relatif, dan kondisional dengan kesalahan minimal."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your neighbourhood", "questions": ["How long have you lived in your neighbourhood?", "What do you like most about it?", "Do you know your neighbours well?", "Is there anything you would like to change about the area?"] },
+        { "topic": "Museums", "questions": ["Did you visit museums when you were a child?", "What kinds of museums are popular in your country?", "Do you prefer to visit a museum alone or with other people?", "Would you pay for a guide at a museum?"] },
+        { "topic": "Old things", "questions": ["Do you keep any old things at home?", "Have you ever bought something second-hand?", "Do you find it easy to throw things away?", "What object that you use now do you think people will find strange in the future?"] }
+      ],
+      "modelAnswer": "Do you know your neighbours well? — I know the family next door quite well, because we share a gate and we're always bumping into each other. As for the rest of the street, it's mostly a matter of waving and saying good morning.\n\nDo you prefer to visit a museum alone or with other people? — Alone, if I'm honest. I'm one of those annoying people who read every single label, and I hate feeling that somebody's waiting for me. Having said that, it's nice to meet a friend in the café afterwards and compare notes.\n\nDo you find it easy to throw things away? — Not really, no. I've still got tickets from concerts I went to ten years ago. They're worthless, but each one brings back a particular evening, so they've survived several house moves."
+    },
+    "part2": {
+      "promptText": "Describe a period in history that you find interesting.",
+      "points": ["what period it was", "how you learned about it", "what life was like at that time", "and explain why you find this period interesting"],
+      "modelAnswer": "I'd like to talk about the early days of the railways, so roughly the middle of the nineteenth century, when trains were spreading across Britain and then a good deal of the rest of the world.\n\nI came to it in a rather roundabout way. We did cover it at school, but it was all dates and names of engineers, and I'm afraid none of it stuck. Then a few years ago I stayed in a small town that had an old station, and there was a display of letters written by people who'd just taken their first train journey. I ended up reading every one of them, and I went home and ordered a couple of books.\n\nLife must have felt as if it was speeding up almost overnight. Before the railway, plenty of people hardly ever left the area where they'd been born. A trip that had taken two days by coach suddenly took a few hours. Fresh milk and fish could reach the cities, and ordinary families could spend a day at the seaside. At the same time, it wasn't all wonderful. The men who built the lines worked in terribly dangerous conditions, and some people had their homes knocked down to make room for the tracks.\n\nWhat fascinates me is how familiar people's reactions were. Some writers were thrilled, others were convinced that travelling so fast would be bad for the brain, and quite a few complained that peace and quiet had gone for ever. It's more or less what we say about smartphones and artificial intelligence. So whenever I start worrying that the world's changing too quickly, I think of those letters, and I find it oddly comforting that people have felt that way before and managed to adapt."
+    },
+    "part3": {
+      "topic": "History and how we learn about it",
+      "questions": ["Why do some people find history boring at school?", "Can films about the past teach people as much as books can?", "How important is it for a country to preserve its old buildings?", "Do people today take less interest in the past than previous generations did?", "Is it possible for history to be written without any bias?", "Can knowing about history really help governments to avoid mistakes?"],
+      "modelAnswer": "Can films about the past teach people as much as books can? — I'd say they teach different things. A film can give you a feeling for a period, the noise, the clothes, how dark the houses were, in a way that a page of text rarely does. The trouble is that a director has to tell a neat story in two hours, so characters get invented and awkward facts get left out. I think films are at their best as a starting point: they make you curious, and then you go to a book to find out what really happened.\n\nIs it possible for history to be written without any bias? — Completely without bias? Probably not. Even deciding which events are worth including is a kind of judgement, and we also depend on whoever happened to leave records, which usually means the wealthy and the educated. But that doesn't mean that every version is equally good. A careful historian shows you the evidence, admits what's uncertain and takes other views seriously, so you're in a position to disagree. To my mind, that's more realistic than expecting perfect neutrality."
+    }
+  }
+}

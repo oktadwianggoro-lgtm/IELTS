@@ -235,6 +235,53 @@
       "explanation": "Susunannya Subject (I) + Verb (study) + Object (English) + keterangan waktu (every day). 'Every day' juga boleh diletakkan di awal kalimat.",
       "topics": ["education"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-WRITING-001-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Combine into one sentence using 'and'. Use \"My sister\" only once: \"My sister lives in Solo. My sister works in Solo.\"",
+        "instructions": "Tulis satu kalimat lengkap."
+      },
+      "answerKey": "My sister lives and works in Solo.",
+      "acceptedAnswers": ["My sister lives in Solo and works in Solo.", "My sister lives in Solo and works there.", "My sister works and lives in Solo.", "My sister lives in Solo and she works there."],
+      "explanation": "Subjek dan tempatnya sama, jadi cukup gabungkan kedua kata kerja: 'lives and works in Solo'. Keduanya tetap memakai -s karena 'my sister' = she. 'My sister lives and work' salah.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-WRITING-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"My friends and I football play every weekend.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My friends and I play football every weekend.",
+      "acceptedAnswers": ["Every weekend my friends and I play football.", "Every weekend, my friends and I play football."],
+      "explanation": "Susunannya Subject (My friends and I) + Verb (play) + Object (football) + waktu. Kata kerja harus berada sebelum objek, jadi 'football play' dibalik menjadi 'play football'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-WRITING-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Choose the best next sentence for this paragraph.",
+        "context": "My name is Hadi. I live in Palembang."
+      },
+      "options": [
+        { "id": "A", "text": "Work in a hotel there." },
+        { "id": "B", "text": "I work in a hotel there." },
+        { "id": "C", "text": "I in a hotel there work." },
+        { "id": "D", "text": "My work a hotel there." }
+      ],
+      "answerKey": "B",
+      "explanation": "B punya subjek (I), kata kerja (work), dan susunan yang benar. A tidak punya subjek, C menaruh kata kerja di akhir, dan D tidak punya kata kerja ('my work' di sini adalah kata benda).",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
     }
   ]
 }

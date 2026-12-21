@@ -1,0 +1,432 @@
+{
+  "code": "PAKET-06",
+  "order": 6,
+  "title": "Paket 06 — Air, Perjalanan, dan Belajar",
+  "description": "Tes lengkap tingkat pra-menengah: menyewa aula pesta, cagar alam, laporan lapangan tentang sungai, sejarah cokelat, penyu, kanal, dan cara anak belajar berbicara.",
+  "tier": "PRE_INTERMEDIATE",
+  "targetBand": "5.0–5.5",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Hiring a hall for a party",
+      "topic": "everyday-services",
+      "voices": { "Graham": "m", "Ellen": "f" },
+      "script": [
+        ["Graham", "Hello, Stanton Village Hall. Graham speaking."],
+        ["Ellen", "Hi. I'm calling to ask if I can hire the hall for a party this spring."],
+        ["Graham", "You certainly can, if it's free. I'll just open the booking file. Can I take your name first?"],
+        ["Ellen", "Yes, it's Ellen Whitcombe."],
+        ["Graham", "Is that spelled like the village? W, H, I, T, C, O, M, B?"],
+        ["Ellen", "Almost. There's an E on the end as well. So it's W, H, I, T, C, O, M, B, E."],
+        ["Graham", "Got it. And what sort of party is it? I ask because we don't allow very loud events. We had some trouble with a wedding last year."],
+        ["Ellen", "Oh, it won't be anything like that. It's a birthday party for my grandmother. She's going to be eighty, and the whole family's coming."],
+        ["Graham", "How lovely. And which date were you thinking of?"],
+        ["Ellen", "Well, her real birthday is on the eleventh of May, but my brother can't get here that day. So we'd like the Saturday after that, the eighteenth."],
+        ["Graham", "The eighteenth of May. Let me see. There's a yoga class in the morning, but after two o'clock the hall's all yours."],
+        ["Ellen", "Perfect. We only need it for the evening."],
+        ["Graham", "And roughly how many guests will there be? The hall can take up to a hundred."],
+        ["Ellen", "I sent out fifty invitations, but some people are bringing their children, so I think we should say sixty-five."],
+        ["Graham", "Sixty-five. That's a good number for the room. It won't feel empty."],
+        ["Ellen", "And what would the price be?"],
+        ["Graham", "It's ninety pounds for a morning or an afternoon. For the evening, from six until eleven, it's a hundred and forty. We ask you to pay fifty of that now, and the rest on the day."],
+        ["Ellen", "A hundred and forty in total. That's fine. Can you tell me what I get for that? Do I need to bring my own tables and chairs, for example?"],
+        ["Graham", "No, not at all. There are enough for everybody, and you can use them without paying any more. We'll even put them out for you if you send me a plan."],
+        ["Ellen", "Great. And is there a kitchen? My aunt's making most of the food, but we'll need to heat it up."],
+        ["Graham", "Yes, there's a good kitchen with two ovens and a big fridge. If you want to use it, we have to add twenty pounds to the bill, because of the gas and electricity."],
+        ["Ellen", "That's OK. I think we'll need it. What about music? I heard that you have a sound system."],
+        ["Graham", "We did have one, but it stopped working in January, and we haven't got the money to replace it yet. So I'm afraid you'd have to bring something yourself."],
+        ["Ellen", "No problem. My cousin's got some speakers. I'll ask him. Now, my grandmother likes things to look nice. Do you have any tablecloths?"],
+        ["Graham", "We do, white ones, and they look very smart. They have to be washed after each party, so we charge two pounds for each one."],
+        ["Ellen", "I'll probably take ten, then. And what happens at the end of the evening? Do we have to clean the floor and so on before we leave?"],
+        ["Graham", "No, there's no need. A cleaner comes in every Sunday morning, and that's already in the price you're paying. Just put your rubbish in the bins outside."],
+        ["Ellen", "That's a relief! Nobody wants to clean a floor at eleven o'clock at night. Well, I'd like to book it, please."],
+        ["Graham", "Wonderful. If you give me your email address, I'll send you a form and you can pay the first fifty pounds online."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Stanton Village Hall: booking form",
+          "limit": 2,
+          "items": [
+            { "q": "Customer: Ellen ____", "key": "Whitcombe", "ex": "Ellen menambahkan huruf E di akhir. Ejaan nama desa tidak memakai E.", "ev": "So it's W, H, I, T, C, O, M, B, E." },
+            { "q": "Kind of event: ____ party", "key": "birthday", "alt": ["80th birthday", "eightieth birthday"], "ex": "Pesta ini untuk ulang tahun nenek Ellen yang ke-80. Pernikahan adalah acara orang lain tahun lalu.", "ev": "It's a birthday party for my grandmother." },
+            { "q": "Date: ____ May", "key": "18", "alt": ["18th", "eighteenth", "eighteen", "the 18th", "the eighteenth"], "ex": "Tanggal 11 adalah hari lahir sebenarnya, tetapi pesta diadakan Sabtu sesudahnya, tanggal 18.", "ev": "So we'd like the Saturday after that, the eighteenth." },
+            { "q": "Number of guests: about ____", "key": "65", "alt": ["sixty-five", "sixty five"], "ex": "Undangan yang dikirim 50, tetapi dengan anak-anak perkiraannya menjadi 65.", "ev": "I think we should say sixty-five" },
+            { "q": "Price for the evening: £____", "key": "140", "ex": "Harga malam hari £140. £90 untuk pagi atau siang, dan £50 hanya uang muka.", "ev": "For the evening, from six until eleven, it's a hundred and forty." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Graham say about each of the following? Choose the correct letter, A, B or C. You may choose any letter more than once.",
+          "options": [["A", "It is included in the price."], ["B", "It costs extra."], ["C", "It is not available at the hall."]],
+          "items": [
+            { "q": "tables and chairs", "key": "A", "ex": "Meja dan kursi boleh dipakai tanpa biaya tambahan.", "ev": "you can use them without paying any more" },
+            { "q": "the kitchen", "key": "B", "ex": "Pemakaian dapur menambah tagihan £20 untuk gas dan listrik.", "ev": "we have to add twenty pounds to the bill" },
+            { "q": "a sound system", "key": "C", "ex": "Sistem suara rusak sejak Januari dan belum diganti, sehingga Ellen harus membawa sendiri.", "ev": "it stopped working in January, and we haven't got the money to replace it yet" },
+            { "q": "tablecloths", "key": "B", "ex": "Taplak tersedia, tetapi dikenai £2 per lembar karena harus dicuci.", "ev": "we charge two pounds for each one" },
+            { "q": "cleaning the floor", "key": "A", "ex": "Petugas kebersihan datang setiap Minggu pagi dan biayanya sudah termasuk harga sewa.", "ev": "A cleaner comes in every Sunday morning, and that's already in the price you're paying." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Harlow Hill Nature Reserve",
+      "topic": "environment",
+      "voices": { "Ranger": "m" },
+      "script": [
+        ["Ranger", "Good morning, and welcome to Harlow Hill Nature Reserve. My name's Pete, and I'm one of three rangers who look after this place. I'll talk for about five minutes, and then you're free to explore."],
+        ["Ranger", "Let me start with a bit of history. When you look at all these trees, you probably think that this has been a forest for hundreds of years. In fact, when I was a boy there was hardly a tree here. Some of the land around us belonged to farmers, but this part was a place where people dug stone out of the ground for building. The work stopped in nineteen eighty-two, the big hole filled with rain, and that's our lake today. Local people planted the first trees four years later."],
+        ["Ranger", "Now, some of you may have been here before, so what's new this year? Well, the café is still in the old stone building, and you can park in the same place as always. But we've just finished a high wooden walkway that takes you up among the tops of the trees. It opened in April, and children love it. We're also hoping to build a small classroom for school groups, but that won't be ready until next summer."],
+        ["Ranger", "I only have a few rules. You're welcome to have a picnic anywhere you like, as long as you take your rubbish home. Dogs can come too, if you keep them on a lead. But please don't give any food to the birds on the lake. I know it's fun, but bread is bad for them, and it makes the water dirty as well."],
+        ["Ranger", "People always ask me about the deer. We have about thirty of them, and they're quite shy. In the middle of the day they sleep deep in the woods, so you won't see one at lunchtime. Some people try early in the morning, but we don't open until nine, and that's already too late. Your best chance is in the last hour before we close, when they come out to eat the grass near the lake."],
+        ["Ranger", "One more thing before I talk about the walks. We need your help. We aren't asking for money, and we have enough people to plant trees this year. But we'd like to know which insects live here. So if you see an interesting one, take a photo and send it to us with our free phone app. Last year visitors found eleven kinds that we didn't know we had."],
+        ["Ranger", "Right, the walks. There are three, and each one is marked with a different colour. The red one is called the Oak Walk. It's the shortest, just two kilometres, and the ground is flat, so it's fine for wheelchairs. If you listen carefully, you'll probably hear a woodpecker. That's a bird that makes holes in trees with its beak, and it's surprisingly loud."],
+        ["Ranger", "The blue one is the Lake Walk, which is three and a half kilometres. Halfway round there's a wooden hut where you can sit and watch the ducks without frightening them. You can borrow binoculars there. They're in a box by the door. Just remember to put them back when you've finished."],
+        ["Ranger", "And finally, the yellow one is the Hill Walk. This is the longest one, at six kilometres, and part of it is steep, so allow at least two hours. You need strong legs, but it's worth it. In June and July, the grass at the top is full of butterflies, and on a clear day you can see all the way to the sea. There's no shop or tap up there, so do take plenty of water with you. We've had one or two people who felt quite ill in the heat."],
+        ["Ranger", "That's all from me. The gates close at six. Enjoy your day, and if you have any questions, look for someone in a green jacket."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What was the land of the nature reserve used for in the past?", "options": [["A", "growing food"], ["B", "getting stone"], ["C", "producing wood"]], "key": "B", "ex": "Bagian ini dulu tempat orang menggali batu bangunan. Lahan pertanian ada di sekitarnya, dan pohon baru ditanam kemudian.", "ev": "this part was a place where people dug stone out of the ground for building" },
+            { "q": "What can visitors use this year for the first time?", "options": [["A", "a café"], ["B", "a classroom"], ["C", "a walkway"]], "key": "C", "ex": "Jalur kayu di antara pucuk pohon baru dibuka April. Kafe sudah lama ada dan ruang kelas baru siap musim panas depan.", "ev": "we've just finished a high wooden walkway that takes you up among the tops of the trees" },
+            { "q": "What does the ranger ask visitors not to do?", "options": [["A", "feed the birds"], ["B", "bring dogs"], ["C", "have picnics"]], "key": "A", "ex": "Memberi makan burung dilarang karena roti buruk bagi burung dan mengotori air. Piknik dan anjing dengan tali diperbolehkan.", "ev": "please don't give any food to the birds on the lake" },
+            { "q": "When is the best time for visitors to see deer?", "options": [["A", "just after the reserve opens"], ["B", "in the middle of the day"], ["C", "shortly before the reserve closes"]], "key": "C", "ex": "Peluang terbaik adalah satu jam terakhir sebelum tutup. Saat buka pukul sembilan sudah terlambat, dan siang hari rusa tidur.", "ev": "Your best chance is in the last hour before we close" },
+            { "q": "How can visitors help the reserve?", "options": [["A", "by giving some money"], ["B", "by sending pictures of insects"], ["C", "by planting trees"]], "key": "B", "ex": "Pengunjung diminta memotret serangga dan mengirimkannya lewat aplikasi. Uang tidak diminta dan penanam pohon sudah cukup.", "ev": "if you see an interesting one, take a photo and send it to us" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Walks at Harlow Hill",
+          "limit": 2,
+          "items": [
+            { "q": "Oak Walk (red) — good for people in wheelchairs because the ground is ____", "key": "flat", "ex": "Jalur Oak Walk datar sehingga cocok untuk kursi roda.", "ev": "the ground is flat, so it's fine for wheelchairs" },
+            { "q": "Lake Walk (blue) — visitors can borrow ____ from a box in the hut", "key": "binoculars", "ex": "Di pondok kayu tersedia teropong yang boleh dipinjam dan harus dikembalikan.", "ev": "You can borrow binoculars there. They're in a box by the door." },
+            { "q": "Hill Walk (yellow) — length: ____ kilometres", "key": "6", "alt": ["six"], "ex": "Hill Walk adalah yang terpanjang, enam kilometer. Dua dan tiga setengah kilometer adalah jalur lain.", "ev": "This is the longest one, at six kilometres" },
+            { "q": "Hill Walk (yellow) — in summer there are many ____ at the top", "key": "butterflies", "ex": "Pada Juni dan Juli rumput di puncak dipenuhi kupu-kupu.", "ev": "the grass at the top is full of butterflies" },
+            { "q": "Hill Walk (yellow) — visitors should carry plenty of ____", "key": "water", "ex": "Di atas tidak ada toko atau keran, sehingga pengunjung harus membawa cukup air.", "ev": "so do take plenty of water with you" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A field trip report on rivers",
+      "topic": "academic-discussion",
+      "voices": { "Dr Grant": "m", "Sophie": "f" },
+      "script": [
+        ["Dr Grant", "Come in, Sophie. You wanted to talk about your report on the field trip, didn't you? Is Ben coming too?"],
+        ["Sophie", "He's got a dentist's appointment, so I'll tell him what you say. We've finished the first version of the report, and we hoped you could give us some advice before we hand it in."],
+        ["Dr Grant", "Of course. I read it last night. Let's talk about the trip first. You went to the River Arle. Most students go to the Denton, because it's so close to the college. Why did you choose the Arle?"],
+        ["Sophie", "Well, it took us an hour on the bus, so it wasn't the easy choice! But we knew that a group of students measured it ten years ago. We wanted to compare our numbers with theirs, and see what's changed."],
+        ["Dr Grant", "That's an excellent reason. And how was the day itself? I remember that the weather was terrible that week."],
+        ["Sophie", "It rained a bit, but we had good coats. And the equipment worked well. The real problem was getting into the water. The sides of the river are covered in thick plants, and it took us ages to find places where we could reach it safely."],
+        ["Dr Grant", "Yes, that happens a lot in early summer. Now, were you surprised by anything that you found?"],
+        ["Sophie", "Yes. We thought that the river would be wider near the sea, and it was. We also expected it to be deeper there, and that was true as well. But everybody says that rivers are fastest in the mountains, where they're steep. We found that the water was actually moving faster near the sea. We measured it three times because we didn't believe it!"],
+        ["Dr Grant", "Your numbers are quite right. Mountain streams look fast because they're noisy and full of white water, but the rocks slow them down. It's a common mistake."],
+        ["Sophie", "That's good to know. So, what did you think of the report?"],
+        ["Dr Grant", "Let's go through it part by part. The introduction first. There's a lot of good information, but it's four pages, and the whole report should only be twelve. You tell the reader about every town on the river. Cut it to one page."],
+        ["Sophie", "One page. OK. Ben wrote that part. He'll be sad, but you're right."],
+        ["Dr Grant", "Then the map. It's nicely drawn, and the colours are clear. But I couldn't tell how far apart your three places were, because you didn't put a scale on it. You need to add that."],
+        ["Sophie", "Oh no, how did we forget that? I'll do it tonight. What about the method?"],
+        ["Dr Grant", "I've got nothing to say about that, except well done. It's the best part of the report. I could repeat everything you did just by reading it, and that's exactly what a method should be like."],
+        ["Sophie", "Oh, thank you! I spent a whole weekend on it."],
+        ["Dr Grant", "It shows. Now, the results. The numbers are fine, but you've put all of them in one long table, and it's hard to see what's important. Why don't you make some graphs? Then people will see the pattern at once."],
+        ["Sophie", "Yes, I can do that on the computer. And the conclusion? I wasn't sure about that."],
+        ["Dr Grant", "Hmm. You say that the river has become dirtier because of the new factory. That may be true, but you didn't test the water, did you? You only measured its size and its speed. So you can't really say that."],
+        ["Sophie", "I see. We just thought that it looked dirty. We'll take that out."],
+        ["Dr Grant", "Good. If you make those changes, I think you'll get a very good mark. When can you finish it?"],
+        ["Sophie", "It has to be in on Friday. I'm going to phone Ben this evening and tell him what we need to change, and then we'll share the work."],
+        ["Dr Grant", "Fine. And if you like, you can send me the new introduction on Wednesday, and I'll have a quick look at it."],
+        ["Sophie", "That would be great. Thank you, Doctor Grant."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did Sophie and Ben choose the River Arle?", "options": [["A", "It was easy to get to."], ["B", "Their tutor told them about it."], ["C", "Other students had studied it before."]], "key": "C", "ex": "Mereka ingin membandingkan data dengan pengukuran mahasiswa sepuluh tahun lalu. Sungai itu justru jauh, satu jam naik bus.", "ev": "we knew that a group of students measured it ten years ago" },
+            { "q": "What was the main problem on the day of the trip?", "options": [["A", "The weather was very bad."], ["B", "It was hard to reach the river."], ["C", "Some equipment did not work."]], "key": "B", "ex": "Tepi sungai tertutup tumbuhan lebat sehingga sulit masuk ke air. Hujan hanya sedikit dan peralatan bekerja baik.", "ev": "The real problem was getting into the water." },
+            { "q": "What surprised the students about the river near the sea?", "options": [["A", "It was faster than in the mountains."], ["B", "It was deeper than in the mountains."], ["C", "It was wider than in the mountains."]], "key": "A", "ex": "Lebar dan kedalaman sesuai dugaan; yang mengejutkan adalah airnya bergerak lebih cepat di dekat laut.", "ev": "We found that the water was actually moving faster near the sea." },
+            { "q": "What does Dr Grant say about mountain streams?", "options": [["A", "They are too dangerous to measure."], ["B", "Rocks make the water move more slowly."], ["C", "They become noisy only after rain."]], "key": "B", "ex": "Aliran gunung tampak cepat karena bising, tetapi batu-batu memperlambatnya.", "ev": "the rocks slow them down" },
+            { "q": "What will Sophie do this evening?", "options": [["A", "call Ben"], ["B", "write a new introduction"], ["C", "meet Dr Grant again"]], "key": "A", "ex": "Sophie akan menelepon Ben malam ini. Pendahuluan baru dapat dikirim hari Rabu.", "ev": "I'm going to phone Ben this evening and tell him what we need to change" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Dr Grant say about each part of the report? Choose the correct letter, A–G.",
+          "options": [["A", "It is too long."], ["B", "It should be shown in a different way."], ["C", "It has many spelling mistakes."], ["D", "It needs no changes."], ["E", "It says something that the students cannot prove."], ["F", "Some information is missing from it."], ["G", "It was copied from another report."]],
+          "items": [
+            { "q": "the introduction", "key": "A", "ex": "Pendahuluan sepanjang empat halaman harus dipotong menjadi satu halaman.", "ev": "it's four pages, and the whole report should only be twelve" },
+            { "q": "the map", "key": "F", "ex": "Peta tidak memiliki skala, jadi ada informasi yang hilang.", "ev": "you didn't put a scale on it" },
+            { "q": "the method", "key": "D", "ex": "Bagian metode dipuji sebagai yang terbaik dan tidak ada catatan perbaikan.", "ev": "I've got nothing to say about that, except well done." },
+            { "q": "the results", "key": "B", "ex": "Angkanya benar, tetapi sebaiknya disajikan sebagai grafik, bukan satu tabel panjang.", "ev": "Why don't you make some graphs?" },
+            { "q": "the conclusion", "key": "E", "ex": "Mahasiswa menyimpulkan sungai lebih kotor karena pabrik, padahal airnya tidak diuji.", "ev": "That may be true, but you didn't test the water, did you?" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The history of chocolate",
+      "topic": "society-culture",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good afternoon. In this series of talks we're looking at the history of the food on our tables, and today I've chosen something that most of us like: chocolate. When we hear that word, we think of a sweet brown bar. But for more than ninety per cent of its history, chocolate wasn't a bar, and it wasn't sweet. It was a drink, and rather a bitter one."],
+        ["Lecturer", "Chocolate is made from the seeds of the cacao tree, which first grew in the rainforests of South America. We usually call these seeds beans. By about two thousand years ago, the Maya people of Central America were growing the trees near their homes. They dried the beans, cooked them, and made them into a paste. Then they mixed the paste with water, and often with chilli to make it hot and spicy. After that, they poured it from one cup to another, again and again, until it had a thick layer of bubbles on top. For them, that was the best part."],
+        ["Lecturer", "Later, in the time of the Aztecs, the beans became so valuable that people used them as money. You could buy a tomato with one bean, for example, and a hen for quite a large number of them. Some people even made false beans out of clay! As you can imagine, only rich people could drink their money, so chocolate was mostly for kings, soldiers and priests."],
+        ["Lecturer", "The Spanish brought chocolate to Europe in the sixteenth century. At first, many Spanish people hated the taste. But then somebody had the idea of adding sugar, and suddenly everyone at the royal court wanted it. For a long time it was very expensive. In the seventeenth century, rich men in London met in special chocolate houses, where they drank it, talked about politics and played cards for money."],
+        ["Lecturer", "The big change came in the nineteenth century, and it came from machines. In eighteen twenty-eight, a Dutch company called Van Houten started to use a press that could squeeze most of the fat out of the beans. What was left was a dry cake, and this could be made into a fine powder. It was easy to mix with milk or water, and it was much cheaper. Ordinary families could now drink chocolate at home."],
+        ["Lecturer", "But what could the factories do with all that fat? In eighteen forty-seven, a family business in the English city of Bristol found an answer. They mixed some of the fat back into the powder, together with sugar, and put it into a mould. It became hard when it cooled, and people could eat it. It was the first modern chocolate bar. It was still quite dark and bitter, though. Milk chocolate came nearly thirty years later, from Switzerland. The problem was that milk contains a lot of water, and water and chocolate don't mix well. A man called Daniel Peter worked on this for years. In the end he succeeded, with some help from his neighbour, who had a factory that produced food for babies."],
+        ["Lecturer", "Now let's come to the present day. The cacao tree came from South America, but more than half of the world's beans are now grown in West Africa, mainly in Ivory Coast and Ghana. The trees need a lot of heat and rain, so they only grow well in countries near the equator. Most of the farms are small, and they belong to families. Here we find a problem that I'd like you to think about. When you buy a bar of chocolate, only a small part of the price goes to the farmer. Many farmers are so poor that they can't buy new trees, and their children don't want to do the same job. Some companies now promise to pay more, and you can see this on the packet. I think that's a good start, but it isn't enough yet."],
+        ["Lecturer", "For next week, I'd like you to do something simple. Go to a supermarket, choose one chocolate bar, and find out as much as you can about where it comes from. Don't worry about how it tastes. I'm sure you'll study that as well."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Chocolate through history",
+          "limit": 1,
+          "items": [
+            { "q": "The Maya often added ____ to their chocolate drink.", "key": "chilli", "alt": ["chili", "chillies"], "ex": "Orang Maya mencampur pasta kakao dengan air dan sering dengan cabai agar pedas.", "ev": "often with chilli to make it hot and spicy" },
+            { "q": "The Maya thought that the ____ on top of the drink were the best part.", "key": "bubbles", "ex": "Minuman dituang berulang kali sampai berbuih tebal, dan buih itulah bagian yang paling disukai.", "ev": "until it had a thick layer of bubbles on top. For them, that was the best part." },
+            { "q": "The Aztecs used the beans as ____.", "key": "money", "ex": "Biji kakao begitu berharga sehingga dipakai sebagai alat pembayaran.", "ev": "the beans became so valuable that people used them as money" },
+            { "q": "Chocolate became popular at the Spanish court when ____ was added to it.", "key": "sugar", "ex": "Orang Spanyol awalnya tidak suka rasanya; setelah gula ditambahkan, semua orang di istana menginginkannya.", "ev": "But then somebody had the idea of adding sugar" },
+            { "q": "In 1828, a Dutch company used a press to take ____ out of the beans.", "key": "fat", "ex": "Alat pres memeras sebagian besar lemak dari biji kakao, menyisakan bahan kering untuk bubuk.", "ev": "a press that could squeeze most of the fat out of the beans" },
+            { "q": "In 1847, the first modern chocolate bar was made in the city of ____.", "key": "Bristol", "ex": "Usaha keluarga di kota Bristol membuat batang cokelat modern pertama.", "ev": "a family business in the English city of Bristol found an answer" },
+            { "q": "In Switzerland, Daniel Peter made milk chocolate with help from a man who produced food for ____.", "key": "babies", "ex": "Peter berhasil membuat cokelat susu dengan bantuan tetangganya, pemilik pabrik makanan bayi.", "ev": "with some help from his neighbour, who had a factory that produced food for babies" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Where do most of the world's cacao beans come from today?", "options": [["A", "South America"], ["B", "Central America"], ["C", "West Africa"]], "key": "C", "ex": "Lebih dari separuh biji kakao dunia kini dari Afrika Barat. Amerika Selatan adalah tempat asal pohonnya.", "ev": "more than half of the world's beans are now grown in West Africa" },
+            { "q": "What problem does the lecturer describe in the last part of the talk?", "options": [["A", "Farmers earn too little money."], ["B", "Chocolate has become too expensive."], ["C", "There is not enough rain for the trees."]], "key": "A", "ex": "Hanya sebagian kecil harga cokelat yang sampai ke petani, sehingga banyak petani miskin. Hujan hanya disebut sebagai syarat tumbuh.", "ev": "only a small part of the price goes to the farmer" },
+            { "q": "What should the students do before the next class?", "options": [["A", "taste different kinds of chocolate"], ["B", "find out where one bar comes from"], ["C", "compare prices in supermarkets"]], "key": "B", "ex": "Tugasnya memilih satu batang cokelat dan mencari tahu asalnya. Rasa disebut hanya sebagai gurauan.", "ev": "choose one chocolate bar, and find out as much as you can about where it comes from" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Long Life of a Sea Turtle",
+      "topic": "environment",
+      "paragraphs": [
+        "Sea turtles have been swimming in the oceans for more than a hundred million years, which means that they once shared the world with dinosaurs. There are seven kinds alive today. The largest, the leatherback, can be two metres long and weigh as much as a small car. The smallest, called Kemp's ridley, is only about sixty centimetres long. Unlike tortoises on land, sea turtles cannot pull their heads and legs inside their shells when they are in danger. Their bodies have changed in other ways, however, and they are excellent swimmers.",
+        "A turtle spends almost its whole life at sea, but it begins on a beach. A female comes out of the water at night, moves slowly up the sand and digs a deep hole with her back legs. She lays about a hundred soft, round eggs, covers them carefully with sand and goes back to the water. She never sees her young. She may, however, return to make several more nests in the same season. While she is on land, water runs from her eyes, and people used to say that she was crying for her babies. In fact, turtles do this all the time. It is the way in which their bodies get rid of the salt from sea water.",
+        "The eggs stay in the warm sand for about two months. During this time, something unusual happens. In most animals, whether the young are male or female is decided at the very start. With sea turtles, it depends on the temperature of the sand. If it is cooler, most of the babies will be male, and if it is warmer, most will be female. On some beaches in Australia, nearly all the young turtles are now female, and scientists believe that rising temperatures are the reason.",
+        "When the baby turtles have broken out of their shells, they wait just below the surface until the sand becomes cool, which usually means that it is night. Then they all come out together and run for the sea. They find the right direction by moving towards the brightest place they can see. On a natural beach this is the line where the sky meets the water. But where there are hotels and roads, the babies often go the wrong way, towards the lamps, and die before morning. Birds, crabs and dogs catch many others. Even in the water they are not safe from fish. It is thought that only about one in a thousand will live long enough to become an adult.",
+        "For a long time, nobody knew where the young turtles went next. Scientists called this period 'the lost years'. Now that very small electronic tags can be fixed to their shells, we have learned more. Many of them travel far out into the ocean, where they hide in floating seaweed and eat the tiny animals that live in it. After several years they return to shallow water near the coast. There, each kind has its own favourite food. Green turtles eat mostly sea grass, while leatherbacks live on jellyfish.",
+        "Turtles grow slowly, and many are over twenty years old before they are ready to have young. At that point the females do something remarkable. They swim hundreds or even thousands of kilometres back to the area where they were born. How can they find it after so long? The answer seems to be in the Earth itself. Our planet has a magnetic field, and it is slightly different in every place. Turtles can feel it, and scientists believe that they remember the magnetic 'address' of their first beach.",
+        "Most kinds of sea turtle are now in danger, and people are the main cause. In the past, turtles were caught for their meat and their beautiful shells. This is now against the law in most countries, but many still die in fishing nets. A plastic bag in the water looks very much like a jellyfish, and a turtle that eats one can become seriously ill. There is some good news, though. Many fishing boats now use nets with a kind of metal door that allows turtles to escape. Some seaside towns turn off their lights in the nesting season, and volunteers watch the beaches at night. In several places, the number of nests has started to rise again. Because turtles need so many years to grow up, the people who began this work decades ago are only now seeing the results."
+      ],
+      "groups": [
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Which kind of sea turtle is the biggest?", "key": "leatherback", "alt": ["the leatherback", "leatherbacks"], "ex": "Penyu belimbing (leatherback) disebut yang terbesar, panjangnya bisa dua meter. Kemp's ridley yang terkecil.", "ev": "The largest, the leatherback, can be two metres long" },
+            { "q": "What does a female turtle use to make a hole in the sand?", "key": "back legs", "alt": ["her legs", "legs"], "ex": "Induk penyu menggali lubang dengan kaki belakangnya.", "ev": "digs a deep hole with her back legs" },
+            { "q": "What leaves a turtle's body in the water from its eyes?", "key": "salt", "alt": ["the salt"], "ex": "Air mata penyu adalah cara tubuh membuang garam dari air laut, bukan tanda menangis.", "ev": "It is the way in which their bodies get rid of the salt from sea water." }
+          ]
+        },
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Warm sand produces more male turtles than female turtles.", "key": "FALSE", "ex": "Pasir hangat menghasilkan lebih banyak betina; pasir yang lebih sejuk menghasilkan jantan.", "ev": "If it is cooler, most of the babies will be male, and if it is warmer, most will be female." },
+            { "q": "Baby turtles usually leave the nest when it is dark.", "key": "TRUE", "ex": "Mereka menunggu sampai pasir mendingin, yang biasanya berarti malam hari, lalu keluar bersama.", "ev": "until the sand becomes cool, which usually means that it is night" },
+            { "q": "More baby turtles are killed by birds than by crabs.", "key": "NOT GIVEN", "ex": "Burung, kepiting, dan anjing disebut bersama tanpa perbandingan jumlah korbannya.", "ev": "Birds, crabs and dogs catch many others." },
+            { "q": "Green turtles and leatherbacks eat the same things.", "key": "FALSE", "ex": "Penyu hijau terutama makan lamun, sedangkan leatherback makan ubur-ubur.", "ev": "Green turtles eat mostly sea grass, while leatherbacks live on jellyfish." },
+            { "q": "Male turtles also return to the beach where they were born.", "key": "NOT GIVEN", "ex": "Teks hanya membahas betina yang kembali ke daerah kelahirannya; perilaku jantan tidak disebut.", "ev": "At that point the females do something remarkable." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Sea turtles: travel, dangers and protection",
+          "limit": 1,
+          "items": [
+            { "q": "Young turtles hide in ____ far out at sea.", "key": "seaweed", "ex": "Penyu muda bersembunyi di rumput laut yang mengapung di samudra. 'Sea grass' adalah makanan penyu hijau di pantai.", "ev": "where they hide in floating seaweed" },
+            { "q": "Females probably use the Earth's magnetic ____ to find their way.", "key": "field", "ex": "Penyu dapat merasakan medan magnet bumi dan diduga mengingat 'alamat' magnetik pantainya.", "ev": "Our planet has a magnetic field, and it is slightly different in every place. Turtles can feel it" },
+            { "q": "Turtles become ill when they eat ____ bags.", "key": "plastic", "ex": "Kantong plastik mirip ubur-ubur, dan penyu yang memakannya bisa sakit parah.", "ev": "A plastic bag in the water looks very much like a jellyfish" },
+            { "q": "Some nets have a metal ____ so that turtles can get out.", "key": "door", "ex": "Jaring baru dilengkapi semacam pintu logam agar penyu bisa lolos.", "ev": "nets with a kind of metal door that allows turtles to escape" },
+            { "q": "Some towns by the sea turn off their ____ when turtles are nesting.", "key": "lights", "ex": "Lampu dimatikan pada musim bertelur karena cahaya membuat bayi penyu salah arah.", "ev": "Some seaside towns turn off their lights in the nesting season" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rivers Made by People",
+      "topic": "travel-tourism",
+      "paragraphs": [
+        "Try to pull a cart full of stones along a rough road, and you will soon be tired. Put the same stones in a boat, and you can move them with one hand. This simple fact explains why people have always wanted to live near water. For thousands of years, a boat was the best way to carry anything heavy. But rivers do not always go where people want to go. Some are too shallow, others are too fast, and many of them end at the wrong sea. So people began to dig rivers of their own.",
+        "Nobody did this on a larger scale than the Chinese. The oldest parts of the Grand Canal were dug about 2,500 years ago, and in the early seventh century they were joined together to make one long waterway. More than a million people were forced to work on it, and many of them died. When it was finished, it connected the rice fields of the south with the cities and armies of the north. It is still the longest canal in the world, at nearly 1,800 kilometres, and boats continue to use parts of it today.",
+        "Water stays flat, but land does not, and this was the greatest problem for the builders. How can a boat go up a hill? At first, workers pulled boats out of the water and up a slope with ropes, and this often damaged them. In the year 984, a Chinese official called Qiao Weiyue thought of something better. He put two gates across the canal, some distance apart. When a boat was between them, the gates were closed and the water was slowly allowed to rise or fall until it was at the same level as the next part of the canal. This is called a lock. Locks appeared in Europe a few centuries later, and the idea has hardly changed since then.",
+        "In Britain, the great age of canals began with coal. The Duke of Bridgewater owned mines a few kilometres from Manchester, but bringing the coal to the city by horse and cart was slow and costly. In 1761 he opened a canal that went right into his mines. One horse, walking beside the water, could now pull a boat with thirty tonnes or more, and the price of coal in Manchester fell by about half. Other businessmen saw how much money could be made. In the next seventy years, thousands of kilometres of canal were built, and they carried the coal, cotton and pots of the new factories.",
+        "It did not last. By the 1840s, railways were spreading across the country, and a train could do in hours what a boat did in days. Some railway companies bought canals just to close them or to let them fill with mud. In a very cold winter, boats could be stuck in the ice for weeks. Families who worked on the boats earned less and less, and many of them gave up their homes on land and lived in tiny cabins on board to save money. By the 1960s, almost nothing was carried on the narrow canals of Britain.",
+        "The story was different for ships that crossed the oceans. The Suez Canal, which opened in 1869, joined the Mediterranean Sea to the Red Sea. Ships from Europe to India no longer had to sail all the way around Africa, and the journey became thousands of kilometres shorter. In 1914 the Panama Canal did something similar for the Americas. These canals are now so important that the whole world notices when something goes wrong. In March 2021, one enormous ship was stuck across the Suez Canal for six days. Hundreds of others had to wait, and shops in many countries received their goods late.",
+        "Meanwhile, the small old canals have found a second life. In the last fifty years, volunteers in Britain and other countries have spent their weekends taking out mud and rubbish and repairing locks. The boats that once carried coal have been painted in bright colours and turned into holiday homes. People run, cycle and fish along the paths where horses used to walk. Because the water moves slowly, canals are also good places for ducks, frogs and rare plants. The men who dug them were only thinking about money, but they left behind some of the most peaceful places in our busy cities."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "A clever way to move boats up and down"], ["ii", "How canals became places to enjoy"], ["iii", "Why people started to dig canals"], ["iv", "Cheaper fuel and a time of rapid building"], ["v", "The dangers of travelling by river"], ["vi", "Canals that changed world trade"], ["vii", "A huge project that joined two parts of a country"], ["viii", "Losing the battle against a faster form of transport"], ["ix", "New canals planned for the future"]],
+          "items": [
+            { "q": "Paragraph A", "key": "iii", "ex": "Paragraf A menjelaskan bahwa perahu memudahkan pengangkutan, tetapi sungai tidak selalu cocok, sehingga orang menggali sendiri. Bahaya sungai bukan pokok bahasannya.", "ev": "So people began to dig rivers of their own." },
+            { "q": "Paragraph B", "key": "vii", "ex": "Paragraf B tentang Terusan Besar Tiongkok yang menghubungkan selatan dan utara dengan tenaga lebih dari sejuta orang.", "ev": "it connected the rice fields of the south with the cities and armies of the north" },
+            { "q": "Paragraph C", "key": "i", "ex": "Paragraf C menjelaskan pintu air (lock) yang menaikkan atau menurunkan perahu.", "ev": "the water was slowly allowed to rise or fall until it was at the same level" },
+            { "q": "Paragraph D", "key": "iv", "ex": "Paragraf D: harga batu bara di Manchester turun sekitar separuh, lalu ribuan kilometer kanal dibangun.", "ev": "the price of coal in Manchester fell by about half" },
+            { "q": "Paragraph E", "key": "viii", "ex": "Paragraf E menceritakan kanal yang kalah bersaing dengan kereta api yang jauh lebih cepat.", "ev": "a train could do in hours what a boat did in days" },
+            { "q": "Paragraph F", "key": "vi", "ex": "Paragraf F membahas Terusan Suez dan Panama yang memengaruhi perdagangan seluruh dunia.", "ev": "These canals are now so important that the whole world notices when something goes wrong." },
+            { "q": "Paragraph G", "key": "ii", "ex": "Paragraf G membahas kanal lama yang kini dipakai untuk berlibur, olahraga, dan menikmati alam.", "ev": "the small old canals have found a second life" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The first locks",
+          "limit": 1,
+          "items": [
+            { "q": "Before locks were invented, workers used ____ to pull boats up a slope.", "key": "ropes", "ex": "Sebelum ada pintu air, perahu ditarik ke atas lereng dengan tali.", "ev": "workers pulled boats out of the water and up a slope with ropes" },
+            { "q": "In 984, a Chinese official put two ____ across a canal.", "key": "gates", "ex": "Qiao Weiyue memasang dua pintu dengan jarak tertentu di kanal.", "ev": "He put two gates across the canal, some distance apart." },
+            { "q": "The water between them rose or fell until it had the same ____ as the next part of the canal.", "key": "level", "ex": "Air dinaikkan atau diturunkan sampai ketinggiannya sama dengan bagian kanal berikutnya.", "ev": "until it was at the same level as the next part of the canal" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did some families live on their canal boats?", "options": [["A", "They wanted to travel more."], ["B", "They needed to spend less."], ["C", "They had to protect the coal."], ["D", "They could not leave because of the ice."]], "key": "B", "ex": "Penghasilan mereka terus turun, jadi mereka melepas rumah di darat untuk berhemat. Es hanya menahan perahu beberapa minggu.", "ev": "lived in tiny cabins on board to save money" },
+            { "q": "What does the writer say about the Suez Canal?", "options": [["A", "It was opened after the Panama Canal."], ["B", "It is too narrow for modern ships."], ["C", "It is closed for six days every year."], ["D", "It made the trip from Europe to India shorter."]], "key": "D", "ex": "Kapal tidak perlu lagi mengelilingi Afrika. Suez dibuka 1869, sebelum Panama (1914), dan enam hari adalah kejadian tunggal pada 2021.", "ev": "the journey became thousands of kilometres shorter" },
+            { "q": "According to the last paragraph, who has helped to repair old canals?", "options": [["A", "people working in their free time"], ["B", "companies that sell holidays"], ["C", "scientists who study rare plants"], ["D", "families who once worked on boats"]], "key": "A", "ex": "Relawan memakai akhir pekan mereka untuk membersihkan lumpur dan memperbaiki pintu air.", "ev": "volunteers in Britain and other countries have spent their weekends taking out mud and rubbish and repairing locks" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Children Learn to Talk",
+      "topic": "science",
+      "paragraphs": [
+        "Learning a new language is hard work. Adults buy books, go to classes, repeat lists of words and still make mistakes after ten years. Yet almost every child in the world learns to speak without a single lesson, and does it before learning to tie a shoe. We are so used to this that we hardly notice it. I think it is the most extraordinary thing that any of us will ever do, and I also think that many parents today worry about it in the wrong way.",
+        "The work begins earlier than most people imagine. A baby in its mother's body can already hear, although the sounds are not clear. Tests with babies who are only a few days old show that they prefer their mother's voice to the voice of a stranger, and that they notice the difference between their parents' language and one with a different rhythm. They cannot have learned this in the few days since they were born. They come into the world with the music of a language already in their heads.",
+        "In the first six months, babies are able to do something that their parents cannot. They hear the differences between the sounds of all languages. A Japanese baby, for example, can hear that the English sounds 'r' and 'l' are not the same, although many Japanese adults find this very difficult. By the first birthday, this ability has mostly gone. Some people find this sad, but I do not agree. The baby has not lost something so much as made a choice. It has worked out which sounds matter in its own language, and it has stopped paying attention to the rest.",
+        "At about the same time, babies begin to play with sounds. From around seven months they say things like 'bababa' and 'dadada' for hours. Many fathers believe that they are being called, but at this age the sounds do not mean anything yet. They are practice. Babies who are deaf, and whose parents use sign language, do exactly the same thing with their hands. This tells us that the wish to communicate does not depend on the voice. It is something deeper.",
+        "The first real words usually come at around twelve months, and for a while progress seems slow. But children understand far more than they can say. A child of fourteen months who can only say 'ball' and 'no' may still go and get her shoes when she is asked. Then, some time in the second year, most children begin to learn new words very quickly, and they start to put two of them together: 'more milk', 'daddy gone'. It does not sound like much, but the order is nearly always correct. Very few English children say 'milk more'.",
+        "In the third year, something happens that worries many parents. A child who has always said 'went' and 'mice' suddenly begins to say 'goed' and 'mouses'. It looks like a step back, but in my view we should celebrate it. No adult has ever said 'goed' to the child, so she cannot be copying. She has discovered a rule, that we add '-ed' to talk about the past, and she is using it everywhere. She has done this alone, before her fourth birthday, and she could not explain the rule if you asked her. Correcting her is a waste of time. The mistakes disappear by themselves.",
+        "So what do children need from us? There are companies that sell videos and electronic toys which, they say, will teach a baby to talk. Researchers have tested this idea. In one well-known study, babies of nine months listened to a speaker of Chinese. Those who played with her in the same room learned to recognise some Chinese sounds. Those who saw and heard her only on a screen learned nothing at all. Language, it seems, is not simply something that goes into the ears. It passes between people who are looking at each other.",
+        "This is why I would tell parents to keep their money. A child does not need a clever toy. She needs somebody who talks to her in the kitchen, who waits for her answer even when it is only a noise, and who answers back. It does not matter if the talk is about potatoes. Nor does it matter if the parents speak two languages at home, because children can learn both. Children do not all go at the same speed, and a parent who is seriously worried should of course see a doctor. But for most families, the best language teacher is already in the house, and she or he is free."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "At what age do children do each of the following things, according to the passage? Choose the correct letter, A–E.",
+          "options": [["A", "before they are born"], ["B", "in the first six months"], ["C", "at around seven months"], ["D", "in the second year"], ["E", "in the third year"]],
+          "items": [
+            { "q": "They use a grammar rule in the wrong place.", "key": "E", "ex": "Pada tahun ketiga anak mulai berkata 'goed' karena menerapkan aturan '-ed' ke semua kata kerja.", "ev": "In the third year, something happens that worries many parents." },
+            { "q": "They repeat sounds that have no meaning.", "key": "C", "ex": "Sejak sekitar tujuh bulan bayi mengulang 'bababa', dan bunyi itu belum bermakna.", "ev": "From around seven months they say things like 'bababa' and 'dadada' for hours." },
+            { "q": "They become used to the rhythm of their parents' language.", "key": "A", "ex": "Bayi berusia beberapa hari sudah mengenali irama bahasa orang tuanya dan tidak mungkin mempelajarinya setelah lahir, jadi terjadi di dalam kandungan.", "ev": "They come into the world with the music of a language already in their heads." },
+            { "q": "They say two words together in the right order.", "key": "D", "ex": "Pada tahun kedua anak menggabungkan dua kata, dan urutannya hampir selalu benar.", "ev": "some time in the second year, most children begin to learn new words very quickly, and they start to put two of them together" },
+            { "q": "They can hear differences between sounds in any language.", "key": "B", "ex": "Kemampuan membedakan bunyi semua bahasa ada pada enam bulan pertama dan sebagian besar hilang menjelang ulang tahun pertama.", "ev": "In the first six months, babies are able to do something that their parents cannot. They hear the differences between the sounds of all languages." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer say about learning to speak in the first paragraph?", "options": [["A", "Adults could learn languages as easily as children."], ["B", "Children need lessons to do it well."], ["C", "People do not realise how amazing it is."], ["D", "It is harder than learning to tie a shoe."]], "key": "C", "ex": "Penulis berkata kita begitu terbiasa sehingga hampir tidak menyadari betapa luar biasanya hal ini.", "ev": "We are so used to this that we hardly notice it." },
+            { "q": "What is the writer's opinion about babies who can no longer hear some foreign sounds?", "options": [["A", "They have learned what is important."], ["B", "They have lost something valuable."], ["C", "They should hear more languages."], ["D", "They have a problem with their ears."]], "key": "A", "ex": "Penulis tidak setuju bahwa itu menyedihkan; bayi telah memilih bunyi yang penting dalam bahasanya. B adalah pandangan orang lain.", "ev": "It has worked out which sounds matter in its own language" },
+            { "q": "Why does the writer mention deaf babies?", "options": [["A", "to explain why some children speak late"], ["B", "to show that communication is more than using the voice"], ["C", "to say that sign language is easier than speech"], ["D", "to suggest that all babies should learn to sign"]], "key": "B", "ex": "Bayi tuli 'mengoceh' dengan tangan, yang menunjukkan bahwa keinginan berkomunikasi tidak bergantung pada suara.", "ev": "This tells us that the wish to communicate does not depend on the voice." },
+            { "q": "What did the study with the Chinese speaker show?", "options": [["A", "Chinese is a difficult language for babies."], ["B", "Babies enjoy watching screens."], ["C", "Nine months is too young to learn sounds."], ["D", "Babies learn from a person who is with them."]], "key": "D", "ex": "Bayi yang bermain langsung dengan penutur belajar mengenali bunyi, sedangkan yang hanya melihat layar tidak belajar apa pun.", "ev": "Those who played with her in the same room learned to recognise some Chinese sounds." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Parents should be pleased when a child begins to say words like 'goed'.", "key": "YES", "ex": "Penulis menganggap kesalahan ini patut dirayakan karena anak telah menemukan sebuah aturan.", "ev": "It looks like a step back, but in my view we should celebrate it." },
+            { "q": "Parents need to correct a child's grammar mistakes.", "key": "NO", "ex": "Menurut penulis, mengoreksi hanya membuang waktu karena kesalahan akan hilang sendiri.", "ev": "Correcting her is a waste of time." },
+            { "q": "Electronic toys can damage a child's hearing.", "key": "NOT GIVEN", "ex": "Penulis menganggap mainan elektronik tidak diperlukan, tetapi tidak pernah membahas pengaruhnya pada pendengaran.", "ev": "There are companies that sell videos and electronic toys which, they say, will teach a baby to talk." },
+            { "q": "What parents talk about with a small child is not important.", "key": "YES", "ex": "Penulis menyatakan tidak masalah bila pembicaraan hanya tentang kentang; yang penting ada orang yang mengobrol dan menanggapi.", "ev": "It does not matter if the talk is about potatoes." },
+            { "q": "Parents who speak two languages should use only one of them with their child.", "key": "NO", "ex": "Penulis menyatakan dua bahasa di rumah tidak menjadi masalah karena anak dapat mempelajari keduanya.", "ev": "Nor does it matter if the parents speak two languages at home, because children can learn both." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Changes in the village of Ashby",
+      "prompt": "The maps below show the village of Ashby in 1990 and today.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "map",
+        "title": "The village of Ashby in 1990 and today",
+        "maps": [
+          {
+            "title": "1990",
+            "features": [
+              { "label": "Houses", "kind": "building", "x": 6, "y": 12, "w": 20, "h": 14 },
+              { "label": "School", "kind": "building", "x": 34, "y": 16, "w": 12, "h": 10 },
+              { "label": "Farmland", "kind": "green", "x": 60, "y": 4, "w": 36, "h": 24 },
+              { "label": "Main road", "kind": "road", "x": 0, "y": 32, "w": 100, "h": 5 },
+              { "label": "Small shops", "kind": "building", "x": 6, "y": 41, "w": 18, "h": 10 },
+              { "label": "Post office", "kind": "building", "x": 32, "y": 41, "w": 14, "h": 10 },
+              { "label": "Wood", "kind": "green", "x": 56, "y": 40, "w": 40, "h": 13 },
+              { "label": "River", "kind": "water", "x": 0, "y": 60, "w": 100, "h": 8 }
+            ]
+          },
+          {
+            "title": "Today",
+            "features": [
+              { "label": "Houses", "kind": "building", "x": 6, "y": 12, "w": 20, "h": 14 },
+              { "label": "School", "kind": "building", "x": 32, "y": 8, "w": 22, "h": 18 },
+              { "label": "New houses", "kind": "building", "x": 60, "y": 4, "w": 36, "h": 24 },
+              { "label": "Main road", "kind": "road", "x": 0, "y": 32, "w": 100, "h": 5 },
+              { "label": "Supermarket", "kind": "building", "x": 6, "y": 41, "w": 18, "h": 10 },
+              { "label": "Café", "kind": "building", "x": 32, "y": 41, "w": 14, "h": 10 },
+              { "label": "Car park", "kind": "parking", "x": 56, "y": 40, "w": 18, "h": 13 },
+              { "label": "Wood", "kind": "green", "x": 78, "y": 40, "w": 18, "h": 13 },
+              { "label": "Footpath", "kind": "path", "x": 0, "y": 56, "w": 100, "h": 2 },
+              { "label": "River", "kind": "water", "x": 0, "y": 60, "w": 100, "h": 8 }
+            ]
+          }
+        ]
+      },
+      "sampleAnswer": "The two maps show how the village of Ashby has changed since 1990.\n\nOverall, the village has become more developed. The main changes are a large area of new housing and more modern services, while some green land has been lost. However, the main road, the river and the original houses have stayed the same.\n\nThe biggest change is in the north-east of the village. In 1990 this area was farmland, but it is now covered with new houses. The school, which is to the west of them, is still in the same place, although it is much larger than it was before.\n\nThere have also been several changes to the south of the main road. The small shops in the south-west have been replaced by a supermarket, and the post office next to them has become a café. The wood in the south-east is now only about half its original size, because a car park has been built on the western part of it. Finally, a footpath has been added along the northern side of the river.",
+      "sampleNotes": "Task Achievement: gambaran umum menyebut perubahan utama sekaligus hal yang tetap, lalu perubahan dirinci menurut lokasi. Coherence: disusun per wilayah (utara jalan, lalu selatan jalan) sehingga mudah diikuti. Lexical Resource: kosakata peta yang tepat seperti 'has been replaced by', 'has become', 'along the northern side'. Grammar: present perfect aktif dan pasif dipakai konsisten untuk perubahan dari 1990 sampai sekarang."
+    },
+    "task2": {
+      "title": "Competition or cooperation at school",
+      "essayType": "Discuss both views and give your opinion",
+      "prompt": "Some people think that children should learn to compete with each other at school. Others believe that schools should teach children to work together.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "People have different ideas about what children should learn at school besides reading and mathematics. Some believe that competition is the best preparation for life, while others think that cooperation is more important. This essay will look at both views before giving my own opinion.\n\nThose who support competition say that it makes children work harder. When there is a prize for the best project or a race on sports day, many pupils try to do better than they normally would. Competition also prepares them for the real world, because adults have to compete for university places and jobs. In addition, a child who sometimes loses learns to accept disappointment and try again, which is a useful lesson.\n\nOn the other hand, there are strong reasons for teaching children to work together. In most jobs, people belong to a team, and somebody who cannot listen or share ideas will not be successful. Group work also helps weaker pupils. When I was at school, I was poor at science, but I learned a great deal from two classmates who explained our experiments to me. If they had seen me only as a rival, they would not have helped me. Finally, too much competition can make children anxious, and those who always come last may stop trying.\n\nIn my opinion, schools need both, but cooperation should come first. Children meet competition everywhere, in sports, in games and even at home with their brothers and sisters. Working well with others is harder, and it needs to be taught. A good solution is team competition, where pupils help each other in order to win together.\n\nIn conclusion, although competition can encourage children, I believe that learning to cooperate will help them more in their future lives.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas seimbang dan pendapat pribadi jelas serta diberi alasan. Coherence: satu paragraf untuk tiap pandangan, lalu satu paragraf pendapat; penghubung seperti 'On the other hand' dan 'Finally' dipakai wajar. Lexical Resource: kosakata topik yang tepat ('rival', 'disappointment', 'cooperate'). Grammar: rentang struktur cukup luas, termasuk kondisional tipe tiga yang benar."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Travelling to work or school", "questions": ["How do you usually get to work or school?", "How long does the journey take?", "What do you do during the journey?", "Would you like to live closer to your work or school?"] },
+        { "topic": "Parties", "questions": ["Do you enjoy going to parties?", "When did you last go to a party?", "How do people in your family celebrate birthdays?", "Do you prefer big parties or small ones?"] },
+        { "topic": "Chocolate and sweets", "questions": ["Do you like chocolate?", "Did you eat a lot of sweets when you were a child?", "Do people in your country give sweets as presents?", "Do you think people eat too much sugar these days?"] }
+      ],
+      "modelAnswer": "Q: What do you do during the journey?\nIt depends on how tired I am. In the morning I usually listen to the news or a podcast in English, because I'm trying to improve my listening. On the way home, I just look out of the window and relax.\n\nQ: Do you prefer big parties or small ones?\nDefinitely small ones. At a big party I end up saying hello to fifty people and not really talking to anyone. If there are only six or seven of us, we can sit around a table, eat something nice and have a proper conversation.\n\nQ: Did you eat a lot of sweets when you were a child?\nI did, yes, mostly because of my grandmother. She kept a tin of them on top of the fridge, and she'd give me one every time I visited. My mother wasn't very happy about it!"
+    },
+    "part2": {
+      "promptText": "Describe a journey that you remember well.",
+      "points": ["where you went", "how you travelled", "what happened during the journey", "and explain why you remember it so well"],
+      "modelAnswer": "I'm going to talk about a train journey that I made about three years ago. I was travelling from the capital to a small town in the east of my country, where my best friend was getting married.\n\nI could have taken a plane, but it was quite expensive, and I'd never been on a night train before, so I decided to try it. The train left at about eight in the evening, and it was supposed to arrive at seven the next morning.\n\nThere were four of us in the compartment: me, an older couple, and a student with a guitar. At first nobody said very much. But after an hour or so, the lady opened a huge bag of food and started to share it with everybody. There was rice, fried chicken, fruit, everything you can imagine! After that we talked for hours, and the student played some old songs that we all knew.\n\nThen, at about three in the morning, the train suddenly stopped. There had been a lot of rain, and part of the line was under water. We waited there for nearly five hours. I was really worried, because the wedding was at eleven. The older man told me not to panic. He phoned his son, who lived nearby, and when we finally got to the station, his son was waiting there with a car. He drove me straight to the wedding, and I arrived ten minutes before it started, still wearing my dirty shoes.\n\nI remember it so well because of those people. They didn't know me at all, but they looked after me as if I was part of the family. So whenever I hear people complain about strangers, I think about that train."
+    },
+    "part3": {
+      "topic": "Travel and transport",
+      "questions": ["How do most people travel long distances in your country?", "Why do some people prefer trains to planes?", "How has travelling changed since your grandparents were young?", "What can cities do to make public transport more attractive?", "Is it important for young people to travel to other countries? Why?", "How do you think people will travel in fifty years' time?"],
+      "modelAnswer": "Q: How has travelling changed since your grandparents were young?\nIt's completely different now. When my grandfather was young, it took him two days to visit his sister, because the roads were so bad and there was only one bus a week. Now you can do the same trip in three or four hours. It's also much cheaper to fly than it used to be. But I think we've lost something as well. In the past a journey was a big event, and people talked to each other on the way. Now everybody just looks at their phones.\n\nQ: What can cities do to make public transport more attractive?\nI'd say the most important thing is that people can trust it. If a bus comes every ten minutes, you don't need to plan your day around it. In my city you sometimes wait for forty minutes, so of course people buy motorbikes. The price matters too, especially for families. And it should be comfortable, with air conditioning and enough seats. If you do those things, I think a lot of people would leave their cars at home."
+    }
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "code": "PAKET-19",
+  "order": 19,
+  "title": "Paket 19 — Warisan, Waktu, dan Teknologi",
+  "description": "Tes lengkap tingkat menengah atas: dari menyewa tempat pernikahan dan tur sepeda sampai kecerdasan gurita, ladang terasering, waktu baku, dan nostalgia. Cocok untuk melatih parafrase dan pertanyaan tentang sikap penulis.",
+  "tier": "UPPER_INTERMEDIATE",
+  "targetBand": "6.0–7.0",
+  "level": "B2",
+  "listening": [
+    {
+      "title": "Enquiry about a wedding venue",
+      "topic": "everyday-services",
+      "voices": { "Marcus": "m", "Ellen": "f" },
+      "script": [
+        ["Marcus", "Good morning, Larkmead House, events office. Marcus speaking."],
+        ["Ellen", "Oh, hello. I'm getting married next summer and I'm ringing round a few places to compare them. Could I ask you some questions about holding a wedding there?"],
+        ["Marcus", "Of course, and congratulations. Let me open an enquiry form while we talk. Could I take your full name?"],
+        ["Ellen", "It's Ellen Prideaux."],
+        ["Marcus", "I'd better ask you to spell the surname."],
+        ["Ellen", "Everybody does. It's P, R, I, D, E, A, U, X."],
+        ["Marcus", "Lovely, thank you. And have you got a particular date in mind?"],
+        ["Ellen", "Well, we'd set our hearts on the twenty-first of June, but my sister has her final exams that week, so we've gone for the fifth of July instead."],
+        ["Marcus", "Let me look. Yes, that's still free, although summer dates do go quickly. And roughly how many guests are you expecting?"],
+        ["Ellen", "The first list had a hundred and forty people on it, which was ridiculous. We've been quite strict, and it's now a hundred and fifteen."],
+        ["Marcus", "That's a very comfortable number for us. We've got three rooms that we use for weddings. The Long Gallery is the famous one, but it takes two hundred, so you might feel a bit lost in there. The Garden Room is pretty, but it only holds eighty. I think the Library would suit you best. It seats a hundred and thirty, and the doors open straight on to the lawn."],
+        ["Ellen", "That sounds ideal. I think I saw a picture of it on your website. And what would it cost to hire for the day?"],
+        ["Marcus", "The normal summer rate is three thousand four hundred pounds. However, we're running an offer at the moment, so if you confirm before the end of this month, it comes down to two thousand nine hundred and fifty."],
+        ["Ellen", "Oh, that makes quite a difference. What do we actually get for that?"],
+        ["Marcus", "You'd have the room from nine in the morning, and the price covers tables, chairs and all the lighting. It doesn't include flowers or tablecloths, I'm afraid. We can recommend a florist in the village if that helps."],
+        ["Ellen", "My aunt's doing the flowers, so that's fine. What about food? A friend of ours runs a small catering company and we'd really like to use her."],
+        ["Marcus", "That's no problem at all. We don't insist on our own kitchen team like some venues do. The only thing we ask is that outside caterers send us a copy of their hygiene certificate at least four weeks beforehand."],
+        ["Ellen", "I'm sure she's got one. I'll let her know. And we've booked a band for the evening. Is there a limit on how late they can play?"],
+        ["Marcus", "Yes, there is. Guests can stay until midnight, but the music itself has to stop at eleven thirty. We do have neighbours, and we've promised them that."],
+        ["Ellen", "That seems fair. Now, most people will be driving. Is there enough space for cars?"],
+        ["Marcus", "There's a big field beside the main gate which is free to use. If the ground's too wet, though, we can't let cars on to it, so in bad weather everyone parks at the school across the road. We have an arrangement with them at weekends."],
+        ["Ellen", "Good, so there's a plan if it rains. I think the next step is to come and see it. Could we visit one day next week?"],
+        ["Marcus", "I'd be glad to show you round. I've got Tuesday morning, or Thursday after four."],
+        ["Ellen", "I could do Tuesday, but my partner works in the mornings and he ought to see it as well. Let's say Thursday."],
+        ["Marcus", "Perfect. I'll put you down for quarter past four. Come to the front entrance and ring the bell, and I'll come and find you."],
+        ["Ellen", "Wonderful. Thanks very much for your help, Marcus."],
+        ["Marcus", "My pleasure. See you next week."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Larkmead House: wedding enquiry form",
+          "limit": 2,
+          "items": [
+            { "q": "Customer's name: Ellen ____", "key": "Prideaux", "ex": "Nama keluarga dieja huruf demi huruf: P-R-I-D-E-A-U-X.", "ev": "It's P, R, I, D, E, A, U, X." },
+            { "q": "Date of wedding: ____", "key": "5 July", "alt": ["5th July", "July 5", "July 5th", "fifth July"], "ex": "Tanggal 21 Juni batal karena adiknya ujian; tanggal yang dipilih adalah 5 Juli.", "ev": "so we've gone for the fifth of July instead" },
+            { "q": "Expected number of guests: ____", "key": "115", "ex": "Daftar awal 140 orang sudah dikurangi menjadi 115.", "ev": "it's now a hundred and fifteen" },
+            { "q": "Recommended room: the ____", "key": "Library", "ex": "Long Gallery terlalu besar dan Garden Room terlalu kecil, jadi Marcus menyarankan Library.", "ev": "I think the Library would suit you best." },
+            { "q": "Cost of hire if confirmed this month: £____", "key": "2,950", "alt": ["2950"], "ex": "Tarif biasa £3,400, tetapi turun menjadi £2,950 bila dipastikan sebelum akhir bulan.", "ev": "it comes down to two thousand nine hundred and fifty" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Notes on arrangements",
+          "limit": 2,
+          "items": [
+            { "q": "The price covers tables, chairs and ____", "key": "lighting", "alt": ["the lighting"], "ex": "Harga mencakup meja, kursi, dan pencahayaan; bunga dan taplak tidak termasuk.", "ev": "the price covers tables, chairs and all the lighting" },
+            { "q": "Outside caterers must send in their hygiene ____ four weeks before the event", "key": "certificate", "ex": "Katering luar wajib mengirim salinan sertifikat kebersihan.", "ev": "send us a copy of their hygiene certificate at least four weeks beforehand" },
+            { "q": "The band must finish playing by ____ p.m.", "key": "11.30", "alt": ["11:30", "eleven thirty"], "ex": "Tamu boleh tinggal sampai tengah malam, tetapi musik berhenti pukul 11.30.", "ev": "the music itself has to stop at eleven thirty" },
+            { "q": "In wet weather, guests should park at the ____", "key": "school", "ex": "Lapangan tidak dipakai saat basah; semua mobil parkir di sekolah di seberang jalan.", "ev": "in bad weather everyone parks at the school across the road" },
+            { "q": "Day of visit: ____", "key": "Thursday", "ex": "Selasa ditolak karena pasangannya bekerja pagi hari; mereka memilih Kamis.", "ev": "Let's say Thursday." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Briefing for a cycling tour",
+      "topic": "travel-tourism",
+      "voices": { "Joanna": "f" },
+      "script": [
+        ["Joanna", "Good evening, everyone, and welcome to the Carrow Coast cycling tour. I'm Joanna, and I'll be your guide for the next four days. Tonight I'd like to explain how things work, and then say a little about the places where we'll be stopping."],
+        ["Joanna", "First, the route. If any of you have looked at last year's brochure, you'll notice that the first day is different. Some people assume we made it easier because riders complained about the hills. I'm sorry to tell you that the hills are all still there! The fact is that a quarry has opened nearby, and lorries now use the old road from morning till night. So we've moved on to the small lanes, which are far more pleasant, even if they add a couple of kilometres."],
+        ["Joanna", "Next, your luggage. Your bags will travel by van from one guest house to the next, so you only need to carry a small daypack. You don't have to take anything down to the van yourselves. The staff will do that. All we ask is that your bag is packed and left in your bedroom by half past eight each morning. The labels we gave you when you arrived will last for the whole trip, so please don't take them off."],
+        ["Joanna", "Now, what if something goes wrong on the road? We don't all ride at the same speed, and that's fine. I'll be at the front, and my colleague Pete will always be the last rider. So if you have a puncture and you can't see anyone, just move off the road and stay where you are, and Pete will reach you with his tools. Please don't start walking to look for help, and there's no point in ringing the van, because it may be an hour away on the other side of the hills."],
+        ["Joanna", "People often ask what they should have with them. Lunch and snacks are provided every day, and there's a bottle of sun cream in each of the support bags. But the one thing that riders tell me they wish they'd brought is a pair of padded gloves. Your hands take a lot of pressure over four days. The shop opposite this guest house sells them, and it opens at eight tomorrow, so do pop in before we leave."],
+        ["Joanna", "Right, let me tell you about the stops. Tomorrow morning we'll have a break at Denholt Mill. The old water wheel still turns, and they grind their own flour and bake with it on the premises, so the smell when you arrive is wonderful. After lunch we visit Saint Orrin's Chapel. It stands on top of a rock, and the track is far too rough for bikes. We'll lock them at the gate and climb the last ten minutes up the steps. You can take as many photographs as you like inside."],
+        ["Joanna", "On day two we follow the cliffs to Carrow Lighthouse. For three years visitors couldn't go in, because the staircase was being repaired, but the work was completed this spring and we'll be one of the first groups to climb it. That afternoon we stop at Wexcombe Gardens. The public normally pay twelve pounds each to get in, but the owners are keen cyclists themselves, and they never charge our riders a penny. So do put something in the collection box if you enjoy it."],
+        ["Joanna", "Day three begins at Skerry Beach. I'm going to ask you to have breakfast at seven that day, and I promise there's a good reason. By about ten o'clock the coaches start to arrive and the sand fills up, whereas at eight you'll probably have it to yourselves, along with a few seals. And finally, on day four, we finish at the village of Marsh End. Some of you may feel that you've been there already. That's because its harbour appeared in a well-known film about smugglers, and the café has pictures of the actors all over its walls. Now, are there any questions before we eat?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why has the route for the first day been changed?", "options": [["A", "Riders found the old one too hilly."], ["B", "The old one was too long."], ["C", "There is more traffic on the old road."]], "key": "C", "ex": "Truk tambang kini melewati jalan lama sepanjang hari. Bukit-bukitnya tetap ada, dan rute baru justru lebih panjang.", "ev": "a quarry has opened nearby, and lorries now use the old road from morning till night" },
+            { "q": "What must riders do with their main bags each morning?", "options": [["A", "take them down to the van"], ["B", "leave them in their rooms"], ["C", "attach a new label to them"]], "key": "B", "ex": "Tas cukup ditinggalkan di kamar sebelum 08.30; staf yang membawanya ke van dan label lama tetap dipakai.", "ev": "your bag is packed and left in your bedroom by half past eight each morning" },
+            { "q": "What should riders do if they have a problem when they are alone on the road?", "options": [["A", "wait for a member of staff to arrive"], ["B", "telephone the driver of the van"], ["C", "walk to the nearest village"]], "key": "A", "ex": "Pete selalu berada paling belakang, jadi peserta cukup menunggu. Menelepon van dan berjalan kaki sama-sama dilarang.", "ev": "just move off the road and stay where you are, and Pete will reach you with his tools" },
+            { "q": "What does Joanna advise riders to buy before the tour starts?", "options": [["A", "snacks"], ["B", "sun cream"], ["C", "gloves"]], "key": "C", "ex": "Camilan dan tabir surya sudah disediakan; yang disarankan dibeli adalah sarung tangan berbantalan.", "ev": "the one thing that riders tell me they wish they'd brought is a pair of padded gloves" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Joanna say about each of the following places? Choose SIX answers from the box and write the correct letter, A–H, next to Questions 15–20.",
+          "options": [["A", "It is better to go there early."], ["B", "It has recently reopened."], ["C", "Visitors may not take photographs."], ["D", "Food is made there."], ["E", "The last part of the journey is on foot."], ["F", "Tour members can enter free of charge."], ["G", "It was used as a film location."], ["H", "It is closed in bad weather."]],
+          "items": [
+            { "q": "Denholt Mill", "key": "D", "ex": "Di kincir ini tepung digiling lalu dipanggang di tempat, jadi makanan dibuat di sana.", "ev": "they grind their own flour and bake with it on the premises" },
+            { "q": "Saint Orrin's Chapel", "key": "E", "ex": "Sepeda dikunci di gerbang, lalu peserta menaiki tangga selama sepuluh menit. Memotret justru boleh, jadi C salah.", "ev": "We'll lock them at the gate and climb the last ten minutes up the steps." },
+            { "q": "Carrow Lighthouse", "key": "B", "ex": "Mercusuar tertutup tiga tahun untuk perbaikan tangga dan baru selesai musim semi ini.", "ev": "the work was completed this spring and we'll be one of the first groups to climb it" },
+            { "q": "Wexcombe Gardens", "key": "F", "ex": "Umum membayar 12 pound, tetapi peserta tur tidak pernah dikenai biaya.", "ev": "they never charge our riders a penny" },
+            { "q": "Skerry Beach", "key": "A", "ex": "Pukul delapan pantai masih sepi; mulai pukul sepuluh rombongan bus datang.", "ev": "at eight you'll probably have it to yourselves" },
+            { "q": "Marsh End", "key": "G", "ex": "Pelabuhannya muncul dalam film terkenal tentang penyelundup.", "ev": "its harbour appeared in a well-known film about smugglers" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reviewing a teaching placement",
+      "topic": "education",
+      "voices": { "Dr Hale": "f", "Owen": "m" },
+      "script": [
+        ["Dr Hale", "Come in, Owen. So, six weeks at Fernside Primary, all finished. I've read your draft report, but before we look at that, tell me how the placement went. Was the beginning as hard as you'd feared?"],
+        ["Owen", "It was hard, but not in the way I'd expected. I'd been dreading behaviour, and actually the class was very calm. And I learned their names in two days, because the teacher gave me a seating plan. What I couldn't do was judge how long anything would take. I'd plan an activity for forty minutes and they'd be finished in twenty-five."],
+        ["Dr Hale", "That's extremely common. And you had Mrs Kaur as your mentor. What was her advice?"],
+        ["Owen", "She was brilliant. I assumed she'd criticise my slides, because I use a lot of them, but she said they were clear. Her point was that I hardly ever stopped talking. She told me to ask a question and then simply wait, because the children would fill the silence if I let them. And they did."],
+        ["Dr Hale", "Good for her. Now, you mention a science lesson in week three that didn't go well."],
+        ["Owen", "The one on magnets, yes. That was group work, and I'd thought it through quite carefully. Only three children in each group, and enough magnets for everybody. But I never told them who was supposed to record the results, who was testing and so on. So in most groups one confident child did the lot while the other two looked out of the window."],
+        ["Dr Hale", "Well, you won't make that mistake twice. What about marking? Trainees usually tell me it takes over their lives."],
+        ["Owen", "I'd been warned about the hours, so I was prepared for that part. What I hadn't expected was how much I'd find out about myself. When eighteen children out of thirty make the same error in fractions, that's not their fault. It means that my explanation didn't work."],
+        ["Dr Hale", "That's a really valuable thing to have noticed. Now, your observation notes. I have to say that some of these are a bit vague."],
+        ["Owen", "I know. Those are the ones I left until the weekend, and by then I'd forgotten the details. I should have done them before I went home."],
+        ["Dr Hale", "I agree. The length is fine, and I don't mind the handwriting. But on the next placement, do them on the day, please."],
+        ["Owen", "I will. Definitely."],
+        ["Dr Hale", "Right, let's go through the report itself, section by section. The background on the school. You say there are three hundred and ten pupils, and then on the next page it's two hundred and eighty."],
+        ["Owen", "Oh dear. One of those must be from an old website. I'll ring the school office and find out which is right."],
+        ["Dr Hale", "Please do. Then you've got four complete lesson plans in the middle of the report, and they go on for eleven pages. It rather interrupts the story."],
+        ["Owen", "Should I take them out?"],
+        ["Dr Hale", "No, the examiners will want to see them. But they'd be better at the end, in an appendix, and you can refer to them from the main text."],
+        ["Owen", "OK, that's easy. What did you think of the case study, about the boy who'd just arrived from abroad?"],
+        ["Dr Hale", "It was the most interesting thing in the whole report, and it was over in half a page! I wanted to know what you tried with him, and how he responded in the later weeks."],
+        ["Owen", "I've got plenty of notes on that, so I can easily say more. I was worried about the word limit, but moving those plans will give me room."],
+        ["Dr Hale", "Exactly. Now, the reflection section. The ideas are good, but it reads like a diary. 'I was so tired on Wednesday', that sort of thing."],
+        ["Owen", "So it needs to sound more academic. I could keep the same points but put them more formally."],
+        ["Dr Hale", "That's what I'd do. And finally the conclusion. I read it twice, looking for something to complain about."],
+        ["Owen", "And? I did wonder whether it needed a chart or something."],
+        ["Dr Hale", "Not at all. It's clear, it's brief, and it answers the question. Don't touch it."],
+        ["Owen", "That's a relief. I'll get the rest done by Friday."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What did Owen find most difficult at the start of the placement?", "options": [["A", "remembering who the children were"], ["B", "estimating how long tasks would last"], ["C", "keeping the class under control"]], "key": "B", "ex": "Owen tidak bisa menaksir durasi kegiatan. Nama murid cepat dihafal dan kelasnya tenang.", "ev": "What I couldn't do was judge how long anything would take." },
+            { "q": "What did Mrs Kaur encourage Owen to do?", "options": [["A", "speak less during lessons"], ["B", "reduce the number of slides"], ["C", "ask easier questions"]], "key": "A", "ex": "Mentornya menilai Owen hampir tidak pernah berhenti bicara; slide-nya dianggap sudah jelas.", "ev": "Her point was that I hardly ever stopped talking." },
+            { "q": "Why was the science lesson unsuccessful?", "options": [["A", "The groups were too large."], ["B", "There was not enough equipment."], ["C", "The children's roles were not explained."]], "key": "C", "ex": "Owen tidak memberi tahu siapa mengerjakan apa. Kelompoknya kecil dan magnetnya cukup.", "ev": "I never told them who was supposed to record the results, who was testing and so on" },
+            { "q": "What surprised Owen about marking the children's work?", "options": [["A", "how many hours it required"], ["B", "what it showed about his own teaching"], ["C", "how much the children disliked fractions"]], "key": "B", "ex": "Kesalahan yang sama pada 18 anak menunjukkan penjelasannya kurang berhasil. Soal lamanya waktu ia sudah diperingatkan.", "ev": "What I hadn't expected was how much I'd find out about myself." },
+            { "q": "Dr Hale and Owen agree that his observation notes should have been", "options": [["A", "written sooner."], ["B", "more neatly presented."], ["C", "considerably longer."]], "key": "A", "ex": "Catatan yang ditunda sampai akhir pekan menjadi kabur; keduanya setuju harus ditulis hari itu juga. Panjang dan tulisan tangannya tidak dipersoalkan.", "ev": "I should have done them before I went home." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the speakers decide about each part of the report? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 26–30.",
+          "options": [["A", "give more detail"], ["B", "move it to a different place"], ["C", "remove it completely"], ["D", "change the style"], ["E", "leave it as it is"], ["F", "check a fact"], ["G", "add a chart"]],
+          "items": [
+            { "q": "background on the school", "key": "F", "ex": "Jumlah murid ditulis berbeda (310 dan 280), jadi Owen akan memastikannya ke kantor sekolah.", "ev": "I'll ring the school office and find out which is right." },
+            { "q": "lesson plans", "key": "B", "ex": "Rencana pelajaran tidak dibuang, tetapi dipindahkan ke lampiran di akhir laporan.", "ev": "they'd be better at the end, in an appendix" },
+            { "q": "case study", "key": "A", "ex": "Bagian ini paling menarik tetapi hanya setengah halaman, jadi Owen akan menambah isinya.", "ev": "I've got plenty of notes on that, so I can easily say more." },
+            { "q": "reflection", "key": "D", "ex": "Isinya bagus tetapi terdengar seperti buku harian; poinnya tetap, gayanya dibuat lebih formal.", "ev": "I could keep the same points but put them more formally." },
+            { "q": "conclusion", "key": "E", "ex": "Dr Hale meminta kesimpulan tidak diubah; usul menambah grafik ditolak.", "ev": "It's clear, it's brief, and it answers the question. Don't touch it." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The intelligence of the octopus",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. When we talk about clever animals, we usually think of apes, dolphins, perhaps crows. All of these have backbones, and all of them are fairly close to us on the tree of life. Today I want to look at an animal that isn't. The octopus is a mollusc, which means that its relatives include oysters and snails, hardly creatures that are famous for their brains. The last ancestor that we shared with it was probably a simple worm-like animal living more than five hundred million years ago. So if an octopus is intelligent, that intelligence developed quite separately from our own."],
+        ["Lecturer", "Let's start with the nervous system. A common octopus has around five hundred million nerve cells, which puts it in roughly the same range as a dog. What's really strange is where they are. In our case, the great majority of neurons sit in the head. In an octopus, about two thirds of them are found in the arms. Each arm can carry out quite complicated movements without waiting for detailed orders from the brain. And the suckers do more than hold on to things. They're full of receptors, so an octopus can taste whatever it touches. Imagine having a tongue on each of your fingertips, and you'll have some idea of what that's like."],
+        ["Lecturer", "Now, what can they do with this equipment? In laboratories, octopuses have learned to find their way through simple mazes and to tell different shapes apart. The best-known demonstration is the glass jar. If you put a crab inside and close the lid, many octopuses will work out how to unscrew it and get at the food. There's also evidence that they can tell people apart. In one aquarium study, two keepers treated the animals differently. One always brought food, while the other gently touched them with a rough stick. Both keepers wore the same uniform, so clothing gave no clue. Yet within a couple of weeks, the octopuses were moving towards the first keeper and away from the second."],
+        ["Lecturer", "In the wild, perhaps the most striking behaviour was filmed off the coast of Indonesia. The veined octopus lives on open sand, where there's nowhere to hide. Divers saw individuals collecting halves of coconut shells which people had thrown away, stacking them, and carrying them along the sea bed. When danger appeared, the animal climbed inside and pulled the two halves together. Carrying an object now because it will be useful later is something we'd normally associate with planning, although I should say that not everyone accepts that word here."],
+        ["Lecturer", "You'll all have seen films of octopuses changing their appearance. They do it in a fraction of a second, using tiny bags of pigment in the skin. Here's the puzzle. Their eyes contain only one type of light receptor, so as far as we can tell they don't see colour at all. How they manage to match a background so well is still being investigated. They can alter the texture of the skin too. Small muscles push it up into points and ridges, so that a smooth animal suddenly looks like a piece of weed-covered rock."],
+        ["Lecturer", "All of this raises a question. Big nervous systems are expensive to run, and we usually explain them in one of two ways. Either the animal lives a long time, so learning pays off, or it lives in a complex society. The octopus does neither. Most species live alone, and many survive for only a year or two. Females typically stop eating while they guard their eggs, and die soon after these hatch, so there's no chance for parents to teach their young anything."],
+        ["Lecturer", "One popular theory points to something that the octopus lost. Its ancestors were protected by a hard shell. At some point in evolution this disappeared, which allowed the animal to squeeze into tiny spaces and hunt in new ways, but it also left a soft body full of protein with no defence against fish. According to this view, an animal in that position has to survive by its wits. It's an attractive idea, although it's difficult to test. Next week, we'll compare the octopus with its close cousin, the cuttlefish."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Octopus intelligence",
+          "limit": 1,
+          "items": [
+            { "q": "The octopus belongs to the same animal group as oysters and ____", "key": "snails", "ex": "Dosen menyebut kerabat gurita: tiram dan siput.", "ev": "its relatives include oysters and snails" },
+            { "q": "Most of an octopus's nerve cells are located in its ____", "key": "arms", "ex": "Sekitar dua pertiga neuron berada di lengan, bukan di kepala seperti pada manusia.", "ev": "about two thirds of them are found in the arms" },
+            { "q": "Its suckers allow it to feel and also to ____ objects", "key": "taste", "ex": "Pengisapnya penuh reseptor sehingga gurita mengecap apa pun yang disentuhnya.", "ev": "an octopus can taste whatever it touches" },
+            { "q": "Laboratory test: many can open a jar in order to get a ____", "key": "crab", "ex": "Kepiting ditaruh dalam stoples dan gurita membuka tutupnya untuk memakannya.", "ev": "If you put a crab inside and close the lid" },
+            { "q": "Aquarium study: they told two keepers apart, although each wore an identical ____", "key": "uniform", "ex": "Seragam yang sama berarti pakaian bukan petunjuk bagi gurita.", "ev": "Both keepers wore the same uniform, so clothing gave no clue." },
+            { "q": "In Indonesia, some carry pieces of ____ shell to hide in", "key": "coconut", "ex": "Gurita bergurat mengumpulkan belahan batok kelapa dan membawanya sebagai tempat berlindung.", "ev": "individuals collecting halves of coconut shells" },
+            { "q": "They match their background even though they probably cannot see ____", "key": "colour", "alt": ["color", "colours", "colors"], "ex": "Matanya hanya punya satu jenis reseptor cahaya, jadi tampaknya tidak melihat warna.", "ev": "as far as we can tell they don't see colour at all" },
+            { "q": "Small ____ change the texture of the skin", "key": "muscles", "ex": "Otot-otot kecil mendorong kulit menjadi tonjolan dan lipatan.", "ev": "Small muscles push it up into points and ridges" },
+            { "q": "Females usually stop feeding while protecting their ____", "key": "eggs", "ex": "Induk betina berhenti makan saat menjaga telurnya, lalu mati tak lama setelah menetas.", "ev": "Females typically stop eating while they guard their eggs" },
+            { "q": "One theory: intelligence developed after its ancestors lost their ____", "key": "shell", "alt": ["shells"], "ex": "Hilangnya cangkang membuat tubuh lunaknya tanpa pelindung sehingga harus bertahan dengan kecerdikan.", "ev": "Its ancestors were protected by a hard shell. At some point in evolution this disappeared" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Steps in the Hillside",
+      "topic": "environment",
+      "paragraphs": [
+        "Across much of the world, farmers have faced the same awkward problem: the land that receives reliable rain is often too steep to plough. Soil on a bare slope is easily washed away, and water runs off before roots can make use of it. One answer, worked out independently on several continents, was to reshape the hillside itself. By cutting a slope into a series of level steps, each held in place by a wall or bank, people created fields where none had existed. These terraces can still be seen from the Andes to the Himalayas, and in some districts they remain the basis of the local diet.",
+        "Building a terrace was more complicated than its simple outline suggests. In the Andes, workers dug down to a firm base and then raised a retaining wall of fitted stone that leaned slightly into the hill. The space behind the wall was filled in layers: large stones first, then gravel, then sandy earth and finally fertile topsoil, some of it carried up in baskets from the valley floor. The hidden layers mattered as much as the soil on top. They allowed surplus water to drain away slowly, so that the wall was not pushed outwards by the weight of waterlogged earth after a storm.",
+        "Stone walls had a further advantage at high altitude. During the day they took in warmth from the sun, and at night they released it gradually around the plants, which reduced the damage done by frost. Because each level lies at a different height, conditions also change from one step to the next, and a single family could grow maize on the lower, warmer terraces and potatoes further up. Some historians believe that the great circular terraces at Moray, in Peru, were used by the Incas to test how crops behaved in different conditions. No written record confirms this, however, and other explanations, including a ceremonial one, have also been put forward.",
+        "Rice terraces, such as those built by the Ifugao people of the northern Philippines, set their makers a different challenge. Each field is really a shallow pond, so its surface has to be almost perfectly flat. Water from springs and streams is led along channels to the highest fields and then passes from one pond to the next by the force of gravity alone. For this reason, families have traditionally looked after the woodland on the hilltops, which soaks up rain and lets it out slowly during drier months. Water cannot be managed by one household acting alone either, since anyone who blocks a channel harms everybody below. The terraces therefore depend on agreements between neighbours as much as on engineering.",
+        "For many years, guidebooks stated that the Ifugao terraces were two thousand years old. The figure came mainly from estimates of how long it would have taken to build them by hand. More recent excavations, in which charcoal and plant remains from the fields were dated, suggest that many of the wet-rice terraces were constructed, or greatly extended, only within the last few centuries, perhaps when lowland communities moved into the mountains to avoid Spanish rule. Some local people were unhappy with this conclusion. The archaeologists involved have argued that it makes the achievement more remarkable, not less, because a landscape on this scale would have been completed in just a few generations.",
+        "A terrace is never finished. Walls begin to bulge, channels fill with silt, and the roots of weeds loosen the stones. When young people leave for jobs in the city, this routine work is left undone. In parts of the Mediterranean, large areas of terraced olive groves and vineyards were given up during the twentieth century. It would be wrong to imagine that such land simply returns to nature. Wild plants may protect the soil at first, but once a wall collapses, water pours through the gap, and the erosion that follows can be worse than on a slope that was never terraced. In dry regions there is another danger: the shrubs that spread across unused steps provide fuel for summer wildfires.",
+        "Interest in saving terraces has grown in recent decades. Dry-stone walling, the craft of building without mortar, was added to a United Nations list of cultural heritage in 2018, and courses in several European countries now teach it to volunteers. Repair is rarely cheap, though. Narrow steps are unsuitable for large machines, so most tasks must be done by hand, and the crops have to be sold at a higher price to cover the cost of labour. Some growers manage this by advertising the landscape on their labels, while others earn extra income from walkers. Engineers have a further reason to be interested. A hillside of well-kept terraces slows the rain down, and in some valleys restoring them may be a sensible way of holding back floodwater before it reaches the towns below."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "The idea of terracing spread around the world from a single region.", "key": "FALSE", "ex": "Teks menyebut cara ini ditemukan secara terpisah di beberapa benua, bukan menyebar dari satu tempat.", "ev": "One answer, worked out independently on several continents, was to reshape the hillside itself." },
+            { "q": "Some of the soil used in Andean terraces was brought from lower ground.", "key": "TRUE", "ex": "Sebagian tanah subur dibawa naik dari dasar lembah, artinya dari tempat yang lebih rendah.", "ev": "fertile topsoil, some of it carried up in baskets from the valley floor" },
+            { "q": "In the Andes, potatoes were considered a more valuable crop than maize.", "key": "NOT GIVEN", "ex": "Teks hanya menjelaskan di ketinggian mana jagung dan kentang ditanam, bukan mana yang lebih berharga.", "ev": "a single family could grow maize on the lower, warmer terraces and potatoes further up" },
+            { "q": "Documents from the time show that the Incas carried out crop experiments at Moray.", "key": "FALSE", "ex": "Itu hanya keyakinan sebagian sejarawan; teks menegaskan tidak ada catatan tertulis yang membenarkannya.", "ev": "No written record confirms this" },
+            { "q": "Woodland above the Ifugao fields helps to provide water when there is less rain.", "key": "TRUE", "ex": "Hutan menyerap hujan lalu melepaskannya perlahan pada bulan-bulan kering.", "ev": "the woodland on the hilltops, which soaks up rain and lets it out slowly during drier months" },
+            { "q": "The archaeologists believe that the new dates make the Ifugao terraces less impressive.", "key": "FALSE", "ex": "Mereka justru berpendapat pencapaian itu lebih luar biasa karena selesai dalam beberapa generasi saja.", "ev": "The archaeologists involved have argued that it makes the achievement more remarkable, not less" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Terraces: decline and recovery",
+          "limit": 1,
+          "items": [
+            { "q": "Without regular care, water channels become blocked by ____", "key": "silt", "ex": "Paragraf F menyebut saluran terisi endapan lumpur (silt) bila tidak dirawat.", "ev": "Walls begin to bulge, channels fill with silt" },
+            { "q": "In the Mediterranean, many vineyards and ____ groves on terraces were abandoned", "key": "olive", "ex": "Yang ditinggalkan adalah kebun anggur dan kebun zaitun berteras.", "ev": "large areas of terraced olive groves and vineyards were given up" },
+            { "q": "After a wall falls down, ____ may be more serious than on untouched slopes", "key": "erosion", "ex": "Air yang mengalir lewat celah dinding menimbulkan erosi yang lebih parah.", "ev": "the erosion that follows can be worse than on a slope that was never terraced" },
+            { "q": "In dry areas, shrubs on unused terraces can act as ____ for fires", "key": "fuel", "ex": "Semak di teras kosong menjadi bahan bakar kebakaran musim panas.", "ev": "the shrubs that spread across unused steps provide fuel for summer wildfires" },
+            { "q": "Volunteers can take courses in walling without the use of ____", "key": "mortar", "ex": "Dry-stone walling adalah keahlian membangun dinding tanpa adukan semen (mortar).", "ev": "Dry-stone walling, the craft of building without mortar" },
+            { "q": "Produce costs more because large ____ cannot be used on narrow steps", "key": "machines", "ex": "Undakan sempit tidak cocok untuk mesin besar sehingga pekerjaan dilakukan dengan tangan.", "ev": "Narrow steps are unsuitable for large machines" },
+            { "q": "Restored terraces could protect towns from ____", "key": "floodwater", "ex": "Teras yang terawat memperlambat aliran hujan dan menahan air banjir sebelum mencapai kota.", "ev": "a sensible way of holding back floodwater before it reaches the towns below" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "When Noon Became the Same Everywhere",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Until the nineteenth century, noon was a local affair. It was the moment when the sun stood highest over a particular town, and since the earth turns from west to east, that moment arrived later the further west one lived. In Britain, midday in Bristol came about ten minutes after midday in London. Hardly anyone was troubled by this. A coach journey between the two cities took so many hours that a few minutes were of no importance, and the guards who travelled with the mail simply carried watches that could be adjusted to gain or lose a little on the way.",
+        "The railways changed the scale of the problem. A train covered in an hour what a coach had covered in most of a day, and a timetable that listed departures in the local time of each station was close to unreadable. Confusion was not the only difficulty. Many early lines had a single track which was used in both directions, and trains were kept apart largely by the clock. If two drivers were following watches that did not agree, each might honestly believe that the line ahead was clear.",
+        "Britain's Great Western Railway began using London time throughout its network in 1840, and most other companies followed before the end of the decade. At first the correct time had to be carried physically, by a guard with a reliable watch. The spread of the telegraph offered something better. From 1852 the Royal Observatory at Greenwich sent out a regular electrical signal along the wires, so that a clock hundreds of kilometres away could be corrected within moments. By the middle of the decade, the great majority of public clocks in the country were showing Greenwich time.",
+        "Not every town gave in gracefully. Some citizens felt that their own noon was the true one, fixed by nature, and that 'railway time' was merely a convenience for a private business. Bristol found a compromise that can still be seen today: the clock on its Corn Exchange was given an extra minute hand, so that one showed local time and the other London time. The courts were not much clearer. In 1858 a judge decided that a case in Dorset had to be heard according to local time, not the time displayed on the town clock. Parliament did not settle the matter until 1880, forty years after the first railway company had made its choice.",
+        "In North America the distances, and therefore the differences, were far greater. By the early 1880s railway companies in the United States were using around fifty separate standards, most of them based on the city in which the company had its headquarters. A large station might display several clocks side by side, one for each line. After long discussion the companies agreed among themselves to divide the continent into broad zones, each an hour apart, and on 18 November 1883 stations across the country reset their clocks. No official had ordered them to do so. Congress did not turn the zones into law until 1918, by which time most people had been living by them for a generation.",
+        "In 1884 representatives of some two dozen nations had met in Washington to choose a single line from which longitude, and in effect time, could be measured. Greenwich was the practical choice, since a large share of the world's shipping already used charts based on it. Agreement was not complete. France abstained in the vote and continued to set its clocks by Paris for many years. When it finally changed, in 1911, the new law avoided any mention of the English observatory. It defined legal time in France as Paris time, delayed by nine minutes and twenty-one seconds.",
+        "A map of time zones today looks nothing like the tidy set of equal strips that the reformers imagined. China, which is wide enough for five zones, uses only one, so that in the far west the winter sun may not rise until mid-morning. India chose a single time that is set to the half hour rather than to a whole hour. Several countries have moved from one zone to another in order to share business hours with an important trading partner. These decisions are made in ministries, not observatories. The railways taught the world that the hour on the clock did not have to come from the sky; governments have been making use of that discovery ever since."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–x.",
+          "options": [["i", "A decision taken by companies, not by government"], ["ii", "The high price of accurate watches"], ["iii", "A danger as well as a nuisance"], ["iv", "Differences that caused little concern"], ["v", "Resistance in the towns and uncertainty in the law"], ["vi", "Why passengers returned to road travel"], ["vii", "Time zones shaped by national interests"], ["viii", "New technology carries the time across a country"], ["ix", "An international standard with one reluctant nation"], ["x", "A scientific error in early timetables"]],
+          "items": [
+            { "q": "Paragraph A", "key": "iv", "ex": "Perbedaan waktu antarkota ada, tetapi hampir tak seorang pun terganggu karena perjalanan sangat lama.", "ev": "Hardly anyone was troubled by this." },
+            { "q": "Paragraph B", "key": "iii", "ex": "Jadwal yang membingungkan (gangguan) ditambah risiko tabrakan di jalur tunggal (bahaya).", "ev": "Confusion was not the only difficulty." },
+            { "q": "Paragraph C", "key": "viii", "ex": "Telegraf menyebarkan sinyal waktu Greenwich ke seluruh Inggris. Jam saku hanya cara lama, jadi ii salah.", "ev": "The spread of the telegraph offered something better." },
+            { "q": "Paragraph D", "key": "v", "ex": "Sebagian kota menolak waktu kereta dan pengadilan pun belum jelas sampai undang-undang 1880.", "ev": "Not every town gave in gracefully. ... The courts were not much clearer." },
+            { "q": "Paragraph E", "key": "i", "ex": "Perusahaan kereta Amerika menyepakati zona waktu sendiri tanpa perintah pejabat.", "ev": "No official had ordered them to do so." },
+            { "q": "Paragraph F", "key": "ix", "ex": "Greenwich dipilih sebagai acuan dunia, tetapi Prancis abstain dan lama menolak.", "ev": "France abstained in the vote and continued to set its clocks by Paris for many years." },
+            { "q": "Paragraph G", "key": "vii", "ex": "Zona waktu masa kini ditentukan kementerian demi kepentingan negara, misalnya perdagangan.", "ev": "These decisions are made in ministries, not observatories." }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The road to standard time",
+          "limit": 1,
+          "items": [
+            { "q": "Before the railways, coach guards dealt with small time differences by adjusting their ____.", "key": "watches", "ex": "Penjaga kereta kuda membawa jam yang bisa diatur agar lebih cepat atau lambat.", "ev": "simply carried watches that could be adjusted to gain or lose a little on the way" },
+            { "q": "On early railways, two trains could meet if a line had only one ____ and the drivers' times did not match.", "key": "track", "ex": "Jalur tunggal dipakai dua arah sehingga selisih jam bisa berakibat fatal.", "ev": "Many early lines had a single track which was used in both directions" },
+            { "q": "From 1852, clocks far from London could be corrected by a ____ sent from Greenwich.", "key": "signal", "ex": "Observatorium Greenwich mengirim sinyal listrik teratur lewat kabel telegraf.", "ev": "the Royal Observatory at Greenwich sent out a regular electrical signal along the wires" },
+            { "q": "In Bristol, a public clock was fitted with a second minute ____ so that it could show two times.", "key": "hand", "ex": "Jam Corn Exchange diberi jarum menit tambahan untuk waktu lokal dan waktu London.", "ev": "the clock on its Corn Exchange was given an extra minute hand" },
+            { "q": "In the United States, each railway usually took its time from the city where its ____ were situated.", "key": "headquarters", "ex": "Sebagian besar standar waktu mengikuti kota tempat kantor pusat perusahaan.", "ev": "based on the city in which the company had its headquarters" },
+            { "q": "American time zones were finally given legal force by ____ in 1918.", "key": "Congress", "ex": "Kongres baru menjadikan zona itu undang-undang pada 1918, 35 tahun setelah dipakai perusahaan kereta.", "ev": "Congress did not turn the zones into law until 1918" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In Defence of Looking Back",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Nostalgia began its career as an illness. In 1688 a young medical student, Johannes Hofer, joined two Greek words, one meaning 'return home' and the other 'pain', to name a condition he had observed in people living far from their birthplace. Swiss soldiers serving in foreign armies were thought to be especially at risk. Doctors of the period looked for physical causes. One blamed the change in air pressure when mountain people moved to the plains; others wondered whether a lifetime of listening to cowbells had harmed the ears and brain. Such theories now seem comic, but they show how seriously the complaint was taken. Patients were given medicines, and if all else failed they were sent back to the Alps.",
+        "Over the next two centuries the word drifted away from medicine and, more interestingly, away from geography. Homesickness can be cured with a ticket. Nostalgia, as we now use the term, is a longing for a time, and no railway runs to 1985. Perhaps because the desire cannot be satisfied, it kept something of its bad reputation. For much of the twentieth century, writers on the mind tended to treat it as a failure to deal with the present, a habit of people who had stopped growing up. I suspect that many of us still half believe this, and feel slightly embarrassed when an old song brings tears to our eyes.",
+        "In the past twenty-five years psychologists have painted a kinder picture. In a typical experiment, one group of volunteers is asked to write about an event that makes them feel nostalgic, and another about an ordinary event. Afterwards the first group usually report feeling more loved, more hopeful, and more certain that their lives have meaning. Researchers have also found that people are more likely to become nostalgic when they are lonely, which suggests that memory may work as a kind of repair kit. These results have been repeated in many countries, and I find them persuasive as far as they go. But what they record is a mood, measured minutes after a short writing exercise. They do not tell us whether someone who spends every evening with old photographs will be happier in ten years' time.",
+        "Critics have another complaint, which is that nostalgia lies. Think of a family camping holiday on which it rained for six days out of seven. Twenty years later, what everybody describes is the seventh day, or else the rain itself has become the best joke of the story. The facts have been edited. Yet I am not convinced that this is a weakness. A person who remembered every disappointment at full strength would not be more honest than the rest of us, only more miserable. We select from the past in order to know who we are, and there is no neutral way of doing it.",
+        "A more useful distinction was drawn by the cultural historian Svetlana Boym. She wrote of two tendencies. The first, which she called restorative, wants to rebuild the lost home exactly as it was, and does not regard itself as nostalgia at all, but as truth. The second, reflective nostalgia, lingers over the feeling of loss, often with humour, and knows that the past is gone. The two are not always easy to separate in practice, and the same person may slip from one to the other in the course of a conversation. Still, the difference is worth keeping in mind, because it is the first kind, and not the second, that causes trouble when it moves from the living room into public life.",
+        "It does so regularly. Politicians have always promised to bring back better days, usually without giving a date, and advertisers know that a product wrapped in the colours of an earlier decade will sell even to customers who were not born at the time. It is tempting to conclude that nostalgia makes people foolish. That seems to me to blame the wrong party. Fear and hope are exploited just as often, and nobody proposes that we should give up hoping. What we need is the habit of asking who is offering us the past, and what they would like in exchange.",
+        "How, then, should we treat the feeling when it arrives? Not as an instruction, I would suggest, but as a piece of information. A longing for the summers of childhood is seldom really about the weather, or the ice cream. It may be telling us that we have too little free time, or that we have let certain friends slip away. Those are things that can be changed. Approached in this way, looking back becomes a means of deciding what to do next, which is a good deal more than the doctors of Hofer's day would have expected of it."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "In the first paragraph, the writer refers to air pressure and cowbells in order to show that", "options": [["A", "Swiss soldiers often suffered from poor hearing."], ["B", "nostalgia was regarded as a genuine medical problem."], ["C", "Hofer's work was ignored by other doctors."], ["D", "mountain regions were unhealthy places to live."]], "key": "B", "ex": "Teori itu kini lucu, tetapi membuktikan betapa serius keluhan tersebut ditangani. Gangguan telinga hanya dugaan, bukan fakta tentang tentara.", "ev": "Such theories now seem comic, but they show how seriously the complaint was taken." },
+            { "q": "What reservation does the writer have about the experiments described in the third paragraph?", "options": [["A", "They have not been repeated outside one country."], ["B", "The volunteers were not genuinely lonely."], ["C", "The two groups were given tasks of unequal difficulty."], ["D", "They reveal nothing about long-term effects."]], "key": "D", "ex": "Yang diukur hanya suasana hati beberapa menit setelah menulis, bukan kebahagiaan sepuluh tahun kemudian. A bertentangan dengan 'repeated in many countries'.", "ev": "They do not tell us whether someone who spends every evening with old photographs will be happier in ten years' time." },
+            { "q": "The writer uses the example of the camping holiday to illustrate how", "options": [["A", "memory selects and reshapes events."], ["B", "families disagree about what really happened."], ["C", "bad experiences bring people closer together."], ["D", "children remember more than adults do."]], "key": "A", "ex": "Dua puluh tahun kemudian yang diceritakan hanya hari yang cerah atau hujan sebagai lelucon: fakta telah disunting.", "ev": "The facts have been edited." },
+            { "q": "In the final paragraph, the writer suggests that nostalgia is valuable because it can", "options": [["A", "remind us how much happier children are."], ["B", "help us to recover from illness."], ["C", "point to something missing from our present lives."], ["D", "persuade us to repeat enjoyable activities."]], "key": "C", "ex": "Kerinduan itu memberi tahu bahwa kita kurang waktu luang atau kehilangan teman, yaitu hal yang kini kurang dan bisa diubah.", "ev": "It may be telling us that we have too little free time, or that we have let certain friends slip away." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Many people today still feel a little ashamed of being nostalgic.", "key": "YES", "ex": "Penulis menduga banyak orang masih merasa agak malu ketika lagu lama membuat mereka menangis.", "ev": "feel slightly embarrassed when an old song brings tears to our eyes" },
+            { "q": "Women are more likely than men to benefit from nostalgic memories.", "key": "NOT GIVEN", "ex": "Penulis membahas manfaat nostalgia bagi peserta secara umum, tanpa membandingkan pria dan wanita.", "ev": "Afterwards the first group usually report feeling more loved, more hopeful" },
+            { "q": "Remembering all the unpleasant details of the past would make a person more honest.", "key": "NO", "ex": "Penulis menegaskan orang seperti itu tidak lebih jujur, hanya lebih sengsara.", "ev": "would not be more honest than the rest of us, only more miserable" },
+            { "q": "It is always possible to say which of Boym's two types of nostalgia a person is experiencing.", "key": "NO", "ex": "Penulis menyatakan keduanya tidak selalu mudah dipisahkan dan seseorang bisa berpindah di antara keduanya.", "ev": "The two are not always easy to separate in practice" },
+            { "q": "Advertising that makes use of nostalgia should be controlled by law.", "key": "NOT GIVEN", "ex": "Penulis hanya menganjurkan kebiasaan bertanya siapa yang menawarkan masa lalu; aturan hukum tidak dibahas.", "ev": "What we need is the habit of asking who is offering us the past, and what they would like in exchange." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H, below.",
+          "options": [["A", "believes that its picture of the past is accurate."], ["B", "can be dealt with by making a journey."], ["C", "accepts that what has been lost will not come back."], ["D", "is as open to misuse as other emotions are."], ["E", "increases when people feel isolated."], ["F", "is weaker in people who travel frequently."], ["G", "disappears once the facts are known."], ["H", "is a sign of poor memory."]],
+          "items": [
+            { "q": "Homesickness, unlike nostalgia,", "key": "B", "ex": "Rindu rumah bisa diobati dengan selembar tiket, yakni dengan bepergian pulang.", "ev": "Homesickness can be cured with a ticket." },
+            { "q": "According to researchers, the tendency to look back fondly", "key": "E", "ex": "Orang lebih mudah bernostalgia ketika kesepian (lonely = isolated).", "ev": "people are more likely to become nostalgic when they are lonely" },
+            { "q": "Restorative nostalgia", "key": "A", "ex": "Jenis ini menganggap dirinya kebenaran, bukan nostalgia.", "ev": "does not regard itself as nostalgia at all, but as truth" },
+            { "q": "Reflective nostalgia", "key": "C", "ex": "Jenis ini sadar bahwa masa lalu telah pergi.", "ev": "knows that the past is gone" },
+            { "q": "In the writer's opinion, nostalgia", "key": "D", "ex": "Rasa takut dan harapan juga sama seringnya dieksploitasi, jadi nostalgia tidak lebih buruk.", "ev": "Fear and hope are exploited just as often" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Redevelopment of a coastal town",
+      "prompt": "The maps below show the coastal town of Port Sellick in 2000 and today.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "map",
+        "title": "Port Sellick in 2000 and today",
+        "maps": [
+          {
+            "title": "2000",
+            "features": [
+              { "label": "Sea", "kind": "water", "x": 0, "y": 57, "w": 100, "h": 13 },
+              { "label": "Beach", "kind": "open", "x": 0, "y": 49, "w": 60, "h": 8 },
+              { "label": "Fishing harbour", "kind": "water", "x": 64, "y": 45, "w": 32, "h": 12 },
+              { "label": "Fish market", "kind": "building", "x": 64, "y": 32, "w": 15, "h": 10 },
+              { "label": "Boat sheds", "kind": "building", "x": 81, "y": 32, "w": 15, "h": 10 },
+              { "label": "Cottages", "kind": "building", "x": 4, "y": 32, "w": 24, "h": 9 },
+              { "label": "Car park", "kind": "parking", "x": 34, "y": 32, "w": 20, "h": 9 },
+              { "label": "Coast Road", "kind": "road", "x": 0, "y": 23, "w": 100, "h": 5 },
+              { "label": "Farmland", "kind": "green", "x": 4, "y": 3, "w": 44, "h": 17 },
+              { "label": "Railway station", "kind": "building", "x": 68, "y": 7, "w": 22, "h": 11 }
+            ]
+          },
+          {
+            "title": "Today",
+            "features": [
+              { "label": "Sea", "kind": "water", "x": 0, "y": 57, "w": 100, "h": 13 },
+              { "label": "Beach", "kind": "open", "x": 0, "y": 49, "w": 60, "h": 8 },
+              { "label": "Promenade", "kind": "path", "x": 0, "y": 44, "w": 60, "h": 4 },
+              { "label": "Marina", "kind": "water", "x": 64, "y": 45, "w": 32, "h": 12 },
+              { "label": "Restaurants", "kind": "building", "x": 64, "y": 32, "w": 15, "h": 10 },
+              { "label": "Apartments", "kind": "building", "x": 81, "y": 32, "w": 15, "h": 10 },
+              { "label": "Cottages", "kind": "building", "x": 4, "y": 32, "w": 24, "h": 9 },
+              { "label": "Hotel", "kind": "building", "x": 34, "y": 32, "w": 20, "h": 9 },
+              { "label": "Coast Road", "kind": "road", "x": 0, "y": 23, "w": 100, "h": 5 },
+              { "label": "Holiday park", "kind": "green", "x": 4, "y": 3, "w": 22, "h": 17 },
+              { "label": "Car park", "kind": "parking", "x": 28, "y": 3, "w": 20, "h": 17 },
+              { "label": "Railway station", "kind": "building", "x": 68, "y": 7, "w": 22, "h": 11 }
+            ]
+          }
+        ]
+      },
+      "sampleAnswer": "The maps compare the layout of Port Sellick, a town on the coast, in 2000 with its present form.\n\nOverall, the town has changed from a small fishing community into a holiday destination. Most of the development has taken place around the harbour and on the former farmland, while the main transport links and the old cottages have stayed the same.\n\nIn 2000, the south-eastern part of the town was devoted to fishing. The harbour was used by fishing boats, and a fish market and some boat sheds stood directly behind it. Today, the harbour has become a marina, the market has been replaced by restaurants, and apartments occupy the site of the sheds.\n\nThere have also been changes further west. The car park behind the beach has given way to a hotel, and a promenade now runs along the northern edge of the sand. North of Coast Road, the large area of farmland has disappeared. Its western half is now a holiday park, while the relocated car park takes up the rest.\n\nBy contrast, Coast Road, the railway station in the north-east, the beach and the cottages all remain in their original positions.",
+      "sampleNotes": "Task Achievement: ikhtisar jelas (kota nelayan menjadi tujuan wisata) dan semua perubahan utama serta hal yang tetap dilaporkan. Coherence & Cohesion: dikelompokkan menurut wilayah (pelabuhan, barat dan utara, yang tidak berubah). Lexical Resource: ragam kata perubahan seperti 'has been replaced by', 'has given way to', 'occupy the site of'. Grammar: memadukan past simple untuk tahun 2000 dengan present perfect untuk perubahan."
+    },
+    "task2": {
+      "title": "Artificial intelligence in the classroom",
+      "essayType": "Advantages and disadvantages",
+      "prompt": "Some schools have begun to use artificial intelligence programs to explain lessons, set exercises and mark students' work.\n\nDo the advantages of this development outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Software that can teach and assess pupils is no longer an experiment, and a growing number of schools rely on it for part of the day. Although this brings some real risks, I believe that the benefits are greater, provided that teachers remain in charge.\n\nThe strongest argument in favour of these programs is that they respond to the individual. In a class of thirty, a teacher has to choose one pace, which inevitably bores some children and loses others. A program, by contrast, can give a struggling pupil five more examples of the same type of equation while a faster classmate moves on. Another advantage is speed. When routine exercises are corrected immediately, learners can see their mistakes while the task is still fresh in their minds, and teachers gain hours which they can spend on planning or on talking to pupils who need support.\n\nThere are, however, drawbacks. The most serious is that students may let the machine do their thinking. If an essay can be improved with one click, there is little reason to struggle with a difficult sentence, and it is often the struggle that teaches us. These systems also make errors, and a twelve-year-old is unlikely to question an answer that sounds confident. Finally, a screen cannot notice that a normally cheerful child has gone quiet.\n\nIn my view, these problems concern the way in which the technology is used rather than the technology itself. Schools can ask for first drafts to be written by hand, teach pupils to check what they are told, and leave discussion and encouragement to human beings. The advantages, on the other hand, are difficult to achieve in any other way, particularly where classes are large.\n\nIn conclusion, artificial intelligence can weaken learning if it replaces effort or human contact. Used as an assistant to the teacher, however, it offers more than it takes away.",
+      "sampleNotes": "Task Response: menjawab langsung bahwa keuntungan lebih besar dengan syarat, lalu menimbang kedua sisi dan menjelaskan alasannya. Coherence & Cohesion: satu gagasan pokok per paragraf dan paragraf keempat menghubungkan kerugian dengan posisi penulis. Lexical Resource: frasa tepat seperti 'struggling pupil', 'fresh in their minds', 'remain in charge'. Grammar: variasi klausa relatif, pengandaian, dan kalimat pasif dengan kesalahan sangat sedikit."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your phone", "questions": ["How often do you use your phone during the day?", "What do you use it for most?", "Did you have a phone when you were at primary school?", "Would you find it easy to spend a day without your phone?"] },
+        { "topic": "Being on time", "questions": ["Are you usually on time for things?", "How do you feel when other people are late?", "Do you prefer to wear a watch or check the time on your phone?", "Is being on time important in your country?"] },
+        { "topic": "The seaside", "questions": ["Do you live near the sea?", "What do people in your country like to do at the seaside?", "Did you often go to the beach when you were a child?", "Would you like to live in a town by the sea?"] }
+      ],
+      "modelAnswer": "Would you find it easy to spend a day without your phone?\nHonestly, no, although I'd like to say yes. I managed it once by accident, when I left my phone in a taxi, and the first couple of hours were awful because I kept reaching for it. By the evening, though, I was actually quite relaxed.\n\nAre you usually on time for things?\nMost of the time, yes. I'm the sort of person who arrives ten minutes early and then walks round the block so I don't look too keen. The exception is anything before eight in the morning."
+    },
+    "part2": {
+      "promptText": "Describe a gadget that you find useful in your daily life.",
+      "points": ["what it is and what it looks like", "how you got it", "how you use it", "and explain why you find it so useful"],
+      "modelAnswer": "I'd like to talk about my e-reader, which is probably the least exciting gadget in my bag, but it's the one I'd miss the most. It's about the size of a paperback, only much thinner, with a grey screen that looks a bit like real paper. It's in a dark green cover, which is falling apart now because I've had it for about six years.\n\nI didn't actually buy it. My brother gave it to me when I started my first job, because I had an hour on the train each way and I kept complaining that my books were too heavy. To be honest, I wasn't very enthusiastic. I thought I'd miss turning the pages, and I left it in a drawer for a month or so. Then one day I forgot my book, took the e-reader instead, and that was it, really. I was converted.\n\nNowadays I use it every day on the train, and usually for a few minutes before I go to sleep. I also use it for English, because if you press on a word, the dictionary comes up straight away. That's made a massive difference. I used to skip words I didn't know, whereas now I look them up without losing my place.\n\nAs for why it's so useful, I think it's because of what it doesn't do. There are no messages and no videos, so when I pick it up, I just read. My phone can do a hundred things, and as a result I never concentrate on any of them. This does one thing well, and the battery lasts for weeks. So even though it's old and a bit ugly, I've got no plans to replace it."
+    },
+    "part3": {
+      "topic": "Technology in everyday life",
+      "questions": ["Why do some people always want to have the latest gadgets?", "Do you think older people find new technology more difficult to use than younger people do?", "What kinds of household jobs might machines do for us in the future?", "Has technology given people more free time, or less?", "Should companies be required to make products that last longer and can be repaired?", "Is it a problem if people can no longer do simple things without the help of a machine?"],
+      "modelAnswer": "Has technology given people more free time, or less?\nI'd say it's done both, in a way. If you think about washing machines or online banking, those have definitely saved us hours. The trouble is that we fill the gap immediately. People can now answer work emails at ten o'clock at night, so they do. So the time is there in theory, but it doesn't feel like free time, because it's broken up into tiny pieces.\n\nShould companies be required to make products that last longer and can be repaired?\nYes, on the whole I think they should. At the moment it's often cheaper to buy a new kettle than to mend the old one, and that's a ridiculous situation when you think about the waste. I know companies would argue that prices would go up, and they probably would a little. But if something lasts twice as long, you'd still be better off in the end."
+    }
+  }
+}

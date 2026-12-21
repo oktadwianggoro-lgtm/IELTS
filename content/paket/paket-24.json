@@ -1,0 +1,446 @@
+{
+  "code": "PAKET-24",
+  "order": 24,
+  "title": "Paket 24 — Standar, Risiko, dan Kepercayaan",
+  "description": "Tes lengkap tingkat lanjut: sejarah standar sekrup, bank benih, asal-usul asuransi, dan mengapa perbuatan baik kadang memicu perbuatan buruk.",
+  "tier": "ADVANCED",
+  "targetBand": "7.0–8.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Arranging a house swap",
+      "topic": "cities-housing",
+      "voices": { "Joanna": "f", "Marek": "m" },
+      "script": [
+        ["Marek", "Hello, is that Joanna? It's Marek, from the house-swap website."],
+        ["Joanna", "Oh, hello, Marek! I was hoping you'd ring. I've got the agreement form open in front of me, so shall we fill it in together?"],
+        ["Marek", "Good idea. The dates first, I suppose. We'd arrive at your place on the fourth of July."],
+        ["Joanna", "Yes, and I'd put down the twenty-fifth for the end of the swap."],
+        ["Marek", "Ah, I'm sorry, I should have told you. My wife has to be back at work earlier than we thought, so could we make it the twenty-second?"],
+        ["Joanna", "The twenty-second of July. That's no problem at all. Now, you'll need my address. It's seventeen, Quillan Lane. I'd better spell that. Q, U, I, double L, A, N."],
+        ["Marek", "Got it. And how do we get in? Will you be there?"],
+        ["Joanna", "No, we'll have left the night before. I was going to leave the keys with my neighbour, but she's going to be away that week. So I've asked at the bakery on the corner. They open at six in the morning, and they know me well. Just give them your name."],
+        ["Marek", "Perfect, and we can buy breakfast at the same time! Is there anything we should do for you while we're there? You mentioned a garden."],
+        ["Joanna", "Yes, if you don't mind. The grass can look after itself, but would you water the tomatoes? They're in the greenhouse, and they need it every evening when it's warm."],
+        ["Marek", "Of course. And I think I saw a cat in one of your photographs."],
+        ["Joanna", "You did, but my sister's having him. What I would like you to do, though, is feed the hens. There are only four of them. It takes two minutes, and you're welcome to eat the eggs."],
+        ["Marek", "The children will love that. Is there anything in the house that we shouldn't use?"],
+        ["Joanna", "Not really. Help yourselves to the bikes, and there are plenty of games. The one thing is the fireplace in the sitting room. It looks lovely, but the chimney hasn't been cleaned for years, so please don't light it."],
+        ["Marek", "In July I don't think we'll need to! All right. Shall I tell you about our flat?"],
+        ["Joanna", "Yes, please. I've seen the pictures, and the view looks wonderful. Are you right at the top?"],
+        ["Marek", "Not quite. The building's got eight floors and we're on the sixth. There's a lift, and it's very reliable."],
+        ["Joanna", "That's good to know, with all our luggage. And is there everything we need in the kitchen?"],
+        ["Marek", "I think so. The cooker's rather old, but it works well. And you'll be the first guests to use the washing machine. The last one broke down in the spring, so we've just had a new one put in. The instructions are in the drawer underneath."],
+        ["Joanna", "Great. What about the bills? In our case everything's included, electricity, internet and so on."],
+        ["Marek", "It's the same with us. The only thing that you'd have to pay for is parking. There's no space with the flat, but there's a garage across the street, and it's about nine pounds a day."],
+        ["Joanna", "Hmm, then perhaps we'll come by train. Is it easy to get around without a car?"],
+        ["Marek", "Very. The tram stops right outside. Oh, and one more thing, the rubbish. You have to take it down to the yard yourself the evening before it's collected. It used to be on Mondays, but they've changed it to Tuesday."],
+        ["Joanna", "Tuesday. Right, I've written that down. I think that's everything on the form. Shall I email you a copy to sign?"],
+        ["Marek", "Yes, please. And do send me a few tips about what to do in the area. We've never been to that part of the country."],
+        ["Joanna", "I'll make you a list. There's a lovely walk along the river, for a start."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "House-swap agreement: Joanna's house",
+          "limit": 2,
+          "items": [
+            { "q": "Dates: from 4 July to ____ July", "key": "22", "alt": ["22nd", "twenty-second", "twenty second"], "ex": "Semula ditulis tanggal 25, tetapi istri Marek harus kembali bekerja lebih awal sehingga menjadi tanggal 22.", "ev": "could we make it the twenty-second" },
+            { "q": "Address: 17 ____ Lane", "key": "Quillan", "ex": "Nama jalan dieja Q-U-I-L-L-A-N, dengan huruf L ganda.", "ev": "Q, U, I, double L, A, N" },
+            { "q": "Collect the keys from the ____", "key": "bakery", "alt": ["baker's", "baker"], "ex": "Kunci dititipkan di toko roti di sudut jalan karena tetangganya sedang pergi.", "ev": "So I've asked at the bakery on the corner" },
+            { "q": "In the greenhouse: water the ____", "key": "tomatoes", "ex": "Tomat di rumah kaca perlu disiram setiap malam; rumput tidak perlu diurus.", "ev": "would you water the tomatoes" },
+            { "q": "Animals: feed the ____", "key": "hens", "ex": "Yang perlu diberi makan adalah empat ekor ayam. Kucingnya dititipkan pada saudara perempuan Joanna.", "ev": "What I would like you to do, though, is feed the hens" },
+            { "q": "Guests must not use the ____", "key": "fireplace", "ex": "Perapian tidak boleh dinyalakan karena cerobongnya lama tidak dibersihkan. Sepeda dan permainan boleh dipakai.", "ev": "The one thing is the fireplace in the sitting room" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions about Marek's flat. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "On which floor is the flat?", "key": "sixth", "alt": ["6th", "sixth floor", "6th floor", "the sixth", "6"], "ex": "Gedungnya delapan lantai, tetapi flat Marek ada di lantai enam.", "ev": "The building's got eight floors and we're on the sixth" },
+            { "q": "What has recently been replaced?", "key": "washing machine", "alt": ["washing-machine"], "ex": "Mesin cuci lama rusak pada musim semi dan baru saja diganti. Kompor sudah tua tetapi belum diganti.", "ev": "you'll be the first guests to use the washing machine" },
+            { "q": "What will Joanna have to pay for herself?", "key": "parking", "alt": ["car parking", "garage parking", "the parking"], "ex": "Semua tagihan sudah termasuk kecuali parkir di garasi seberang jalan.", "ev": "The only thing that you'd have to pay for is parking" },
+            { "q": "On which day is the rubbish collected?", "key": "Tuesday", "alt": ["on Tuesday", "Tuesdays", "on Tuesdays"], "ex": "Dulu hari Senin, sekarang sudah diubah menjadi hari Selasa.", "ev": "It used to be on Mondays, but they've changed it to Tuesday" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Launch of the Town Swifts project",
+      "topic": "environment",
+      "voices": { "Imogen": "f" },
+      "script": [
+        ["Imogen", "Good evening, everybody. It's wonderful to see such a full hall. I'm Imogen Clarke, and I'm a biologist at the county wildlife trust. Tonight we're launching Town Swifts, a project in which ordinary residents will help us to find out where swifts are nesting. For anybody who isn't sure, swifts are those dark birds with long curved wings that race around the rooftops in summer, screaming."],
+        ["Imogen", "You may have read that swifts are in trouble, and it's true that their numbers have been going down for more than twenty years. But that isn't news, sadly. The reason we're starting now is that this winter the council will begin insulating the roofs of about three thousand older houses. That's an excellent thing for the people who live in them. But swifts nest in small gaps under the roof, and they come back to exactly the same gap every year. If the builders know where the nests are, they can leave the gap open. If they don't, it'll be sealed, and the birds will return from Africa to find that they've got no home."],
+        ["Imogen", "So what do we need from you? People often say to me, I'd love to help, but I can't tell one bird from another. Don't worry about that. We'll show you a five-minute video, and you'll never mistake a swift again. Nor will you need binoculars, since you'll be looking at buildings just across the street. What we do ask is that you can manage one hour a week, on the same evening if possible, for six weeks. A single visit tells us very little. You'll be watching for one thing in particular, and that's a bird flying up to a house and disappearing inside. Please don't send in reports of swifts circling high over the town, lovely as they are, because those birds may well be nesting ten miles away. And don't look for a mess on the wall below, as you might with swallows. Swifts leave hardly any sign."],
+        ["Imogen", "We ran a small trial last summer, and I'd like to mention one thing that we learnt from it. The volunteers were terrific. They were careful, and when we checked their records we found hardly any errors. But if they'd watched for an hour and hadn't seen anything, many of them didn't bother to tell us. I quite understand why! It feels like failure. But to a scientist, a street without swifts is just as interesting as a street with them. So please, always send us a report, even if the number is zero."],
+        ["Imogen", "Now I'll take you through the steps, and they're also in the leaflet on your chair. First, go to our website and choose a street that nobody else has taken. When you've done that, print out the map. It shows every house with a number, so that we all mean the same building. Then, on the evening itself, find a safe place on the pavement where you've got a clear view of the roofs. It's best to have your back to the sun, because otherwise you'll see nothing but black shapes. As for the time, start about an hour before sunset. That's when the parents are making their last trips to feed the young."],
+        ["Imogen", "If you do see a bird go in, mark the spot straight away. Then take a photograph. You'll never catch the bird, they're much too fast, so just get the building, with the gap somewhere in the middle of the picture. When you're back home, enter your results on the website, preferably the same night, while you still remember the details. After that it's over to us. Every nest that's reported will be visited by an expert before it's added to the list that goes to the council, so if you've made a mistake, no harm will be done."],
+        ["Imogen", "And finally, what's in it for you, apart from some pleasant evenings out of doors? Well, I can't offer you any money, and I'm afraid the budget doesn't stretch to a party. But in September everyone who's taken part will be invited to a free workshop, where a local carpenter will teach you how to build a nest box for your own house. We tried it last year, and people were extremely proud of the results. Now, are there any questions before we show the video?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why is the project being started now?", "key": "B", "options": [["A", "The number of swifts has suddenly fallen."], ["B", "Work is about to be done on many roofs."], ["C", "The council has offered to pay for it."]], "ex": "Dewan kota akan mengisolasi sekitar tiga ribu atap mulai musim dingin ini. Penurunan jumlah burung sudah berlangsung lebih dari dua puluh tahun, jadi bukan pemicunya.", "ev": "this winter the council will begin insulating the roofs of about three thousand older houses" },
+            { "q": "What do volunteers need?", "key": "C", "options": [["A", "some knowledge of birds"], ["B", "a pair of binoculars"], ["C", "a regular amount of free time"]], "ex": "Yang diminta adalah satu jam per minggu selama enam minggu. Pengetahuan diberikan lewat video dan teropong tidak diperlukan.", "ev": "What we do ask is that you can manage one hour a week" },
+            { "q": "What should the volunteers look for?", "key": "A", "options": [["A", "birds entering buildings"], ["B", "birds flying high above the town"], ["C", "marks left on walls by birds"]], "ex": "Relawan harus mengamati burung yang terbang ke rumah lalu menghilang ke dalam. Burung yang berputar tinggi mungkin bersarang jauh, dan burung ini hampir tidak meninggalkan kotoran.", "ev": "a bird flying up to a house and disappearing inside" },
+            { "q": "What problem was there with last year's trial?", "key": "C", "options": [["A", "Many of the records contained mistakes."], ["B", "Too few people wanted to take part."], ["C", "Some information was not passed on."]], "ex": "Relawan yang tidak melihat apa-apa sering tidak melapor. Catatan yang masuk hampir tanpa kesalahan.", "ev": "if they'd watched for an hour and hadn't seen anything, many of them didn't bother to tell us" },
+            { "q": "At the end of the project, volunteers will be able to", "key": "B", "options": [["A", "attend a party."], ["B", "learn a practical skill."], ["C", "receive a small payment."]], "ex": "Mereka diundang ke lokakarya membuat kotak sarang bersama tukang kayu. Uang dan pesta disebut tidak tersedia.", "ev": "a local carpenter will teach you how to build a nest box for your own house" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "How to make a record",
+          "limit": 1,
+          "items": [
+            { "q": "Choose a street on the website and print the ____.", "key": "map", "ex": "Peta menunjukkan nomor setiap rumah sehingga semua orang merujuk bangunan yang sama.", "ev": "print out the map" },
+            { "q": "Stand in a safe place with your back to the ____.", "key": "sun", "ex": "Bila menghadap matahari, yang terlihat hanya bayangan hitam.", "ev": "It's best to have your back to the sun" },
+            { "q": "Begin watching about one hour before ____.", "key": "sunset", "ex": "Waktu terbaik adalah sekitar satu jam sebelum matahari terbenam, ketika induk terakhir kali memberi makan anaknya.", "ev": "start about an hour before sunset" },
+            { "q": "If a bird goes in, mark the place and take a ____ of the building.", "key": "photograph", "alt": ["photo", "picture"], "ex": "Yang difoto adalah bangunan dengan celahnya, bukan burungnya yang terlalu cepat.", "ev": "Then take a photograph" },
+            { "q": "Enter the results online; an ____ will then go and check each nest.", "key": "expert", "ex": "Setiap sarang yang dilaporkan akan dikunjungi seorang ahli sebelum masuk daftar untuk dewan kota.", "ev": "Every nest that's reported will be visited by an expert" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Three translations of one story",
+      "topic": "academic-discussion",
+      "voices": { "Anya": "f", "Robert": "m" },
+      "script": [
+        ["Anya", "Hi, Robert. Shall we go over our presentation on the three translations? We've only got a week left."],
+        ["Robert", "Yes, and I've finally read all of them. I'm glad you talked me into choosing 'The Ferryman'. I'd have gone for something more famous."],
+        ["Anya", "Well, I'd never heard of the author either. But with a novel we'd have had to pick out a few chapters. This is only twelve pages long, so we can compare the whole thing from beginning to end."],
+        ["Robert", "True. So let's start with the earliest, from nineteen twenty-eight. I found it charming, but there was something odd about it. Some of the mistakes didn't make sense."],
+        ["Anya", "I looked into that. It turns out that the translator didn't know any Norwegian. She was working from a German translation."],
+        ["Robert", "Ah, that explains it! So any mistake in the German was simply carried over into English. Then there's the nineteen seventy-four version, which I must say I enjoyed the most. The two brothers really sound like brothers. When they quarrel, you can hear it. In the other two, people talk like a textbook."],
+        ["Anya", "I agree with you about the conversations. But did you compare the ending? In the original there's a whole page after the boat has gone, where the older brother walks home. It isn't there in the seventies one. It just stops at the river."],
+        ["Robert", "No! I'd assumed that the page had been added by somebody else. Perhaps the publisher wanted a more dramatic ending."],
+        ["Anya", "Possibly. And then we come to the most recent one, from twenty sixteen."],
+        ["Robert", "That was hard work. Some of the sentences go on for half a page."],
+        ["Anya", "They do in the Norwegian, too. The other translators cut them up into shorter ones, but this one's kept them just as they were. After a while I got used to the rhythm, and I began to like it."],
+        ["Robert", "Hmm. What annoyed me more was all the Norwegian words, for the food and the parts of the boat. There's no note to tell you what they mean. You're just left to guess."],
+        ["Anya", "I think that's deliberate. He wants you to remember that you're reading something foreign."],
+        ["Robert", "Maybe. Oh, and he's changed the title. The other two both have 'The Ferryman', and he calls it 'Crossing'."],
+        ["Anya", "Yes, what did you think of that? It's further from the Norwegian."],
+        ["Robert", "It is, but I think it was a good decision. If you say 'The Ferryman', you expect the story to be about him, and he's hardly in it. 'Crossing' makes you think about what the brothers are going through."],
+        ["Anya", "That's a really nice point. Let's put that in. Now, how are we going to finish? Everyone will expect us to announce a winner."],
+        ["Robert", "Well, I've told you which one I like. But I don't think it'd be fair. The first was written for a magazine that people read on the train, and the last one's published by a university. They weren't trying to do the same job."],
+        ["Anya", "So we say that each has to be judged by what it was meant to do, and for whom."],
+        ["Robert", "Exactly. I'm happy with that. Now, did Dr Brandt say anything about our outline?"],
+        ["Anya", "Yes, she sent it back yesterday. She likes the topic, and she says that our examples are well chosen. But she thinks we're planning to spend too long on the translators' lives. She said that two minutes would be plenty, because what people need to hear about is the text."],
+        ["Robert", "Fair enough. That's my part, so I'll cut it down. And what are we going to show? I was thinking of slides with quotations on them."],
+        ["Anya", "People can't take in three long quotations on a screen. Why don't we give everybody a sheet with the same paragraph in all three versions, side by side? Then they can underline things while we talk."],
+        ["Robert", "Yes, that's much better. We could read a bit aloud as well, though I don't trust my accent."],
+        ["Anya", "Nor do I! No, the sheet will be enough. I'll type it up tonight."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Which version of the story does each of the following statements describe? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [
+            ["A", "the 1928 version"],
+            ["B", "the 1974 version"],
+            ["C", "the 2016 version"]
+          ],
+          "items": [
+            { "q": "It lacks part of the original story.", "key": "B", "ex": "Halaman terakhir ketika kakak berjalan pulang tidak ada dalam versi tahun tujuh puluhan.", "ev": "It isn't there in the seventies one. It just stops at the river" },
+            { "q": "It contains foreign words that are not explained.", "key": "C", "ex": "Dalam versi 2016 kata Norwegia untuk makanan dan bagian perahu dibiarkan tanpa catatan.", "ev": "There's no note to tell you what they mean" },
+            { "q": "It was not translated directly from Norwegian.", "key": "A", "ex": "Penerjemah versi 1928 tidak bisa bahasa Norwegia dan bekerja dari terjemahan Jerman.", "ev": "She was working from a German translation" },
+            { "q": "It keeps the long sentences of the original.", "key": "C", "ex": "Kedua penerjemah lain memotong kalimat, sedangkan versi terbaru mempertahankannya.", "ev": "The other translators cut them up into shorter ones, but this one's kept them just as they were" },
+            { "q": "Its characters speak in a natural way.", "key": "B", "ex": "Robert menilai kedua saudara dalam versi 1974 benar-benar terdengar seperti saudara; Anya setuju.", "ev": "The two brothers really sound like brothers" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did Anya suggest this story?", "key": "A", "options": [["A", "It was short enough to be studied as a whole."], ["B", "Its author is very well known."], ["C", "It had been translated several times."]], "ex": "Cerita ini hanya dua belas halaman sehingga bisa dibandingkan seluruhnya. Pengarangnya justru tidak dikenal keduanya.", "ev": "This is only twelve pages long, so we can compare the whole thing from beginning to end" },
+            { "q": "What does Robert think of the title 'Crossing'?", "key": "C", "options": [["A", "It is closer to the Norwegian title."], ["B", "It gives away too much of the plot."], ["C", "It directs attention to the main characters."]], "ex": "Menurut Robert judul itu membuat pembaca memikirkan kedua saudara, bukan tukang perahu yang jarang muncul. Judul ini justru lebih jauh dari bahasa Norwegia.", "ev": "'Crossing' makes you think about what the brothers are going through" },
+            { "q": "How do the students decide to end their presentation?", "key": "B", "options": [["A", "by saying which translation they prefer"], ["B", "by relating each translation to its purpose"], ["C", "by asking the audience to choose the best one"]], "ex": "Mereka sepakat tidak mengumumkan pemenang; setiap versi dinilai menurut tujuan dan pembacanya.", "ev": "each has to be judged by what it was meant to do, and for whom" },
+            { "q": "What did Dr Brandt say about their outline?", "key": "A", "options": [["A", "It gave too much space to biography."], ["B", "It needed better examples."], ["C", "It dealt with too many translations."]], "ex": "Dosen menilai bagian tentang kehidupan para penerjemah terlalu panjang. Contohnya justru dipuji.", "ev": "she thinks we're planning to spend too long on the translators' lives" },
+            { "q": "What will the students use in their presentation?", "key": "B", "options": [["A", "slides with quotations"], ["B", "a printed sheet"], ["C", "a reading of the text aloud"]], "ex": "Mereka memilih lembar berisi satu paragraf dalam tiga versi. Slide sulit dibaca dan membaca keras ditolak karena soal aksen.", "ev": "No, the sheet will be enough" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The history of the standard screw",
+      "topic": "technology",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. If I asked you to name the inventions that made the modern world, you'd probably say the steam engine, or the computer. I doubt whether anyone would mention the screw. And yet nearly everything around you is held together by screws, and it can be repaired only because a screw bought in one place fits a hole made in another. That's so ordinary that we never think about it. Today I'd like to explain how it came about, because it wasn't easy, and it wasn't really a matter of engineering alone."],
+        ["Lecturer", "Let's go back to the eighteenth century. At that time, screws and bolts were made largely by hand. No two craftsmen cut the thread, that's the spiral groove, in quite the same way, and so each bolt would fit only the nut that had been made for it. If you took a machine to pieces, you had to keep every pair together, or you'd be in serious difficulties. The first step towards a solution came around eighteen hundred, when the London engineer Henry Maudslay perfected a lathe that could cut metal screws with great accuracy. Now a workshop could turn out thousands of screws that were all alike. But, and this is the point, only within that workshop. The factory down the road had its own pattern, and naturally thought it was better."],
+        ["Lecturer", "The person who tackled that problem was one of Maudslay's former employees, Joseph Whitworth. In eighteen forty-one he put forward a standard for the whole of Britain. What I find clever is how he arrived at it. He didn't try to design the perfect screw. He collected samples from workshops all over the country, measured them, and proposed something close to the average. In other words, nobody got exactly what they wanted, but nobody had to change very much either. The railway companies were the first to take it up on a large scale, as they had to repair their engines far from home, and where they led, other industries followed."],
+        ["Lecturer", "In the United States, things took a different turn. In eighteen sixty-four William Sellers, a manufacturer in Philadelphia, presented a rival design. Whitworth's thread was rounded at the top and bottom, which made it strong, but it was difficult to produce. You needed skilled workers and three different cutters. Sellers' thread was flat, and could be made with only one. In a country where skilled labour was scarce, that was a powerful argument, and his system was soon adopted by the government."],
+        ["Lecturer", "So now there were two good standards, and that can be as bad as having none. The dangers of a lack of agreement were shown very clearly in nineteen oh four, when a huge fire broke out in the American city of Baltimore. Fire engines rushed there from Washington, Philadelphia and New York. But when they arrived, many crews could only stand and watch, because their hoses wouldn't connect to the local water supply. The screw threads were different. A large part of the business district burnt to the ground."],
+        ["Lecturer", "Then, in the Second World War, the difference between British and American threads became a military problem. The two armies were using each other's trucks, tanks and aircraft, and they were obliged to keep two complete stocks of nuts and bolts wherever they went. After the war nobody wanted to repeat that experience, and in nineteen forty-eight Britain and the United States, together with Canada, signed an agreement on a unified thread. Most of the world has since moved to the metric system, though the unified thread is still very much alive in North America."],
+        ["Lecturer", "I should say a word about the other end of the screw, the head. For centuries it had a simple slot, and the screwdriver was always slipping out. The cross-shaped type, named after Henry Phillips, was introduced in the nineteen thirties. Its great advantage was that the tool centred itself, so it could be used with powered screwdrivers on an assembly line. It was the makers of cars who saw the possibilities first, and within a few years it was everywhere. There were arguably better designs, including a square one from Canada, but its inventor was reluctant to let others produce it, and it never spread to the same extent."],
+        ["Lecturer", "So, what's the general lesson? We like to think that the best design wins. The history of the screw suggests something else. A standard is worth having because other people use it, and what makes it succeed isn't perfection but agreement. That's just as true of the plug on your phone charger as it was of Whitworth's bolts. Next time, we'll apply the same idea to paper sizes and shipping."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Screws and standards",
+          "limit": 1,
+          "items": [
+            { "q": "18th century: because threads were cut by hand, a bolt could be used only with its own ____", "key": "nut", "ex": "Setiap baut hanya cocok dengan mur yang dibuat khusus untuknya, sehingga pasangannya tidak boleh tertukar.", "ev": "each bolt would fit only the nut that had been made for it" },
+            { "q": "About 1800: Maudslay's improved ____ made it possible to produce identical screws in one workshop", "key": "lathe", "ex": "Maudslay menyempurnakan mesin bubut yang memotong sekrup logam dengan sangat akurat.", "ev": "Henry Maudslay perfected a lathe that could cut metal screws with great accuracy" },
+            { "q": "1841: Whitworth measured many samples and based his standard on the ____", "key": "average", "ex": "Whitworth tidak merancang sekrup sempurna, melainkan mengusulkan ukuran yang mendekati rata-rata sampel.", "ev": "proposed something close to the average" },
+            { "q": "The first large-scale users of Whitworth's standard were ____ companies", "key": "railway", "alt": ["rail"], "ex": "Perusahaan kereta api harus memperbaiki lokomotif jauh dari pangkalan, jadi merekalah yang pertama memakainya secara luas.", "ev": "The railway companies were the first to take it up on a large scale" },
+            { "q": "1864: Sellers' thread was easier to make because it required fewer ____", "key": "cutters", "alt": ["cutter"], "ex": "Ulir Whitworth memerlukan tiga pemotong berbeda, sedangkan ulir Sellers cukup satu.", "ev": "You needed skilled workers and three different cutters" },
+            { "q": "1904: in Baltimore, fire crews from other cities could not connect their ____", "key": "hoses", "alt": ["hose"], "ex": "Selang mereka tidak bisa disambungkan ke pasokan air setempat karena ulirnya berbeda.", "ev": "their hoses wouldn't connect to the local water supply" },
+            { "q": "Second World War: British and American armies had to carry two ____ of nuts and bolts", "key": "stocks", "ex": "Karena ulir berbeda, kedua tentara harus menyimpan dua persediaan lengkap mur dan baut.", "ev": "they were obliged to keep two complete stocks of nuts and bolts" },
+            { "q": "1948: a unified thread was agreed by Britain, the United States and ____", "key": "Canada", "ex": "Kanada ikut menandatangani perjanjian tahun 1948.", "ev": "Britain and the United States, together with Canada, signed an agreement on a unified thread" },
+            { "q": "1930s: the Phillips screw was first widely used in making ____", "key": "cars", "ex": "Pembuat mobil yang pertama melihat manfaatnya untuk obeng bertenaga di jalur perakitan.", "ev": "It was the makers of cars who saw the possibilities first" },
+            { "q": "Conclusion: a standard succeeds because of ____ and not because it is perfect", "key": "agreement", "ex": "Pelajaran umumnya: yang membuat standar berhasil bukan kesempurnaan melainkan kesepakatan.", "ev": "what makes it succeed isn't perfection but agreement" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Banking on Seeds",
+      "topic": "science",
+      "paragraphs": [
+        "In the winter of 1941–42, as Leningrad starved under siege, the staff of a plant institute in the centre of the city stood guard over several tonnes of rice, wheat, maize and peas. The seeds had been gathered from five continents by the botanist Nikolai Vavilov and his colleagues, who had been among the first to understand that the old local varieties grown by farmers were a resource that plant breeders might one day need. A number of the scientists died of hunger at their posts, leaving the collection uneaten. No other episode shows so starkly what seeds can mean to those who keep them: not a meal, but the possibility of all later meals.",
+        "The reasoning behind such collections has not changed. Modern agriculture depends on a small number of high-yielding varieties, each grown over enormous areas, and such uniformity is dangerous when a new disease appears. The remedy is often found in some unpromising relative. When a virus spread by insects attacked rice across Asia in the 1970s, thousands of samples were tested before resistance was discovered in a single wild species from India. Had its seeds not been collected a few years earlier, breeders would have had nothing to work with. There are now well over a thousand seed banks in the world. The majority hold food crops, although some, such as the one run by the Royal Botanic Gardens, Kew, in southern England, specialise in wild plants.",
+        "The technique is simple in principle. When a batch of seeds arrives, it is first cleaned and then examined, sometimes with X-rays, to discover whether any of the seeds are empty or have been damaged by insects. It is next placed in a room filled with cool, very dry air, because moisture is the chief enemy: as a rough guide, each reduction of one per cent in a seed's water content doubles its life in storage. Once dry, the seeds are sealed in glass jars or foil packets and moved to a freezer kept at about minus twenty degrees. There, many will survive for decades and some, it is believed, for centuries. Nobody takes this on trust, however. Every ten years or so a small sample is removed and put on damp jelly to see how many seeds germinate. If the proportion is too low, those that remain must be sown and a fresh generation harvested, which is by far the most laborious part of the work.",
+        "Not every species will cooperate. The seeds of many tropical trees, together with those of such familiar plants as the avocado, cocoa and oak, are killed by drying, having evolved to sprout soon after they reach the ground. Plants of this kind have usually been conserved as living specimens in orchards and gardens, where they take up land and are exposed to storms and disease. An alternative is to remove the tiny embryo from the seed and to freeze it extremely rapidly in liquid nitrogen. The method works, but it demands skilled staff, and it has to be adapted to each species in turn.",
+        "The banks themselves are vulnerable. Collections have been lost through war, flood and fire, and also through nothing more dramatic than a broken freezer. For this reason the Svalbard Global Seed Vault was opened in 2008, more than a hundred metres inside a mountain on a Norwegian island in the Arctic. It is not a working bank but a store of duplicates, and each institution that sends seeds remains their owner. If the power failed, the frozen ground would keep the contents cold for a long time. The first withdrawal came sooner than anyone had expected. In 2015 an agricultural centre that had been driven by war from its base near Aleppo, in Syria, asked for some of its boxes back. It used them to rebuild its collections in Lebanon and Morocco, and two years later it was able to return fresh seed to the Arctic.",
+        "Seed banks have their critics, who object less to the banks than to the comfort that they provide. A variety in a freezer, they point out, has stopped evolving, while the climate, the pests and the soils to which it must one day be returned do not stand still. In the fields of small farmers, by contrast, old varieties are sown and selected every year, and so go on adapting. Something else is lost in the freezer, too. A packet carries a number and the name of a place, but rarely any record of how the plant was cooked, stored or grown beside others. In the Andes, communities that cultivate hundreds of kinds of potato have shown that conservation and daily use can go hand in hand.",
+        "Most specialists now regard the two approaches as partners. Farmers who have lost a variety in a drought have been able to obtain it again from a bank, and collectors return to villages to see how plants have changed. What neither approach can do without is steady funding, which is harder to find than money for a striking new building. The benefits of a seed bank may not be felt for fifty years, and they will be felt by people who have no idea that anything was ever at risk. That, perhaps, is why the story of Leningrad is still told. Few institutions ask their staff to starve, but all of them depend on somebody's willingness to look after a thing whose value cannot yet be proved."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Nikolai Vavilov was working at the institute in Leningrad during the siege.", "key": "NOT GIVEN", "ex": "Teks hanya mengatakan Vavilov dan rekan-rekannya mengumpulkan benih itu; keberadaannya selama pengepungan tidak disebut.", "ev": "The seeds had been gathered from five continents by the botanist Nikolai Vavilov and his colleagues" },
+            { "q": "Some of the institute's staff died although there was grain in the building.", "key": "TRUE", "ex": "Sejumlah ilmuwan mati kelaparan sementara koleksi gandum, padi, dan jagung tidak mereka makan.", "ev": "A number of the scientists died of hunger at their posts, leaving the collection uneaten" },
+            { "q": "In the 1970s, resistance to a rice virus was found in several wild species.", "key": "FALSE", "ex": "Ketahanan hanya ditemukan pada satu spesies liar dari India, setelah ribuan sampel diuji.", "ev": "resistance was discovered in a single wild species from India" },
+            { "q": "Most of the world's seed banks concentrate on wild plants.", "key": "FALSE", "ex": "Sebagian besar menyimpan tanaman pangan; hanya sebagian seperti milik Kew yang khusus tanaman liar.", "ev": "The majority hold food crops, although some ... specialise in wild plants" },
+            { "q": "Drying oak seeds in order to store them destroys them.", "key": "TRUE", "ex": "Benih ek, alpukat, dan kakao mati bila dikeringkan.", "ev": "such familiar plants as the avocado, cocoa and oak, are killed by drying" },
+            { "q": "Freezing embryos in liquid nitrogen costs less than keeping living plants in gardens.", "key": "NOT GIVEN", "ex": "Teks menyebut metode itu butuh staf terampil dan penyesuaian per spesies, tetapi tidak membandingkan biaya.", "ev": "The method works, but it demands skilled staff" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How seeds are stored",
+          "limit": 1,
+          "items": [
+            { "q": "After cleaning, seeds may be checked by means of ____ to find any that are empty or damaged.", "key": "X-rays", "alt": ["X-ray", "Xrays"], "ex": "Sinar-X kadang dipakai untuk mengetahui benih yang kosong atau dirusak serangga.", "ev": "examined, sometimes with X-rays" },
+            { "q": "They are kept in dry air, since the greatest threat to them is ____.", "key": "moisture", "alt": ["water", "damp"], "ex": "Kelembapan disebut 'musuh utama', yang diparafrase menjadi 'greatest threat'.", "ev": "because moisture is the chief enemy" },
+            { "q": "They are then frozen in glass jars or in ____ made of foil.", "key": "packets", "alt": ["packet"], "ex": "Benih kering disegel dalam stoples kaca atau paket dari kertas timah sebelum masuk pembeku.", "ev": "the seeds are sealed in glass jars or foil packets" },
+            { "q": "If regular tests show that too few of the seeds are alive, the rest have to be ____ to provide a new supply.", "key": "sown", "ex": "Bila daya kecambah terlalu rendah, benih yang tersisa harus ditanam agar dapat dipanen generasi baru.", "ev": "those that remain must be sown and a fresh generation harvested" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What would keep the seeds at Svalbard cold if there were no electricity?", "key": "frozen ground", "alt": ["ground", "the ground"], "ex": "Tanah beku di sekeliling ruang penyimpanan akan menjaga suhu dingin bila listrik padam.", "ev": "If the power failed, the frozen ground would keep the contents cold for a long time" },
+            { "q": "What forced an agricultural centre to leave its base in Syria?", "key": "war", "alt": ["a war", "the war"], "ex": "Pusat pertanian dekat Aleppo itu terpaksa pindah karena perang.", "ev": "driven by war from its base near Aleppo, in Syria" },
+            { "q": "Of which crop do communities in the Andes grow hundreds of varieties?", "key": "potato", "alt": ["potatoes", "the potato"], "ex": "Masyarakat Andes membudidayakan ratusan jenis kentang sambil tetap memakainya sehari-hari.", "ev": "communities that cultivate hundreds of kinds of potato" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sharing Misfortune: The Story of Insurance",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Trade has always involved the possibility of ruin, and merchants have always looked for somebody to share it with. In ancient Babylon, a trader who borrowed money for a journey could arrange that, if his goods were lost on the way, he would not have to repay the loan. The lender naturally charged a high rate of interest in return. The Greeks and Romans applied the same principle to voyages by sea, and followed another useful custom, too: if part of a cargo had to be thrown overboard to save a ship in a storm, everyone whose goods had survived was obliged to compensate the unlucky owner. The aim was not to prevent disaster, but to make sure that it did not fall on one person alone.",
+        "None of these arrangements was insurance in the full sense, because protection always came as part of something else. The idea of paying a separate sum simply to be rid of a risk took shape in the ports of medieval Italy. The oldest contract of this kind to have survived was drawn up in Genoa in 1347. It is worded, oddly, as though it were a loan. The probable explanation is that the Church condemned profit made without labour, and it was safer to dress up the new business in familiar clothes. By the end of the century such caution was no longer needed, and the sum demanded for a voyage was openly discussed. It varied with the route and the season, and it rose sharply if there were rumours of pirates.",
+        "Protection on land came later, and it took a catastrophe to bring it about. In 1666 a fire destroyed more than thirteen thousand houses in London. Among those who saw an opportunity in the ruins was Nicholas Barbon, a doctor who had turned to building. Around 1680 he opened an office that insured houses against fire, and he charged twice as much for those made of timber as for those made of brick. To keep his losses down he also employed teams of men to put out fires, and a metal badge on the wall showed which buildings were protected. It is still widely believed that rival teams would let a house burn if it carried the wrong badge, but historians have found little to support the story. A fire that was left alone would, after all, soon reach a house that was insured.",
+        "Marine insurance, meanwhile, was finding a home in a rather unlikely place. Towards the end of the seventeenth century, Edward Lloyd kept a coffee house near the River Thames that was popular with sailors and shipowners. Lloyd never sold insurance himself. What he offered, besides coffee, was reliable news: which ships had been sighted, which had been delayed and which had been wrecked. Those who were willing to take a share of a risk gathered at his tables, and signed their names, one below another, beneath the terms of the agreement, a practice from which the word underwriter derives. The market that grew out of those meetings still bears Lloyd's name.",
+        "Ships and houses could be valued, but how was one to put a price on a human life? In 1693 the astronomer Edmond Halley, using records of births and funerals from the city of Breslau, published a table showing what proportion of people could be expected to survive from any age to the next. He pointed out that the English government was selling pensions at the same price to the young and the old, which made no sense at all. The lesson was slow to sink in. In the 1740s, however, two Scottish churchmen, Robert Wallace and Alexander Webster, used similar reasoning to design a fund for the widows of ministers. They worked out in advance how much money it would contain some twenty years later, and their figure turned out to be extraordinarily close to the truth.",
+        "The new science was not always put to such respectable use. In eighteenth-century London it was possible to buy a policy on the life of a complete stranger, and people did so with enthusiasm. When a public figure was known to be ill, the price of insuring him rose and fell in the newspapers like that of a racehorse, which can have done little for the patient's spirits. In 1774 Parliament put an end to the sport by requiring anyone who took out a policy to show that he would suffer a genuine loss if the insured person died. The distinction has been fundamental ever since. A gambler creates a risk that did not exist before; a person who buys insurance is trying to escape from one that did.",
+        "The last great step was taken by the state. In the 1880s the German chancellor Otto von Bismarck introduced compulsory insurance against sickness, accidents and old age. He was no friend of the workers' movement; on the contrary, he hoped that a measure of security would draw its supporters away from socialism. Whatever the motive, the model was widely copied. Today the industry faces a question of another kind. Insurance works because nobody knows whose house will burn, so that all are content to pay. If genetic tests and electronic records allow companies to predict our individual futures, the healthy may be charged very little, and those in greatest need may find that nobody will cover them at all. A system built on shared ignorance could be damaged by too much knowledge."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Reading Passage 2 has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "options": [
+            ["A", "Paragraph A"],
+            ["B", "Paragraph B"],
+            ["C", "Paragraph C"],
+            ["D", "Paragraph D"],
+            ["E", "Paragraph E"],
+            ["F", "Paragraph F"],
+            ["G", "Paragraph G"]
+          ],
+          "items": [
+            { "q": "a legal measure that separated insurance from betting", "key": "F", "ex": "Undang-undang 1774 mewajibkan pembeli polis menunjukkan kerugian nyata, sehingga taruhan atas hidup orang lain berakhir.", "ev": "In 1774 Parliament put an end to the sport by requiring anyone who took out a policy to show that he would suffer a genuine loss" },
+            { "q": "a popular belief for which there is not much evidence", "key": "C", "ex": "Cerita bahwa regu pemadam membiarkan rumah dengan lencana pesaing terbakar hampir tidak didukung bukti.", "ev": "historians have found little to support the story" },
+            { "q": "a possible reason why the nature of an agreement was concealed", "key": "B", "ex": "Kontrak Genoa ditulis seolah pinjaman, kemungkinan karena Gereja mengecam keuntungan tanpa kerja.", "ev": "it was safer to dress up the new business in familiar clothes" },
+            { "q": "the suggestion that better information might harm the insurance system", "key": "G", "ex": "Tes genetik dan catatan elektronik bisa merusak sistem yang bergantung pada ketidaktahuan bersama.", "ev": "A system built on shared ignorance could be damaged by too much knowledge" },
+            { "q": "a prediction that proved to be very accurate", "key": "E", "ex": "Wallace dan Webster menghitung isi dana dua puluh tahun ke depan dan hasilnya sangat mendekati kenyataan.", "ev": "their figure turned out to be extraordinarily close to the truth" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person or people, A–E.",
+          "options": [
+            ["A", "Nicholas Barbon"],
+            ["B", "Edward Lloyd"],
+            ["C", "Edmond Halley"],
+            ["D", "Robert Wallace and Alexander Webster"],
+            ["E", "Otto von Bismarck"]
+          ],
+          "items": [
+            { "q": "He supplied information that was useful to people who insured ships.", "key": "B", "ex": "Lloyd sendiri tidak menjual asuransi, tetapi kedai kopinya menyediakan berita kapal yang tepercaya.", "ev": "What he offered, besides coffee, was reliable news" },
+            { "q": "He introduced insurance in the hope of weakening a political movement.", "key": "E", "ex": "Bismarck berharap jaminan sosial menjauhkan pekerja dari sosialisme.", "ev": "he hoped that a measure of security would draw its supporters away from socialism" },
+            { "q": "He criticised a government for ignoring the age of its customers.", "key": "C", "ex": "Halley menunjukkan pemerintah Inggris menjual pensiun dengan harga sama kepada orang muda dan tua. Wallace dan Webster hanya memakai cara berpikir serupa.", "ev": "He pointed out that the English government was selling pensions at the same price to the young and the old" },
+            { "q": "He took direct action to limit the damage for which he would have to pay.", "key": "A", "ex": "Barbon mempekerjakan regu pemadam sendiri supaya kerugiannya tidak besar.", "ev": "To keep his losses down he also employed teams of men to put out fires" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "In Babylon, a trader whose goods were lost could be excused from repaying his ____.", "key": "loan", "ex": "Bila barang hilang di jalan, pedagang tidak wajib mengembalikan pinjaman.", "ev": "he would not have to repay the loan" },
+            { "q": "In medieval Italy, the cost of insuring a voyage increased when ____ were thought to be active.", "key": "pirates", "ex": "Harga naik tajam bila ada kabar tentang bajak laut.", "ev": "it rose sharply if there were rumours of pirates" },
+            { "q": "It was cheaper to insure a London house if it was made of ____.", "key": "brick", "ex": "Barbon mengenakan tarif dua kali lipat untuk rumah kayu, jadi rumah bata lebih murah.", "ev": "he charged twice as much for those made of timber as for those made of brick" },
+            { "q": "Underwriters are so called because they wrote their ____ below the terms of a contract.", "key": "names", "alt": ["name"], "ex": "Mereka menandatangani nama satu di bawah yang lain di bawah isi perjanjian.", "ev": "signed their names, one below another, beneath the terms of the agreement" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Trouble with Being Good",
+      "topic": "society-culture",
+      "paragraphs": [
+        "A man who has spent the morning picking up litter on a beach feels, on the way home, that he has earned the right to drop in for fast food in throwaway packaging. A woman who chose a salad at lunch takes the larger slice of cake in the afternoon. Neither is a hypocrite in the ordinary sense, for neither is pretending to be better than they are. Rather, each seems to be drawing on a kind of credit that was built up a few hours earlier. Psychologists call this moral licensing: the tendency for a good deed, or sometimes the mere intention to perform one, to make us more relaxed about the next bad one. The idea is appealing because we recognise it at once, in ourselves and, rather more readily, in other people.",
+        "The idea owes its scientific standing to a study published in 2001 by Benoît Monin and Dale Miller. Some participants were first given a chance to show that they were free of prejudice, by rejecting openly sexist statements. Asked afterwards to consider a job in a male-dominated industry, those who had established their good character in this way were more likely than others to say that it would suit a man better. Having presented their credentials, they apparently worried less about how the next judgement might look. Numerous experiments followed. In one, people who had bought environmentally friendly goods in an imaginary shop went on to share less money, and to cheat more, than people who had bought ordinary ones, and newspapers reported with some glee that green shoppers were worse human beings.",
+        "The glee was premature. When other researchers repeated the shopping experiment with larger numbers of participants, they failed to find the effect. A review of some ninety studies, published in 2015, concluded that licensing does exist but that it is modest, and there is reason to think that the true figure is lower still, since trials that find nothing often remain unpublished. This should make us suspicious of any author who describes licensing as a law of human nature. It should not make us discard the idea. A small average may conceal powerful effects in some circumstances and none whatever in others, and in that case the useful question is which circumstances matter.",
+        "There is, after all, an equally respectable body of research that points the other way. In a well-known experiment of the 1960s, Californian householders who had agreed to display a tiny sign about safe driving were later far more willing than their neighbours to accept a huge and ugly one on the front lawn. A small commitment had apparently changed the way they saw themselves; having become the sort of people who care about such matters, they behaved accordingly. One good act, on this view, leads to another. Charities rely on the principle whenever they ask for a signature first and a donation later. We are therefore left with two effects that make opposite predictions, which is awkward unless we can say when each of them applies.",
+        "I think that we can, at least in outline. What counts is less the deed itself than the story we tell ourselves about it. If I regard an hour at the gym as progress towards a goal, I may well feel that I have earned a rest and a dessert. If I regard it as a sign that I am a person who looks after my health, the dessert loses some of its charm. Experiments with dieters and with students have shown that the same action can have either result, according to how people are invited to think about it. Sacrifice seems to matter as well. A good act that was hard to perform tells us something about who we are, whereas one that cost us nothing tells us little, and can be spent like small change.",
+        "All this is of more than academic interest. In one American study, residents of an apartment complex who received weekly reports on their use of water did indeed use less of it, as had been intended, but their consumption of electricity went up in comparison with that of households which had received no reports. Judged only by its own target, the campaign would have been declared a triumph. Officials are fond of telling citizens that every little helps. It is a kindly message, but an unfortunate one, for it implies that a trivial gesture, such as unplugging a telephone charger, belongs in the same class as a serious one, such as giving up a flight, and that the account has now been settled.",
+        "What would serve us better? Not scolding, certainly: people who are made to feel guilty are as likely to stop listening as to reform. It would be wiser to say less about how much has been achieved and more about why it was worth doing, and to concentrate on the few changes that make a real difference. Better still, good conduct can be built into arrangements that call for no decision at all, for a house that is properly insulated gives its owner no daily glow of virtue, and so excuses nothing. As for the rest of our lives, there is no cure, but there is a useful warning sign. When we catch ourselves making a list of the good things we have done, it is usually because we are about to do something else."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Reading Passage 3 has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            ["i", "Research that suggests the opposite tendency"],
+            ["ii", "How interpretation determines what we do next"],
+            ["iii", "Using guilt to change behaviour"],
+            ["iv", "A pattern familiar from ordinary life"],
+            ["v", "Ways of avoiding the problem"],
+            ["vi", "Differences between men and women"],
+            ["vii", "Experiments that made the idea well known"],
+            ["viii", "Success in one area at the expense of another"],
+            ["ix", "Grounds for caution but not for rejection"],
+            ["x", "Why people pretend to be better than they are"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "iv", "ex": "Paragraf ini membuka dengan contoh sehari-hari yang langsung kita kenali. Judul x salah karena penulis menegaskan orang-orang ini tidak berpura-pura.", "ev": "The idea is appealing because we recognise it at once" },
+            { "q": "Paragraph B", "key": "vii", "ex": "Studi 2001 dan eksperimen belanja membuat gagasan ini dikenal ilmuwan dan surat kabar. Judul vi hanya menjebak lewat contoh pekerjaan pria.", "ev": "Numerous experiments followed" },
+            { "q": "Paragraph C", "key": "ix", "ex": "Efeknya kecil dan sebagian eksperimen gagal diulang, tetapi penulis meminta gagasan itu tidak dibuang.", "ev": "It should not make us discard the idea" },
+            { "q": "Paragraph D", "key": "i", "ex": "Eksperimen papan kecil menunjukkan satu tindakan baik justru mendorong tindakan baik berikutnya.", "ev": "an equally respectable body of research that points the other way" },
+            { "q": "Paragraph E", "key": "ii", "ex": "Menurut penulis yang menentukan adalah cerita yang kita buat tentang tindakan itu, bukan tindakannya.", "ev": "What counts is less the deed itself than the story we tell ourselves about it" },
+            { "q": "Paragraph F", "key": "viii", "ex": "Pemakaian air turun sesuai tujuan, tetapi pemakaian listrik naik.", "ev": "but their consumption of electricity went up" },
+            { "q": "Paragraph G", "key": "v", "ex": "Paragraf terakhir berisi saran praktis. Judul iii salah karena penulis justru menolak memakai rasa bersalah.", "ev": "It would be wiser to say less about how much has been achieved and more about why it was worth doing" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "In the study by Monin and Miller, people who had rejected sexist statements", "key": "D", "options": [["A", "became more careful about their later answers."], ["B", "were found to have no prejudice."], ["C", "refused to answer a question about a job."], ["D", "were readier than others to express a preference for a man."]], "ex": "Mereka lebih cenderung mengatakan pekerjaan itu cocok untuk pria karena merasa sudah membuktikan diri. A adalah kebalikannya: mereka justru kurang khawatir.", "ev": "were more likely than others to say that it would suit a man better" },
+            { "q": "What does the writer suggest about the modest effect reported in the 2015 review?", "key": "B", "options": [["A", "It proves that licensing is too rare to be worth studying."], ["B", "It may hide considerable variation between situations."], ["C", "It is probably lower than the true figure."], ["D", "It resulted from including too few studies."]], "ex": "Rata-rata kecil dapat menyembunyikan efek kuat pada situasi tertentu. C terbalik: angka sebenarnya diduga lebih rendah lagi.", "ev": "A small average may conceal powerful effects in some circumstances and none whatever in others" },
+            { "q": "According to the writer, a good act is more likely to encourage further good acts if it", "key": "A", "options": [["A", "involved some difficulty."], ["B", "was performed in public."], ["C", "was seen as progress towards a target."], ["D", "was rewarded in some way."]], "ex": "Tindakan yang sulit dilakukan memberi tahu kita siapa diri kita. Jika dipandang sebagai kemajuan menuju tujuan (C), orang justru merasa berhak beristirahat.", "ev": "A good act that was hard to perform tells us something about who we are" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in Reading Passage 3? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Authors who present moral licensing as a universal rule should be treated with suspicion.", "key": "YES", "ex": "Penulis menyarankan curiga pada siapa pun yang menyebut licensing sebagai hukum sifat manusia.", "ev": "This should make us suspicious of any author who describes licensing as a law of human nature" },
+            { "q": "Charities would raise more money if they did not ask for signatures first.", "key": "NOT GIVEN", "ex": "Penulis hanya menyebut lembaga amal memakai prinsip itu; besarnya hasil tanpa tanda tangan tidak dinilai.", "ev": "Charities rely on the principle whenever they ask for a signature first and a donation later" },
+            { "q": "The message that every little helps is a useful one for officials to give.", "key": "NO", "ex": "Penulis menyebutnya ramah tetapi disayangkan karena menyamakan tindakan sepele dengan yang berarti.", "ev": "It is a kindly message, but an unfortunate one" },
+            { "q": "Arrangements that work without any conscious choice are preferable to those that need one.", "key": "YES", "ex": "'Better still' menunjukkan penulis lebih menyukai pengaturan yang tidak memerlukan keputusan, seperti rumah berinsulasi.", "ev": "Better still, good conduct can be built into arrangements that call for no decision at all" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Redevelopment of an industrial site",
+      "prompt": "The maps below show an industrial site beside a river in 1995 and the same area in 2020, after it had been redeveloped for housing.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "map",
+        "title": "Riverside site, 1995 and 2020",
+        "maps": [
+          {
+            "title": "1995",
+            "features": [
+              { "label": "River", "kind": "water", "x": 0, "y": 0, "w": 100, "h": 10 },
+              { "label": "Factory", "kind": "building", "x": 8, "y": 18, "w": 32, "h": 18 },
+              { "label": "Warehouse", "kind": "building", "x": 47, "y": 18, "w": 20, "h": 16 },
+              { "label": "Waste ground", "kind": "open", "x": 74, "y": 16, "w": 24, "h": 40 },
+              { "label": "Lorry park", "kind": "parking", "x": 8, "y": 42, "w": 32, "h": 14 },
+              { "label": "Offices", "kind": "building", "x": 47, "y": 42, "w": 20, "h": 14 },
+              { "label": "Mill Road", "kind": "road", "x": 0, "y": 61, "w": 100, "h": 6 }
+            ]
+          },
+          {
+            "title": "2020",
+            "features": [
+              { "label": "River", "kind": "water", "x": 0, "y": 0, "w": 100, "h": 10 },
+              { "label": "Riverside path", "kind": "path", "x": 0, "y": 11, "w": 100, "h": 4 },
+              { "label": "Flats (former factory)", "kind": "building", "x": 8, "y": 18, "w": 32, "h": 18 },
+              { "label": "Residents' car park", "kind": "parking", "x": 47, "y": 18, "w": 20, "h": 16 },
+              { "label": "Park", "kind": "green", "x": 74, "y": 16, "w": 24, "h": 40 },
+              { "label": "Houses", "kind": "building", "x": 8, "y": 42, "w": 32, "h": 14 },
+              { "label": "Community centre", "kind": "building", "x": 47, "y": 42, "w": 20, "h": 14 },
+              { "label": "Mill Road", "kind": "road", "x": 0, "y": 61, "w": 100, "h": 6 }
+            ]
+          }
+        ]
+      },
+      "sampleAnswer": "The maps show how a riverside site was transformed between 1995 and 2020.\n\nOverall, an area that had been devoted entirely to industry became a residential district with green space and facilities for local people. Nevertheless, the basic layout was preserved, with the river to the north and Mill Road to the south.\n\nIn 1995, a large factory stood in the north-west of the site, with a lorry park directly to the south of it. In the centre there was a warehouse, and below this were some offices, close to the road. The eastern part of the site was simply waste ground.\n\nBy 2020, the factory had been converted into flats, while the lorry park had been replaced by houses. The warehouse had been demolished to make way for a residents' car park, and a community centre occupied the place where the offices had been.\n\nPerhaps the most noticeable improvement was in the east, where the waste ground had been turned into a park of the same size. In addition, a footpath had been laid along the southern bank of the river, running the full width of the site.",
+      "sampleNotes": "Task Achievement: overview menangkap perubahan utama (industri menjadi hunian) dan unsur yang tetap (sungai, Mill Road); semua fitur dilaporkan dengan lokasi benar. Coherence: satu paragraf per tahun, lalu perubahan paling mencolok di akhir. Lexical Resource: kata kerja perubahan bervariasi ('converted into', 'replaced by', 'make way for', 'turned into'). Grammar: past perfect pasif dipakai konsisten untuk perubahan sebelum 2020."
+    },
+    "task2": {
+      "title": "High-speed internet in remote communities",
+      "essayType": "Positive or negative development",
+      "prompt": "In many countries, people who live in remote areas now have access to high-speed internet for the first time.\n\nIs this a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Until recently, living on a small island or in a mountain village meant being cut off from much of what the rest of society took for granted. Fast internet connections are now changing this. Although they bring certain risks, I am convinced that the development is overwhelmingly positive.\n\nThe strongest argument concerns access to services. A village of three hundred people cannot support a hospital or a specialist teacher, but with a reliable connection a nurse can show a patient's test results to a consultant hundreds of kilometres away, and a teenager can follow an advanced mathematics course. Such things may be a convenience in a city; in an isolated community they can alter the course of a life.\n\nThere are economic benefits, too. Farmers and fishermen who can check prices online are less dependent on a single buyer, and craftspeople can sell directly to customers abroad. Equally important, young people with skills no longer have to choose between a career and their home. If an accountant can work from her parents' village, she spends her salary there, and the local shop and school have a better chance of surviving.\n\nCritics argue that the internet weakens the qualities that make such places special, since neighbours may spend their evenings in front of screens and children may lose interest in local customs. There is some truth in this, and newcomers to the online world are also attractive targets for fraud. However, these problems call for education rather than isolation. It would be unjust, moreover, for people who enjoy fast connections themselves to insist that others should do without them for the sake of tradition.\n\nIn conclusion, although remote communities will need help in using it wisely, high-speed internet offers them better services, new sources of income and a reason for the young to stay. I therefore regard it as a clearly positive change.",
+      "sampleNotes": "Task Response: posisi tegas sejak pembuka, dua alasan utama dikembangkan dengan contoh konkret, dan pandangan lawan ditanggapi, bukan sekadar disebut. Coherence: tiap paragraf punya kalimat topik jelas dan rujukan antarkalimat rapi. Lexical Resource: pilihan kata tepat, misalnya 'overwhelmingly positive', 'alter the course of a life', 'attractive targets for fraud'. Grammar: kondisional, klausa relatif, dan subjek infinitif digunakan luwes dan akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your mobile phone", "questions": ["How often do you use your phone during the day?", "What do you use it for most?", "Have you ever lost your phone?", "Is there any time of day when you prefer not to look at it?"] },
+        { "topic": "Staying in other people's homes", "questions": ["Do you like having guests to stay?", "When did you last stay at someone else's home?", "Would you be happy to lend your home to a stranger?", "Do you usually take a present when you visit someone?"] },
+        { "topic": "Repairing things", "questions": ["Are you good at repairing things?", "What do you do when something at home breaks?", "Did anyone teach you to repair things when you were young?", "Do you think people repair things less than they used to?"] }
+      ],
+      "modelAnswer": "Is there any time of day when you prefer not to look at it? — Yes, first thing in the morning. I used to reach for it before I'd even opened my eyes properly, and I'd start the day in a bad mood because of some email. So now it charges in the kitchen overnight, and I don't touch it until I've had a coffee.\n\nWould you be happy to lend your home to a stranger? — I think I would, as long as we'd had a chat first. I'd probably lock away a few personal bits and pieces, but on the whole people treat a place well when they know that you're trusting them.\n\nAre you good at repairing things? — I'm enthusiastic rather than good! I can sew on a button or change a plug, but I once took a radio apart and ended up with three screws that didn't seem to belong anywhere."
+    },
+    "part2": {
+      "promptText": "Describe a website or an app that you find very useful.",
+      "points": ["what the website or app is", "how you found out about it", "how often you use it and what for", "and explain why you find it so useful"],
+      "modelAnswer": "I'm going to talk about an app that identifies plants. You point your phone at a leaf or a flower, take a picture, and within a few seconds it tells you what it's most likely to be.\n\nI heard about it from my aunt, of all people. She's in her seventies and she isn't exactly a fan of technology. We were out for a walk, and I asked her the name of some yellow flower. I was expecting her simply to know, because she usually does, and instead she pulled out her phone. I was so surprised that I downloaded it there and then.\n\nI'd say I use it two or three times a week, a bit more in spring. To begin with, it was pure curiosity. I'd walk to the station and take pictures of whatever was growing through the cracks in the pavement. Since then it's become more practical. I've got a few pots on my balcony, and when something comes up that I don't remember planting, I can check whether it's a weed before I pull it out.\n\nAs for why it's so useful, well, partly it's just quick, and it's free. But the main thing is that it's changed what I notice. Before, a hedge was just a hedge. Now I can see that there are five or six different things in it, and I've got names for most of them, and once you know something's name you tend to spot it everywhere. It does get things wrong now and then, so I certainly wouldn't rely on it to tell me whether a mushroom was safe to eat! But I like the fact that, unlike most apps, it makes me look at the world and not at the screen."
+    },
+    "part3": {
+      "topic": "The internet and society",
+      "questions": ["What kinds of apps are most popular in your country, and why?", "Do you think that people rely too much on the internet for information?", "How can people tell whether a website can be trusted?", "Are older people at a disadvantage now that so many services are online?", "Should children's use of the internet be controlled by parents or by governments?", "Will there still be a place for shops and banks on the high street in the future?"],
+      "modelAnswer": "Do you think that people rely too much on the internet for information? — I'm not sure that the amount is the problem. Being able to look something up in seconds is a wonderful thing. What worries me is that we tend to stop at the first answer, and the first answer's often there because somebody has paid for it, or because it's short and confident. With a book, you had at least gone to some trouble to find it. So I'd say people should use the internet as much as they like, but get into the habit of checking a second source, especially when it's about health or money.\n\nAre older people at a disadvantage now that so many services are online? — Some of them definitely are. My grandfather managed his own affairs perfectly well for sixty years, and now he has to ask me to book him a doctor's appointment. That's not just inconvenient, it takes away some of his independence. On the other hand, plenty of people his age are more skilled than I am, so I wouldn't want to generalise. I think the answer is to keep a human being at the end of a phone line for anyone who needs one, whatever their age."
+    }
+  }
+}

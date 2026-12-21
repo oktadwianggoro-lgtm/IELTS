@@ -64,7 +64,7 @@
           ["Purpose", "I'm not happy with… / This is unacceptable", "to complain"],
           ["Purpose", "Could you possibly… / I was wondering if…", "to request"],
           ["Purpose", "Why don't you… / It might be a good idea to…", "to suggest"],
-          ["Purpose", "Just to let you know… / I'm calling about…", "to inform"],
+          ["Purpose", "Just to let you know… / I'm calling to tell you that…", "to inform"],
           ["Attitude", "fantastic, impressed, better than I thought", "positive / satisfied"],
           ["Attitude", "disappointing, a waste of time, not worth it", "negative / dissatisfied"],
           ["Attitude", "I'm not sure, maybe, it depends", "uncertain"]
@@ -253,6 +253,58 @@
       "topics": ["everyday-services"],
       "wordLimit": 1,
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-LIST-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Why is the speaker calling?",
+        "context": "Recording: \"I'm calling about the photography course on Tuesday mornings. I've already paid, and the teacher sounds great, but I was wondering if I could join the evening group instead. I've just started a new job.\""
+      },
+      "options": [
+        { "id": "A", "text": "to pay for a course" },
+        { "id": "B", "text": "to complain about a teacher" },
+        { "id": "C", "text": "to ask for a different class time" },
+        { "id": "D", "text": "to cancel a course" }
+      ],
+      "answerKey": "C",
+      "explanation": "Tujuan sebenarnya muncul setelah 'but': 'I was wondering if I could join the evening group instead' = meminta pindah ke waktu lain. A salah karena ia sudah membayar, B salah karena ia memuji gurunya, dan D salah karena ia masih ingin ikut kursus.",
+      "topics": ["education"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "A2-LIST-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What did the speaker think of the play?",
+        "context": "Recording: \"Everyone told me the play was fantastic. The costumes were lovely, I suppose, but I looked at my watch more than once.\""
+      },
+      "options": [
+        { "id": "A", "text": "It was rather boring." },
+        { "id": "B", "text": "It was fantastic." },
+        { "id": "C", "text": "The costumes were ugly." },
+        { "id": "D", "text": "It was too short." }
+      ],
+      "answerKey": "A",
+      "explanation": "Berkali-kali melihat jam berarti ia bosan, dan pendapat sebenarnya muncul setelah 'but'. 'Fantastic' (B) adalah pendapat orang lain, bukan pembicara. C salah karena kostumnya justru dipuji, dan D tidak pernah dikatakan.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-LIST-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Recording: 'We decided very quickly to move to the coast.' Paraphrase: 'They made a quick ____ to move to the coast.'",
+        "instructions": "Tulis ONE WORD ONLY. Ubah jenis kata dari kata kerja di rekaman."
+      },
+      "answerKey": "decision",
+      "explanation": "Ini paraphrase dengan perubahan jenis kata: verb 'decided' → noun 'decision', dalam frasa 'make a decision'. Setelah 'a quick' dibutuhkan noun, jadi 'decide' atau 'decided' salah secara grammar.",
+      "wordLimit": 1,
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
     }
   ]
 }

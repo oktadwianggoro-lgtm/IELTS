@@ -230,10 +230,62 @@
         "instructions": "Jawab dengan satu kata dalam Bahasa Inggris."
       },
       "answerKey": "stress",
-      "acceptedAnswers": ["sounds", "sound", "linking", "intonation", "pace", "tempo", "pauses", "pause", "rhythm", "endings", "pronunciation", "speed", "chunking", "chunks"],
+      "acceptedAnswers": ["sounds", "sound", "linking", "intonation", "pace", "tempo", "pauses", "pause", "rhythm", "endings", "pronunciation", "speed", "chunking", "chunks", "tone", "fluency", "clarity"],
       "explanation": "Aspek yang dicek: bunyi, tekanan (stress), linking, intonasi, dan tempo.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-004-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What should Budi do next?",
+        "context": "Budi listens to a 20-second recording once. He puts the script away and tries to shadow it, but he gets lost after five words."
+      },
+      "options": [
+        { "id": "A", "text": "Choose a longer recording" },
+        { "id": "B", "text": "Speak faster than the speaker" },
+        { "id": "C", "text": "Stop using recordings and only read silently" },
+        { "id": "D", "text": "Listen again and shadow with the script first" }
+      ],
+      "answerKey": "D",
+      "explanation": "Budi melompat langsung ke blind shadowing. Ia perlu mendengarkan lagi dan melakukan script shadowing sebelum menutup transkrip. Rekaman yang lebih panjang (A) atau bicara lebih cepat (B) membuat latihan makin sulit, dan membaca dalam hati (C) tidak melatih otot bicara.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "PRON-004-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What should this learner practise next week?",
+        "context": "Feedback on a recording: 'Your sounds and word endings are clear, but there is a short pause after every single word.'"
+      },
+      "options": [
+        { "id": "A", "text": "linking and chunking" },
+        { "id": "B", "text": "the sounds /θ/ and /v/" },
+        { "id": "C", "text": "learning rare words" },
+        { "id": "D", "text": "speaking more loudly" }
+      ],
+      "answerKey": "A",
+      "explanation": "Masalahnya adalah jeda di setiap kata, jadi yang dilatih adalah menyambung kata (linking) dan berhenti hanya di batas makna (chunking). B tidak perlu karena umpan balik menyebut bunyinya sudah jelas; C dan D tidak berhubungan dengan jeda.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "PRON-004-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which learner is more fluent?",
+        "context": "Ani speaks very fast, but she often stops in the middle of a phrase and repeats her words. Beni speaks at a medium speed and pauses only between ideas.",
+        "instructions": "Tulis satu nama."
+      },
+      "answerKey": "Beni",
+      "explanation": "Fluency berarti berbicara dengan tempo stabil dan jeda di batas makna, seperti Beni. Ani memang lebih cepat, tetapi ia sering berhenti di tengah frasa dan mengulang kata. Fluency tidak sama dengan kecepatan.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
     }
   ]
 }

@@ -263,6 +263,54 @@
       "explanation": "Pesan tidak menyebut dengan siapa Lia bepergian. Tidak ada informasi yang sama atau berlawanan, jadi jawabannya NOT GIVEN. Jangan menebak dari pengetahuan sendiri.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-READING-002-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "It is Wednesday. You must be at the airport by 9:30 a.m. What time is the LATEST bus you can take?",
+        "context": "BUS 12: TOWN TO AIRPORT (journey time: 35 min)\nMon-Fri: 7:10 a.m., 8:40 a.m., 10:10 a.m.\nSat & Sun: 8:00 a.m., 8:50 a.m.",
+        "instructions": "Tulis jam keberangkatan saja."
+      },
+      "answerKey": "8:40 a.m.",
+      "acceptedAnswers": ["8:40", "8.40", "8:40 am", "8:40am", "8.40 a.m.", "8.40 am", "8.40am", "08:40", "08.40"],
+      "explanation": "Rabu termasuk baris Mon-Fri. Bus 8:40 tiba pukul 9:15 (8:40 + 35 menit), jadi masih sempat. Bus 10:10 terlambat, dan bus 7:10 sempat tetapi bukan yang paling akhir. Bus 8:50 hanya ada pada Sabtu dan Minggu.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "STARTER-READING-002-Q11",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What does Nina want Ravi to do?",
+        "context": "Ravi - the cake shop closes at 6 today, not 7. Can you pick up the cake before then? I'm at work until 8. I'll pay you back tonight. - Nina"
+      },
+      "options": [
+        { "id": "A", "text": "Collect a cake before 6 p.m." },
+        { "id": "B", "text": "Meet her at work at 8 p.m." },
+        { "id": "C", "text": "Pay her for a cake tonight" },
+        { "id": "D", "text": "Collect a cake between 6 and 7 p.m." }
+      ],
+      "answerKey": "A",
+      "explanation": "Permintaannya ada setelah 'Can you': 'pick up the cake before then', dan 'then' merujuk ke jam 6. D salah karena toko tutup jam 6, 'not 7'. C terbalik: Nina yang akan mengganti uang Ravi. Jam 8 adalah waktu Nina selesai bekerja, bukan janji bertemu.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STARTER-READING-002-Q12",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Nina will finish work before the cake shop closes.",
+        "context": "Ravi - the cake shop closes at 6 today, not 7. Can you pick up the cake before then? I'm at work until 8. I'll pay you back tonight. - Nina",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan pesan."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Toko tutup jam 6, sedangkan Nina bekerja sampai jam 8. Jadi ia selesai SETELAH toko tutup, dan pernyataan berlawanan dengan teks: FALSE. Anda perlu membandingkan dua informasi waktu untuk menjawabnya.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
     }
   ]
 }

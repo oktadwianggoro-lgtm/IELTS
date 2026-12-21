@@ -154,7 +154,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "Why does the speaker mention the city of Freiburg?",
-        "context": "Speaker: Critics argue that car-free neighbourhoods drive away families. Freiburg's Vauban district, however, has one of the highest proportions of children in Germany."
+        "context": "Speaker: Critics argue that car-free neighbourhoods drive away families. Freiburg's Vauban district, however, is known for its large number of young families."
       },
       "options": [
         { "id": "A", "text": "to support the critics' argument" },
@@ -163,7 +163,7 @@
         { "id": "D", "text": "to show that car-free areas are expensive" }
       ],
       "answerKey": "B",
-      "explanation": "'However' menunjukkan bahwa contoh Freiburg dipakai untuk membantah kritik bahwa lingkungan tanpa mobil membuat keluarga pergi. Opsi A menggoda karena kata 'critics' muncul lebih dulu, tetapi contoh itu justru melawan kritik tersebut (banyak anak = banyak keluarga).",
+      "explanation": "'However' menunjukkan bahwa contoh Freiburg dipakai untuk membantah kritik bahwa lingkungan tanpa mobil membuat keluarga pergi. Opsi A menggoda karena kata 'critics' muncul lebih dulu, tetapi contoh itu justru melawan kritik tersebut ('large number of young families').",
       "topics": ["cities-housing"],
       "estimatedSeconds": 45
     },
@@ -223,7 +223,7 @@
         "context": "Tutor: Your introduction is very detailed — it covers almost everything. I just wonder whether the reader needs all of that before reaching your research question."
       },
       "answerKey": "shorten",
-      "acceptedAnswers": ["cut", "reduce", "condense", "trim"],
+      "acceptedAnswers": ["cut", "reduce", "condense", "trim", "abridge", "compress", "tighten", "summarise", "summarize", "simplify"],
       "explanation": "Kritik halus ('I just wonder whether the reader needs all of that') menyiratkan bahwa pendahuluan perlu dipersingkat. 'Very detailed' terdengar seperti pujian, tetapi kalimat berikutnya menunjukkan bahwa detailnya terlalu banyak. (Ini latihan inferensi; di tes asli jawaban isian biasanya diambil langsung dari kata di audio.)",
       "topics": ["education"],
       "estimatedSeconds": 45
@@ -240,6 +240,62 @@
       "explanation": "Lesson menjelaskan bahwa tidak ada pengurangan nilai untuk jawaban salah, sehingga semua soal sebaiknya diisi.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-LIST-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Why does the lecturer mention early bicycles?",
+        "context": "Lecturer: People assume that an invention succeeds because it's better than what came before. Think of the bicycle, though. The early models were heavy, uncomfortable and hard to control, and yet they sold remarkably well."
+      },
+      "options": [
+        { "id": "A", "text": "to show that a successful invention is not always a better one" },
+        { "id": "B", "text": "to explain how later models were improved" },
+        { "id": "C", "text": "to argue that early bicycles were well designed" },
+        { "id": "D", "text": "to suggest that inventors ignored their customers" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Though' menandai bahwa contoh ini membantah anggapan umum: sepeda awal buruk tetapi laku. C bertentangan dengan 'heavy, uncomfortable and hard to control'. B dan D terdengar masuk akal, tetapi tidak disebut.",
+      "topics": ["technology"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "ENR-LIST-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Applicants must send two ____ with the form.",
+        "context": "Officer: Along with the form, we'll want a photograph. Well, a couple, actually, because one stays on file.",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "photographs",
+      "acceptedAnswers": [
+        "photos"
+      ],
+      "wordLimit": 1,
+      "explanation": "'Well, a couple, actually' mengoreksi 'a photograph' menjadi dua, dan 'two' menuntut bentuk jamak. Menyalin 'photograph' persis seperti yang terdengar akan salah secara gramatikal.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-LIST-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "What does the reviewer imply about the new translation?",
+        "context": "Reviewer: The translator has clearly worked hard, and nobody could accuse her of leaving anything out. Whether you'd actually want to read four hundred pages of it is a different question."
+      },
+      "options": [
+        { "id": "A", "text": "It omits important passages." },
+        { "id": "B", "text": "It was completed too quickly." },
+        { "id": "C", "text": "It is thorough but not enjoyable to read." },
+        { "id": "D", "text": "It is better than the original text." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Nobody could accuse her of leaving anything out' = lengkap, sedangkan 'Whether you'd actually want to read … is a different question' adalah kritik halus bahwa bukunya tidak nikmat dibaca. A bertentangan dengan pujian pertama; B dan D tidak didukung ucapan pengulas.",
+      "topics": ["media"],
+      "estimatedSeconds": 55
     }
   ]
 }

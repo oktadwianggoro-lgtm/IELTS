@@ -1,0 +1,404 @@
+{
+  "code": "PAKET-14",
+  "order": 14,
+  "title": "Paket 14 — Wol, Vaksin, dan Arti Sebuah Nama",
+  "description": "Tes lengkap tingkat menengah: pesanan katering, kunjungan ke kastel, percobaan cahaya pada tanaman, suara di laut, sejarah wol dan vaksinasi, serta hubungan nama dengan jati diri.",
+  "tier": "INTERMEDIATE",
+  "targetBand": "5.5–6.0",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Ordering Food for an Office Event",
+      "topic": "everyday-services",
+      "voices": { "Ravi": "m", "Sophie": "f" },
+      "script": [
+        ["Ravi", "Greenleaf Catering, Ravi speaking."],
+        ["Sophie", "Hi, I'm phoning about some food for an event at our office. A colleague of mine used your company at Christmas and said it was excellent."],
+        ["Ravi", "That's nice to hear. Let me open a new order. Who am I speaking to?"],
+        ["Sophie", "It's Sophie Maddox. That's M, A, D, D, O, X."],
+        ["Ravi", "Thank you, Sophie. And what kind of event is it? A business meeting?"],
+        ["Sophie", "No, nothing so serious. Our manager is leaving after thirty years with the company, so it's a retirement party. We're trying to keep it a secret from her."],
+        ["Ravi", "How lovely. And what date is it?"],
+        ["Sophie", "Well, her last day is Friday the twenty-third of March, but a lot of people are away that day, so we're having it on the twenty-first."],
+        ["Ravi", "The twenty-first of March. Let me just check. Yes, we're free. How many guests are you expecting?"],
+        ["Sophie", "There are fifty people in the office altogether, but five of them work from home, and they can't come. So forty-five."],
+        ["Ravi", "Forty-five. And where shall we bring everything?"],
+        ["Sophie", "We're at sixteen Orchard Street. That's O, R, C, H, A, R, D. It's the tall building opposite the post office."],
+        ["Ravi", "Oh, I know it. What time would you like to eat?"],
+        ["Sophie", "We're planning to sit down at half past twelve. Could you get here an hour before that, at eleven thirty? Then we'll have time to put everything out."],
+        ["Ravi", "Eleven thirty is fine. The driver will phone you when he's outside. Now, does anybody need special food?"],
+        ["Sophie", "Yes. I sent an email round to ask. There are twelve vegetarians, and one person can't eat nuts."],
+        ["Ravi", "Twelve vegetarian meals, then. And don't worry about the nuts. We don't use them in our kitchen at all."],
+        ["Sophie", "That's good to know."],
+        ["Ravi", "For the vegetarians I'd suggest our mushroom pie. For everybody else, there are three main dishes to choose from. There's roast chicken with lemon, there's baked salmon, or there's a lamb curry, which is our most popular dish."],
+        ["Sophie", "Mm, they all sound good. I love curry, but it might be a bit messy if people are standing up and talking. And I know that some people here don't like fish. I think the chicken is the safest choice."],
+        ["Ravi", "I'm sure they'll enjoy it. It comes with potatoes and two kinds of salad. And would you like a dessert?"],
+        ["Sophie", "Just some fresh fruit, please. My sister's making a big cake."],
+        ["Ravi", "Good idea. Now, we'll bring all the plates, knives and forks, and we'll take them away afterwards, so there's no washing-up for you. Tablecloths are included too. We can also supply cold drinks, if you want them."],
+        ["Sophie", "No, thank you. There's a supermarket just round the corner, so we'll buy those ourselves. It's probably cheaper."],
+        ["Ravi", "It probably is! All right. The total price comes to five hundred and forty pounds. We ask for a hundred pounds today, to hold the date, and you can pay that by card over the phone."],
+        ["Sophie", "And the rest? Do I give it to the driver on the day?"],
+        ["Ravi", "No, our drivers don't take money, I'm afraid. We need the full amount seven days before the event, because that's when we order the fresh food. I'll send you a bill by email."],
+        ["Sophie", "So by the fourteenth. That's no problem. What happens if the number of guests changes?"],
+        ["Ravi", "Just let us know by the same date, and we'll change the price. After that, it's difficult."],
+        ["Sophie", "I understand. Right, I've got my card here. Shall I read you the number?"],
+        ["Ravi", "Yes, please, whenever you're ready."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Greenleaf Catering – Order form",
+          "limit": 2,
+          "items": [
+            { "q": "Customer's name: Sophie ____", "key": "Maddox", "ex": "Nama belakang dieja M-A-D-D-O-X, dengan dua huruf D.", "ev": "It's Sophie Maddox. That's M, A, D, D, O, X" },
+            { "q": "Type of event: ____ party", "key": "retirement", "ex": "Manajernya berhenti bekerja setelah 30 tahun, jadi ini pesta pensiun. 'Christmas' hanya saat rekannya memakai jasa ini.", "ev": "so it's a retirement party" },
+            { "q": "Date of event: ____", "key": "21 March", "alt": ["21st March", "March 21", "March 21st"], "ex": "Tanggal 23 adalah hari terakhir sang manajer, tetapi pestanya diadakan tanggal 21 Maret.", "ev": "The twenty-first of March" },
+            { "q": "Number of guests: ____", "key": "45", "alt": ["forty-five"], "ex": "Ada 50 orang di kantor, tetapi lima orang tidak bisa hadir, sehingga tamunya 45.", "ev": "they can't come. So forty-five" },
+            { "q": "Address: 16 ____ Street", "key": "Orchard", "ex": "Nama jalan dieja O-R-C-H-A-R-D.", "ev": "We're at sixteen Orchard Street" },
+            { "q": "Delivery time: ____ a.m.", "key": "11.30", "alt": ["11:30", "eleven thirty", "1130"], "ex": "Makan dimulai pukul 12.30, tetapi makanan diantar satu jam sebelumnya, yaitu 11.30.", "ev": "Could you get here an hour before that, at eleven thirty" },
+            { "q": "Number of vegetarian meals: ____", "key": "12", "alt": ["twelve"], "ex": "Ada dua belas vegetarian. Satu orang lain hanya tidak bisa makan kacang.", "ev": "There are twelve vegetarians" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Which main dish does Sophie choose for the other guests?", "options": [["A", "salmon"], ["B", "curry"], ["C", "chicken"]], "key": "C", "ex": "Kari dianggap berantakan dan sebagian orang tidak suka ikan, sehingga ia memilih ayam.", "ev": "I think the chicken is the safest choice" },
+            { "q": "What will Sophie's office provide for the party?", "options": [["A", "drinks"], ["B", "plates"], ["C", "tablecloths"]], "key": "A", "ex": "Kantor akan membeli minuman sendiri di supermarket. Piring dan taplak meja dibawa oleh katering.", "ev": "so we'll buy those ourselves" },
+            { "q": "When must the rest of the money be paid?", "options": [["A", "on the day of the event"], ["B", "one week before the event"], ["C", "after the event"]], "key": "B", "ex": "Seluruh biaya harus lunas tujuh hari sebelum acara; sopir tidak menerima uang pada hari itu.", "ev": "We need the full amount seven days before the event" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Visit to Ashmere Castle",
+      "topic": "travel-tourism",
+      "voices": { "Guide": "m" },
+      "script": [
+        ["Guide", "Good morning, and welcome to Ashmere Castle. My name's Peter, and I'm one of the guides here. I'll say a few words about the history of the place, and then I'll tell you what's happening today, so that you can plan your visit."],
+        ["Guide", "The castle is about eight hundred years old. When people see how beautiful it is, with the river below and the hills behind, they often think it was a summer home for a king. The truth is less romantic. In those days there was only one bridge over the river for thirty kilometres, and the lord who owned the land built a castle here so that he could control it. Anyone who wanted to cross had to pay him. Much later, for a few years, part of the castle was used as a prison, and you can still see some names that the prisoners cut into the walls."],
+        ["Guide", "Now, you'll notice that a good deal of the outer wall is missing. No, it wasn't destroyed in a battle. In fact the castle was attacked only once, and the attackers gave up after a week. There was a small fire in the kitchens, but that did little harm. What really happened is that after the last family moved out, the villagers came with their carts and helped themselves to the stone. If you walk through the village, you'll see quite a few houses that look surprisingly like a castle."],
+        ["Guide", "I have one piece of bad news. We normally invite visitors to climb the East Tower, because the view from the top is wonderful, but the stairs are being repaired, and it won't open again until next month. The gatehouse and the Great Hall are both open as usual. The Great Hall has its original wooden roof, so do look up when you go in."],
+        ["Guide", "Many people ask me how they should learn about the castle. We have a guidebook in the shop, with some excellent photographs, and there are signs in most of the rooms. But if you'd like my advice, borrow one of our audio guides. The voices are those of actors, and they play the people who really lived here, such as a cook, a soldier and a young bride. It feels as if they're telling you their own stories. You can get one at the ticket desk for two pounds. For families with younger children, there's also something new. We used to give children a quiz, but they told us that it was too much like school! So now we lend them a costume to wear while they're walking round. You can choose a knight, a princess or a dragon, and it doesn't cost anything."],
+        ["Guide", "Right, let me tell you about today's special events. The first one starts at eleven o'clock, and it's our flying display, with owls, hawks and an eagle. It used to be held in the courtyard, but the birds need more space, so please go down to the lake. Allow about five minutes to walk there. Then, from twelve o'clock, there's a cooking demonstration in the old kitchen. Our cook will show you some recipes that are five hundred years old, and everybody who comes can have a go at making bread. You can even take yours home with you."],
+        ["Guide", "In the afternoon, I'm leading a guided walk around the walls. Your programme says it begins at two o'clock, but that's a mistake. I'll meet you by the main gate at two fifteen. It takes about forty minutes, and you'll need strong shoes. If you'd prefer something more active, you can try archery on the south field between two and four o'clock. Our teachers are very experienced, but for reasons of safety it's only for people aged ten and over. Finally, at half past four, there's a short concert of old music in the chapel. It's free, but the seats there are made of stone, and they're very hard, so I'd recommend taking a cushion. You can borrow one from the shop."],
+        ["Guide", "That's all from me. Have a lovely day, and I hope to see some of you on the walk this afternoon."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The castle was originally built in order to", "options": [["A", "control a river crossing."], ["B", "provide a holiday home for a king."], ["C", "hold prisoners."]], "key": "A", "ex": "Kastel didirikan untuk menguasai satu-satunya jembatan di sepanjang 30 km. Rumah musim panas raja hanya dugaan orang, dan penjara baru ada jauh kemudian.", "ev": "the lord who owned the land built a castle here so that he could control it" },
+            { "q": "Why is part of the outer wall missing?", "options": [["A", "It was destroyed in a battle."], ["B", "It was damaged by a fire."], ["C", "It was taken away by local people."]], "key": "C", "ex": "Penduduk desa mengambil batunya dengan gerobak. Kastel hanya sekali diserang tanpa hasil, dan kebakaran dapur nyaris tidak merusak.", "ev": "the villagers came with their carts and helped themselves to the stone" },
+            { "q": "Which part of the castle is closed at the moment?", "options": [["A", "the gatehouse"], ["B", "the East Tower"], ["C", "the Great Hall"]], "key": "B", "ex": "Tangga Menara Timur sedang diperbaiki sampai bulan depan; dua bagian lain buka seperti biasa.", "ev": "the stairs are being repaired, and it won't open again until next month" },
+            { "q": "What does the speaker recommend for learning about the castle?", "options": [["A", "buying the guidebook"], ["B", "reading the signs in the rooms"], ["C", "listening to the audio guide"]], "key": "C", "ex": "Sarannya adalah meminjam panduan audio. Buku panduan dan papan informasi hanya disebut sebagai pilihan lain.", "ev": "if you'd like my advice, borrow one of our audio guides" },
+            { "q": "What can children now borrow at the castle?", "options": [["A", "special clothes"], ["B", "a quiz sheet"], ["C", "a toy animal"]], "key": "A", "ex": "Anak-anak kini dipinjami kostum. Kuis sudah tidak dipakai, dan naga adalah salah satu kostum, bukan mainan.", "ev": "So now we lend them a costume to wear" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Today's special events",
+          "limit": 2,
+          "items": [
+            { "q": "Flying display (11.00) – place: near the ____", "key": "lake", "ex": "Dulu pertunjukan burung diadakan di halaman dalam (courtyard), kini di dekat danau karena perlu ruang lebih luas.", "ev": "the birds need more space, so please go down to the lake" },
+            { "q": "Cooking demonstration (12.00) – visitors can make some ____", "key": "bread", "ex": "Semua peserta boleh mencoba membuat roti dan membawanya pulang.", "ev": "everybody who comes can have a go at making bread" },
+            { "q": "Guided walk – begins at ____ p.m.", "key": "2.15", "alt": ["2:15", "two fifteen", "215"], "ex": "Program mencantumkan pukul 2.00, tetapi itu keliru; waktu yang benar 2.15.", "ev": "I'll meet you by the main gate at two fifteen" },
+            { "q": "Archery (2.00–4.00) – minimum age: ____", "key": "10", "alt": ["ten"], "ex": "Demi keselamatan, panahan hanya untuk usia sepuluh tahun ke atas.", "ev": "it's only for people aged ten and over" },
+            { "q": "Concert in the chapel (4.30) – it is a good idea to take a ____", "key": "cushion", "ex": "Tempat duduknya dari batu dan keras sehingga disarankan membawa bantal duduk.", "ev": "I'd recommend taking a cushion" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "An Experiment on Plant Growth",
+      "topic": "science",
+      "voices": { "Mei": "f", "Josh": "m" },
+      "script": [
+        ["Mei", "Hi, Josh. Have you got time to go through our biology experiment? We have to hand in the plan tomorrow."],
+        ["Josh", "Sure. We've agreed on the question, haven't we? How does the colour of light affect the growth of lettuce plants?"],
+        ["Mei", "That's right. So let's go through the steps in order. First, we need to prepare the seeds. The website I looked at said to leave them in water overnight."],
+        ["Josh", "I thought we had to keep them in the fridge."],
+        ["Mei", "That's only for old seeds. Ours are new, so water's enough. Then the next morning we plant them. Doctor Brook said we could use garden soil, but I'd rather not. Every handful is different, and it might contain insects."],
+        ["Josh", "What about sand, then? It's clean, and it's always the same."],
+        ["Mei", "Good idea. And we can add a little liquid plant food. So we put the seeds into trays of sand, ten in each tray. Next, we place the trays under the lamps, one red, one blue and one white. And we have to cover each one with a box, so that no light gets in from the window or from the other lamps."],
+        ["Josh", "A box, yes. I've got some big cardboard ones at home. And how long do we leave the lamps on?"],
+        ["Mei", "Sixteen hours a day. I'll borrow a timer, so we don't have to come in at midnight to switch them off!"],
+        ["Josh", "Great. Then twice a week, we measure how tall the plants are. Should we count the leaves as well?"],
+        ["Mei", "I think height is enough while they're growing. Then after four weeks we take the plants out of the trays, wash the roots, and dry everything in an oven for a day. And at the end we find their weight."],
+        ["Josh", "Why do we have to dry them? Couldn't we just weigh them straight away?"],
+        ["Mei", "We could, but fresh plants are mostly water, and the amount changes from hour to hour. If we dry them, we know how much new material the plant has really made."],
+        ["Josh", "Okay, that makes sense. What do you think the result will be?"],
+        ["Mei", "Well, people usually expect the plants under white light to be the best, because it's most like the sun. But I've read that plants under red light often grow very tall and thin, because they're stretching. So I'd guess that red will give us the tallest plants, but not the heaviest."],
+        ["Josh", "Interesting. I hadn't thought of that. Did you read the report by last year's group, by the way? The one Doctor Brook gave us?"],
+        ["Mei", "I did. They did something very similar, and they wrote it up beautifully. But they only used three plants for each colour, and two of them died. You can't be sure of anything with numbers like that."],
+        ["Josh", "No. That's why we've got ten. Although I'm a bit worried about something else. Those lamps get hot. If the red one's warmer than the blue one, how will we know whether it's the colour or the heat that makes the difference?"],
+        ["Mei", "Hmm, you're right. We can't change the lamps. They're the only ones the department has. But we could put a thermometer in every box, and move the lamps up or down until the temperatures are the same."],
+        ["Josh", "Perfect. I'll add that to the plan. So how shall we divide the work? I'm in the building every day, so I'm happy to do the watering."],
+        ["Mei", "Thanks. Then I'll do the measuring on Tuesdays and Fridays. And the graphs? You're much better with the software than I am."],
+        ["Josh", "I don't mind doing those. But could you write the introduction? You've done all the reading for it."],
+        ["Mei", "Of course. I'll do it tonight. There's one other thing. The presentation's on the ninth of May, and if we start next Monday, the plants will only be ready on the sixth. That gives us three days to prepare."],
+        ["Josh", "That's too tight. Could we ask for a later date?"],
+        ["Mei", "I don't think Doctor Brook would agree. But the seeds arrived this morning, so why don't we start tomorrow, instead of waiting until Monday?"],
+        ["Josh", "Yes, let's do that. I'll bring the boxes in with me."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Plan for the experiment",
+          "limit": 1,
+          "items": [
+            { "q": "Step 1: Leave the seeds in ____ for one night.", "key": "water", "ex": "Benih direndam air semalaman. Kulkas hanya untuk benih lama.", "ev": "leave them in water overnight" },
+            { "q": "Step 2: Plant the seeds in trays of ____.", "key": "sand", "ex": "Tanah kebun ditolak karena tidak seragam dan mungkin berserangga; mereka memilih pasir.", "ev": "So we put the seeds into trays of sand" },
+            { "q": "Step 3: Put each tray under a coloured lamp and cover it with a ____.", "key": "box", "ex": "Tiap baki ditutup kotak agar cahaya dari jendela atau lampu lain tidak masuk.", "ev": "we have to cover each one with a box" },
+            { "q": "Step 4: Record the ____ of the plants twice a week.", "key": "height", "ex": "Dua kali seminggu mereka mengukur tinggi tanaman; menghitung daun dianggap tidak perlu.", "ev": "I think height is enough while they're growing" },
+            { "q": "Step 5: After four weeks, dry the plants in an ____ and weigh them.", "key": "oven", "ex": "Tanaman dikeringkan di oven selama sehari sebelum ditimbang.", "ev": "dry everything in an oven for a day" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does Mei expect to happen to the plants under red light?", "options": [["A", "They will be the heaviest."], ["B", "They will be the tallest."], ["C", "They will be the healthiest."]], "key": "B", "ex": "Mei menduga cahaya merah menghasilkan tanaman paling tinggi, tetapi bukan yang paling berat.", "ev": "red will give us the tallest plants, but not the heaviest" },
+            { "q": "What was wrong with last year's experiment?", "options": [["A", "It was not written up clearly."], ["B", "It used the wrong kind of lamp."], ["C", "It included too few plants."]], "key": "C", "ex": "Kelompok tahun lalu hanya memakai tiga tanaman per warna. Laporannya justru ditulis dengan sangat baik.", "ev": "they only used three plants for each colour, and two of them died" },
+            { "q": "What is Josh worried about?", "options": [["A", "the effect of heat from the lamps"], ["B", "the cost of the lamps"], ["C", "the number of lamps available"]], "key": "A", "ex": "Josh khawatir perbedaan suhu lampu mengaburkan pengaruh warna. Biaya tidak dibahas.", "ev": "how will we know whether it's the colour or the heat that makes the difference" },
+            { "q": "Which task will Mei do?", "options": [["A", "water the plants"], ["B", "make the graphs"], ["C", "write the introduction"]], "key": "C", "ex": "Josh menyiram tanaman dan membuat grafik, sedangkan Mei mengukur dan menulis pendahuluan.", "ev": "But could you write the introduction? You've done all the reading for it. ... Of course. I'll do it tonight" },
+            { "q": "How will they solve the problem with the presentation date?", "options": [["A", "by asking for more time"], ["B", "by beginning the experiment earlier"], ["C", "by growing the plants for fewer weeks"]], "key": "B", "ex": "Mereka akan mulai besok, bukan Senin. Meminta tanggal lain dianggap tidak akan disetujui.", "ev": "why don't we start tomorrow, instead of waiting until Monday" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sound in the Ocean",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. Last week we looked at light in the sea, and we saw how quickly it disappears. Below about two hundred metres there isn't enough for plants to grow, and by one thousand metres it's completely dark. So how do animals find their way, find food and find each other? For many of them, the answer is sound, and that's my subject today."],
+        ["Lecturer", "People sometimes call the ocean a silent world, but that's a mistake. Water is actually an excellent material for carrying sound, because its molecules are packed closely together. Sound travels at about one and a half kilometres per second in the sea, which is more than four times faster than it does in air. One of the first good measurements was made in eighteen twenty-six, on Lake Geneva in Switzerland. Two scientists sat in boats, a long way apart. One of them struck a bell that was hanging under the water, and at the same moment he set off a flash of light. His partner, who was listening through a long tube, counted the seconds between the flash and the sound. Their result was remarkably close to the modern figure."],
+        ["Lecturer", "The speed isn't the same everywhere, however. Sound moves faster in warm water than in cold water, and it also moves faster as pressure increases. Near the surface the water is warm, and in the deep sea the pressure is very high. Between the two, at a depth of roughly one thousand metres in many oceans, there's a layer where sound is at its slowest. Now, this has a surprising effect. Sound waves tend to bend back towards this slow layer, so they stay inside it instead of spreading out and becoming weak. Scientists call it a sound channel. A low noise made in this channel can sometimes be heard thousands of kilometres away."],
+        ["Lecturer", "Let's turn to the animals. The most famous singers are the whales. Male humpback whales repeat long songs, which can last for twenty minutes or more, and all the males in one area sing more or less the same song. Little by little the song changes, and new versions pass from one group to another, rather like fashion. Dolphins use sound differently. They make a series of quick clicks and listen for the echo, and this tells them not only where a fish is, but also its size. And small creatures can be noisy too. In warm, shallow water there's often a constant crackling noise, a bit like something frying in a pan. It comes from thousands of tiny shrimps, each closing one large claw so fast that it produces a bubble. When the bubble breaks, we hear a loud snap."],
+        ["Lecturer", "Human beings have learned to use sound in the sea as well. Before the twentieth century, sailors measured the depth of the ocean by dropping a heavy weight on a long rope, and a single measurement in deep water could take hours. With echo sounding, a ship sends out a pulse of sound and measures how long it takes to come back. This changed our picture of the ocean floor completely. Many people had believed that it was mostly flat, but the new maps showed enormous mountains. Echo sounding also produced a famous mystery. In the nineteen forties, ships' instruments often showed a second seabed, only a few hundred metres down, which moved up towards the surface every evening. It wasn't the seabed at all, of course. It was a huge layer of small fish and other animals, which come up at night to feed."],
+        ["Lecturer", "Today, researchers leave underwater microphones, known as hydrophones, in the sea for months at a time. They can count whales with them, listen to earthquakes, and even measure rainfall far from land, because raindrops make their own particular sound when they hit the water. The great advantage is that this method works in darkness and in storms, when no ship could collect the data. Next time, we'll listen to some of these recordings, so please bring headphones with you."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Sound in the ocean",
+          "limit": 1,
+          "items": [
+            { "q": "Lake Geneva, 1826: a ____ was rung under the water to measure the speed of sound", "key": "bell", "ex": "Salah satu ilmuwan memukul lonceng di bawah air; kilatan cahaya hanya tanda waktu.", "ev": "One of them struck a bell that was hanging under the water" },
+            { "q": "Sound travels more quickly if the water is warm or if the ____ is high", "key": "pressure", "ex": "Kecepatan suara naik bersama suhu dan tekanan.", "ev": "it also moves faster as pressure increases" },
+            { "q": "In a 'sound channel', sounds do not become ____, so they travel very far", "key": "weak", "ex": "Gelombang tetap berada di lapisan lambat, tidak menyebar dan melemah.", "ev": "they stay inside it instead of spreading out and becoming weak" },
+            { "q": "The songs of humpback whales slowly change, in a similar way to ____", "key": "fashion", "ex": "Dosen membandingkan penyebaran lagu baru antarkelompok dengan mode.", "ev": "new versions pass from one group to another, rather like fashion" },
+            { "q": "Dolphins use echoes to learn the position and ____ of a fish", "key": "size", "ex": "Gema memberi tahu lumba-lumba letak dan juga ukuran ikan.", "ev": "this tells them not only where a fish is, but also its size" },
+            { "q": "Tiny shrimps make a noise when a ____ breaks", "key": "bubble", "ex": "Capit yang menutup cepat menghasilkan gelembung; bunyi keras muncul ketika gelembung itu pecah, bukan dari capitnya.", "ev": "When the bubble breaks, we hear a loud snap" },
+            { "q": "Echo sounding proved that the ocean floor has large ____", "key": "mountains", "ex": "Orang mengira dasar laut datar, tetapi peta baru menunjukkan pegunungan besar.", "ev": "the new maps showed enormous mountains" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "In the 1940s, what did a layer of small sea animals look like on ships' instruments?", "key": "seabed", "alt": ["a seabed", "the seabed", "second seabed", "sea bed", "ocean floor"], "ex": "Instrumen menampilkan 'dasar laut kedua' yang ternyata lapisan besar ikan kecil dan hewan lain.", "ev": "ships' instruments often showed a second seabed" },
+            { "q": "Apart from whales and earthquakes, what can scientists study with hydrophones?", "key": "rainfall", "alt": ["rain", "raindrops", "the rainfall"], "ex": "Hidrofon juga dapat mengukur curah hujan di tengah laut karena tetes hujan punya bunyi khas.", "ev": "even measure rainfall far from land" },
+            { "q": "What should students bring to the next class?", "key": "headphones", "alt": ["their headphones", "some headphones"], "ex": "Pada pertemuan berikutnya mereka akan mendengarkan rekaman sehingga perlu membawa headphone.", "ev": "so please bring headphones with you" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Wool: A Fibre That Changed Fortunes",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Sheep were among the first animals to be kept by human beings, probably about ten thousand years ago in the hills of western Asia. It would be natural to suppose that early farmers wanted them for their wool, but this was not the case. Wild sheep have a coat made mainly of stiff hair, with only a thin layer of soft wool underneath, which grows in winter and falls out in spring. The first shepherds kept their animals for meat and skins, and later for milk. Only after several thousand years of choosing animals with softer and thicker coats did farmers produce sheep that were worth keeping for their wool alone.",
+        "At first, nobody needed to cut the wool off. It came away by itself at the end of winter, and people pulled it out by hand or picked it off bushes. As breeds improved, however, the wool stopped falling out and simply went on growing. This was convenient for people, who could now collect the whole coat, or fleece, at one time, but it made the animals dependent on their owners. A modern sheep that escapes and is not shorn for several years may end up carrying such a heavy load that it can hardly walk.",
+        "The value of wool comes from its unusual structure. Each fibre is covered in tiny scales, like the tiles on a roof, and it is naturally curled rather than straight. The curls stop the fibres from lying flat against each other, so a woollen cloth holds a great deal of still air, and it is this air that keeps the wearer warm. Wool can also take in a large amount of water vapour, up to about a third of its own weight, before it begins to feel wet. In addition, it does not catch fire easily, which is why it is still used for the seats of many aeroplanes. The scales have one well-known disadvantage. When wool is washed in hot water and rubbed, they lock together and the cloth shrinks. Yet even this has been put to use, since it is exactly how felt is made.",
+        "In medieval Europe, wool was a source of enormous wealth. English wool was regarded as some of the finest available, and merchants from Italy and Flanders competed to buy it. For a long time England sold the raw material and bought back finished cloth, and it was only later that it built up a strong cloth industry of its own. Taxes on wool helped to pay for the king's wars, and successful merchants spent part of their profits on magnificent village churches, many of which can still be visited. In the upper house of the British Parliament, the presiding officer sits on a large red cushion called the Woolsack. It was placed there in the fourteenth century to remind everybody where the nation's money came from.",
+        "Spain possessed something even more valuable: the merino, a breed with extremely fine, soft wool. The Spanish guarded it jealously, and for centuries it was a serious crime to take a living merino out of the country. This control came to an end in the eighteenth century, when Spanish kings began to give small flocks to other European rulers as presents. In 1797 a few merinos reached Australia. The dry grasslands there suited them perfectly, and within a hundred years the country had become the world's leading producer of wool.",
+        "The twentieth century was less kind. From the 1950s onwards, artificial fibres made from oil offered cloth that was cheap, strong and easy to wash, and one woollen mill after another had to close. In Britain today, a farmer may receive less for a fleece than the cost of paying somebody to shear it. The work still has to be done for the health of the animals, but some farmers have found it cheaper to burn or bury the wool than to send it to market. Most British sheep are now raised for meat, and breeders have even developed types that lose their coats naturally, as their wild ancestors did.",
+        "There are signs, however, that the story is not over. Artificial fibres break into tiny pieces when they are washed, and these have been found in rivers and seas all over the world. Wool, by contrast, rots away in soil within a few years. Walkers and runners have rediscovered it, partly because it does not hold smells in the way that artificial cloth does. Coarse wool, which is too rough for clothing, is being turned into insulation for houses, packaging that keeps food cool, and even mats that stop weeds from growing around young trees. None of these products is likely to make anybody as rich as a medieval merchant, but they may at least give farmers a reason to stop burning a material that our ancestors spent thousands of years creating."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "The first people to keep sheep were mainly interested in their wool.", "key": "FALSE", "ex": "Gembala pertama memelihara domba untuk daging dan kulit, lalu susu; wol baru bernilai ribuan tahun kemudian.", "ev": "The first shepherds kept their animals for meat and skins, and later for milk" },
+            { "q": "Early farmers could collect wool without using any cutting tools.", "key": "TRUE", "ex": "Wol rontok sendiri di akhir musim dingin dan dicabut dengan tangan atau dipungut dari semak.", "ev": "people pulled it out by hand or picked it off bushes" },
+            { "q": "Medieval Italian merchants paid higher prices for wool than merchants from Flanders.", "key": "NOT GIVEN", "ex": "Bacaan hanya menyatakan kedua kelompok bersaing membeli wol Inggris, tanpa membandingkan harga yang mereka bayar.", "ev": "merchants from Italy and Flanders competed to buy it" },
+            { "q": "England exported wool before it had a successful cloth industry.", "key": "TRUE", "ex": "Lama sekali Inggris menjual bahan mentah dan membeli kembali kain jadi; industri kainnya baru kuat kemudian.", "ev": "For a long time England sold the raw material and bought back finished cloth" },
+            { "q": "In the eighteenth century, Spanish kings refused to let other European rulers have merino sheep.", "key": "FALSE", "ex": "Justru sebaliknya: pada abad ke-18 raja-raja Spanyol mulai menghadiahkan merino kepada penguasa Eropa lain. Larangan ketat berlaku pada masa sebelumnya.", "ev": "Spanish kings began to give small flocks to other European rulers as presents" },
+            { "q": "Conditions in Australia were well suited to merino sheep.", "key": "TRUE", "ex": "Padang rumput kering di Australia sangat cocok bagi merino.", "ev": "The dry grasslands there suited them perfectly" },
+            { "q": "British farmers can always make a profit by selling fleeces.", "key": "FALSE", "ex": "Harga wol bisa lebih rendah daripada biaya mencukur, sehingga sebagian petani membakar atau menguburnya.", "ev": "a farmer may receive less for a fleece than the cost of paying somebody to shear it" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The qualities and uses of wool",
+          "limit": 1,
+          "items": [
+            { "q": "The curled fibres of wool trap ____, which keeps people warm", "key": "air", "ex": "Ikal serat menahan banyak udara diam, dan udara inilah yang menghangatkan pemakainya.", "ev": "a woollen cloth holds a great deal of still air, and it is this air that keeps the wearer warm" },
+            { "q": "It is used for seats on ____ because it does not burn easily", "key": "aeroplanes", "ex": "Karena tidak mudah terbakar, wol masih dipakai untuk kursi banyak pesawat.", "ev": "it is still used for the seats of many aeroplanes" },
+            { "q": "Hot water and rubbing make wool shrink, but this process is used to produce ____", "key": "felt", "ex": "Sisik serat saling mengunci sehingga kain menyusut; begitulah kain felt dibuat.", "ev": "it is exactly how felt is made" },
+            { "q": "Wool that ends up in ____ disappears within a few years", "key": "soil", "ex": "Berbeda dari serat buatan yang mencemari sungai dan laut, wol membusuk di dalam tanah.", "ev": "rots away in soil within a few years" },
+            { "q": "Sports clothes made of wool are less likely to keep ____", "key": "smells", "ex": "Pejalan kaki dan pelari menyukainya karena wol tidak menahan bau.", "ev": "it does not hold smells in the way that artificial cloth does" },
+            { "q": "Mats of rough wool can prevent ____ from growing near young trees", "key": "weeds", "ex": "Wol kasar dibuat menjadi alas yang menghambat gulma di sekitar pohon muda.", "ev": "mats that stop weeds from growing around young trees" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Long Fight Against Smallpox",
+      "topic": "health",
+      "paragraphs": [
+        "Of all the diseases that have troubled the human race, smallpox was among the most feared. It killed as many as three in every ten of those who caught it, and many survivors were left blind or with deep marks on their skin. But people noticed long ago that nobody who had recovered from the disease ever seemed to catch it again. From this simple observation came one of the most important ideas in medicine: a mild form of an illness might protect a person against a serious one.",
+        "The first to act on the idea were not Europeans. In China, by the sixteenth century at the latest, doctors were taking the dry skin from the spots of people with mild smallpox, grinding it to a powder and blowing it into the noses of healthy children. In India, parts of Africa and the Ottoman Empire, a small amount of material from a spot was placed in a cut in the skin instead. This practice, known as inoculation, usually caused a light attack of the disease. It was far from safe. Around one or two people in every hundred died, and those who had been treated could pass smallpox on to others. Even so, the risk was much smaller than that of catching the disease in the ordinary way.",
+        "The method reached western Europe largely through the efforts of Lady Mary Wortley Montagu, the wife of the British ambassador in Constantinople. She had lost a brother to smallpox, and her own face had been marked by it. After seeing inoculation carried out in Turkey, she had her young son treated there, and in 1721, during an outbreak in London, she had her daughter inoculated in front of doctors from the royal court. In the same year, the disease arrived in Boston in North America. There a minister, Cotton Mather, had learned about inoculation from Onesimus, an enslaved African man who had been treated as a child. Mather persuaded a doctor, Zabdiel Boylston, to try it. Many citizens were furious, and somebody even threw a bomb into Mather's house, but when the outbreak was over, the figures showed that inoculated patients had been far more likely to survive.",
+        "A safer method came from the countryside. Farm workers in England had long believed that milkmaids who caught cowpox, a mild disease of cattle, were protected against smallpox. At least one farmer, Benjamin Jesty, used cowpox to protect his own family in 1774. But it was Edward Jenner, a country doctor, who tested the belief carefully and told the world about it. In 1796 he took material from a cowpox spot on a milkmaid's hand and put it into the arm of James Phipps, the eight-year-old son of his gardener. Some weeks later he exposed the boy to smallpox, something that would never be permitted today. The boy stayed well. The word vaccination, from the Latin word for cow, recalls this experiment.",
+        "The next problem was transport. The cowpox material lost its power within days, especially in hot weather, so how could it cross an ocean? In 1803 the Spanish king paid for an extraordinary journey led by a doctor called Francisco Javier de Balmis. On board his ship were twenty-two orphan boys. Two of them were vaccinated before the ship left, and when spots appeared on their arms, material from these was used to vaccinate the next two, and so on across the Atlantic. In this way the vaccine arrived alive in South America, and it was later carried to the Philippines and China.",
+        "Vaccination did not please everyone. When it was made compulsory for babies in England in 1853, with fines for parents who refused, large protest meetings were held. Some people had religious objections, some doubted that the vaccine was clean, and many simply believed that the state had no right to interfere with their children's bodies. In 1898 the law was changed so that parents with strong objections could refuse. Meanwhile, science was moving forward. In France, Louis Pasteur discovered that germs could be weakened in a laboratory, which meant that vaccines no longer depended on finding a mild natural relative of a disease. In 1885 his treatment saved a boy who had been bitten by a dog with rabies.",
+        "In the twentieth century, vaccines were developed against one disease after another, but smallpox was still killing people in more than thirty countries in the 1960s. In 1967 the World Health Organization began a determined effort to destroy it completely. Two inventions were a great help: a dried vaccine that did not need to be kept cold, and a simple needle with two points that anyone could learn to use in a few minutes. At first the plan was to vaccinate whole populations, but health workers in Africa found that it was quicker to find each new case and vaccinate everybody around it. The last natural case occurred in Somalia in 1977, and three years later the world was officially declared free of the disease. No other human illness has yet been wiped out in this way."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a description of how a vaccine was kept fresh over a long distance", "key": "E", "ex": "Paragraf E menjelaskan bahan vaksin dipindahkan dari lengan ke lengan sepanjang pelayaran.", "ev": "material from these was used to vaccinate the next two, and so on across the Atlantic" },
+            { "q": "reasons why some people were against vaccination", "key": "F", "ex": "Paragraf F menyebut alasan agama, kebersihan vaksin, dan hak negara. Kemarahan warga di paragraf C menyangkut inokulasi dan alasannya tidak dijelaskan.", "ev": "Some people had religious objections, some doubted that the vaccine was clean" },
+            { "q": "the approximate proportion of people who died after being inoculated", "key": "B", "ex": "Paragraf B menyebut sekitar satu atau dua dari seratus orang meninggal setelah inokulasi. Paragraf A hanya menyebut angka kematian akibat penyakitnya sendiri.", "ev": "Around one or two people in every hundred died" },
+            { "q": "a change of method that made progress faster", "key": "G", "ex": "Petugas beralih dari vaksinasi seluruh penduduk ke pencarian kasus baru dan vaksinasi orang di sekitarnya.", "ev": "it was quicker to find each new case and vaccinate everybody around it" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–F.",
+          "options": [["A", "Mary Wortley Montagu"], ["B", "Onesimus"], ["C", "Benjamin Jesty"], ["D", "Edward Jenner"], ["E", "Francisco Javier de Balmis"], ["F", "Louis Pasteur"]],
+          "items": [
+            { "q": "This person had received protection against smallpox during childhood.", "key": "B", "ex": "Onesimus pernah diinokulasi sewaktu kecil dan menceritakannya kepada Mather.", "ev": "Onesimus, an enslaved African man who had been treated as a child" },
+            { "q": "This person was in charge of an international voyage.", "key": "E", "ex": "Balmis memimpin pelayaran yang dibiayai raja Spanyol untuk membawa vaksin ke Amerika Selatan dan Asia.", "ev": "an extraordinary journey led by a doctor called Francisco Javier de Balmis" },
+            { "q": "This person had a family member who died of smallpox.", "key": "A", "ex": "Lady Mary kehilangan saudara laki-lakinya karena cacar.", "ev": "She had lost a brother to smallpox" },
+            { "q": "This person found a way of making germs less powerful.", "key": "F", "ex": "Pasteur menemukan bahwa kuman dapat dilemahkan di laboratorium.", "ev": "Louis Pasteur discovered that germs could be weakened in a laboratory" },
+            { "q": "This person carried out a proper test of an old rural belief.", "key": "D", "ex": "Jenner menguji keyakinan itu secara cermat dan mengumumkannya. Jesty memakai cacar sapi lebih dulu, tetapi hanya untuk keluarganya, bukan sebagai pengujian.", "ev": "it was Edward Jenner, a country doctor, who tested the belief carefully and told the world about it" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Into which part of the body did Chinese doctors blow a smallpox powder?", "key": "noses", "alt": ["nose", "the nose", "the noses"], "ex": "Bubuk ditiupkan ke hidung anak sehat. Goresan di kulit adalah cara di India, Afrika, dan Kekaisaran Ottoman.", "ev": "blowing it into the noses of healthy children" },
+            { "q": "What was the job of James Phipps's father?", "key": "gardener", "alt": ["a gardener"], "ex": "James Phipps adalah putra tukang kebun Jenner.", "ev": "James Phipps, the eight-year-old son of his gardener" },
+            { "q": "What did English parents have to pay if they refused vaccination after 1853?", "key": "fines", "alt": ["fine", "a fine"], "ex": "Undang-undang 1853 menetapkan denda bagi orang tua yang menolak.", "ev": "with fines for parents who refused" },
+            { "q": "In which country was smallpox last caught naturally?", "key": "Somalia", "ex": "Kasus alami terakhir terjadi di Somalia pada 1977.", "ev": "The last natural case occurred in Somalia in 1977" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Is in a Name?",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Most of us did not choose the word that we answer to. It was given to us before we could speak, by people who hardly knew us, and yet we turn our heads when we hear it across a crowded room and feel slightly insulted when it is spelled wrongly. Is a name simply a label, like the number on a bus, or does it become part of the person who carries it? I would like to argue that it is a label, but one that other people read, and that this makes all the difference.",
+        "Let me begin with a claim that I do not accept. Newspapers enjoy stories about bakers called Baker and lawyers called Law, and some psychologists have gone further, suggesting that people are quietly drawn towards jobs, towns and even marriage partners whose names resemble their own. When other researchers looked at the evidence again, however, much of the effect melted away. Certain first names are popular in certain periods, for example, so people of the same age tend both to share names and to enter similar jobs. There may be a few dentists who were charmed by the sound of the word, but I doubt that anybody's life is directed by the first letter of their name.",
+        "The effect of names on other people is a different matter, and here the evidence is strong. In a number of countries, researchers have sent employers sets of job applications that were identical except for the name at the top. Applicants whose names suggested that they came from an ethnic minority were regularly invited to fewer interviews. The names in these experiments did not change the applicants, who did not even exist. They changed the reader. It follows that when we speak of a good or a bad name, we are really describing the prejudices of the society in which it is heard.",
+        "This helps to explain why migrants so often adopt a new name. There is a popular story in the United States that officials at Ellis Island, the great immigration station in New York, carelessly changed the names of new arrivals because they could not spell them. Historians have shown that this is a myth, since the officials worked from passenger lists that had been written before the ships left Europe. Most changes were made later, by the immigrants themselves, who had learned that a shorter or more familiar name made it easier to find work. We may regret that they felt this pressure, but we should not describe them as helpless. For some, the new name was a loss; for others it was a tool, and occasionally even a pleasure.",
+        "Nor should we imagine that there is one natural way of naming. In Iceland, most people have no family name in the usual sense: a man called Jón may have a son whose last name means simply Jón's son and a daughter whose last name means Jón's daughter. Among the Akan people of Ghana, a child traditionally receives a name that shows the day of the week on which he or she was born. In much of the Spanish-speaking world, people carry two surnames, one from each parent. The habit that many Europeans consider ancient and universal, in which a single surname passes from father to child, became common only when governments wanted to tax people, call them to the army and know who owned which field. In Turkey, surnames were not required by law until 1934.",
+        "Governments have also tried to control first names. Until 1993, French parents could be refused if they wanted a name that was not on a list of approved choices, and several countries still have committees that decide what is acceptable. The usual defence is that a child must be protected from parents with a cruel sense of humour. I find this reasonable in extreme cases. But the line between protecting a child and protecting a majority from unfamiliar sounds is thin, and history gives many examples of states that crossed it, forbidding the names of minorities in order to make the people themselves disappear.",
+        "What, then, of the feeling that our name is truly us? I do not think it is an illusion, but I believe that it is created by use. A name collects memories in the way that an old coat takes on the shape of its owner. Every time it is called by a friend, written on a certificate or shouted by an angry parent, it becomes a little more our own. This is why people who change their names, whether because of marriage, religion or gender, often report that the new one feels strange for some months and then quite suddenly feels right.",
+        "If this view is correct, it has a practical consequence. Learning to say a colleague's name properly is not a matter of politeness alone. When we shorten it without asking, or announce that it is too difficult, we are telling its owner that the memories attached to it are not worth ten seconds of our time. We cannot decide what our own names will mean to others, but we have complete control over how we treat theirs."
+      ],
+      "groups": [
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "People's names have a strong influence on the career they choose.", "key": "NO", "ex": "Penulis menolak klaim itu dan meragukan bahwa hidup seseorang diarahkan oleh huruf pertama namanya.", "ev": "I doubt that anybody's life is directed by the first letter of their name" },
+            { "q": "Employers should be made to read applications without seeing the applicants' names.", "key": "NOT GIVEN", "ex": "Penulis menguraikan hasil percobaan lamaran kerja, tetapi tidak mengusulkan lamaran tanpa nama.", "ev": "Applicants whose names suggested that they came from an ethnic minority were regularly invited to fewer interviews" },
+            { "q": "Migrants who took a new name should be seen only as victims.", "key": "NO", "ex": "Menurut penulis mereka tidak boleh digambarkan sebagai tak berdaya; bagi sebagian, nama baru adalah alat atau bahkan kesenangan.", "ev": "we should not describe them as helpless" },
+            { "q": "It is sometimes right for the state to stop parents from using a particular name.", "key": "YES", "ex": "Penulis menganggap perlindungan anak masuk akal dalam kasus ekstrem.", "ev": "I find this reasonable in extreme cases" },
+            { "q": "People who change their name because of marriage adapt to it faster than other people do.", "key": "NOT GIVEN", "ex": "Pernikahan, agama, dan gender disebut bersama tanpa perbandingan kecepatan penyesuaian.", "ev": "people who change their names, whether because of marriage, religion or gender, often report that the new one feels strange for some months" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Different ways of naming",
+          "limit": 1,
+          "items": [
+            { "q": "In Iceland, a last name usually shows who a person's parent is, and it takes a different form for a son and a ____.", "key": "daughter", "ex": "Nama belakang Islandia berarti 'putra Jón' atau 'putri Jón', jadi berbeda untuk anak laki-laki dan perempuan.", "ev": "a son whose last name means simply Jón's son and a daughter whose last name means Jón's daughter" },
+            { "q": "The Akan of Ghana give a child a name connected with a ____ of the week.", "key": "day", "ex": "Nama tradisional Akan menunjukkan hari kelahiran anak.", "ev": "a name that shows the day of the week on which he or she was born" },
+            { "q": "In Spanish-speaking countries, it is normal to have two ____.", "key": "surnames", "ex": "Orang di dunia berbahasa Spanyol membawa dua nama keluarga, satu dari tiap orang tua.", "ev": "people carry two surnames, one from each parent" },
+            { "q": "Elsewhere, the use of one family name spread because ____ needed information about people, for example in order to tax them.", "key": "governments", "ex": "Satu nama keluarga menjadi umum ketika pemerintah ingin memungut pajak, memanggil tentara, dan mencatat kepemilikan lahan.", "ev": "became common only when governments wanted to tax people, call them to the army and know who owned which field" },
+            { "q": "In France, parents once had to choose a first name from an official ____.", "key": "list", "ex": "Sampai 1993, orang tua Prancis bisa ditolak bila nama pilihannya tidak ada dalam daftar yang disetujui.", "ev": "a name that was not on a list of approved choices" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer conclude from the experiments with job applications?", "options": [["A", "Names affect how confident applicants feel."], ["B", "Employers pay too much attention to spelling."], ["C", "The value of a name depends on the attitudes of others."], ["D", "People with unusual names are less qualified."]], "key": "C", "ex": "Nama tidak mengubah pelamar, tetapi mengubah pembacanya; 'nama baik/buruk' mencerminkan prasangka masyarakat. Lamaran identik, sehingga D salah.", "ev": "we are really describing the prejudices of the society in which it is heard" },
+            { "q": "What point does the writer make about Ellis Island?", "options": [["A", "A well-known story about it is untrue."], ["B", "Its officials were badly trained."], ["C", "Its passenger lists have been lost."], ["D", "It forced immigrants to take American names."]], "key": "A", "ex": "Cerita bahwa petugas mengubah nama pendatang dibuktikan sejarawan sebagai mitos.", "ev": "Historians have shown that this is a myth" },
+            { "q": "The writer mentions an old coat in order to show that", "options": [["A", "names go out of fashion."], ["B", "a name becomes personal over time."], ["C", "people are often tired of their names."], ["D", "names are passed down in families."]], "key": "B", "ex": "Seperti mantel tua yang mengikuti bentuk pemiliknya, nama makin menjadi milik kita karena terus dipakai.", "ev": "A name collects memories in the way that an old coat takes on the shape of its owner" },
+            { "q": "What is the writer's main message in the final paragraph?", "options": [["A", "It is acceptable to shorten names that are hard to say."], ["B", "We should think carefully before naming a child."], ["C", "Polite people never use first names at work."], ["D", "Using someone's name correctly shows respect for them."]], "key": "D", "ex": "Menyingkat nama tanpa izin berarti meremehkan kenangan pemiliknya; karena itu mengucapkannya dengan benar adalah bentuk penghargaan.", "ev": "Learning to say a colleague's name properly is not a matter of politeness alone" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Passengers at four airports",
+      "prompt": "The table below shows the number of passengers who used four airports between 2004 and 2024, and the overall change during this period.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "table",
+        "title": "Airline passengers at four airports (millions per year)",
+        "headers": ["Airport", "2004", "2012", "2020", "2024", "Change 2004–2024"],
+        "rows": [
+          ["Northgate", "40", "52", "18", "58", "+45%"],
+          ["Harbour City", "25", "31", "11", "35", "+40%"],
+          ["Eastfield", "12", "24", "9", "36", "+200%"],
+          ["Lakeside", "8", "7", "2", "6", "-25%"]
+        ]
+      },
+      "sampleAnswer": "The table gives information about how many passengers travelled through four airports in 2004, 2012, 2020 and 2024, together with the percentage change over the whole period.\n\nOverall, three of the four airports became considerably busier, and only Lakeside lost passengers. Another striking feature is that numbers fell sharply at every airport in 2020 before recovering.\n\nNorthgate was the busiest airport throughout the period. It handled 40 million passengers in 2004 and 52 million in 2012, and after dropping to 18 million in 2020 it reached a peak of 58 million in 2024, a rise of 45%. Harbour City followed a similar pattern, growing by 40% from 25 million to 35 million.\n\nThe most dramatic growth was seen at Eastfield, where the figure tripled. With only 12 million passengers in 2004, it was less than half as busy as Harbour City, but by 2024 it had overtaken it slightly, with 36 million.\n\nLakeside, by contrast, was the smallest airport in every year shown. Its numbers slipped from 8 million to 7 million in 2012, fell to just 2 million in 2020, and had returned to only 6 million by 2024, which was 25% below the original level.",
+      "sampleNotes": "Task Achievement: overview memuat dua ciri utama (tiga bandara naik, semua anjlok pada 2020) dan angkanya cocok dengan tabel. Coherence: tiap paragraf membahas kelompok bandara dengan pola serupa. Lexical Resource: kosakata tren bervariasi ('fell sharply', 'tripled', 'overtaken', 'slipped'). Grammar: past simple dan past perfect dipakai tepat untuk urutan waktu. Data tabel ini rekaan untuk latihan."
+    },
+    "task2": {
+      "title": "Living alone",
+      "essayType": "Positive or negative development",
+      "prompt": "In many countries, the number of people who live alone is increasing.\n\nIs this a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In a large number of countries, one-person households are becoming more common, especially in cities. Although this trend brings some real problems, I believe that it is mainly a positive development, because it shows that more people are free to choose how they live.\n\nThe main advantage is independence. In the past, many people, and women in particular, stayed in their parents' home or in unhappy marriages because they could not afford anything else. Today, better education and higher wages allow them to rent or buy a place of their own. Living alone also teaches practical skills. A young person who has to cook, pay bills and repair things usually becomes more confident than one who depends on the family. In addition, many people who live by themselves have an active social life, since they make an effort to meet friends, join clubs and get to know their neighbours.\n\nOn the other hand, the trend has disadvantages that should not be ignored. The most serious is loneliness, which can affect older people after the death of a husband or wife. If an elderly person falls at home, there may be nobody to help. There is also an effect on housing and the environment. When more people live separately, a city needs more flats, and each household uses its own fridge, heating and washing machine.\n\nHowever, these problems can be reduced. In some cities, for instance, there are buildings where residents have private flats but share a kitchen, a garden and a laundry room. Regular visits from social workers or volunteers can also protect those who are most at risk.\n\nIn conclusion, while living alone can lead to isolation and higher use of resources, it gives people a degree of freedom that earlier generations rarely had. As long as communities support those who are vulnerable, I consider it a change for the better.",
+      "sampleNotes": "Task Response: pertanyaan dijawab langsung (terutama positif) dan posisi itu dipertahankan sampai kesimpulan, dengan sisi negatif dibahas jujur. Coherence & Cohesion: alur keuntungan, kerugian, solusi, kesimpulan mudah diikuti. Lexical Resource: 'one-person households', 'isolation', 'most at risk' tepat topik. Grammatical Range: klausa waktu, sebab, dan kondisional bervariasi dengan kesalahan minimal."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your home", "questions": ["Do you live in a house or a flat?", "Which room do you like best in your home?", "Who do you live with?", "Would you like to move to a different home in the future?"] },
+        { "topic": "Names", "questions": ["Does your name have a special meaning?", "Who chose your name?", "Are you good at remembering people's names?", "Do many people in your country have the same name as you?"] },
+        { "topic": "Plants and flowers", "questions": ["Do you have any plants at home?", "When do people in your country give flowers?", "Did you learn about plants at school?", "Would you like to have a garden?"] }
+      ],
+      "modelAnswer": "Which room do you like best in your home? — I'd say the kitchen, even though it's tiny. It gets the sun in the morning, and that's where everybody ends up talking, so it feels like the centre of the house.\n\nAre you good at remembering people's names? — I'm terrible at it, actually! I remember faces really well, but names just disappear after about five minutes. These days I try to repeat a new name as soon as I hear it, and that helps a little.\n\nDo you have any plants at home? — Just two. One's a cactus that I've had for years, and the other is a small lemon tree that my aunt gave me. It hasn't produced any lemons yet, but I'm still hoping."
+    },
+    "part2": {
+      "promptText": "Describe a difficult decision that you had to make.",
+      "points": ["what the decision was", "when you had to make it", "what choices you had", "and explain why it was difficult for you"],
+      "modelAnswer": "I'm going to tell you about a decision I had to make when I was eighteen, just after I finished school. I'd been offered a place at a university in the capital, but at the same time I had the chance to study at a smaller one in my own town.\n\nOn paper it looked easy. The one in the capital was much better known, and most of my teachers told me that I'd be crazy to say no. The course was exactly what I wanted, and two of my friends were going there as well. The local university was fine, but it wasn't famous for anything in particular.\n\nThe problem was my family. My father had been ill that year, and my mother was looking after him and running our little shop at the same time. Nobody asked me to stay. In fact, my father got quite cross when I mentioned it. But I could see how tired my mother was, and I felt guilty even thinking about leaving.\n\nI had about two weeks to decide, and I hardly slept. I made a list of advantages and disadvantages, but that didn't really help, because the things on the list weren't the same kind of thing. How do you compare a good job in the future with being there for your parents?\n\nIn the end, I chose the local university and helped in the shop at weekends. My father got better after about a year, and I later did a second course in the capital, so I didn't miss out completely.\n\nWhat made it so difficult, I think, was that there wasn't a wrong answer. Whichever one I chose, I was going to lose something. But I've never regretted it, and it taught me that a good decision isn't always the one that looks best to other people."
+    },
+    "part3": {
+      "topic": "Making decisions",
+      "questions": ["What kinds of decisions are most difficult for young people today?", "Is it better to make decisions quickly or to take your time?", "Should parents make important decisions for their teenage children?", "Do you think people have too many choices nowadays?", "Why do some people prefer to let others decide for them?", "Is it better for a company if one person makes the decisions or if everybody is involved?"],
+      "modelAnswer": "Is it better to make decisions quickly or to take your time? — It really depends on what's at stake. If you're choosing a film or a restaurant, spending an hour on it is just a waste of an evening. But with something like buying a flat, I'd want at least a few weeks. Having said that, I've noticed that taking more time doesn't always mean thinking better. Sometimes people already know what they want, and they're only waiting because they're afraid.\n\nShould parents make important decisions for their teenage children? — I don't think they should decide everything, no. Parents obviously have more experience, and there are some areas, like health or safety, where they need to have the final word. But if a teenager is never allowed to choose anything, how will they manage when they're twenty? I think the best approach is to give advice, explain the possible results, and then let them make some mistakes of their own. Choosing the wrong school subject isn't the end of the world, and you usually learn a lot from it."
+    }
+  }
+}

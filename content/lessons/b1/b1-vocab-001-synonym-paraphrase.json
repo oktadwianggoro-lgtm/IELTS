@@ -197,7 +197,7 @@
         "instructions": "Mulai dengan 'There have been...'."
       },
       "answerKey": "There have been rapid advances in technology.",
-      "acceptedAnswers": ["There have been rapid advances in technology", "There have been rapid technological advances.", "There have been rapid technological advances"],
+      "acceptedAnswers": ["There have been rapid advances in technology", "There have been rapid technological advances.", "There have been rapid technological advances", "There have been rapid advancements in technology.", "There have been rapid technological advancements.", "There have been rapid developments in technology.", "There have been rapid technological developments."],
       "explanation": "Verb 'advanced' → noun 'advances'; adverb 'rapidly' → adjective 'rapid'. Struktur 'There have been + noun' menunjukkan teknik perubahan word form.",
       "topics": ["technology"],
       "estimatedSeconds": 45
@@ -244,10 +244,57 @@
         "instructions": "Tulis ulang seluruh kalimat. Ganti 'give more focus for' dengan collocation yang memakai kata ATTENTION."
       },
       "answerKey": "Governments should pay more attention to public health.",
-      "acceptedAnswers": ["Governments should pay greater attention to public health.", "Governments should give more attention to public health."],
+      "acceptedAnswers": ["Governments should pay greater attention to public health.", "Governments should give more attention to public health.", "Governments should give greater attention to public health.", "Governments should focus more attention on public health.", "Governments should devote more attention to public health."],
       "explanation": "Collocation yang paling alami adalah 'pay attention to' (atau 'focus on'). 'Give focus for' tidak alami: 'focus' dan 'attention' diikuti preposisi 'on'/'to', bukan 'for'.",
       "topics": ["health", "government-law"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-VOCAB-001-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Paraphrase by changing the word form: \"The number of online courses has increased dramatically.\"",
+        "instructions": "Mulai dengan 'There has been a…' dan pertahankan 'the number of online courses'."
+      },
+      "answerKey": "There has been a dramatic increase in the number of online courses.",
+      "acceptedAnswers": ["There has been a dramatic rise in the number of online courses.", "There has been a dramatic growth in the number of online courses."],
+      "explanation": "Verb 'increased' → noun 'increase', adverb 'dramatically' → adjective 'dramatic', lalu preposisi 'in' sebelum hal yang berubah. Kesalahan umum: 'a dramatically increase' (adverb tidak menerangkan noun) dan 'increase of the number'.",
+      "topics": ["education", "technology"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-VOCAB-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: According to teachers, digital devices help pupils stay focused for longer than books do.",
+        "context": "Although tablets are now common in primary classrooms, teachers report that pupils concentrate for longer when they work with printed books than when they use a screen.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN berdasarkan teks."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'Concentrate for longer' = 'stay focused for longer', dan 'tablets/a screen' = 'digital devices'. Parafrasanya cocok, tetapi arah perbandingannya terbalik: yang lebih baik menurut guru adalah buku cetak → FALSE. Mengenali sinonim saja tidak cukup; periksa juga hubungan antaride.",
+      "evidence": "'pupils concentrate for longer when they work with printed books than when they use a screen'",
+      "topics": ["education", "technology"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B1-VOCAB-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which is the most accurate paraphrase of: \"Few doctors in the region work at weekends.\""
+      },
+      "options": [
+        { "id": "A", "text": "No physicians in the region work on Saturdays or Sundays." },
+        { "id": "B", "text": "Many doctors in the region prefer working at weekends." },
+        { "id": "C", "text": "Only a small number of physicians in the region work on Saturdays and Sundays." },
+        { "id": "D", "text": "Doctors in the region work for a few weekends a year." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Few doctors' = 'only a small number of physicians', dan 'at weekends' = 'on Saturdays and Sundays'. A terlalu kuat ('no' berarti tidak ada sama sekali), B berlawanan makna, dan D memindahkan 'few' ke 'weekends' sehingga maknanya berubah.",
+      "topics": ["health"],
+      "estimatedSeconds": 50
     }
   ]
 }

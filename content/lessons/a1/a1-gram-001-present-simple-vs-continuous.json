@@ -177,10 +177,10 @@
       "difficulty": 2,
       "prompt": {
         "text": "Find and fix the error: \"She work in a hospital.\"",
-        "instructions": "Tulis kalimat lengkap yang sudah diperbaiki."
+        "instructions": "Ini pekerjaan tetapnya. Tulis kalimat lengkap yang sudah diperbaiki."
       },
       "answerKey": "She works in a hospital.",
-      "explanation": "Subjek 'she' (orang ketiga tunggal) butuh akhiran '-s' pada kata kerja present simple: 'works'. 'She is working' kurang tepat karena pekerjaan di rumah sakit adalah fakta tetap.",
+      "explanation": "Subjek 'she' (orang ketiga tunggal) butuh akhiran '-s' pada kata kerja present simple: 'works'. 'She is working' kurang tepat karena instruksi menyebut ini pekerjaan tetapnya (fakta), bukan kegiatan sementara.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
     },
@@ -242,6 +242,55 @@
       "explanation": "Pertanyaan present simple untuk he/she/it ('your sister') memakai 'Does' + kata kerja dasar 'live'. 'Do' dipakai untuk I/you/we/they, dan 'Is' tidak cocok karena kata kerjanya 'live', bukan 'living'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-GRAM-001-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "This week I ____ (work) with the Bandung team.",
+        "instructions": "Lengkapi kalimat terakhir email dengan bentuk kata kerja yang tepat.",
+        "context": "Email: \"Hi Mum, I'm in Bandung for a training course until Friday. I normally work in the Jakarta office. This week I ____ (work) with the Bandung team.\""
+      },
+      "answerKey": "am working",
+      "acceptedAnswers": ["'m working", "I am working", "I'm working"],
+      "explanation": "'This week' dan 'until Friday' menunjukkan situasi sementara, jadi memakai present continuous: 'am working'. 'Work' (present simple) cocok untuk rutinitas tetap, seperti di kalimat 'I normally work in the Jakarta office'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-GRAM-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"My father don't drink coffee, but he is liking tea very much.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "My father doesn't drink coffee, but he likes tea very much.",
+      "acceptedAnswers": ["My father does not drink coffee, but he likes tea very much.", "My father doesn't drink coffee but he likes tea very much.", "My father does not drink coffee but he likes tea very much."],
+      "explanation": "Pertama, 'my father' = he, jadi negatifnya 'doesn't', bukan 'don't'. Kedua, 'like' adalah state verb, jadi memakai present simple dengan -s: 'likes'. 'Is liking' salah walaupun rasa sukanya berlaku sekarang.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-GRAM-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which statement is correct?",
+        "instructions": "Baca teks dan perhatikan tense-nya.",
+        "context": "Rudi lives in Medan, but at the moment he is staying with his aunt in Jakarta because he is looking for a job. He usually swims every morning, but there is no pool near his aunt's house, so he is running in the park this month."
+      },
+      "options": [
+        { "id": "A", "text": "Rudi's permanent home is in Jakarta." },
+        { "id": "B", "text": "Rudi is swimming every morning this month." },
+        { "id": "C", "text": "Rudi's stay in Jakarta is temporary." },
+        { "id": "D", "text": "Rudi has a new job in Jakarta." }
+      ],
+      "answerKey": "C",
+      "explanation": "'At the moment he is staying' (present continuous) menandakan keadaan sementara, jadi C benar. A salah karena rumah tetapnya di Medan ('lives in Medan'), B salah karena berenang adalah kebiasaannya yang biasa, bukan kegiatannya bulan ini, dan D salah karena ia masih mencari pekerjaan ('is looking for a job').",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 60
     }
   ]
 }

@@ -231,6 +231,62 @@
       "explanation": "Fokusnya adalah perbandingan prioritas investasi energi terbarukan VERSUS nuklir — bukan sekadar 'manfaat energi terbarukan'. Esai yang hanya membahas renewable tanpa menyinggung nuklir tidak menjawab fokus pertanyaan.",
       "topics": ["environment"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-WRIT-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence best completes this paragraph with an implication that supports the position?",
+        "context": "Position: Employers should not monitor everything their staff do online.\n\nParagraph: Constant monitoring tends to undermine the productivity it is meant to protect. Staff who know that every click is recorded concentrate on looking busy rather than on solving difficult problems. A designer, for instance, may avoid an hour of quiet sketching because it registers as inactivity. ____"
+      },
+      "options": [
+        { "id": "A", "text": "In addition, monitoring software can be expensive to install." },
+        { "id": "B", "text": "However, some companies have offices in several countries." },
+        { "id": "C", "text": "There are many other kinds of technology in the modern workplace." },
+        { "id": "D", "text": "Employers who want better results would therefore gain more by judging the work itself than by tracking keystrokes." }
+      ],
+      "answerKey": "D",
+      "explanation": "D menarik kesimpulan dari rantai claim, explanation, dan example, lalu mengaitkannya dengan posisi. A menggoda karena juga menentang pemantauan, tetapi memperkenalkan alasan baru (biaya) yang tidak dikembangkan. B dan C tidak mendukung argumen.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "C1-WRIT-001-Q8",
+      "type": "ORDERING",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Put the sentences in the most logical order (concession → rebuttal → example → implication). Write the letters in order, e.g. A, B, C, D.",
+        "context": "A. Yet this argument overlooks the fact that most of those jobs last only a few days.\nB. A town that relies on its festival alone therefore remains economically fragile.\nC. Admittedly, large festivals create work for local residents.\nD. A steward hired for one weekend in July, for example, still needs another income for the rest of the year."
+      },
+      "answerKey": "C-A-D-B",
+      "acceptedAnswers": [
+        "CADB",
+        "C, A, D, B",
+        "C A D B"
+      ],
+      "explanation": "C mengakui poin lawan ('Admittedly … create work'). A membantahnya, dan 'those jobs' merujuk ke 'work' di C. D memberi contoh pekerjaan singkat itu. B menutup dengan akibat ('therefore'). B tidak bisa mendahului A karena kesimpulannya bergantung pada bantahan tersebut.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "C1-WRIT-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which idea does NOT help to answer the prompt?",
+        "context": "Prompt: Some people think that schools should stop teaching handwriting. To what extent do you agree or disagree?"
+      },
+      "options": [
+        { "id": "A", "text": "Forming letters by hand may help young children to recognise them." },
+        { "id": "B", "text": "The lesson time saved could be spent on keyboard skills." },
+        { "id": "C", "text": "Handwritten letters were once the main form of long-distance communication." },
+        { "id": "D", "text": "Pupils without a device at home would be at a disadvantage." }
+      ],
+      "answerKey": "C",
+      "explanation": "Fokusnya adalah apakah sekolah masih perlu MENGAJARKAN tulisan tangan. C hanya fakta sejarah tentang topik umum dan tidak mendukung sisi mana pun. A dan D bisa dipakai untuk menolak usulan, sedangkan B untuk mendukungnya.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
     }
   ]
 }

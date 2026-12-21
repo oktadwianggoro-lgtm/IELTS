@@ -1,0 +1,439 @@
+{
+  "code": "PAKET-01",
+  "order": 1,
+  "title": "Paket 01 — Benda dan Kebiasaan Sehari-hari",
+  "description": "Tes lengkap tingkat dasar tentang hal-hal yang dekat dengan kehidupan sehari-hari: gym, pensil, payung, bambu, dan jalan kaki. Cocok sebagai tryout pertama.",
+  "tier": "FOUNDATION",
+  "targetBand": "4.0–5.0",
+  "level": "A2",
+  "listening": [
+    {
+      "title": "Joining Riverside Gym",
+      "topic": "everyday-services",
+      "voices": { "Karen": "f", "Daniel": "m" },
+      "script": [
+        ["Karen", "Good morning, Riverside Gym. Karen speaking. How can I help you?"],
+        ["Daniel", "Oh, hello. I'd like to join the gym, please. I've just moved to this part of town."],
+        ["Karen", "Welcome! We can do that now, over the phone. It only takes about five minutes. Can I start with your name?"],
+        ["Daniel", "Yes, of course. It's Daniel Thorley."],
+        ["Karen", "Is that T, O, R, L, E, Y?"],
+        ["Daniel", "Nearly. There's an H after the T. So it's T, H, O, R, L, E, Y."],
+        ["Karen", "Thank you, Mr Thorley. And what's your address?"],
+        ["Daniel", "It's sixty-one Garden Street. That's near the train station."],
+        ["Karen", "Oh yes, I know Garden Street. It's only a ten-minute walk from here. Now, we also ask new members about their job. Are you a student?"],
+        ["Daniel", "I was a student until last summer. Now I'm a nurse at the city hospital."],
+        ["Karen", "That must be hard work. Right, let's talk about the membership. We have three types. With Full membership you can come at any time. Daytime membership is from nine in the morning to four in the afternoon, Monday to Friday. And then there's Weekend membership."],
+        ["Daniel", "Well, I usually work at night, and I'm often busy at the weekend. So I think Daytime is the best one for me."],
+        ["Karen", "Good choice. It's quiet then, too, so you never have to wait for a machine."],
+        ["Daniel", "And how much is it? A friend of mine paid twenty-four pounds a month."],
+        ["Karen", "That was last year, I'm afraid. The price went up in January. Full membership is now thirty-five pounds a month, and Daytime is twenty-eight pounds."],
+        ["Daniel", "Twenty-eight. That's still fine."],
+        ["Karen", "Great. And when would you like to start?"],
+        ["Daniel", "Could I start on Monday, the twelfth of May?"],
+        ["Karen", "Let me see. Oh, I'm sorry, we're closed on that Monday and Tuesday. We're putting in some new machines. But we open again on Wednesday, the fourteenth."],
+        ["Daniel", "OK, let's say the fourteenth of May, then."],
+        ["Karen", "Lovely. Now I need to ask about your health. Do you have any problems that our trainers should know about?"],
+        ["Daniel", "I hurt my shoulder a few years ago, but it's completely better now. The only thing is my knee. It sometimes hurts when I run."],
+        ["Karen", "I'll make a note of that. On your first visit, a trainer will meet you and show you which machines are safe for your knee. That visit takes about an hour."],
+        ["Daniel", "That sounds useful. Do I need to bring anything with me?"],
+        ["Karen", "Just wear sports clothes and clean shoes. We'll give you a bottle of water, so you don't need to bring one. But please bring a towel. We used to lend them to people, but we don't do that any more."],
+        ["Daniel", "All right, I'll remember. And are there any classes? I saw some pictures on your website."],
+        ["Karen", "Yes, all our classes are free for members. There's swimming on Tuesdays, dance on Wednesdays and yoga on Thursdays."],
+        ["Daniel", "I'm not a good dancer, and I really don't like cold water! But I'd love to try yoga. I think it would help me to relax after work."],
+        ["Karen", "I'll put your name down for this month. The teacher is excellent. One last question, Mr Thorley. How did you hear about us? Was it from the website?"],
+        ["Daniel", "No, I only looked at that yesterday. My neighbour told me about you. She comes here every week."],
+        ["Karen", "That's nice to hear. Well, that's everything. You'll get an email from us this afternoon, and we'll see you on the fourteenth."],
+        ["Daniel", "Thanks very much for your help. Goodbye."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Riverside Gym — New member form",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Daniel ____", "key": "Thorley", "ex": "Daniel mengoreksi ejaan Karen: ada huruf H setelah T, jadi Thorley, bukan Torley.", "ev": "T, H, O, R, L, E, Y" },
+            { "q": "Address: 61 ____ Street", "key": "Garden", "ex": "Daniel menyebut alamatnya sixty-one Garden Street. Stasiun hanya disebut sebagai patokan lokasi.", "ev": "It's sixty-one Garden Street" },
+            { "q": "Job: ____", "key": "nurse", "ex": "Dulu ia mahasiswa (student), tetapi sekarang ia bekerja sebagai perawat di rumah sakit kota.", "ev": "Now I'm a nurse at the city hospital" },
+            { "q": "Type of membership: ____", "key": "Daytime", "alt": ["day time"], "ex": "Daniel bekerja malam dan sibuk di akhir pekan, jadi ia memilih Daytime, bukan Full atau Weekend.", "ev": "So I think Daytime is the best one for me" },
+            { "q": "Cost per month: £____", "key": "28", "alt": ["twenty-eight", "28.00"], "ex": "Harga Daytime sekarang 28 pound. Angka 24 adalah harga tahun lalu dan 35 untuk Full membership.", "ev": "Daytime is twenty-eight pounds" },
+            { "q": "First day of membership: ____ May", "key": "14", "alt": ["14th", "fourteenth", "the fourteenth", "the 14th"], "ex": "Tanggal 12 tidak bisa karena gym tutup, sehingga mereka sepakat tanggal 14 Mei.", "ev": "let's say the fourteenth of May, then" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Notes for the trainer",
+          "limit": 1,
+          "items": [
+            { "q": "Health problem: pain in his ____ when he runs", "key": "knee", "ex": "Bahunya (shoulder) sudah sembuh. Yang kadang sakit saat berlari adalah lututnya.", "ev": "The only thing is my knee. It sometimes hurts when I run" },
+            { "q": "He must bring a ____ to the first visit.", "key": "towel", "ex": "Karen meminta Daniel membawa handuk; air minum justru disediakan oleh gym.", "ev": "But please bring a towel" },
+            { "q": "Class he wants to join: ____", "key": "yoga", "ex": "Ia tidak suka menari dan berenang, tetapi ingin mencoba yoga.", "ev": "But I'd love to try yoga" },
+            { "q": "He heard about the gym from a ____.", "key": "neighbour", "alt": ["neighbor"], "ex": "Ia baru melihat situs web kemarin; yang memberi tahu tentang gym adalah tetangganya.", "ev": "My neighbour told me about you" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Hillfield City Farm",
+      "topic": "environment",
+      "voices": { "Guide": "f" },
+      "script": [
+        ["Guide", "Good morning, everyone, and welcome to Hillfield City Farm. My name's Anna and I work here with the animals. Before you walk around, I'd like to tell you a little about the farm and what you can do here today."],
+        ["Guide", "First, some history. This land once belonged to a railway company, and for many years nobody used it. There was only grass and old metal. Then, about forty years ago, a group of local parents decided that their children needed somewhere to play and learn. They cleaned the land themselves and bought four goats. The city council likes our work and helps us now, but it was those families who began everything."],
+        ["Guide", "People often ask how we pay for the farm, because it's free to come in. Well, we sell eggs and vegetables at the gate, but that only brings in a little money. Some visitors kindly give us a pound or two. But most of our money comes from the café next to the car park. So please have a cup of tea and a piece of cake there before you go home!"],
+        ["Guide", "Now, there's one change today. One of our ponies is ill and the animal doctor is with her, so I'm afraid the stable is closed. You won't be able to see the ponies or ride them. Some of you may know that we're getting some new ducks. They're coming next week, so you'll have to visit us again to meet them. The café is open at the usual time."],
+        ["Guide", "Let me tell you a few rules. You can touch most of the animals, and they enjoy it. But when you finish, you must wash your hands with soap and warm water. There are sinks beside every building. Some people bring hand gel with them, but gel isn't enough on a farm. You don't need to change your shoes, but the ground is wet this morning, so do be careful."],
+        ["Guide", "You can also feed the goats and the sheep, at any time of the day. But please use only the bags of food from our shop. They cost fifty pence. Don't give the animals bread or fruit from home, because it can make them very sick."],
+        ["Guide", "So, what can you do in the different parts of the farm? Let's start with the Hen House, over there on the left. At eleven o'clock you can go inside with one of our workers and collect the eggs. Children love that. Next to it is the Old Barn. That's where we keep our rabbits and baby chickens. You can sit down there and hold one of them for a few minutes. They're very soft and quiet."],
+        ["Guide", "Behind the barn you'll find the Greenhouse. It's full of tomatoes and flowers, and many of the young plants there are for sale. They're cheaper than in the garden shops in town. If you've brought sandwiches with you, the best place for them is the Orchard, under the apple trees. There are plenty of tables. We ask you not to eat near the animals."],
+        ["Guide", "And finally, there's the Workshop. We usually show people how we make wool there, but the machine is broken at the moment. Instead, you can watch a ten-minute film about how wool is made. People also ask if we make cheese there. We don't, but you can buy some very good cheese in the shop. It comes from another farm near here."],
+        ["Guide", "Right, that's all from me. The farm closes at half past four today. If you have any questions, look for someone in a green shirt. Enjoy your visit!"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Who started the city farm?", "options": [["A", "a railway company"], ["B", "some local families"], ["C", "the city council"]], "key": "B", "ex": "Orang tua setempat membersihkan lahan dan membeli kambing. Perusahaan kereta hanya pemilik lama, dan dewan kota baru membantu belakangan.", "ev": "it was those families who began everything" },
+            { "q": "Where does most of the farm's money come from?", "options": [["A", "the café"], ["B", "tickets for visitors"], ["C", "the sale of eggs and vegetables"]], "key": "A", "ex": "Sebagian besar uang berasal dari kafe. Masuknya gratis, dan penjualan telur serta sayur hanya menghasilkan sedikit.", "ev": "But most of our money comes from the café next to the car park" },
+            { "q": "What is different at the farm today?", "options": [["A", "The café is opening late."], ["B", "There are some new ducks."], ["C", "Visitors cannot see the ponies."]], "key": "C", "ex": "Kandang kuda ditutup karena seekor kuda poni sakit. Bebek baru datang minggu depan dan kafe buka seperti biasa.", "ev": "You won't be able to see the ponies or ride them" },
+            { "q": "What must visitors do after they touch the animals?", "options": [["A", "use hand gel"], ["B", "wash their hands with soap"], ["C", "change their shoes"]], "key": "B", "ex": "Pengunjung wajib mencuci tangan dengan sabun. Gel dikatakan tidak cukup dan ganti sepatu tidak perlu.", "ev": "you must wash your hands with soap and warm water" },
+            { "q": "What does the guide say about feeding the goats and sheep?", "options": [["A", "Only workers can do it."], ["B", "It is possible only in the morning."], ["C", "Visitors must use food from the farm shop."]], "key": "C", "ex": "Pengunjung boleh memberi makan kapan saja, tetapi hanya dengan makanan dari toko pertanian.", "ev": "But please use only the bags of food from our shop" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What can visitors do in each of the following places today? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "watch a short film"],
+            ["B", "eat their own food"],
+            ["C", "learn to make cheese"],
+            ["D", "collect eggs"],
+            ["E", "buy plants"],
+            ["F", "hold small animals"],
+            ["G", "ride a pony"]
+          ],
+          "items": [
+            { "q": "Hen House", "key": "D", "ex": "Pukul sebelas pengunjung bisa masuk ke Hen House dan mengumpulkan telur bersama petugas.", "ev": "you can go inside with one of our workers and collect the eggs" },
+            { "q": "Old Barn", "key": "F", "ex": "Di Old Barn pengunjung dapat menggendong kelinci atau anak ayam, yaitu hewan kecil.", "ev": "You can sit down there and hold one of them for a few minutes" },
+            { "q": "Greenhouse", "key": "E", "ex": "Banyak tanaman muda di Greenhouse dijual, jadi pengunjung dapat membelinya.", "ev": "many of the young plants there are for sale" },
+            { "q": "Orchard", "key": "B", "ex": "Bekal dari rumah (sandwiches) sebaiknya dimakan di Orchard, di bawah pohon apel.", "ev": "If you've brought sandwiches with you, the best place for them is the Orchard" },
+            { "q": "Workshop", "key": "A", "ex": "Mesin wol sedang rusak, jadi pengunjung menonton film sepuluh menit. Keju tidak dibuat di sana.", "ev": "Instead, you can watch a ten-minute film about how wool is made" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Poster about Sleep",
+      "topic": "health",
+      "voices": { "Mia": "f", "Tom": "m" },
+      "script": [
+        ["Mia", "Hi, Tom. Have you got time to talk about our health science poster? We have to finish it by next Tuesday."],
+        ["Tom", "Yes, let's do it now. I was thinking about the first line. Dr Shaw wants us to say why we chose our topic, sleep."],
+        ["Mia", "Well, it wasn't on her list of ideas, was it?"],
+        ["Tom", "No, it wasn't. And it was quite hard to find good books about it. I think we should just tell the truth. So many people in our class are tired all the time, and we wanted to know why."],
+        ["Mia", "Yes, that's a good reason. I'll write that. I enjoyed the reading, actually. I learnt something new."],
+        ["Tom", "What was that? The bit about phones keeping people awake?"],
+        ["Mia", "No, everybody knows about phones. And I already knew that most adults need seven or eight hours. The surprising thing for me was about teenagers. Their body clock changes, so they really do feel sleepy later at night than adults. They aren't just lazy!"],
+        ["Tom", "I'll tell my mum that! Now, what about our survey? I'm a bit worried about it."],
+        ["Mia", "Why? We asked forty people. Dr Shaw said that was enough."],
+        ["Tom", "The number is fine. And people understood the questions. The problem is that everyone we asked was a first-year student. So we don't really know about the older students in the college."],
+        ["Mia", "You're right. We don't have time to ask more people now, but we can say that clearly on the poster. She'll be happy if we are honest about it."],
+        ["Tom", "OK. We've also got too much information. We need to take something out."],
+        ["Mia", "What about the part on short sleeps in the daytime?"],
+        ["Tom", "No, I think students will find that useful. And we need the part about coffee, because so many people asked about it. But the section on dreams doesn't really fit. It's interesting, but it isn't about health."],
+        ["Mia", "That's true. OK, let's lose the dreams."],
+        ["Tom", "Good. Now let's plan how the poster will look. What will we put at the top?"],
+        ["Mia", "The title. I'd like it to be a question, not just the word 'Sleep'. Something like 'Why are we so tired?' People will stop and read it."],
+        ["Tom", "I like that. Then on the left, the facts about sleep, with a big picture. Shall we use a photo of a bed?"],
+        ["Mia", "Everyone will do that. What about a drawing of a clock? Then we can show what happens to your body at each hour of the night."],
+        ["Tom", "A clock, yes, that's much better. And in the middle we'll have the results of our survey. I've already made a table."],
+        ["Mia", "Mm, but a table is hard to read when you're standing two metres away. Could you turn it into a bar chart?"],
+        ["Tom", "Sure, that's easy. Then on the right side we give our advice. We've got three things: go to bed at the same time every day, don't drink coffee after lunch, and what was the last one?"],
+        ["Mia", "Keep your bedroom cool. A lot of people have their heating on all night, and that's bad for sleep."],
+        ["Tom", "Right. And the colour? I thought yellow for the background."],
+        ["Mia", "That's a bit too bright for a poster about sleep! What about green? It's a quiet colour, and black writing is easy to read on it."],
+        ["Tom", "OK, green it is. Then we just have to print it. The printer in the computer room only takes small paper."],
+        ["Mia", "The library can print big posters. It costs about three pounds. I'll finish the writing by Friday and send it to you. Can you take it there?"],
+        ["Tom", "No problem. I'll go to the library on Monday morning."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the students choose the topic of sleep?", "options": [["A", "It was on their teacher's list."], ["B", "It was easy to find books about it."], ["C", "Many of their classmates are always tired."]], "key": "C", "ex": "Mereka ingin tahu mengapa banyak teman sekelas selalu lelah. Topik itu tidak ada di daftar dosen dan bukunya sulit dicari.", "ev": "So many people in our class are tired all the time, and we wanted to know why" },
+            { "q": "What did Mia learn that was new to her?", "options": [["A", "why teenagers go to sleep late"], ["B", "how phones change our sleep"], ["C", "how much sleep adults need"]], "key": "A", "ex": "Yang mengejutkan Mia adalah jam tubuh remaja membuat mereka mengantuk lebih malam. Soal ponsel dan jam tidur orang dewasa sudah ia ketahui.", "ev": "The surprising thing for me was about teenagers" },
+            { "q": "What is the problem with the students' survey?", "options": [["A", "The number of people was too small."], ["B", "All the people were from the same year."], ["C", "Some of the questions were not clear."]], "key": "B", "ex": "Semua peserta survei adalah mahasiswa tahun pertama. Jumlahnya cukup dan pertanyaannya dipahami.", "ev": "The problem is that everyone we asked was a first-year student" },
+            { "q": "Which part will the students take out of the poster?", "options": [["A", "dreams"], ["B", "coffee"], ["C", "short sleeps in the day"]], "key": "A", "ex": "Bagian mimpi dibuang karena tidak berkaitan dengan kesehatan; kopi dan tidur siang tetap dipertahankan.", "ev": "OK, let's lose the dreams" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Plan for the poster",
+          "limit": 1,
+          "items": [
+            { "q": "Top: the title, written as a ____", "key": "question", "ex": "Mia ingin judulnya berbentuk pertanyaan, misalnya 'Why are we so tired?'.", "ev": "I'd like it to be a question, not just the word 'Sleep'" },
+            { "q": "Left side: facts about sleep with a drawing of a ____", "key": "clock", "ex": "Foto tempat tidur ditolak karena terlalu umum; mereka memilih gambar jam.", "ev": "What about a drawing of a clock" },
+            { "q": "Middle: results of the survey in a bar ____", "key": "chart", "ex": "Tabel sulit dibaca dari jauh, sehingga hasilnya diubah menjadi bar chart.", "ev": "Could you turn it into a bar chart" },
+            { "q": "Right side: advice, e.g. keep your bedroom ____", "key": "cool", "ex": "Nasihat ketiga adalah menjaga kamar tetap sejuk karena pemanas sepanjang malam buruk untuk tidur.", "ev": "Keep your bedroom cool" },
+            { "q": "Colour of the background: ____", "key": "green", "ex": "Kuning dianggap terlalu terang, jadi mereka memilih hijau. Hitam adalah warna tulisannya.", "ev": "OK, green it is" },
+            { "q": "Tom will print the poster at the ____ on Monday.", "key": "library", "ex": "Printer di ruang komputer hanya untuk kertas kecil, jadi Tom akan mencetak di perpustakaan.", "ev": "I'll go to the library on Monday morning" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The History of the Pencil",
+      "topic": "society-culture",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. In this course we're looking at the history of simple objects, and today's object is one that most of you have in your bag: the pencil. It looks very ordinary, but it has a long and interesting story."],
+        ["Lecturer", "The story begins in the north of England in the sixteenth century. People there found a soft, black material in the ground. We don't know exactly how they found it, but we do know what local farmers did with it. It left a dark mark on everything it touched, so they used it to put marks on their sheep. In that way, each farmer knew which animals were his."],
+        ["Lecturer", "Today we call this material graphite. But at that time, people didn't understand what it was. Because it was dark and shiny, they thought it was a type of lead, the heavy metal. That was a mistake. There has never been any lead in a pencil. But the mistake is still with us, because in English we still talk about the 'lead' in the middle of a pencil."],
+        ["Lecturer", "The new material soon became very valuable, and not only for writing. The army needed it, because it was very useful for making weapons. So the government watched the mine carefully, and at times there were guards at the entrance to stop people stealing from it."],
+        ["Lecturer", "Now, graphite is good for writing, but it's soft, it breaks easily and it makes your hands dirty. So the first users put something around it. At first they simply wrapped a piece of string around the stick, and took a little off as the graphite became shorter. Only later did people begin to put it inside wood, as we do now."],
+        ["Lecturer", "The next big change came from France, in the seventeen nineties. France was at war with Britain and could not buy English graphite. There was some in France, but it was poor and full of dirt. A French inventor called Conté was asked to find an answer, and he did it very quickly. He made the graphite into a powder, mixed it with clay and water, and made thin sticks from it. Then he put the sticks into a very hot oven."],
+        ["Lecturer", "This idea was clever for two reasons. First, it needed much less graphite. And second, he could make different kinds of pencil. With more clay, the pencil was harder and the line was lighter. With less, it was softer and darker. Pencils are still made in this way today."],
+        ["Lecturer", "In the nineteenth century, America became an important maker of pencils. American companies had one big advantage: they had a lot of cedar trees. Pencil makers liked cedar wood because it's soft, so you can cut it to a point without breaking it. It also has a pleasant smell."],
+        ["Lecturer", "And what did people do when they made a mistake? Before rubber was known in Europe, they used small pieces of bread. You can try it at home; it works quite well! It was an American, in eighteen fifty-eight, who first had the idea of putting a small piece of rubber on the end of a pencil."],
+        ["Lecturer", "Many pencils, especially in America, are yellow on the outside. Why? Well, in the late nineteenth century, some of the best graphite came from an area near China. One company painted its pencils yellow, because in people's minds that colour was connected with China. They wanted buyers to think of the best graphite. Other companies soon copied the idea."],
+        ["Lecturer", "Finally, does the pencil have a future? I think so. It's cheap, it works in the cold and it doesn't need a battery. Artists love it, and so do builders. If you look at a builder's pencil, by the way, you'll see that it isn't round. It's flat, so it doesn't roll away when he puts it down on a roof. A simple answer to a real problem, and that's what good design is about. Next week, we'll look at the paper clip."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The history of the pencil",
+          "limit": 1,
+          "items": [
+            { "q": "16th century, England: farmers used the black material to mark their ____.", "key": "sheep", "ex": "Petani memakai bahan hitam itu untuk menandai domba mereka supaya tahu mana miliknya.", "ev": "they used it to put marks on their sheep" },
+            { "q": "People wrongly believed that the material was a kind of ____.", "key": "lead", "ex": "Karena gelap dan mengilap, grafit dikira sejenis timbal (lead), padahal bukan.", "ev": "they thought it was a type of lead" },
+            { "q": "The army wanted the material because it helped in making ____.", "key": "weapons", "ex": "Tentara membutuhkan grafit karena berguna untuk membuat senjata.", "ev": "it was very useful for making weapons" },
+            { "q": "The first users put ____ around the graphite to hold it.", "key": "string", "ex": "Awalnya grafit dililit dengan tali; kayu baru dipakai kemudian.", "ev": "At first they simply wrapped a piece of string around the stick" },
+            { "q": "1790s, France: Conté mixed graphite powder with water and ____.", "key": "clay", "ex": "Conté mencampur bubuk grafit dengan tanah liat dan air.", "ev": "mixed it with clay and water" },
+            { "q": "The sticks were then heated in an ____.", "key": "oven", "ex": "Batang tipis itu dimasukkan ke oven yang sangat panas.", "ev": "Then he put the sticks into a very hot oven" },
+            { "q": "19th century, America: makers used cedar wood because it was ____ and did not break.", "key": "soft", "ex": "Kayu cedar lunak sehingga mudah diruncingkan tanpa patah.", "ev": "Pencil makers liked cedar wood because it's soft" },
+            { "q": "Before rubber, people used pieces of ____ to remove mistakes.", "key": "bread", "ex": "Sebelum karet dikenal di Eropa, orang menghapus dengan potongan roti.", "ev": "they used small pieces of bread" },
+            { "q": "Yellow pencils: buyers connected the colour with ____.", "key": "China", "ex": "Warna kuning di benak pembeli berkaitan dengan Tiongkok, dekat sumber grafit terbaik.", "ev": "in people's minds that colour was connected with China" },
+            { "q": "A builder's pencil does not roll because it is ____.", "key": "flat", "ex": "Pensil tukang bangunan pipih, tidak bulat, sehingga tidak menggelinding.", "ev": "It's flat, so it doesn't roll away" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Bamboo: The Giant Grass",
+      "topic": "environment",
+      "paragraphs": [
+        "Many people think that bamboo is a kind of tree. It is easy to understand why, because some bamboo plants are as tall as a ten-floor building. In fact, bamboo is a grass, and it belongs to the same family as rice and wheat. There are more than a thousand different kinds. The smallest are only a few centimetres high, while the largest can grow to over thirty metres. Bamboo grows wild in Asia, Africa, Australia and the Americas. It is not a natural plant of Europe, although many gardeners there now grow it because it looks attractive and stays green all year.",
+        "The stem of a bamboo plant is very different from the trunk of a tree. If you cut through it, you will see that it is empty inside, like a pipe. At regular distances along the stem there are hard rings, and at each ring there is a wall which closes the pipe. This design makes the stem light but very strong. In a storm, bamboo bends almost to the ground and then stands up again. In parts of Asia, builders still stand on frames made of bamboo poles when they work on tall buildings.",
+        "Bamboo is famous for the speed of its growth. New stems, called shoots, come up from the ground when the weather is warm and wet. A tree becomes a little taller and a little thicker every year, but a bamboo stem is different. When it leaves the ground, it is already as thick as it will ever be. It then simply becomes longer, and it reaches its full height in only a few months. In the best conditions, some kinds can grow almost a metre in a single day. If you sat beside one of these plants for an hour, you could see the change with your own eyes.",
+        "A stem that has reached its full height is not yet ready to be used. At first it is soft and full of water. During the next three to five years, it slowly becomes dry and hard. People who cut bamboo for building know this, so they leave the young stems alone and take only the older ones. This does not harm the plant. A stem starts to lose its strength after about ten years, so cutting the old ones gives the others more light and space.",
+        "The most important part of the plant is one that we cannot see. Under the ground, bamboo has long stems which grow sideways. They store food for the plant, and new shoots grow up from them. In some kinds of bamboo, these underground stems are short, so the plant stays in one place. In other kinds, called 'runners', they travel quickly and can come up in the garden next door. For this reason, gardeners often put a wall of plastic in the ground around these plants. On hills, however, runners are very useful. Their underground stems and roots hold the soil together, so heavy rain cannot wash it away.",
+        "Perhaps the strangest thing about bamboo is its flowers. Most garden plants flower every year, but many kinds of bamboo flower only once in their lives, and people may have to wait sixty years or more to see it. Then all the plants of the same kind often flower at about the same time, even if they are far away from each other. After this, they usually die. Scientists still do not agree about the reason. This event can also cause serious problems for people. In the north-east of India, for example, the plants suddenly produce a huge number of seeds, and rats come to eat them. With so much food, the number of rats grows very fast. When the seeds are finished, they move to the farms and eat the rice there.",
+        "Bamboo is also food for larger animals. The giant panda of China eats almost nothing else. However, the leaves and stems contain little energy, so a panda has to eat for much of the day, and sometimes for as long as fourteen hours. In the mountains of Africa, gorillas enjoy the young shoots during the rainy season. People eat the shoots too, and they are popular in many Asian dishes. They are not always safe, though. Fresh shoots of some kinds contain a natural poison, and cooks must boil them first. After that they are safe, and they have a light, slightly sweet taste."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Bamboo and rice are members of the same plant family.", "key": "TRUE", "ex": "Paragraf A menyatakan bambu adalah rumput dan sekeluarga dengan padi dan gandum.", "ev": "it belongs to the same family as rice and wheat" },
+            { "q": "Bamboo grows naturally in Europe.", "key": "FALSE", "ex": "Bambu bukan tanaman asli Eropa; di sana bambu hanya ditanam oleh pekebun.", "ev": "It is not a natural plant of Europe" },
+            { "q": "Bamboo frames are cheaper for builders than metal frames.", "key": "NOT GIVEN", "ex": "Teks hanya mengatakan tukang bangunan di sebagian Asia memakai rangka bambu. Harga dan perbandingan dengan logam tidak disebut.", "ev": "builders still stand on frames made of bamboo poles when they work on tall buildings" },
+            { "q": "A bamboo stem becomes thicker as it grows taller.", "key": "FALSE", "ex": "Batang bambu sudah setebal ukuran akhirnya ketika keluar dari tanah; setelah itu hanya bertambah panjang.", "ev": "it is already as thick as it will ever be" },
+            { "q": "It takes several years for a bamboo stem to become hard.", "key": "TRUE", "ex": "Batang mengering dan mengeras perlahan selama tiga sampai lima tahun.", "ev": "During the next three to five years, it slowly becomes dry and hard" },
+            { "q": "Older bamboo stems are sold at a higher price than young ones.", "key": "NOT GIVEN", "ex": "Teks mengatakan yang dipotong adalah batang tua, tetapi tidak membahas harga jual.", "ev": "they leave the young stems alone and take only the older ones" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Notes on bamboo",
+          "limit": 1,
+          "items": [
+            { "q": "Under the ground: the long stems store ____ for the plant.", "key": "food", "ex": "Batang bawah tanah menyimpan makanan bagi tanaman.", "ev": "They store food for the plant" },
+            { "q": "Gardeners use a wall of ____ to stop the 'runners'.", "key": "plastic", "ex": "Pekebun memasang dinding plastik di tanah agar bambu tidak menyebar.", "ev": "gardeners often put a wall of plastic in the ground around these plants" },
+            { "q": "On hills: bamboo keeps the ____ in place when it rains.", "key": "soil", "ex": "Batang bawah tanah dan akar menahan tanah sehingga tidak hanyut oleh hujan deras.", "ev": "Their underground stems and roots hold the soil together" },
+            { "q": "Flowering: some kinds flower once, and after that they usually ____.", "key": "die", "ex": "Setelah berbunga sekali, tanaman biasanya mati.", "ev": "After this, they usually die" },
+            { "q": "In north-east India, the seeds are eaten by ____, which later attack farms.", "key": "rats", "ex": "Tikus datang memakan biji, jumlahnya meledak, lalu menyerang sawah.", "ev": "rats come to eat them" },
+            { "q": "As food: pandas eat for many hours because bamboo has little ____.", "key": "energy", "ex": "Daun dan batang bambu mengandung sedikit energi, jadi panda harus makan sangat lama.", "ev": "the leaves and stems contain little energy" },
+            { "q": "Cooks need to ____ some kinds of shoots to make them safe.", "key": "boil", "ex": "Rebung segar jenis tertentu beracun sehingga harus direbus dahulu.", "ev": "cooks must boil them first" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How the Umbrella Developed",
+      "topic": "society-culture",
+      "paragraphs": [
+        "For most of us, an umbrella is something that we take with us on a wet day. The first umbrellas, however, had nothing to do with bad weather. The English word comes from the Latin word 'umbra', which means shade, and shade was exactly what people in hot countries wanted. Pictures from Egypt and the Middle East that are about three thousand years old show servants who are holding large umbrellas over another person's head. In these dry lands, rain was not the problem. The strong light and heat of the middle of the day were.",
+        "These early umbrellas were not for everyone. They were large and heavy, and a servant had to carry them, so ordinary people could not have one. In some places there was even a law about them, and only the king was allowed to stand under one. In parts of South-East Asia, a special kind of umbrella had several layers, one above the other. The number of layers showed how powerful a person was, and the ruler always had the most. If you saw such an umbrella coming down the road, you knew that you had to show respect.",
+        "It was probably the Chinese who first used the umbrella in wet weather. They made umbrellas from strong paper on a frame of bamboo. Paper is not usually a good friend of water, but the Chinese covered it with oil or wax so that the rain ran off. These umbrellas were light, they could be opened and closed, and artists often painted birds or flowers on them. The idea travelled to Korea and Japan, and beautiful paper umbrellas are still made by hand in several Asian towns today.",
+        "The umbrella also reached ancient Greece and Rome. There, wealthy ladies used it to protect their skin from the sun. A man who carried one, on the other hand, was laughed at, because people thought that it made him look weak. This idea lasted for a very long time. When umbrellas became popular again in Italy and France, hundreds of years later, it was still ladies who carried them. A gentleman who was caught in the rain wore a thick coat and a hat, or he simply got wet.",
+        "The person who helped to change this was an English traveller called Jonas Hanway. In the 1750s, he began to walk through the streets of London with an umbrella whenever it rained. People stared at him and boys shouted rude words, but Hanway took no notice and continued for about thirty years. The drivers of coaches were especially angry with him. On rainy days, many people paid for a ride in order to stay dry, and an umbrella was bad for business. Slowly, however, other men saw that Hanway's idea was a sensible one. By the end of the century, umbrellas were a normal sight in the city.",
+        "At this time, umbrellas were still not very comfortable to use. The long stick was made of wood, and the thin arms that held the cover open were made of whalebone. The cover was usually cotton with oil on it, and it became heavy when it was wet. An umbrella of this kind could weigh several kilograms, and it broke easily if it was not dried with care. The answer came from the metal industry. In 1852, Samuel Fox, who had a factory in the north of England, started to make the thin arms from steel. His umbrellas were lighter and stronger than the old ones, and they were also cheaper, so more people could buy them.",
+        "The last big step was to make the umbrella smaller. In the 1920s, a German engineer called Hans Haupt had an injured leg and could not walk without a stick. It was difficult for him to carry a long umbrella as well, so he designed one that became short enough to go into a coat pocket. Later, new materials such as nylon made covers that were thinner and dried more quickly. Since then, many inventors have tried to improve the umbrella, but most of their ideas have not been successful. If Jonas Hanway came back to London today, he would find a different city, but he would know at once what people were holding over their heads."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            ["i", "A man who did not listen to other people"],
+            ["ii", "A better material for the frame"],
+            ["iii", "Protection from the sun, not the rain"],
+            ["iv", "A sign that a person was important"],
+            ["v", "An umbrella that is easy to carry"],
+            ["vi", "How paper was used to keep people dry"],
+            ["vii", "Something for women only"],
+            ["viii", "Why so many umbrellas are lost"],
+            ["ix", "Laws against selling umbrellas"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "iii", "ex": "Paragraf A menjelaskan bahwa payung pertama dibuat untuk mendapat keteduhan dari matahari, bukan karena hujan.", "ev": "The first umbrellas, however, had nothing to do with bad weather" },
+            { "q": "Paragraph B", "key": "iv", "ex": "Payung menunjukkan kekuasaan seseorang. Judul ix salah karena hukum yang disebut mengatur siapa yang boleh memakainya, bukan penjualannya.", "ev": "The number of layers showed how powerful a person was" },
+            { "q": "Paragraph C", "key": "vi", "ex": "Orang Tiongkok melapisi kertas dengan minyak atau lilin sehingga payung kertas tahan hujan.", "ev": "the Chinese covered it with oil or wax so that the rain ran off" },
+            { "q": "Paragraph D", "key": "vii", "ex": "Di Yunani, Romawi, lalu Italia dan Prancis, payung dipakai oleh wanita; pria ditertawakan.", "ev": "it was still ladies who carried them" },
+            { "q": "Paragraph E", "key": "i", "ex": "Hanway diejek tetapi tidak peduli dan terus memakai payung selama sekitar tiga puluh tahun.", "ev": "Hanway took no notice and continued for about thirty years" },
+            { "q": "Paragraph F", "key": "ii", "ex": "Inti paragraf F adalah penggantian tulang paus dengan baja pada rangka payung.", "ev": "started to make the thin arms from steel" },
+            { "q": "Paragraph G", "key": "v", "ex": "Paragraf G membahas payung lipat yang cukup pendek untuk masuk saku mantel.", "ev": "he designed one that became short enough to go into a coat pocket" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Umbrellas in England",
+          "limit": 1,
+          "items": [
+            { "q": "When Jonas Hanway used an umbrella in London, the drivers of ____ were angry because they lost customers.", "key": "coaches", "ex": "Pengemudi kereta kuda marah karena pada hari hujan orang biasanya membayar untuk naik kereta.", "ev": "The drivers of coaches were especially angry with him" },
+            { "q": "Umbrellas at that time had a stick of wood and thin arms made of ____.", "key": "whalebone", "ex": "Lengan tipis penyangga kain dibuat dari tulang paus.", "ev": "the thin arms that held the cover open were made of whalebone" },
+            { "q": "The cover, which was made of ____, was heavy in the rain.", "key": "cotton", "ex": "Penutupnya biasanya katun berminyak yang menjadi berat saat basah.", "ev": "The cover was usually cotton with oil on it, and it became heavy when it was wet" },
+            { "q": "In 1852, Samuel Fox began to use ____, and umbrellas became lighter and cheaper.", "key": "steel", "ex": "Fox membuat lengan payung dari baja sehingga lebih ringan, kuat, dan murah.", "ev": "started to make the thin arms from steel" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did Hans Haupt want a smaller umbrella?", "options": [["A", "He often lost his long umbrella."], ["B", "He wanted to make a cheaper product."], ["C", "He did not like the look of long umbrellas."], ["D", "He already had to carry a walking stick."]], "key": "D", "ex": "Kakinya cedera sehingga ia harus membawa tongkat, dan sulit membawa payung panjang juga. Alasan lain tidak ada di teks.", "ev": "It was difficult for him to carry a long umbrella as well" },
+            { "q": "What does the writer say about umbrellas since Haupt's time?", "options": [["A", "People in London use them less often."], ["B", "Their basic design has changed very little."], ["C", "Most new ideas for them have been successful."], ["D", "They have become heavier because of new materials."]], "key": "B", "ex": "Kebanyakan ide baru gagal dan Hanway pasti langsung mengenali payung masa kini, artinya bentuk dasarnya hampir sama. Pilihan C berlawanan dengan teks.", "ev": "he would know at once what people were holding over their heads" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Do We Enjoy Walking?",
+      "topic": "health",
+      "paragraphs": [
+        "In many countries today, people do not need to walk very far. Cars, buses and lifts do the work for them. Yet on any dry weekend the parks and hill paths are full of people on foot, and walking clubs can be found in almost every town. This is rather strange. For hundreds of years, people tried hard to find ways to avoid walking, and now they do it for fun. Why do so many of us choose the slowest way to travel? I believe that the answer is more interesting than it first seems.",
+        "The usual answer is health. Doctors tell us that regular walking is good for the heart and helps us to sleep, and they are right. But I do not think that this is the main reason why people keep walking. It is true that many people begin because a doctor has told them to. However, if you ask those who are still walking a year later, they rarely talk about their hearts. They say that they feel happier, or that they miss their walk when they cannot go. Good health is like a free gift that comes with something you already wanted to buy.",
+        "Research on people's feelings supports this. Scientists have asked people to take a short walk outdoors and to describe their mood before and after it. Most people feel better afterwards, which is not a surprise. The interesting part is that, in some of these studies, people also had to guess how they would feel. Their guesses were too low. In other words, the walk was more pleasant than they had expected. Perhaps this explains why we stay on the sofa so often. It is not because we are lazy. We are simply bad at knowing what will make us feel good.",
+        "Walking also helps us to think. Charles Darwin, the great scientist, had a path made near his house, and he walked along it almost every day while he thought about his work. Modern experiments show that he was right to do so. People usually have more new ideas when they are walking than when they are sitting. This is true even when they walk on a machine in a room and look at an empty wall, so a beautiful view cannot be the whole explanation. But walking does not help with every kind of thinking. When a problem has only one correct answer, it may be better to sit down.",
+        "Then there is the pleasure of company. When two people walk together, they look at the road and not at each other. If there is a silence, nobody feels uncomfortable. For this reason, I think there is no better place to talk about a difficult subject, and many parents of teenagers will agree with me. Some companies have even started to hold their meetings on foot. This is an excellent idea for two people, but it is a poor one for six. The group soon breaks into smaller parts, and those at the back cannot hear anything.",
+        "Another reason is that walking lets us see the world at the right speed. A driver sees the road, the traffic lights and the car in front. A person on foot notices an old door, the smell of fresh bread or a bird in a tree. Little by little, the walker makes a map of the place in his or her head. If you have just moved to a new city, my advice is to leave the car at home for the first week. You will feel at home there much sooner.",
+        "Of course, people today often take their phones with them. Some writers say that this is always wrong, but I am not so strict. Music helps some people to walk further than they would in silence, and there is nothing bad about that. On the other hand, someone who looks at a screen all the way has not really been for a walk. I have mixed feelings about the machines that count our steps, too. They can be a help in the first few weeks. Later, though, they can turn a pleasure into a kind of homework.",
+        "Finally, we should remember that not everyone has the chance to enjoy walking. Some streets have no pavement, no trees and no lights after dark. City leaders like to tell people that walking is good for them. In my opinion, they should talk less and build more: wide pavements, safe crossings and places to sit. Nobody has to teach people to like walking. Small children do it with great joy as soon as they can stand. People only need somewhere pleasant to go."
+      ],
+      "groups": [
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Walking clubs should try to find more young members.", "key": "NOT GIVEN", "ex": "Penulis hanya menyebut klub jalan kaki ada di hampir setiap kota; usia anggotanya tidak dibahas.", "ev": "walking clubs can be found in almost every town" },
+            { "q": "Health is the main reason why people continue to walk.", "key": "NO", "ex": "Penulis tegas mengatakan kesehatan bukan alasan utama orang terus berjalan.", "ev": "But I do not think that this is the main reason why people keep walking" },
+            { "q": "A walk is a good time to talk about something difficult.", "key": "YES", "ex": "Menurut penulis tidak ada tempat yang lebih baik untuk membicarakan topik sulit.", "ev": "I think there is no better place to talk about a difficult subject" },
+            { "q": "Meetings on foot are a good idea for groups of any size.", "key": "NO", "ex": "Rapat sambil berjalan bagus untuk dua orang, tetapi buruk untuk enam orang.", "ev": "This is an excellent idea for two people, but it is a poor one for six" },
+            { "q": "People who are new to a city should explore it on foot.", "key": "YES", "ex": "Penulis menyarankan meninggalkan mobil di rumah selama minggu pertama di kota baru.", "ev": "my advice is to leave the car at home for the first week" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What did some of the studies of people's mood show?", "options": [["A", "People walked further when they felt happy."], ["B", "People enjoyed the walk more than they had expected."], ["C", "People felt better only if the weather was good."], ["D", "People who sat on a sofa had the best mood."]], "key": "B", "ex": "Tebakan peserta terlalu rendah; jalan kakinya ternyata lebih menyenangkan daripada perkiraan. Cuaca tidak dibahas.", "ev": "the walk was more pleasant than they had expected" },
+            { "q": "Why does the writer mention an empty wall?", "options": [["A", "to show that beautiful views are not the only reason why walking helps us think"], ["B", "to explain why Darwin liked to work at home"], ["C", "to show that walking on a machine is boring"], ["D", "to explain why some people prefer to sit"]], "key": "A", "ex": "Orang tetap mendapat ide baru walau menatap dinding kosong, jadi pemandangan indah bukan satu-satunya penjelasan.", "ev": "so a beautiful view cannot be the whole explanation" },
+            { "q": "What is the writer's opinion of machines that count steps?", "options": [["A", "They often give the wrong number."], ["B", "Every walker should have one."], ["C", "They are better than listening to music."], ["D", "They are useful at first but can make walking less fun."]], "key": "D", "ex": "Alat itu membantu pada minggu-minggu pertama, tetapi kemudian mengubah kesenangan menjadi semacam PR.", "ev": "They can be a help in the first few weeks ... they can turn a pleasure into a kind of homework" },
+            { "q": "What does the writer think that city leaders should do?", "options": [["A", "teach children how to walk safely"], ["B", "give people more information about health"], ["C", "make streets safer and more pleasant for walkers"], ["D", "stop people driving in the city centre"]], "key": "C", "ex": "Penulis meminta pemimpin kota lebih banyak membangun trotoar, penyeberangan aman, dan tempat duduk, bukan lebih banyak bicara (B).", "ev": "they should talk less and build more: wide pavements, safe crossings and places to sit" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [
+            ["A", "often give other reasons if they are still walking a year later."],
+            ["B", "may work better if they are not walking."],
+            ["C", "should never take a phone with them."],
+            ["D", "may go a longer way than they would without it."],
+            ["E", "do not see many of the small details of a place."],
+            ["F", "are often wrong about how a walk will make them feel."],
+            ["G", "usually prefer to walk alone."]
+          ],
+          "items": [
+            { "q": "People who start walking because of a doctor's advice", "key": "A", "ex": "Setahun kemudian mereka jarang bicara soal jantung, melainkan soal merasa lebih bahagia.", "ev": "if you ask those who are still walking a year later, they rarely talk about their hearts" },
+            { "q": "People who stay on the sofa", "key": "F", "ex": "Penulis menjelaskan kita tetap di sofa karena buruk dalam memperkirakan apa yang membuat kita merasa senang.", "ev": "We are simply bad at knowing what will make us feel good" },
+            { "q": "People who must find one correct answer", "key": "B", "ex": "Untuk masalah dengan satu jawaban benar, lebih baik duduk daripada berjalan.", "ev": "When a problem has only one correct answer, it may be better to sit down" },
+            { "q": "People who travel by car", "key": "E", "ex": "Pengemudi hanya melihat jalan dan lampu lalu lintas; pejalan kakilah yang memperhatikan detail kecil.", "ev": "A driver sees the road, the traffic lights and the car in front" },
+            { "q": "People who listen to music", "key": "D", "ex": "Musik membantu sebagian orang berjalan lebih jauh. Pilihan C adalah pendapat penulis lain yang tidak disetujui.", "ev": "Music helps some people to walk further than they would in silence" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Library visits by age group",
+      "prompt": "The bar chart below shows the average number of visits per person to the public library in one town, by age group, in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Average number of library visits per person per year, by age group",
+        "unit": "visits per person",
+        "categories": ["Under 15", "15–24", "25–44", "45–64", "65 and over"],
+        "series": [
+          { "name": "2010", "values": [14, 9, 6, 7, 12] },
+          { "name": "2020", "values": [16, 5, 4, 6, 15] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares how often people in five age groups visited the public library in one town in 2010 and 2020.\n\nOverall, the youngest and the oldest residents used the library most in both years, and their visits increased. In contrast, the three groups between 15 and 64 went there less often in 2020 than in 2010.\n\nIn 2010, children under 15 visited the library most, with an average of 14 visits each. People aged 65 and over were in second place, at 12 visits. Ten years later, both figures were higher. The average for children rose slightly to 16, while the figure for the oldest group grew by three visits to reach 15.\n\nThe pattern was different for the other groups. The largest fall was among people aged 15 to 24, whose visits dropped from 9 to only 5 a year. The figure for 25- to 44-year-olds was the lowest in both years, and it went down from 6 to 4. Finally, people aged 45 to 64 made 7 visits in 2010 and 6 in 2020, which was the smallest change of all.",
+      "sampleNotes": "Task Achievement: ada overview jelas (dua kelompok naik, tiga kelompok turun) dan semua angka cocok dengan grafik. Coherence & Cohesion: paragraf dibagi menurut pola naik dan turun, bukan daftar per kelompok. Lexical Resource: variasi sederhana tetapi tepat (rose slightly, dropped, grew by, in second place). Grammatical Range & Accuracy: past simple konsisten, perbandingan superlatif, dan klausa relatif (whose visits dropped)."
+    },
+    "task2": {
+      "title": "School uniforms",
+      "essayType": "Opinion (agree or disagree)",
+      "prompt": "Some people believe that all school students should wear a uniform.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In many countries, children wear the same clothes at school, while in others they can choose what to wear. I agree that a uniform is a good idea for most schools, as long as it is cheap and comfortable.\n\nThe main reason for my opinion is that uniforms make students more equal. Children notice what their friends are wearing, and those from poorer families may feel ashamed if they do not have expensive shoes or jackets. When everyone wears the same shirt and trousers, these differences are harder to see. At my own school, for example, we had a simple blue uniform, and I often did not know which of my classmates were rich.\n\nUniforms also save time and make school life simpler. Students do not need to think about their clothes every morning, so there are fewer arguments at home. In addition, teachers can quickly see who belongs to the school. This is useful on a trip to a busy museum, where it is easy to lose a child in the crowd.\n\nOn the other hand, some people say that uniforms take away students' freedom. They argue that clothes are a way for young people to show their personality. I understand this view, but I do not think that it is a strong argument. Students can still express themselves through their ideas, their hobbies and the clothes that they wear at weekends. A more serious problem is the price, because some schools ask parents to buy special items from a single shop. Schools should avoid this and choose plain clothes that can be bought anywhere.\n\nIn conclusion, I believe that uniforms help students to feel equal and make the school day easier. If schools keep the cost low, the advantages are much greater than the disadvantages.",
+      "sampleNotes": "Task Response: posisi jelas sejak pembuka (setuju dengan syarat) dan dijaga sampai kesimpulan, dengan contoh pribadi yang relevan. Coherence & Cohesion: satu gagasan utama per paragraf dan penghubung wajar (also, in addition, on the other hand). Lexical Resource: kosakata umum yang tepat (feel ashamed, express themselves, belongs to). Grammatical Range & Accuracy: campuran kalimat sederhana dan kompleks (if, when, where, that) dengan sangat sedikit kesalahan."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your home town", "questions": ["Where do you come from?", "What do you like about your home town?", "Is there anything you would like to change about it?", "Is it a good place for young people to live?"] },
+        { "topic": "Weather", "questions": ["What is the weather usually like in your country?", "What kind of weather do you like best?", "What do you do when it rains?", "Does the weather ever change your plans?"] },
+        { "topic": "Shopping", "questions": ["How often do you go shopping?", "Do you prefer small shops or big shopping centres?", "What was the last thing you bought?", "Do you like shopping with other people?"] }
+      ],
+      "modelAnswer": "Q: What do you like about your home town?\nWell, I come from a small town near the sea, and what I like most is that it's quiet and friendly. You know, I can walk to the market in ten minutes, and I always meet somebody I know on the way.\n\nQ: What do you do when it rains?\nIt depends. If it's a weekend, I usually stay at home and cook something hot, like soup or noodles. But if I have to go to work, I just take my umbrella and hope that the bus isn't late!\n\nQ: Do you prefer small shops or big shopping centres?\nI prefer small shops, actually. The people who work there remember you, and you don't have to walk for ages to find one thing. But for clothes, I do go to a big shopping centre because there's more choice."
+    },
+    "part2": {
+      "promptText": "Describe a useful object that you have at home. You should say:",
+      "points": ["what it is", "where you got it", "how often you use it", "and explain why it is so useful to you."],
+      "modelAnswer": "I'd like to talk about a small object that I use nearly every day, and that's my flask. It's a kind of metal bottle that keeps drinks hot or cold. It's dark green, it's about as tall as a big book, and it has a cup on the top, so you can drink from it.\n\nI got it about four years ago. It was a present from my older sister when I started my first job. To be honest, I wasn't very excited when I opened the box. I thought, 'Oh, a bottle, that's nice,' and I put it in a cupboard. Then, one cold morning, I decided to take it to work with some tea in it, and since then I've used it all the time.\n\nI use it five or six days a week. In the morning I make ginger tea, fill the flask and put it in my bag. It's still hot at lunchtime, and sometimes even when I come home. In the hot season, I put cold water and a bit of ice in it instead.\n\nThere are a few reasons why it's so useful to me. First of all, it saves money. Before I had it, I bought a coffee or a bottle of water every day, and that's quite expensive if you think about a whole year. Secondly, I don't throw away so many plastic bottles now, and that makes me feel good. And the last reason is more personal. My sister lives in another city now, so when I use it, I think of her. It's got a few marks on it because I've dropped it lots of times, but it still works perfectly. I hope I'll have it for many more years."
+    },
+    "part3": {
+      "topic": "Tools and objects in daily life",
+      "questions": [
+        "What tools do people in your country usually have at home?",
+        "Why do some people keep things that they never use?",
+        "Do you think that people today can repair things as well as their grandparents could?",
+        "Are expensive objects always better than cheap ones?",
+        "How have the objects in people's kitchens changed in the last fifty years?",
+        "Will robots do most of the jobs in our homes in the future?"
+      ],
+      "modelAnswer": "Q: Do you think that people today can repair things as well as their grandparents could?\nNo, I don't think so. My grandfather could repair almost anything, from a chair to a radio. He had to, because new things were expensive. These days it's often cheaper to buy a new one, so we don't learn how to do it. Also, modern things are more difficult to open and repair. But I think that's changing a little, because there are a lot of videos online that show you what to do.\n\nQ: Are expensive objects always better than cheap ones?\nNot always. Sometimes you're just paying for the name. For example, a cheap kitchen knife can be fine if you look after it. But with some things, like shoes, I think it's better to pay a bit more. Cheap shoes hurt your feet and break after a few months, so in the end you spend the same money, or even more."
+    }
+  }
+}

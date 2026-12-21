@@ -112,7 +112,7 @@
         "text": "What is the total length of the presentation, including the question session?"
       },
       "answerKey": "20 minutes",
-      "acceptedAnswers": ["twenty minutes", "20 minute", "twenty minute"],
+      "acceptedAnswers": ["twenty minutes", "20 minute", "twenty minute", "20 mins", "20 min"],
       "explanation": "Lima belas menit presentasi ditambah lima menit sesi tanya-jawab sama dengan dua puluh menit total.",
       "topics": ["academic-discussion"],
       "estimatedSeconds": 35
@@ -139,7 +139,7 @@
         "instructions": "Jawab dengan tanggal yang disebutkan dalam rekaman."
       },
       "answerKey": "the twelfth",
-      "acceptedAnswers": ["twelfth", "12th", "the 12th"],
+      "acceptedAnswers": ["twelfth", "12th", "the 12th", "12", "the twelfth of next month", "12th of next month"],
       "explanation": "Mahasiswi berkata \"I'll send them by the twelfth then.\"",
       "topics": ["academic-discussion"],
       "estimatedSeconds": 30

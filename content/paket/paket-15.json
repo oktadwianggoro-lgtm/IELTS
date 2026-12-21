@@ -1,0 +1,415 @@
+{
+  "code": "PAKET-15",
+  "order": 15,
+  "title": "Paket 15 — Burung, Meter, dan Gosip",
+  "description": "Tes lengkap tingkat menengah: kursus fotografi, sepeda sewa kota, kritik film dokumenter, pasir sebagai sumber daya, migrasi burung, sistem metrik, dan peran sosial gosip.",
+  "tier": "INTERMEDIATE",
+  "targetBand": "5.5–6.0",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Enquiry about a Photography Course",
+      "topic": "education",
+      "voices": { "Helen": "f", "Tom": "m" },
+      "script": [
+        ["Helen", "Riverside Arts Centre, good afternoon. This is Helen."],
+        ["Tom", "Hello. I'm calling about your photography courses. I'd like to join one this autumn, but I couldn't find all the details on your website."],
+        ["Helen", "No, I'm sorry about that. We're still updating it. Have you done any photography before?"],
+        ["Tom", "Only on my phone. My wife gave me a real camera for my birthday, and I have no idea what most of the buttons do!"],
+        ["Helen", "Then you want our beginners' course. We run it on two evenings, Monday and Tuesday. Oh, wait a moment. I'm afraid the Monday group is already full. Would Tuesday suit you?"],
+        ["Tom", "Yes, Tuesday's fine. What time does it start?"],
+        ["Helen", "It's from seven until nine. And the first class is on the ninth of October."],
+        ["Tom", "Oh, the website said the second of October."],
+        ["Helen", "Yes, that was the original plan, but we've had to move everything back a week, because the building's being painted. So it's definitely the ninth."],
+        ["Tom", "The ninth of October. Okay. And how many weeks does it last?"],
+        ["Helen", "The advanced course is ten weeks, but yours is eight. So you'll finish at the end of November."],
+        ["Tom", "And how much is it?"],
+        ["Helen", "The normal price is a hundred and sixty pounds, but there's a discount if you live in the city. Do you?"],
+        ["Tom", "I do, yes. I'm in Park Road."],
+        ["Helen", "Then it's a hundred and forty. You can pay online, or here at the desk."],
+        ["Tom", "That's not bad at all. And who teaches it?"],
+        ["Helen", "Her name's Laura Fenwick. That's F, E, N, W, I, C, K. She worked for a newspaper for years, and she's very good at explaining things simply."],
+        ["Tom", "Great. Is it a big class? I'd be a bit shy in front of a lot of people."],
+        ["Helen", "Don't worry. The room could take twenty, but Laura never accepts more than twelve, so that she can help everybody."],
+        ["Tom", "That sounds ideal. And do we just sit in a classroom, or do we go out and take pictures?"],
+        ["Helen", "A bit of both. The first few weeks are mostly indoors. You'll learn about light, and how to use the different settings. Then in the last week the whole group goes out together. They used to go to the castle, but Laura found that it was too dark in the evening, so now they visit the night market. There's plenty of light there, and lots of colour."],
+        ["Tom", "Oh, I love that place. You asked about my experience, but nobody's asked me what I want to photograph!"],
+        ["Helen", "Go on, then. What are you interested in? Most people say their children, or their holidays."],
+        ["Tom", "Well, it's a bit unusual, but what I'd really like to photograph is insects. I've got a small garden, and it's full of butterflies and beetles in summer. I've tried with my phone, but they always come out as a brown spot."],
+        ["Helen", "How interesting! Laura will be delighted. She can show you how to do close-up pictures."],
+        ["Tom", "Brilliant. Now, what do I need to bring to the first class? Just the camera?"],
+        ["Helen", "The camera, of course, and make sure the battery's charged. And Laura asks everybody to have a notebook, because she likes people to write down the settings they've used. You don't need to buy a book about photography. She gives you printed notes every week."],
+        ["Tom", "Okay, I'll remember that."],
+        ["Helen", "Can I ask how you heard about us? Was it through our website?"],
+        ["Tom", "No, I only looked at that yesterday. There was a poster about your courses at my dentist's, actually. I was sitting there with nothing else to read."],
+        ["Helen", "Ha! Well, I'm glad we put it there. Shall I book a place for you now?"],
+        ["Tom", "Yes, please. My name's Tom Barker, and my phone number's on your screen, I expect."],
+        ["Helen", "It is. Thank you, Tom. I'll send you a message with all the details, and we'll see you in October."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Photography for beginners",
+          "limit": 2,
+          "items": [
+            { "q": "Day with free places: ____", "key": "Tuesday", "ex": "Kelas Senin sudah penuh, sehingga Tom ikut kelas Selasa.", "ev": "Would Tuesday suit you? ... Yes, Tuesday's fine" },
+            { "q": "Date of first class: ____", "key": "9 October", "alt": ["9th October", "October 9", "October 9th"], "ex": "Tanggal 2 Oktober di situs web adalah rencana lama; jadwal mundur seminggu menjadi 9 Oktober.", "ev": "the first class is on the ninth of October" },
+            { "q": "Length of course: ____ weeks", "key": "8", "alt": ["eight"], "ex": "Kursus lanjutan berlangsung 10 minggu, sedangkan kursus pemula 8 minggu.", "ev": "The advanced course is ten weeks, but yours is eight" },
+            { "q": "Price for Tom: £____", "key": "140", "alt": ["£140"], "ex": "Harga normal 160 pound, tetapi Tom tinggal di kota itu sehingga mendapat potongan menjadi 140 pound.", "ev": "Then it's a hundred and forty" },
+            { "q": "Teacher: Laura ____", "key": "Fenwick", "ex": "Nama belakang guru dieja F-E-N-W-I-C-K; huruf W tidak terdengar jelas dalam ucapan sehingga ejaan penting.", "ev": "Her name's Laura Fenwick. That's F, E, N, W, I, C, K" },
+            { "q": "Maximum number of students: ____", "key": "12", "alt": ["twelve"], "ex": "Ruangan cukup untuk 20 orang, tetapi Laura menerima paling banyak 12.", "ev": "Laura never accepts more than twelve" },
+            { "q": "Last class: group visit to a ____", "key": "market", "alt": ["night market"], "ex": "Dulu mereka pergi ke kastel, tetapi terlalu gelap, jadi sekarang ke pasar malam.", "ev": "so now they visit the night market" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What does Tom most want to take pictures of?", "key": "insects", "alt": ["garden insects"], "ex": "Tom ingin memotret serangga di kebunnya. Anak-anak dan liburan adalah jawaban kebanyakan orang.", "ev": "what I'd really like to photograph is insects" },
+            { "q": "Apart from a camera, what should Tom take to the first class?", "key": "notebook", "alt": ["a notebook"], "ex": "Laura meminta semua peserta membawa buku catatan; buku tentang fotografi tidak perlu dibeli.", "ev": "Laura asks everybody to have a notebook" },
+            { "q": "How did Tom find out about the courses?", "key": "poster", "alt": ["a poster"], "ex": "Ia melihat poster di tempat praktik dokter gigi. Situs web baru ia buka kemarin.", "ev": "There was a poster about your courses at my dentist's" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A New City Bike Scheme",
+      "topic": "cities-housing",
+      "voices": { "Speaker": "f" },
+      "script": [
+        ["Speaker", "Good evening, everyone, and thank you for coming. I'm Rosa Lindley from the city council, and I'm here to explain how our new bike scheme, called Wheelaway, is going to work. It begins on the first of May, and I hope that many of you will try it."],
+        ["Speaker", "Let me start with the basic facts. There'll be six hundred bikes in the city at first, and we'd like to double that number within two years. You may have seen the bikes already, because we've been testing a few of them. In the pictures in the newspaper they were blue, but we changed our minds, because blue ones were hard to see at night. So the bikes on our streets will be bright yellow. You'll find them at forty different stations. We wanted to put these where people really need them, so there's one at each hospital and one at the railway station, and every college in the city will have one too."],
+        ["Speaker", "Now, what does it cost? To join, you pay twenty-five pounds for a year. After that, the first thirty minutes of every journey are free, and that's enough to cross the city centre easily. If you keep the bike longer, you pay one pound for each extra half hour. There's no limit to the number of journeys you can make in a day. To unlock a bike you can use the app on your phone or a plastic card, which we'll send you by post. One more thing. The law doesn't say that adults have to wear a helmet, and we can't lend you one, for reasons of hygiene. But we do strongly advise it, and if you show your card in any of the city's sports shops, you'll get ten per cent off the price of one."],
+        ["Speaker", "Of course, things sometimes go wrong, so let me tell you what to do in a few common situations. First, imagine you take a bike and then notice that it has a flat tyre or a broken light. Don't try to repair it. Put it back in the station and turn the saddle round, so that it points backwards. That's a sign to other people not to take it, and our engineers will see it when they come past. Second, you arrive at a station and there's no space to leave your bike. Don't lock it to a fence! Press the green button on the screen, and you'll get fifteen extra minutes, without charge, to ride to another station."],
+        ["Speaker", "What if you lose your card? You don't need to telephone anybody. Just open the app and block the card yourself, and nobody else will be able to use it. A new one will arrive in about three days. Sometimes people find things that another rider has left in the basket, such as an umbrella or some shopping. Please don't leave them there, and don't post them to us. Hand them in at the tourist office in Market Square, which has agreed to look after them."],
+        ["Speaker", "Now, a more serious situation. If you have an accident, and I hope you won't, make sure first that you're safe and that anybody who's hurt gets help. Then call our emergency number, which is printed on the front of every bike. Somebody will answer day or night, and they'll tell you what to do. And finally, money. If you look at your account and think that you've paid too much for a journey, send us an email with the date and the time. We need to have it in writing, so please don't ask the people who move the bikes around. They're very friendly, but they can't help you with that."],
+        ["Speaker", "Well, that's the end of my talk. There are three bikes outside the door, if anybody would like to have a go. I'd be happy to take your questions now."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Wheelaway bike scheme",
+          "limit": 2,
+          "items": [
+            { "q": "Colour of the bikes: ____", "key": "yellow", "alt": ["bright yellow"], "ex": "Warna biru di koran sudah diganti karena sulit terlihat pada malam hari; warna akhirnya kuning terang.", "ev": "So the bikes on our streets will be bright yellow" },
+            { "q": "Stations at: hospitals, the railway station and every ____", "key": "college", "ex": "Setiap perguruan (college) di kota juga akan punya stasiun sepeda.", "ev": "every college in the city will have one too" },
+            { "q": "Free time at the start of each journey: ____ minutes", "key": "30", "alt": ["thirty"], "ex": "Tiga puluh menit pertama gratis. Angka 15 menit hanya tambahan bila stasiun penuh.", "ev": "the first thirty minutes of every journey are free" },
+            { "q": "Members can buy a ____ at a reduced price", "key": "helmet", "ex": "Helm tidak dipinjamkan, tetapi pemegang kartu mendapat potongan 10 persen di toko olahraga.", "ev": "you'll get ten per cent off the price of one" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What should users do in each of the following situations? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [["A", "ring a special number"], ["B", "write to the organisers"], ["C", "press a button for more time"], ["D", "speak to the staff who move the bikes"], ["E", "change the position of the seat"], ["F", "take something to an office"], ["G", "use the app"], ["H", "lock the bike to a fence"]],
+          "items": [
+            { "q": "The bike is damaged.", "key": "E", "ex": "Sadel diputar menghadap ke belakang sebagai tanda sepeda rusak.", "ev": "turn the saddle round, so that it points backwards" },
+            { "q": "The station is full.", "key": "C", "ex": "Tekan tombol hijau untuk mendapat 15 menit tambahan gratis; mengunci ke pagar justru dilarang.", "ev": "Press the green button on the screen, and you'll get fifteen extra minutes" },
+            { "q": "A card is missing.", "key": "G", "ex": "Pengguna memblokir kartu sendiri melalui aplikasi, tanpa menelepon.", "ev": "Just open the app and block the card yourself" },
+            { "q": "There is something in the basket.", "key": "F", "ex": "Barang temuan diserahkan ke kantor turis di Market Square.", "ev": "Hand them in at the tourist office in Market Square" },
+            { "q": "There has been an accident.", "key": "A", "ex": "Setelah memastikan semua aman, hubungi nomor darurat yang tercetak di bagian depan sepeda.", "ev": "Then call our emergency number, which is printed on the front of every bike" },
+            { "q": "The price of a journey seems wrong.", "key": "B", "ex": "Keluhan biaya harus tertulis lewat email; petugas pemindah sepeda tidak bisa membantu.", "ev": "send us an email with the date and the time" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discussing a Documentary",
+      "topic": "media",
+      "voices": { "Ella": "f", "Ben": "m" },
+      "script": [
+        ["Ben", "Hi, Ella. So, did you manage to watch The Last Harbour? We've got to start writing the review for our media course."],
+        ["Ella", "I watched it last night. Well, I'd seen it once before, at the cinema, but this time I took notes. I must say, I was surprised by what our tutor told us. She said she'd chosen it because it won a prize."],
+        ["Ben", "Did she? I thought she'd picked it because the director used to study here."],
+        ["Ella", "He did, but that's just a coincidence. What she actually said was that people disagree about it so strongly. Some critics loved it and others hated it, so it's a good film to argue about."],
+        ["Ben", "Oh yes, you're right. She only mentioned the prize later. Anyway, what would you say it's about? I mean, on the surface it's about a small fishing town where most of the boats have gone."],
+        ["Ella", "Yes, but it isn't really a film about fishing, is it? You learn almost nothing about fish, or about the economy. For me, it's about what happens between parents and children when the young people have to move away to find work."],
+        ["Ben", "I agree. That's what stays in your mind, that father looking at his son's empty room. So, do you think it's fair? As a documentary, I mean."],
+        ["Ella", "Not completely. The people he talks to are nearly all over sixty. There are families who've opened new businesses there, hotels and so on, and they're only mentioned in one sentence. If I'd made it, I'd have let them speak."],
+        ["Ben", "That's a strong point. I read an interview with the director, actually. He said he'd lived in the town for a whole year before he started filming."],
+        ["Ella", "A year? Why? Was he waiting for money?"],
+        ["Ben", "No, he had the money. He wanted the local people to get used to him, so that they'd forget about the camera. And I think it worked. They seem completely natural."],
+        ["Ella", "That explains a lot. Okay, shall we go through the different parts of the film and decide what to say? Let's take the opening scene."],
+        ["Ben", "Three minutes of an empty beach in the rain, and nobody says a word! I nearly switched it off. I know it's meant to create a mood, but it goes on far too long."],
+        ["Ella", "I felt the same. One minute would've been enough. What about the music?"],
+        ["Ben", "Well, there's hardly any, but when it comes, it's lovely. It's a local group singing old songs of the sea."],
+        ["Ella", "Yes, and that's why it works. It belongs to the place. Most documentaries just use the same sad piano. Now, the interviews. I thought some of them were hard to follow. The people have a strong accent, and there were a few sentences I had to play three times."],
+        ["Ben", "Me too. They should've put the words on the screen. That's an easy thing to fix. And the maps and charts?"],
+        ["Ella", "They looked nice, but did you check the numbers? One chart says that there were four hundred boats in nineteen seventy, and ten minutes later the narrator says three hundred."],
+        ["Ben", "Really? I didn't notice that. So they contain a mistake. We have to mention it, because it makes you wonder about the other facts."],
+        ["Ella", "Exactly. What did you think of the narrator?"],
+        ["Ben", "I liked her voice, but she kept telling us what to feel. This is a tragic moment, and so on. We can see that it's sad! She should trust the audience to decide."],
+        ["Ella", "I hadn't thought about it, but you're absolutely right. And that leaves the ending."],
+        ["Ben", "Ah, the ending. All through the film you think that the son is never coming back. And then in the last minute he walks through the door. I didn't expect that at all."],
+        ["Ella", "Nor did I, the first time. I nearly cried. I think it's the best moment in the film."],
+        ["Ben", "Great. So we've got plenty to write about. Shall I do the first half, and you do the second?"],
+        ["Ella", "Fine. Let's send each other our parts by Friday."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The tutor chose this documentary because", "options": [["A", "it had won a prize."], ["B", "it was made by a former student."], ["C", "it has divided opinion."]], "key": "C", "ex": "Alasan sebenarnya: kritikus berselisih tajam sehingga film ini bagus untuk diperdebatkan. Hadiah disebut belakangan, dan sutradara alumni hanya kebetulan.", "ev": "What she actually said was that people disagree about it so strongly" },
+            { "q": "According to the students, the main subject of the film is", "options": [["A", "relationships within families."], ["B", "changes in the fishing industry."], ["C", "the problems of finding work."]], "key": "A", "ex": "Bagi mereka film itu tentang hubungan orang tua dan anak. Industri perikanan hanya di permukaan, dan mencari kerja hanyalah alasan anak muda pergi.", "ev": "it's about what happens between parents and children" },
+            { "q": "What does Ella criticise about the film?", "options": [["A", "It gives incorrect information about hotels."], ["B", "It leaves out the views of some local people."], ["C", "It includes too many young people."]], "key": "B", "ex": "Hampir semua narasumber berusia di atas 60 tahun, sedangkan keluarga yang membuka usaha baru tidak diberi kesempatan bicara.", "ev": "If I'd made it, I'd have let them speak" },
+            { "q": "Why did the director live in the town for a year before filming?", "options": [["A", "He was short of money."], ["B", "He wanted people to feel comfortable with him."], ["C", "He needed time to write the story."]], "key": "B", "ex": "Ia ingin warga terbiasa dengannya sampai lupa pada kamera. Soal uang ditolak secara jelas oleh Ben.", "ev": "He wanted the local people to get used to him, so that they'd forget about the camera" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each of the following parts of the documentary? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [["A", "It is difficult to understand."], ["B", "It is surprising."], ["C", "It is too long."], ["D", "It is too loud."], ["E", "It contains an error."], ["F", "It is suited to the location."], ["G", "It is copied from another film."], ["H", "It tells viewers how to react."]],
+          "items": [
+            { "q": "the opening scene", "key": "C", "ex": "Tiga menit pantai kosong tanpa kata dianggap jauh terlalu lama; satu menit cukup.", "ev": "it goes on far too long" },
+            { "q": "the music", "key": "F", "ex": "Lagu laut oleh kelompok setempat cocok karena menjadi bagian dari tempat itu.", "ev": "It belongs to the place" },
+            { "q": "the interviews", "key": "A", "ex": "Logat narasumber kuat sehingga beberapa kalimat harus diputar tiga kali.", "ev": "I thought some of them were hard to follow" },
+            { "q": "the maps and charts", "key": "E", "ex": "Grafik menyebut 400 kapal, sedangkan narator menyebut 300; mereka menyimpulkan ada kesalahan.", "ev": "So they contain a mistake" },
+            { "q": "the narrator", "key": "H", "ex": "Narator terus memberi tahu penonton apa yang harus dirasakan. Suaranya sendiri disukai Ben.", "ev": "she kept telling us what to feel" },
+            { "q": "the ending", "key": "B", "ex": "Si anak tiba-tiba pulang pada menit terakhir, sesuatu yang tidak mereka duga.", "ev": "I didn't expect that at all" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sand: An Ordinary Material in Short Supply",
+      "topic": "environment",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. Today's lecture is about something you've probably shaken out of your shoes after a day at the beach. It's sand. It seems so common that we even use it as a way of talking about things that can't be counted. And yet, as I hope to show you, there are places in the world where good sand is running out."],
+        ["Lecturer", "Let's begin with a definition. For a geologist, sand isn't a particular substance. It's a question of size. Any grain of rock or other hard material between about one sixteenth of a millimetre and two millimetres counts as sand. Anything smaller is called silt, and anything larger is gravel. On most beaches the grains are quartz, a hard mineral that's left behind when rocks such as granite are slowly broken down by rain, ice and wind. Rivers then carry it down to the sea, and this can take thousands or even millions of years."],
+        ["Lecturer", "But not all sand is made in this way. On some islands the beaches are black, and that's because the sand comes from volcanoes. And the white sand on many tropical beaches has a rather amusing origin. It's partly produced by a fish. The parrotfish has very strong teeth, and it bites off pieces of coral in order to eat the tiny plants that live there. The hard parts pass through its body and come out as fine white grains. A single large parrotfish can produce several hundred kilograms of sand in a year."],
+        ["Lecturer", "Now, why does sand matter so much? The main answer is building. Concrete is mostly sand and gravel, held together by cement. Sand is also needed for roads, for glass and even for computer chips. After water, sand and gravel are used in larger quantities than any other natural material, and the amount has grown enormously as cities have spread."],
+        ["Lecturer", "You might say, well, that's no problem, because we have huge deserts. But here's the difficulty. In a desert, the grains are blown about by the wind for a very long time. They hit each other again and again, until they become round and smooth. In water, the grains keep their rough edges, and it's these edges that lock together and make strong concrete. Desert sand is simply too smooth for most building work. So countries with enormous deserts have actually had to buy sand from overseas for some of their most famous projects."],
+        ["Lecturer", "As a result, most of the sand we use comes from rivers, from old river beds and from the sea floor, and taking it has serious effects. When too much is removed from a river, the bed becomes deeper, and the banks may fall in. There are villages in South-East Asia where people have lost their homes in this way. Bridges can become unsafe too, because their supports are left standing without enough material around them. And near the coast, a deeper river allows salt water to travel further inland, and this damages the fields where farmers grow rice. Much of this digging is against the law, but it's difficult to control, because sand is easy to take and it's needed everywhere."],
+        ["Lecturer", "So what can be done? One possibility is to make sand by crushing rock in a machine. This already happens in many countries, and the quality is good, but it needs a lot of energy. A second possibility is to use old buildings. When they're knocked down, the concrete can be broken up and used again, for example under new roads. Researchers are also testing waste materials, including the ash that's left when rubbish is burned. All of these can help. But in my own opinion, the most useful step would be the simplest one, and that's to look after the buildings we already have, so that they last longer. We use far less sand if we don't have to build everything twice."],
+        ["Lecturer", "For next week, I'd like you to look at one example, a beach that was completely rebuilt with sand brought from somewhere else. Find out how much it cost, and how long the new sand stayed there. I think you'll be surprised."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Sand",
+          "limit": 1,
+          "items": [
+            { "q": "Geologists define sand by the ____ of its grains", "key": "size", "ex": "Bagi ahli geologi, pasir bukan zat tertentu melainkan soal ukuran butir.", "ev": "It's a question of size" },
+            { "q": "Most beach sand is made of the mineral ____", "key": "quartz", "ex": "Butir pasir pantai umumnya kuarsa, sisa batuan seperti granit yang terurai.", "ev": "On most beaches the grains are quartz" },
+            { "q": "Black sand comes from ____", "key": "volcanoes", "alt": ["volcanos"], "ex": "Pantai hitam di beberapa pulau berasal dari pasir gunung api.", "ev": "that's because the sand comes from volcanoes" },
+            { "q": "White tropical sand is partly produced by a ____ that bites coral", "key": "fish", "alt": ["parrotfish"], "ex": "Ikan parrotfish menggigit karang, dan bagian kerasnya keluar sebagai butiran putih halus.", "ev": "It's partly produced by a fish" },
+            { "q": "The main use of sand today is in ____", "key": "building", "alt": ["buildings", "construction", "concrete"], "ex": "Dosen menyatakan alasan utama pentingnya pasir adalah pembangunan, terutama beton.", "ev": "The main answer is building" },
+            { "q": "Desert sand is unsuitable because the grains have been made smooth by the ____", "key": "wind", "ex": "Butir pasir gurun terus diterbangkan angin dan saling bertumbukan hingga bulat dan halus.", "ev": "the grains are blown about by the wind for a very long time" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the lecturer say about countries with large deserts?", "options": [["A", "Some of them have imported sand."], ["B", "They sell sand to other countries."], ["C", "They have developed a new type of concrete."]], "key": "A", "ex": "Karena pasir gurun terlalu halus, negara-negara itu justru membeli pasir dari luar negeri.", "ev": "have actually had to buy sand from overseas" },
+            { "q": "How does the removal of river sand affect farmers near the coast?", "options": [["A", "Their fields are covered by sand."], ["B", "Their crops are harmed by salt water."], ["C", "Their bridges are closed for repair."]], "key": "B", "ex": "Sungai yang lebih dalam membuat air asin masuk ke daratan dan merusak sawah.", "ev": "allows salt water to travel further inland, and this damages the fields where farmers grow rice" },
+            { "q": "What is the disadvantage of making sand from crushed rock?", "options": [["A", "The quality is poor."], ["B", "It can only be used for roads."], ["C", "It uses a great deal of energy."]], "key": "C", "ex": "Mutunya bagus dan sudah dipakai di banyak negara, tetapi butuh banyak energi. Penggunaan untuk jalan disebut untuk beton bekas.", "ev": "the quality is good, but it needs a lot of energy" },
+            { "q": "Which solution does the lecturer think is best?", "options": [["A", "recycling old concrete"], ["B", "making buildings last longer"], ["C", "using ash from burned rubbish"]], "key": "B", "ex": "Menurut pendapat pribadinya, langkah paling berguna adalah merawat bangunan yang ada agar lebih awet; dua pilihan lain hanya disebut 'dapat membantu'.", "ev": "look after the buildings we already have, so that they last longer" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Great Journeys of Birds",
+      "topic": "science",
+      "paragraphs": [
+        "Every autumn, the swallows of northern Europe disappear, and every spring they come back. Today even small children know where they have been, but for most of history it was a puzzle. The Greek thinker Aristotle believed that some birds hid in holes for the winter, and as late as the sixteenth century a Swedish writer described fishermen pulling sleeping swallows out of icy lakes in their nets. In the following century, an English minister suggested that birds flew to the Moon. We may smile at this, but at least he had understood that they went somewhere. The idea that an animal weighing no more than a few coins could cross the Sahara Desert would have seemed just as unlikely.",
+        "One of the first pieces of solid evidence arrived in Germany in 1822, in the form of an unlucky white stork. The bird had a wooden spear about eighty centimetres long through its neck, and the spear had clearly been made in central Africa. The stork had survived the attack and had flown all the way back to its summer home, where it was shot. It can still be seen in a museum in the city of Rostock. More systematic study began in 1899, when a Danish teacher, Hans Christian Mortensen, started fixing light metal rings to the legs of starlings. Each ring carried a number and an address, so anyone who found the bird could report where it was. The method was simple and cheap, and it is still used all over the world, although small electronic devices can now follow a bird through every hour of its journey.",
+        "These devices have revealed some astonishing facts. The Arctic tern, which weighs about a hundred grams, breeds in the far north and then travels to the edge of the Antarctic, so that it enjoys two summers a year. It rarely flies in a straight line. Instead, it follows a long curving route that makes use of the winds, and in a single year it may cover more than seventy thousand kilometres. The bar-tailed godwit holds a different record. In 2022, a young bird flew from Alaska to Tasmania, a distance of about thirteen and a half thousand kilometres, in eleven days, without once stopping to rest, eat or drink.",
+        "A flight like this needs careful preparation. In the weeks before it leaves, a godwit eats so much that its weight may double, and nearly all of the increase is fat, which contains more energy per gram than any other food store. Then something even stranger takes place. Its stomach and other digestive organs, which will be useless in the air, become smaller, while its heart and flight muscles grow. In effect, the bird rebuilds its body for the trip and must rebuild it again when it arrives. Many smaller species take a less extreme approach. They travel in short stages, flying at night, when the air is cooler and there are fewer enemies, and feeding during the day.",
+        "How do they find the way? There does not seem to be a single answer. Birds that travel by day can use the position of the Sun, and they appear to correct for its movement by means of an internal clock. In the 1960s, an American scientist placed young songbirds in a planetarium, a building where the night sky is shown on the ceiling, and found that they learned to recognise the part of the sky that does not turn. When he changed the artificial sky, the birds changed direction. Many species can also sense the Earth's magnetic field, which is useful when clouds cover the stars. Older birds do better than young ones, because they remember rivers, coasts and even smells from earlier journeys.",
+        "There is a great deal that can go wrong. Storms push birds out to sea, and brightly lit buildings confuse those that fly at night, so that large numbers die by hitting windows. The most serious danger, however, is the loss of places to rest. A chain of stopping points is only as good as its weakest link. On the coast of the Yellow Sea, between China and the Korean peninsula, huge areas of mud where wading birds used to feed have been turned into farmland, ports and factories, and the numbers of several species have fallen sharply. In recent years China has stopped most new projects of this kind, and some of the remaining sites are now officially protected.",
+        "A changing climate brings another problem, which is a question of timing. In parts of Europe, spring now comes earlier than it did, and the caterpillars that many birds feed to their young appear earlier too. Birds that spend the winter nearby can adjust, because they notice the warmer weather. But a bird that is still in West Africa has no way of knowing what is happening in a forest in the Netherlands. It leaves at the usual time, and when it arrives, the best of the food may already have gone. Some species are slowly beginning to travel earlier. Whether they can do so fast enough is a question that nobody can yet answer."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer suggest about the English minister's idea?", "options": [["A", "It was copied from a Swedish writer."], ["B", "It was partly right."], ["C", "It was accepted for many centuries."], ["D", "It was intended as a joke."]], "key": "B", "ex": "Penulis menyatakan setidaknya sang pendeta paham bahwa burung memang pergi ke suatu tempat, jadi sebagian idenya benar.", "ev": "at least he had understood that they went somewhere" },
+            { "q": "Why was the stork found in 1822 important?", "options": [["A", "It was the first stork to be kept in a museum."], ["B", "It showed how strong storks are."], ["C", "It led directly to the use of metal rings."], ["D", "It carried proof of where it had been."]], "key": "D", "ex": "Tombak buatan Afrika tengah di lehernya membuktikan burung itu pernah berada di sana.", "ev": "the spear had clearly been made in central Africa" },
+            { "q": "What does the writer say about the Arctic tern?", "options": [["A", "It takes an indirect route."], ["B", "It flies further without stopping than any other bird."], ["C", "It avoids windy areas."], ["D", "It spends the summer in only one place."]], "key": "A", "ex": "Burung ini jarang terbang lurus, melainkan mengikuti rute melengkung yang memanfaatkan angin. Rekor terbang tanpa henti dimiliki godwit.", "ev": "It rarely flies in a straight line. Instead, it follows a long curving route" },
+            { "q": "What happens to a godwit before a long flight?", "options": [["A", "Its digestive organs become more powerful."], ["B", "It loses fat in order to be lighter."], ["C", "Parts of its body change in size."], ["D", "It learns to sleep during the day."]], "key": "C", "ex": "Organ pencernaan mengecil, sedangkan jantung dan otot terbang membesar. Lemaknya justru bertambah.", "ev": "become smaller, while its heart and flight muscles grow" }
+          ]
+        },
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Birds use only one method to find their way.", "key": "FALSE", "ex": "Tidak ada jawaban tunggal: burung memakai Matahari, bintang, medan magnet, ingatan, dan bau.", "ev": "There does not seem to be a single answer" },
+            { "q": "The planetarium experiment was later repeated with other kinds of bird.", "key": "NOT GIVEN", "ex": "Bacaan hanya menceritakan percobaan dengan burung penyanyi muda; tidak ada informasi tentang pengulangan.", "ev": "placed young songbirds in a planetarium" },
+            { "q": "Experience helps birds to navigate.", "key": "TRUE", "ex": "Burung tua lebih baik karena mengingat sungai, pantai, dan bau dari perjalanan sebelumnya.", "ev": "Older birds do better than young ones, because they remember rivers, coasts and even smells" },
+            { "q": "Storms are the greatest threat to migrating birds.", "key": "FALSE", "ex": "Badai memang berbahaya, tetapi ancaman paling serius adalah hilangnya tempat beristirahat.", "ev": "The most serious danger, however, is the loss of places to rest" },
+            { "q": "The number of new building projects on China's Yellow Sea coast has been reduced.", "key": "TRUE", "ex": "Tiongkok telah menghentikan sebagian besar proyek baru semacam itu.", "ev": "In recent years China has stopped most new projects of this kind" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Migration and the climate",
+          "limit": 1,
+          "items": [
+            { "q": "In parts of Europe, the season of ____ is starting earlier than before.", "key": "spring", "ex": "Musim semi di sebagian Eropa kini datang lebih awal.", "ev": "spring now comes earlier than it did" },
+            { "q": "As a result, the ____ that young birds eat are available sooner.", "key": "caterpillars", "ex": "Ulat yang menjadi makanan anak burung juga muncul lebih awal.", "ev": "the caterpillars that many birds feed to their young appear earlier too" },
+            { "q": "Birds that stay near their summer home in ____ can change their timing when the weather becomes warmer.", "key": "winter", "ex": "Burung yang melewatkan musim dingin di dekat sana merasakan cuaca menghangat sehingga dapat menyesuaikan diri.", "ev": "Birds that spend the winter nearby can adjust, because they notice the warmer weather" },
+            { "q": "Birds coming from West Africa may arrive when the best of the ____ has disappeared.", "key": "food", "ex": "Burung dari Afrika Barat berangkat pada waktu biasa sehingga makanan terbaik mungkin sudah habis saat mereka tiba.", "ev": "when it arrives, the best of the food may already have gone" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Measuring the World: The Story of the Metre",
+      "topic": "science",
+      "paragraphs": [
+        "A traveller crossing France in the 1780s would have needed great patience at every market. A pound of bread in one town was heavier than a pound in the next, and the size of a field might be given in units that were known only in that valley. Some historians believe that there were as many as a quarter of a million different local measures in the country. This was not merely inconvenient. Landowners often collected their rents in grain, and since they also owned the containers in which the grain was measured, a dishonest one could quietly use a larger container. When the king asked his people for their complaints in 1789, many villages demanded one law, one weight and one measure.",
+        "The French Revolution gave scientists the chance to answer this demand. They could simply have taken the units used in Paris and forced everybody to accept them, but they had a more ambitious plan. The new system, they said, should be for all people, for all time, and so it should be based on nature and not on the foot of some dead king. After some discussion, they decided that the unit of length, the metre, would be one ten-millionth of the distance from the North Pole to the Equator. Larger and smaller units would be made by multiplying or dividing by ten, and the unit of weight would come from the weight of a certain quantity of water.",
+        "It was a beautiful idea, but somebody had to measure the Earth. In 1792 two astronomers, Jean-Baptiste Delambre and Pierre Méchain, left Paris in opposite directions to find the exact distance between Dunkirk in the north and Barcelona in the south, from which the rest could be calculated. The work was expected to take about a year. It took seven. France was at war, and two men who climbed church towers with strange instruments were naturally taken for spies. Both were arrested, and they lost months waiting for official papers. Méchain also had a serious accident. Worse still, he discovered that some of his own results did not agree with each other. Instead of reporting this, he kept it secret, and the worry stayed with him until his death.",
+        "The final metre was in fact slightly too short, by about the thickness of two sheets of paper. The main reason was not Méchain's secret problem but the shape of the Earth, which is less regular than the scientists had supposed. By then, however, a bar of platinum of the agreed length had already been made and placed in the national archives in Paris. Nobody wanted to do the whole job again, and so the bar itself, and not the planet, became the true standard.",
+        "Having a system was one thing; persuading people to use it was another. Shopkeepers disliked the new names, which came from Greek and Latin, and customers suspected that they were being cheated. The government even introduced a day of ten hours, each with a hundred minutes, but this proved so unpopular that it was soon dropped. In 1812 Napoleon allowed a number of the old units to return to the shops. Only in 1840 did the metric system become compulsory in France, and by that time children who had learned it at school were old enough to teach their parents.",
+        "Other countries joined for practical reasons. As trade and science crossed more and more borders, a common language of measurement saved time and money. In 1875 seventeen nations signed an agreement in Paris, known as the Metre Convention, which set up an international office to look after the standards. New countries often found the change easier than old ones, since it was a way of making a fresh start. Britain began to change in 1965, but it never quite finished: petrol is sold in litres there, while road signs still show miles. In the United States the metric system has been legal since 1866, and scientists use it every day, but ordinary people do not. This can be expensive. In 1999 a spacecraft was lost near Mars because one team had worked in metric units and another had not.",
+        "Meanwhile, the standards themselves have slowly returned to the original dream. A metal bar can be damaged or stolen, and it changes length a little when the temperature changes. Since 1983 the metre has therefore been defined by the distance that light travels in a tiny fraction of a second. The kilogram had to wait longer. Until 2019 it was still a small metal cylinder, kept under three glass covers in a locked room near Paris, and when it was compared with its official copies, the weights no longer matched perfectly. Now it too is based on a constant of physics. After more than two hundred years, the system at last depends on something that is the same everywhere and that belongs to nobody."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "A difficult and dangerous task"], ["ii", "Standards that no longer rely on objects"], ["iii", "An error that was never corrected"], ["iv", "Confusion and unfairness in daily life"], ["v", "Why scientists rejected the decimal system"], ["vi", "Slow acceptance by the public"], ["vii", "A plan based on the natural world"], ["viii", "International cooperation, with some exceptions"], ["ix", "The high cost of making a platinum bar"]],
+          "items": [
+            { "q": "Paragraph A", "key": "iv", "ex": "Paragraf A menggambarkan ukuran yang berbeda-beda di tiap kota dan tuan tanah yang curang.", "ev": "a dishonest one could quietly use a larger container" },
+            { "q": "Paragraph B", "key": "vii", "ex": "Ilmuwan ingin sistem yang bertumpu pada alam, yaitu jarak Kutub Utara ke Khatulistiwa.", "ev": "it should be based on nature and not on the foot of some dead king" },
+            { "q": "Paragraph C", "key": "i", "ex": "Pengukuran memakan tujuh tahun; kedua astronom ditangkap dan Méchain mengalami kecelakaan. Judul iii cocok untuk paragraf D, tempat kesalahan dibiarkan.", "ev": "Both were arrested, and they lost months waiting for official papers" },
+            { "q": "Paragraph D", "key": "iii", "ex": "Meter sedikit terlalu pendek, tetapi tidak ada yang mau mengulang sehingga kesalahan itu dibiarkan. Biaya batang platina (ix) tidak dibahas.", "ev": "Nobody wanted to do the whole job again" },
+            { "q": "Paragraph E", "key": "vi", "ex": "Pedagang dan pembeli enggan memakai sistem baru; baru pada 1840 sistem itu wajib.", "ev": "persuading people to use it was another" },
+            { "q": "Paragraph F", "key": "viii", "ex": "Tujuh belas negara menandatangani perjanjian, sementara Inggris dan Amerika Serikat belum sepenuhnya beralih.", "ev": "In 1875 seventeen nations signed an agreement in Paris" },
+            { "q": "Paragraph G", "key": "ii", "ex": "Meter dan kilogram kini didefinisikan lewat cahaya dan tetapan fisika, bukan benda logam.", "ev": "Now it too is based on a constant of physics" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What did landowners often receive from farmers as rent?", "key": "grain", "ex": "Tuan tanah sering memungut sewa dalam bentuk biji-bijian.", "ev": "Landowners often collected their rents in grain" },
+            { "q": "What substance was used to define the unit of weight?", "key": "water", "ex": "Satuan berat diambil dari berat sejumlah air tertentu. Platina adalah bahan batang meter.", "ev": "the unit of weight would come from the weight of a certain quantity of water" },
+            { "q": "What did people think Delambre and Méchain were?", "key": "spies", "ex": "Karena memanjat menara gereja dengan alat aneh di masa perang, mereka dikira mata-mata.", "ev": "were naturally taken for spies" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The metric system after the Revolution",
+          "limit": 1,
+          "items": [
+            { "q": "An attempt to divide the ____ into ten hours was quickly abandoned", "key": "day", "ex": "Pemerintah memperkenalkan hari sepuluh jam, tetapi segera dibatalkan karena tidak disukai.", "ev": "The government even introduced a day of ten hours" },
+            { "q": "In Britain, distances on ____ signs are not metric", "key": "road", "ex": "Rambu jalan di Inggris masih memakai mil, sedangkan bensin dijual dalam liter.", "ev": "road signs still show miles" },
+            { "q": "The metre is now defined by means of ____", "key": "light", "ex": "Sejak 1983 meter didefinisikan dari jarak tempuh cahaya dalam sepersekian detik.", "ev": "defined by the distance that light travels in a tiny fraction of a second" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why We Talk About Other People",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Hardly anybody admits to being a gossip. Religious books warn against it, managers try to forbid it, and in earlier centuries women in some European towns could be punished in public for it. Yet if you sit in any café and listen for ten minutes, you will probably hear people discussing somebody who is not there. When a habit is condemned everywhere and practised everywhere, it is worth asking whether we have misunderstood it. My view is that gossip is one of the tools that make life in groups possible, although, like most tools, it can also be used as a weapon.",
+        "The word itself has an innocent past. In Old English, a godsibb was a godparent, a close friend of the family who was present at the birth or baptism of a child. By the time of Shakespeare, a gossip was a companion with whom one talked freely. Only later did the word come to mean the talk rather than the talker, and take on its unpleasant flavour. It is probably no accident that this happened to a word connected with women's friendships. Men, it was said, discussed the news; women gossiped. Modern research gives little support to this distinction. When people's conversations are recorded, men and women turn out to spend similar amounts of time talking about others.",
+        "Recordings of this kind contain another surprise. Researchers who asked volunteers to carry small recording devices through an ordinary day found that most gossip was neither kind nor cruel. It was simply dull: a cousin had moved house, a neighbour was looking for a job. Spiteful remarks did occur, and they were more common than praise, but both were far outnumbered by neutral information. We remember the poisonous comment and forget the hundred harmless ones, and this gives gossip a worse name than it deserves.",
+        "Why, then, do we do it? The British anthropologist Robin Dunbar has offered an influential answer. Monkeys and apes keep their friendships in good order by grooming, that is, by picking through each other's fur for hours each day. This works well in a small group, but it can be done with only one partner at a time. As human groups grew larger, Dunbar argues, there were not enough hours in the day, and talking took over the role of grooming, because a speaker can reach several listeners at once and can use his or her hands for something else. The theory is difficult to prove, since conversations leave no fossils, but it fits what we can observe. When two people exchange news about a third, they learn something, but they also show that they trust each other.",
+        "There is a second function, and in my opinion it is the more important one. In any group there are people who take more than they give: the colleague who never shares the work, the neighbour who borrows tools and does not return them. To fight such people openly is risky. To tell others about them costs almost nothing. In laboratory games in which players can either share money or keep it for themselves, people become noticeably more generous when they know that the next group of players will hear about their behaviour. No police officer is needed. The mere possibility of being talked about is enough.",
+        "Critics will reply that this makes gossip sound far too noble, and they have a point. The system works only if the information is true and if the person concerned has some chance to answer. In a village of two hundred people, both conditions were often met, since everyone knew the speaker as well as the victim, and a liar soon lost the trust of his neighbours. But even there, gossip could be merciless towards anyone who was simply different: the woman who lived alone, the family with the wrong religion. A tool that punishes selfishness can equally well punish originality, and we should not feel too nostalgic about the watchful eyes of the past.",
+        "On the internet, the old protections have almost disappeared. A rumour can reach a million strangers who know neither the person who started it nor the person it is about. Nobody who passes it on expects to meet the victim in the street next morning, and a false story remains available for years after it has been corrected. We still have the instincts of villagers, but we are using them in a place where the village has no walls. It would be a mistake, I think, to conclude that gossip has become more wicked. It is the setting that has changed, not the human heart.",
+        "What should we do about it? To forbid gossip is useless, and a workplace where it is banned usually produces more of it, since silence from the managers leaves a gap that rumours are quick to fill. A better approach is to apply a few simple tests before we open our mouths. Do I know that this is true? Would I say it if the person walked in? Does the listener need to know it? Talk that passes all three may well be a service to the community. Talk that fails them all is what the preachers were complaining about, and on that point, at least, they were right."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information? Write the correct letter, A–H.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"], ["H", "Paragraph H"]],
+          "items": [
+            { "q": "an explanation of how the meaning of a word changed", "key": "B", "ex": "Paragraf B menelusuri kata godsibb (wali baptis) sampai menjadi 'gosip' yang bernada buruk.", "ev": "Only later did the word come to mean the talk rather than the talker" },
+            { "q": "questions that people should ask themselves before speaking", "key": "H", "ex": "Paragraf H memberi tiga ujian: benar atau tidak, berani diucapkan di depannya atau tidak, perlu atau tidak.", "ev": "Do I know that this is true? Would I say it if the person walked in?" },
+            { "q": "a comparison between human conversation and animal behaviour", "key": "D", "ex": "Paragraf D membandingkan percakapan dengan kebiasaan monyet dan kera saling merawat bulu.", "ev": "talking took over the role of grooming" },
+            { "q": "examples of people who were treated badly for not being like others", "key": "F", "ex": "Paragraf F menyebut wanita yang tinggal sendiri dan keluarga dengan agama 'yang salah'. Perempuan di paragraf A dihukum karena bergosip, bukan karena berbeda.", "ev": "gossip could be merciless towards anyone who was simply different" },
+            { "q": "evidence that people behave better if others may learn of their actions", "key": "E", "ex": "Dalam permainan laboratorium di paragraf E, orang lebih murah hati bila perilakunya akan diketahui kelompok berikutnya.", "ev": "people become noticeably more generous when they know that the next group of players will hear about their behaviour" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Women gossip considerably more than men do.", "key": "NO", "ex": "Penelitian modern hampir tidak mendukung pembedaan itu; waktu yang dihabiskan pria dan wanita serupa.", "ev": "men and women turn out to spend similar amounts of time talking about others" },
+            { "q": "Gossip has a worse reputation than it should have.", "key": "YES", "ex": "Kita mengingat komentar jahat dan melupakan yang tidak berbahaya, sehingga nama gosip lebih buruk daripada semestinya.", "ev": "this gives gossip a worse name than it deserves" },
+            { "q": "Dunbar's theory is no longer accepted by most scientists.", "key": "NOT GIVEN", "ex": "Penulis hanya menyebut teori itu berpengaruh dan sulit dibuktikan; pendapat mayoritas ilmuwan saat ini tidak disebut.", "ev": "The theory is difficult to prove, since conversations leave no fossils" },
+            { "q": "The internet has made people's intentions more evil than before.", "key": "NO", "ex": "Menurut penulis yang berubah adalah lingkungannya, bukan hati manusia.", "ev": "It is the setting that has changed, not the human heart" },
+            { "q": "Banning gossip at work is likely to be unsuccessful.", "key": "YES", "ex": "Tempat kerja yang melarang gosip biasanya justru menghasilkan lebih banyak gosip.", "ev": "a workplace where it is banned usually produces more of it" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Gossip in the village and online",
+          "limit": 1,
+          "items": [
+            { "q": "Gossip can be useful if the information is ____ and the person being discussed is able to reply.", "key": "true", "ex": "Sistem ini hanya bekerja bila informasinya benar dan orangnya punya kesempatan menjawab.", "ev": "The system works only if the information is true" },
+            { "q": "In a small village, a ____ was quickly discovered and was no longer trusted by others.", "key": "liar", "ex": "Di desa kecil, seorang pembohong segera kehilangan kepercayaan tetangganya.", "ev": "a liar soon lost the trust of his neighbours" },
+            { "q": "On the internet, by contrast, stories are spread among ____ who have no connection with the people involved.", "key": "strangers", "ex": "Rumor dapat mencapai sejuta orang asing yang tidak mengenal penyebar maupun korbannya.", "ev": "A rumour can reach a million strangers who know neither the person who started it nor the person it is about" },
+            { "q": "Even when a story has been ____, people can still find the original version for a long time.", "key": "corrected", "ex": "Cerita palsu tetap tersedia bertahun-tahun setelah dikoreksi.", "ev": "a false story remains available for years after it has been corrected" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Birth rates in three countries",
+      "prompt": "The line graph below shows the birth rate in Japan, Mexico and Sweden between 1970 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "line",
+        "title": "Birth rate, 1970–2020",
+        "unit": "births per 1,000 people",
+        "categories": ["1970", "1980", "1990", "2000", "2010", "2020"],
+        "series": [
+          { "name": "Japan", "values": [19, 14, 10, 9, 9, 7] },
+          { "name": "Mexico", "values": [44, 35, 28, 24, 19, 16] },
+          { "name": "Sweden", "values": [14, 12, 15, 10, 12, 11] }
+        ]
+      },
+      "sampleAnswer": "The line graph shows how many babies were born per 1,000 people in Japan, Mexico and Sweden over a fifty-year period from 1970 to 2020.\n\nOverall, the birth rate fell in all three countries, but the decline was much greater in Mexico and Japan than in Sweden. In spite of its steep fall, Mexico had the highest rate throughout the period.\n\nIn 1970, there were 44 births per 1,000 people in Mexico, more than twice the figure for Japan (19) and over three times that for Sweden (14). The Mexican rate then dropped in every decade, reaching 28 in 1990 and only 16 in 2020, so the gap between the three countries became far narrower.\n\nJapan also experienced a clear downward trend. Its rate almost halved between 1970 and 1990, from 19 to 10, and after remaining at 9 in 2000 and 2010, it ended the period at 7, the lowest figure on the graph.\n\nSweden followed a less regular pattern. The rate rose to a peak of 15 in 1990, when it overtook Japan's, then fell to 10 in 2000. After that it changed little, finishing at 11, just three below its starting point.",
+      "sampleNotes": "Task Achievement: overview menyebut penurunan umum dan posisi Mexico yang selalu tertinggi; angka yang dikutip cocok dengan grafik. Coherence: satu paragraf per negara dengan pembanding di awal. Lexical Resource: variasi tren ('steep fall', 'almost halved', 'peak', 'overtook'). Grammar: kalimat kompleks ('when it overtook Japan's', 'so the gap became far narrower') akurat. Angka grafik dibulatkan dan disederhanakan untuk latihan."
+    },
+    "task2": {
+      "title": "Unhappiness at work",
+      "essayType": "Two-part question",
+      "prompt": "Many people today say that they are not satisfied with their jobs.\n\nWhy do so many people feel this way? What can employers do to make their workers happier?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Most adults spend a large part of their lives at work, so it is worrying that many of them do not enjoy it. In my opinion, this unhappiness has more to do with the way people are treated than with the work itself, and there is a lot that employers can do about it.\n\nThere are two main reasons for the problem. The first is a lack of control. In many offices, shops and factories, workers are told exactly what to do and how fast to do it, and their opinions are rarely asked for. Even a well-paid job becomes frustrating when a person has no influence over it. The second reason is that work has spread into private life. Because of mobile phones, employees are often expected to answer messages in the evening or at weekends, which leaves them tired and makes them feel that they are never really free. Low pay adds to these feelings, particularly in cities where rents rise faster than wages.\n\nEmployers can improve the situation in several ways. The most effective, I believe, is to give workers more say in how their tasks are organised. A nurse or a mechanic usually knows better than a manager how time is being wasted. Companies should also respect people's free time by setting clear rules about when messages may be sent. Finally, small signs of appreciation matter. A cousin of mine left a good position in a bank because nobody had thanked her for anything in three years, and she is now much happier in a smaller firm where her manager notices what she does.\n\nTo sum up, people become dissatisfied when they have little control, not enough rest and little recognition. None of these problems is easy to solve completely, but employers who listen to their staff and treat them as adults will usually find that they work better as well as feel better.",
+      "sampleNotes": "Task Response: kedua pertanyaan (sebab dan solusi) dijawab seimbang dan tiap gagasan dikembangkan dengan contoh. Coherence & Cohesion: struktur sebab–solusi jelas dan solusi terhubung kembali ke sebab. Lexical Resource: 'lack of control', 'have more say in', 'recognition', 'appreciation' alami dan tepat. Grammatical Range: klausa relatif, sebab-akibat, dan pasif digunakan dengan akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your hometown", "questions": ["Where is your hometown?", "What do you like most about it?", "Is it a good place for young people?", "Has it changed much since you were a child?"] },
+        { "topic": "Taking photographs", "questions": ["Do you often take photographs?", "What do you like to photograph?", "Do you prefer to be in the picture or behind the camera?", "Do you ever print your photos?"] },
+        { "topic": "Birds and animals", "questions": ["Do you often see birds where you live?", "Is there an animal that you find especially interesting?", "Did you have a pet when you were a child?", "Do people in your country like watching wild animals?"] }
+      ],
+      "modelAnswer": "What do you like most about your hometown? — Probably the food. There's a street near the river where you can eat really well for almost nothing, and it's open until midnight. I always go there on the first evening when I visit my parents.\n\nDo you often take photographs? — All the time, but mostly of silly things, like my lunch or a funny sign in the street. I hardly ever take pictures of people, because my friends always complain that they look terrible.\n\nDo you ever print your photos? — Very rarely, which is a pity. My grandmother has albums going back sixty years, and I love looking through them. I've got thousands of pictures on my phone, and I don't think I've looked at most of them twice."
+    },
+    "part2": {
+      "promptText": "Describe a time when you helped someone.",
+      "points": ["who you helped", "what the situation was", "how you helped this person", "and explain how you felt about it afterwards"],
+      "modelAnswer": "I'd like to describe a time last year when I helped my neighbour, Mr Harris, who's a man in his seventies living on the ground floor of our building.\n\nI didn't know him very well at that point. We used to say good morning, and that was about it. Then one evening I came home from work and found him standing outside his door, looking quite upset. His daughter had moved to Canada, and she'd sent him a tablet so that they could make video calls. He'd been trying to use it for two days, and he'd managed to lock himself out completely.\n\nSo I went in and had a look. The technical part was easy, to be honest. It took me about ten minutes to reset the password. But then I realised that if I just fixed it and left, he'd be in the same trouble the following week. So I made us some tea, and I wrote down every step on a piece of paper in big letters, with little drawings of the buttons. Then I made him do it himself, three or four times, until he was sure of it.\n\nThe best part came at the end, when we called his daughter. She answered straight away, and she had her baby with her. It was the first time he'd seen his granddaughter's face move, and he couldn't speak for a moment. I tried to leave them alone, but he insisted on introducing me.\n\nI felt really happy afterwards, and a little ashamed too, because I'd lived above him for three years and never once asked if he needed anything. Since then I've dropped in most Sundays. He's taught me to play chess, so honestly, I think I've got more out of it than he has."
+    },
+    "part3": {
+      "topic": "Helping others and volunteering",
+      "questions": ["In what ways do people usually help their neighbours in your country?", "Why do some people choose to do voluntary work?", "Should schools require students to do voluntary work?", "Do you think people are less willing to help strangers than they were in the past?", "Is it better to give money to a charity or to give your time?", "Should helping people in need be the job of the government rather than of volunteers?"],
+      "modelAnswer": "Should schools require students to do voluntary work? — I can see arguments on both sides. If it's compulsory, you can hardly call it voluntary, and some teenagers will just do the minimum to get a signature. But on the other hand, a lot of young people would never try it by themselves, simply because they don't know what's out there. I had to help at an old people's home when I was sixteen, and I complained about it for weeks, but I ended up staying for a year. So I'd say schools should require a short period, and let students choose what they do.\n\nIs it better to give money to a charity or to give your time? — It depends on what's needed, I suppose. After an earthquake, for example, a hundred untrained volunteers might just get in the way, so sending money is much more useful. But there are other problems that money can't really solve, like loneliness. An older person who has nobody to talk to doesn't need a cheque. They need someone to sit down with them for an hour. If you're able to do both, that's obviously ideal."
+    }
+  }
+}

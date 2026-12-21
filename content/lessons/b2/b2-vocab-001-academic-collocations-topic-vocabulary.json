@@ -165,8 +165,9 @@
         "instructions": "Isi dengan satu kata kerja."
       },
       "answerKey": "raise",
+      "acceptedAnswers": ["increase", "build", "promote"],
       "wordLimit": 1,
-      "explanation": "Collocation: raise awareness of something (meningkatkan kesadaran).",
+      "explanation": "Collocation yang paling lazim: raise awareness of something (meningkatkan kesadaran). 'Increase', 'build', dan 'promote' awareness juga alami sehingga diterima, tetapi 'rise awareness' salah karena 'rise' tidak bisa diikuti objek.",
       "topics": ["environment", "media"],
       "estimatedSeconds": 25
     },
@@ -225,11 +226,11 @@
       "options": [
         { "id": "A", "text": "speed" },
         { "id": "B", "text": "pace" },
-        { "id": "C", "text": "step" },
+        { "id": "C", "text": "track" },
         { "id": "D", "text": "rhythm" }
       ],
       "answerKey": "B",
-      "explanation": "Collocation tetap: keep pace with (mengikuti perkembangan).",
+      "explanation": "Collocation tetap: keep pace with (mengikuti perkembangan). 'Track' menjebak karena 'keep track' juga ada, tetapi pasangannya 'of' dan artinya memantau. 'Speed' dan 'rhythm' tidak lazim dalam pola 'keep … with' ini.",
       "topics": ["technology", "government-law"],
       "estimatedSeconds": 25
     },
@@ -246,6 +247,53 @@
       "explanation": "Word family: sustain → sustainable (adj) → sustainability (noun) → sustainably (adv). Sebelum 'ways' (noun) butuh adjective.",
       "topics": ["environment"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "B2-VOCAB-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "In which sentence are ALL the collocations natural?"
+      },
+      "options": [
+        { "id": "A", "text": "Overfishing depletes natural resources and poses a threat to coastal communities." },
+        { "id": "B", "text": "Overfishing depletes natural resources and gives a threat to coastal communities." },
+        { "id": "C", "text": "Overfishing makes empty natural resources and poses a threat to coastal communities." },
+        { "id": "D", "text": "Overfishing depletes natural resources and does a threat for coastal communities." }
+      ],
+      "answerKey": "A",
+      "explanation": "Dua collocation yang benar: deplete natural resources dan pose a threat to + noun. B memakai 'gives a threat' (terjemahan 'memberi ancaman'), C memakai 'makes empty', dan D salah pada kata kerja ('does') sekaligus preposisinya ('for').",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-VOCAB-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Fishing brings quick profits to the island, but scientists doubt the long-term ____ (SUSTAIN) of the industry.",
+        "instructions": "Ubah kata dalam kurung menjadi kata benda yang tepat."
+      },
+      "answerKey": "sustainability",
+      "wordLimit": 1,
+      "explanation": "Setelah adjective 'long-term' dan sebelum 'of' dibutuhkan noun → 'sustainability' (keberlanjutan). 'Sustainable' adalah adjective, jadi hanya cocok dalam pola seperti 'a sustainable industry'.",
+      "topics": ["environment", "economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-VOCAB-001-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Scholarships can help ____ the gap between rich and poor students.",
+        "instructions": "Isi dengan satu kata kerja yang membentuk collocation dengan 'the gap'."
+      },
+      "answerKey": "bridge",
+      "acceptedAnswers": ["close", "narrow", "reduce"],
+      "wordLimit": 1,
+      "explanation": "Collocation: bridge the gap between A and B (menjembatani kesenjangan). 'Close', 'narrow', dan 'reduce' the gap juga alami sehingga diterima. 'Connect the gap' salah: yang dihubungkan adalah kedua sisinya, bukan kesenjangannya.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
     }
   ]
 }

@@ -248,6 +248,59 @@
       "wordLimit": 1,
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-LIST-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "You enter the park at the south gate, facing north. Read the transcript. Where is the picnic area in relation to the pond?",
+        "context": "Guide: Walk straight ahead until you reach the pond, then turn right and follow that path to the end. You'll see the picnic area on your left-hand side."
+      },
+      "options": [
+        { "id": "A", "text": "north-west of the pond" },
+        { "id": "B", "text": "south-east of the pond" },
+        { "id": "C", "text": "north-east of the pond" },
+        { "id": "D", "text": "south-west of the pond" }
+      ],
+      "answerKey": "C",
+      "explanation": "Dari gerbang selatan Anda menghadap utara. Belok kanan di kolam berarti berjalan ke timur, dan sisi kiri orang yang menghadap timur adalah utara → timur laut. B adalah jebakan bagi yang tertukar kiri/kanan setelah berbelok.",
+      "topics": ["cities-housing", "travel-tourism"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-LIST-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript and label the diagram: The ____ is fixed to the side of the storage tank.",
+        "context": "Speaker: The panel on the roof heats the water, which then flows down a pipe into the storage tank in the basement. A small pump, attached to the tank on one side, sends the hot water up to the taps.",
+        "instructions": "Tulis SATU kata."
+      },
+      "answerKey": "pump",
+      "wordLimit": 1,
+      "explanation": "'Attached to the tank on one side' = 'fixed to the side of the tank', dan yang dijelaskan adalah pump. 'Pipe' menjebak karena juga berhubungan dengan tank, tetapi fungsinya mengalirkan air dari panel.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-LIST-002-Q10",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the transcript. Which comment matches the student's opinion of the city website?",
+        "context": "Student: I looked at the city council's website for population data. The figures are up to date, I'll give them that, but they cover the whole province, and I only needed one district."
+      },
+      "options": [
+        { "id": "A", "text": "not specific enough" },
+        { "id": "B", "text": "out of date" },
+        { "id": "C", "text": "hard to access" },
+        { "id": "D", "text": "exactly what was needed" }
+      ],
+      "answerKey": "A",
+      "explanation": "Datanya mencakup seluruh provinsi padahal ia hanya butuh satu distrik → not specific enough (terlalu umum). B bertentangan dengan 'up to date'. D menjebak jika Anda berhenti mendengar sebelum 'but'.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 50
     }
   ]
 }

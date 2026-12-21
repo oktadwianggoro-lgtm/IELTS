@@ -245,6 +245,52 @@
       "explanation": "'Work-life balance' = keseimbangan antara pekerjaan dan kehidupan pribadi. 'Job security' = kepastian tidak kehilangan pekerjaan.",
       "topics": ["workplace"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-VOCAB-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite in a more formal style: \"The police found out why the crime rate was going up.\"",
+        "instructions": "Ganti kedua phrasal verb dengan bentuk yang tepat dari DISCOVER dan RISE. Jangan ubah kata lain."
+      },
+      "answerKey": "The police discovered why the crime rate was rising.",
+      "explanation": "'Found out' → 'discovered' (past simple) dan 'was going up' → 'was rising' (past continuous): padanan formal harus mengikuti tense aslinya. Jangan tertukar dengan 'raising', yang membutuhkan objek (raise taxes).",
+      "topics": ["government-law"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B1-VOCAB-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The city plans to ____ heavy fines on companies that dump waste in the river.",
+        "instructions": "Isi dengan satu kata kerja yang membentuk collocation dengan 'fines on'."
+      },
+      "answerKey": "impose",
+      "acceptedAnswers": ["levy"],
+      "wordLimit": 1,
+      "explanation": "Collocation: impose a fine on someone (menjatuhkan denda). 'Give' tidak cocok dengan pola 'fines on', dan 'commit' berpasangan dengan crime, bukan fine.",
+      "topics": ["environment", "government-law"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "B1-VOCAB-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "You are writing a semi-formal letter to Mrs Lee, a neighbour you know a little. Which request has the right register?"
+      },
+      "options": [
+        { "id": "A", "text": "I was wondering if you could feed my cat while I'm away next week." },
+        { "id": "B", "text": "Feed my cat next week, OK?" },
+        { "id": "C", "text": "I hereby request that you undertake the feeding of my cat." },
+        { "id": "D", "text": "Cat duty next week, please! You're the best!" }
+      ],
+      "answerKey": "A",
+      "explanation": "A sopan dan tidak langsung ('I was wondering if you could'), tetapi tetap hangat dengan kontraksi ringan → semi-formal. B berupa perintah, C terlalu kaku seperti dokumen hukum, dan D cocok untuk sahabat, bukan kenalan.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
     }
   ]
 }

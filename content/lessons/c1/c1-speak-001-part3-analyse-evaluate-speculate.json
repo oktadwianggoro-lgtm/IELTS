@@ -196,7 +196,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "I'd say the price is the main barrier. That ____, I suspect cultural habits also play a part.",
-        "instructions": "Isi dengan satu kata untuk menambahkan nuansa/kontras."
+        "instructions": "Isi dengan satu kata kerja bentuk V3 sehingga menjadi ungkapan tetap untuk menambahkan nuansa/kontras."
       },
       "answerKey": "said",
       "explanation": "'That said,' adalah penanda kontras alami di Speaking untuk menambahkan sudut pandang lain setelah poin utama.",
@@ -236,6 +236,61 @@
       "explanation": "B memakai bahasa spekulatif yang bervariasi ('I'd imagine', 'there's a good chance', 'could'), membatasi klaim ('some aspects', 'like marking'), dan menambahkan nuansa. A terlalu absolut; C menumpuk hedge sehingga terdengar ragu, bukan presisi; D salah gramatika ('will' di klausa 'if' dicampur dengan 'would').",
       "topics": ["technology"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-SPEAK-001-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Parking is free in the city centre, so people drive there.\nMake this hypothetical. Begin: If parking weren't free …",
+        "instructions": "Tulis kalimat lengkap dengan second conditional."
+      },
+      "answerKey": "If parking weren't free in the city centre, people wouldn't drive there.",
+      "acceptedAnswers": [
+        "If parking weren't free in the city centre, people would not drive there.",
+        "If parking weren't free in the city centre people wouldn't drive there.",
+        "If parking weren't free in the city centre, fewer people would drive there.",
+        "If parking weren't free in the city centre, people wouldn't drive there so much."
+      ],
+      "explanation": "Situasinya nyata sekarang, jadi kebalikannya memakai second conditional: If + past (weren't) + would. Kedua klausa berubah arah: 'is' menjadi 'weren't' dan 'drive' menjadi 'wouldn't drive'. 'Won't' salah karena mencampur kondisi nyata dan hipotetis.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-SPEAK-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence best develops this answer by explaining HOW the cause works?",
+        "context": "Candidate: 'I think people move house less often than they used to, mainly because of the cost.'"
+      },
+      "options": [
+        { "id": "A", "text": "Another reason is that people get on with their neighbours." },
+        { "id": "B", "text": "My parents have lived in the same house for twenty years." },
+        { "id": "C", "text": "It's a very big problem in my country nowadays." },
+        { "id": "D", "text": "Once you add up taxes, agents' fees and higher loan payments, staying put makes more sense, even if the house no longer suits you." }
+      ],
+      "answerKey": "D",
+      "explanation": "D menjelaskan mekanisme: biaya apa saja yang muncul dan bagaimana biaya itu mengubah keputusan orang. A melompat ke alasan baru sebelum alasan pertama dikembangkan, B kembali ke level pribadi, dan C hanya mengulang tanpa isi.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "C1-SPEAK-001-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "There is a good chance that cash will have disappeared by 2050.\nRewrite using 'might well'.",
+        "instructions": "Tulis kalimat lengkap dengan makna yang sama."
+      },
+      "answerKey": "Cash might well have disappeared by 2050.",
+      "acceptedAnswers": [
+        "By 2050, cash might well have disappeared.",
+        "By 2050 cash might well have disappeared."
+      ],
+      "explanation": "'Might well' berarti 'cukup mungkin', setara dengan 'there is a good chance'. Karena 'will have disappeared' menunjuk pada hal yang sudah selesai sebelum 2050, bentuknya menjadi 'might well have + V3'. 'Might well disappeared' salah karena 'have' hilang.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 55
     }
   ]
 }

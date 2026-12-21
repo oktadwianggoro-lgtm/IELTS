@@ -273,6 +273,70 @@
       "explanation": "Heading meringkas ide utama seluruh paragraf. Heading yang hanya cocok untuk satu detail adalah jebakan.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-READ-002-Q8",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph A.",
+        "context": "REPAIR CAFÉS\nA. When a toaster or a lamp stops working, most people throw it away. Repairs often cost more than a new product, and spare parts can be difficult to find. Manufacturers, meanwhile, tend to glue their products shut, so opening them at home is almost impossible.\nB. Repair cafés offer a different path. Volunteers bring tools to a library or community hall, and visitors learn to mend their own belongings for free. In the town of Harlow Bridge, one monthly event saved more than 300 items in its first year.\nC. The movement, however, has its limits. Most volunteers are retired, and few younger people have time to replace them. Organisers in several towns admit that they may have to hold fewer sessions.",
+        "instructions": "Pilih heading i-v."
+      },
+      "options": [
+        { "id": "i", "text": "The rising price of electrical goods" },
+        { "id": "ii", "text": "Reasons why few broken items are mended" },
+        { "id": "iii", "text": "Learning to fix things together" },
+        { "id": "iv", "text": "Doubts about the future of the idea" },
+        { "id": "v", "text": "How to open a broken product safely" }
+      ],
+      "answerKey": "ii",
+      "explanation": "Biaya perbaikan, suku cadang yang sulit dicari, dan produk yang dilem adalah tiga ALASAN mengapa barang rusak jarang diperbaiki → heading ii. Heading i dan v masing-masing hanya menyentuh satu detail (harga, membuka produk) dan isinya pun tidak sesuai teks.",
+      "evidence": "Paragraf A: 'Repairs often cost more than a new product, and spare parts can be difficult to find.'",
+      "topics": ["environment"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B1-READ-002-Q9",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Choose the correct heading for Paragraph C.",
+        "context": "REPAIR CAFÉS\nA. When a toaster or a lamp stops working, most people throw it away. Repairs often cost more than a new product, and spare parts can be difficult to find. Manufacturers, meanwhile, tend to glue their products shut, so opening them at home is almost impossible.\nB. Repair cafés offer a different path. Volunteers bring tools to a library or community hall, and visitors learn to mend their own belongings for free. In the town of Harlow Bridge, one monthly event saved more than 300 items in its first year.\nC. The movement, however, has its limits. Most volunteers are retired, and few younger people have time to replace them. Organisers in several towns admit that they may have to hold fewer sessions.",
+        "instructions": "Pilih heading i-v."
+      },
+      "options": [
+        { "id": "i", "text": "The rising price of electrical goods" },
+        { "id": "ii", "text": "Reasons why few broken items are mended" },
+        { "id": "iii", "text": "Learning to fix things together" },
+        { "id": "iv", "text": "Doubts about the future of the idea" },
+        { "id": "v", "text": "How to open a broken product safely" }
+      ],
+      "answerKey": "iv",
+      "explanation": "Paragraf C membahas keterbatasan: relawan sulit digantikan dan jumlah sesi mungkin berkurang → keraguan tentang masa depan (iv). Heading iii cocok untuk paragraf B, bukan C, walaupun keduanya menyebut volunteers.",
+      "evidence": "Paragraf C: 'Organisers in several towns admit that they may have to hold fewer sessions.'",
+      "topics": ["environment"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B1-READ-002-Q10",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph (A-C) contains a figure showing the success of a local project?",
+        "context": "REPAIR CAFÉS\nA. When a toaster or a lamp stops working, most people throw it away. Repairs often cost more than a new product, and spare parts can be difficult to find. Manufacturers, meanwhile, tend to glue their products shut, so opening them at home is almost impossible.\nB. Repair cafés offer a different path. Volunteers bring tools to a library or community hall, and visitors learn to mend their own belongings for free. In the town of Harlow Bridge, one monthly event saved more than 300 items in its first year.\nC. The movement, however, has its limits. Most volunteers are retired, and few younger people have time to replace them. Organisers in several towns admit that they may have to hold fewer sessions.",
+        "instructions": "Pilih huruf paragraf."
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" }
+      ],
+      "answerKey": "B",
+      "explanation": "Soal meminta ANGKA tentang keberhasilan proyek lokal: 'saved more than 300 items in its first year' di Harlow Bridge. Paragraf C menyebut 'several towns', tetapi tanpa angka dan justru tentang masalah.",
+      "evidence": "Paragraf B: 'one monthly event saved more than 300 items in its first year'",
+      "topics": ["environment"],
+      "estimatedSeconds": 55
     }
   ]
 }

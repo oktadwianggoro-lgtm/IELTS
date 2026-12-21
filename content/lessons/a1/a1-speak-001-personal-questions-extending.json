@@ -221,7 +221,7 @@
       "type": "GAP_FILL",
       "difficulty": 2,
       "prompt": {
-        "text": "Q: Did you go anywhere last weekend? A: Yes, I ____. I ____ to my grandmother's house.",
+        "text": "Q: Did you go anywhere last weekend? A: Yes, I ____. I ____ (go) to my grandmother's house.",
         "instructions": "Isi dua kata, dipisahkan koma (mis. do, go)."
       },
       "answerKey": "did, went",
@@ -344,6 +344,56 @@
         "test-strategy"
       ],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-SPEAK-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which is the best Part 1 answer to \"Did you cook last weekend?\"" },
+      "options": [
+        { "id": "A", "text": "Yes, I do. I cook because it's fun." },
+        { "id": "B", "text": "Yes, I was. I cook noodles for my sister." },
+        { "id": "C", "text": "Yes, I cooked." },
+        { "id": "D", "text": "No, I didn't. I was tired, so I ordered some noodles." }
+      ],
+      "answerKey": "D",
+      "explanation": "D memakai kata bantu yang sama dengan pertanyaan ('No, I didn't'), tetap di past simple ('was', 'ordered'), dan memberi alasan. A memakai present tense, B memakai 'was' padahal pertanyaannya 'Did', dan C benar secara tense tetapi terlalu pendek.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-SPEAK-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the SECOND sentence of the answer. Q: \"Did you study last night?\" A: \"Yes, I did. I study for two hours.\"",
+        "instructions": "Tulis kalimat kedua yang sudah diperbaiki."
+      },
+      "answerKey": "I studied for two hours.",
+      "acceptedAnswers": ["Yes, I did. I studied for two hours.", "I studied for two hours last night."],
+      "explanation": "Pertanyaannya memakai 'Did' (past simple), jadi detail jawaban juga harus past simple: study → studied. Jawaban singkat 'Yes, I did' sudah benar; yang sering terlupa justru kata kerja di kalimat berikutnya.",
+      "topics": ["education"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-SPEAK-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which sentence is the best REASON for the gap?",
+        "instructions": "Lengkapi jawaban berpola A-R-E.",
+        "context": "Q: \"Do you like the area where you live?\" A: \"Yes, I do. ____ For example, I can walk to the market in five minutes.\""
+      },
+      "options": [
+        { "id": "A", "text": "I like it because everything is close to my house." },
+        { "id": "B", "text": "I like it because my neighbours are quiet." },
+        { "id": "C", "text": "I like it because it is far from the shops." },
+        { "id": "D", "text": "I like it because I enjoy cooking." }
+      ],
+      "answerKey": "A",
+      "explanation": "Contohnya adalah pasar yang bisa ditempuh jalan kaki lima menit, jadi alasan yang cocok adalah 'everything is close to my house'. B dan D tidak berhubungan dengan contoh tersebut, sedangkan C justru berlawanan dengan contohnya (jauh dari toko).",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
     }
   ]
 }

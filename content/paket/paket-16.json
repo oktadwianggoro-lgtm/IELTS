@@ -1,0 +1,441 @@
+{
+  "code": "PAKET-16",
+  "order": 16,
+  "title": "Paket 16 — Alam, Uang, dan Perhatian",
+  "description": "Tes lengkap tingkat menengah-atas: memesan survei rumah, relawan festival seni, proyek biomimikri, dan erosi tanah, dengan bacaan tentang pemulihan lahan basah, sejarah uang kertas, dan mitos multitasking.",
+  "tier": "UPPER_INTERMEDIATE",
+  "targetBand": "6.0–7.0",
+  "level": "B2",
+  "listening": [
+    {
+      "title": "Booking a House Survey",
+      "topic": "cities-housing",
+      "voices": { "Karen": "f", "Daniel": "m" },
+      "script": [
+        ["Karen", "Good morning, Fenwick and Dale Surveyors, Karen speaking. How can I help?"],
+        ["Daniel", "Oh, hello. My offer on a house has just been accepted, and my brother says I'd be mad to go ahead without having it properly inspected. So I'd like to book a survey, if I can."],
+        ["Karen", "Congratulations! Yes, of course. I'll take some details first and then we'll look at dates. Could I have your name, please?"],
+        ["Daniel", "It's Daniel Prowse."],
+        ["Karen", "Is that spelt like the front end of a ship?"],
+        ["Daniel", "Not quite. There's an S and an E on the end. P, R, O, W, S, E."],
+        ["Karen", "Lovely, thank you. And what's the address of the house you're buying?"],
+        ["Daniel", "It's in Marfield. Number forty-eight, Quarry Lane. That's Quarry as in the place where they dig stone out of the ground."],
+        ["Karen", "I know it. There are some nice old places along there. Do you know roughly when it was built? It helps us decide which surveyor to send."],
+        ["Daniel", "The agent's website says nineteen twenty-six, but the seller showed me the original plans, and they're dated nineteen thirty-six, so I'd trust that."],
+        ["Karen", "Nineteen thirty-six it is. And is it a detached house?"],
+        ["Daniel", "No, it's joined to the house next door on one side. Three bedrooms, and no garage, but it does have a cellar, which is one of the reasons I liked it. I'm hoping to turn it into a music room."],
+        ["Karen", "Right, I'll note that down, because the surveyor will need to bring extra lighting. Now, is there anything that's worrying you particularly?"],
+        ["Daniel", "Well, yes. When I first looked round, I thought the kitchen ceiling was stained, but it turned out to be just old paint. What does bother me is a damp patch in the hallway, low down on the wall by the front door. It smelt a bit, too."],
+        ["Karen", "I'll make sure that's looked at carefully. So, we offer three levels of survey. For a house of that age, most people choose level two, which we call the homebuyer survey. That's four hundred and ten pounds. Level three is the full building survey. It's much more detailed, and that one's five hundred and forty."],
+        ["Daniel", "Hmm. With the damp, I think I'd better have the full one."],
+        ["Karen", "I think that's wise. We can also include a valuation, which would bring it up to six hundred and twenty."],
+        ["Daniel", "No, the bank's already done that. Just the building survey, thanks."],
+        ["Karen", "Fine. Now, dates. Our surveyor for that area is Mr Osborne. He could do Tuesday the twelfth of March, in the morning."],
+        ["Daniel", "Ah, the seller's away until the Wednesday. Is there anything later that week?"],
+        ["Karen", "Let me see. He's free on Thursday, the fourteenth of March, from ten o'clock."],
+        ["Daniel", "That would be perfect."],
+        ["Karen", "I'll put you in for that, then. It normally takes most of the day."],
+        ["Daniel", "Do I need to be there myself?"],
+        ["Karen", "No, there's no need, and to be honest surveyors work faster on their own. But there is one thing you could do for us. Could you ask the seller to clear the space under the loft hatch? Last week we had a wardrobe standing right below one, and our surveyor couldn't get up there at all. The agent will let him in and lock up again afterwards, so you needn't worry about keys."],
+        ["Daniel", "OK, I'll ring the seller tonight. And how will I get the results?"],
+        ["Karen", "Mr Osborne will send the full report by email within five working days. We don't print them any more, I'm afraid. But what most customers find useful is that he'll telephone you on the evening of the visit, just to go through the main findings, so you won't be left wondering all week."],
+        ["Daniel", "Oh, that's good. And does the price cover everything? I mean, the roof and so on?"],
+        ["Karen", "The roof, yes. He uses a camera on a long pole for that. He'll also check the windows, the floors and the walls. What he can't do is test the drains. If he suspects a problem there, he'll recommend a specialist company, and you'd have to pay them separately."],
+        ["Daniel", "That seems fair enough. Do I pay you now?"],
+        ["Karen", "You can do it by card today, or I'll send you a link. It just needs to be settled before the visit."],
+        ["Daniel", "A link would be great. Thanks very much for your help."],
+        ["Karen", "You're welcome, Mr Prowse. Good luck with the house."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Fenwick and Dale Surveyors – booking form",
+          "limit": 2,
+          "items": [
+            { "q": "Customer: Daniel ____", "key": "Prowse", "ex": "Nama dieja P-R-O-W-S-E. Jebakannya adalah 'prow' (haluan kapal): Daniel menegaskan ada S dan E di akhir.", "ev": "P, R, O, W, S, E" },
+            { "q": "Address of property: 48 ____ Lane, Marfield", "key": "Quarry", "ex": "Alamatnya Quarry Lane; Daniel menjelaskan artinya sebagai tempat penggalian batu.", "ev": "Number forty-eight, Quarry Lane" },
+            { "q": "Year of construction: ____", "key": "1936", "alt": ["nineteen thirty-six"], "ex": "Situs agen menyebut 1926, tetapi gambar rencana asli bertanggal 1936 dan itulah yang dicatat Karen.", "ev": "they're dated nineteen thirty-six, so I'd trust that" },
+            { "q": "Special feature: the house has a ____", "key": "cellar", "ex": "Rumah itu tidak punya garasi, tetapi punya ruang bawah tanah (cellar) yang ingin dijadikan ruang musik.", "ev": "no garage, but it does have a cellar" },
+            { "q": "Customer's main worry: damp in the ____", "key": "hallway", "ex": "Noda di dapur ternyata hanya cat lama; yang mengkhawatirkan adalah bagian lembap di lorong depan.", "ev": "What does bother me is a damp patch in the hallway" },
+            { "q": "Agreed price of survey: £____", "key": "540", "alt": ["£540"], "ex": "Daniel memilih survei bangunan penuh seharga 540 pound. 410 adalah harga level dua dan 620 termasuk penaksiran nilai yang ia tolak.", "ev": "that one's five hundred and forty" },
+            { "q": "Date of visit: Thursday, ____", "key": "14 March", "alt": ["14th March", "March 14", "March 14th"], "ex": "Tanggal 12 ditolak karena penjual masih pergi; yang disepakati adalah Kamis, 14 Maret.", "ev": "He's free on Thursday, the fourteenth of March" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does Karen ask Daniel to do before the visit?", "options": [["A", "collect the keys from the agent"], ["B", "make sure the loft can be reached"], ["C", "be at the house to meet the surveyor"]], "key": "B", "ex": "Karen meminta area di bawah pintu loteng dikosongkan. Kunci diurus agen, dan Daniel tidak perlu hadir.", "ev": "Could you ask the seller to clear the space under the loft hatch?" },
+            { "q": "How will Daniel first learn about the results?", "options": [["A", "in a phone call"], ["B", "in an email"], ["C", "in a printed report"]], "key": "A", "ex": "Surveyor menelepon pada malam hari kunjungan untuk temuan utama; laporan lengkap lewat email baru datang dalam lima hari kerja.", "ev": "he'll telephone you on the evening of the visit" },
+            { "q": "Which part of the property is not covered by the survey fee?", "options": [["A", "the roof"], ["B", "the windows"], ["C", "the drains"]], "key": "C", "ex": "Atap dan jendela diperiksa, tetapi saluran pembuangan tidak bisa diuji dan harus dibayar terpisah.", "ev": "What he can't do is test the drains" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Briefing for Arts Festival Volunteers",
+      "topic": "society-culture",
+      "voices": { "Helen": "f" },
+      "script": [
+        ["Helen", "Good evening, everyone, and thank you for coming out on such a wet night. I'm Helen Marsh, and I look after the volunteers at the Larkhill Arts Festival. Tonight I'm going to run through the practical arrangements, and then tell you about the different jobs, so that you can choose what suits you."],
+        ["Helen", "First, what's new. Some of you have been with us for years, so you'll be used to putting on your boots and heading for Larkhill Park. Well, not this time. After last summer's floods, we've decided to bring the whole festival into the town centre, using the theatre, the old corn hall and the market square. Everything else is much the same. It still lasts nine days, and you'll still need a ticket for indoor events, while anything in the open air is free."],
+        ["Helen", "Now, what we need from you. A shift is five hours long. Last year we asked everybody for four of them, and a lot of you told us that was rather heavy, especially if you've got a job. So this year the minimum is three. One or two of you have very kindly offered to do five, and I certainly won't say no, but please don't feel you have to. In return, I'm sorry to say we can't pay your bus fares, and the meal vouchers we handed out in the past have gone because the cafés aren't on our site any more. What we've done instead is to improve the ticket offer. It used to be one free seat for the whole week. Now you'll earn one for each shift you complete, for any show with places left."],
+        ["Helen", "When you turn up for your first shift, go to the volunteers' room behind the theatre. There'll be a purple jacket waiting for you, and it's waterproof, so you can leave your own coat at home. Your badge will be ready too, as you've already sent us your photographs, so you won't have to prove who you are. The one thing I would ask you to bring is a water bottle that can be refilled, because we've stopped selling plastic ones. And if you wake up feeling ill, please don't email the office, because nobody reads the messages until lunchtime. And don't ring me, as I'll probably be on another call. Send a text to your team leader, whose number will be printed on the back of your badge. That way we can find someone else quickly."],
+        ["Helen", "Right, let's look at the jobs. There are five teams this year. The first is the box office, where you'd be selling and checking tickets. The booking system is quite complicated and there's no time to train people from the beginning, so I'm only looking for those who've done this sort of work before, whether here or somewhere else."],
+        ["Helen", "Then there's artist support. That means meeting performers at the station, taking them to their hotels, and generally making sure they're in the right place at the right time. We've got two cars for this, so obviously you'll need to be able to drive and to have your licence with you. You won't get to see many shows, I'm afraid, but you'll meet some fascinating people."],
+        ["Helen", "The children's tent is always popular. It'll be in the market square, with painting, puppets and storytelling. As you'd expect, everyone who works with children has to have an official background check. That takes about three weeks, so if you're interested, please pick up the form tonight rather than leaving it till next week. You don't need any teaching experience, just lots of patience."],
+        ["Helen", "Next, the front-of-house team. You'll be welcoming the audience, showing them to their seats and helping anyone who uses a wheelchair. Once the doors have closed, there's a seat for you at the back, so this is the one to go for if you'd like to watch the performances while you're working."],
+        ["Helen", "And finally, the set-up crew. They put out chairs, hang signs and move equipment. It's physical work, but it all happens between seven in the morning and noon, before the public arrive. So if you're not keen on crowds, you might find this is just the thing. I should mention that there were also some places in the photography team, but those went within a day, so there's no point in asking about that one, sorry."],
+        ["Helen", "OK. The forms are on the table by the door. Put down your first and second choices, and I'll let everyone know by Friday. Now, does anybody have any questions?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What is different about the festival this year?", "options": [["A", "It will last longer."], ["B", "It will take place in another location."], ["C", "All the events will be free."]], "key": "B", "ex": "Festival pindah dari taman ke pusat kota. Lamanya tetap sembilan hari dan acara dalam ruangan tetap berbayar.", "ev": "we've decided to bring the whole festival into the town centre" },
+            { "q": "What is the minimum number of shifts each volunteer must do?", "options": [["A", "three"], ["B", "four"], ["C", "five"]], "key": "A", "ex": "Tahun lalu empat, tahun ini minimal tiga. Lima hanya tawaran sukarela beberapa orang (dan juga lama jam satu shift).", "ev": "So this year the minimum is three" },
+            { "q": "What will volunteers receive in return for their work?", "options": [["A", "money for travel"], ["B", "vouchers for meals"], ["C", "tickets for performances"]], "key": "C", "ex": "Relawan memperoleh satu tiket per shift. Ongkos bus tidak diganti dan voucher makan sudah dihapus.", "ev": "Now you'll earn one for each shift you complete, for any show with places left" },
+            { "q": "What should volunteers bring to their first shift?", "options": [["A", "something to drink from"], ["B", "a waterproof coat"], ["C", "proof of identity"]], "key": "A", "ex": "Yang diminta hanya botol minum isi ulang. Jaket disediakan dan lencana sudah dibuat dari foto.", "ev": "The one thing I would ask you to bring is a water bottle that can be refilled" },
+            { "q": "What should volunteers do if they are ill?", "options": [["A", "email the festival office"], ["B", "send a message to their team leader"], ["C", "telephone Helen"]], "key": "B", "ex": "Helen melarang email dan telepon kepadanya; relawan harus mengirim SMS ke ketua tim.", "ev": "Send a text to your team leader" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Helen say about each of the following volunteer teams? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "It has no places left."],
+            ["B", "It is suitable for people who prefer to avoid crowds."],
+            ["C", "It requires previous experience."],
+            ["D", "It involves working late in the evening."],
+            ["E", "It gives volunteers the chance to see shows."],
+            ["F", "It is only for people who can drive."],
+            ["G", "It requires an official check to be made in advance."]
+          ],
+          "items": [
+            { "q": "box office", "key": "C", "ex": "Helen hanya mencari orang yang pernah melakukan pekerjaan serupa karena tidak ada waktu melatih dari awal.", "ev": "I'm only looking for those who've done this sort of work before" },
+            { "q": "artist support", "key": "F", "ex": "Tim ini memakai mobil sehingga anggotanya harus bisa mengemudi dan membawa SIM; justru jarang bisa menonton (bukan E).", "ev": "obviously you'll need to be able to drive and to have your licence with you" },
+            { "q": "children's tent", "key": "G", "ex": "Semua yang bekerja dengan anak wajib menjalani pemeriksaan latar belakang resmi yang memakan tiga minggu.", "ev": "everyone who works with children has to have an official background check" },
+            { "q": "front of house", "key": "E", "ex": "Setelah pintu ditutup, relawan mendapat kursi di belakang sehingga bisa menonton pertunjukan.", "ev": "this is the one to go for if you'd like to watch the performances while you're working" },
+            { "q": "set-up crew", "key": "B", "ex": "Pekerjaan selesai sebelum penonton datang, jadi cocok bagi yang tidak suka keramaian. Yang sudah penuh adalah tim fotografi, bukan tim ini.", "ev": "So if you're not keen on crowds, you might find this is just the thing" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Planning a Project on Biomimicry",
+      "topic": "academic-discussion",
+      "voices": { "Priya": "f", "Tom": "m" },
+      "script": [
+        ["Priya", "Hi, Tom. Shall we go through where we are with the biomimicry project? The presentation's only a fortnight away."],
+        ["Tom", "Good idea. You know, I was thinking last night how glad I am that we picked this. I was worried it'd be too much biology for a pair of design students."],
+        ["Priya", "Me too, at first. I know Dr Hale was pushing the packaging topic, and there were certainly more books on that. But after that lecture on how plants had inspired roof structures, I just couldn't stop thinking about it."],
+        ["Tom", "Same here. It was the first time all term I'd stayed behind to ask questions. So, the outline. We said we'd define biomimicry, give a history, and then look at examples from medicine, buildings, transport, clothing, everything really."],
+        ["Priya", "And that's what's bothering me. We've got twenty minutes. If we cover every field, we'll only be able to say one sentence about each."],
+        ["Tom", "So do you want to stick to one field? Just transport, say?"],
+        ["Priya", "I'd rather not. The point is that the approach works across different areas. What if we keep the range but take a small number of cases, and really analyse each one?"],
+        ["Tom", "Yes, that's better. Six at the most. And we could cut the history down to a single slide."],
+        ["Priya", "Agreed. Now, did you get Dr Hale's comments on our draft introduction?"],
+        ["Tom", "I did. I expected her to say it was too long, but she was fine with that. And she liked the sources. Her problem was that we write as if nature always finds the perfect answer. She pointed out that evolution only produces things that are good enough to survive."],
+        ["Priya", "That's fair. A bird's wing has to do lots of other jobs besides flying. We'll need to rewrite that part. I could do it this weekend."],
+        ["Tom", "Actually, I've got the draft open on my laptop, so I'll sort that out. Could you get in touch with that engineer you met at the open day? It'd be great to have a quotation from someone who does this for a living."],
+        ["Priya", "Sure, I'll write to her tonight. We can leave the slides until the text is settled. OK, let's decide on our examples. The kingfisher and the Japanese high-speed train has to be in there, surely."],
+        ["Tom", "Definitely. People assume it was all about speed, but the real trouble was the loud boom the train made each time it came out of a tunnel. Giving it a long nose like the bird's beak dealt with that."],
+        ["Priya", "Great. Then the lotus leaf, with its tiny bumps, so that water rolls off and carries the dirt with it. There are paints that copy it."],
+        ["Tom", "There are, but I read some tests, and once the surface gets rubbed or scratched, it stops cleaning itself. So we should be honest about how long the effect lasts."],
+        ["Priya", "Good point. What about the boxfish? A car company designed a whole vehicle based on its shape."],
+        ["Tom", "Oh, I love that one, because it's a kind of warning. They believed the fish's body kept it stable in the water. Later research suggested the opposite. The shape actually makes it unstable, which helps it to turn quickly. So the designers had been working from a misunderstanding."],
+        ["Priya", "Perfect. That'll support Dr Hale's point about being critical. Next, the humpback whale. The bumps along the front edge of its flippers help it to turn tightly without losing lift."],
+        ["Tom", "And people have tried the same thing on fans and wind turbine blades. The laboratory results look excellent, but as far as I can see, hardly anyone's actually buying them yet."],
+        ["Priya", "So it's one to watch. And gecko feet? They've got millions of microscopic hairs that let them walk up glass."],
+        ["Tom", "Yes, and researchers have made sticky pads that work the same way without any glue. The difficulty is producing them in large quantities. A piece the size of a stamp is one thing, a whole roll is another."],
+        ["Priya", "OK. That leaves the termite mound, and the office building in Zimbabwe that was designed with natural cooling."],
+        ["Tom", "It's a brilliant building, but honestly, every single article I've read starts with it. The rest of the class will have seen it a dozen times."],
+        ["Priya", "Then let's just mention it in passing and spend our time on the others."],
+        ["Tom", "Fine by me. Shall we meet again on Monday?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the students choose biomimicry as their topic?", "options": [["A", "Their tutor recommended it."], ["B", "There were plenty of books on it."], ["C", "A lecture had made them interested in it."]], "key": "C", "ex": "Keduanya terinspirasi kuliah tentang struktur atap. Dr Hale justru menyarankan topik kemasan, dan topik itulah yang bukunya lebih banyak.", "ev": "after that lecture on how plants had inspired roof structures, I just couldn't stop thinking about it" },
+            { "q": "How do they decide to change their outline?", "options": [["A", "by discussing fewer examples in more depth"], ["B", "by limiting the project to a single field"], ["C", "by removing the historical section completely"]], "key": "A", "ex": "Mereka tetap memakai beragam bidang tetapi membatasi jumlah kasus dan menganalisisnya mendalam. Sejarah hanya dipersingkat menjadi satu slide, bukan dihapus.", "ev": "take a small number of cases, and really analyse each one" },
+            { "q": "What was Dr Hale's criticism of the introduction?", "options": [["A", "It was longer than necessary."], ["B", "It gave too positive a view of nature's solutions."], ["C", "It relied on unsuitable sources."]], "key": "B", "ex": "Dr Hale keberatan karena tulisan mereka menganggap alam selalu menemukan jawaban sempurna. Panjang dan sumbernya tidak dipermasalahkan.", "ev": "Her problem was that we write as if nature always finds the perfect answer" },
+            { "q": "What is Priya going to do next?", "options": [["A", "rewrite part of the introduction"], ["B", "contact a professional in the field"], ["C", "begin preparing the slides"]], "key": "B", "ex": "Priya akan menulis kepada insinyur yang ditemuinya. Revisi pengantar diambil alih Tom, dan slide ditunda.", "ev": "Could you get in touch with that engineer you met at the open day? ... Sure, I'll write to her tonight" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each of the following examples? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [
+            ["A", "It is based on a mistaken idea."],
+            ["B", "It is hard to manufacture on a large scale."],
+            ["C", "It solved a problem with noise."],
+            ["D", "It is dangerous to use."],
+            ["E", "It is already too familiar."],
+            ["F", "Its effect is lost when the surface is damaged."],
+            ["G", "It has not yet had much commercial success."],
+            ["H", "It was developed by students."]
+          ],
+          "items": [
+            { "q": "the kingfisher's beak", "key": "C", "ex": "Bentuk paruh dipakai untuk mengatasi dentuman keras saat kereta keluar terowongan, bukan demi kecepatan.", "ev": "the real trouble was the loud boom the train made each time it came out of a tunnel" },
+            { "q": "the lotus leaf", "key": "F", "ex": "Cat tiruan daun teratai berhenti membersihkan diri setelah permukaannya tergores atau tergosok.", "ev": "once the surface gets rubbed or scratched, it stops cleaning itself" },
+            { "q": "the boxfish", "key": "A", "ex": "Perancang mengira bentuk ikan membuatnya stabil, padahal penelitian menunjukkan sebaliknya: mereka bekerja dari kesalahpahaman.", "ev": "So the designers had been working from a misunderstanding" },
+            { "q": "the humpback whale's flippers", "key": "G", "ex": "Hasil laboratoriumnya bagus, tetapi hampir belum ada yang membelinya.", "ev": "hardly anyone's actually buying them yet" },
+            { "q": "gecko feet", "key": "B", "ex": "Kesulitannya adalah memproduksi bantalan perekat dalam jumlah besar.", "ev": "The difficulty is producing them in large quantities" },
+            { "q": "termite mounds", "key": "E", "ex": "Contoh ini selalu dibahas di setiap artikel sehingga teman sekelas pasti sudah sering melihatnya.", "ev": "every single article I've read starts with it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lecture: Soil Erosion",
+      "topic": "environment",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. In this week's lecture I want to look at something that we literally walk over every day without noticing: soil, and in particular, how we lose it. Now, soil is often described as a renewable resource, but that's only true if you're prepared to be extremely patient. It can take several centuries for natural processes to create a single centimetre of fertile topsoil. A heavy storm on a bare field can take the same amount away in an afternoon."],
+        ["Lecturer", "Let's start with water, which is responsible for most erosion worldwide. The process begins in a surprisingly small way. When a raindrop strikes unprotected ground, it acts rather like a tiny bomb. It breaks up the lumps of soil and throws the particles into the air. This is known as splash erosion. The loose particles then settle in the gaps between the lumps, and as they dry they form a hard crust on the surface. That matters, because now the rain can't soak in. Instead it runs off downhill, taking soil with it."],
+        ["Lecturer", "At first, that water moves as a thin, even layer, which we call sheet erosion. It's difficult to spot, and farmers often don't realise it's happening until they notice stones appearing in fields that used to have none. Of course, the stones were there all along. It's the soil above them that has gone. Later the water collects into little channels, known as rills. These can still be removed by ordinary ploughing. But if they're left alone, they grow into gullies, which may be several metres deep, and at that point a tractor simply can't cross the field any longer."],
+        ["Lecturer", "The second agent is wind. Wind erosion is mainly a problem in dry, flat regions, and the best-known case is the Dust Bowl of the nineteen thirties, on the Great Plains of North America. For thousands of years the soil there had been held in place by the roots of native grass. Then, in the early twentieth century, huge areas were ploughed up to grow wheat. When several years of drought arrived, the crops died, there was nothing left to hold the ground together, and enormous black clouds of dust travelled as far as the Atlantic coast."],
+        ["Lecturer", "So what are the consequences? On the farm itself, the obvious one is lower harvests. The top layer contains most of the organic matter and nutrients, and farmers try to make up the difference by buying more fertiliser. But the soil doesn't just vanish. It ends up somewhere else, and that's frequently a river. There it makes the water cloudy, which blocks sunlight and harms plants and fish. And where a river has been dammed, the soil settles on the bottom of the reservoir, so year by year there's less room for water. Some reservoirs have lost a large share of their capacity in that way."],
+        ["Lecturer", "Now for the good news. We know how to prevent most of this, and many of the methods are old. On sloping land, farmers can plough along the contours, in other words across the slope rather than up and down it. Each furrow then behaves like a miniature dam. On steeper hillsides, people have been building terraces for thousands of years. In windy areas, rows of trees can be planted as a barrier, and they protect the land for a distance of ten times their height or even more."],
+        ["Lecturer", "Perhaps the most effective principle, though, is just to keep the ground covered. After the main harvest, instead of leaving a field empty all winter, a farmer can sow what's called a cover crop, such as clover or rye. It isn't usually grown to be sold. Its job is to shield the soil from the rain, and its roots hold everything together. A related idea is to stop ploughing altogether, and to drill the seeds straight into what remains of the previous crop. This is often called no-till farming. It saves fuel, and there are generally more earthworms, which improve drainage. There is a disadvantage, however. Ploughing buries weeds, and without it, many farmers find themselves relying more heavily on chemicals to control them."],
+        ["Lecturer", "One last point. If these methods work, why aren't they used everywhere? Partly it's a question of money, but research suggests that something else is just as important. A great many farmers rent their fields on short contracts. If you don't know whether you'll still be there in three years' time, you've little reason to invest in something that may take ten years to pay off. So protecting soil isn't only a matter of science. It also depends on who has a long-term interest in the land. Next week, we'll look at how erosion is actually measured."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Soil erosion",
+          "limit": 1,
+          "items": [
+            { "q": "Erosion by water: after splash erosion, loose particles dry and form a hard ____ on the surface", "key": "crust", "ex": "Partikel yang mengering membentuk lapisan keras (crust) sehingga air hujan tidak meresap.", "ev": "as they dry they form a hard crust on the surface" },
+            { "q": "Sheet erosion is hard to see, but one sign is that ____ become visible in fields", "key": "stones", "ex": "Petani baru sadar ketika batu-batu muncul di ladang karena tanah di atasnya sudah hilang.", "ev": "until they notice stones appearing in fields that used to have none" },
+            { "q": "Gullies are more serious than rills because a ____ cannot get across them", "key": "tractor", "ex": "Rill masih bisa dihilangkan dengan membajak, sedangkan gully sedalam beberapa meter tidak bisa dilintasi traktor.", "ev": "at that point a tractor simply can't cross the field any longer" },
+            { "q": "Erosion by wind: on the Great Plains, native grass was removed so that ____ could be grown", "key": "wheat", "ex": "Padang rumput dibajak untuk menanam gandum (wheat), sehingga tak ada akar yang menahan tanah saat kemarau.", "ev": "huge areas were ploughed up to grow wheat" },
+            { "q": "Effects: farmers spend more on ____ to replace lost nutrients", "key": "fertiliser", "alt": ["fertilizer"], "ex": "Petani menutup kekurangan nutrisi dengan membeli lebih banyak pupuk.", "ev": "farmers try to make up the difference by buying more fertiliser" },
+            { "q": "Effects: soil carried by rivers reduces the space available in a ____", "key": "reservoir", "ex": "Tanah mengendap di dasar waduk sehingga ruang untuk air makin berkurang dari tahun ke tahun.", "ev": "the soil settles on the bottom of the reservoir, so year by year there's less room for water" },
+            { "q": "Prevention: in areas with strong winds, ____ planted in rows form a barrier", "key": "trees", "ex": "Di daerah berangin, barisan pohon menjadi penghalang. Teras dipakai di lereng curam, bukan untuk angin.", "ev": "rows of trees can be planted as a barrier" },
+            { "q": "Prevention: a cover crop such as ____ or rye can be sown after the harvest", "key": "clover", "ex": "Dua contoh tanaman penutup yang disebut adalah clover dan rye.", "ev": "such as clover or rye" },
+            { "q": "No-till farming: a drawback is that more ____ are needed to control weeds", "key": "chemicals", "ex": "Tanpa pembajakan, gulma tidak terkubur sehingga petani lebih bergantung pada bahan kimia.", "ev": "many farmers find themselves relying more heavily on chemicals to control them" },
+            { "q": "Why methods are not used everywhere: cost, and the fact that many farmers have short ____", "key": "contracts", "ex": "Banyak petani menyewa lahan dengan kontrak pendek sehingga enggan berinvestasi jangka panjang.", "ev": "A great many farmers rent their fields on short contracts" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Putting the Water Back",
+      "topic": "environment",
+      "paragraphs": [
+        "For most of recorded history, a marsh was seen as land waiting to be improved. Wetlands, a term that covers marshes, swamps, bogs and river floodplains, were blamed for disease, swallowed up farm animals and stood in the way of roads. Draining them was regarded as a service to society, and the engineers who managed it were widely admired. In the Netherlands, windmills were pumping water off low-lying fields as early as the fifteenth century, while the Fens of eastern England were turned into some of the country's most productive farmland during the seventeenth. In the twentieth century, powerful machinery and government grants made drainage quick and cheap, and many industrialised countries lost more than half of their original wetland area.",
+        "What had disappeared with the water became clear only gradually. The dense vegetation of a wetland slows floodwater down and traps the mud it carries, and microbes in the soil turn nitrates from farm fertiliser into harmless nitrogen gas. Because waterlogged ground contains very little oxygen, dead plants decay extremely slowly and the carbon in them builds up over thousands of years. Peatlands cover only about three per cent of the world's land surface, yet they hold more carbon than the vegetation of all its forests put together. When peat is drained, air enters, decay speeds up and the carbon escapes. The ground itself shrinks as well, which is why parts of the Fens now lie below sea level and depend on constant pumping.",
+        "Restoration, in many cases, is less a matter of building something new than of undoing what earlier generations did. Workers block drainage ditches with small dams made of peat, wood or plastic, break up the clay pipes that were laid under fields, or remove a section of river bank so that high water can spill out again. Nature often does the rest. The seeds of some wetland plants can survive in the soil for decades and will sprout once conditions are right. Where no such seeds remain, hay cut from a healthy marsh nearby can be spread over the ground to supply them. What matters above all is the water level. If it is too deep, the result is simply a pond; if it is too shallow, shrubs move in and gradually dry out the site.",
+        "One of the most ambitious schemes so far has been carried out on the Kissimmee River in Florida. In the 1960s, to protect growing towns from floods, its winding course was replaced by a straight, deep canal. The surrounding marshes dried out, and the number of ducks and other waterbirds spending the winter there fell by around ninety per cent. Local people campaigned for years to have the decision reversed. Work on filling in part of the canal eventually began in 1999 and was completed in 2021. As the river returned to its old bends, the current washed away the mud that had smothered its sandy bed, oxygen levels rose, and wading birds came back in greater numbers than scientists had predicted.",
+        "In some places the work has been handed over to animals. Beavers, which had been hunted to extinction in Britain by about the sixteenth century, have been released at a number of sites in recent years. By damming small streams they create chains of pools at almost no cost, and these hold back water after storms and keep streams flowing in dry summers. Not everyone is delighted. Farmers have complained about flooded fields and fallen trees. Several practical answers have been found, however: valuable trunks can be wrapped in wire, and pipes can be inserted through a dam so that the water never rises above an agreed height.",
+        "It would be wrong, though, to suggest that a lost wetland can easily be replaced. A review of more than six hundred restored sites, published in 2012, found that even after many decades they were usually still about a quarter less effective than natural ones at storing carbon and supporting plant life. This is a serious weakness in schemes that allow a developer to destroy one wetland on condition that another is created elsewhere. There is also an awkward side effect. Land that has recently been flooded tends to give off methane, a powerful greenhouse gas, although methane does not remain in the air for long, and most researchers believe that the climate gains over a longer period more than make up for it.",
+        "Finally, restoration rarely succeeds without the support of the neighbours. A common fear is that wet ground will breed mosquitoes, but a healthy marsh contains fish and dragonflies that feed on their larvae; it is stagnant ditches and puddles that cause most of the trouble. A harder question is how farmers are to earn a living once their fields are under water. One possibility is to grow crops that like wet conditions. Reeds have long been used for roofs, bulrushes can be pressed into insulation boards for houses, and certain mosses may replace the peat that gardeners buy in bags. The market for such products is still small, but it offers something that earlier conservation projects often lacked: a reason for landowners to want the water back."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "In the past, people who drained wetlands generally enjoyed public approval.", "key": "TRUE", "ex": "Paragraf A menyebut pengeringan dianggap jasa bagi masyarakat dan insinyurnya dikagumi luas.", "ev": "the engineers who managed it were widely admired" },
+            { "q": "The English Fens were drained before windmills were used to pump water from Dutch fields.", "key": "FALSE", "ex": "Kincir Belanda sudah dipakai pada abad ke-15, sedangkan Fens dikeringkan pada abad ke-17.", "ev": "as early as the fifteenth century, while the Fens of eastern England were turned into some of the country's most productive farmland during the seventeenth" },
+            { "q": "Peatlands contain more carbon than the plants in the world's forests.", "key": "TRUE", "ex": "Walau hanya sekitar tiga persen daratan, lahan gambut menyimpan lebih banyak karbon daripada vegetasi seluruh hutan.", "ev": "they hold more carbon than the vegetation of all its forests put together" },
+            { "q": "Wetland plants will only return to a site if people reintroduce their seeds.", "key": "FALSE", "ex": "Biji sebagian tanaman bertahan puluhan tahun di tanah dan tumbuh sendiri; penambahan hanya perlu bila biji itu sudah tidak ada.", "ev": "The seeds of some wetland plants can survive in the soil for decades and will sprout once conditions are right" },
+            { "q": "The canal on the Kissimmee River was more expensive to remove than it had been to build.", "key": "NOT GIVEN", "ex": "Teks menyebut kapan kanal dibuat dan ditimbun kembali, tetapi tidak membandingkan biayanya.", "ev": "Work on filling in part of the canal eventually began in 1999 and was completed in 2021" },
+            { "q": "Beavers have been released at more sites in Britain than in other European countries.", "key": "NOT GIVEN", "ex": "Teks hanya mengatakan berang-berang dilepas di sejumlah lokasi di Britania; tidak ada perbandingan dengan negara lain.", "ev": "have been released at a number of sites in recent years" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Restoring wetlands: methods, problems and answers",
+          "limit": 1,
+          "items": [
+            { "q": "Drainage ditches are closed with dams of peat, wood or ____", "key": "plastic", "ex": "Tiga bahan bendungan kecil: gambut, kayu, atau plastik.", "ev": "small dams made of peat, wood or plastic" },
+            { "q": "If a site lacks seeds, ____ taken from another marsh can be laid on it", "key": "hay", "ex": "Jerami/rumput kering dari rawa sehat di dekatnya disebar untuk memasok biji.", "ev": "hay cut from a healthy marsh nearby can be spread over the ground to supply them" },
+            { "q": "When the water is not deep enough, the site is taken over by ____", "key": "shrubs", "ex": "Air yang terlalu dangkal membuat semak (shrubs) masuk; air yang terlalu dalam menghasilkan kolam.", "ev": "if it is too shallow, shrubs move in" },
+            { "q": "The height of water behind a beaver dam can be limited by using ____", "key": "pipes", "ex": "Pipa dipasang menembus bendungan agar air tidak naik di atas ketinggian yang disepakati; kawat dipakai untuk melindungi pohon.", "ev": "pipes can be inserted through a dam so that the water never rises above an agreed height" },
+            { "q": "Newly flooded land may release ____, which contributes to global warming", "key": "methane", "ex": "Lahan yang baru dibanjiri cenderung mengeluarkan metana, gas rumah kaca yang kuat.", "ev": "Land that has recently been flooded tends to give off methane, a powerful greenhouse gas" },
+            { "q": "In a healthy marsh, young mosquitoes are eaten by fish and ____", "key": "dragonflies", "ex": "Ikan dan capung memangsa larva nyamuk di rawa yang sehat.", "ev": "a healthy marsh contains fish and dragonflies that feed on their larvae" },
+            { "q": "Bulrushes can be turned into ____ boards for houses", "key": "insulation", "ex": "Bulrush dapat dipres menjadi papan insulasi rumah; yang dipakai untuk atap adalah reeds.", "ev": "bulrushes can be pressed into insulation boards for houses" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Promise on Paper",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Coins have one great weakness: they are heavy. In China under the Tang dynasty, a merchant who sold tea in the capital and wished to take his earnings home might have needed a string of pack animals to carry them. In the ninth century a neat answer appeared. The merchant handed his coins to a government office in the capital, received a certificate, and used it to collect the same sum when he reached his own province. The system became known as flying cash, because the money seemed to travel through the air. The certificates were not meant to circulate from person to person, however, and for that reason most historians do not count them as true money.",
+        "The decisive step was taken in Sichuan, a region where the coins in daily use were made of iron rather than bronze. So little were they worth that a housewife needed a great weight of them for quite ordinary purchases. Shopkeepers began to store coins for their customers and to issue receipts in return, and before long the receipts themselves were changing hands in the market. When some of the shopkeepers proved unable to pay what they owed, the authorities stepped in. In the 1020s the state took over the business and issued notes of its own. Each issue was valid only for a limited period, normally about three years, after which old notes had to be exchanged for new ones.",
+        "The Mongol emperors who ruled China from the thirteenth century went further still. They made paper the standard currency across their lands, and anyone who refused to accept it faced severe punishment. The Venetian traveller Marco Polo described the arrangement to astonished European readers, few of whom seem to have believed him. Yet the temptation to pay for wars by printing was too strong. As more and more notes appeared, prices climbed, and the paper lost its value. The Ming dynasty, which followed, repeated the mistake, and by the middle of the fifteenth century the Chinese had largely given up on notes and gone back to metal, above all silver.",
+        "Europe's first proper banknotes were born of a problem that a Sichuan shopkeeper would have recognised. Sweden had rich copper mines, and some of its money took the form of copper plates, the largest of them weighing nearly twenty kilograms. In 1661 a bank in Stockholm run by Johan Palmstruch began to issue paper notes that could be exchanged for coin at any time. They were an immediate success, and this was their undoing. The bank printed far more than it could cover, customers lined up to demand their metal, and within a few years it had collapsed. Palmstruch was put on trial, but the idea did not die with his bank. Its business was taken over by the state in 1668, and the institution that resulted is now the oldest central bank in the world.",
+        "Elsewhere, paper money tended to be invented in a hurry. In 1685 the French colony in Canada was waiting for the ship that brought the soldiers' wages, and the ship did not come. The official in charge collected playing cards, wrote a value on each, signed them and used them to pay the troops, promising to exchange them for coin when the money arrived. The trick worked so well that it was repeated many times. Five years later the English colony of Massachusetts, faced with soldiers back from a failed military expedition and nothing to pay them with, printed notes that people could use to settle their taxes.",
+        "Wherever notes went, forgers followed. In early nineteenth-century Britain, low-value notes were so simple in design that copying them became a common crime, and hundreds of people were hanged for making or passing false ones. Printers answered with watermarks and finer engraving. In colonial America, Benjamin Franklin had hit on an ingenious solution: he printed images taken from actual leaves, whose delicate veins are never the same twice and were almost impossible for an engraver to reproduce. The race has continued ever since. In 1988 Australia introduced a note made not of paper but of polymer, a kind of plastic, with a transparent window that defeated the colour photocopiers of the day. Such notes also last considerably longer than paper ones.",
+        "For a long time, what stood behind a banknote was a promise that it could be turned into gold or silver. That link was broken during the First World War, partly restored afterwards, and finally cut in 1971, when the United States stopped exchanging dollars for gold with other governments. Since then, notes have been worth something simply because people believe that others will accept them, and because governments insist on being paid in them. It may be that even the paper itself is no longer necessary. In Sweden, where the European story began, many shops now decline cash altogether, and customers pay with a card or a telephone. The promise survives; only the object has gone."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            ["i", "A bank that failed but left something lasting behind"],
+            ["ii", "How travellers brought banknotes to Europe"],
+            ["iii", "Quick solutions when wages could not be paid"],
+            ["iv", "A way of moving wealth without moving coins"],
+            ["v", "Belief takes the place of precious metal"],
+            ["vi", "The effect of paper money on farming communities"],
+            ["vii", "A long contest with criminals"],
+            ["viii", "Private receipts become state money"],
+            ["ix", "The discovery of new sources of gold"],
+            ["x", "Too many notes and a return to older forms of money"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "iv", "ex": "Paragraf A menjelaskan sertifikat flying cash yang memungkinkan pedagang memindahkan kekayaan tanpa membawa koin.", "ev": "received a certificate, and used it to collect the same sum when he reached his own province" },
+            { "q": "Paragraph B", "key": "viii", "ex": "Tanda terima dari pemilik toko beredar sebagai uang lalu diambil alih negara.", "ev": "In the 1020s the state took over the business and issued notes of its own" },
+            { "q": "Paragraph C", "key": "x", "ex": "Pencetakan berlebihan membuat uang kertas tak bernilai dan Tiongkok kembali ke logam. Judul ii menjebak karena Marco Polo disebut, tetapi pembacanya tidak percaya dan ia tidak membawa uang kertas ke Eropa.", "ev": "the Chinese had largely given up on notes and gone back to metal" },
+            { "q": "Paragraph D", "key": "i", "ex": "Bank Palmstruch runtuh, tetapi usahanya diteruskan negara dan menjadi bank sentral tertua di dunia.", "ev": "the institution that resulted is now the oldest central bank in the world" },
+            { "q": "Paragraph E", "key": "iii", "ex": "Kartu remi di Kanada dan uang kertas Massachusetts adalah solusi mendadak untuk membayar tentara.", "ev": "Elsewhere, paper money tended to be invented in a hurry" },
+            { "q": "Paragraph F", "key": "vii", "ex": "Seluruh paragraf membahas pemalsu dan upaya percetakan melawannya hingga masa kini.", "ev": "Wherever notes went, forgers followed" },
+            { "q": "Paragraph G", "key": "v", "ex": "Setelah kaitan dengan emas diputus, uang bernilai karena orang percaya. Judul ix menjebak karena emas disebut, tetapi bukan penemuan sumber baru.", "ev": "notes have been worth something simply because people believe that others will accept them" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "In Sichuan, people used low-value coins made of ____.", "key": "iron", "ex": "Koin sehari-hari di Sichuan terbuat dari besi, bukan perunggu.", "ev": "the coins in daily use were made of iron rather than bronze" },
+            { "q": "The Mongol emperors printed too much money because they needed to pay for ____.", "key": "wars", "ex": "Godaan membiayai perang dengan mencetak uang terlalu kuat sehingga nilainya jatuh.", "ev": "the temptation to pay for wars by printing was too strong" },
+            { "q": "Before banknotes appeared in Sweden, some money there was in the form of heavy ____.", "key": "copper plates", "ex": "Sebagian uang Swedia berupa lempengan tembaga, yang terbesar hampir dua puluh kilogram.", "ev": "some of its money took the form of copper plates" },
+            { "q": "In French Canada, soldiers were once paid with signed ____.", "key": "playing cards", "ex": "Pejabat setempat menulis nilai dan menandatangani kartu remi untuk membayar tentara.", "ev": "The official in charge collected playing cards, wrote a value on each, signed them" },
+            { "q": "The people of Massachusetts could use their colony's notes to pay ____.", "key": "taxes", "alt": ["their taxes"], "ex": "Uang kertas Massachusetts dapat dipakai untuk melunasi pajak.", "ev": "printed notes that people could use to settle their taxes" },
+            { "q": "Franklin made notes hard to copy by printing pictures of real ____ on them.", "key": "leaves", "ex": "Franklin mencetak gambar dari daun asli karena urat daun tidak pernah sama dua kali.", "ev": "he printed images taken from actual leaves" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Trouble with Doing Two Things at Once",
+      "topic": "science",
+      "paragraphs": [
+        "Few phrases appear in job advertisements as often as 'able to multitask'. The word was coined in the 1960s to describe computers, and it is worth remembering what those machines actually did. With only one processor, they could not run two programs simultaneously. They worked on one for a fraction of a second, put it aside, worked on the other, and returned, so rapidly that the user never noticed. When we apply the term to ourselves, we imagine that we are claiming the power to do several things at once. In fact the original, humbler meaning describes us far better than most of those who use the word suspect.",
+        "Of course, some activities really can be combined. We walk and chat without falling over, because walking has become automatic and asks almost nothing of the conscious mind. Trouble begins when two activities draw on the same limited resource. Reading a report while listening to a colleague is hard because both require us to process language. In such cases, the mind alternates, and alternation has a price. As long ago as 1927 the psychologist Arthur Jersild timed students working through lists of numbers. When they had to add and subtract by turns, they were markedly slower than when they completed all of one kind before starting the other. The finding has been confirmed in many forms since. Practice reduces the delay, as does advance warning, but neither has been found to remove it entirely.",
+        "Defenders of multitasking reply that the delay is trivial, often no more than a few tenths of a second. As a description of the laboratory, this is correct; as a description of the office, it misses the point. A person called away from a half-written report does not simply lose the instant in which attention shifts. Part of the mind stays behind with the unfinished job, and performance on the next one suffers accordingly. On returning, the writer must rebuild the whole context: what the argument was, which figures had been checked, what the next sentence was going to be. None of this shows up in an experiment that lasts twenty minutes and uses lists of digits.",
+        "In a car, the consequences are graver. Numerous simulator studies have found that drivers who are talking on a telephone react late and can look directly at a sign without registering it. What is less well known is that using a hands-free device seems to make remarkably little difference, since the difficulty lies in the conversation and not in the hand. By outlawing only telephones that are held, many governments have, in my view, unintentionally told drivers that the alternative is safe. It is sometimes objected that we do not forbid people to talk to their passengers. But a passenger can see the lorry pulling out ahead, and stops talking. The voice on the telephone does not.",
+        "Are there people to whom none of this applies? Apparently, yes, though they are scarce. In one well-known experiment, roughly one participant in forty drove a simulator and performed a demanding memory exercise together with no measurable loss in either. Unfortunately, most of us are inclined to believe that we belong to this fortunate group. Research comparing people's opinion of their own ability with their actual scores has found that those who multitask most frequently, and rate themselves most highly, tend to be among the worst at it. Confidence, in this field, is something close to a warning sign.",
+        "It is tempting to go further and claim that a life of flickering screens is ruining our powers of concentration. In 2009 a widely reported study found that students who habitually used several media at the same time were more easily distracted by irrelevant information than those who did not. The headlines wrote themselves. Later attempts to repeat the result have been inconsistent, however, with some finding a similar effect and others none. Moreover, even if the link is real, we do not know which way it runs. Perhaps the habit weakens attention; perhaps people whose attention wanders are the ones drawn to the habit. Until that is settled, talk of damaged brains is premature.",
+        "Nor should it be assumed that every change of task is a loss. Someone sorting several hundred forms may well do it better if the work is broken up, because variety holds off boredom. People who are stuck on a difficult problem quite often find that the answer arrives after they have turned to something else. The common feature of these cases is that the switch comes at a moment the worker has chosen, when the first task is either finished, monotonous or going nowhere. That is a very different matter from being interrupted in mid-thought by a machine.",
+        "This, I think, is where the usual advice goes wrong. We are told to be stronger: to silence our telephones, to resist our inboxes, to learn to focus. Such self-discipline is admirable, but it will achieve little in a workplace where a message left unanswered for ten minutes is taken as a sign of laziness. Attention is treated as a private virtue when it is largely a product of the conditions in which people work. An organisation that wants careful thinking from its staff has to make it acceptable for them to be, for some hours in the day, unavailable. It might begin by removing a certain phrase from its job advertisements."
+      ],
+      "groups": [
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the reading passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "The way early computers worked is a good description of how people handle several tasks.", "key": "YES", "ex": "Penulis menyatakan makna asli (bergantian cepat, bukan serentak) jauh lebih tepat menggambarkan manusia.", "ev": "the original, humbler meaning describes us far better than most of those who use the word suspect" },
+            { "q": "With enough practice, the cost of switching between tasks can be eliminated.", "key": "NO", "ex": "Latihan mengurangi jeda, tetapi tidak pernah terbukti menghilangkannya sepenuhnya.", "ev": "Practice reduces the delay, as does advance warning, but neither has been found to remove it entirely" },
+            { "q": "Laws against hand-held telephones have given drivers a mistaken idea about safety.", "key": "YES", "ex": "Menurut penulis, melarang hanya telepon yang dipegang tanpa sengaja memberi kesan bahwa perangkat hands-free aman.", "ev": "many governments have, in my view, unintentionally told drivers that the alternative is safe" },
+            { "q": "People who can multitask without any loss of performance are born with this ability.", "key": "NOT GIVEN", "ex": "Penulis mengatakan orang seperti itu langka, tetapi tidak membahas apakah kemampuannya bawaan atau hasil belajar.", "ev": "Apparently, yes, though they are scarce" },
+            { "q": "There is now sufficient evidence that using several media at once harms the brain.", "key": "NO", "ex": "Hasil penelitian tidak konsisten dan arah hubungannya belum diketahui, sehingga penulis menyebut klaim itu terlalu dini.", "ev": "talk of damaged brains is premature" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The writer refers to Arthur Jersild's work in order to show that", "options": [["A", "students are poorer at arithmetic than they used to be."], ["B", "subtraction demands more concentration than addition."], ["C", "early psychologists misunderstood the nature of attention."], ["D", "the cost of alternating between tasks has long been recognised."]], "key": "D", "ex": "Percobaan 1927 dipakai sebagai bukti awal bahwa berganti-ganti tugas memperlambat, dan temuan itu terus dikonfirmasi.", "ev": "As long ago as 1927 ... they were markedly slower than when they completed all of one kind before starting the other" },
+            { "q": "What is the writer's main criticism of those who defend multitasking?", "options": [["A", "They have not carried out any experiments."], ["B", "They judge real work by the results of simple tests."], ["C", "They exaggerate the length of the delay."], ["D", "They consider only people who work in offices."]], "key": "B", "ex": "Penulis mengakui jeda kecil itu benar di laboratorium, tetapi tidak menggambarkan kantor, tempat konteks harus dibangun ulang.", "ev": "As a description of the laboratory, this is correct; as a description of the office, it misses the point" },
+            { "q": "What does the writer suggest about people who are sure they are good at multitasking?", "options": [["A", "They are probably less skilled at it than others."], ["B", "They usually have unusually good memories."], ["C", "They tend to do it less often than they claim."], ["D", "They improve more quickly than other people."]], "key": "A", "ex": "Penelitian menunjukkan orang yang paling percaya diri justru termasuk yang terburuk.", "ev": "those who multitask most frequently, and rate themselves most highly, tend to be among the worst at it" },
+            { "q": "What is the writer doing in the seventh paragraph?", "options": [["A", "rejecting the evidence presented earlier"], ["B", "explaining why some jobs are more boring than others"], ["C", "recognising situations in which changing tasks is useful"], ["D", "comparing the working habits of different professions"]], "key": "C", "ex": "Paragraf G mengakui pergantian tugas bisa berguna bila waktunya dipilih sendiri; penulis tidak menolak bukti sebelumnya.", "ev": "Nor should it be assumed that every change of task is a loss" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [
+            ["A", "both activities compete for the same mental capacity."],
+            ["B", "the work is finished in a shorter time."],
+            ["C", "one of the activities needs hardly any thought."],
+            ["D", "both speakers are aware of what is happening on the road."],
+            ["E", "employers alter their expectations of staff."],
+            ["F", "individuals learn to control themselves better."],
+            ["G", "it prevents people from losing interest."]
+          ],
+          "items": [
+            { "q": "It is easy to walk and talk at the same time because", "key": "C", "ex": "Berjalan sudah otomatis dan hampir tidak membutuhkan pikiran sadar.", "ev": "walking has become automatic and asks almost nothing of the conscious mind" },
+            { "q": "It is difficult to read while someone is speaking to us because", "key": "A", "ex": "Membaca dan menyimak sama-sama memproses bahasa sehingga memakai sumber daya mental yang sama.", "ev": "Reading a report while listening to a colleague is hard because both require us to process language" },
+            { "q": "Talking to a passenger is less risky than talking on the telephone because", "key": "D", "ex": "Penumpang melihat situasi jalan dan berhenti bicara saat ada bahaya, sedangkan lawan bicara di telepon tidak.", "ev": "a passenger can see the lorry pulling out ahead, and stops talking" },
+            { "q": "Breaking up a repetitive job can be helpful because", "key": "G", "ex": "Variasi menahan rasa bosan. Teks berkata hasilnya lebih baik, bukan lebih cepat (B).", "ev": "variety holds off boredom" },
+            { "q": "Workers are most likely to be able to concentrate if", "key": "E", "ex": "Penulis menilai disiplin diri (F) tidak banyak berguna; organisasilah yang harus menerima bahwa staf kadang tidak bisa dihubungi.", "ev": "An organisation that wants careful thinking from its staff has to make it acceptable for them to be, for some hours in the day, unavailable" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Recycling glass bottles",
+      "prompt": "The diagram below shows how used glass bottles are recycled.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "process",
+        "title": "How glass bottles are recycled",
+        "steps": [
+          "Customers leave empty bottles at a collection point",
+          "Lorries take the bottles to a recycling plant",
+          "Bottles are sorted by colour: clear, green and brown",
+          "High-pressure water removes labels and dirt",
+          "Machines crush the bottles into small pieces",
+          "Pieces are melted in a furnace at 1,500°C, with sand added",
+          "Liquid glass is shaped into new bottles in moulds",
+          "New bottles are filled at a drinks factory",
+          "Bottles are delivered to shops and sold to customers"
+        ],
+        "cyclical": true
+      },
+      "sampleAnswer": "The diagram illustrates the stages by which used glass bottles are turned into new ones. Overall, it is a continuous cycle of nine steps, which can be divided into three main phases: collection, processing at a plant, and the return of new bottles to consumers.\n\nThe cycle begins when customers leave their empty bottles at a collection point, from where lorries transport them to a recycling plant. On arrival, the bottles are sorted into three colours, namely clear, green and brown, before labels and dirt are removed with high-pressure water.\n\nOnce clean, the glass undergoes a complete change of form. It is first crushed into small pieces by machines, and these are then melted in a furnace at a temperature of 1,500°C, at which point sand is added. The resulting liquid is shaped in moulds to produce new bottles.\n\nIn the final phase, the new containers are filled at a drinks factory and delivered to shops, where they are bought by customers. After the drinks have been consumed, the empty bottles can be taken back to a collection point, and the whole process starts again.",
+      "sampleNotes": "Task Achievement: overview jelas menyebut sifat siklus, jumlah tahap, dan tiga fase, lalu semua tahap dilaporkan tanpa opini. Coherence: paragraf mengikuti fase dengan penanda urutan yang bervariasi (On arrival, Once clean, In the final phase). Lexical Resource: parafrase label diagram (undergoes a complete change of form, containers). Grammar: kalimat pasif, klausa waktu, dan klausa relatif dipakai dengan akurat."
+    },
+    "task2": {
+      "title": "Paying for the arts",
+      "essayType": "Discuss both views and give your own opinion",
+      "prompt": "Some people believe that governments should spend public money on the arts, such as theatre, music and painting. Others think that artists and arts organisations should find their own sources of income.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Whether theatres, orchestras and galleries deserve support from the taxpayer is a question that divides opinion. While I accept that artists should earn part of their own living, I believe that a certain amount of public funding is justified.\n\nThose who oppose state support usually argue from priorities and fairness. Government budgets are limited, and money given to an opera house cannot be spent on hospitals or schools, which everyone needs. Moreover, audiences for some art forms tend to be relatively wealthy, so a subsidy may mean that ordinary workers are paying for the entertainment of people richer than themselves. Supporters of this view add that financial pressure can be healthy. Popular musicians and film-makers, for example, survive by creating work that the public actually wants to see.\n\nOn the other hand, there are good reasons for not leaving culture entirely to the market. The first is access. Without grants, ticket prices would rise and small towns would probably lose their theatres and museums, leaving the arts to those who live in large cities and can afford them. The second is that commercial success is a poor guide to lasting value. Experimental work rarely makes a profit at first, yet it often influences the films, fashion and design that later become profitable. In many countries, traditional forms such as puppet theatre would also disappear if they depended on ticket sales alone.\n\nIn my opinion, the most sensible approach is a mixture of the two. Public money should be directed towards what the market will not provide, such as performances in schools, heritage crafts and the early careers of talented artists, while established companies should be expected to raise a growing share of their income from sales and sponsors.\n\nIn conclusion, although the arts should not be protected from all financial reality, modest and carefully targeted funding benefits society as a whole.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas seimbang dan pendapat penulis muncul sejak pembuka, lalu dirinci sebagai solusi campuran. Coherence: tiap paragraf punya satu fungsi, dengan rujukan yang rapi (this view, the first, the second, the two). Lexical Resource: kolokasi topik seperti subsidy, commercial success, heritage crafts, raise a share of income. Grammar: variasi kalimat kompleks, pengandaian, dan klausa konsesi dengan kesalahan minimal."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Reading and watching the news", "questions": ["How do you usually find out what is happening in the world?", "Do you prefer local news or international news?", "Did you follow the news when you were a child?", "Are there any kinds of news you avoid?"] },
+        { "topic": "Walls and decoration", "questions": ["What do you have on the walls of your home?", "Did you put up posters or pictures when you were younger?", "Do you prefer plain rooms or rooms with a lot of decoration?", "Would you like to change the colour of any room in your home?"] },
+        { "topic": "Rain", "questions": ["Does it rain a lot where you live?", "How do you feel about rainy days?", "What do you like doing when it rains?", "Has heavy rain ever changed your plans?"] }
+      ],
+      "modelAnswer": "How do you usually find out what is happening in the world? — Mostly on my phone, to be honest. I've got a news app that sends me the main headlines, and I skim through them over breakfast. If something looks important, I'll read the full article on the train.\n\nAre there any kinds of news you avoid? — Yes, celebrity gossip, mainly. I don't really see why I should care who's getting divorced. I also try not to read about crime late at night, because it tends to stay in my head.\n\nHow do you feel about rainy days? — I actually quite like them, as long as I don't have to go anywhere. There's something cosy about sitting by the window with a hot drink. It's a different story when I'm waiting for a bus, though."
+    },
+    "part2": {
+      "promptText": "Describe a piece of news that you found interesting.",
+      "points": ["what the news was about", "where and when you heard or read it", "who you talked to about it", "and explain why you found it interesting"],
+      "modelAnswer": "I'd like to talk about a story I came across a few months ago, which was about an old man in a village not too far from my hometown who had spent about twenty years planting trees on a bare hillside, completely on his own. I saw it on a local news website while I was waiting for a friend in a café, and I only clicked on it because of the photograph, which showed the same hill before and after.\n\nAccording to the article, the stream in his village used to dry up every summer, and he remembered that when he was a boy there had been a small forest above it. So he started carrying seedlings up there, just a few each week. His neighbours thought he was a bit crazy. But over the years the trees grew, and now, apparently, there's water in the stream for most of the year, and birds have come back as well.\n\nI told my friend about it as soon as she arrived, and then I sent the link to my father, because he's really keen on gardening. He rang me that evening and we had quite a long chat about it.\n\nIt interested me for two reasons, I suppose. First, most of what you read in the news is pretty depressing, and it's usually about politicians or big companies. This was about an ordinary person who saw a problem and quietly got on with solving it. And second, it made me think about patience. I tend to give up if I don't see results in a couple of weeks, and here was someone who'd waited two decades. I haven't planted a forest yet, but I did buy a lemon tree for my balcony, so it obviously had some effect on me."
+    },
+    "part3": {
+      "topic": "News and the media",
+      "questions": [
+        "Why do newspapers and news websites publish more bad news than good news?",
+        "How has the way people get their news changed in the last twenty years?",
+        "Do you think young people are less interested in the news than older people?",
+        "How can people decide whether a news story is reliable?",
+        "Should governments have any control over what the media can report?",
+        "Will printed newspapers disappear completely in the future?"
+      ],
+      "modelAnswer": "Why do newspapers and news websites publish more bad news than good news? — I think it's mainly because bad news gets our attention. If there's a danger somewhere, we feel we need to know about it, whereas a story about a school that's running smoothly doesn't seem urgent. And news companies depend on advertising, so they'll naturally choose whatever makes people click. Having said that, I do think there's a growing demand for more hopeful stories, because a lot of people say they feel exhausted by the news.\n\nHow can people decide whether a news story is reliable? — Well, the first thing I'd do is check who published it, and whether any other serious organisation is reporting the same thing. If it only appears on one strange website, that's a bad sign. It's also worth looking at the date, since old stories are often shared again as if they were new. And finally, if a headline makes you really angry, it's probably a good idea to slow down, because that's often exactly what it was designed to do."
+    }
+  }
+}

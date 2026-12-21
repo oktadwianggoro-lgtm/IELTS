@@ -201,7 +201,7 @@
         "instructions": "Isi dengan satu kata penghubung kontras."
       },
       "answerKey": "whereas",
-      "acceptedAnswers": ["while", "whilst", "but"],
+      "acceptedAnswers": ["while", "whilst", "but", "yet"],
       "wordLimit": 1,
       "explanation": "'Whereas/while' menghubungkan dua klausa yang membandingkan dua kelompok secara kontras — ini pilihan terbaik untuk menunjukkan range di Part 3. 'But' juga benar secara tata bahasa, tetapi lebih sederhana. 'Although' kurang tepat di sini karena bermakna konsesi ('meskipun'), bukan perbandingan dua kelompok.",
       "topics": ["society-culture"],
@@ -258,6 +258,46 @@
       "explanation": "Part 3 membahas isu umum; bicarakan masyarakat secara luas dan gunakan pengalaman pribadi hanya sebagai contoh pendukung.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-SPEAK-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite using \"unlikely\": \"Robots probably won't replace teachers.\"",
+        "instructions": "Mulai dengan 'Robots are…'."
+      },
+      "answerKey": "Robots are unlikely to replace teachers.",
+      "explanation": "'Probably won't' = 'are unlikely to' + V1. Jangan menulis 'are unlikely to not replace' (negatif ganda) atau 'are unlikely replace' (tanpa 'to'). Pola ini memberi variasi saat berspekulasi di Part 3.",
+      "topics": ["technology", "education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-SPEAK-002-Q9",
+      "type": "ORDERING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Order these predictions from MOST certain that cash will disappear to LEAST: (A) Cash might disappear. (B) Cash will definitely disappear. (C) Cash is unlikely to disappear. (D) Cash will probably disappear.",
+        "instructions": "Tulis urutan huruf, misalnya A-B-C-D."
+      },
+      "answerKey": "B-D-A-C",
+      "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
+      "explanation": "Skala keyakinan: will definitely (sangat yakin) → will probably (cukup yakin) → might (mungkin) → is unlikely to (kecil kemungkinan). 'Might' masih membuka kemungkinan, sedangkan 'unlikely' sudah condong ke 'tidak'.",
+      "topics": ["economy-business", "technology"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B2-SPEAK-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"Cities are far more noisier than villages, so many retired people move away.\"",
+        "instructions": "Hapus SATU kata yang salah dan tulis ulang seluruh kalimat."
+      },
+      "answerKey": "Cities are far noisier than villages, so many retired people move away.",
+      "explanation": "'Noisier' sudah berbentuk comparative, jadi 'more' harus dihapus (tidak boleh ada comparative ganda). 'Far' tetap benar karena berfungsi sebagai penguat: far/much noisier than.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
     }
   ]
 }

@@ -241,6 +241,57 @@
       "explanation": "Answer (B) → Reason (C) → Detail/Example (A).",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-SPEAK-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Examiner: \"Did you spend much time outdoors as a child?\" Which is the best Part 1 answer?"
+      },
+      "options": [
+        { "id": "A", "text": "Not really. My parents worked long hours, so I mostly stayed in and read comics at my grandmother's house." },
+        { "id": "B", "text": "Yes, I often play football in the park because it is good for my health." },
+        { "id": "C", "text": "Outdoor activities are essential for the healthy development of every child in the world." },
+        { "id": "D", "text": "Yes, I did." }
+      ],
+      "answerKey": "A",
+      "explanation": "A menjawab langsung, memberi alasan dan detail, serta memakai past simple sesuai pertanyaan 'Did you…'. B cukup panjang tetapi tense-nya present dan membahas kebiasaan sekarang. C umum dan terdengar hafalan, D terlalu pendek. Jawaban 'tidak' sama baiknya dengan 'ya' asalkan dikembangkan.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-SPEAK-001-Q9",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the description. Which criterion needs the most improvement?",
+        "context": "The candidate speaks without long pauses and links ideas well. A written transcript of the answers shows varied tenses and precise vocabulary. However, while listening, the examiner often had to guess which word was said, because 'three' sounded like 'tree' and the endings of 'worked' and 'likes' were hard to hear."
+      },
+      "options": [
+        { "id": "A", "text": "Fluency and Coherence" },
+        { "id": "B", "text": "Lexical Resource" },
+        { "id": "C", "text": "Grammatical Range and Accuracy" },
+        { "id": "D", "text": "Pronunciation" }
+      ],
+      "answerKey": "D",
+      "explanation": "Masalahnya ada pada bunyi yang tidak jelas saat didengar → Pronunciation. Grammatical Range and Accuracy menjebak karena -ed dan -s sulit terdengar, tetapi transkrip menunjukkan tense-nya tepat dan bervariasi; yang bermasalah adalah pelafalannya.",
+      "topics": ["pronunciation", "test-strategy"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B1-SPEAK-001-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Examiner: \"How long have you lived in your hometown?\" Candidate: \"I live there since I was born, and I never move.\" Fix the candidate's answer.",
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA kedua bentuk kata kerja (live, never move) ke present perfect."
+      },
+      "answerKey": "I have lived there since I was born, and I have never moved.",
+      "acceptedAnswers": ["I've lived there since I was born, and I've never moved.", "I have lived there since I was born and I have never moved.", "I've lived there since I was born and I've never moved.", "I have lived there since I was born, and I've never moved.", "I've lived there since I was born, and I have never moved."],
+      "explanation": "Pertanyaan memakai 'How long have you lived…', jadi jawabannya juga present perfect: have lived, have never moved. 'Since I was born' tetap past simple karena menunjuk titik awal. 'I live … since' adalah terjemahan langsung dari 'saya tinggal di sana sejak lahir'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 60
     }
   ]
 }

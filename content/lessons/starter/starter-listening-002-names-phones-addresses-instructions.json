@@ -164,7 +164,7 @@
         "instructions": "Tulis angka saja."
       },
       "answerKey": "08126647",
-      "acceptedAnswers": ["0812 66 47", "0812 6647", "0812-66-47", "0812-6647"],
+      "acceptedAnswers": ["0812 66 47", "0812 6647", "0812-66-47", "0812-6647", "0 8 1 2 6 6 4 7", "0-8-1-2-6-6-4-7", "081 266 47"],
       "explanation": "'Oh' = 0 dan 'double six' = 66, jadi 0812 66 47.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
@@ -249,6 +249,54 @@
       "explanation": "'Turn the page' = membalik halaman; 'Don't' = jangan.",
       "topics": ["education"],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the surname.",
+        "context": "Transcript: 'Is that Perry with an E?' - 'No, not with an E. It's P, A, double R, Y.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "Parry",
+      "explanation": "Pembicara kedua mengoreksi ejaannya: P-A-double R-Y = PARRY. 'Perry' adalah tebakan yang salah, dan 'Pary' salah karena 'double R' berarti dua huruf R.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the phone number.",
+        "context": "Transcript: 'It's oh-seven, double three, nine-oh, double one.'",
+        "instructions": "Tulis angka saja."
+      },
+      "answerKey": "07339011",
+      "acceptedAnswers": ["07 33 90 11", "0733 9011", "0733 90 11", "0 7 3 3 9 0 1 1", "0733-9011", "07-33-90-11"],
+      "explanation": "'Oh' = 0, 'double three' = 33, dan 'double one' = 11, jadi 07 33 90 11 (delapan angka). Kesalahan umum adalah menulis satu angka saja setelah 'double', atau melewatkan 'oh'.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STARTER-LISTENING-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What should the students do FIRST?",
+        "context": "Transcript: 'Please don't write in your books. Write your answers on the answer sheet. Then check them with a partner.'"
+      },
+      "options": [
+        { "id": "A", "text": "Check the answers with a partner" },
+        { "id": "B", "text": "Write in their books" },
+        { "id": "C", "text": "Turn the page" },
+        { "id": "D", "text": "Write on the answer sheet" }
+      ],
+      "answerKey": "D",
+      "explanation": "Urutannya: tulis jawaban di lembar jawaban, 'Then' (kemudian) cek dengan teman. Jadi A adalah langkah kedua. B justru dilarang ('don't write in your books'), dan C tidak disebut.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
     }
   ]
 }

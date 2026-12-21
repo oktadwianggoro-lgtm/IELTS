@@ -179,7 +179,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "The library has a lot of useful information.",
-      "acceptedAnswers": ["The library has a lot of useful information", "The library has much useful information.", "The library has much useful information", "The library has lots of useful information.", "The library has lots of useful information", "The library has plenty of useful information.", "The library has plenty of useful information", "The library has a great deal of useful information.", "The library has a great deal of useful information", "The library has some useful information.", "The library has some useful information"],
+      "acceptedAnswers": ["The library has a lot of useful information", "The library has much useful information.", "The library has much useful information", "The library has lots of useful information.", "The library has lots of useful information", "The library has plenty of useful information.", "The library has plenty of useful information", "The library has a great deal of useful information.", "The library has a great deal of useful information", "The library has some useful information.", "The library has some useful information", "The library has many useful pieces of information.", "The library has useful information."],
       "explanation": "'Information' uncountable: tidak memakai -s dan tidak memakai 'many'. Gunakan 'a lot of' atau 'much'.",
       "topics": ["education"],
       "estimatedSeconds": 40
@@ -239,6 +239,45 @@
       "explanation": "'Advice' uncountable; untuk menghitungnya gunakan 'a piece of advice'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-003-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The quality of the roads in these villages ____ poor.",
+        "instructions": "Tulis 'is' atau 'are'."
+      },
+      "answerKey": "is",
+      "explanation": "Inti subjeknya 'the quality' (tunggal), jadi 'is'. 'Roads' dan 'villages' memang jamak, tetapi keduanya hanya bagian dari frasa 'of ...' dan 'in ...' yang menjelaskan 'quality'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-003-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Each of the new houses have a small garden.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Each of the new houses has a small garden.",
+      "explanation": "'Each' (masing-masing) selalu dianggap tunggal, jadi kata kerjanya 'has'. 'Houses' yang jamak hanya menjelaskan 'each', bukan inti subjek.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "GLAB-003-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the second sentence so it means the same: \"Only a small number of people came to the meeting.\" → \"Very ____ people came to the meeting.\"",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "few",
+      "explanation": "'People' countable dan jamak, jadi 'sangat sedikit orang' = 'very few people'. 'Little' hanya untuk uncountable (very little water), dan 'a few' tidak bisa dipakai setelah 'very'.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 35
     }
   ]
 }

@@ -238,6 +238,55 @@
       "explanation": "'It is often claimed' melaporkan pandangan umum, dan 'however... far more mixed' menunjukkan penulis meragukannya.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-READ-001-Q8",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Supporters of timber towers tend to overlook some important conditions.",
+        "context": "(A) Timber towers have been hailed as the answer to the construction industry's carbon problem: trees absorb carbon as they grow, and a wooden beam keeps it locked away for decades. (B) The logic is sound as far as it goes. What enthusiasts tend to pass over is that the benefit depends on where the timber comes from and on what happens when the building is demolished. Wood that is felled faster than it is replanted, or burned at the end of its life, offers little advantage. (C) Some engineers go further and dismiss the whole movement as a marketing exercise. That seems to me unjust. Even on cautious assumptions, timber from well-managed forests compares favourably with steel and concrete. The case for wood, in short, is a conditional one, and it is the conditions, not the principle, that deserve our scrutiny.",
+        "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+      },
+      "answerKey": "YES",
+      "evidence": "Paragraf B: 'What enthusiasts tend to pass over is that the benefit depends on…'",
+      "explanation": "'Enthusiasts tend to pass over' = 'supporters tend to overlook', dan 'the benefit depends on' = syarat yang penting. Ini suara penulis sendiri, bukan pandangan yang dilaporkan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "ENR-READ-001-Q9",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 5,
+      "prompt": {
+        "text": "The timber-building movement is little more than a marketing exercise.",
+        "context": "(A) Timber towers have been hailed as the answer to the construction industry's carbon problem: trees absorb carbon as they grow, and a wooden beam keeps it locked away for decades. (B) The logic is sound as far as it goes. What enthusiasts tend to pass over is that the benefit depends on where the timber comes from and on what happens when the building is demolished. Wood that is felled faster than it is replanted, or burned at the end of its life, offers little advantage. (C) Some engineers go further and dismiss the whole movement as a marketing exercise. That seems to me unjust. Even on cautious assumptions, timber from well-managed forests compares favourably with steel and concrete. The case for wood, in short, is a conditional one, and it is the conditions, not the principle, that deserve our scrutiny.",
+        "instructions": "Do the statements agree with the views of the writer? Write YES, NO or NOT GIVEN."
+      },
+      "answerKey": "NO",
+      "evidence": "Paragraf C: 'That seems to me unjust.'",
+      "explanation": "Frasa 'a marketing exercise' memang ada di teks, tetapi milik 'some engineers'. Penulis langsung menolaknya dengan 'That seems to me unjust'. Kritiknya di paragraf B hanya menyangkut syarat, bukan gerakan itu secara keseluruhan.",
+      "topics": ["environment"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "ENR-READ-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Which statement best summarises the writer's overall position?",
+        "context": "(A) Timber towers have been hailed as the answer to the construction industry's carbon problem: trees absorb carbon as they grow, and a wooden beam keeps it locked away for decades. (B) The logic is sound as far as it goes. What enthusiasts tend to pass over is that the benefit depends on where the timber comes from and on what happens when the building is demolished. Wood that is felled faster than it is replanted, or burned at the end of its life, offers little advantage. (C) Some engineers go further and dismiss the whole movement as a marketing exercise. That seems to me unjust. Even on cautious assumptions, timber from well-managed forests compares favourably with steel and concrete. The case for wood, in short, is a conditional one, and it is the conditions, not the principle, that deserve our scrutiny."
+      },
+      "options": [
+        { "id": "A", "text": "Timber should replace steel and concrete in every new tower." },
+        { "id": "B", "text": "Engineers are right to dismiss timber towers." },
+        { "id": "C", "text": "The climate effect of timber towers is impossible to judge." },
+        { "id": "D", "text": "Timber's climate benefit is real, provided that certain conditions are met." }
+      ],
+      "answerKey": "D",
+      "explanation": "'The logic is sound as far as it goes' (B) dan 'a conditional one' (C) bersama-sama menghasilkan D. A mengabaikan syarat, B adalah pandangan yang ditolak penulis, dan C bertentangan dengan 'compares favourably … even on cautious assumptions'.",
+      "topics": ["environment", "cities-housing"],
+      "estimatedSeconds": 85
     }
   ]
 }

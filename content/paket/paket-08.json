@@ -1,0 +1,409 @@
+{
+  "code": "PAKET-08",
+  "order": 8,
+  "title": "Paket 08 — Bahasa, Alam, dan Generasi",
+  "description": "Paket tryout tingkat pra-menengah: kursus bahasa, daur ulang lingkungan, iklan, burung hantu, terumbu karang, fotografi awal, dan kebiasaan meniru orang lain.",
+  "tier": "PRE_INTERMEDIATE",
+  "targetBand": "5.0–5.5",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Asking about a language course",
+      "topic": "education",
+      "voices": { "Mark": "m", "Elena": "f" },
+      "script": [
+        ["Mark", "Good afternoon, Harbour Language Centre. Mark speaking."],
+        ["Elena", "Oh, hello. I'd like some information about your evening classes, please. I saw on your website that you teach Portuguese."],
+        ["Mark", "We do, yes. Can I ask why you'd like to learn it? We have a special course for people who need it for work."],
+        ["Elena", "No, it's not for work. My brother lives in Lisbon, and I'm going to his wedding there next spring. I'd like to be able to talk to the other guests."],
+        ["Mark", "How lovely! And have you studied the language before?"],
+        ["Elena", "Only a little. I did a short course a few years ago, but I've forgotten most of it."],
+        ["Mark", "Then I think our second level would suit you. It's called Everyday Portuguese. There are two groups this term. One meets on Tuesdays and the other on Wednesdays."],
+        ["Elena", "Tuesdays would be better for me, actually."],
+        ["Mark", "Let me check. Oh, I'm sorry, the Tuesday group filled up yesterday. There are still three places on Wednesdays."],
+        ["Elena", "Well, Wednesday is possible. I can change my swimming to another day. What time does it start? I don't finish work until six."],
+        ["Mark", "You'll have plenty of time. It starts at six forty-five, and it finishes at quarter past eight."],
+        ["Elena", "Good. And how long does the course last? Is it ten weeks?"],
+        ["Mark", "It used to be ten, but students wanted more speaking practice, so now it's twelve weeks. The first class is in the last week of September."],
+        ["Elena", "That sounds good. And how much is it?"],
+        ["Mark", "The full price is one hundred and ninety-five pounds. But if you book before the end of this month, it's only one hundred and sixty-five."],
+        ["Elena", "Oh, I'll definitely book this month, then. Does that include the book?"],
+        ["Mark", "Yes, the coursebook is included, and we give you a folder as well. The only thing we ask you to bring is a pair of headphones, because we do some listening work on the computers."],
+        ["Elena", "That's no problem, I've got some. So, can I just come along on the first day?"],
+        ["Mark", "Almost. Before that, we need to be sure that it's the right level for you. So we'll send you a link to an online test. It only takes about twenty minutes, and you can do it at home."],
+        ["Elena", "A test! I hope it isn't too difficult."],
+        ["Mark", "Don't worry, nobody fails. It just helps the teacher. And she's very friendly. Her name is Sofia Pacheco."],
+        ["Elena", "Could you spell her surname for me? I'd like to write it down."],
+        ["Mark", "Of course. It's P, A, C, H, E, C, O."],
+        ["Elena", "Thank you. And apart from the classes, is there anything else I can do to practise? I don't know any Portuguese people here."],
+        ["Mark", "Well, there's a conversation group, but you have to pay extra for that. And we have a film club on Saturday mornings, which is free for all our students. They show films in different languages, and then everyone has coffee together."],
+        ["Elena", "Oh, I like the sound of the film club. I'd come to that. Now, how do I find you? I know you're on Bridge Road, but I've never noticed the building."],
+        ["Mark", "Lots of people walk past it! There's a big supermarket at one end of the road, but we're at the other end, right next to the fire station. Look for a blue door."],
+        ["Elena", "Ah, I know where you mean. My bus stops just there. Well, thank you very much. You've been really helpful."],
+        ["Mark", "You're welcome. If you give me your email address, I'll send you the link and the booking form now."],
+        ["Elena", "Great. It's elena dot rossi at quickmail dot com."],
+        ["Mark", "Perfect. You'll have it in a few minutes. We look forward to seeing you in September."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Harbour Language Centre – Portuguese evening course",
+          "limit": 2,
+          "items": [
+            { "q": "Reason for learning: her brother's ____ in Lisbon", "key": "wedding", "ex": "Elena akan menghadiri pernikahan kakaknya di Lisbon. Kursus untuk pekerjaan ditawarkan, tetapi bukan itu alasannya.", "ev": "I'm going to his wedding there next spring" },
+            { "q": "Day of the class: ____", "key": "Wednesday", "alt": ["Wednesdays"], "ex": "Kelompok Selasa sudah penuh, sehingga Elena menerima kelas hari Rabu.", "ev": "There are still three places on Wednesdays. ... Well, Wednesday is possible." },
+            { "q": "The class starts at ____ p.m.", "key": "6.45", "alt": ["6:45", "six forty-five", "18.45", "18:45"], "ex": "Kelas mulai pukul 6.45. Pukul enam adalah jam Elena selesai bekerja, dan 8.15 jam kelas berakhir.", "ev": "It starts at six forty-five" },
+            { "q": "Length of the course: ____ weeks", "key": "12", "alt": ["twelve"], "ex": "Dulu sepuluh minggu, sekarang dua belas minggu.", "ev": "It used to be ten ... now it's twelve weeks" },
+            { "q": "Price if she books this month: £____", "key": "165", "ex": "Harga penuh £195; bila memesan sebelum akhir bulan menjadi £165.", "ev": "if you book before the end of this month, it's only one hundred and sixty-five" },
+            { "q": "The coursebook is included, but students must bring their own ____", "key": "headphones", "ex": "Buku dan map disediakan; yang harus dibawa sendiri hanya headphone.", "ev": "The only thing we ask you to bring is a pair of headphones" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What must Elena complete before the course begins?", "key": "online test", "alt": ["a test", "test"], "ex": "Ia harus mengerjakan tes daring agar level kelasnya sesuai.", "ev": "we'll send you a link to an online test" },
+            { "q": "What is the teacher's surname?", "key": "Pacheco", "alt": ["Sofia Pacheco"], "ex": "Nama belakang guru dieja P-A-C-H-E-C-O.", "ev": "Her name is Sofia Pacheco. ... It's P, A, C, H, E, C, O." },
+            { "q": "Which activity is free for students on Saturdays?", "key": "film club", "ex": "Klub film gratis bagi semua siswa, sedangkan kelompok percakapan berbayar.", "ev": "we have a film club on Saturday mornings, which is free for all our students" },
+            { "q": "What is the language centre next to?", "key": "fire station", "alt": ["firestation"], "ex": "Letaknya tepat di sebelah kantor pemadam kebakaran; supermarket ada di ujung jalan yang lain.", "ev": "right next to the fire station" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A new community recycling scheme",
+      "topic": "environment",
+      "voices": { "Speaker": "m" },
+      "script": [
+        ["Speaker", "Good evening, everybody, and thank you for coming out on such a wet night. My name's Peter Lowe, and I'm here to explain the new recycling scheme for Ashby Green, which begins on the first of next month. I'll talk for about ten minutes, and then you can ask me anything you like."],
+        ["Speaker", "First, why are we changing things? Some people think that we want to save money, and others have heard that the old lorries are worn out. In fact, the reason is simpler than that. With the old system, everything went into one container. Food and broken glass got mixed up with the paper, and as a result, nearly half of what you carefully collected couldn't be recycled at all. By asking you to separate things at home, we can solve that problem."],
+        ["Speaker", "The next question is always about collection days. At the moment your rubbish is collected on Mondays, and that will stay the same. The recycling lorry, though, will come on Thursdays, every week. Please put everything outside your front door by seven in the morning. Some people have asked if they can put it out the night before, but we'd rather you didn't, because foxes and cats open the bags and leave a mess in the street."],
+        ["Speaker", "We also need some help. We already have enough drivers, and a local company has offered to print all our leaflets. What we're really looking for is people who can visit their neighbours, especially during the first few weeks, and explain how everything works. It only takes an hour or two a week, and we'll give you some training first. If you're interested, please write your name on the list by the door."],
+        ["Speaker", "And here's some good news. When we sell the glass and paper, we earn a little money. Last year, people suggested several ways of using it, such as new street lights or a party in the summer. In the end, you voted for new play equipment in the park, so that's what the money will pay for. We hope that it'll be ready by next spring."],
+        ["Speaker", "Now, let's look at what goes where. Each home will get a blue box and a green bag, and there are two other ways of recycling things as well. Let's start with glass. All your bottles and jars go into the blue box. Please wash them quickly first, and take off the lids. Newspapers and magazines are different. Paper has to stay dry, so it all goes into the green bag, which closes at the top. Then cardboard milk cartons. You might think they belong with the paper, but they've got a thin layer of plastic inside, so please put them in the box with the glass, not in the bag."],
+        ["Speaker", "Some things are too dangerous or too special for the lorry. Never put old batteries in the box or the bag, because they can start a fire. Instead, bring them here to the community centre. There's a red container for them beside the front desk. We've got a big container for clothes and shoes here too, just outside the main entrance, so please don't leave those in front of your house either. They're no use to anyone if they get wet."],
+        ["Speaker", "And finally, large things. If you've got an old sofa or some broken garden furniture, please don't try to carry it here on the bus! Just give us a ring, and we'll arrange a day to come and pick it up from your home. There's no charge for the first two items each year. All of this information is in the leaflet that you'll find on your chair, and there's a phone number on the back if you're not sure about something. So, who'd like to ask the first question?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why is a new recycling scheme being introduced?", "options": [["A", "The old system cost too much money."], ["B", "The old lorries no longer work well."], ["C", "Too many things could not be recycled."]], "key": "C", "ex": "Karena semua dicampur, hampir setengahnya tidak dapat didaur ulang. Soal uang dan truk hanya dugaan warga.", "ev": "nearly half of what you carefully collected couldn't be recycled at all" },
+            { "q": "When should people put out their recycling?", "options": [["A", "on Thursday morning"], ["B", "on Monday morning"], ["C", "on Wednesday night"]], "key": "A", "ex": "Truk daur ulang datang hari Kamis dan barang harus sudah di luar pukul tujuh pagi, bukan malam sebelumnya. Senin untuk sampah biasa.", "ev": "will come on Thursdays, every week. Please put everything outside your front door by seven in the morning." },
+            { "q": "What does the scheme need volunteers to do?", "options": [["A", "drive the lorry"], ["B", "talk to other residents"], ["C", "print information leaflets"]], "key": "B", "ex": "Yang dicari adalah orang yang mau mengunjungi tetangga dan menjelaskan aturan. Sopir sudah cukup dan pencetakan dibantu perusahaan.", "ev": "people who can visit their neighbours ... and explain how everything works" },
+            { "q": "What will the money from the scheme be used for?", "options": [["A", "street lights"], ["B", "equipment for children"], ["C", "a summer party"]], "key": "B", "ex": "Warga memilih peralatan bermain baru di taman. Lampu jalan dan pesta hanya usulan yang tidak terpilih.", "ev": "you voted for new play equipment in the park" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "How should people recycle each of the following things? Choose the correct letter, A–D. You may use any letter more than once.",
+          "options": [["A", "put it in the blue box"], ["B", "put it in the green bag"], ["C", "take it to the community centre"], ["D", "telephone and ask for it to be collected"]],
+          "items": [
+            { "q": "glass jars", "key": "A", "ex": "Semua botol dan stoples kaca masuk kotak biru.", "ev": "All your bottles and jars go into the blue box." },
+            { "q": "newspapers", "key": "B", "ex": "Kertas harus tetap kering, jadi masuk kantong hijau yang bisa ditutup.", "ev": "Paper has to stay dry, so it all goes into the green bag" },
+            { "q": "milk cartons", "key": "A", "ex": "Karton susu berlapis plastik, jadi disatukan dengan kaca di kotak biru, bukan dengan kertas.", "ev": "please put them in the box with the glass, not in the bag" },
+            { "q": "batteries", "key": "C", "ex": "Baterai bisa menimbulkan kebakaran, sehingga harus dibawa ke pusat komunitas.", "ev": "Instead, bring them here to the community centre." },
+            { "q": "clothes", "key": "C", "ex": "Wadah pakaian dan sepatu ada di luar pintu utama pusat komunitas.", "ev": "We've got a big container for clothes and shoes here too" },
+            { "q": "garden furniture", "key": "D", "ex": "Untuk barang besar, warga menelepon dan petugas menjemputnya di rumah.", "ev": "Just give us a ring, and we'll arrange a day to come and pick it up from your home." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Preparing a presentation on advertising",
+      "topic": "academic-discussion",
+      "voices": { "Lena": "f", "Josh": "m" },
+      "script": [
+        ["Lena", "Hi, Josh. Have you got time to talk about our presentation on advertising? It's only ten days away."],
+        ["Josh", "Sure. I've been thinking about the topic. At first, I wanted to talk about the whole history of advertising, but that would take hours."],
+        ["Lena", "Yes, and Doctor Webb told us to choose something small. What about advertisements for children? There's a lot of research on that."],
+        ["Josh", "There is, but two other groups are already doing it. I'd prefer to look at how adverts make people remember a product. Nobody else has chosen that."],
+        ["Lena", "Oh, that's good. Memory and advertising. Yes, let's do that. Now, I read that article you sent me, about the number of adverts we see every day."],
+        ["Josh", "What did you think of it? I found it quite easy to read."],
+        ["Lena", "It was easy, but I'm not sure we can use it. It says that people see thousands of adverts a day, but it never explains where that number comes from. I looked for a source, and there wasn't one."],
+        ["Josh", "Hmm, you're right. That isn't good enough. We'd better leave it out. How shall we begin the presentation? Most people start with a definition."],
+        ["Lena", "That's a bit boring. We could show a video, but the projector in that room often has problems."],
+        ["Josh", "I know. Why don't we just play a few seconds of music from famous adverts, and ask the class to name the company? Then they'll see straight away how strong the effect is."],
+        ["Lena", "I love that. Everyone will join in. And I can bring my own speaker, so we don't need the projector. The next thing is who does what. I don't mind speaking first."],
+        ["Josh", "Good, because I get nervous at the beginning. I'll do the second half. But somebody has to make the slides."],
+        ["Lena", "I made them last time, and it took me a whole weekend. Could you do them this time?"],
+        ["Josh", "Fair enough. I'll make them, if you check the spelling. Shall we look at the examples now? I've collected six adverts, and I thought we could say one thing about each of them."],
+        ["Lena", "Great. Let's see. The first one's for a soft drink. Oh, it's that little song! I haven't heard it for years, but I still know all the words."],
+        ["Josh", "Exactly. That's the point. The music stays in your head for a very long time. Then there's this one for a car. What do you think?"],
+        ["Lena", "It's beautiful, all those mountains. But it's nearly over before you find out that it's about a car. I thought it was for a holiday company."],
+        ["Josh", "Me too. It isn't clear what they're selling, so people might remember the advert but not the car. The third one's for a bank."],
+        ["Lena", "Ha! The dog that opens a bank account. That made me laugh. You don't expect a bank to be funny."],
+        ["Josh", "No, and that's why it works. It uses humour, and people tell their friends about it. Now, this is the one for the running shoes."],
+        ["Lena", "Oh, that's the tennis player, isn't it? The one who won everything last year. He must have cost them a fortune."],
+        ["Josh", "I'm sure he did. But people admire him, and they connect the shoes with him. So that's an example of using a famous person. The fifth one's for a chocolate bar."],
+        ["Lena", "It looks quite old. The children's clothes are from the eighties, I think."],
+        ["Josh", "It isn't old, actually. They made it last year. They want adults to think about when they were young, and feel warm and happy."],
+        ["Lena", "Clever. So it makes people think of the past. And the last one?"],
+        ["Josh", "It's for washing powder. It's only fifteen seconds long, but they say the name of the product seven times."],
+        ["Lena", "Seven! I found that really annoying. But I have to admit that I remember the name."],
+        ["Josh", "So repeating the name does work, even if we don't enjoy it. OK, I think we've got everything. Shall we practise on Friday?"],
+        ["Lena", "Friday's perfect. I'll book a study room in the library."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What topic do the students choose for their presentation?", "options": [["A", "how advertising has changed over time"], ["B", "how advertisements help people remember things"], ["C", "how advertisements influence children"]], "key": "B", "ex": "Mereka memilih iklan dan ingatan. Sejarah iklan terlalu luas, dan iklan anak sudah dipilih dua kelompok lain.", "ev": "I'd prefer to look at how adverts make people remember a product. ... Yes, let's do that." },
+            { "q": "What does Lena think is wrong with the article?", "options": [["A", "It does not say where its figures come from."], ["B", "It is too difficult to understand."], ["C", "It was written a long time ago."]], "key": "A", "ex": "Artikel tidak menjelaskan sumber angkanya. Lena sendiri mengakui artikel itu mudah dibaca.", "ev": "it never explains where that number comes from" },
+            { "q": "How will the students begin the presentation?", "options": [["A", "by giving a definition"], ["B", "by showing a video"], ["C", "by playing some music"]], "key": "C", "ex": "Mereka akan memutar beberapa detik musik iklan. Definisi dianggap membosankan dan proyektor sering bermasalah.", "ev": "Why don't we just play a few seconds of music from famous adverts" },
+            { "q": "What will Josh do for the presentation?", "options": [["A", "speak first"], ["B", "make the slides"], ["C", "check the spelling"]], "key": "B", "ex": "Josh setuju membuat slide. Lena yang berbicara lebih dulu dan memeriksa ejaan.", "ev": "I'll make them, if you check the spelling." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each advertisement? Choose the correct letter, A–H.",
+          "options": [["A", "It repeats the name of the product."], ["B", "It is based on a true story."], ["C", "It makes people think of the past."], ["D", "It has music that is easy to remember."], ["E", "It is longer than most advertisements."], ["F", "It is funny."], ["G", "It does not show clearly what is being sold."], ["H", "It uses a well-known person."]],
+          "items": [
+            { "q": "soft drink", "key": "D", "ex": "Lagu iklannya masih diingat Lena setelah bertahun-tahun.", "ev": "The music stays in your head for a very long time." },
+            { "q": "car", "key": "G", "ex": "Keduanya mengira iklan itu milik biro wisata karena produknya baru terlihat di akhir.", "ev": "It isn't clear what they're selling" },
+            { "q": "bank", "key": "F", "ex": "Iklan anjing yang membuka rekening memakai humor dan membuat Lena tertawa.", "ev": "It uses humour, and people tell their friends about it." },
+            { "q": "running shoes", "key": "H", "ex": "Iklan memakai petenis terkenal yang dikagumi banyak orang.", "ev": "that's an example of using a famous person" },
+            { "q": "chocolate bar", "key": "C", "ex": "Iklan dibuat bergaya 1980-an agar orang dewasa mengenang masa kecil. Iklannya sendiri baru dibuat tahun lalu.", "ev": "So it makes people think of the past." },
+            { "q": "washing powder", "key": "A", "ex": "Dalam 15 detik nama produk disebut tujuh kali. Iklan ini justru pendek, jadi bukan E.", "ev": "they say the name of the product seven times" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How owls hunt at night",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. In this series of lectures we're looking at animals with special skills, and today it's the turn of the owl. There are more than two hundred kinds of owl in the world. Not all of them hunt at night, but most do, and I'm going to talk mainly about one of the best night hunters, the barn owl. You can recognise it by its white face, which is shaped like a heart."],
+        ["Lecturer", "Barn owls live on every continent except Antarctica. In the past, people in some countries were afraid of them, because of their strange cry and their white colour. But one group of people has always had a good reason to like them, and that's farmers. A family of barn owls can catch several thousand mice and rats in a year, so they protect the corn without any need for poison."],
+        ["Lecturer", "So how do they do it in the dark? Let's start with the eyes. An owl's eyes are very large, and they let in a lot of light. They aren't round like ours, though. They're shaped more like tubes, and they're fixed in the bird's skull. That means an owl can't look to the left or right just by moving its eyes, as we do. Instead, it has to turn its whole head. Luckily, it has twice as many bones in its neck as we have, and it can turn far enough to look behind itself."],
+        ["Lecturer", "Good eyes aren't enough, however. On a very dark night, or when a mouse is hidden under grass or snow, the owl depends on its ears. Remember that heart-shaped face? It isn't just for beauty. It works like a dish, the kind you see on houses for satellite television. The stiff feathers collect sounds and send them towards the ears, which are hidden at the sides of the head."],
+        ["Lecturer", "And the ears themselves are very unusual. In a barn owl, they aren't level. One is higher than the other. Because of this, a sound from the ground reaches the two ears in slightly different ways, and the owl's brain uses that tiny difference to work out exactly where the sound is coming from. In experiments, barn owls have caught mice in a completely dark room, using only their hearing."],
+        ["Lecturer", "Of course, it's no use hearing a mouse if the mouse can hear you first. Most birds make a noise when they beat their wings. Owls are almost silent, and scientists have found several reasons for this. The front edge of the wing has a row of tiny stiff hooks, so it looks rather like a comb. This breaks up the air as it passes over the wing. Then the top of each feather has a very soft surface. If you touch it, it feels like velvet, and it stops the feathers from making a noise when they rub together. Engineers are interested in this, and they've tried to copy the idea to make quieter fans."],
+        ["Lecturer", "There's another reason as well. The wings of a barn owl are very large in relation to its weight. As a result, it can fly slowly without falling, and it doesn't need to beat its wings very often. But there's a price to pay for those soft feathers. They aren't waterproof like the feathers of a duck, so barn owls find it hard to hunt in heavy rain. A long period of wet weather can leave them very hungry."],
+        ["Lecturer", "Finally, how do we know what owls eat? They usually swallow a mouse whole, but they can't digest every part of it. Some hours later, the owl brings up a small, dark ball, called a pellet. Inside it are the bones and fur of the animals it has eaten. Students can open these pellets and count the skulls, so they're a wonderful way of learning which small animals live in an area. In fact, we're going to do exactly that this afternoon, so please bring a pair of gloves to the laboratory."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Barn owls",
+          "limit": 1,
+          "items": [
+            { "q": "Barn owls are useful to ____ because they eat mice and rats", "key": "farmers", "ex": "Petani menyukai burung hantu karena melindungi gandum tanpa racun.", "ev": "one group of people has always had a good reason to like them, and that's farmers" },
+            { "q": "Sight: the eyes are not round but have the shape of ____", "key": "tubes", "alt": ["tube"], "ex": "Mata burung hantu berbentuk seperti tabung dan tidak bisa digerakkan.", "ev": "They're shaped more like tubes" },
+            { "q": "To look to the side, an owl has to move its ____", "key": "head", "ex": "Karena mata tidak dapat bergerak, burung hantu harus memutar seluruh kepalanya.", "ev": "Instead, it has to turn its whole head." },
+            { "q": "Hearing: the face collects sounds in the same way as a ____", "key": "dish", "ex": "Wajah berbentuk hati bekerja seperti piringan antena parabola.", "ev": "It works like a dish" },
+            { "q": "The position of one ear is ____ than the position of the other", "key": "higher", "ex": "Kedua telinga tidak sejajar; satu lebih tinggi dari yang lain.", "ev": "One is higher than the other." },
+            { "q": "Silent flight: the front of the wing is similar to a ____", "key": "comb", "ex": "Kait-kait kecil di tepi depan sayap membuatnya mirip sisir.", "ev": "so it looks rather like a comb" },
+            { "q": "The top of each feather feels like ____", "key": "velvet", "ex": "Permukaan bulu sangat lembut seperti beludru sehingga gesekannya tidak berbunyi.", "ev": "it feels like velvet" },
+            { "q": "The wings are large compared with the owl's ____, so it can fly slowly", "key": "weight", "ex": "Sayapnya sangat besar dibandingkan berat badannya, sehingga ia bisa terbang pelan.", "ev": "very large in relation to its weight" },
+            { "q": "Problem: hunting is difficult when there is a lot of ____", "key": "rain", "ex": "Bulu yang lembut tidak kedap air, jadi berburu sulit saat hujan lebat.", "ev": "barn owls find it hard to hunt in heavy rain" },
+            { "q": "Diet: pellets contain the bones and ____ of animals that the owl has eaten", "key": "fur", "ex": "Pelet berisi tulang dan bulu hewan yang tidak bisa dicerna.", "ev": "Inside it are the bones and fur of the animals it has eaten." }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Life on a Coral Reef",
+      "topic": "environment",
+      "paragraphs": [
+        "Seen from a boat, a coral reef can look like a garden of colourful plants and strangely shaped rocks. In fact, it is built by animals. These animals, called polyps, are usually smaller than a fingernail and have a soft body with a ring of tiny arms around the mouth. A polyp takes minerals from the sea water and uses them to make a hard cup of limestone, which protects its body. When it dies, the cup remains, and new polyps grow on top of it. Some corals grow by only about one centimetre a year, but over thousands of years they can produce something enormous. The Great Barrier Reef in Australia is more than two thousand kilometres long.",
+        "Most reef-building corals do not live alone. Inside their bodies are millions of very small living things called algae, which, like plants, use sunlight to make sugar. The corals take a large part of this sugar as food. In return, the algae get a safe home and some of the chemicals that they need. The algae are also responsible for most of the brown, green and golden colours that we see on a reef. At night, many corals stretch out their arms and catch tiny animals that float past, so they have a second way of feeding themselves.",
+        "This partnership explains where reefs are found. The algae need light, so reef-building corals grow best in water that is warm, clear and not very deep. They are rarely seen near the mouths of large rivers, because the mud in the water blocks the light. However, there are also corals in the cold, black water of the deep ocean. These have no algae at all and live only on what they can catch.",
+        "Reefs cover less than one per cent of the ocean floor, but about a quarter of all known sea creatures spend at least part of their lives on them. Each has its own way of making a living. The parrotfish bites off pieces of coral with its hard teeth, and the parts that it cannot digest come out of its body as fine white sand. Many tropical beaches are partly made in this way. Small cleaner fish stay in one place and wait for bigger fish to visit them. They then eat the dead skin of their visitors, and the big fish, which could easily swallow them, stay still until the job is finished.",
+        "Once a year, something remarkable happens. On a few nights in spring or early summer, usually just after a full moon, many of the corals on a reef release their eggs into the water at almost the same moment. From above, the sea seems to be full of pink snow that is falling upwards. The young corals then float in the ocean for days or weeks before they settle in one place for the rest of their lives. They do not seem to choose this place completely by chance. A healthy reef is noisy, because of all the fish and shrimps that live there, and experiments suggest that young corals can use sound to find it.",
+        "Reefs are important to people too. They act as a natural wall and take much of the power out of waves before they reach the coast, so villages behind a reef suffer less damage in storms. Millions of families depend on reef fish for their food and income, and tourists travel long distances to see the reefs for themselves. Unfortunately, reefs are in danger. When the sea becomes too warm, even by one or two degrees, corals push out the algae that live inside them and turn white. This is called bleaching. A white coral is not dead, but it is hungry. If the water cools down within a few weeks, the algae may return and the coral can recover. If not, it dies.",
+        "Around the world, people are trying to help. In some places, volunteers cut small pieces from healthy corals and hang them on ropes in underwater nurseries. When the pieces are big enough, divers fix them to damaged reefs with a kind of glue. Scientists have also placed loudspeakers under the water and played the sounds of a healthy reef to attract young fish. The results are encouraging, but most experts agree that these projects can only save small areas. In their opinion, the future of coral reefs depends above all on whether the world can stop its oceans from getting warmer."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Coral reefs are made by plants.", "key": "FALSE", "ex": "Terumbu memang tampak seperti taman, tetapi dibangun oleh hewan yang disebut polip.", "ev": "In fact, it is built by animals." },
+            { "q": "The Great Barrier Reef is growing more quickly than other reefs.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut panjangnya, tidak membandingkan kecepatan tumbuhnya dengan terumbu lain.", "ev": "The Great Barrier Reef in Australia is more than two thousand kilometres long." },
+            { "q": "Both the corals and the algae benefit from living together.", "key": "TRUE", "ex": "Karang mendapat gula, sedangkan alga mendapat tempat aman dan zat yang dibutuhkan.", "ev": "The corals take a large part of this sugar as food. In return, the algae get a safe home" },
+            { "q": "Corals feed only during the day.", "key": "FALSE", "ex": "Pada malam hari banyak karang menangkap hewan kecil yang lewat, jadi mereka tidak hanya makan di siang hari.", "ev": "At night, many corals stretch out their arms and catch tiny animals" },
+            { "q": "Reef-building corals are often found where large rivers meet the sea.", "key": "FALSE", "ex": "Karang pembentuk terumbu jarang ada di dekat muara sungai besar karena lumpur menghalangi cahaya.", "ev": "They are rarely seen near the mouths of large rivers" },
+            { "q": "Some corals can live in places without light.", "key": "TRUE", "ex": "Ada karang di laut dalam yang dingin dan gelap, yang hidup tanpa alga.", "ev": "there are also corals in the cold, black water of the deep ocean" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "The parrotfish produces ____, which can become part of a beach.", "key": "sand", "ex": "Bagian karang yang tidak tercerna keluar sebagai pasir putih halus.", "ev": "come out of its body as fine white sand" },
+            { "q": "Cleaner fish feed on dead ____ from the bodies of larger fish.", "key": "skin", "ex": "Ikan pembersih memakan kulit mati ikan besar yang datang.", "ev": "They then eat the dead skin of their visitors" },
+            { "q": "Corals often release their eggs soon after a full ____.", "key": "moon", "ex": "Pelepasan telur biasanya terjadi tepat setelah bulan purnama.", "ev": "usually just after a full moon" },
+            { "q": "Young corals may use ____ when they are looking for a good place to live.", "key": "sound", "ex": "Percobaan menunjukkan karang muda memakai suara untuk menemukan terumbu yang sehat.", "ev": "experiments suggest that young corals can use sound to find it" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why are reefs useful to villages on the coast?", "options": [["A", "They stop the sea from rising."], ["B", "They make the sea warmer."], ["C", "They provide stone for building."], ["D", "They make the waves less powerful."]], "key": "D", "ex": "Terumbu meredam kekuatan ombak sebelum mencapai pantai. Kenaikan laut dan batu bangunan tidak disebut.", "ev": "take much of the power out of waves before they reach the coast" },
+            { "q": "What does the writer say about corals that have turned white?", "options": [["A", "They have been dead for a long time."], ["B", "They may still get better."], ["C", "They are attacked by other animals."], ["D", "They need more sunlight."]], "key": "B", "ex": "Karang putih belum mati; bila air mendingin dalam beberapa minggu, karang dapat pulih.", "ev": "the algae may return and the coral can recover" },
+            { "q": "What do most experts think about projects to repair reefs?", "options": [["A", "They are useful but not enough."], ["B", "They cost too much money."], ["C", "They harm healthy corals."], ["D", "They will soon save most reefs."]], "key": "A", "ex": "Hasilnya menggembirakan tetapi hanya menyelamatkan area kecil; yang utama adalah menghentikan pemanasan laut.", "ev": "The results are encouraging, but most experts agree that these projects can only save small areas." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Catching the Light: The First Photographs",
+      "topic": "technology",
+      "paragraphs": [
+        "Long before photography, people knew how to make a picture with light. If you stand in a dark room with a small hole in one wall, an image of the world outside will appear on the opposite wall, upside down. This is called a camera obscura, which is Latin for 'dark room'. By the seventeenth century, there were boxes that worked in the same way and were small enough to carry. Some artists used them to help with their drawing. But the image disappeared as soon as the light was gone. The question was how to keep it.",
+        "The first person to succeed was a Frenchman, Nicéphore Niépce. In the 1820s, he covered a metal plate with a substance similar to tar, which becomes hard when light falls on it. He put the plate in a camera at an upstairs window of his house and left it there for many hours, perhaps for several days. Then he washed away the soft parts. The result still exists. It is a grey, unclear view of some roofs, and the walls on both sides seem to be in sunlight, because the sun moved across the sky while the picture was being made.",
+        "Niépce later worked with Louis Daguerre, a painter and businessman from Paris. After Niépce died in 1833, Daguerre continued the work, and in 1839 his new method was announced to the public. The French government paid him for it and then offered it to the world. His pictures, called daguerreotypes, were beautifully sharp, but each one was a single object on a shiny metal plate, and there was no way of making a copy. Having your portrait taken was not comfortable either. You had to sit without moving for a minute or longer, sometimes with a metal support behind your head to keep it still. That is one reason why people in early photographs hardly ever smile.",
+        "At the same time, an Englishman was working on a different idea. In 1833, William Henry Fox Talbot was on holiday beside a lake in Italy. He wanted to bring home some drawings of the scene, but he was so bad at drawing that he became angry with himself, and he began to wonder whether nature could draw its own picture. His method used paper instead of metal. It first gave a 'negative', in which the light parts were dark and the dark parts were light. From this one negative, he could then print as many copies as he wanted. His images were not as sharp as Daguerre's, and other people had to pay to use the method, so it was less popular at first. However, the idea of the negative was used for the next hundred and fifty years.",
+        "Photography was quickly put to use in science. Anna Atkins, an Englishwoman with a strong interest in plants, wanted to show the exact shapes of the seaweeds that she had collected. She did not need a camera. She laid each seaweed on paper that had been treated with chemicals, and left it in the sun. The paper turned a deep blue, except in the places that the plant had covered. In 1843, she began to publish these images in what is generally thought to be the first book with photographs in it.",
+        "The next big step came in 1851, when Frederick Scott Archer, a sculptor from London, introduced glass plates covered with a sticky liquid. They produced pictures that were as sharp as a daguerreotype and could be copied as easily as Talbot's. There was one problem: the whole process had to be finished while the plate was still wet. Photographers who travelled had to take a tent, bottles of chemicals and boxes of glass wherever they went. Archer let everybody use his discovery for nothing. It made other people rich, but he himself died poor only six years later.",
+        "Photography remained a job for experts until 1888, when the American George Eastman began to sell a small, simple camera called the Kodak. It contained a roll of film that was long enough for a hundred pictures. When the film was finished, the owner posted the whole camera back to the factory, where the pictures were printed and a new film was put in. Customers did not need to understand chemistry; they only had to press a button. A cheaper model followed in 1900, and soon millions of ordinary families were taking pictures of their holidays and birthdays.",
+        "The new invention changed the way people saw the world. Newspapers could show their readers distant wars and cities, and doctors could keep a record of an illness. Some painters were afraid that nobody would want their portraits any more. Others felt free to stop copying nature and to try new styles, with bright colours and quick, loose brushwork. Today, when most of us carry a camera in our pocket, it is easy to forget how surprising it once was to hold a moment in your hand."
+      ],
+      "groups": [
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The beginnings of photography",
+          "limit": 1,
+          "items": [
+            { "q": "In a camera obscura, light comes into a dark space through a ____ and makes an image on the opposite wall.", "key": "hole", "ex": "Cahaya masuk ke ruang gelap melalui lubang kecil di dinding.", "ev": "a dark room with a small hole in one wall" },
+            { "q": "Smaller versions of this device were used by some ____ as a help when they were drawing.", "key": "artists", "ex": "Beberapa seniman memakai kotak kamera obscura untuk membantu menggambar.", "ev": "Some artists used them to help with their drawing." },
+            { "q": "In the 1820s, Niépce managed to keep an image on a metal plate, using a material which was like ____.", "key": "tar", "ex": "Pelat logam dilapisi zat yang mirip ter dan mengeras bila terkena cahaya.", "ev": "he covered a metal plate with a substance similar to tar" },
+            { "q": "The picture took so long to make that the movement of the ____ can be noticed in it.", "key": "sun", "ex": "Dinding di kedua sisi tampak terang karena matahari berpindah selama gambar dibuat.", "ev": "because the sun moved across the sky while the picture was being made" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–F.",
+          "options": [["A", "Frederick Scott Archer"], ["B", "Anna Atkins"], ["C", "Louis Daguerre"], ["D", "George Eastman"], ["E", "Nicéphore Niépce"], ["F", "William Henry Fox Talbot"]],
+          "items": [
+            { "q": "This person did not use a camera to make pictures.", "key": "B", "ex": "Atkins meletakkan rumput laut langsung di atas kertas berbahan kimia lalu menjemurnya.", "ev": "She did not need a camera." },
+            { "q": "This person did not earn money from an important discovery.", "key": "A", "ex": "Archer membiarkan semua orang memakai temuannya secara gratis dan meninggal dalam keadaan miskin.", "ev": "Archer let everybody use his discovery for nothing." },
+            { "q": "This person's pictures were clear, but it was impossible to copy them.", "key": "C", "ex": "Daguerreotype sangat tajam, tetapi setiap gambar hanya satu dan tidak dapat digandakan.", "ev": "beautifully sharp, but each one was a single object on a shiny metal plate, and there was no way of making a copy" },
+            { "q": "This person's company printed the pictures that its customers had taken.", "key": "D", "ex": "Pemilik Kodak mengirim kamera ke pabrik Eastman, tempat gambar dicetak.", "ev": "the owner posted the whole camera back to the factory, where the pictures were printed" },
+            { "q": "This person's lack of skill at drawing led to a new idea.", "key": "F", "ex": "Talbot kesal karena tidak pandai menggambar, lalu memikirkan cara agar alam menggambar sendiri.", "ev": "he was so bad at drawing that he became angry with himself, and he began to wonder whether nature could draw its own picture" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information?",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"], ["H", "Paragraph H"]],
+          "items": [
+            { "q": "different ways in which painters reacted to photography", "key": "H", "ex": "Paragraf H: sebagian pelukis takut kehilangan pekerjaan, sebagian lain merasa bebas mencoba gaya baru.", "ev": "Some painters were afraid that nobody would want their portraits any more. Others felt free to stop copying nature" },
+            { "q": "a reason why people look serious in old photographs", "key": "C", "ex": "Paragraf C: orang harus duduk diam lama, sehingga jarang tersenyum.", "ev": "That is one reason why people in early photographs hardly ever smile." },
+            { "q": "a list of things that photographers had to carry with them", "key": "F", "ex": "Paragraf F menyebut tenda, botol bahan kimia, dan kotak kaca.", "ev": "had to take a tent, bottles of chemicals and boxes of glass wherever they went" },
+            { "q": "a book that is probably the first of its kind", "key": "E", "ex": "Paragraf E membahas buku Atkins yang umumnya dianggap buku pertama berisi foto.", "ev": "what is generally thought to be the first book with photographs in it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why We Yawn and Copy Others",
+      "topic": "science",
+      "paragraphs": [
+        "Somebody opposite you on the train opens their mouth wide, breathes in deeply and closes their eyes. A few seconds later, you do the same. You may not be tired or bored, but you have caught a yawn. It is even possible that you will yawn while you are reading this page, because just thinking about yawning can be enough. This strange habit raises two questions. Why do we yawn at all? And why do we copy the yawns of other people?",
+        "Many people believe that they know the answer to the first question. They learned at school that we yawn because our blood does not contain enough oxygen. It sounds sensible, but there is little to support it. In the 1980s, researchers asked students to breathe air with extra oxygen, and later air with extra carbon dioxide. If the old idea had been right, the first group should have yawned less and the second group more. In fact, there was no real difference. Unborn babies also yawn, although they do not breathe air at all. It is time that this explanation disappeared from our books.",
+        "Several other ideas have been suggested. One is that a yawn cools the brain, in the same way that opening a window cools a room. Some experiments support this. For example, people yawned less when they held something cold against their forehead. Another idea is that yawning helps the body to move from one state to another, for instance from sleep to activity. This could explain why some sports players and musicians yawn just before an important event, when they are certainly not bored. At present, nobody can say which idea is correct, and it is quite possible that yawning has more than one purpose.",
+        "The second question, about copying, is in my view the more interesting one. Babies yawn from the beginning of their lives, but they do not catch yawns from others. This only starts at the age of about four or five, when children are also becoming better at understanding what other people feel. We are not the only animals that do it. Chimpanzees catch yawns from each other, and there is some evidence that dogs can catch them from their owners.",
+        "Because of this, some researchers have connected copied yawns with empathy, the ability to share the feelings of others. In one study, scientists in Italy secretly watched people in ordinary situations, such as at work, on trains and at family meals. They found that yawns passed most easily between members of the same family, then between friends, and least easily between strangers. These are fascinating results, but we should be careful with them. We look at the faces of people we love more often than we look at strangers, so perhaps we simply notice more of their yawns. It would certainly be unfair to call someone cold or unkind because they did not yawn when you did.",
+        "Yawning is only one example of a much wider habit. When two people talk, they often begin to sit in the same position, to speak at the same speed and even to use the same words, and they do not realise that they are doing it. In a well-known experiment, students worked together with a person who was secretly part of the research team. When this person kept touching their face, the students touched their own faces more; when the person moved a foot, the students did so too. Afterwards, hardly any of them had noticed. In a second experiment, the member of the team quietly copied the students. These students later said that they liked the person more than other students did, although they could not explain why.",
+        "Being copied can even influence what we do with our money. In a restaurant in the Netherlands, a waitress repeated the orders of some customers word for word, while with others she just said something friendly, such as 'Coming up!' The customers whose words had been repeated left larger tips. It is not surprising, then, that some books on business advise people to copy the movements of their customers. I would not recommend it. Natural copying works because nobody notices it. When it is done on purpose, it is usually done badly, and the other person may feel that you are laughing at them.",
+        "Why should humans have such a habit? The most likely reason is that our ancestors lived in groups, and a group is stronger when its members act together. If everybody rests at the same time and runs at the same time, everybody is safer. Copying is also how children learn to speak, to use tools and to behave towards others. So the next time you catch a yawn, there is no need to feel embarrassed. It is a small sign that you are paying attention to the people around you."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer say in the first paragraph?", "options": [["A", "People yawn more when they are travelling."], ["B", "People can yawn without seeing another person do it."], ["C", "People yawn mainly because they are bored."], ["D", "People often yawn when they read in bed."]], "key": "B", "ex": "Hanya memikirkan atau membaca tentang menguap sudah bisa membuat kita menguap. Kereta hanyalah contoh tempat.", "ev": "just thinking about yawning can be enough" },
+            { "q": "What did the experiment in the 1980s show?", "options": [["A", "Extra oxygen made people yawn less."], ["B", "Extra carbon dioxide made people yawn more."], ["C", "Students yawn more than other people."], ["D", "The amount of oxygen did not affect yawning."]], "key": "D", "ex": "Pilihan A dan B adalah hasil yang diperkirakan bila teori lama benar, tetapi ternyata tidak ada perbedaan berarti.", "ev": "In fact, there was no real difference." },
+            { "q": "Why does the writer mention sports players and musicians?", "options": [["A", "to give an example of people who yawn when they are not bored"], ["B", "to show that yawning can improve a performance"], ["C", "to prove that a yawn cools the brain"], ["D", "to describe people who do not get enough sleep"]], "key": "A", "ex": "Mereka menguap sebelum acara penting, saat pasti tidak bosan; contoh ini mendukung gagasan perubahan keadaan tubuh, bukan pendinginan otak.", "ev": "yawn just before an important event, when they are certainly not bored" },
+            { "q": "What does the writer say about young children?", "options": [["A", "They do not yawn until they are four or five."], ["B", "They yawn more often than adults."], ["C", "They do not copy the yawns of others at first."], ["D", "They catch yawns only from their parents."]], "key": "C", "ex": "Bayi sudah menguap sejak lahir, tetapi baru tertular menguap pada usia sekitar empat atau lima tahun.", "ev": "Babies yawn from the beginning of their lives, but they do not catch yawns from others." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Books should stop saying that people yawn because they need oxygen.", "key": "YES", "ex": "Penulis menyatakan sudah waktunya penjelasan itu hilang dari buku-buku.", "ev": "It is time that this explanation disappeared from our books." },
+            { "q": "It is now clear that yawning has only one purpose.", "key": "NO", "ex": "Penulis justru mengatakan sangat mungkin menguap punya lebih dari satu tujuan.", "ev": "it is quite possible that yawning has more than one purpose" },
+            { "q": "Dogs understand human feelings better than chimpanzees do.", "key": "NOT GIVEN", "ex": "Teks menyebut anjing dan simpanse sama-sama bisa tertular menguap, tetapi tidak membandingkan pemahaman mereka.", "ev": "Chimpanzees catch yawns from each other, and there is some evidence that dogs can catch them from their owners." },
+            { "q": "People who do not catch yawns are less kind than other people.", "key": "NO", "ex": "Penulis menilai tidak adil menyebut seseorang dingin atau tidak baik karena tidak ikut menguap.", "ev": "It would certainly be unfair to call someone cold or unkind because they did not yawn when you did." },
+            { "q": "It is a bad idea for business people to copy their customers on purpose.", "key": "YES", "ex": "Penulis tidak menyarankannya karena peniruan yang disengaja biasanya buruk dan bisa menyinggung.", "ev": "I would not recommend it. ... When it is done on purpose, it is usually done badly" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H, below.",
+          "options": [["A", "were given more money by them."], ["B", "is usually strongest between people who are related."], ["C", "had a better opinion of that person."], ["D", "may have helped them to stay safe."], ["E", "did not know that they were doing it."], ["F", "makes it harder for children to learn."], ["G", "asked the researchers to stop."], ["H", "is a sign that two people have just met."]],
+          "items": [
+            { "q": "The Italian study found that the tendency to catch a yawn", "key": "B", "ex": "Menguap paling mudah menular antara anggota keluarga, lalu teman, dan paling sedikit antara orang asing.", "ev": "yawns passed most easily between members of the same family" },
+            { "q": "Most of the students who copied the movements of a researcher", "key": "E", "ex": "Setelah percobaan, hampir tidak ada yang sadar bahwa mereka telah meniru.", "ev": "Afterwards, hardly any of them had noticed." },
+            { "q": "Students who were copied by a member of the research team", "key": "C", "ex": "Mereka mengaku lebih menyukai orang itu, meski tidak tahu alasannya. Uang (A) hanya terkait kasus restoran.", "ev": "These students later said that they liked the person more than other students did" },
+            { "q": "Restaurant staff who repeated exactly what customers said", "key": "A", "ex": "Pelanggan yang pesanannya diulang kata demi kata memberi tip lebih besar.", "ev": "The customers whose words had been repeated left larger tips." },
+            { "q": "For early humans, doing the same thing at the same time", "key": "D", "ex": "Kelompok yang beristirahat dan berlari bersama lebih aman bagi semua anggotanya.", "ev": "If everybody rests at the same time and runs at the same time, everybody is safer." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Hours of housework",
+      "prompt": "The table below shows the average number of hours per week that women and men in one country spent on housework in 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "table",
+        "title": "Average hours of housework per week, 1990 and 2020",
+        "headers": ["Activity", "Women 1990", "Men 1990", "Women 2020", "Men 2020"],
+        "rows": [
+          ["Cooking", "10", "3", "7", "5"],
+          ["Cleaning", "8", "2", "5", "3"],
+          ["Laundry", "5", "1", "3", "1"],
+          ["Shopping", "4", "2", "3", "3"],
+          ["Repairs and gardening", "1", "4", "1", "3"],
+          ["Total", "28", "12", "19", "15"]
+        ]
+      },
+      "sampleAnswer": "The table compares the time that women and men in one country spent on five types of housework each week in 1990 and 2020.\n\nOverall, women did more housework than men in both years, but the gap became much smaller. This was because women's hours fell sharply while men's rose slightly.\n\nIn 1990, women spent 28 hours a week on housework, more than twice as long as men, who did only 12 hours. By 2020, the figure for women had dropped to 19 hours, whereas the total for men had increased to 15.\n\nCooking and cleaning took the most time for women in both years, although they fell from 10 to 7 hours and from 8 to 5 hours respectively. Over the same period, men's cooking time rose from 3 to 5 hours. By 2020, both groups spent an equal amount of time, 3 hours, on shopping. Laundry, however, changed little for men, staying at just one hour.\n\nRepairs and gardening were the only activity on which men spent longer than women. Even so, men's time fell from 4 hours to 3, while women's remained at one hour.",
+      "sampleNotes": "Task Achievement: overview menyebut dua tren utama (perempuan tetap lebih banyak, tetapi selisih mengecil) dan data dipilih, bukan disalin semua. Coherence and Cohesion: dari total ke rincian kegiatan, dengan 'whereas', 'however', dan 'Even so'. Lexical Resource: variasi kata perubahan seperti 'fell sharply', 'dropped to', 'remained at'. Grammatical Range and Accuracy: past simple dan past perfect dipakai tepat, termasuk 'respectively'."
+    },
+    "task2": {
+      "title": "People are living longer",
+      "essayType": "Two-part question",
+      "prompt": "In many countries, people are living longer and the number of older people is growing.\n\nWhy is this happening? What effects does it have on society?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In many parts of the world, it is now normal to live to the age of eighty or more, and older people make up a growing part of the population. This essay will look at the reasons for this change and at its effects on society.\n\nThere are two main causes. The first is progress in medicine and public health. Illnesses that used to kill many people can now be prevented or treated, and clean water and better food have made people stronger. For example, heart problems that were often fatal in my grandparents' time can today be controlled with simple tablets. The second cause is that families have fewer children than before. Because education and housing are expensive, many couples decide to have only one or two, so the share of older people becomes larger.\n\nThe effects are both negative and positive. On the one hand, governments have to spend more on pensions and hospitals, while there are fewer workers to pay taxes. Families may feel this pressure as well, since adult children often have to care for their parents and do a full-time job at the same time. On the other hand, older people have a lot to offer. Many of them look after their grandchildren, which allows parents to work, and others volunteer in their communities or share their skills with younger colleagues. In my neighbourhood, for instance, a retired teacher helps children with their homework twice a week without asking for money.\n\nIn conclusion, people are living longer mainly because of better health care, and smaller families make this change more visible. It puts pressure on public money and on families, but a society that gives older people an active role can also gain a great deal from them.",
+      "sampleNotes": "Task Response: kedua pertanyaan (sebab dan akibat) dijawab seimbang dengan contoh yang relevan. Coherence and Cohesion: satu paragraf untuk sebab dan satu untuk akibat, dengan penanda 'The first', 'On the one hand', 'On the other hand'. Lexical Resource: kosakata topik seperti 'public health', 'pensions', 'the share of older people'. Grammatical Range and Accuracy: klausa relatif, sebab-akibat, dan kalimat bertingkat dengan sedikit kesalahan."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Learning languages", "questions": ["Which languages can you speak?", "Did you enjoy language lessons at school?", "How do you usually practise your English?", "Is there another language that you would like to learn?"] },
+        { "topic": "Photographs", "questions": ["Do you like taking photographs?", "What do you usually take pictures of?", "Do you prefer to keep photos on your phone or on paper?", "Do you like it when other people take photos of you?"] },
+        { "topic": "Sleep", "questions": ["How many hours do you usually sleep?", "Do you like getting up early?", "What do you do if you can't sleep?", "Do you ever sleep in the afternoon?"] }
+      ],
+      "modelAnswer": "How do you usually practise your English? — Mainly by watching videos about cooking and travel. I put the English subtitles on, and if I hear a useful phrase, I write it down. I also send voice messages to a friend, which is a bit embarrassing, but it helps.\n\nWhat do you usually take pictures of? — Food, to be honest, and my cat. When I travel, I take pictures of streets and markets rather than famous buildings, because they feel more real to me.\n\nDo you like getting up early? — Not really. I have to get up at six on weekdays because of the traffic, so at the weekend I'm quite happy to stay in bed until nine."
+    },
+    "part2": {
+      "promptText": "Describe an older person that you enjoy spending time with.",
+      "points": ["who this person is", "how you know him or her", "what you do together", "and explain why you enjoy spending time with this person"],
+      "modelAnswer": "I'm going to talk about my neighbour, Mrs Hartini. She's seventy-four, I think, and she lives in the house next to my parents' house, so I've known her for my whole life. When I was little, my mother sometimes had to work late, and I used to wait at her house after school.\n\nShe used to be a nurse in a small hospital, and she worked there for more than thirty years. She's quite short, she always wears bright colours, and she's got a very loud laugh. You can often hear it from the street!\n\nWe don't do anything very special together. Usually I visit her on Sunday afternoon. We sit in front of her house, drink sweet tea, and she tells me about her life. Sometimes she teaches me how to cook something, because she knows a lot of old recipes that you can't find on the internet. And I help her with her phone. Last month, for example, I showed her how to make video calls, and now she calls her grandchildren nearly every evening.\n\nThere are a few reasons why I enjoy being with her. First of all, she's a wonderful storyteller. She's told me about nights in the hospital when there was no electricity, and it's better than watching a film. Secondly, she never hurries. All my friends are always busy, and they look at their phones while they're talking, but she really listens. And she gives good advice. When I failed an exam last year, she just said that one bad day isn't your whole life. That sounds simple, but it helped me a lot. So even though there are almost fifty years between us, I really think of her as a friend."
+    },
+    "part3": {
+      "topic": "Older people and different generations",
+      "questions": ["What can young people learn from older people?", "What can older people learn from the young?", "Do you think it is good for grandparents to live with their children and grandchildren?", "How has the life of older people changed in your country?", "Should people be allowed to work for as long as they want?", "Why do people of different ages sometimes find it hard to understand each other?"],
+      "modelAnswer": "Do you think it is good for grandparents to live with their children and grandchildren? — I think it can be very good, because everyone helps each other. The grandparents aren't lonely, and the children have somebody at home after school. In my country it's still quite common. But it depends on the family and on the house. If the house is small and people have different habits, there can be a lot of arguments, so living nearby might be a better solution.\n\nWhy do people of different ages sometimes find it hard to understand each other? — I suppose it's mainly because they grew up in different worlds. My grandfather, for instance, had to save for years to buy a bicycle, so he can't understand why I'd buy a new phone when the old one still works. Technology is a part of it too. But when people sit down and really talk, they usually find that they worry about the same things."
+    }
+  }
+}

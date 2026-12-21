@@ -1,0 +1,444 @@
+{
+  "code": "PAKET-18",
+  "order": 18,
+  "title": "Paket 18 — Es, Tulisan, dan Keahlian",
+  "description": "Tes lengkap tingkat menengah-atas: menyewa peralatan film, ruang kerja bersama, studi tata letak supermarket, dan energi pasang surut, dengan bacaan tentang permafrost, asal-usul tulisan, serta keahlian dan latihan.",
+  "tier": "UPPER_INTERMEDIATE",
+  "targetBand": "6.0–7.0",
+  "level": "B2",
+  "listening": [
+    {
+      "title": "Hiring Equipment for a Student Film",
+      "topic": "media",
+      "voices": { "Sandra": "f", "Luke": "m" },
+      "script": [
+        ["Sandra", "Brightline Film Hire, Sandra speaking."],
+        ["Luke", "Hi. I'm a student at the art college, and I'm making a short film with some friends. I was hoping to hire some equipment for a few days."],
+        ["Sandra", "You've come to the right place. Let me start a booking form. What's your name?"],
+        ["Luke", "Luke Pascoe. That's P, A, S, C, O, E."],
+        ["Sandra", "Thanks, Luke. And what sort of film is it? I only ask because it helps me to recommend the right things."],
+        ["Luke", "It's a drama, about twelve minutes long. It's the story of a fisherman who's thinking of selling his boat. My grandfather was a farmer who had to give up his land, and it's loosely based on that."],
+        ["Sandra", "Sounds lovely. And when would you need the equipment?"],
+        ["Luke", "Well, we were going to film over the weekend of the fifteenth of May, but one of the actors has an exam on the Monday. So now it's the following weekend. We'd like to pick everything up on Friday, the twenty-second of May, and bring it back on the Monday."],
+        ["Sandra", "The twenty-second. That's fine, we're fairly quiet then. Now, cameras. Have you got something in mind?"],
+        ["Luke", "At college we use the Vista Ten. Do you have those?"],
+        ["Sandra", "We do. That's sixty pounds a day, normally. But we give a student discount on cameras, so you'd pay forty-five."],
+        ["Luke", "Oh, brilliant. Yes, one of those, please. And we'll need some lights. The scenes at the harbour are all in daylight, so they're no problem, but the main scene happens in an old barn, and there isn't any electricity there."],
+        ["Sandra", "Then you'll want our battery lights. A set of three is twenty pounds a day. They'll run for about four hours, and I'd suggest a spare battery for each."],
+        ["Luke", "Good idea. And a microphone. We've got a basic one, but it's hopeless outdoors."],
+        ["Sandra", "The one on a long pole is best for that. We supply it with a fur cover, which goes over the end to cut down the noise of the wind. You'll need headphones as well, so that somebody can check the sound. Have you got any?"],
+        ["Luke", "Yes, we've got plenty of those. Right, I think that's the main things. Do I have to pay a deposit?"],
+        ["Sandra", "Yes. For the general public it's five hundred pounds, but for students we ask for three hundred. You get it all back, provided that nothing's missing or broken."],
+        ["Luke", "That's all right. Oh, I nearly forgot. We'd like a tripod too. There seem to be two on your website."],
+        ["Sandra", "That's right. The Alto is made of aluminium, and the Swift's carbon fibre. They both go up to about a metre and a half, and there's only a pound or two between them."],
+        ["Luke", "Which would you go for?"],
+        ["Sandra", "Well, if you're carrying it along a harbour wall all day, I'd say the Swift. It's about half the weight. The Alto's a bit steadier in strong winds, mind you."],
+        ["Luke", "No, I think you're right. My friends will thank me at the end of the day. We'll have the Swift."],
+        ["Sandra", "Good choice. Now, insurance. It's included in the price, so if somebody trips over a cable and knocks a light over, you won't have to pay for it. And theft's covered too, as long as the van was locked. The one thing I would warn you about is the sea. If anything gets wet and stops working, I'm afraid that's not covered."],
+        ["Luke", "OK. We'll be careful near the edge, then."],
+        ["Sandra", "Please do! When you come in, we'll need to see something that proves you're a student. A college card's not enough by itself, as some of them don't show a date. What we ask for is a letter from your tutor, on college paper. You don't need to bring a passport or anything like that."],
+        ["Luke", "My tutor's away till Wednesday, but that still leaves enough time. And what happens if we're a bit late on the Monday?"],
+        ["Sandra", "We're open until six. If you know you're going to be delayed, give us a ring before noon, and there won't be any charge as long as we have it by ten the next morning. But if you don't let us know, we have to ask for a full extra day."],
+        ["Luke", "That's fair. OK, let's go ahead and book it."],
+        ["Sandra", "Wonderful. I'll just need a phone number and an email address."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Brightline Film Hire – booking form",
+          "limit": 2,
+          "items": [
+            { "q": "Customer: Luke ____", "key": "Pascoe", "ex": "Nama keluarga dieja P-A-S-C-O-E.", "ev": "P, A, S, C, O, E" },
+            { "q": "Project: short drama about a ____", "key": "fisherman", "ex": "Filmnya tentang nelayan yang hendak menjual perahunya; petani adalah kakek Luke yang menjadi inspirasi.", "ev": "It's the story of a fisherman who's thinking of selling his boat" },
+            { "q": "Collection date: Friday, ____ May", "key": "22", "alt": ["22nd", "twenty-second"], "ex": "Rencana awal tanggal 15 Mei diundur satu pekan karena ujian salah satu aktor.", "ev": "We'd like to pick everything up on Friday, the twenty-second of May" },
+            { "q": "Vista Ten camera: £____ per day, including discount", "key": "45", "alt": ["£45", "forty-five"], "ex": "Harga normal 60 pound, tetapi dengan potongan mahasiswa menjadi 45.", "ev": "so you'd pay forty-five" },
+            { "q": "Battery lights: needed because the main scene is set in a ____", "key": "barn", "ex": "Adegan utama berlangsung di lumbung tua tanpa listrik; adegan pelabuhan memakai cahaya siang.", "ev": "the main scene happens in an old barn, and there isn't any electricity there" },
+            { "q": "Deposit: £____", "key": "300", "alt": ["£300", "three hundred"], "ex": "Deposit untuk mahasiswa 300 pound; 500 pound berlaku bagi masyarakat umum.", "ev": "for students we ask for three hundred" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Luke decides to hire the Swift tripod because it is", "options": [["A", "cheaper than the other one."], ["B", "lighter than the other one."], ["C", "steadier than the other one."]], "key": "B", "ex": "Swift bobotnya sekitar setengah dari Alto. Harganya hampir sama, dan yang lebih stabil justru Alto.", "ev": "It's about half the weight" },
+            { "q": "What is not covered by the insurance?", "options": [["A", "damage caused by water"], ["B", "damage caused by falling"], ["C", "theft from a locked vehicle"]], "key": "A", "ex": "Barang yang basah dan rusak tidak ditanggung; lampu yang terjatuh dan pencurian dari mobil terkunci ditanggung.", "ev": "If anything gets wet and stops working, I'm afraid that's not covered" },
+            { "q": "What must Luke bring when he collects the equipment?", "options": [["A", "his passport"], ["B", "his college card"], ["C", "a letter from a member of staff"]], "key": "C", "ex": "Yang diminta adalah surat dari dosen pembimbing; kartu kampus saja tidak cukup dan paspor tidak perlu.", "ev": "What we ask for is a letter from your tutor, on college paper" },
+            { "q": "If Luke returns the equipment late without telephoning, he will have to", "options": [["A", "pay for another day."], ["B", "lose part of his deposit."], ["C", "bring it back by ten o'clock."]], "key": "A", "ex": "Tanpa pemberitahuan, dikenakan biaya satu hari penuh. Batas pukul sepuluh berlaku bila ia sudah menelepon.", "ev": "But if you don't let us know, we have to ask for a full extra day" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open Evening at a Co-working Space",
+      "topic": "workplace",
+      "voices": { "Rachel": "f" },
+      "script": [
+        ["Rachel", "Good evening, everybody, and welcome to The Print Works. I'm Rachel, and I manage this co-working space. I'll tell you a bit about how it all works, then you can have a look round and ask any questions you like."],
+        ["Rachel", "So, what is co-working? In short, it's an office shared by people who don't work for the same company. We've got designers, translators, accountants, and even somebody who writes crossword puzzles. This building was put up in nineteen twelve, and as you'll have guessed from the name, newspapers used to be printed here. After that it was a furniture warehouse for thirty years, and then it stood empty for a while until we took it over. If you look up, you can still see the old hooks and rails on the ceiling."],
+        ["Rachel", "Let me explain the different kinds of membership. The simplest is the Day Pass. That's eighteen pounds, and it gives you a seat at any of the big tables on the ground floor, from eight in the morning until six in the evening. Coffee and tea are free for everyone, by the way, but with the Day Pass you'll have to pay for any printing."],
+        ["Rachel", "Next there's what we call Flexible membership. This is ninety-five pounds a month, and it's our most popular option. You can come on any ten days in the month, and you also get your own locker, so you needn't carry everything back and forth on the bus. You can come in the evenings too, up until ten o'clock."],
+        ["Rachel", "And then there's Resident membership, at two hundred and ten pounds a month. For that you have a desk of your own on the first floor, which nobody else will use, so you can leave your things out overnight. You're also given a key to the building, which means you can work at three in the morning if you want to. And you can use our address for your post, which is handy if you don't want customers to know where you live."],
+        ["Rachel", "Now, every member can use the meeting rooms. There are four of them, and they're booked through our app. Up to four hours a month are free, and after that there's a small charge. One thing I must ask is that you cancel if your plans change. We've had rooms standing empty while other members were holding meetings on the stairs, so if you don't turn up and haven't told us, you won't be able to book again for a fortnight."],
+        ["Rachel", "People often ask me about noise. We thought about banning phone calls altogether, as some places do, but that isn't realistic, because a lot of our members have to talk to clients. Playing soft music didn't work either, since nobody could agree on what to play. What we've done is to divide the building up. On the ground floor you can chat and make calls. The first floor's for quiet conversation only, and at the very top there's a silent room."],
+        ["Rachel", "So, why do people join? When we opened, I expected everyone to say it was the fast internet, or that it's cheaper than renting an office. And those things do matter. But we did a survey in the spring, and the answer that came top by a long way was that people had been feeling lonely at home. One member told me that before she joined, there were days when the only person she spoke to was the postman."],
+        ["Rachel", "Because of that, we try to bring people together. On the first Monday of the month there's a talk by an outside speaker, and there's a running club at lunchtime on Wednesdays. But the event I'd really recommend to anyone new is the Friday breakfast. Someone always brings something home-made, and each week two members talk for five minutes about what they do. You'd be amazed how many people have found work that way."],
+        ["Rachel", "We're also making some improvements. The kitchen was replaced last year, and the bicycle store has just been made bigger. The next job, starting in September, is the roof. We're going to turn it into a garden, with tables and plants, so that you can work outside in good weather. There may be some banging for a couple of weeks, and I apologise in advance."],
+        ["Rachel", "Finally, if you'd like to try us out, don't sign anything tonight. Take one of the yellow cards from the desk by the door. It lets you spend a whole day here free of charge, any time this month. If you like it, you can join online afterwards. Right, shall we have a look round?"]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "The Print Works – membership options",
+          "limit": 2,
+          "items": [
+            { "q": "History of building: built for printing newspapers, later used to store ____", "key": "furniture", "ex": "Setelah percetakan koran, gedung menjadi gudang mebel selama tiga puluh tahun.", "ev": "After that it was a furniture warehouse for thirty years" },
+            { "q": "Day Pass (£18): seat on ground floor; extra payment for ____", "key": "printing", "ex": "Kopi dan teh gratis, tetapi pemegang Day Pass harus membayar untuk mencetak.", "ev": "with the Day Pass you'll have to pay for any printing" },
+            { "q": "Flexible (£95 a month): ten days a month, plus use of a personal ____", "key": "locker", "ex": "Anggota Flexible mendapat loker sendiri sehingga tak perlu membawa barang bolak-balik.", "ev": "you also get your own locker" },
+            { "q": "Resident (£____ a month): own desk on first floor", "key": "210", "alt": ["£210"], "ex": "Keanggotaan Resident berharga 210 pound per bulan; 95 adalah harga Flexible.", "ev": "Resident membership, at two hundred and ten pounds a month" },
+            { "q": "Resident members also receive a ____, so they can work at any time", "key": "key", "ex": "Kunci gedung memungkinkan mereka bekerja kapan saja, bahkan pukul tiga pagi.", "ev": "You're also given a key to the building" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What happens to members who do not use a meeting room they have booked and fail to cancel?", "options": [["A", "They have to pay a charge."], ["B", "They lose their free hours for the month."], ["C", "They cannot reserve a room for two weeks."]], "key": "C", "ex": "Anggota yang tidak datang tanpa kabar tidak bisa memesan lagi selama a fortnight (dua minggu). Biaya hanya untuk pemakaian di atas empat jam.", "ev": "you won't be able to book again for a fortnight" },
+            { "q": "How does The Print Works deal with noise?", "options": [["A", "It has different rules for different floors."], ["B", "It does not allow phone calls."], ["C", "It plays music to cover conversations."]], "key": "A", "ex": "Gedung dibagi menurut tingkat kebisingan per lantai. Larangan telepon hanya dipertimbangkan, dan musik tidak berhasil.", "ev": "What we've done is to divide the building up" },
+            { "q": "According to the survey, what was the main reason for joining?", "options": [["A", "the speed of the internet"], ["B", "the wish for company"], ["C", "the low cost"]], "key": "B", "ex": "Jawaban teratas adalah rasa kesepian bekerja di rumah; internet cepat dan harga hanya dugaan awal Rachel.", "ev": "the answer that came top by a long way was that people had been feeling lonely at home" },
+            { "q": "Which event does Rachel particularly recommend to new members?", "options": [["A", "the Monday talk"], ["B", "the Wednesday run"], ["C", "the Friday breakfast"]], "key": "C", "ex": "Rachel paling menganjurkan sarapan hari Jumat bagi anggota baru.", "ev": "the event I'd really recommend to anyone new is the Friday breakfast" },
+            { "q": "What will be improved next?", "options": [["A", "the kitchen"], ["B", "the roof"], ["C", "the bicycle store"]], "key": "B", "ex": "Dapur sudah diganti dan tempat sepeda sudah diperbesar; berikutnya atap dijadikan taman mulai September.", "ev": "The next job, starting in September, is the roof" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Discussing a Study of Supermarket Layout",
+      "topic": "academic-discussion",
+      "voices": { "Ben": "m", "Chloe": "f" },
+      "script": [
+        ["Ben", "Hi, Chloe. Have you got the notes from our supermarket study? We ought to work out what we're going to say in the report."],
+        ["Chloe", "I've got everything here. I still can't believe we got permission. Four supermarkets said no before that one agreed."],
+        ["Ben", "I know. And the funny thing is, it wasn't because we'd promised to share our results with them, or because of the letter from the university. It turned out that the manager had done the same course as us, ten years ago."],
+        ["Chloe", "Lucky for us! So, we followed sixty shoppers, with their agreement, and drew their routes on a plan of the shop. Shall we go through it section by section? Fruit and vegetables first, just inside the entrance."],
+        ["Ben", "Right. The books all say it's put there because the colours make people feel good, and so they relax and spend more. Maybe so. But what we actually saw was people rushing through it. I had the impression that they were still thinking about the car park. Several of them came back for their salad at the end."],
+        ["Chloe", "Yes, that was unexpected. Then the bakery, right at the back. You could smell the bread from the third aisle."],
+        ["Ben", "And it worked, didn't it? A lot of those we spoke to at the end hadn't planned to buy any bread, but there it was in their basket."],
+        ["Chloe", "More than in any other section. Now, milk. Everybody says that shops hide it in the far corner, to make customers walk past everything else."],
+        ["Ben", "But when I asked the manager about that, he laughed. He said the cold store's directly behind that wall, and it's simply the easiest place to fill the shelves from. So it's a practical matter, at least in this shop."],
+        ["Chloe", "We should definitely put that in. What about the breakfast cereals? I found that aisle fascinating."],
+        ["Ben", "Because of the shelves? The most expensive brands were at eye level, and the cheap ones were down by your feet."],
+        ["Chloe", "Yes, and the ones with cartoon characters on the box were lower than the rest, exactly where a five-year-old would see them. I watched three separate arguments between parents and kids."],
+        ["Ben", "That's a good detail. And the last section was the sweets by the tills. Only there weren't any!"],
+        ["Chloe", "No, they'd got rid of them in January, after people had complained. It's all batteries and magazines now. The manager said that they'd lost some money at first, but hardly anyone's asked for the sweets back."],
+        ["Ben", "Good. So, that's the sections. What about the shoppers themselves? I was sure we'd find a big difference between men and women, or between the old and the young."],
+        ["Chloe", "So was I, but it's just not there in the data. What did make a difference was whether they had a shopping list. The ones with a list took much more direct routes, and they were out in about half the time."],
+        ["Ben", "And did they spend less?"],
+        ["Chloe", "A bit, but I wouldn't want to claim too much. Which brings us to the weaknesses. Sixty is a reasonable number for a student project, and nobody seemed to behave oddly because we were there."],
+        ["Ben", "No, most of them forgot about us. But we did it all on two weekday mornings. We'd have had a completely different crowd on a Saturday, or after work."],
+        ["Chloe", "That's the thing I'd mention, then. We can't say anything about shoppers in general. Now, how do we present the routes? Sixty separate maps would drive people mad."],
+        ["Ben", "Could we describe a few typical shoppers in words?"],
+        ["Chloe", "We could, but I'd rather have something visual. What if we put all the routes on one plan, and used colour to show how busy each part was? Red for crowded, blue for empty."],
+        ["Ben", "Oh, like a weather map. Yes, I love that. A table wouldn't have the same effect at all. I can do that on my computer."],
+        ["Chloe", "Great. I'll make a start on the introduction. Oh, and we promised the manager we'd go back."],
+        ["Ben", "Yes, he's asked us to give a short talk to his staff. Not till next month, though. He was more interested in that than in getting a copy of the report."],
+        ["Chloe", "Well, it'll be good practice for us. Same time on Thursday?"]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each of the following sections of the supermarket? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [
+            ["A", "Its position is convenient for the staff."],
+            ["B", "It had recently been moved to a different place."],
+            ["C", "Shoppers passed through it quickly."],
+            ["D", "Some of its products are placed to attract children."],
+            ["E", "It was changed because of customers' objections."],
+            ["F", "It led many people to buy something they had not intended to."],
+            ["G", "Shoppers found it difficult to locate."]
+          ],
+          "items": [
+            { "q": "fruit and vegetables", "key": "C", "ex": "Berbeda dengan teori buku, pembeli justru bergegas melewati bagian ini.", "ev": "what we actually saw was people rushing through it" },
+            { "q": "bakery", "key": "F", "ex": "Banyak pembeli tidak berencana membeli roti tetapi akhirnya membelinya.", "ev": "A lot of those we spoke to at the end hadn't planned to buy any bread, but there it was in their basket" },
+            { "q": "milk", "key": "A", "ex": "Letaknya dekat gudang dingin sehingga paling mudah untuk mengisi rak; ini alasan praktis bagi staf, bukan siasat penjualan.", "ev": "it's simply the easiest place to fill the shelves from" },
+            { "q": "breakfast cereals", "key": "D", "ex": "Kotak bergambar tokoh kartun diletakkan setinggi pandangan anak lima tahun.", "ev": "exactly where a five-year-old would see them" },
+            { "q": "area by the tills", "key": "E", "ex": "Permen disingkirkan pada bulan Januari setelah pelanggan mengeluh.", "ev": "they'd got rid of them in January, after people had complained" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What had the greatest effect on the way people moved around the shop?", "options": [["A", "whether they had made a list"], ["B", "whether they were men or women"], ["C", "how old they were"]], "key": "A", "ex": "Data tidak menunjukkan perbedaan jenis kelamin atau usia; yang berpengaruh adalah ada tidaknya daftar belanja.", "ev": "What did make a difference was whether they had a shopping list" },
+            { "q": "What do the students agree was the main weakness of their study?", "options": [["A", "They studied too few people."], ["B", "The shoppers knew they were being watched."], ["C", "They collected data at a limited range of times."]], "key": "C", "ex": "Pengamatan hanya pada dua pagi hari kerja. Jumlah enam puluh dianggap wajar dan pembeli tidak bertingkah aneh.", "ev": "But we did it all on two weekday mornings" },
+            { "q": "How will they present the shoppers' routes?", "options": [["A", "in a table"], ["B", "on a coloured plan"], ["C", "in written descriptions"]], "key": "B", "ex": "Semua rute digabung pada satu denah dengan warna untuk menunjukkan keramaian. Deskripsi kata dan tabel ditolak.", "ev": "What if we put all the routes on one plan, and used colour to show how busy each part was?" },
+            { "q": "What will Chloe do next?", "options": [["A", "begin writing the report"], ["B", "produce the visual material"], ["C", "contact the manager"]], "key": "A", "ex": "Chloe memulai bagian pengantar; Ben yang membuat gambar di komputernya.", "ev": "I'll make a start on the introduction" },
+            { "q": "What has the manager asked the students to do?", "options": [["A", "send him their results"], ["B", "repeat the study next month"], ["C", "speak to his employees"]], "key": "C", "ex": "Manajer meminta mereka memberi ceramah singkat kepada stafnya bulan depan dan tidak terlalu tertarik pada salinan laporan.", "ev": "he's asked us to give a short talk to his staff" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lecture: Tides and Energy",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. Last week we looked at wind power, and today we're going to look at a source of energy that's just as clean, but far less famous: the tides. I'll say a little about how tides work, then about how people have used them, and finally why there isn't a tidal power station on every coast."],
+        ["Lecturer", "So, first, the science. Tides are caused mainly by the gravity of the moon, which pulls on the oceans as the Earth turns. The sun plays a part as well, but its effect is less than half as strong. When the sun and the moon are in line with the Earth, at new moon and full moon, their forces combine, and we get especially high and low tides, known as spring tides. The name has nothing to do with the season, by the way. They occur about every two weeks, all through the year. But the biggest factor in any particular place is the shape of the coast. Where a wide bay gets gradually narrower, the water's squeezed in and piles up. That's why, in the Bay of Fundy in Canada, the sea can rise and fall by as much as sixteen metres, while in the Mediterranean you'd scarcely notice it."],
+        ["Lecturer", "People have been making use of this for a very long time. In the Middle Ages there were tide mills along the coasts of England and France. The principle was simple. As the tide came in, it filled a pond through a wooden gate. When the tide turned, the gate closed by itself, and the miller waited for the level outside to drop. Then he let the water out past a wheel, which ground the corn. The drawback was the timetable. Because the tides are about fifty minutes later each day, he often had to work in the middle of the night."],
+        ["Lecturer", "The first large modern power station was based on exactly the same idea. It was opened in nineteen sixty-six at the mouth of the River Rance, in Brittany, in north-west France. It consists of a barrage, that's a kind of dam, about seven hundred and fifty metres long, with twenty-four turbines inside it, and there's a road along the top, which is used by thousands of cars every day. It was expensive to build, but the fuel, of course, costs nothing, and it's still running after half a century. For forty-five years it was the largest of its type in the world, until a slightly bigger one was opened in South Korea."],
+        ["Lecturer", "So why are there so few others? Money is one reason. The other is the environment. A barrage changes the whole character of a river mouth. While the Rance was being built, the river was closed off from the sea for about three years, and nearly all the marine life in it died. It did recover, but it took around ten years. And even now, mud builds up behind the barrage, and has to be removed. River mouths are also feeding grounds for huge numbers of wading birds, and if the mudflats are permanently under water, the birds have nowhere to go."],
+        ["Lecturer", "For that reason, engineers have become more interested in a different approach, which is called tidal stream. Here, there's no dam. The turbines stand on the sea bed, or hang beneath a floating platform, in places where the current is naturally strong, such as the channel between an island and the mainland. They look rather like wind turbines, but water's about eight hundred times as dense as air, and so the blades can be a good deal shorter. They also turn slowly, which reduces the danger to seals and fish, although that's still being studied. The main problem's a practical one. Salt water attacks metal, sand wears down the moving parts, and repairs can only be carried out during the short period when the tide's turning and the water is still."],
+        ["Lecturer", "Why bother, then? Well, the great advantage of tides is that they're predictable. No one can tell you how windy it'll be on this day in ten years' time, but I can tell you to the minute when it will be high tide. For the people who run an electricity network, that's extremely valuable. And as high tide arrives at different hours along a coast, a series of sites could between them supply power almost all day long."],
+        ["Lecturer", "I'll finish with something to think about. All this energy has to come from somewhere, and in fact it comes from the spinning of the Earth. The tides act as a very gentle brake, and our days are getting longer by roughly two thousandths of a second per century. That's happening whether we build power stations or not, so there's no need to worry. Right, any questions?"]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Tides and tidal power",
+          "limit": 1,
+          "items": [
+            { "q": "The size of a tide depends mostly on the ____ of the coast", "key": "shape", "ex": "Faktor terbesar di suatu tempat adalah bentuk pantainya, misalnya teluk yang menyempit.", "ev": "the biggest factor in any particular place is the shape of the coast" },
+            { "q": "Medieval tide mills: water was kept in a ____ until the sea level fell", "key": "pond", "ex": "Air pasang mengisi kolam (pond) melalui pintu kayu, lalu dilepas ketika permukaan laut turun.", "ev": "As the tide came in, it filled a pond through a wooden gate" },
+            { "q": "Disadvantage of tide mills: millers often had to work at ____", "key": "night", "ex": "Karena pasang mundur sekitar lima puluh menit tiap hari, penggiling sering bekerja tengah malam.", "ev": "he often had to work in the middle of the night" },
+            { "q": "La Rance, France (1966): the barrage also carries a ____", "key": "road", "ex": "Di atas bendungan terdapat jalan raya yang dilewati ribuan mobil setiap hari.", "ev": "there's a road along the top" },
+            { "q": "Continuing problem at La Rance: ____ collects behind the barrage", "key": "mud", "ex": "Kehidupan laut sudah pulih, tetapi lumpur masih menumpuk dan harus dikeruk.", "ev": "even now, mud builds up behind the barrage, and has to be removed" },
+            { "q": "Barrages can also remove the feeding grounds of ____", "key": "birds", "ex": "Muara sungai adalah tempat makan burung perandai; bila dataran lumpur terendam, burung kehilangan tempat.", "ev": "River mouths are also feeding grounds for huge numbers of wading birds" },
+            { "q": "Tidal stream turbines: ____ can be smaller than those of wind turbines because water is dense", "key": "blades", "ex": "Air sekitar delapan ratus kali lebih padat daripada udara, sehingga bilahnya bisa jauh lebih pendek.", "ev": "so the blades can be a good deal shorter" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "Apart from salt water, what causes damage to tidal stream turbines?", "key": "sand", "ex": "Air asin merusak logam, sedangkan pasir mengikis bagian yang bergerak.", "ev": "Salt water attacks metal, sand wears down the moving parts" },
+            { "q": "Which word does the lecturer use to describe the main advantage of tides?", "key": "predictable", "ex": "Keunggulan utama pasang surut adalah dapat diprediksi hingga ke menitnya.", "ev": "the great advantage of tides is that they're predictable" },
+            { "q": "What is slowly becoming longer because of the tides?", "key": "days", "alt": ["our days", "the day", "the days", "day"], "ex": "Pasang surut mengerem putaran Bumi sehingga hari bertambah panjang sekitar dua per seribu detik per abad.", "ev": "our days are getting longer by roughly two thousandths of a second per century" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Frozen Ground",
+      "topic": "science",
+      "paragraphs": [
+        "Beneath a large part of Siberia, Alaska and northern Canada lies ground that never thaws. Scientists call it permafrost, and they define it simply by temperature: any soil or rock that has stayed at or below zero degrees Celsius for at least two years in a row. It does not have to contain ice, although it usually does. It is found under roughly one seventh of the land in the northern hemisphere, including high mountain areas such as the Tibetan Plateau, and in the coldest corners of Siberia it goes down for more than a kilometre. Much of it is a relic of the last ice age.",
+        "On top of the permafrost is a thinner zone known as the active layer, which melts every summer and freezes again in the autumn. It is here that plants put down their roots, and because the meltwater cannot drain away through the frozen ground below, the surface in summer is often a landscape of bogs and shallow lakes. The repeated freezing and thawing also moves the soil. Cracks open in winter, water trickles into them in spring and turns to ice, and over many centuries the ice grows into wedges several metres wide. From the air, the result is a pattern of many-sided shapes, like the pieces of a giant puzzle.",
+        "For anyone who wants to build in such a region, the chief danger is heat. A warm house placed directly on the ground will slowly thaw whatever lies beneath it, and will then sink into the mud it has created. In the Siberian city of Yakutsk, most large buildings therefore stand on concrete legs, driven deep into the frozen soil, so that cold winter air can blow freely underneath. The builders of the Trans-Alaska oil pipeline, completed in 1977, faced a similar problem, because the oil inside it is hot. Where the ground was at risk, they raised the pipe above the surface on supports. Many of these are fitted with sealed tubes containing ammonia, which carry warmth out of the soil and release it into the air.",
+        "Nothing decays in a deep freeze, and the frozen ground is therefore an extraordinary archive. Hunters and miners have come across the bodies of mammoths, woolly rhinoceroses and cave lion cubs with skin and hair still attached. Plants have been preserved as well. In 2012 a team of Russian scientists announced that they had grown healthy flowering plants from fruit tissue about 32,000 years old, which had been discovered in the burrows of ancient squirrels on the banks of the Kolyma River.",
+        "The archive is now opening rather too fast. The Arctic is warming several times more quickly than the rest of the planet, and measurements taken in deep holes show that the temperature of permafrost has been rising in almost every region where it is monitored. Where the ground holds a great deal of ice, its surface collapses as it thaws. Trees lean at strange angles, roads develop waves, and lakes appear or drain away within a few seasons. At Batagay, in eastern Siberia, a patch of forest was cleared in the 1960s, which removed the shade that had protected the soil. The hollow that formed there has since become a gash about a kilometre long, and it is still growing.",
+        "Such changes are a serious matter for the several million people who live on permafrost. In some Alaskan villages, families used to keep their meat in cellars dug into the frozen earth, but many of these have filled with water. Coasts that were once held together by ice are being washed away by autumn storms. The inhabitants of Newtok, a small community in western Alaska, spent more than twenty years arranging to move their entire village to a site on higher, rockier ground across the river. The first families made the journey in 2019.",
+        "The rest of the world has reason to be concerned as well. Permafrost contains the remains of plants and animals that accumulated over thousands of years, and the carbon in them is estimated at nearly twice the amount now present in the atmosphere. Once the ground thaws, microbes begin to feed on this material and give off carbon dioxide or, where the soil is waterlogged, methane. This adds to the warming that caused the thaw in the first place. Most experts do not expect a sudden explosion of gas, as is sometimes claimed in newspapers. They speak instead of a slow leak lasting for centuries, one that cannot be repaired once it has begun, and that makes it all the more urgent to reduce the emissions that people can control."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Ground must contain ice in order to be classified as permafrost.", "key": "FALSE", "ex": "Definisinya hanya berdasarkan suhu; permafrost biasanya mengandung es, tetapi tidak harus.", "ev": "It does not have to contain ice, although it usually does" },
+            { "q": "The wet conditions of the Arctic summer are due to water being unable to sink into the ground.", "key": "TRUE", "ex": "Air lelehan tidak dapat merembes melalui tanah beku di bawahnya, sehingga muncul rawa dan danau dangkal.", "ev": "because the meltwater cannot drain away through the frozen ground below, the surface in summer is often a landscape of bogs and shallow lakes" },
+            { "q": "The Trans-Alaska pipeline cost more to build than had been planned.", "key": "NOT GIVEN", "ex": "Teks menjelaskan tahun selesai dan tekniknya, tetapi tidak menyebut biaya.", "ev": "The builders of the Trans-Alaska oil pipeline, completed in 1977, faced a similar problem" },
+            { "q": "Scientists have succeeded in growing plants from very old frozen material.", "key": "TRUE", "ex": "Tim Rusia menumbuhkan tanaman berbunga dari jaringan buah berusia sekitar 32.000 tahun.", "ev": "they had grown healthy flowering plants from fruit tissue about 32,000 years old" },
+            { "q": "The hollow at Batagay was caused by natural processes alone.", "key": "FALSE", "ex": "Penyebab awalnya manusia: hutan ditebang pada 1960-an sehingga tanah kehilangan naungan.", "ev": "a patch of forest was cleared in the 1960s, which removed the shade that had protected the soil" },
+            { "q": "The new site of Newtok is closer to a large town than the old one.", "key": "NOT GIVEN", "ex": "Lokasi baru lebih tinggi dan berbatu di seberang sungai; jaraknya ke kota besar tidak disebutkan.", "ev": "a site on higher, rockier ground across the river" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Effects of heat on frozen ground and responses to it",
+          "limit": 1,
+          "items": [
+            { "q": "Large buildings in Yakutsk – response: stand on legs of ____ so that air can pass underneath", "key": "concrete", "ex": "Bangunan besar berdiri di atas kaki beton yang ditanam dalam di tanah beku.", "ev": "most large buildings therefore stand on concrete legs" },
+            { "q": "Pipeline in Alaska – response: supports contain tubes of ____ to remove heat from the soil", "key": "ammonia", "ex": "Tabung tertutup berisi amonia membawa panas keluar dari tanah ke udara.", "ev": "sealed tubes containing ammonia, which carry warmth out of the soil" },
+            { "q": "Storage of meat in Alaskan villages – effect: ____ in the ground can no longer be used because of water", "key": "cellars", "ex": "Ruang bawah tanah untuk menyimpan daging kini banyak yang terisi air.", "ev": "families used to keep their meat in cellars dug into the frozen earth, but many of these have filled with water" },
+            { "q": "Coasts – effect: land is removed by ____ in autumn", "key": "storms", "ex": "Pantai yang dulu direkatkan es kini tergerus badai musim gugur.", "ev": "Coasts that were once held together by ice are being washed away by autumn storms" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What produces gas by feeding on dead plants and animals in thawed ground?", "key": "microbes", "ex": "Mikroba memakan sisa tumbuhan dan hewan lalu melepaskan karbon dioksida atau metana.", "ev": "microbes begin to feed on this material and give off carbon dioxide" },
+            { "q": "Which gas is released where thawed soil is full of water?", "key": "methane", "ex": "Di tanah yang jenuh air, gas yang dilepas adalah metana, bukan karbon dioksida.", "ev": "where the soil is waterlogged, methane" },
+            { "q": "What do most experts compare the release of gas from permafrost to?", "key": "slow leak", "alt": ["a leak", "leak"], "ex": "Para ahli berbicara tentang kebocoran perlahan selama berabad-abad, bukan ledakan mendadak seperti di koran.", "ev": "They speak instead of a slow leak lasting for centuries" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Making Marks: The Origins of Writing",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Speech comes to every healthy child without lessons, and it is probably as old as our species. Writing is another matter. It has to be taught, it was unknown for most of human history, and as far as we can tell it was invented from nothing only a very few times. The oldest examples come from Mesopotamia, in what is now Iraq, where towns were growing rapidly more than five thousand years ago. One might expect the first writers to have recorded prayers, poems or the deeds of kings. What they actually left us are lists: so many sheep, so much barley, so many jars of oil.",
+        "Some archaeologists trace the story back further still, to small clay objects in the shape of cones, balls and discs which were used in the Near East for keeping count of goods. At a later stage such tokens were sometimes sealed inside a hollow clay ball, and their shapes were pressed into the outside to show what it contained. It would have been a short step to realise that the marks made the tokens unnecessary. Not everyone is convinced that the development was as neat as this, but there is no doubt about what came next. In the city of Uruk, around 3200 BC, the officials of a large temple were drawing signs on tablets of damp clay with a pointed reed. Later scribes found it quicker to press the end of the reed into the surface, and the pictures gradually turned into the groups of wedge shapes we know as cuneiform.",
+        "A picture of a sheep is a convenient way of noting down a sheep, but it is of little help with a word such as 'life' or with a person's name. The breakthrough was the use of a sign for its sound. In Sumerian, the language of Uruk, the word for 'arrow' and the word for 'life' were both pronounced 'ti', so the drawing of an arrow could stand for either. An English speaker might in the same way draw an eye to mean 'I'. Once this trick had been understood, anything that could be said could be written.",
+        "Egyptian hieroglyphs appeared at about the same time, and scholars still argue about whether the idea was borrowed from Mesopotamia or arrived at separately. In China there is less room for argument. The earliest known texts there date from around 1200 BC and were scratched on animal bones and turtle shells. They record questions put to the ancestors of the royal family: will the harvest be good, will the queen's child be a boy? The bone was heated until it cracked, and the cracks were read as an answer. The signs are already so numerous and so well developed that they must have had a long history, but whatever they were first written on, perhaps bamboo or silk, has rotted away. On the other side of the world, the peoples of Mexico and Central America, among them the Maya, created scripts of their own without any contact with Asia. Maya carvings record the births, wars and deaths of rulers, each fixed to a precise date.",
+        "All these systems demanded hundreds of signs, and learning them took years. The alphabet, which needs fewer than thirty, seems to have been the work of outsiders. In about 1800 BC, speakers of a Semitic language, some of whom were employed at Egyptian turquoise mines in the Sinai desert, began to use a small set of pictures inspired by hieroglyphs. Each sign stood for the first sound of the thing it showed. The word for house was 'bet', so the drawing of a house became the letter for 'b'. Almost every alphabet in use today, from Hebrew and Arabic to the Roman letters of this page, can be traced back to that small collection.",
+        "The Phoenicians, who traded all round the Mediterranean, carried a later version of the alphabet to the Greeks some time before 750 BC. It had signs only for consonants, which suited the languages it had been made for. Greek was different. Without vowels, many of its words could not be told apart. The Greeks solved the problem by taking letters for sounds that did not exist in their language and giving them new values. The Phoenician 'aleph', originally the picture of an ox's head, became the vowel 'alpha', and survives as our letter A.",
+        "The most remarkable inventor of all lived in modern times. Sequoyah, a Cherokee silversmith in the south-eastern United States, could not read English, but he had noticed the 'talking leaves' with which white settlers sent messages to one another. After about twelve years of experiment, during which his neighbours suspected him of witchcraft, he presented in 1821 a system of some eighty-five signs, one for each syllable of his language. It could be mastered in a few weeks, and before the end of the decade the Cherokee were publishing a newspaper. Sequoyah had taken from others only the knowledge that writing was possible. The rest he worked out for himself, travelling in a dozen years a road along which most of humanity had needed several thousand."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What point does the writer make about writing in the first paragraph?", "options": [["A", "It developed at the same time as speech."], ["B", "It was first used for practical purposes."], ["C", "It was created independently in many places."], ["D", "It was originally used only by priests and kings."]], "key": "B", "ex": "Tulisan pertama ternyata daftar barang (domba, jelai, minyak), bukan doa atau kisah raja. Tulisan diciptakan dari nol hanya beberapa kali saja.", "ev": "What they actually left us are lists: so many sheep, so much barley, so many jars of oil" },
+            { "q": "The writer mentions an English speaker drawing an eye in order to", "options": [["A", "compare the sounds of English and Sumerian."], ["B", "show that pictures can easily be misunderstood."], ["C", "argue that English spelling should be simpler."], ["D", "explain how a sign can be used for its sound."]], "key": "D", "ex": "Contoh mata untuk 'I' memperjelas prinsip bahwa gambar dapat dipakai karena bunyinya, seperti 'ti' dalam bahasa Sumeria.", "ev": "The breakthrough was the use of a sign for its sound" },
+            { "q": "What does the writer conclude about the earliest Chinese texts we have?", "options": [["A", "They cannot be the first that were written."], ["B", "They were influenced by scripts from elsewhere."], ["C", "They were intended to be read by ordinary people."], ["D", "They have survived because they were kept in royal buildings."]], "key": "A", "ex": "Tanda-tandanya sudah begitu banyak dan matang sehingga pasti ada sejarah panjang sebelumnya yang medianya telah membusuk.", "ev": "The signs are already so numerous and so well developed that they must have had a long history" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How writing developed in Mesopotamia",
+          "limit": 1,
+          "items": [
+            { "q": "According to one theory, writing grew out of the use of small clay ____ of various shapes to count goods.", "key": "tokens", "alt": ["objects"], "ex": "Benda tanah liat kecil (tokens) berbentuk kerucut, bola, dan cakram dipakai untuk menghitung barang.", "ev": "small clay objects in the shape of cones, balls and discs which were used in the Near East for keeping count of goods" },
+            { "q": "These were placed in a hollow ball, and marks on the ____ of the ball indicated what was in it.", "key": "outside", "ex": "Bentuk token ditekan pada bagian luar bola untuk menunjukkan isinya.", "ev": "their shapes were pressed into the outside to show what it contained" },
+            { "q": "By about 3200 BC, people working for a ____ in Uruk were drawing signs on tablets.", "key": "temple", "ex": "Para pejabat kuil besar di Uruk menggambar tanda pada lempeng tanah liat lembap.", "ev": "the officials of a large temple were drawing signs on tablets of damp clay" },
+            { "q": "Later writers pressed a ____ into the clay instead of drawing with it, and this produced cuneiform.", "key": "reed", "ex": "Juru tulis kemudian menekan ujung buluh (reed) ke permukaan karena lebih cepat, sehingga muncul bentuk baji.", "ev": "Later scribes found it quicker to press the end of the reed into the surface" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of writing systems below. Match each statement with the correct writing system, A–G.",
+          "heading": "Writing systems",
+          "options": [
+            ["A", "Egyptian hieroglyphs"],
+            ["B", "early Chinese writing"],
+            ["C", "Maya writing"],
+            ["D", "the alphabet of the Sinai desert"],
+            ["E", "the Phoenician alphabet"],
+            ["F", "the Greek alphabet"],
+            ["G", "the Cherokee script"]
+          ],
+          "items": [
+            { "q": "It gave a new use to signs that were not needed.", "key": "F", "ex": "Orang Yunani mengambil huruf untuk bunyi yang tidak ada dalam bahasa mereka dan memberinya nilai baru sebagai vokal.", "ev": "taking letters for sounds that did not exist in their language and giving them new values" },
+            { "q": "It was designed by a single individual.", "key": "G", "ex": "Sequoyah sendirian merancang sistem suku kata Cherokee selama sekitar dua belas tahun.", "ev": "After about twelve years of experiment ... he presented in 1821 a system of some eighty-five signs" },
+            { "q": "Its earliest surviving examples were used to seek information about the future.", "key": "B", "ex": "Teks Tiongkok awal pada tulang berisi pertanyaan kepada leluhur, misalnya tentang panen yang akan datang.", "ev": "will the harvest be good, will the queen's child be a boy?" },
+            { "q": "Experts disagree about whether it was an independent invention.", "key": "A", "ex": "Para ahli masih berdebat apakah gagasan hieroglif dipinjam dari Mesopotamia atau muncul sendiri.", "ev": "scholars still argue about whether the idea was borrowed from Mesopotamia or arrived at separately" },
+            { "q": "It was used to mark the exact time of important events in the lives of leaders.", "key": "C", "ex": "Pahatan Maya mencatat kelahiran, perang, dan kematian penguasa dengan tanggal yang tepat.", "ev": "Maya carvings record the births, wars and deaths of rulers, each fixed to a precise date" },
+            { "q": "Some of the people who first used it worked in mines.", "key": "D", "ex": "Sebagian penutur bahasa Semit yang memulai alfabet bekerja di tambang pirus Mesir di gurun Sinai.", "ev": "some of whom were employed at Egyptian turquoise mines in the Sinai desert" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Does Practice Make Perfect?",
+      "topic": "education",
+      "paragraphs": [
+        "Ask how someone became a great violinist or a chess champion and you will generally be given one of two answers: they were born with a gift, or they worked for it. For much of the last century the first answer had the upper hand. More recently the balance has swung so far the other way that a precise figure is now quoted with confidence. Ten thousand hours of practice, we are told, will make an expert of anyone. It is an attractive idea, both democratic and easy to remember. It is also a serious distortion of the research from which it claims to be derived.",
+        "The research in question was published in 1993 by the psychologist Anders Ericsson and two colleagues, who had studied violin students at a music academy in Berlin. The students considered most likely to have international careers had, by the age of twenty, spent on average about ten thousand hours practising alone, considerably more than their less promising fellows. That number was an average, however, and not a threshold. Some of the best students had done far less. Nor, at twenty, were any of them yet masters of their art. It was the author of a popular book, some fifteen years later, who turned an observation about one group of musicians into a universal rule, and Ericsson himself protested about it on more than one occasion.",
+        "What Ericsson did insist upon was that practice must be of a certain kind. Many people drive every day for forty years without becoming better drivers after the first few. They have reached a standard that serves their purposes, and from then on they merely repeat themselves. Practice that leads to improvement is another thing altogether. It is aimed at a specific weakness, it lies just beyond what the learner can comfortably manage, and it provides immediate information about success or failure, usually with the help of a teacher. It is tiring and seldom enjoyable, which is why even dedicated musicians can rarely keep it up for more than about four hours a day.",
+        "How much of the difference between one performer and another can such effort explain? In 2014 a group of researchers put together the results of dozens of earlier studies. In games such as chess, the amount of practice accounted for about a quarter of the variation; in music and sport, for around a fifth. These are substantial proportions, and nobody should take them as an excuse for idleness. But they leave the greater part of the story untold. One study of chess players found that some had reached the level of master after about three thousand hours, while others had needed more than twenty thousand, and there were some who had put in just as much time and never got there at all. Whatever separates these people, it is not simply diligence.",
+        "It would be a mistake, though, to conclude that experts are blessed with superior minds in general. In a famous series of experiments, chess masters were shown a position from a real game for a few seconds and could then rebuild it almost perfectly, whereas beginners placed only a handful of pieces correctly. When the pieces were scattered over the board at random, the masters' advantage all but vanished. They did not have better memories. They had learned to see familiar groups where others saw separate pieces, as a fluent reader sees words and not letters. Expertise of this type is real, but it does not travel. There is no reason to suppose that a grandmaster would be especially good at remembering faces or running a company.",
+        "There is a further condition, which those who sell the ten-thousand-hour rule seldom mention. Experience can teach us only if the world we are dealing with is orderly and if it tells us promptly when we are wrong. Chess satisfies both requirements, and so do music and firefighting. Predicting share prices satisfies neither. A person who has been forecasting the economy for thirty years has had plenty of practice, but the results come late, they are open to interpretation, and they owe much to chance. What accumulates in such cases is not skill but self-assurance, and the public is poorly placed to tell one from the other. I suspect that a good deal of what passes for expertise in public life is of this variety.",
+        "Why does any of this matter? Because the rule is not harmless. If everyone can succeed by putting in the hours, it follows that anyone who has not succeeded must have been lazy, which is both untrue and unkind. It also encourages parents to push small children into a single activity as early as possible, although studies of successful athletes suggest that in many sports those who sample several activities before specialising do at least as well. A wiser message would be more modest. Practice of the right sort will make almost anybody better at almost anything. How much better, no one can say in advance, and the only way of finding out is to begin."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [
+            ["i", "Effort as only a partial explanation"],
+            ["ii", "How a finding was misrepresented"],
+            ["iii", "Why older learners make slower progress"],
+            ["iv", "The damage a false belief can do"],
+            ["v", "A change in popular opinion"],
+            ["vi", "The limits of what experts can do"],
+            ["vii", "Situations in which experience does not produce skill"],
+            ["viii", "The advantages of learning in a group"],
+            ["ix", "The difference between repeating and improving"],
+            ["x", "A test that identifies future champions"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "v", "ex": "Paragraf A menggambarkan pergeseran pandangan umum dari bakat ke kerja keras.", "ev": "More recently the balance has swung so far the other way" },
+            { "q": "Paragraph B", "key": "ii", "ex": "Paragraf B menjelaskan bagaimana angka rata-rata dari satu kelompok musisi diubah menjadi aturan universal.", "ev": "turned an observation about one group of musicians into a universal rule" },
+            { "q": "Paragraph C", "key": "ix", "ex": "Orang yang mengemudi puluhan tahun hanya mengulang; latihan yang meningkatkan kemampuan sangat berbeda sifatnya.", "ev": "they merely repeat themselves. Practice that leads to improvement is another thing altogether" },
+            { "q": "Paragraph D", "key": "i", "ex": "Latihan menjelaskan hanya seperempat atau seperlima variasi; sebagian besar cerita belum terjelaskan.", "ev": "But they leave the greater part of the story untold" },
+            { "q": "Paragraph E", "key": "vi", "ex": "Keahlian master catur nyata tetapi tidak berpindah ke bidang lain, bahkan hilang saat bidak disusun acak.", "ev": "Expertise of this type is real, but it does not travel" },
+            { "q": "Paragraph F", "key": "vii", "ex": "Di bidang yang tidak teratur dan lambat memberi umpan balik, yang terkumpul adalah rasa percaya diri, bukan keterampilan.", "ev": "What accumulates in such cases is not skill but self-assurance" },
+            { "q": "Paragraph G", "key": "iv", "ex": "Paragraf G menunjukkan akibat buruk aturan itu: orang gagal dicap malas dan anak didorong berspesialisasi terlalu dini.", "ev": "Because the rule is not harmless" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the reading passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Ericsson approved of the way his work was presented to the general public.", "key": "NO", "ex": "Ericsson justru beberapa kali memprotes aturan sepuluh ribu jam itu.", "ev": "Ericsson himself protested about it on more than one occasion" },
+            { "q": "The most useful kind of practice is generally hard work rather than fun.", "key": "YES", "ex": "Penulis menyebut latihan yang efektif melelahkan dan jarang menyenangkan.", "ev": "It is tiring and seldom enjoyable" },
+            { "q": "Musicians today practise for more hours than musicians did in the past.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut batas sekitar empat jam sehari; tidak ada perbandingan dengan masa lalu.", "ev": "even dedicated musicians can rarely keep it up for more than about four hours a day" },
+            { "q": "Some public figures who are regarded as experts do not deserve to be.", "key": "YES", "ex": "Penulis menduga banyak hal yang dianggap keahlian dalam kehidupan publik sebenarnya hanya rasa percaya diri.", "ev": "I suspect that a good deal of what passes for expertise in public life is of this variety" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The study of chess players in paragraph D showed that", "options": [["A", "most players give up before they become masters."], ["B", "masters practise for longer each day than other players."], ["C", "the amount of practice needed varies greatly from person to person."], ["D", "twenty thousand hours of practice will guarantee success."]], "key": "C", "ex": "Ada yang menjadi master setelah sekitar tiga ribu jam, ada yang butuh lebih dari dua puluh ribu, dan ada yang tidak pernah berhasil (sehingga D salah).", "ev": "some had reached the level of master after about three thousand hours, while others had needed more than twenty thousand" },
+            { "q": "The experiments with chess positions suggest that masters", "options": [["A", "recognise patterns they have met before."], ["B", "have better memories than most people."], ["C", "are able to concentrate for longer."], ["D", "think several moves ahead."]], "key": "A", "ex": "Master melihat kelompok bidak yang sudah dikenal. Penulis menegaskan ingatan mereka tidak lebih baik, terbukti dari susunan acak.", "ev": "They had learned to see familiar groups where others saw separate pieces" },
+            { "q": "What advice does the writer give at the end of the passage?", "options": [["A", "Children should specialise as early as they can."], ["B", "People should practise without expecting a particular result."], ["C", "Learners should choose activities for which they have a gift."], ["D", "Parents should pay less attention to sport."]], "key": "B", "ex": "Latihan yang tepat membuat hampir siapa pun lebih baik, tetapi seberapa jauh tidak bisa diketahui sebelumnya; mulailah saja.", "ev": "How much better, no one can say in advance, and the only way of finding out is to begin" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Sources of electricity in 2000 and 2020",
+      "prompt": "The pie charts below show the sources of electricity in one country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "pie",
+        "title": "Sources of electricity in 2000 and 2020",
+        "unit": "%",
+        "charts": [
+          { "title": "2000", "slices": [["Coal", 46], ["Natural gas", 22], ["Nuclear", 18], ["Hydropower", 10], ["Wind and solar", 4]] },
+          { "title": "2020", "slices": [["Coal", 14], ["Natural gas", 30], ["Nuclear", 15], ["Hydropower", 11], ["Wind and solar", 30]] }
+        ]
+      },
+      "sampleAnswer": "The two pie charts compare the proportions of electricity generated from five different sources in a particular country in 2000 and 2020.\n\nOverall, there was a dramatic shift away from coal, which had been by far the most important source at the beginning of the period. By 2020 it had been overtaken by natural gas and by wind and solar power, while the shares of nuclear energy and hydropower changed very little.\n\nIn 2000, coal supplied nearly half of the country's electricity, at 46%, which was more than twice the figure for natural gas (22%). Twenty years later, its share had shrunk to just 14%. Over the same period, the contribution of gas rose by eight percentage points to 30%.\n\nThe most striking growth, however, was in wind and solar power. These accounted for a mere 4% in 2000, the smallest share of all, but by 2020 they had drawn level with gas at 30%.\n\nThe remaining two sources were comparatively stable. Nuclear power slipped from 18% to 15%, whereas hydropower edged up from 10% to 11%, making it the smallest contributor in the later year.",
+      "sampleNotes": "Task Achievement: overview menonjolkan perubahan terbesar (batu bara turun, angin dan surya naik) serta sumber yang stabil; semua angka sesuai diagram. Coherence: data dikelompokkan menurut besar perubahan. Lexical Resource: overtaken by, drawn level with, slipped, edged up memberi variasi yang tepat. Grammar: past perfect dan klausa kontras dipakai dengan benar untuk membandingkan dua waktu."
+    },
+    "task2": {
+      "title": "Unemployment among young people",
+      "essayType": "Problem and solution",
+      "prompt": "In many countries, a large number of young people are unable to find work after they finish their education.\n\nWhat problems does this cause, and what measures could be taken to deal with it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Leaving school or university ought to be the start of an independent life, yet for a growing number of young people it is followed by months or even years without a job. This essay will examine the consequences of this situation and suggest how it might be improved.\n\nThe effects are felt first by the individuals themselves. Without an income, young adults cannot rent a home, save money or start a family, and repeated rejection damages their confidence. The longer they are out of work, the harder it becomes to find a position, because employers tend to be suspicious of gaps in an application. Society suffers as well. The state loses tax revenue while spending more on support, and the most ambitious graduates may move abroad, taking with them skills that were paid for by public education.\n\nSeveral measures could reduce the problem. The most important, in my view, is to build a stronger link between education and work. In Germany, for example, many teenagers divide their week between a vocational college and a company, so that by the time they qualify they already have experience and useful contacts. Similar schemes could be introduced elsewhere, with employers helping to decide what is taught. Governments could also give small firms a temporary tax reduction for each young person they hire, since such businesses often want to expand but cannot afford the risk of training a beginner. Finally, schools should offer better careers advice, so that pupils know which skills are in demand before they choose a course.\n\nIn conclusion, youth unemployment harms not only those who are looking for work but also the economy as a whole. By combining practical training, incentives for employers and honest guidance, governments could give the next generation a far better start.",
+      "sampleNotes": "Task Response: kedua pertanyaan dijawab seimbang, akibat dibagi menjadi individu dan masyarakat, dan solusi konkret disertai contoh nyata. Coherence: tiap paragraf berkalimat topik jelas dan urutan solusi ditandai dengan rapi. Lexical Resource: tax revenue, vocational college, skills in demand, incentives. Grammar: struktur 'the longer..., the harder...', klausa relatif, dan modal dipakai dengan akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Work or study", "questions": ["Do you work or are you a student?", "What do you enjoy most about your work or studies?", "Do you prefer working alone or with other people?", "What time of day do you work or study best?"] },
+        { "topic": "Films", "questions": ["What kinds of films do you like?", "How often do you go to the cinema?", "Have you ever made a video or a short film?", "Do you prefer watching films alone or with friends?"] },
+        { "topic": "Writing by hand", "questions": ["How often do you write something by hand?", "Did you enjoy learning to write as a child?", "Do you usually make lists of things to do?", "When did you last send a card or a letter to someone?"] }
+      ],
+      "modelAnswer": "What time of day do you work or study best? — Definitely early in the morning, before anybody else is up. My head's clear and there are no messages coming in. After lunch I'm pretty useless, so I try to leave the easy jobs, like answering emails, until then.\n\nHave you ever made a video or a short film? — Only once, for a school project. We had to make a five-minute film about our town, and I ended up holding the camera because I was too shy to be in it. The sound was terrible, but we had great fun making it.\n\nDo you usually make lists of things to do? — Yes, I'd be lost without them. I write one every Sunday evening for the week ahead, on paper rather than on my phone. I'll admit that I sometimes add things I've already done, just for the pleasure of crossing them out."
+    },
+    "part2": {
+      "promptText": "Describe an ambition that you have had for a long time.",
+      "points": ["what the ambition is", "when you first had this ambition", "what you have done so far to achieve it", "and explain why it is important to you"],
+      "modelAnswer": "An ambition I've had for a long time is to open my own small bakery. Not a big chain or anything like that, just one shop with a few tables, where people know each other's names.\n\nI suppose it goes back to when I was about ten. My grandmother used to bake bread every Saturday, and she'd let me shape the dough into animals, which always came out of the oven looking like something else entirely. There was a baker at the end of her street as well, and I remember being amazed that somebody could do this all day and actually be paid for it.\n\nFor years it was no more than a daydream, to be honest. I did a business degree because it seemed sensible, and I've been working in an office since then. But about two years ago I started taking it more seriously. I did an evening course in baking, and now I sell bread to my neighbours at weekends, usually about twenty loaves. I've also been putting some money aside each month, and I've begun writing a proper business plan. So the degree has turned out to be useful after all.\n\nWhy does it matter to me? Well, partly because in my job I never really see the result of what I do. I send off a report, and it disappears into somebody's computer. With bread, you know within a few hours whether you've done well, and you can see it on people's faces. And I also like the idea of creating a place that brings a neighbourhood together. It may take me another five years, and I know that most small businesses struggle at the beginning, but I'd much rather try and fail than spend my life wondering about it."
+    },
+    "part3": {
+      "topic": "Ambition and work",
+      "questions": [
+        "What kinds of ambitions do young people in your country usually have?",
+        "Should parents encourage their children to be ambitious?",
+        "Can a person be too ambitious?",
+        "What makes some people more successful at work than others?",
+        "Is it better to stay in one job for a long time or to change jobs regularly?",
+        "How do you think people's working lives will be different in the future?"
+      ],
+      "modelAnswer": "Can a person be too ambitious? — Yes, I think so. Ambition's a good thing when it gets you out of bed in the morning, but it can become a problem if it's the only thing you care about. I've got a cousin who worked every weekend for years to become a manager, and he did it, but he'd hardly seen his children in that time. He says himself that he'd do it differently now. So I'd say that it depends on what you're prepared to give up for it.\n\nIs it better to stay in one job for a long time or to change jobs regularly? — It probably depends on your age. In your twenties, moving around makes sense, because you're still finding out what you're good at, and it's often the quickest way to get a better salary. Later on, there's a lot to be said for staying put. You get to know an organisation really well, people trust you, and you can take on bigger projects. What I'd avoid is changing just because you're bored for a month or two."
+    }
+  }
+}

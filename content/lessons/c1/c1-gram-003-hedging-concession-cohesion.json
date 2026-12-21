@@ -259,6 +259,51 @@
       "explanation": "'Despite' butuh frasa nominal atau V-ing: 'Despite being expensive…', 'Despite the cost of…', atau 'Despite the fact that + klausa'.",
       "topics": ["society-culture"],
       "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-003-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Some regions have invested heavily in cycle lanes; others have yet to do ____.",
+        "instructions": "Isi dengan satu kata substitusi (bukan 'it' atau 'this') yang menggantikan seluruh frasa 'invest heavily in cycle lanes'."
+      },
+      "answerKey": "so",
+      "explanation": "'Do so' menggantikan seluruh frasa verba yang sudah disebut, sehingga kalimat kohesif tanpa pengulangan dan tanpa linking word tambahan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-GRAM-003-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the parallelism error: \"Most residents would rather pay slightly higher taxes than losing their local clinic.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Most residents would rather pay slightly higher taxes than lose their local clinic.",
+      "explanation": "'Would rather' diikuti bentuk dasar, dan kedua sisi 'than' harus sejajar: 'would rather pay … than lose …'. 'Losing' menggoda karena 'than' terasa seperti preposisi, tetapi di sini 'than' membandingkan dua verb.",
+      "topics": ["health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-GRAM-003-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which claim matches the strength of the evidence?",
+        "context": "Evidence: In a survey of 240 students at one university, those who slept longer tended to report higher grades."
+      },
+      "options": [
+        { "id": "A", "text": "Longer sleep causes students everywhere to achieve higher grades." },
+        { "id": "B", "text": "The survey proves that sleep has no effect on grades." },
+        { "id": "C", "text": "Nothing at all can be learned from a survey of this size." },
+        { "id": "D", "text": "Among the students surveyed, longer sleep was associated with higher reported grades, although this does not show that one caused the other." }
+      ],
+      "answerKey": "D",
+      "explanation": "D membatasi cakupan ('among the students surveyed') dan memakai 'associated with', sesuai data korelasi dari satu universitas. A melompat ke sebab-akibat dan ke semua tempat. B bertentangan dengan data, dan C terlalu absolut ke arah sebaliknya.",
+      "topics": ["education", "science"],
+      "estimatedSeconds": 60
     }
   ]
 }

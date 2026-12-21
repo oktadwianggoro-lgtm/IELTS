@@ -154,7 +154,7 @@
         { "id": "D", "text": "The growing numbers of tourist visiting the island is damaging the coral reefs." }
       ],
       "answerKey": "B",
-      "explanation": "Kepala subjek adalah 'the number' (tunggal), sehingga kata kerjanya 'is damaging'. Opsi A menggoda karena kata benda terdekat 'tourists' jamak, tetapi 'are' salah karena tidak mengikuti kepala subjek. Opsi C kehilangan artikel ('The growing number', 'the coral reefs'), dan opsi D salah pada 'tourist' (harus jamak) serta 'numbers... is' (tidak cocok).",
+      "explanation": "Kepala subjek adalah 'the number' (tunggal), sehingga kata kerjanya 'is damaging'. Opsi A menggoda karena kata benda terdekat 'tourists' jamak, tetapi 'are' salah karena tidak mengikuti kepala subjek. Opsi C kehilangan artikel di awal ('The growing number'; 'coral reefs' tanpa 'the' sebenarnya boleh), dan opsi D salah pada 'tourist' (harus jamak) serta 'numbers... is' (tidak cocok).",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40
     },
@@ -253,6 +253,53 @@
       "explanation": "Lesson menjelaskan bahwa band 7 sudah memakai struktur kompleks; pembeda utama ke band 8-9 adalah proporsi kalimat yang bebas kesalahan.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-GRAM-001-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"Each of the proposals submitted by local residents have been reviewed by an independent panel.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki. Jangan mengubah kata benda."
+      },
+      "answerKey": "Each of the proposals submitted by local residents has been reviewed by an independent panel.",
+      "explanation": "Kepala subjeknya adalah 'each' (tunggal), jadi 'has been reviewed'. 'Have' menggoda karena 'proposals' dan 'residents' jamak, tetapi keduanya hanya bagian dari frasa yang menerangkan 'each'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-GRAM-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence is completely error-free?" },
+      "options": [
+        { "id": "A", "text": "The police has published a new advice for cyclists." },
+        { "id": "B", "text": "A number of hospitals has reported a shortage of nurses." },
+        { "id": "C", "text": "Much of the equipment donated to rural clinics has never been used." },
+        { "id": "D", "text": "The evidence collected by the researchers suggest a different cause." }
+      ],
+      "answerKey": "C",
+      "explanation": "'Equipment' uncountable, sehingga 'much of the equipment … has' benar. A punya dua kesalahan ('the police have', 'new advice' tanpa 'a'). B: 'a number of + noun jamak' memakai verb jamak ('have'), berbeda dengan 'the number of'. D: 'evidence' tunggal, jadi 'suggests'.",
+      "topics": ["health"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-GRAM-001-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 5,
+      "prompt": {
+        "text": "By the time the new bridge opened in 2019, the old ferry ____ (already / carry) passengers for almost a century.",
+        "instructions": "Isi dengan bentuk verb yang tepat, termasuk kata already."
+      },
+      "answerKey": "had already been carrying",
+      "acceptedAnswers": [
+        "had already carried",
+        "had been already carrying",
+        "already had been carrying"
+      ],
+      "explanation": "Kegiatan berlangsung SEBELUM titik waktu lampau (2019) dan durasinya disebut ('for almost a century'), jadi past perfect continuous paling tepat; 'had already carried' juga diterima. Present perfect ('has already been carrying') salah karena titik acuannya di masa lampau.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 55
     }
   ]
 }

@@ -63,7 +63,7 @@
           ["failed to curb", "did not reduce", "negasi implisit"],
           ["a handful of", "very few / limited", "kuantifier"],
           ["owed little to", "was not mainly caused by", "sebab-akibat"],
-          ["staple cereals", "wheat, rice and maize", "generalisasi"],
+          ["wheat, rice and maize", "staple cereals", "generalisasi"],
           ["was met with scepticism", "people doubted it", "nominal → klausa"],
           ["prior to", "before", "kosakata formal ↔ umum"]
         ]
@@ -138,7 +138,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "Summary: For roughly two decades after its development, the method was used only by a small number of ______.",
-        "context": "Passage: Although the technique of carbon dating was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
+        "context": "Passage: Although the technique was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
         "instructions": "Choose ONE WORD ONLY from the passage."
       },
       "answerKey": "laboratories",
@@ -154,7 +154,7 @@
       "difficulty": 4,
       "prompt": {
         "text": "Summary: The technique spread more widely once the price of ______ dropped.",
-        "context": "Passage: Although the technique of carbon dating was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
+        "context": "Passage: Although the technique was developed in the late 1940s and refined throughout the following decade, its use remained confined to a handful of well-funded laboratories until the 1970s. Only when equipment costs fell substantially did universities across the world begin to adopt it.",
         "instructions": "Choose ONE WORD ONLY from the passage."
       },
       "answerKey": "equipment",
@@ -252,6 +252,57 @@
       "explanation": "'By no means universal' = jelas TIDAK berlaku di semua tempat/kasus — tetapi bisa saja masih cukup umum. 'By no means' menegasikan 'universal' secara tegas, bukan mengubahnya menjadi 'jarang'. Karena itu D ('rare in most places') terlalu jauh, C ('never found') berlebihan, dan A adalah kebalikannya.",
       "topics": ["academic-discussion"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "C1-READ-002-Q8",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Summary: Plant breeders often turn to older varieties, hoping to find one helpful ____ that modern crops lack.",
+        "context": "Passage: Seed banks are often portrayed as an insurance policy against catastrophe, but their day-to-day value is far less dramatic. Breeders regularly request samples of old varieties in search of a single useful trait, such as resistance to a newly arrived fungus. The collections are not, however, self-sustaining. Seeds lose their viability over time and must periodically be planted out and harvested afresh, a laborious process for which funding is seldom guaranteed.",
+        "instructions": "Choose ONE WORD ONLY from the passage."
+      },
+      "answerKey": "trait",
+      "wordLimit": 1,
+      "evidence": "'in search of a single useful trait'",
+      "explanation": "'A single useful trait' diparafrasekan menjadi 'one helpful ____'. 'Resistance' hanya contoh sifat dan tidak alami setelah 'one helpful'. 'Samples' berbentuk jamak sehingga tidak cocok setelah 'one'.",
+      "topics": ["science"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-READ-002-Q9",
+      "type": "SUMMARY_COMPLETION",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Summary: Because the ____ of stored seeds declines, they have to be regrown from time to time.",
+        "context": "Passage: Seed banks are often portrayed as an insurance policy against catastrophe, but their day-to-day value is far less dramatic. Breeders regularly request samples of old varieties in search of a single useful trait, such as resistance to a newly arrived fungus. The collections are not, however, self-sustaining. Seeds lose their viability over time and must periodically be planted out and harvested afresh, a laborious process for which funding is seldom guaranteed.",
+        "instructions": "Choose ONE WORD ONLY from the passage."
+      },
+      "answerKey": "viability",
+      "wordLimit": 1,
+      "evidence": "'Seeds lose their viability over time'",
+      "explanation": "'Lose their viability' diubah menjadi pola noun + 'declines'. 'Periodically be planted out and harvested afresh' sama dengan 'regrown from time to time'. 'Value' menggoda, tetapi di teks kata itu merujuk ke manfaat bank benih, bukan kondisi benihnya.",
+      "topics": ["science"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "C1-READ-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Word bank summary: 'Money for renewing the seeds is ____.'",
+        "context": "Passage: Seed banks are often portrayed as an insurance policy against catastrophe, but their day-to-day value is far less dramatic. Breeders regularly request samples of old varieties in search of a single useful trait, such as resistance to a newly arrived fungus. The collections are not, however, self-sustaining. Seeds lose their viability over time and must periodically be planted out and harvested afresh, a laborious process for which funding is seldom guaranteed."
+      },
+      "options": [
+        { "id": "A", "text": "unreliable" },
+        { "id": "B", "text": "plentiful" },
+        { "id": "C", "text": "unnecessary" },
+        { "id": "D", "text": "compulsory" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Funding is seldom guaranteed' berarti dana jarang pasti tersedia, yaitu 'unreliable'. B berlawanan arah. C salah karena penanaman ulang wajib ('must') dan melelahkan sehingga butuh dana. D tidak didukung teks: yang wajib adalah penanaman ulang, bukan pendanaannya.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
     }
   ]
 }

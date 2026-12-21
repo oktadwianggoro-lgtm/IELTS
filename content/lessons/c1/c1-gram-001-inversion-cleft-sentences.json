@@ -173,7 +173,11 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Only after the bridge collapsed did the authorities review safety standards.",
-      "acceptedAnswers": ["Only after the bridge collapsed did the authorities review safety standards"],
+      "acceptedAnswers": [
+        "Only after the bridge collapsed did the authorities review safety standards",
+        "The authorities reviewed safety standards only after the bridge collapsed.",
+        "The authorities only reviewed safety standards after the bridge collapsed."
+      ],
       "explanation": "Pada 'Only after + clause', inversion terjadi di klausa utama: 'did the authorities review'. Auxiliary 'did' harus mendahului subjek.",
       "topics": ["government-law"],
       "estimatedSeconds": 60
@@ -241,6 +245,55 @@
       "explanation": "Struktur penekanan paling efektif bila dipakai secukupnya di titik argumen penting. Pengulangan (A) terdengar mekanis; 'No sooner…than' bernuansa naratif dan tidak cocok untuk parafrase pertanyaan (C); range justru dihargai (D salah).",
       "topics": ["test-strategy"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-GRAM-001-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The minister resigned as soon as the report had been published.\nBegin: No sooner …",
+        "instructions": "Tulis ulang kalimat lengkap dengan makna yang sama."
+      },
+      "answerKey": "No sooner had the report been published than the minister resigned.",
+      "explanation": "Pola: No sooner + had + subjek + V3 + than + past simple. Karena klausanya pasif, bentuknya 'had the report been published'. Pasangannya 'than', bukan 'when' ('when' dipakai dengan 'Hardly/Scarcely').",
+      "topics": ["government-law"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"Were the subsidy to be withdrawn, many small farms will close.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki. Pertahankan klausa pertama; ubah hanya satu kata di klausa utama."
+      },
+      "answerKey": "Were the subsidy to be withdrawn, many small farms would close.",
+      "acceptedAnswers": [
+        "Were the subsidy to be withdrawn, many small farms could close.",
+        "Were the subsidy to be withdrawn, many small farms might close."
+      ],
+      "explanation": "'Were + subjek + to V' adalah bentuk formal second conditional (= If the subsidy were to be withdrawn), jadi klausa utamanya memakai 'would' (atau 'could/might'), bukan 'will'. 'Will' cocok bila klausa pertama memakai 'Should the subsidy be withdrawn'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence corrects the common assumption accurately?",
+        "context": "Many people assume that patients miss hospital appointments because they forget them. A recent report found that the main cause was in fact unreliable transport."
+      },
+      "options": [
+        { "id": "A", "text": "It is forgetfulness, not unreliable transport, that causes most missed appointments." },
+        { "id": "B", "text": "What unreliable transport causes is forgetfulness among patients." },
+        { "id": "C", "text": "Not only does unreliable transport cause missed appointments, but forgetfulness is the main cause." },
+        { "id": "D", "text": "It is unreliable transport, rather than forgetfulness, that causes most missed appointments." }
+      ],
+      "answerKey": "D",
+      "explanation": "Dalam it-cleft, posisi fokus diisi temuan yang benar ('unreliable transport'), lalu 'rather than' menyingkirkan asumsi yang keliru. A gramatikal tetapi menukar fakta dan asumsi; B menyatakan hubungan sebab yang tidak ada di teks; C tetap menyebut lupa sebagai penyebab utama.",
+      "topics": ["health"],
+      "estimatedSeconds": 60
     }
   ]
 }

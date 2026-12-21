@@ -254,6 +254,57 @@
       "explanation": "Verb + adverb (rose sharply) → adjective + noun (a sharp rise) + preposisi 'in'.",
       "topics": ["technology"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-WRIT-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "Which statement about the data is accurate?",
+        "context": "Share of electricity by source, in % (other sources not shown):\nCoal: 54 (2000) → 48 (2010) → 18 (2020)\nGas: 30 (2000) → 34 (2010) → 36 (2020)\nWind: 2 (2000) → 8 (2010) → 32 (2020)"
+      },
+      "options": [
+        { "id": "A", "text": "Wind had overtaken gas by 2020." },
+        { "id": "B", "text": "Gas was the largest of the three sources throughout the period." },
+        { "id": "C", "text": "By 2020, coal's share had fallen to a third of its 2000 level." },
+        { "id": "D", "text": "Coal's share fell most sharply between 2000 and 2010." }
+      ],
+      "answerKey": "C",
+      "explanation": "18 ÷ 54 = 1/3, jadi C tepat. A salah karena wind (32%) masih di bawah gas (36%). B salah karena coal tertinggi pada 2000 dan 2010. D salah karena coal hanya turun 6 poin pada dekade pertama, tetapi 30 poin pada dekade kedua.",
+      "topics": ["environment"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "C1-WRIT-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Between 2010 and 2020, wind's share rose ____ 24 percentage points.",
+        "context": "Share of electricity by source, in % (other sources not shown):\nCoal: 54 (2000) → 48 (2010) → 18 (2020)\nGas: 30 (2000) → 34 (2010) → 36 (2020)\nWind: 2 (2000) → 8 (2010) → 32 (2020)",
+        "instructions": "Isi dengan satu preposisi."
+      },
+      "answerKey": "by",
+      "explanation": "Wind naik dari 8% ke 32%, jadi 24 poin adalah BESARNYA perubahan sehingga dipakai 'rose by'. 'Rose to' menunjukkan nilai akhir, yaitu 32%. Karena itu 'to 24' tidak sesuai data.",
+      "topics": ["environment"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-WRIT-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"In 2020, gas supplied 36% of electricity, which was twice as higher as the figure for coal.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "In 2020, gas supplied 36% of electricity, which was twice as high as the figure for coal.",
+      "acceptedAnswers": [
+        "In 2020, gas supplied 36% of electricity, which was twice the figure for coal.",
+        "In 2020, gas supplied 36% of electricity, which was double the figure for coal.",
+        "In 2020 gas supplied 36% of electricity, which was twice as high as the figure for coal."
+      ],
+      "explanation": "Pola kelipatan adalah 'twice as + adjektiva dasar + as': 'twice as high as'. 'Higher' dipakai dengan 'than', sehingga 'as higher as' mencampur dua pola.",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
     }
   ]
 }

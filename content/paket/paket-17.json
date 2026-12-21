@@ -1,0 +1,441 @@
+{
+  "code": "PAKET-17",
+  "order": 17,
+  "title": "Paket 17 — Kesehatan, Kebun, dan Antrean",
+  "description": "Tes lengkap tingkat menengah-atas: janji temu dokter di luar negeri, kebun raya, perencanaan penggalian arkeologi, dan sejarah karet, dengan bacaan tentang padang lamun, kebisingan dan satwa, serta psikologi antrean.",
+  "tier": "UPPER_INTERMEDIATE",
+  "targetBand": "6.0–7.0",
+  "level": "B2",
+  "listening": [
+    {
+      "title": "Making a Medical Appointment Abroad",
+      "topic": "health",
+      "voices": { "Marco": "m", "Hannah": "f" },
+      "script": [
+        ["Marco", "Porto Bianco Medical Centre, good morning."],
+        ["Hannah", "Hello. I'm sorry, do you speak English? I'm here on holiday, and I'd like to see a doctor."],
+        ["Marco", "Yes, of course. My name's Marco. We see a lot of visitors here in the summer. I'll just open a new patient record for you. What's your family name, please?"],
+        ["Hannah", "It's Whitlock. That's W, H, I, T, L, O, C, K. And my first name's Hannah."],
+        ["Marco", "Thank you, Hannah. And where are you staying at the moment?"],
+        ["Hannah", "At the Harbour Hotel, on the seafront."],
+        ["Marco", "I know it well. What's your room number, in case we need to leave a message?"],
+        ["Hannah", "It's two hundred and seventy, I think. Hang on, let me look at the key card. No, sorry, it's two one seven. Two hundred and seventeen."],
+        ["Marco", "Right, got that. Now, do you have travel insurance?"],
+        ["Hannah", "I do. It's with a company called Meridian. Do you need the policy number?"],
+        ["Marco", "Yes, please, if you've got it there."],
+        ["Hannah", "It's B, K, and then four, zero, seven, two, nine."],
+        ["Marco", "Four, zero, seven, two, nine. Good. So, what seems to be the problem?"],
+        ["Hannah", "Well, I went snorkelling on Sunday, and that evening I had a bit of a sore throat. That's gone now, but since Monday I've had a really bad pain in my left ear, and I can't hear properly on that side."],
+        ["Marco", "I'm sorry to hear that. It's quite common here, I'm afraid. Do you have a high temperature?"],
+        ["Hannah", "No, I don't think so. It just hurts, especially when I lie down."],
+        ["Marco", "OK. And are you allergic to anything? Any medicines, for example? Penicillin?"],
+        ["Hannah", "Penicillin's fine, I've had that before. But I can't take aspirin. It brings me out in a terrible rash."],
+        ["Marco", "Thank you, that's important. I'll put a note at the top of your record. Now, let me see when we can fit you in. Doctor Ferrara has a space today at half past three."],
+        ["Hannah", "Oh, that's a little difficult. My husband's taken the car, and he won't be back until about then. Have you got anything slightly later?"],
+        ["Marco", "There's a quarter past four. After that it would have to be tomorrow."],
+        ["Hannah", "A quarter past four's perfect. I'll take that."],
+        ["Marco", "Good. Now, please come ten minutes early, because there's a form to sign. And you'll need to have your passport with you. A lot of people bring just the insurance card, or a driving licence, but I'm afraid we aren't allowed to register foreign visitors with those."],
+        ["Hannah", "OK, that's in the hotel safe. I'll get it out. And how do I find you?"],
+        ["Marco", "We're in the old town, in Via Roma. If you're driving, use the car park behind the town hall and walk down the hill. You'll come to a small square with a fountain. We're on the left-hand side, and directly opposite us there's a fish market, so you really can't miss us. You'll smell it before you see it!"],
+        ["Hannah", "That sounds easy enough. And what about paying? Does the clinic send the bill to the insurance company?"],
+        ["Marco", "For hospital treatment, yes, but for a normal appointment patients pay us directly and claim it back when they get home. A consultation is eighty-five euros. If the doctor needs to do any tests, those are extra, usually about thirty. We'll give you a receipt for everything, and you can pay by card or in cash."],
+        ["Hannah", "That's fine. Is there anything I can do in the meantime? I've been taking some painkillers, and I bought some ear drops at the chemist's yesterday."],
+        ["Marco", "The painkillers are no problem, as long as there's no aspirin in them. But I'd ask you not to use any more of the ear drops before you come in. They can make it harder for the doctor to see what's going on."],
+        ["Hannah", "Oh, right. I didn't realise. I'll leave them alone, then."],
+        ["Marco", "And no swimming, of course!"],
+        ["Hannah", "No, I'd worked that one out for myself. Thank you so much, Marco. I'll see you this afternoon."],
+        ["Marco", "You're welcome. See you later, Hannah."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Porto Bianco Medical Centre – new patient record",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Hannah ____", "key": "Whitlock", "ex": "Nama keluarga dieja W-H-I-T-L-O-C-K.", "ev": "W, H, I, T, L, O, C, K" },
+            { "q": "Address: Harbour Hotel, room ____", "key": "217", "ex": "Hannah semula menyebut 270, lalu mengoreksi menjadi 217 setelah melihat kartu kunci.", "ev": "No, sorry, it's two one seven" },
+            { "q": "Insurance: Meridian, policy number BK ____", "key": "40729", "ex": "Nomor polis dieja digit demi digit dan diulang Marco: 4-0-7-2-9.", "ev": "Four, zero, seven, two, nine" },
+            { "q": "Problem: pain in the left ____ since Monday", "key": "ear", "ex": "Sakit tenggorokan sudah hilang; yang sakit sejak Senin adalah telinga kiri.", "ev": "since Monday I've had a really bad pain in my left ear" },
+            { "q": "Allergic to: ____", "key": "aspirin", "ex": "Penisilin aman baginya; aspirinlah yang menyebabkan ruam.", "ev": "But I can't take aspirin" },
+            { "q": "Appointment: today at ____ p.m. with Dr Ferrara", "key": "4.15", "alt": ["4:15", "four fifteen"], "ex": "Pukul 3.30 ditolak karena mobil dipakai suaminya; yang disepakati pukul 4.15.", "ev": "A quarter past four's perfect" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+          "limit": 3,
+          "items": [
+            { "q": "Which document must Hannah show at the clinic?", "key": "passport", "alt": ["her passport", "a passport", "the passport"], "ex": "Kartu asuransi dan SIM tidak cukup untuk mendaftarkan pengunjung asing; ia harus membawa paspor.", "ev": "And you'll need to have your passport with you" },
+            { "q": "What is located across from the clinic?", "key": "fish market", "alt": ["a fish market", "the fish market"], "ex": "Tepat di seberang klinik ada pasar ikan; balai kota hanya penanda tempat parkir.", "ev": "directly opposite us there's a fish market" },
+            { "q": "How much does a consultation cost?", "key": "85 euros", "alt": ["€85", "85", "eighty-five euros", "eighty five euros"], "ex": "Konsultasi 85 euro; 30 euro adalah biaya tambahan untuk tes.", "ev": "A consultation is eighty-five euros" },
+            { "q": "What should Hannah stop using until she has seen the doctor?", "key": "ear drops", "alt": ["the ear drops", "eardrops", "her ear drops"], "ex": "Obat pereda nyeri masih boleh, tetapi obat tetes telinga harus dihentikan karena menyulitkan pemeriksaan.", "ev": "I'd ask you not to use any more of the ear drops before you come in" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Visit to Thornbury Botanical Garden",
+      "topic": "travel-tourism",
+      "voices": { "James": "m" },
+      "script": [
+        ["James", "Good morning, ladies and gentlemen, and welcome to Thornbury Botanical Garden. My name's James, and I'm one of the guides here. Before you set off, I'd like to tell you a little about the place and suggest what to look out for today."],
+        ["James", "People often assume that the garden was laid out by a rich landowner to impress his guests, or that it belonged to the university from the start. In fact it was the work of a local doctor, Samuel Thorne, who in seventeen eighty-two bought four acres of wet ground and planted it with everything he needed for his medicines. The university only took it over a century later, when his family could no longer afford the upkeep. It now covers thirty acres."],
+        ["James", "If you've been here before, you'll notice one change. No, we haven't moved the entrance, although I know the building work outside makes it look that way, and the café is still in the old stables. What's new is that we no longer hand out paper maps. Every plant bed now has a small sign with a code on it, and if you point your phone at it, you'll get information and directions to the next area. If you haven't got a phone, the staff at the desk will lend you a tablet."],
+        ["James", "Now, a few rules. We're quite relaxed here. You're welcome to walk on the grass, and you can eat your sandwiches wherever you like, as long as you take the rubbish home. Photographs are fine too. But I'm afraid we can't allow dogs, not even on a lead, apart from assistance dogs. We've had too many plants dug up."],
+        ["James", "There's also a free talk at two o'clock in the lecture room. Last month we had one on growing vegetables in small spaces, which was so popular that we'll be repeating it in the autumn. Today, though, our head gardener will be explaining how we collect and store seeds, and how we exchange them with gardens all over the world. If you come back next week, by the way, the subject will be garden birds."],
+        ["James", "Right, let me tell you about the main areas. Straight ahead of you is the Palm House, our largest glasshouse, built in eighteen fifty-one. It's wonderfully warm in there. The upper walkway is shut at the moment, because the iron stairs are being repaired, so you won't be able to look down on the trees from above, but the ground floor is open as usual."],
+        ["James", "Behind it you'll find the Rock Garden, with mountain plants from the Alps and the Himalayas. Most of them flower for just a few weeks a year, and you've come at exactly the right time. By the middle of next month there'll be hardly any colour left, so do go there today if you possibly can."],
+        ["James", "To the left of that is the Water Garden, with three connected ponds. It's lovely in any season, but the thing to look for is a rather dull-looking little fern, on the north side of the second pond. It's extinct in the wild. As far as we know, there are only two other gardens anywhere that have one, so please don't touch it."],
+        ["James", "By contrast, in the Herb Garden, which is next to the café, we'd like you to touch things. Rub the leaves between your fingers, smell them, and if you see a basket with a green label, you can even take a few leaves home for your cooking."],
+        ["James", "Then there's the Rose Garden. For many years it was just rows of roses in straight lines, and frankly it was a bit boring. So three years ago we held a competition for schools, and the winning plan, by a group of fifteen-year-olds, is what you see today. The beds are arranged like the petals of an enormous flower. It's best seen from the top of the bank."],
+        ["James", "And lastly, the Woodland Walk. This goes right round the edge of the garden, and takes about forty minutes. It's beautifully quiet, but the path is steep and there are quite a few steps, so if you've got a wheelchair or a child's pushchair, I'd recommend staying in the central area, which is completely flat."],
+        ["James", "That's all from me. The garden closes at six. Enjoy your visit."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The garden was originally created by", "options": [["A", "a wealthy landowner."], ["B", "a medical man."], ["C", "the local university."]], "key": "B", "ex": "Pendirinya dokter setempat, Samuel Thorne. Tuan tanah dan universitas disebut sebagai anggapan yang keliru; universitas baru mengambil alih seabad kemudian.", "ev": "In fact it was the work of a local doctor, Samuel Thorne" },
+            { "q": "What has recently changed at the garden?", "options": [["A", "the way visitors get information"], ["B", "the position of the entrance"], ["C", "the location of the café"]], "key": "A", "ex": "Peta kertas diganti kode pada papan tanaman. Pintu masuk dan kafe tetap di tempat semula.", "ev": "What's new is that we no longer hand out paper maps" },
+            { "q": "What are visitors not permitted to do?", "options": [["A", "have a picnic"], ["B", "walk on the lawns"], ["C", "bring their pets"]], "key": "C", "ex": "Berjalan di rumput dan makan bekal diizinkan; anjing dilarang kecuali anjing pemandu.", "ev": "But I'm afraid we can't allow dogs, not even on a lead" },
+            { "q": "What is the subject of today's talk?", "options": [["A", "keeping and sharing seeds"], ["B", "growing vegetables"], ["C", "birds in the garden"]], "key": "A", "ex": "Hari ini kepala kebun membahas pengumpulan, penyimpanan, dan pertukaran benih. Sayuran adalah topik bulan lalu, burung minggu depan.", "ev": "our head gardener will be explaining how we collect and store seeds, and how we exchange them" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does James say about each of the following areas? Choose SIX answers from the box and write the correct letter, A–H.",
+          "options": [
+            ["A", "It is at its best now."],
+            ["B", "It was designed by young people."],
+            ["C", "It is unsuitable for some visitors."],
+            ["D", "Part of it is closed."],
+            ["E", "It is only open to groups."],
+            ["F", "Visitors may take something away with them."],
+            ["G", "It contains an extremely rare plant."],
+            ["H", "An extra charge is made for entry."]
+          ],
+          "items": [
+            { "q": "Palm House", "key": "D", "ex": "Jalur atas ditutup karena tangga besi sedang diperbaiki; lantai dasar tetap buka.", "ev": "The upper walkway is shut at the moment" },
+            { "q": "Rock Garden", "key": "A", "ex": "Tanaman pegunungan sedang berbunga dan bulan depan hampir tak berwarna lagi.", "ev": "you've come at exactly the right time" },
+            { "q": "Water Garden", "key": "G", "ex": "Ada pakis yang sudah punah di alam liar dan hanya dimiliki dua kebun lain.", "ev": "It's extinct in the wild" },
+            { "q": "Herb Garden", "key": "F", "ex": "Pengunjung boleh membawa pulang beberapa daun dari keranjang berlabel hijau.", "ev": "you can even take a few leaves home for your cooking" },
+            { "q": "Rose Garden", "key": "B", "ex": "Rancangan pemenang lomba sekolah dibuat sekelompok siswa berusia lima belas tahun.", "ev": "the winning plan, by a group of fifteen-year-olds, is what you see today" },
+            { "q": "Woodland Walk", "key": "C", "ex": "Jalurnya curam dan bertangga, jadi tidak cocok untuk kursi roda atau kereta bayi.", "ev": "the path is steep and there are quite a few steps" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Planning an Archaeological Dig",
+      "topic": "academic-discussion",
+      "voices": { "Dr Brennan": "m", "Aisha": "f" },
+      "script": [
+        ["Dr Brennan", "Come in, Aisha. So, you wanted to talk about your plan for the summer dig at Coldwell Farm. How's it going?"],
+        ["Aisha", "Quite well, I think. I've read your notes about the site, and I've been to the county museum to look at the things the farmer handed in. There was some pottery, and a few coins."],
+        ["Dr Brennan", "And what did you make of them?"],
+        ["Aisha", "The coins are what everyone gets excited about, but there are only four, and they could have been dropped by anyone passing through. It was the pottery that struck me. It's cheap, everyday stuff, cooking pots mostly, and there's an awful lot of it. That suggests to me that people were living there for quite some time."],
+        ["Dr Brennan", "I'd agree with that. So what's your research question? In your first draft, you were hoping to find out when the settlement was founded."],
+        ["Aisha", "Yes, but I've gone off that. You'd have to dig right down to the lowest level, and we've only got three weeks. I also thought about trade, but we'd need a lot more imported material. So I'd like to concentrate on why people left. Everything seems to stop quite suddenly in about the fourth century."],
+        ["Dr Brennan", "That's a good question, and nobody's really tackled it. Now, where are you planning to dig? You know the farmer's preference is the north field, since he won't be growing anything there."],
+        ["Aisha", "It would be convenient, but the drawings from nineteen seventy-four show that somebody's already dug most of it. And the area by the stream floods. So my choice would be the strip beside the old barn. It's small, but as far as anyone knows, it's never been disturbed."],
+        ["Dr Brennan", "Excellent reasoning. You'll have to agree some payment with the farmer for the lost crop, but it won't be much. How about your team? You've put down twelve students."],
+        ["Aisha", "Is that too many?"],
+        ["Dr Brennan", "No, the number's right, and I'm glad you've got some who've done it before. What worries me is that you have them all digging from morning till evening. For every hour of digging, there's at least an hour of washing, labelling and writing up. If you don't build that in, you'll end up with boxes of finds that nobody can identify."],
+        ["Aisha", "Oh, I see. I'll split them into two groups, then, and swap them over at lunchtime."],
+        ["Dr Brennan", "Perfect. And the budget?"],
+        ["Aisha", "Well, I was afraid the equipment would be the biggest item, but we can borrow nearly all of that from the department. Food's not bad either, if we cook for ourselves. It's getting the samples dated. The laboratory charges several hundred pounds for each one."],
+        ["Dr Brennan", "It does, so choose them carefully. You might apply to the Hartley Fund. They're quite generous with student projects. Now, talk me through the stages of the work itself."],
+        ["Aisha", "OK. First, before anyone picks up a spade, we'd do a survey of the whole strip with a magnetometer, to detect any walls or ditches under the ground."],
+        ["Dr Brennan", "Good. That'll save you days of effort. And after that?"],
+        ["Aisha", "Then we'd mark out the area in a grid, with string, so that we have squares of two metres by two metres, and each one gets its own number."],
+        ["Dr Brennan", "Yes. And you'd take the grass off next."],
+        ["Aisha", "Yes, and we'd store it in the shade and keep it damp, so it can go back afterwards. Then the digging starts. We'd use trowels, not spades, and go down one layer at a time. All the soil that comes out gets passed through a sieve, so that we don't miss small things, like beads or fish bones."],
+        ["Dr Brennan", "And how will you record what you find?"],
+        ["Aisha", "Each object goes into a bag, with the number of the square and the depth. And at the end of every day we'd photograph each square from above. I've been told I can borrow a drone for that."],
+        ["Dr Brennan", "Lovely. And one thing people forget: when you've finished, you have to fill the whole thing in again. But before you do, lay a sheet of plastic over the bottom. Then, if anyone comes back in fifty years' time, they'll know exactly where you stopped."],
+        ["Aisha", "That's clever. I'll add that. Thanks, Dr Brennan."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What interested Aisha most about the objects in the museum?", "options": [["A", "the age of the coins"], ["B", "the large amount of ordinary pottery"], ["C", "the high quality of the cooking pots"]], "key": "B", "ex": "Aisha terkesan oleh banyaknya gerabah murah sehari-hari, bukan koin yang hanya empat keping. Gerabahnya justru murah, bukan bermutu tinggi.", "ev": "It's cheap, everyday stuff, cooking pots mostly, and there's an awful lot of it" },
+            { "q": "What does Aisha now hope to find out about the settlement?", "options": [["A", "when it was established"], ["B", "who its people traded with"], ["C", "why it was abandoned"]], "key": "C", "ex": "Pertanyaan tentang waktu pendirian dan perdagangan sudah ia tinggalkan; fokusnya kini mengapa penduduk pergi.", "ev": "So I'd like to concentrate on why people left" },
+            { "q": "Aisha wants to dig beside the old barn because the land there", "options": [["A", "has not been excavated before."], ["B", "is not being used for crops."], ["C", "was recommended by the farmer."]], "key": "A", "ex": "Lahan itu belum pernah diganggu. Yang tidak akan ditanami dan yang dianjurkan petani adalah ladang utara.", "ev": "as far as anyone knows, it's never been disturbed" },
+            { "q": "What does Dr Brennan criticise about the plan for the team?", "options": [["A", "There are too many students."], ["B", "The students lack experience."], ["C", "Too little time is set aside for tasks other than digging."]], "key": "C", "ex": "Jumlah dan pengalaman mahasiswa sudah baik; masalahnya jadwal hanya berisi menggali tanpa waktu mencuci, memberi label, dan mencatat.", "ev": "What worries me is that you have them all digging from morning till evening" },
+            { "q": "What will be the greatest expense?", "options": [["A", "laboratory work"], ["B", "equipment"], ["C", "meals"]], "key": "A", "ex": "Penanggalan sampel di laboratorium berbiaya ratusan pound per sampel; peralatan dipinjam dan makanan murah.", "ev": "It's getting the samples dated. The laboratory charges several hundred pounds for each one" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Stages of the dig",
+          "limit": 1,
+          "items": [
+            { "q": "Stage 1: Use a magnetometer to look for buried ditches or ____", "key": "walls", "ex": "Survei magnetometer dipakai untuk mendeteksi tembok atau parit di bawah tanah.", "ev": "to detect any walls or ditches under the ground" },
+            { "q": "Stage 2: Divide the area into numbered squares with ____", "key": "string", "ex": "Area dibagi menjadi kotak-kotak dengan tali (string).", "ev": "mark out the area in a grid, with string" },
+            { "q": "Stage 3: Remove the ____ and keep it for later use", "key": "grass", "ex": "Rumput diangkat, disimpan di tempat teduh, dan dijaga lembap agar bisa dikembalikan.", "ev": "you'd take the grass off next" },
+            { "q": "Stage 4: Dig layer by layer and put the soil through a ____", "key": "sieve", "ex": "Semua tanah diayak (sieve) agar benda kecil tidak terlewat.", "ev": "All the soil that comes out gets passed through a sieve" },
+            { "q": "Stage 5: Cover the bottom of the hole with ____ and fill it in", "key": "plastic", "ex": "Sebelum ditimbun, dasar galian dilapisi lembaran plastik sebagai penanda batas penggalian.", "ev": "lay a sheet of plastic over the bottom" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lecture: The Story of Rubber",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good afternoon. In this series on materials that changed the world, we've already covered steel and glass, and today it's the turn of rubber. We tend to think of it as a product of the industrial age, but the first people to work with it lived in Mexico and Central America, well over three thousand years ago. They collected latex, the milky liquid that drips from certain trees when the bark is cut, and they mixed it with juice from a climbing plant, which made it less sticky and more elastic. From this they made sandals and, above all, solid balls, for a game that had great religious importance."],
+        ["Lecturer", "Europeans who saw those balls bounce were amazed, but for more than two centuries they treated the stuff as a mere curiosity. In the eighteenth century a French scientist sent samples back from South America, and in seventeen seventy, an English chemist noticed that it was good at removing pencil marks from paper. You rubbed with it, and that's where the English word rubber comes from."],
+        ["Lecturer", "The first real industry grew up in Scotland, in the eighteen twenties, when Charles Macintosh found a way of pressing a layer of rubber between two pieces of cloth. The result was a waterproof coat, and in Britain some people still call a raincoat a mackintosh. But there was a serious drawback. In summer, the rubber turned soft and smelly, and in winter it went as hard as wood. In the United States, whole warehouses of rubber shoes melted in the heat, and the companies that had made them were ruined."],
+        ["Lecturer", "The man who solved this was Charles Goodyear, an American with no scientific training and a great many debts. After years of experiments he discovered, in eighteen thirty-nine, that if you add sulphur to rubber and heat it, it stays firm and flexible in any weather. The story goes that he dropped some of the mixture on a hot stove by accident. The process became known as vulcanisation, and it made possible all kinds of things: machine belts, seals for steam engines, and, later in the century, tyres filled with air, first for bicycles and then for cars. Goodyear himself never made much money from it, and he died owing a fortune."],
+        ["Lecturer", "Demand exploded, and nearly all the supply came from wild trees in the Amazon. Cities such as Manaus grew so rich that they built an opera house in the middle of the forest. The people who actually collected the latex, however, lived in terrible conditions. Then, in eighteen seventy-six, an Englishman called Henry Wickham shipped some seventy thousand seeds from Brazil to London. Most of them never sprouted, but a few thousand did, in the glasshouses at Kew, and the young plants were sent on to Asia. By about nineteen thirteen, plantations in what are now Malaysia, Indonesia and Sri Lanka were producing more than the whole of Brazil, and at a much lower cost."],
+        ["Lecturer", "You may wonder why Brazil didn't simply start plantations of its own. Well, people tried, including the car manufacturer Henry Ford, who built an entire town in the Amazon in the nineteen twenties. There was no shortage of money or land. What defeated them was a disease, a fungus that attacks the leaves. In the wild, rubber trees grow far apart, so it can't easily pass from one to the next. When they're planted in rows, it spreads through them in no time. That fungus has never become established in Asia, and keeping it out remains a major concern today."],
+        ["Lecturer", "The next turning point was the Second World War. When supplies from Asia were cut off, the United States launched an enormous programme to make rubber from oil. It took only a few years, and today well over half of the rubber we use is synthetic. So why haven't we given up on trees? It isn't really a question of price, as the two are often fairly close. The point is that the natural material copes better with heat and sudden stress, and it doesn't tear easily. The tyres of a large aircraft, for example, which hit the runway at enormous speed, are made almost completely of natural rubber."],
+        ["Lecturer", "Finally, a word about the future. Depending on one species, grown mostly in one part of the world, is obviously risky, so scientists have been studying alternatives. One is a desert shrub from Mexico. Another, believe it or not, is a type of dandelion, which has latex in its roots. It can be grown in cool climates and harvested within a year, whereas a rubber tree needs about six years before it gives anything at all. The trouble is that each plant contains only a tiny amount, so for now the cost is hard to justify. Next week, we'll be turning to aluminium."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The history of rubber",
+          "limit": 1,
+          "items": [
+            { "q": "Ancient Mexico and Central America: latex used to make sandals and ____ for a religious game", "key": "balls", "ex": "Selain sandal, lateks dipakai terutama untuk membuat bola padat bagi permainan yang bermakna keagamaan.", "ev": "solid balls, for a game that had great religious importance" },
+            { "q": "1770: found to be useful for removing marks made by a ____", "key": "pencil", "ex": "Seorang ahli kimia Inggris menemukan karet dapat menghapus bekas pensil.", "ev": "it was good at removing pencil marks from paper" },
+            { "q": "1820s: Macintosh put rubber between two layers of ____", "key": "cloth", "ex": "Macintosh menekan lapisan karet di antara dua helai kain untuk membuat mantel tahan air.", "ev": "pressing a layer of rubber between two pieces of cloth" },
+            { "q": "Early problem: American companies failed when their rubber ____ melted in hot weather", "key": "shoes", "ex": "Gudang berisi sepatu karet meleleh karena panas sehingga perusahaannya bangkrut.", "ev": "whole warehouses of rubber shoes melted in the heat" },
+            { "q": "1839: Goodyear heated rubber with ____, which made it stable", "key": "sulphur", "alt": ["sulfur"], "ex": "Menambahkan belerang lalu memanaskannya membuat karet tetap kuat dan lentur di segala cuaca.", "ev": "if you add sulphur to rubber and heat it, it stays firm and flexible in any weather" },
+            { "q": "1876: Wickham sent a large number of ____ from Brazil to London", "key": "seeds", "ex": "Wickham mengirim sekitar tujuh puluh ribu biji; tanaman mudanya baru kemudian dikirim ke Asia.", "ev": "shipped some seventy thousand seeds from Brazil to London" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did rubber plantations fail in the Amazon?", "options": [["A", "Investors ran out of money."], ["B", "The trees became infected."], ["C", "Not enough land was available."]], "key": "B", "ex": "Jamur daun menyebar cepat pada pohon yang ditanam berbaris. Uang dan lahan justru tidak kurang.", "ev": "What defeated them was a disease, a fungus that attacks the leaves" },
+            { "q": "The lecturer mentions Asia's plantations today to point out that they", "options": [["A", "must be protected from a fungus."], ["B", "have trees planted too close together."], ["C", "are less productive than they once were."]], "key": "A", "ex": "Jamur itu belum pernah menetap di Asia, dan mencegahnya masuk masih menjadi perhatian besar.", "ev": "keeping it out remains a major concern today" },
+            { "q": "Why is natural rubber still used?", "options": [["A", "It is cheaper than synthetic rubber."], ["B", "It causes less pollution."], ["C", "It performs better in demanding conditions."]], "key": "C", "ex": "Karet alam lebih tahan panas dan tekanan mendadak, misalnya pada ban pesawat. Harga keduanya hampir sama dan polusi tidak dibahas.", "ev": "the natural material copes better with heat and sudden stress" },
+            { "q": "What is the disadvantage of using dandelions?", "options": [["A", "They take a long time to grow."], ["B", "They need a warm climate."], ["C", "They produce very little rubber."]], "key": "C", "ex": "Setiap tanaman hanya mengandung sedikit lateks. Dandelion justru tumbuh di iklim sejuk dan dipanen dalam setahun.", "ev": "each plant contains only a tiny amount" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Meadows Beneath the Waves",
+      "topic": "environment",
+      "paragraphs": [
+        "Anyone who has waded into a calm, shallow bay may have felt something soft brushing against their ankles and assumed that it was seaweed. Quite possibly it was seagrass, which is a very different thing. Seaweeds are algae, simple organisms without true roots. Seagrasses are flowering plants. Their ancestors lived on land and moved into the sea during the age of the dinosaurs, taking with them the equipment of an ordinary meadow: roots, leaves, flowers and seeds. Around seventy species are known today, and they are found along the coasts of every continent except Antarctica.",
+        "Life under water has required some changes. Seagrass leaves have no need of the waxy coating that prevents land plants from drying out, and they absorb much of their food directly from the water. Pollination presents an obvious difficulty in a world without bees or wind. In most species the pollen simply drifts with the current, often in long sticky threads that improve its chances of catching on a female flower. In 2016, however, researchers working in Mexico showed that tiny crustaceans feeding on the flowers of one species also carried pollen from plant to plant, much as insects do in a garden.",
+        "Seagrasses can also reproduce without flowers, by sending out horizontal stems that produce new shoots at intervals. Each shoot is a copy of its parent, and in favourable conditions the process can go on almost indefinitely. In 2022 scientists who had taken samples from different parts of Shark Bay, in Western Australia, reported that a meadow extending for about 180 kilometres was in fact a single plant. They estimated that it had needed at least 4,500 years to reach that size.",
+        "For animals, a seagrass meadow is both a kitchen and a nursery. Relatively few creatures eat the living leaves, the best known being green turtles and dugongs, large slow-moving mammals that can get through some thirty kilograms a day. Far more depend on what grows on the leaves, a thin film of algae grazed by snails and shrimps, which in turn feed larger animals. Young fish hide among the plants until they are big enough to survive in open water, and many species that end up on dinner plates, including cod and herring, spend part of their early life there.",
+        "People benefit in less visible ways as well. By slowing the water, the leaves cause sand and mud to settle, while the roots bind the sea bed together, so that beaches behind a healthy meadow lose less sand in storms. The mud that settles contains carbon, and because there is hardly any oxygen in it, the carbon may remain locked away for thousands of years. Although seagrass occupies only a tiny fraction of the ocean floor, it is thought to be responsible for a remarkably large share of the carbon buried there.",
+        "Yet meadows have been disappearing for a century. In the 1930s a disease destroyed most of the eelgrass, the commonest northern species, on both sides of the Atlantic, and the geese that fed on it declined steeply. More recent losses have been caused mainly by human beings. Boats tear up plants with their anchors, and harbours are built on top of them, but the greatest threat is dirty water. Fertiliser washed from farms encourages the growth of algae, which turn the sea cloudy. Seagrass needs plenty of light, and when it is shaded for more than a few weeks it begins to die. The roots then release their hold on the mud, which clouds the water still further.",
+        "Reversing this decline is slow work, but it can be done. In the coastal bays of Virginia, in the United States, eelgrass had been completely absent since the 1930s, although the water itself was clean. The problem was that there were no plants left nearby to supply seed. From about 2000, scientists and volunteers collected seeds from other bays by hand and scattered them there each autumn, more than seventy million in all. The new meadows eventually spread over some 3,600 hectares, and were judged healthy enough for the bay scallop, a shellfish that had vanished along with the grass, to be reintroduced.",
+        "Not every project has been so fortunate. Along many coasts more than half of the attempts to replant have failed, usually because the original cause of the loss had not been removed or because too little was planted. In Wales, volunteers have tried sowing seeds in small bags made of natural fibre, which hold them in place until they have rooted and then rot away. Meanwhile some harbours have introduced floating moorings, so that boats need not drop anchor at all. Such measures are cheap compared with replanting. As with most natural systems, it is far easier to protect a meadow than to make one."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Seagrass is descended from plants that once grew on land.", "key": "TRUE", "ex": "Nenek moyang lamun hidup di darat dan pindah ke laut pada zaman dinosaurus.", "ev": "Their ancestors lived on land and moved into the sea during the age of the dinosaurs" },
+            { "q": "The pollen of seagrass can only be carried by moving water.", "key": "FALSE", "ex": "Pada satu spesies di Meksiko, krustasea kecil juga membawa serbuk sari dari tanaman ke tanaman.", "ev": "tiny crustaceans feeding on the flowers of one species also carried pollen from plant to plant" },
+            { "q": "The plant in Shark Bay is growing more slowly than it did in the past.", "key": "NOT GIVEN", "ex": "Teks menyebut ukuran dan perkiraan usianya, tetapi tidak mengatakan apa pun tentang perubahan laju tumbuhnya.", "ev": "They estimated that it had needed at least 4,500 years to reach that size" },
+            { "q": "Most of the animals in a seagrass meadow feed on the leaves themselves.", "key": "FALSE", "ex": "Hanya sedikit hewan memakan daun hidup; jauh lebih banyak bergantung pada lapisan alga di permukaan daun.", "ev": "Relatively few creatures eat the living leaves" },
+            { "q": "Seagrass beds help to reduce the loss of sand from beaches.", "key": "TRUE", "ex": "Akar mengikat dasar laut sehingga pantai di belakang padang lamun kehilangan lebih sedikit pasir saat badai.", "ev": "beaches behind a healthy meadow lose less sand in storms" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Why seagrass is disappearing",
+          "limit": 1,
+          "items": [
+            { "q": "In the 1930s, much of the eelgrass around the Atlantic was killed by a ____.", "key": "disease", "ex": "Pada 1930-an penyakit memusnahkan sebagian besar eelgrass di kedua sisi Atlantik.", "ev": "In the 1930s a disease destroyed most of the eelgrass" },
+            { "q": "This led to a sharp fall in the number of ____, which used it as food.", "key": "geese", "ex": "Angsa yang memakan eelgrass turun drastis jumlahnya.", "ev": "the geese that fed on it declined steeply" },
+            { "q": "Since then, human activity has been the main cause of loss. Plants are damaged by harbour building and by the ____ of boats.", "key": "anchors", "ex": "Perahu merobek tanaman dengan jangkarnya.", "ev": "Boats tear up plants with their anchors" },
+            { "q": "The most serious problem, however, is ____ from farmland, which causes algae to multiply.", "key": "fertiliser", "alt": ["fertilizer"], "ex": "Pupuk yang hanyut dari pertanian memicu pertumbuhan alga.", "ev": "Fertiliser washed from farms encourages the growth of algae" },
+            { "q": "The water becomes cloudy, and the seagrass dies because it does not get enough ____.", "key": "light", "ex": "Lamun butuh banyak cahaya; bila ternaungi lebih dari beberapa minggu, ia mulai mati.", "ev": "Seagrass needs plenty of light" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What did volunteers scatter in the bays of Virginia?", "key": "seeds", "alt": ["eelgrass seeds"], "ex": "Relawan mengumpulkan biji dari teluk lain dan menyebarkannya setiap musim gugur.", "ev": "collected seeds from other bays by hand and scattered them there each autumn" },
+            { "q": "Which shellfish was brought back to the Virginia bays once the meadows had recovered?", "key": "bay scallop", "alt": ["scallop", "the scallop", "scallops", "bay scallops"], "ex": "Bay scallop, kerang yang hilang bersama eelgrass, dimasukkan kembali.", "ev": "healthy enough for the bay scallop, a shellfish that had vanished along with the grass, to be reintroduced" },
+            { "q": "What have some harbours provided to prevent damage by boats?", "key": "floating moorings", "alt": ["moorings"], "ex": "Tambatan terapung membuat kapal tidak perlu menjatuhkan jangkar.", "ev": "some harbours have introduced floating moorings, so that boats need not drop anchor at all" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Living with the Noise We Make",
+      "topic": "environment",
+      "paragraphs": [
+        "In the spring of 2020, when much of the world stayed at home, many city residents reported that the birds had become louder. Recordings made in San Francisco told a more interesting story. With traffic reduced to levels last known in the 1950s, the white-crowned sparrows there were in fact singing more quietly than before. They were easier to hear only because so much else had fallen silent. And their songs, no longer forced to compete with engines, now included low notes that had been missing for years. It was a rare chance to see what human noise had been doing to other species, because for once somebody had switched it off.",
+        "That birds change their voices in cities was not itself a surprise. Traffic noise consists mostly of low sounds, and in 2003 two Dutch researchers showed that great tits holding territories beside busy roads in the city of Leiden sang at a higher pitch than those in quieter streets, so that their songs stood out against the background. Other birds change their timetable instead of their tune. In the English city of Sheffield, robins were found to be singing at night in places that were noisy by day. This had long been blamed on street lamps, but noise turned out to be the better explanation.",
+        "Not every species is so adaptable, and for some of them it is hearing, rather than being heard, that matters. The greater mouse-eared bat does not find its prey by means of echoes, as most bats do. It listens for the rustle of beetles walking across dry leaves. In laboratory tests, when bats of this species were given the choice of hunting in a silent chamber or in one filled with recorded traffic noise, they avoided the noisy one, and those that did hunt there caught less.",
+        "Proving that noise alone is responsible is difficult, since roads also bring lights, fumes and moving vehicles. In 2012 a team in the American state of Idaho found an elegant way around the problem. On a ridge that migrating birds used as a resting place, they fixed a row of loudspeakers to the trees and played the sound of passing cars. There was no road at all, merely the noise of one. During the hours when the speakers were on, the number of birds dropped by more than a quarter, and some species stayed away almost entirely. Many of those that remained failed to put on the weight they needed for the next stage of their journey, apparently because they spent so much time looking up for enemies they could no longer hear.",
+        "Under the water, sound matters even more, as it travels further and faster than in air, while light soon fades. Large whales call to each other across great distances using low notes, precisely the range occupied by the engines and propellers of ships. In September 2001, after the attacks on New York and Washington, shipping off the east coast of Canada was greatly reduced for several days. A group of scientists happened to be collecting the droppings of right whales in the area for a different purpose. When they analysed the samples, they found that the level of hormones associated with stress had fallen during exactly that period.",
+        "The effects may even reach organisms that have no ears. In New Mexico, natural gas is extracted from wells in woodland, some of them equipped with noisy compressors that run day and night. Researchers who compared loud and quiet sites found that one kind of hummingbird preferred the loud ones, probably because a jay that eats its young avoided them. Flowers visited by the hummingbirds were therefore pollinated more often. But the jays also bury the seeds of the pinyon pine, and those they forget grow into trees. Near the compressors there were far fewer pine seedlings, and since these trees take decades to mature, the consequences may be felt long after the machines have been turned off.",
+        "The encouraging thing about noise is that, unlike oil or plastic, it leaves nothing behind. When the source stops, so does the pollution. Reducing it is seldom technically hard. Smoother road surfaces and lower speed limits both help, and at sea a ship that slows down slightly makes much less noise as well as burning less fuel. Builders of offshore wind farms now surround their work with a curtain of bubbles, which absorbs the sound of hammering. In a Californian forest park, simply putting up signs asking visitors to speak quietly was enough to lower the noise level noticeably, and more birds were then seen by the visitors themselves. The silence of 2020 cannot be repeated, but it showed how quickly other creatures respond when we turn the volume down."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information? You may use any letter more than once.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "an explanation of how the noise of traffic was separated from its other effects", "key": "D", "ex": "Tim Idaho memutar suara mobil lewat pengeras suara tanpa jalan sungguhan, sehingga hanya kebisingan yang diuji.", "ev": "There was no road at all, merely the noise of one" },
+            { "q": "an example of noise giving a species an advantage", "key": "F", "ex": "Sejenis kolibri menyukai lokasi bising karena burung jay pemangsa anaknya menghindari tempat itu.", "ev": "one kind of hummingbird preferred the loud ones, probably because a jay that eats its young avoided them" },
+            { "q": "a reference to people misunderstanding what they had heard", "key": "A", "ex": "Warga kota mengira burung bernyanyi lebih keras, padahal rekaman menunjukkan sebaliknya.", "ev": "many city residents reported that the birds had become louder" },
+            { "q": "a comparison between noise and other forms of pollution", "key": "G", "ex": "Kebisingan dibandingkan dengan minyak dan plastik: ia tidak meninggalkan sisa.", "ev": "unlike oil or plastic, it leaves nothing behind" },
+            { "q": "a discovery made by researchers who were studying something else", "key": "E", "ex": "Ilmuwan sedang mengumpulkan kotoran paus untuk tujuan lain ketika lalu lintas kapal berkurang.", "ev": "A group of scientists happened to be collecting the droppings of right whales in the area for a different purpose" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following animals and the list of effects of noise below. Match each animal with the correct effect, A–F.",
+          "heading": "Effects of noise",
+          "options": [
+            ["A", "It is active at a different time of day."],
+            ["B", "It has moved to a new region permanently."],
+            ["C", "It is less successful at finding food."],
+            ["D", "It makes sounds that are higher than normal."],
+            ["E", "It shows signs of stress in its body."],
+            ["F", "It has fewer young than in the past."]
+          ],
+          "items": [
+            { "q": "great tits", "key": "D", "ex": "Di dekat jalan ramai di Leiden, great tit bernyanyi dengan nada lebih tinggi.", "ev": "sang at a higher pitch than those in quieter streets" },
+            { "q": "robins", "key": "A", "ex": "Robin di Sheffield bernyanyi pada malam hari di tempat yang bising pada siang hari.", "ev": "robins were found to be singing at night in places that were noisy by day" },
+            { "q": "greater mouse-eared bats", "key": "C", "ex": "Kelelawar ini berburu dengan mendengar gemerisik kumbang; di ruang bising tangkapannya lebih sedikit.", "ev": "those that did hunt there caught less" },
+            { "q": "right whales", "key": "E", "ex": "Kadar hormon stres turun saat kapal berkurang, artinya kebisingan kapal terkait dengan stres.", "ev": "the level of hormones associated with stress had fallen during exactly that period" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "In Idaho, many birds did not gain enough ____ to continue their migration properly.", "key": "weight", "ex": "Burung yang bertahan gagal menambah berat badan yang dibutuhkan untuk perjalanan berikutnya.", "ev": "failed to put on the weight they needed for the next stage of their journey" },
+            { "q": "In New Mexico, the pinyon pine depends on jays because they bury its ____.", "key": "seeds", "ex": "Burung jay mengubur biji pinus; yang terlupakan tumbuh menjadi pohon.", "ev": "the jays also bury the seeds of the pinyon pine" },
+            { "q": "The noise of building work at sea can be reduced by using ____.", "key": "bubbles", "ex": "Tirai gelembung menyerap suara pemukulan pada pembangunan ladang angin lepas pantai.", "ev": "a curtain of bubbles, which absorbs the sound of hammering" },
+            { "q": "In one park, ____ were used to encourage people to lower their voices.", "key": "signs", "ex": "Papan tanda yang meminta pengunjung berbicara pelan cukup menurunkan tingkat kebisingan.", "ev": "simply putting up signs asking visitors to speak quietly" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Waiting Our Turn",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Some years ago, the managers of an American airport were troubled by complaints about the time passengers spent waiting for their luggage. They hired more staff, and the average wait fell to eight minutes, which is perfectly respectable. The complaints went on. Eventually someone noticed that travellers took one minute to walk to the baggage hall and then stood there for seven. The solution was to send the bags to a more distant hall. Passengers now walked for six minutes and waited for two, and the complaints almost ceased. Nobody got home any earlier. The tale has been told so often that some of its details may have been polished, but the lesson it teaches is sound: the length of a wait and the experience of waiting are two different things.",
+        "Queues first attracted scientific interest for practical reasons. In 1909 the Danish engineer Agner Erlang, working for the Copenhagen telephone company, published a mathematical method for calculating how many lines were needed to prevent callers from being kept waiting too long. The branch of mathematics that grew out of his work is now applied to everything from hospital beds to internet traffic. It is a magnificent achievement, and it has a blind spot. Its equations treat the person in the queue as a unit, identical to the unit in front, with no opinion about the matter.",
+        "People, however, have strong opinions, and research since the 1980s has established what shapes them. Time with something to do passes faster than empty time, which is why restaurants hand out menus to customers who are still standing by the door. Uncertain waits seem longer than those of known length: passengers told that a train is twelve minutes late are calmer than those told nothing, even when the second group is served sooner. Anxiety lengthens a wait, and so does solitude. Above all, we are sensitive to injustice. A shopper who sees a later arrival served first may well be angrier about losing thirty seconds than about having already lost ten minutes.",
+        "This last point explains a puzzle in the design of shops. When there is a separate line for each till, customers who choose badly are condemned to watch their neighbours advance. A single line feeding all the tills abolishes the problem, because no one can be overtaken. The average wait is the same or slightly shorter, and surveys generally find that customers consider the arrangement fairer. Yet many supermarkets resist it, on the grounds that one long line looks alarming and may drive people away before they have joined it. They may be right about first impressions. But a business that prefers its customers to be unfairly treated so long as they do not notice in advance has, it seems to me, a curious idea of service.",
+        "Endings matter too. Memory does not record a wait as a clock would, minute by minute, but gives special weight to its final moments. A queue that starts slowly and then speeds up is remembered more kindly than one that does the reverse, although both may take equally long. Theme parks, which have probably thought harder about queues than any other business, are well aware of this. The waiting times on their signs are often deliberately exaggerated, so that visitors reach the front with the agreeable feeling of having gained ten minutes.",
+        "Is this kindness or manipulation? I would say that it depends on what the technique replaces. To give waiting patients something to read, or to tell them honestly how long they are likely to be, is simple courtesy. To put up mirrors and screens in place of a second doctor is something else. Whenever the feeling of a wait can be improved more cheaply than the wait itself, there will be a temptation to stop at the feeling. Distraction is a reasonable companion to efficiency, but it makes a poor substitute.",
+        "A more serious threat comes from the practice of selling places at the front. At airports, theme parks and even some public offices, those who pay extra no longer stand in line. Economists point out that this directs a scarce good to those who value it most. The argument overlooks the fact that willingness to pay depends on how much one has. Someone who can spare fifty pounds without noticing does not necessarily want something more than a person who cannot. The ordinary queue has a dignity that is easily overlooked. In it, an hour of a rich person's time counts for exactly as much as an hour of anybody else's.",
+        "It is sometimes predicted that technology will do away with queues altogether. We already book a table by telephone or take a number and wander off. In reality, the line has not vanished but has become invisible, and with it has gone one of its virtues. In a physical queue we can see who is ahead of us and why. On a screen we are informed that we are number 214, and must take it on trust that the 213 others exist and arrived before us. If the visible line taught anything, it was that people will wait with surprising patience, provided that they can see that the rules are the same for everyone. Those who design the invisible kind would do well to remember it."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The story of the airport is used to show that", "options": [["A", "large organisations are slow to deal with complaints."], ["B", "passengers rarely notice improvements in a service."], ["C", "how people feel about waiting is not simply a matter of time."], ["D", "employing more staff is the best way of shortening a queue."]], "key": "C", "ex": "Pesannya: lamanya menunggu dan pengalaman menunggu adalah dua hal berbeda. Tambahan staf mempersingkat waktu tetapi keluhan tetap ada.", "ev": "the length of a wait and the experience of waiting are two different things" },
+            { "q": "What is the writer's view of the mathematics of queues?", "options": [["A", "It is impressive but ignores human feelings."], ["B", "It has been applied in too many different fields."], ["C", "It is no longer accurate enough to be useful."], ["D", "It has been given more credit than it deserves."]], "key": "A", "ex": "Penulis menyebutnya pencapaian luar biasa, tetapi dengan titik buta: orang diperlakukan sebagai unit tanpa pendapat.", "ev": "It is a magnificent achievement, and it has a blind spot" },
+            { "q": "According to the writer, supermarkets that avoid a single line do so because", "options": [["A", "it takes up too much space in the shop."], ["B", "it makes each customer wait longer on average."], ["C", "customers have said that they dislike it."], ["D", "it could put customers off when they see it."]], "key": "D", "ex": "Alasannya, satu antrean panjang tampak menakutkan dan bisa membuat orang pergi. Rata-rata waktu tunggunya sama atau lebih pendek, dan survei menunjukkan pelanggan menilainya lebih adil.", "ev": "one long line looks alarming and may drive people away before they have joined it" },
+            { "q": "Why do theme parks display waiting times that are too long?", "options": [["A", "to persuade visitors to try less popular rides"], ["B", "to make visitors pleased when they reach the front"], ["C", "to avoid legal trouble if there is a delay"], ["D", "to encourage visitors to pay for faster entry"]], "key": "B", "ex": "Waktu dilebihkan agar pengunjung merasa untung sepuluh menit saat sampai di depan.", "ev": "so that visitors reach the front with the agreeable feeling of having gained ten minutes" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "What makes a wait seem long or short?",
+          "limit": 1,
+          "items": [
+            { "q": "Studies show that time seems to pass more quickly when people are occupied, so some restaurants give waiting customers ____ to look at.", "key": "menus", "ex": "Restoran membagikan menu kepada pelanggan yang masih berdiri di dekat pintu agar waktunya terisi.", "ev": "restaurants hand out menus to customers who are still standing by the door" },
+            { "q": "People are also calmer if they have been told how late a ____ is going to be.", "key": "train", "ex": "Penumpang yang diberi tahu kereta terlambat dua belas menit lebih tenang daripada yang tidak diberi tahu.", "ev": "passengers told that a train is twelve minutes late are calmer than those told nothing" },
+            { "q": "Waiting feels longer to those who are alone or suffering from ____.", "key": "anxiety", "ex": "Kecemasan memperpanjang rasa menunggu, begitu pula kesendirian.", "ev": "Anxiety lengthens a wait, and so does solitude" },
+            { "q": "However, the thing that upsets people most is ____, for example when someone who came later is served before them.", "key": "injustice", "ex": "Kita paling peka terhadap ketidakadilan, seperti saat orang yang datang belakangan dilayani lebih dulu.", "ev": "Above all, we are sensitive to injustice" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the reading passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "It is always wrong to use techniques that make waiting seem shorter.", "key": "NO", "ex": "Penulis berkata tergantung apa yang digantikan: memberi bacaan atau informasi jujur adalah sopan santun biasa.", "ev": "I would say that it depends on what the technique replaces" },
+            { "q": "Hospitals have been slower than businesses to improve the experience of waiting.", "key": "NOT GIVEN", "ex": "Pasien dan dokter hanya dijadikan contoh; tidak ada perbandingan kecepatan rumah sakit dengan bisnis.", "ev": "To give waiting patients something to read, or to tell them honestly how long they are likely to be, is simple courtesy" },
+            { "q": "The amount someone will pay to avoid a queue shows how much they want the product or service.", "key": "NO", "ex": "Penulis membantah argumen ekonom ini: kesediaan membayar bergantung pada kekayaan, bukan besarnya keinginan.", "ev": "The argument overlooks the fact that willingness to pay depends on how much one has" },
+            { "q": "An ordinary queue treats rich and poor people equally.", "key": "YES", "ex": "Dalam antrean biasa, satu jam milik orang kaya bernilai sama dengan satu jam milik siapa pun.", "ev": "an hour of a rich person's time counts for exactly as much as an hour of anybody else's" },
+            { "q": "Digital queues are easier for people to trust than physical ones.", "key": "NO", "ex": "Dalam antrean fisik kita melihat siapa di depan; di layar kita harus percaya begitu saja, sehingga kelebihan antrean itu hilang.", "ev": "must take it on trust that the 213 others exist and arrived before us" },
+            { "q": "People are willing to wait if they believe that everyone is treated in the same way.", "key": "YES", "ex": "Orang menunggu dengan sabar asalkan melihat aturannya sama bagi semua.", "ev": "people will wait with surprising patience, provided that they can see that the rules are the same for everyone" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Internet activities by age group",
+      "prompt": "The bar chart below shows the percentage of internet users in three age groups in one country who took part in five online activities every week in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Weekly internet activities by age group, 2023",
+        "unit": "% of internet users",
+        "categories": ["Social media", "Watching videos", "Online shopping", "Reading news", "Online banking"],
+        "series": [
+          { "name": "Aged 16–29", "values": [94, 90, 48, 35, 62] },
+          { "name": "Aged 30–54", "values": [76, 65, 58, 61, 81] },
+          { "name": "Aged 55 and over", "values": [45, 32, 30, 68, 54] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares how internet users in three age groups spent their time online each week in 2023, looking at five different activities.\n\nOverall, social media and videos were most popular with the youngest users, whereas reading the news was the leading activity among the oldest. Those in the middle group were the most likely to use the internet for practical purposes, namely banking and shopping.\n\nAlmost all users aged 16 to 29 went on social media (94%) or watched videos (90%). These figures declined steadily with age, reaching just 45% and 32% respectively among people of 55 and over. The gap between the youngest and oldest users was therefore widest for videos, at 58 percentage points.\n\nThe opposite pattern can be seen for news, which was read online by 68% of the oldest group and 61% of those aged 30 to 54, but by only 35% of younger users.\n\nBanking and shopping peaked in the middle group, at 81% and 58%. By comparison, 62% of the youngest users banked online and 48% shopped there, while the oldest group recorded the lowest figures for both activities, at 54% and 30%.",
+      "sampleNotes": "Task Achievement: overview menangkap tiga pola utama (muda = hiburan, tua = berita, tengah = keperluan praktis) dan semua angka cocok dengan grafik. Coherence: data dikelompokkan menurut pola, bukan dibacakan per batang. Lexical Resource: declined steadily with age, peaked, percentage points, respectively. Grammar: klausa relatif, pasif, dan perbandingan digunakan secara akurat."
+    },
+    "task2": {
+      "title": "Taking a gap year",
+      "essayType": "Opinion (agree or disagree)",
+      "prompt": "Some people think that all young people should spend a year working or travelling between finishing school and starting university.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In a number of countries it has become fashionable for school leavers to take a year off before entering higher education. Although I recognise the value of such a break for many students, I disagree with the idea that everybody should take one.\n\nThere is no doubt that a well-planned year can be extremely beneficial. After more than a decade in classrooms, many eighteen-year-olds have little idea of how the world of work functions or what they really want to study. Someone who spends several months assisting in a hospital, for instance, will know far better whether to apply for a medical degree. Earning a wage and living away from home also teaches responsibility, and university lecturers often comment that students who have done this are more mature and better motivated.\n\nHowever, what helps some people may hold others back. The most obvious obstacle is money. Travelling is expensive, and in regions where jobs for unskilled teenagers are scarce, a compulsory year out could simply mean twelve months of unemployment. Families that are already struggling would suffer most. In addition, certain courses are long. A future doctor or architect may prefer to begin at once instead of postponing a career that will not start until the age of twenty-five or later. Finally, students who are eager to learn may lose the habit of studying, and a few never return to it.\n\nFor these reasons, I believe the decision should be left to the individual. Schools could offer honest advice about the possibilities, and universities could make it easier to delay a place, but neither should treat the year as a requirement.\n\nIn conclusion, a gap year is an excellent opportunity for those who have a clear purpose and sufficient means. Making it universal, however, would turn a useful choice into an unnecessary burden.",
+      "sampleNotes": "Task Response: posisi jelas (tidak setuju bila berlaku untuk semua) dan konsisten, dengan pengakuan atas manfaat gap year serta contoh spesifik. Coherence: alur manfaat, hambatan, rekomendasi, simpulan; penghubung tidak berlebihan. Lexical Resource: hold others back, postponing a career, sufficient means. Grammar: ragam struktur (klausa relatif, gerund sebagai subjek, modal) dengan tanda baca tepat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Rules at home and school", "questions": ["Were your parents strict when you were a child?", "What rules did you have at your primary school?", "Is there a rule in your home that everyone follows?", "Did you ever break a rule at school?"] },
+        { "topic": "Plants and gardens", "questions": ["Do you have any plants at home?", "Are there many gardens in the area where you live?", "Did you learn about plants at school?", "Would you like to have your own garden one day?"] },
+        { "topic": "Being on time", "questions": ["Are you usually on time for appointments?", "How do you feel when other people are late?", "What do you do while you are waiting for someone?", "Is being punctual important in your country?"] }
+      ],
+      "modelAnswer": "Were your parents strict when you were a child? — My mum was, a little. We had to finish our homework before we could switch on the television, and there was no arguing about it. My dad was much softer, so naturally I always went to him first if I wanted something.\n\nDo you have any plants at home? — Just a few in pots, because I live in a flat. I've got some chillies and a rather sad-looking basil plant on the balcony. I keep forgetting to water them, so only the toughest ones survive.\n\nHow do you feel when other people are late? — Five or ten minutes doesn't bother me at all, especially if the traffic's bad. But if somebody's half an hour late and doesn't even send a message, I do get annoyed, because it feels as if they don't value my time."
+    },
+    "part2": {
+      "promptText": "Describe a law or rule that you think is a good one.",
+      "points": ["what the law or rule is", "how you first learned about it", "how people feel about it", "and explain why you think it is a good law or rule"],
+      "modelAnswer": "The rule I'd like to talk about is one that my city brought in a few years ago, which is that shops can't give customers free plastic bags any more. You either have to bring your own bag or pay for a cloth one at the till.\n\nI found out about it in a slightly embarrassing way, actually. I'd gone to the supermarket after work, filled my basket with about fifteen things, and when I got to the cashier she just looked at me and asked where my bag was. I hadn't seen the posters at all. So I ended up walking home with a carton of eggs in one hand and everything else stuffed into my jacket and my backpack.\n\nAt the beginning a lot of people grumbled about it. I remember my aunt saying it was ridiculous, and some of the small shops carried on as before for a while. But these days nobody even mentions it. People keep a folded bag in their pocket or on their motorbike, and it's just become normal.\n\nI think it's a good rule for a couple of reasons. The first is that you can really see the difference. There's a canal near my house which used to be full of plastic after heavy rain, and it's noticeably cleaner now. The second is that it's fair, because it applies to everybody, and it doesn't cost you anything if you remember your bag. And I suppose what I like most is that it changed a habit. If you'd simply asked people politely to use fewer bags, most of us would have agreed and then done absolutely nothing. Sometimes you need a small push, and that's what this rule gave us."
+    },
+    "part3": {
+      "topic": "Rules and laws in society",
+      "questions": [
+        "What kinds of rules do families usually have for children?",
+        "Why do some people break rules even when they agree with them?",
+        "Is it better to punish people who break small rules or to educate them?",
+        "Do you think there are too many laws nowadays?",
+        "Should school pupils have a say in deciding the rules of their school?",
+        "How might technology change the way laws are enforced in the future?"
+      ],
+      "modelAnswer": "Why do some people break rules even when they agree with them? — I think it's usually convenience. Take speeding, for example. If you asked most drivers, they'd say that speed limits are sensible, but when they're late for work they convince themselves that just this once it doesn't matter. People also look at what everyone else is doing. If nobody around you is following a rule, you feel a bit foolish being the only one, so it stops working quite quickly.\n\nShould school pupils have a say in deciding the rules of their school? — Yes, up to a point. I don't think children should vote on safety rules, obviously, but for things like using phones or what to wear, it makes sense to ask them. When you've helped to make a rule, you understand the reason for it, and you're far more likely to stick to it. It's also good practice for later life, since they'll have to vote and compromise as adults."
+    }
+  }
+}

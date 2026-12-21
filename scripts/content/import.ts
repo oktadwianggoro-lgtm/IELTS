@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { PrismaClient } from "@prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { loadContent } from "../../lib/content/loader";
+import { MOCK_SOURCE } from "../../lib/content/pack-schema";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -25,6 +26,19 @@ async function main() {
     process.exitCode = 1;
     return;
   }
+
+  // Passage dan mock test milik paket diimpor lewat jalur yang sama, hanya
+  // ditandai sourceType "mock" agar tidak muncul di lab.
+  const mockCodes = new Set<string>();
+  for (const p of result.packs) {
+    for (const x of [...p.listeningPassages, ...p.readingPassages, ...p.mockTests])
+      mockCodes.add(x.code);
+    result.listeningPassages.push(...p.listeningPassages);
+    result.readingPassages.push(...p.readingPassages);
+    result.mockTests.push(...p.mockTests);
+  }
+  const sourceType = (code: string) => (mockCodes.has(code) ? MOCK_SOURCE : "original");
+  const packageCounts: Counts = { created: 0, updated: 0 };
 
   const topicCounts: Counts = { created: 0, updated: 0 };
   const coursePathCounts: Counts = { created: 0, updated: 0 };
@@ -189,6 +203,7 @@ async function main() {
       audioUrl: `/audio/listening/${p.audioFile}`,
       durationSeconds: p.durationSeconds,
       script: p.script,
+      sourceType: sourceType(p.code),
       sourceNotes: p.sourceNotes,
     };
     const row = existing
@@ -244,6 +259,7 @@ async function main() {
       level: p.level,
       topic: p.topic,
       paragraphs: p.paragraphs,
+      sourceType: sourceType(p.code),
       wordCount: p.paragraphs.reduce((n, para) => n + para.text.split(/\s+/).length, 0),
       sourceNotes: p.sourceNotes,
     };
@@ -374,10 +390,20 @@ async function main() {
     const mockTest = existingMockTest
       ? await prisma.mockTest.update({
           where: { code: t.code },
-          data: { title: t.title, blueprintId: blueprint.id, contentVersion: { increment: 1 } },
+          data: {
+            title: t.title,
+            blueprintId: blueprint.id,
+            sourceType: sourceType(t.code),
+            contentVersion: { increment: 1 },
+          },
         })
       : await prisma.mockTest.create({
-          data: { code: t.code, title: t.title, blueprintId: blueprint.id },
+          data: {
+            code: t.code,
+            title: t.title,
+            blueprintId: blueprint.id,
+            sourceType: sourceType(t.code),
+          },
         });
     bump(mockTestCounts, !existingMockTest);
 
@@ -406,6 +432,33 @@ async function main() {
     }
   }
 
+  // ---- paket tryout 4 skill ----
+  for (const p of result.packs) {
+    const existing = await prisma.testPackage.findUnique({ where: { code: p.pack.code } });
+    const [listeningTest, readingTest] = await Promise.all(
+      [p.listeningTestCode, p.readingTestCode].map((code) =>
+        prisma.mockTest.findUniqueOrThrow({ where: { code } }),
+      ),
+    );
+    const data = {
+      order: p.pack.order,
+      title: p.pack.title,
+      description: p.pack.description,
+      tier: p.pack.tier,
+      targetBand: p.pack.targetBand,
+      listeningTestId: listeningTest.id,
+      readingTestId: readingTest.id,
+      writing: p.pack.writing,
+      speaking: p.pack.speaking,
+    };
+    await prisma.testPackage.upsert({
+      where: { code: p.pack.code },
+      update: data,
+      create: { ...data, code: p.pack.code },
+    });
+    bump(packageCounts, !existing);
+  }
+
   const summary = (label: string, c: Counts) =>
     `  ${label}: ${c.created} baru, ${c.updated} diperbarui`;
   console.log("[content:import] Selesai.");
@@ -420,6 +473,7 @@ async function main() {
   console.log(summary("Speaking prompts", speakingPromptCounts));
   console.log(summary("Test blueprints", blueprintCounts));
   console.log(summary("Mock tests", mockTestCounts));
+  console.log(summary("Paket tryout", packageCounts));
 
   if (!process.argv.includes("--publish-drafts")) {
     console.log(
@@ -441,6 +495,10 @@ async function main() {
     ...result.listeningPassages.flatMap((p) => p.questions.map((q) => q.code)),
     ...result.readingPassages.flatMap((p) => p.questions.map((q) => q.code)),
   ];
+  await prisma.testPackage.updateMany({
+    where: where(result.packs.map((p) => p.pack.code)),
+    data: { reviewStatus: "PUBLISHED" },
+  });
   const published = {
     lessons: (await prisma.lesson.updateMany({ where: where(lessonCodes), data })).count,
     // Question has no reviewedAt column — status only.

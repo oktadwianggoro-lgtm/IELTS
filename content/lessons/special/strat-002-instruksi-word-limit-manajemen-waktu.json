@@ -26,7 +26,7 @@
       },
       {
         "correct": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. Answer: '45 minutes'",
-        "incorrect": "Answer: 'forty-five long minutes'",
+        "incorrect": "Answer: 'about forty-five long minutes'",
         "reason": "'45 minutes' = satu angka + satu kata (sah). Versi kedua menambah kata yang tidak perlu dan melebihi batas."
       },
       {
@@ -205,12 +205,12 @@
       "type": "ERROR_CORRECTION",
       "difficulty": 3,
       "prompt": {
-        "text": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. A student wrote: 'about thirty-five minutes'. Rewrite it as an acceptable answer.",
+        "text": "Instruction: NO MORE THAN TWO WORDS AND/OR A NUMBER. A student wrote: 'for about thirty-five minutes'. Rewrite it as an acceptable answer.",
         "instructions": "Tulis jawaban yang sah."
       },
       "answerKey": "35 minutes",
-      "acceptedAnswers": ["thirty-five minutes"],
-      "explanation": "Hapus 'about' (kata berlebih). '35 minutes' = satu angka + satu kata dan aman dari salah eja.",
+      "acceptedAnswers": ["thirty-five minutes", "about 35 minutes", "for 35 minutes", "35 mins"],
+      "explanation": "Jawaban siswa terlalu panjang. Hapus kata yang tidak perlu ('for', 'about') dan tulis angkanya dengan digit: '35 minutes' = satu angka + satu kata, dan aman dari salah eja. 'About 35 minutes' (dua kata + satu angka) juga masih dalam batas.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 40
     },
@@ -227,6 +227,55 @@
       "explanation": "Lingkari batas kata dulu, prediksi jenis kata, cari jawaban, lalu cek ejaan dan jumlah kata.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-002-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Instruction: ONE WORD AND/OR A NUMBER. Gap: 'Student ticket: £____'",
+        "context": "Transcript: 'Tickets are normally twenty pounds, but students pay fifteen.'",
+        "instructions": "Tulis jawaban yang tepat untuk rumpang."
+      },
+      "answerKey": "15",
+      "acceptedAnswers": ["fifteen", "£15", "15 pounds"],
+      "explanation": "Soal meminta harga untuk siswa, yaitu 15. Angka 20 adalah harga normal (distractor). Menulis digit '15' paling aman, dan simbol £ sudah ada di soal.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STRAT-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Instruction: NO MORE THAN THREE WORDS. Gap: 'The old library was replaced by a ____.' Which answer is correct?",
+        "context": "In 2010, the council knocked down the old library and built a modern sports centre in its place."
+      },
+      "options": [
+        { "id": "A", "text": "new and modern sports centre" },
+        { "id": "B", "text": "sports centres" },
+        { "id": "C", "text": "modern sports centre" },
+        { "id": "D", "text": "council" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Modern sports centre' berisi tiga kata, sesuai teks, dan cocok setelah 'a'. A berisi lima kata sehingga melebihi batas. B jamak, jadi tidak cocok setelah 'a'. D sesuai batas kata, tetapi council adalah pihak yang membangun, bukan penggantinya.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "STRAT-002-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "How many minutes does the student have left for Passage 3?",
+        "context": "A student has 60 minutes for the Reading test. She spends 17 minutes on Passage 1 and 21 minutes on Passage 2.",
+        "instructions": "Tulis angkanya saja."
+      },
+      "answerKey": "22",
+      "acceptedAnswers": ["22 minutes", "twenty-two", "twenty-two minutes"],
+      "explanation": "17 + 21 = 38 menit sudah terpakai, jadi tersisa 60 − 38 = 22 menit. Ini sesuai rencana waktu lesson: teks ketiga biasanya paling sulit dan mendapat waktu sedikit lebih banyak. Tidak ada waktu tambahan untuk memindahkan jawaban.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
     }
   ]
 }

@@ -239,6 +239,58 @@
       "explanation": "Di Part 1 Anda boleh meminta penguji mengulang pertanyaan: 'Could you repeat the question, please?' Lebih baik meminta pengulangan daripada menjawab pertanyaan yang salah. Catatan: di Part 1 penguji biasanya hanya mengulang pertanyaan yang sama, tidak menjelaskan maknanya.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-SPEAK-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which sentence is the best REASON for the gap?",
+        "instructions": "Lengkapi jawaban berpola A + R + E.",
+        "context": "Q: \"Do you prefer paper books or e-books?\" A: \"Paper books, definitely. ____ For example, after an hour with an e-book last night, I had a headache.\""
+      },
+      "options": [
+        { "id": "A", "text": "I prefer them because I like paper books more." },
+        { "id": "B", "text": "Mainly because looking at a screen makes my eyes tired." },
+        { "id": "C", "text": "Paper was invented a very long time ago." },
+        { "id": "D", "text": "The main reason is that e-books are easier to read." }
+      ],
+      "answerKey": "B",
+      "explanation": "Contohnya adalah sakit kepala setelah membaca e-book, jadi alasan yang cocok adalah layar membuat mata lelah. A hanya mengulang jawaban tanpa informasi baru, C keluar topik seperti presentasi, dan D bertentangan dengan jawabannya.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-SPEAK-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"I like my office because is near my house and I can to walk there.\"",
+        "instructions": "Ada DUA kesalahan: satu subjek yang hilang dan satu kata berlebih. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "I like my office because it is near my house and I can walk there.",
+      "acceptedAnswers": ["I like my office because it's near my house and I can walk there.", "I like my office because it is near my house, and I can walk there.", "I like my office because it's near my house, and I can walk there."],
+      "explanation": "Klausa setelah 'because' wajib punya subjek: 'it is near'. Bahasa Indonesia boleh berkata 'karena dekat' tanpa subjek, tetapi bahasa Inggris tidak. Setelah modal 'can' langsung kata kerja dasar: 'can walk', tanpa 'to'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "A2-SPEAK-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Question: 'Did you do anything special last weekend?' Which is the best Part 1 answer?"
+      },
+      "options": [
+        { "id": "A", "text": "Yes, I usually visit my cousin in Solo." },
+        { "id": "B", "text": "Not really. I stay at home and watch a film." },
+        { "id": "C", "text": "Yes, I did. My cousin got married, so we travelled to Solo and met a lot of relatives." },
+        { "id": "D", "text": "Yes, I have." }
+      ],
+      "answerKey": "C",
+      "explanation": "Pertanyaan 'Did you…?' butuh jawaban past simple. C memakai 'did', 'got married', 'travelled', dan 'met' secara konsisten, dan memberi detail yang cukup. A dan B memakai present simple, sedangkan D memakai kata bantu yang salah ('have') lalu berhenti tanpa detail.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
     }
   ]
 }

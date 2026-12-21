@@ -1,0 +1,396 @@
+{
+  "code": "PAKET-27",
+  "order": 27,
+  "title": "Paket 27 — Bukti, Batas Tanah, dan Kreativitas",
+  "description": "Tes lengkap tingkat pakar: pemesanan saksi ahli, perpustakaan benih, pemodelan epidemi, sejarah standar warna, penurunan serangga, peta kadaster, dan apakah kreativitas bisa diajarkan.",
+  "tier": "EXPERT",
+  "targetBand": "8.0–9.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Booking an expert witness",
+      "topic": "government-law",
+      "voices": { "Harriet": "f", "Dr Sefton": "m" },
+      "script": [
+        ["Harriet", "Good morning. Is that Doctor Sefton? It's Harriet Lyle, from Pell and Strand, the solicitors. We're looking for an expert witness, and one of my colleagues gave me your name."],
+        ["Dr Sefton", "Good morning. That was kind of them. I should say straight away that I don't cover everything any more. I used to do a fair amount of concrete, but these days I only take cases involving timber."],
+        ["Harriet", "Then we're in luck. Our client was a guest at a wedding reception last year. It was next door to a hotel, in a barn that had been converted, and halfway through the speeches the floor gave way. She broke her hip, and she's claiming against the builders who did the conversion."],
+        ["Dr Sefton", "I think I read about it in the paper."],
+        ["Harriet", "You may well have done. Let me give you our reference, so that you can quote it when you write. It's H R, five, double two, seven."],
+        ["Dr Sefton", "Five, double two, seven. And when is the hearing?"],
+        ["Harriet", "It was listed for the tenth of June, but the judge can't manage that now, so it's been put back by exactly a week."],
+        ["Dr Sefton", "To the seventeenth, then. Yes, I'm free for the whole of that week."],
+        ["Harriet", "Wonderful. The court will need your written report in advance, of course. The usual rule is four weeks before the hearing, but this particular judge insists on six."],
+        ["Dr Sefton", "Then I'd better get on with it. I'd aim to have it finished by the end of April."],
+        ["Harriet", "And may I ask what you charge?"],
+        ["Dr Sefton", "For preparing the report, it's by the hour. If you've looked at my website, you'll have seen a hundred and thirty-five pounds, but I'm afraid that's last year's figure. It's a hundred and fifty-five now. A day in court is a flat rate, eleven hundred pounds."],
+        ["Harriet", "That's within what our client has agreed to."],
+        ["Dr Sefton", "Good. Who were the builders, by the way?"],
+        ["Harriet", "A firm called Radley Brothers."],
+        ["Dr Sefton", "Ah. Then there's something you ought to know. I've never been employed by them, and I've never appeared in court for them or against them. But about eight years ago I ran a two-day course for some of their joiners. I don't believe that it affects my independence, but the other side should be told."],
+        ["Harriet", "Thank you for being so open about it. I doubt whether they'll object, but I'll certainly make sure they know. Now, I imagine you'll want to see the place for yourself?"],
+        ["Dr Sefton", "I always do. Has anything been repaired?"],
+        ["Harriet", "No, it's been sealed off ever since the accident, and the owner's perfectly happy to unlock it for us. The complication is that Radleys have appointed an expert of their own, and it's been agreed that neither of you goes in without the other. So we'll need to find a day that suits you both."],
+        ["Dr Sefton", "Very sensible. It prevents arguments later on. Tuesdays and Thursdays are best for me. Now, there's one thing that I always say at the outset. I'll show you a draft, and if I've got a date or a name wrong, then by all means tell me. But the opinion in it is mine. I've had solicitors ask me to take out a paragraph because it didn't help their side, and I won't do it."],
+        ["Harriet", "We wouldn't dream of asking. So, shall I send you the formal letter of instruction today?"],
+        ["Dr Sefton", "I'd hold on, if I were you. If Radleys' solicitors do object to me, you'll have wasted your time. Have a word with them first, and then send me the letter, together with any photographs."],
+        ["Harriet", "You're quite right. I'll ring them this morning. And would you like us to book you a hotel for June?"],
+        ["Dr Sefton", "There's no need, thank you. My sister lives ten minutes from the court, and she'd never forgive me."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Pell and Strand: expert witness enquiry",
+          "limit": 2,
+          "items": [
+            { "q": "Dr Sefton's current area of expertise: structures made of ____", "key": "timber", "ex": "Dahulu ia juga menangani beton, tetapi sekarang hanya kasus yang menyangkut kayu.", "ev": "these days I only take cases involving timber" },
+            { "q": "Nature of accident: collapse of the floor of a converted ____", "key": "barn", "ex": "Lantai yang runtuh ada di lumbung yang dialihfungsikan; hotel hanya bangunan di sebelahnya.", "ev": "in a barn that had been converted, and halfway through the speeches the floor gave way" },
+            { "q": "Case reference: HR ____", "key": "5227", "alt": ["HR 5227", "HR5227"], "ex": "“Five, double two, seven” berarti 5-2-2-7.", "ev": "It's H R, five, double two, seven." },
+            { "q": "New date of hearing: ____ June", "key": "17", "alt": ["17th", "seventeenth", "the seventeenth", "the 17th"], "ex": "Sidang semula tanggal 10 Juni, lalu diundur tepat satu minggu menjadi 17 Juni.", "ev": "To the seventeenth, then." },
+            { "q": "Report must be submitted at least ____ weeks before the hearing", "key": "6", "alt": ["six"], "ex": "Aturan umum empat minggu, tetapi hakim ini mewajibkan enam minggu.", "ev": "The usual rule is four weeks before the hearing, but this particular judge insists on six." },
+            { "q": "Hourly fee for preparing the report: £____", "key": "155", "alt": ["£155"], "ex": "Angka 135 di situs web adalah tarif tahun lalu; tarif sekarang 155. Seribu seratus pound adalah tarif per hari di pengadilan.", "ev": "It's a hundred and fifty-five now." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What connection does Dr Sefton have with Radley Brothers?", "options": [["A", "He has trained some of their staff."], ["B", "He was once employed by them."], ["C", "He has given evidence against them."]], "key": "A", "ex": "Ia pernah mengadakan kursus dua hari untuk tukang kayu mereka. Bekerja untuk mereka dan bersaksi di pengadilan keduanya ia bantah.", "ev": "about eight years ago I ran a two-day course for some of their joiners" },
+            { "q": "What makes it complicated to arrange a visit to the building?", "options": [["A", "The owner is unwilling to open it."], ["B", "Repairs are being carried out."], ["C", "Another expert has to be present."]], "key": "C", "ex": "Disepakati bahwa kedua ahli harus masuk bersama. Pemilik bersedia membuka dan belum ada perbaikan.", "ev": "it's been agreed that neither of you goes in without the other" },
+            { "q": "What does Dr Sefton make clear about his report?", "options": [["A", "He will not show it to the solicitors in advance."], ["B", "He will not alter his conclusions at their request."], ["C", "He will not correct it once it is written."]], "key": "B", "ex": "Ia bersedia menunjukkan draf dan membetulkan nama atau tanggal, tetapi menolak mengubah pendapatnya.", "ev": "I've had solicitors ask me to take out a paragraph because it didn't help their side, and I won't do it." },
+            { "q": "What will Harriet do next?", "options": [["A", "speak to the builders' lawyers"], ["B", "send a formal letter to Dr Sefton"], ["C", "find somewhere for Dr Sefton to stay"]], "key": "A", "ex": "Atas saran Dr Sefton ia menelepon pengacara Radley dulu; surat resmi menyusul dan hotel tidak diperlukan.", "ev": "Have a word with them first, and then send me the letter ... I'll ring them this morning." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Introducing the seed library",
+      "topic": "society-culture",
+      "voices": { "Moira": "f" },
+      "script": [
+        ["Moira", "Good evening, everybody, and welcome to Brindle Library. I'm Moira Tennant. Most of the week I look after the books, but for the past three years I've also been in charge of that cabinet by the window. It used to hold our old card catalogue, and now it holds seeds. The idea's very simple. You take a packet home in the spring, you grow the plants, you let one or two of them go to seed, and in the autumn you bring some back for other people. We're often asked whether we did it to save gardeners money, or because the garden centre had closed down. It was neither, in fact. An old farmer died, and his daughter found a jar of peas that had been grown in this valley for about a hundred years, and, as far as anyone can tell, nowhere else. She came in and asked whether we could look after them."],
+        ["Moira", "Now, people worry about the rules, so let me put your minds at rest. Nobody's going to fine you if you come back with nothing. Slugs happen. Holidays happen. Only about one borrower in three ever returns any seed, and that's enough to keep the drawers full. What we would like from every one of you is a few words on how things went, even if the answer is very badly indeed. Otherwise we've no idea which varieties can cope with the soil round here."],
+        ["Moira", "There are one or two things that we have to say no to. Pumpkins, I'm afraid, and all their relations. It isn't that the seeds are hard to dry, or too big for our envelopes. The trouble is the bees, which carry pollen from one garden to the next. You may have saved your seed from the most delicious pumpkin in the county, but if its neighbour was something ornamental, goodness knows what will come up next year. Peas and beans mostly pollinate themselves, so with them you get what you expect. As for the seeds we do accept, you might think that insects would be our main headache, or packets with the wrong name on, and we do see a bit of both. But far and away the commonest trouble is damp. People are so keen that they seal the envelope on the very day they've picked the seeds, and by the time we open it, there's grey fur growing inside. Please, give them a fortnight."],
+        ["Moira", "What's new this year? Well, we've talked about holding a swap day, and there's a rumour about a greenhouse, though that depends on the council. But here's something that I can actually show you tonight. Do you see the little buttons on some of the drawers? Press one, and you'll hear the person who gave us the seed telling you where it came from. We've recorded fourteen people so far, and one or two of them are very funny."],
+        ["Moira", "Let me finish with some practical tips. They're on the handout as well. We'll start with peas and beans, because they're the easiest. Leave the pods on the plant until they go brown and rattle when you shake them. If heavy rain's on the way, pull up the whole plant and hang it in a shed. Tomatoes are a bit more trouble, since the seeds are covered in a jelly that stops them from growing. Put them in a jar of water for three days, until the smell is really quite unpleasant, then rinse them and spread them out on a plate. Don't be tempted to use kitchen paper, because you'll never get them off it. With lettuce, the thing to look for is white fluff, rather like a dandelion's. That tells you the seeds are ripe. They don't all ripen together, though, so shake the head into a bag every couple of days."],
+        ["Moira", "Once everything is thoroughly dry, it goes into a paper envelope. On the front, please put the name of the variety and the year, and also your street. We don't need your full address, but the soil at the top of the hill is quite different from the soil down by the river, and it helps to know. And finally, storage. What seeds hate is a temperature that keeps going up and down, so a kitchen shelf is about the worst place you could choose, and a greenhouse is no better. An airtight jar in the fridge is ideal. Treated like that, most of them will last for four or five years. Right, who'd like to come and open some drawers?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why was the seed library started?", "options": [["A", "to replace a shop that had closed"], ["B", "to preserve a rare local plant"], ["C", "to reduce the cost of gardening"]], "key": "B", "ex": "Semuanya berawal dari kacang polong yang hanya ditanam di lembah itu. Alasan toko tutup dan penghematan disangkal.", "ev": "found a jar of peas that had been grown in this valley for about a hundred years, and, as far as anyone can tell, nowhere else" },
+            { "q": "What does Moira want every borrower to do, even if their plants fail?", "options": [["A", "tell the library about their results"], ["B", "bring back some seed"], ["C", "pay a small charge"]], "key": "A", "ex": "Setiap peminjam diminta melaporkan hasilnya, walaupun buruk. Hanya sepertiga yang mengembalikan benih dan tidak ada denda.", "ev": "What we would like from every one of you is a few words on how things went" },
+            { "q": "The library does not accept pumpkin seeds because", "options": [["A", "they are difficult to dry."], ["B", "they take up too much space."], ["C", "they may not produce the same kind of plant."]], "key": "C", "ex": "Lebah menyilangkan tanaman antarkebun sehingga hasil tanam berikutnya tidak bisa ditebak. Pengeringan dan ukuran disebut bukan alasannya.", "ev": "if its neighbour was something ornamental, goodness knows what will come up next year" },
+            { "q": "What is the most frequent problem with seeds that are handed in?", "options": [["A", "They have not been left to dry for long enough."], ["B", "They are labelled incorrectly."], ["C", "They have been damaged by insects."]], "key": "A", "ex": "Masalah tersering adalah kelembapan karena amplop ditutup pada hari pemetikan. Serangga dan salah nama hanya kadang terjadi.", "ev": "But far and away the commonest trouble is damp." },
+            { "q": "What new feature does Moira demonstrate?", "options": [["A", "a greenhouse for members"], ["B", "recordings made by people who gave seeds"], ["C", "a system for exchanging plants"]], "key": "B", "ex": "Tombol di laci memutar suara penyumbang benih. Hari tukar-menukar dan rumah kaca baru sebatas wacana.", "ev": "Press one, and you'll hear the person who gave us the seed telling you where it came from." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+          "heading": "Tips for saving seeds",
+          "limit": 1,
+          "items": [
+            { "q": "Peas and beans: collect them when the brown pods begin to ____", "key": "rattle", "ex": "Polong dibiarkan sampai cokelat dan berbunyi gemeretak saat digoyang.", "ev": "Leave the pods on the plant until they go brown and rattle when you shake them." },
+            { "q": "Tomatoes: after three days in water, rinse the seeds and dry them on a ____", "key": "plate", "ex": "Benih ditebar di atas piring; kertas dapur dilarang karena benih akan menempel.", "ev": "then rinse them and spread them out on a plate" },
+            { "q": "Lettuce: the seeds are ready when white ____ appears", "key": "fluff", "ex": "Tanda benih selada matang adalah bulu putih halus seperti pada dandelion.", "ev": "the thing to look for is white fluff" },
+            { "q": "Envelopes: write the name of the variety, the year and your ____", "key": "street", "ex": "Alamat lengkap tidak perlu; cukup nama jalan karena jenis tanahnya berbeda-beda.", "ev": "please put the name of the variety and the year, and also your street" },
+            { "q": "Storage: keep seeds in an airtight jar in the ____", "key": "fridge", "alt": ["refrigerator"], "ex": "Lemari es suhunya stabil; rak dapur dan rumah kaca disebut tempat yang buruk.", "ev": "An airtight jar in the fridge is ideal." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Planning a seminar on modelling epidemics",
+      "topic": "health",
+      "voices": { "Dr Reyes": "f", "Leo": "m" },
+      "script": [
+        ["Dr Reyes", "Come in, Leo. So, you're leading the seminar on modelling epidemics on the twelfth. How's it coming along?"],
+        ["Leo", "Better than last week. I've decided to build the whole session round a single outbreak, the influenza one at the boarding school that turns up in all the textbooks."],
+        ["Dr Reyes", "Why that one? There are bigger ones, and there are certainly more recent ones."],
+        ["Leo", "I know, and there's nothing very dramatic about it. But nobody came in and nobody went home, and the school knew precisely how many boys it had. With a city, you're never really sure who could have caught the disease."],
+        ["Dr Reyes", "That's a good reason. Now, I've been through your draft slides. The mathematics is correct, and I had no trouble following it. But the equations arrive on slide two, before your audience has any idea what you're trying to find out. I'd begin with something the school doctor might have asked. How many beds shall I need, and on which day?"],
+        ["Leo", "Right, so the question comes first. I've been running the model on my own laptop, and I must say one thing really shook me. Instead of starting it with a single sick boy, I started it with three. I thought the total number of cases would shoot up. It hardly moved. But the worst day arrived much sooner."],
+        ["Dr Reyes", "And that, of course, is exactly what the doctor would care about. It's a useful lesson in humility, because in real life we rarely know how many people brought the infection in."],
+        ["Leo", "I also want to deal with the complaint that these models are always wrong. You know the sort of thing. They told us there'd be thousands of cases, and there were only hundreds."],
+        ["Dr Reyes", "And what's your answer to that?"],
+        ["Leo", "That sometimes it's the forecast itself that makes the difference. People read it, they get worried, they stay at home, and so the thing that was forecast never happens."],
+        ["Dr Reyes", "Quite. The rain doesn't listen to the weather report, but people do listen to epidemiologists, or some of them do. Make sure you say that, because hardly anyone thinks of it."],
+        ["Leo", "I will. And do you think I should make the model more realistic? I could put in age groups, and dormitories, and weekends."],
+        ["Dr Reyes", "It's tempting, I know. But every refinement needs a number, and if you haven't got any evidence for that number, you're only guessing. I'd rather have a simple model whose faults I can list than an elaborate one whose faults I can't see. So put in what your data will support, and stop there."],
+        ["Leo", "That's reassuring, actually. Then there's the practical activity. I want the class to be the epidemic."],
+        ["Dr Reyes", "Go on, I'm intrigued."],
+        ["Leo", "Everybody gets an envelope as they come in, with a card inside. All the cards are blank except for one, which has a cross on it. Whoever gets that is the first case, but they mustn't tell anyone. Then every minute I ring a bell, and each person finds a partner. I was going to have them shake hands, but in the middle of winter that's asking for trouble, so they'll exchange signatures instead, on the back of the card."],
+        ["Dr Reyes", "I like that, because it leaves you with a written record as well."],
+        ["Leo", "Exactly. After six rounds, the first case stands up, and we work out from the cards who was infected and when. Then I'll plot the totals on the board."],
+        ["Dr Reyes", "Let them do it. If each group draws its own curve, they'll understand it far better than if they watch you."],
+        ["Leo", "OK, that's easily changed. Then we play it a second time, but with about a third of the class immune. I thought of giving those people badges, but nobody ever looks at a badge. So they'll be wearing scarves. If you meet somebody with a scarf, the infection stops there."],
+        ["Dr Reyes", "And then they compare the two results. Very good. How were you planning to finish?"],
+        ["Leo", "With a quiz."],
+        ["Dr Reyes", "I'd drop that. Ask them what the game leaves out. Somebody's bound to point out that we don't meet people at random, we meet the same friends day after day. A discussion of the assumptions behind the game will teach them more than any quiz."],
+        ["Leo", "Yes, that brings it back to the models themselves. I'll rewrite the last page tonight."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why has Leo chosen the outbreak at a boarding school?", "options": [["A", "It had unusually serious effects."], ["B", "It has not been studied before."], ["C", "The number of people at risk is known."]], "key": "C", "ex": "Tidak ada yang masuk atau pulang dan jumlah siswanya pasti. Wabah itu tidak dramatis dan justru ada di semua buku teks.", "ev": "nobody came in and nobody went home, and the school knew precisely how many boys it had" },
+            { "q": "What does Dr Reyes say is wrong with Leo's draft slides?", "options": [["A", "The method is introduced before the purpose is clear."], ["B", "The calculations contain a mistake."], ["C", "The explanation of the equations is hard to follow."]], "key": "A", "ex": "Persamaan muncul sebelum audiens tahu apa yang dicari. Matematikanya benar dan mudah diikuti.", "ev": "the equations arrive on slide two, before your audience has any idea what you're trying to find out" },
+            { "q": "What surprised Leo when he changed the number of initial cases?", "options": [["A", "the increase in the total number of cases"], ["B", "the effect on the timing of the peak"], ["C", "the length of the whole outbreak"]], "key": "B", "ex": "Jumlah total hampir tidak berubah, tetapi hari terburuk datang jauh lebih cepat.", "ev": "It hardly moved. But the worst day arrived much sooner." },
+            { "q": "Leo and Dr Reyes agree that a forecast may turn out to be wrong because", "options": [["A", "it is based on incomplete information."], ["B", "it is misunderstood by journalists."], ["C", "it causes people to change their behaviour."]], "key": "C", "ex": "Orang membaca ramalan, khawatir, lalu tinggal di rumah sehingga ramalannya tidak terjadi.", "ev": "People read it, they get worried, they stay at home, and so the thing that was forecast never happens." },
+            { "q": "What advice does Dr Reyes give about making the model more realistic?", "options": [["A", "Leo should add only features for which he has evidence."], ["B", "Leo should ask an expert to estimate the missing numbers."], ["C", "Leo should include as many details of school life as possible."]], "key": "A", "ex": "Setiap tambahan butuh angka; tanpa bukti hanya tebakan. Maka model dibatasi pada hal yang didukung data.", "ev": "So put in what your data will support, and stop there." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Classroom activity: being the epidemic",
+          "limit": 1,
+          "items": [
+            { "q": "Step 1: Everyone receives a card; the first case has a card marked with a ____", "key": "cross", "ex": "Semua kartu kosong kecuali satu yang bertanda silang.", "ev": "All the cards are blank except for one, which has a cross on it." },
+            { "q": "Step 2: In each round, students find a partner and exchange ____", "key": "signatures", "ex": "Berjabat tangan dibatalkan karena musim dingin dan diganti dengan bertukar tanda tangan.", "ev": "so they'll exchange signatures instead" },
+            { "q": "Step 3: After six rounds, each group draws a ____ showing the results", "key": "curve", "ex": "Dr Reyes menyarankan setiap kelompok menggambar kurvanya sendiri, bukan Leo di papan tulis.", "ev": "If each group draws its own curve" },
+            { "q": "Step 4: The game is repeated; students who are immune wear ____", "key": "scarves", "alt": ["scarfs"], "ex": "Lencana ditolak karena tidak diperhatikan; mereka memakai syal.", "ev": "So they'll be wearing scarves." },
+            { "q": "Step 5: The class discusses the ____ on which the game is based", "key": "assumptions", "ex": "Kuis diganti diskusi tentang asumsi di balik permainan, misalnya pertemuan secara acak.", "ev": "A discussion of the assumptions behind the game will teach them more than any quiz." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The history of colour standards",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. How would you describe a colour to somebody who can't see it? You might say sky blue, but whose sky, and at what time of day? Today I want to look at some attempts to answer that question, and we'll begin with naturalists, for whom it was particularly urgent. A bird or a fish that was brilliantly coloured when it was caught had often faded by the time it got home, so the colour had to be written down on the spot. In eighteen fourteen Patrick Syme, a Scottish artist who made his living by painting flowers, published a small book to help them. It showed over a hundred colours as painted patches, each with a name and with examples from nature. Prussian blue, for instance, could be seen on the wing of a wild duck. Charles Darwin took a copy with him on his voyage round the world. The weakness of the book is obvious enough. Every patch was painted by hand, so no two copies were quite the same."],
+        ["Lecturer", "Industry had problems of its own. In the eighteen twenties the chemist Michel Chevreul was put in charge of dyeing at the Gobelins tapestry works in Paris. Customers had been complaining that the black in certain tapestries looked weak. Chevreul tested the wool and could find nothing the matter with it. The dye was as good as anybody's. What was to blame, he realised, was the neighbouring colours. Put a black thread beside a deep blue one, and it seems to lose its strength. So the colour we see isn't simply a property of the object. It depends on what's next to it."],
+        ["Lecturer", "Now we move on to Boston at the start of the twentieth century, where Albert Munsell, who taught art, was looking for a clear way of explaining colour to his students. He described every colour by means of three qualities: which family it belongs to, how light it is, and how strong it is. And the clever part is that his steps weren't based on quantities of paint. They were based on human judgement, so that each step should look equal to the one before. When he tried to arrange all his samples in space, he didn't get a neat ball, because some colours, such as red, can be made much stronger than others. The branches stuck out to different lengths, and he compared the whole thing to a tree. His charts are still with us. But you're less likely to find them in an art school today than in the hands of scientists in a muddy field, who use them to classify soil."],
+        ["Lecturer", "All the systems I've mentioned so far depended on objects, and objects get dirty. So in nineteen thirty-one an international commission took a different path. It drew on experiments that had been done in Britain in the nineteen twenties. A volunteer looked at a small screen with two halves. On one half there was a test colour. On the other, the volunteer mixed three lights, red, green and blue, and went on adjusting them until the halves matched. The results were averaged, and out of that came what's known as the standard observer, an imaginary person who consists entirely of numbers. From then on, any colour could be expressed as three figures, with no need for a sample. What astonishes me, whenever I look back at those papers, isn't the mathematics, elegant as it is. It's that only seventeen people took part. Yet the screen on your phone still relies on what they saw."],
+        ["Lecturer", "Outside the laboratory, the best-known system is a commercial one. In the nineteen sixties the American firm Pantone brought out a fan of numbered inks, so that a designer in Milan and a printer in Manila could be sure they were talking about the same red. It wasn't the most scientific system on offer. Others were better organised, and some covered a wider range. But people in different places had to agree on a colour quickly, often over the telephone, and Pantone let them do it. That's really all there is to the story."],
+        ["Lecturer", "Let me end with a warning. You've probably had the experience of buying a pair of socks to go with a jacket, and finding, once you're out in the street, that they don't go with it at all. There was nothing wrong with your eyes, or with the socks. Two materials can reflect quite different mixtures of light and still look identical under the lamps in a shop. Take them out into the sun, and they part company. No numbering system can do away with that. So a proper standard has to tell you not only what the colour is, but what to look at it under. Next week, we'll turn to the names of colours in different languages."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Attempts to standardise colour",
+          "limit": 1,
+          "items": [
+            { "q": "Naturalists needed a system because their specimens had often ____ before reaching home", "key": "faded", "ex": "Warna burung atau ikan sering sudah pudar ketika tiba di rumah.", "ev": "had often faded by the time it got home" },
+            { "q": "Syme, author of a book of colours, was a painter of ____", "key": "flowers", "ex": "Syme adalah seniman Skotlandia yang mencari nafkah dengan melukis bunga.", "ev": "a Scottish artist who made his living by painting flowers" },
+            { "q": "Chevreul investigated complaints that the ____ in some tapestries looked weak", "key": "black", "ex": "Pelanggan mengeluhkan warna hitam yang tampak lemah. Biru tua hanya warna di sebelahnya.", "ev": "Customers had been complaining that the black in certain tapestries looked weak." },
+            { "q": "He found that the cause was not the dye but the ____ colours", "key": "neighbouring", "alt": ["neighboring"], "ex": "Pewarnanya baik; penyebabnya adalah warna-warna yang berdekatan.", "ev": "What was to blame, he realised, was the neighbouring colours." },
+            { "q": "Munsell compared the shape of his system to a ____", "key": "tree", "ex": "Cabangnya menjulur dengan panjang berbeda, bukan bola yang rapi, sehingga ia menyamakannya dengan pohon.", "ev": "he compared the whole thing to a tree" },
+            { "q": "Munsell's charts are now used mainly for classifying ____", "key": "soil", "ex": "Kini bagan itu lebih sering dipakai ilmuwan di lapangan untuk mengklasifikasikan tanah.", "ev": "who use them to classify soil" },
+            { "q": "1931 standard: volunteers adjusted three ____ until two halves of a screen matched", "key": "lights", "ex": "Relawan mencampur cahaya merah, hijau, dan biru sampai kedua bagian layar sama.", "ev": "the volunteer mixed three lights, red, green and blue, and went on adjusting them until the halves matched" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the lecturer find surprising about the 1931 standard?", "options": [["A", "the elegance of the mathematics"], ["B", "the small number of people who were tested"], ["C", "the length of time it took to complete"]], "key": "B", "ex": "Yang mengherankannya adalah hanya tujuh belas peserta. Ia secara eksplisit mengatakan bukan matematikanya.", "ev": "It's that only seventeen people took part." },
+            { "q": "According to the lecturer, the Pantone system succeeded because it", "options": [["A", "met a practical need."], ["B", "included more colours than its rivals."], ["C", "was based on careful research."]], "key": "A", "ex": "Orang di tempat berbeda perlu cepat sepakat soal warna, dan Pantone memungkinkannya. Sistem lain lebih ilmiah dan lebih luas cakupannya.", "ev": "But people in different places had to agree on a colour quickly, often over the telephone, and Pantone let them do it." },
+            { "q": "The lecturer uses the example of the socks to show that", "options": [["A", "people differ in how they see colours."], ["B", "shops often mislead their customers."], ["C", "matching depends on the light in which things are seen."]], "key": "C", "ex": "Dua bahan bisa tampak sama di bawah lampu toko tetapi berbeda di bawah matahari. Masalah mata disangkal oleh dosen.", "ev": "still look identical under the lamps in a shop. Take them out into the sun, and they part company." }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Counting Flies: The Evidence for Insect Decline",
+      "topic": "environment",
+      "paragraphs": [
+        "Motorists of a certain age are fond of recalling that a summer drive used to end with a bucket and sponge, so thickly was the windscreen plastered with insects. Today the glass stays clean. The story has been told so often that it has acquired a name, the windscreen phenomenon, but anecdotes make poor evidence. Cars have changed their shape, traffic has multiplied, and memory is apt to exaggerate. For a long time entomologists could do little more than sympathise, since hardly anyone had been counting. Such money as there was for monitoring went to birds, mammals and butterflies, of which the public is fond, and not to flies and beetles, of which there are vastly more.",
+        "The study that altered the mood appeared in 2017, and its data had been collected largely by amateurs. Since 1989 members of an entomological society in Krefeld, in western Germany, had been setting tent-like traps in nature reserves and weighing what they caught. They had been careful never to vary the design of the traps, and had emptied them at regular intervals throughout the season. When the records from sixty-three reserves were analysed with the help of professional ecologists, they showed that the total weight of flying insects had fallen by more than three quarters in twenty-seven years. What disturbed specialists most was that these were protected places. Changes in weather and vegetation within the reserves accounted for only a small part of the loss, which suggested that something was wrong in the countryside beyond them.",
+        "Headlines announced an insect apocalypse. More cautious scientists pointed out that weight is not the same thing as number, and that most of the reserves had been sampled in only one year, so that the trend had been pieced together from different places. Two years later a review of the literature warned that forty per cent of insect species might be heading for extinction. It was criticised in its turn, because the authors had searched for studies containing the word “decline” and, not surprisingly, had found them. None of these objections showed that insects were thriving. What they showed was how little was known.",
+        "A larger synthesis followed in 2020, drawing on long-term surveys from almost 1,700 sites. The picture was uneven. Insects living on land were found to be falling by something like nine per cent a decade, a far gentler slope than the one at Krefeld, though still a serious matter when continued over a human lifetime. Freshwater insects, such as mayflies, had by contrast become more numerous, probably because many rivers are cleaner than they were. And some places defied the trend altogether. The surveys came overwhelmingly from Europe and North America; for the tropics, where most of the world's insects live, there was almost nothing.",
+        "No single culprit has been identified, and it is likely that several are acting together. The conversion of flowery meadows into intensively managed fields removes food and shelter at a stroke. Insecticides kill directly, while weedkillers do so at one remove, by destroying the plants on which caterpillars feed. Street lamps lure moths from the hedges and leave them exhausted. A warming climate allows some species to spread towards the poles but strands others on mountain tops, with nowhere left to climb. Which of these matters most varies from place to place and from one group of insects to the next, so that a remedy which rescues bumblebees may do nothing at all for beetles.",
+        "Why should anyone mind? Most flowering plants depend on animals, chiefly insects, to carry their pollen. Less celebrated services are no less important. When European settlers took cattle to Australia, the native beetles, which were adapted to the small, dry droppings of marsupials, ignored what the newcomers left behind. Cow dung lay on the ground for months, smothering the pasture and allowing flies to breed in enormous numbers, until in the 1960s scientists began to import beetles from Africa and Europe that would bury it. Insects, moreover, are food for bats, for freshwater fish and for the young of most songbirds. In one respect, however, they are better placed than the large mammals that dominate conservation appeals. They breed so fast that, given half a chance, their populations can bounce back within a few seasons.",
+        "That capacity is the best reason for acting before every question has been settled. Strips of wild flowers along the edges of fields, roadside verges left unmown and lamps that shine only downwards cost comparatively little, and have been shown to help locally. Monitoring, too, is being transformed. Microphones can identify certain species by the sound of their wings, cameras photograph moths by night while software names them, and traces of genetic material in a single jar can reveal the presence of hundreds of species. None of this makes the old traps redundant, since their great virtue is that this year's catch can be set beside that of thirty years ago. Perhaps the real lesson of Krefeld is that the most valuable instrument was patience. A few enthusiasts went on weighing bottles of flies, summer after summer, long before anyone had thought of asking them for the results."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "In the past, less was spent on monitoring butterflies than on monitoring flies and beetles.", "key": "FALSE", "ex": "Dana pemantauan justru mengalir ke burung, mamalia, dan kupu-kupu, bukan ke lalat dan kumbang.", "ev": "went to birds, mammals and butterflies, of which the public is fond, and not to flies and beetles" },
+            { "q": "The Krefeld society used the same type of trap throughout its study.", "key": "TRUE", "ex": "Para anggota sengaja tidak pernah mengubah rancangan perangkap.", "ev": "They had been careful never to vary the design of the traps" },
+            { "q": "The losses at Krefeld were mainly caused by changes inside the reserves.", "key": "FALSE", "ex": "Perubahan cuaca dan vegetasi di dalam cagar hanya menjelaskan sebagian kecil penurunan.", "ev": "Changes in weather and vegetation within the reserves accounted for only a small part of the loss" },
+            { "q": "The authors of the review that followed two years later have since revised their conclusions.", "key": "NOT GIVEN", "ex": "Teks menyebut kritik terhadap metode mereka, tetapi tidak mengatakan apakah mereka merevisi kesimpulannya.", "ev": "It was criticised in its turn, because the authors had searched for studies containing the word “decline”" },
+            { "q": "The 2020 synthesis found that land insects were declining as fast as those at Krefeld.", "key": "FALSE", "ex": "Penurunan sekitar sembilan persen per dekade jauh lebih landai daripada di Krefeld.", "ev": "falling by something like nine per cent a decade, a far gentler slope than the one at Krefeld" },
+            { "q": "Improved water quality may explain the increase in some insects.", "key": "TRUE", "ex": "Serangga air tawar bertambah, kemungkinan karena sungai lebih bersih daripada dulu.", "ev": "had by contrast become more numerous, probably because many rivers are cleaner than they were" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Causes and effects of insect decline",
+          "limit": 1,
+          "items": [
+            { "q": "Weedkillers have an indirect effect because they remove plants eaten by ____", "key": "caterpillars", "ex": "Herbisida memusnahkan tumbuhan yang menjadi makanan ulat.", "ev": "by destroying the plants on which caterpillars feed" },
+            { "q": "Artificial light attracts and tires ____", "key": "moths", "ex": "Lampu jalan memikat ngengat dari pagar tanaman dan membuatnya kelelahan.", "ev": "Street lamps lure moths from the hedges and leave them exhausted." },
+            { "q": "In Australia, native beetles failed to deal with the ____ of imported cattle", "key": "dung", "ex": "Kumbang asli terbiasa dengan kotoran marsupial dan mengabaikan kotoran sapi (cow dung).", "ev": "Cow dung lay on the ground for months" },
+            { "q": "As a result, grassland was damaged and ____ multiplied", "key": "flies", "ex": "Kotoran yang menumpuk menutupi padang rumput dan menjadi tempat lalat berkembang biak.", "ev": "smothering the pasture and allowing flies to breed in enormous numbers" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What advantage do insects have over large mammals, according to the writer?", "options": [["A", "They can adapt to almost any habitat."], ["B", "They receive more support from the public."], ["C", "They are able to recover quickly."], ["D", "They are less affected by climate change."]], "key": "C", "ex": "Serangga berkembang biak begitu cepat sehingga populasinya dapat pulih dalam beberapa musim.", "ev": "They breed so fast that, given half a chance, their populations can bounce back within a few seasons." },
+            { "q": "Why does the writer think that the old traps should still be used?", "options": [["A", "They allow comparison with earlier records."], ["B", "They are cheaper than electronic equipment."], ["C", "They capture a wider range of species."], ["D", "They cause less harm to insects."]], "key": "A", "ex": "Keunggulan perangkap lama adalah hasil tahun ini dapat dibandingkan dengan tiga puluh tahun lalu. Biaya dan jangkauan spesies tidak dibandingkan demikian.", "ev": "their great virtue is that this year's catch can be set beside that of thirty years ago" },
+            { "q": "What does the writer admire most about the Krefeld society?", "options": [["A", "the originality of its equipment"], ["B", "its willingness to work with professionals"], ["C", "its success in attracting public attention"], ["D", "its persistence when nobody was interested"]], "key": "D", "ex": "Penulis memuji kesabaran: mereka terus menimbang lalat jauh sebelum ada yang meminta hasilnya.", "ev": "the most valuable instrument was patience ... long before anyone had thought of asking them for the results" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lines on the Land",
+      "topic": "government-law",
+      "paragraphs": [
+        "Most maps invite the eye to travel. A cadastral map does not. It shows no hills, offers no advice to the walker and is, to anyone but an owner or an official, exceedingly dull: a web of thin lines with a number in each of the spaces. Its subject is not the land itself but the relationship between land and people. Each number leads to a register in which the area of the plot, the name of its holder and often its value are set down. From these modest materials states have built systems of taxation, banks have obtained security for their loans, and neighbours have found something to quarrel over. Few documents have done more to shape the countryside, or have attracted so little notice.",
+        "The desire to write down who holds what is as old as administration. Boundary stones carved in Babylonia more than three thousand years ago announce grants of land, and call down curses on anyone who moves them. In Egypt officials measured fields with ropes, so that dues could be reduced when the Nile had carried part of a holding away. The Romans went further. At Orange, in the south of France, fragments survive of huge marble plans, once displayed on a wall, which divided the surrounding territory into a grid of squares and recorded the payments due on them. With the collapse of the empire in the West the practice lapsed, and for a thousand years written descriptions, running from the old oak to the stream, did the work of drawings.",
+        "The modern cadastral map is generally traced to Milan. In 1718 its Austrian rulers, who needed revenue, ordered a survey of the entire duchy. The surveyors worked in the open with a drawing board mounted on three legs, so that every field was plotted on the spot and to a uniform scale. Each plot was then valued according to the yield that might reasonably be expected of it, and not the quantity actually harvested. The distinction proved a shrewd one. An owner who drained a marsh or planted mulberry trees kept the whole of the gain, while one who let good soil lie idle paid as though he had not. The nobility, whose estates had long been taxed lightly or not at all, fought the project for decades, and it did not come into force until 1760.",
+        "Napoleon wanted the same for France, and in 1807 a survey was begun of some hundred million plots. The task was not completed until the middle of the century, long after its originator had fallen from power. Its purpose was strictly fiscal. In law, the maps showed who should pay, and were no proof of who owned. Ordinary people, however, saw no reason to respect the distinction. Villagers carried copies to court, judges consulted them when boundaries were in dispute, and sheets that had been drawn in order to share out a tax gradually acquired an authority that their makers had never meant them to have.",
+        "What a map omits may matter as much as what it contains. The surveyors who accompanied European empires overseas went looking for owners: one plot, one name. What they often encountered was more intricate. One family might have the right to plant a field, a second to graze its animals there after the harvest, and a third to gather fruit from the trees at any season. The political scientist James Scott has described how states simplify arrangements of this kind in order to make society “legible” to officials, who cannot administer what they cannot read. The person whose name went into the register acquired everything. The others, whose entitlements had been perfectly well understood by their neighbours, discovered that on paper they had none.",
+        "A different weakness troubled the settlers of South Australia. In order to sell a property, one had to produce an unbroken chain of deeds reaching back to the first grant, and a single missing paper could wreck the sale. In 1858 a politician named Robert Torrens secured a law under which the register ceased to be a mere record of ownership and became the ownership itself. Whoever was named in it was the owner; the state guaranteed the fact, and compensated those who lost by its mistakes. The system was cheap and quick, and was imitated in many parts of the world. It had nothing to offer, however, to the Aboriginal people from whom the land had been taken, and whose absence from the register was now guaranteed with equal firmness.",
+        "Today a drone can photograph in a morning what would once have occupied a team for a season. In Rwanda, in the years up to 2013, some ten million plots were registered with the aid of pictures taken from the air, on which villagers pointed out their own boundaries in the presence of their neighbours, and the names of wives were entered beside those of husbands. The cost per plot was a small fraction of that of a conventional survey. Yet technology deals only with the easier part of the problem. A register begins to decay on the day it is finished. People die, sell up or divide their fields among their children, and unless each change is reported, the map soon describes a country that no longer exists. Where the fee is high or the office distant, many do not trouble to report it. The line on the paper is precise. Keeping it true has always been a matter of persuading people that it is worth their while."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "A record that took on an unintended role"], ["ii", "Rights that were lost through simplification"], ["iii", "How natural features are shown on maps"], ["iv", "A tax that favoured improvement"], ["v", "Rapid progress and a lasting difficulty"], ["vi", "The register becomes the proof"], ["vii", "Ancient ways of recording holdings"], ["viii", "The training of surveyors"], ["ix", "An unexciting document with great influence"]],
+          "items": [
+            { "q": "Paragraph A", "key": "ix", "ex": "Peta kadaster digambarkan sangat membosankan, tetapi sangat memengaruhi pajak, bank, dan pedesaan. Judul iii salah karena peta ini tidak menampilkan bukit.", "ev": "Few documents have done more to shape the countryside, or have attracted so little notice." },
+            { "q": "Paragraph B", "key": "vii", "ex": "Paragraf B membahas Babilonia, Mesir, dan Romawi.", "ev": "The desire to write down who holds what is as old as administration." },
+            { "q": "Paragraph C", "key": "iv", "ex": "Pajak Milan dihitung dari hasil yang diharapkan, sehingga pemilik yang memperbaiki lahan menikmati seluruh keuntungannya.", "ev": "An owner who drained a marsh or planted mulberry trees kept the whole of the gain" },
+            { "q": "Paragraph D", "key": "i", "ex": "Peta Prancis dibuat untuk pajak, tetapi lambat laun dipakai sebagai bukti kepemilikan di pengadilan.", "ev": "gradually acquired an authority that their makers had never meant them to have" },
+            { "q": "Paragraph E", "key": "ii", "ex": "Hak beberapa keluarga atas satu lahan hilang karena register hanya mencatat satu nama.", "ev": "discovered that on paper they had none" },
+            { "q": "Paragraph F", "key": "vi", "ex": "Dengan hukum Torrens, register bukan lagi catatan kepemilikan melainkan kepemilikan itu sendiri.", "ev": "the register ceased to be a mere record of ownership and became the ownership itself" },
+            { "q": "Paragraph G", "key": "v", "ex": "Drone dan foto udara mempercepat pendaftaran, tetapi masalah memutakhirkan register tetap ada.", "ev": "Yet technology deals only with the easier part of the problem." }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Mapping land in Milan and France",
+          "limit": 1,
+          "items": [
+            { "q": "In the Milanese survey, plots were drawn in the fields themselves, on a ____ supported by three legs.", "key": "board", "ex": "Para juru ukur bekerja di lapangan dengan papan gambar berkaki tiga.", "ev": "The surveyors worked in the open with a drawing board mounted on three legs" },
+            { "q": "The value of a plot depended on its expected ____ rather than on what it really produced.", "key": "yield", "ex": "Nilai lahan ditentukan oleh hasil yang wajar diharapkan, bukan jumlah panen sebenarnya.", "ev": "Each plot was then valued according to the yield that might reasonably be expected of it" },
+            { "q": "The introduction of the scheme was delayed by opposition from the ____.", "key": "nobility", "ex": "Kaum bangsawan yang selama itu hampir bebas pajak melawan proyek ini selama puluhan tahun.", "ev": "The nobility, whose estates had long been taxed lightly or not at all, fought the project for decades" },
+            { "q": "In France, courts began to use the tax maps to settle disagreements about ____.", "key": "boundaries", "ex": "Hakim memeriksa peta pajak ketika batas tanah dipersengketakan.", "ev": "judges consulted them when boundaries were in dispute" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The writer describes the uses of a single field in Paragraph E in order to show that", "options": [["A", "local people did not understand their own customs."], ["B", "land in the colonies was used inefficiently."], ["C", "colonial surveyors were dishonest."], ["D", "several people could have valid claims to the same place."]], "key": "D", "ex": "Tiga keluarga memegang hak berbeda atas ladang yang sama. Tetangga justru memahami hak itu dengan baik, jadi A salah.", "ev": "One family might have the right to plant a field, a second to graze its animals there after the harvest, and a third to gather fruit" },
+            { "q": "According to the final paragraph, what is the greatest challenge for modern land registers?", "options": [["A", "the high price of aerial photography"], ["B", "getting people to report changes"], ["C", "disagreements between husbands and wives"], ["D", "a shortage of trained staff"]], "key": "B", "ex": "Register cepat usang kecuali perubahan dilaporkan, dan orang harus diyakinkan bahwa melapor itu berguna. Biaya foto udara justru rendah.", "ev": "unless each change is reported, the map soon describes a country that no longer exists" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Can Creativity Be Taught?",
+      "topic": "education",
+      "paragraphs": [
+        "Governments want it, employers advertise for it, and a small industry of consultants undertakes to supply it in an afternoon. Creativity has become the one quality that nobody admits to opposing. It is odd, then, that two flatly contradictory beliefs about it should live side by side. The first, inherited from the Romantic poets, holds that it is a gift, which lessons can only spoil. The second, inherited from management, holds that it is a skill like typing, which anybody may acquire with the right exercises. I want to suggest that each of these is half true, and that most of our disappointments come from failing to ask which half.",
+        "The second belief has an origin that can be dated. In 1950 the psychologist Joy Paul Guilford used an address to the American Psychological Association to reproach his colleagues for neglecting the subject. Intelligence tests, he argued, rewarded the ability to converge on a single right answer and ignored the ability to diverge, to produce many possible answers to an open question. Ellis Paul Torrance turned this insight into a set of tests (how many uses can you think of for a tin can?) and followed the children who had taken them into adult life, claiming that their scores foretold later achievement. The strength of the link has been disputed ever since. But the notion that creativity could be measured carried a promise with it, for what can be measured can perhaps be raised.",
+        "And raised it can be. A review of seventy studies, published in 2004, found that well-designed programmes did improve performance, above all when they taught definite ways of handling a problem instead of urging people to relax and let the imagination roam. This is encouraging, as far as it goes. But what was measured at the end of a programme was, in many cases, performance on tests much like the exercises that had filled it. Someone who has practised thinking of uses for a tin can will think of more uses for a brick. Whether she will compose a better song, or design a better bridge, is another matter.",
+        "Here the work of John Baer is instructive. When he trained children in skills connected with poetry, he found that their poems improved, but that the stories they wrote benefited much less. Creativity, on his account, is not a single fluid that can be poured from one vessel into another. It is closer to a surname shared by a number of distinct abilities, each rooted in a craft of its own. If he is right, and I believe he is, then the all-purpose creativity course, offered alike to nurses, engineers and accountants, rests on a mistake, and the money would be better spent on teaching nursing, engineering and accountancy with more imagination.",
+        "Robert Weisberg pushes the argument further. Look into the notebooks of celebrated innovators, he says, and you will find no flashes of lightning, only ordinary thinking, such as analogy, trial and correction, applied by people who know an enormous amount. Picasso's Guernica, for which the sketches survive, grew out of images that he had used before. The popular idea that knowledge imprisons the mind thus has matters back to front. It is the beginner whose ideas are predictable, because the beginner does not know what has already been done. Schools that cut back on content in order to make room for creativity are sawing off the branch on which it grows. Yet knowledge alone is not enough, as anyone will confirm who has sat through a lecture by a learned bore.",
+        "What is it, then, that turns knowledge to account? Motive, for one thing. Teresa Amabile asked a number of practising writers to compose short poems. Some had first been made to reflect on the external reasons for writing, such as money and approval, and their work was afterwards rated less creative by independent judges than that of colleagues who had been thinking about the pleasures of the craft. If a few minutes' thought about rewards could have a measurable effect, one wonders what twelve years of marks and prizes may do. I do not conclude that assessment should be abolished. But a school that grades every sketch will teach its pupils, quite efficiently, not to sketch.",
+        "There is also the awkward question of who is to judge. Mihaly Csikszentmihalyi insisted that creativity is not located inside a person's head at all. It occurs when somebody alters a domain, such as painting or physics, and when the gatekeepers of that domain, its critics, editors and professors, accept the alteration. On this view a neglected genius is a contradiction in terms, until the day when the neglect comes to an end. That strikes me as too tidy, given that the gatekeepers of the past shut out whole sections of humanity on grounds that had nothing to do with merit. But it contains a practical hint. Learning to be creative includes learning how to persuade, where to find honest critics and how to survive rejection, and none of these features in the consultant's afternoon.",
+        "Can it be taught, then? Not as a subject, with a textbook and an hour on Thursdays. What can be taught is a craft, thoroughly, by people who leave room in it: who set problems to which they do not know the answer, allow time for bad first attempts, and let their pupils see some of their own. The talents that children bring to this will differ, and no method will make them equal. The same is true of running, and nobody infers that it is useless to coach runners. The Romantics were right that the spark cannot be scheduled. They were wrong to suppose that it falls at random from the sky. It falls, far more often than chance would allow, on those who have spent years gathering wood."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What is the writer's attitude to the two beliefs described in the first paragraph?", "options": [["A", "The first is more harmful than the second."], ["B", "Each of them contains part of the truth."], ["C", "Neither of them is held by experts."], ["D", "The second has replaced the first."]], "key": "B", "ex": "Penulis menyatakan masing-masing setengah benar. Kedua keyakinan itu hidup berdampingan, sehingga D salah.", "ev": "I want to suggest that each of these is half true" },
+            { "q": "What reservation does the writer express about the training programmes in the third paragraph?", "options": [["A", "They encourage people to be too relaxed."], ["B", "They are too expensive for most organisations."], ["C", "They have not been studied systematically."], ["D", "Their benefits may not extend to other kinds of task."]], "key": "D", "ex": "Peserta diuji dengan soal yang mirip latihannya, jadi belum tentu mereka bisa menggubah lagu atau merancang jembatan lebih baik.", "ev": "Whether she will compose a better song, or design a better bridge, is another matter." },
+            { "q": "The writer thinks that money now spent on general creativity courses should be used to", "options": [["A", "make the teaching of particular subjects more inventive."], ["B", "train children to write poetry."], ["C", "carry out further research into creative abilities."], ["D", "give professional people a wider education."]], "key": "A", "ex": "Penulis lebih memilih keperawatan, teknik, dan akuntansi diajarkan dengan lebih imajinatif.", "ev": "the money would be better spent on teaching nursing, engineering and accountancy with more imagination" },
+            { "q": "Why does the writer mention Picasso's Guernica?", "options": [["A", "to show that artists rarely keep their sketches"], ["B", "to give an example of sudden inspiration"], ["C", "to show that original work develops from existing material"], ["D", "to suggest that knowledge can limit an artist"]], "key": "C", "ex": "Lukisan itu tumbuh dari citra yang pernah dipakai sebelumnya, mendukung gagasan bahwa inovasi berasal dari pemikiran biasa dan pengetahuan, bukan ilham mendadak.", "ev": "grew out of images that he had used before" },
+            { "q": "The writer refers to running in the final paragraph in order to argue that", "options": [["A", "physical and mental skills are learned differently."], ["B", "unequal talent is no reason to give up teaching."], ["C", "children should be free to choose their activities."], ["D", "competition helps people to improve."]], "key": "B", "ex": "Bakat berbeda-beda dalam lari, tetapi tidak ada yang menyimpulkan bahwa melatih pelari itu sia-sia.", "ev": "The same is true of running, and nobody infers that it is useless to coach runners." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of psychologists below. Match each statement with the correct psychologist, A–F.",
+          "options": [["A", "Joy Paul Guilford"], ["B", "Ellis Paul Torrance"], ["C", "John Baer"], ["D", "Robert Weisberg"], ["E", "Teresa Amabile"], ["F", "Mihaly Csikszentmihalyi"]],
+          "items": [
+            { "q": "New work can be called creative only once it has been accepted by those with authority in the field.", "key": "F", "ex": "Menurut Csikszentmihalyi, kreativitas baru terjadi ketika para penjaga gerbang suatu bidang menerima perubahan itu.", "ev": "when the gatekeepers of that domain, its critics, editors and professors, accept the alteration" },
+            { "q": "Thinking about possible rewards can lower the quality of what people produce.", "key": "E", "ex": "Dalam percobaan Amabile, penulis yang memikirkan uang dan pengakuan menghasilkan puisi yang dinilai kurang kreatif.", "ev": "Some had first been made to reflect on the external reasons for writing, such as money and approval, and their work was afterwards rated less creative" },
+            { "q": "The results of tests taken in childhood can indicate success in later life.", "key": "B", "ex": "Torrance mengikuti anak-anak sampai dewasa dan mengklaim skor mereka meramalkan prestasi.", "ev": "claiming that their scores foretold later achievement" },
+            { "q": "Great innovations are the product of everyday mental processes.", "key": "D", "ex": "Weisberg menemukan pemikiran biasa seperti analogi dan coba-coba, bukan kilatan ilham.", "ev": "you will find no flashes of lightning, only ordinary thinking" },
+            { "q": "Psychology had given too little attention to creativity.", "key": "A", "ex": "Pada 1950 Guilford menegur rekan-rekannya karena mengabaikan topik ini.", "ev": "to reproach his colleagues for neglecting the subject" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Schools should teach less factual content so that pupils can become more creative.", "key": "NO", "ex": "Sekolah yang mengurangi materi diibaratkan menggergaji dahan tempat kreativitas tumbuh.", "ev": "Schools that cut back on content in order to make room for creativity are sawing off the branch on which it grows." },
+            { "q": "Marking every piece of work makes pupils less willing to experiment.", "key": "YES", "ex": "Sekolah yang menilai setiap sketsa akan mengajari murid untuk tidak membuat sketsa.", "ev": "a school that grades every sketch will teach its pupils, quite efficiently, not to sketch" },
+            { "q": "Professors are better judges of new work than critics and editors are.", "key": "NOT GIVEN", "ex": "Ketiganya hanya disebut bersama sebagai penjaga gerbang; penulis tidak membandingkan mutu penilaian mereka.", "ev": "the gatekeepers of that domain, its critics, editors and professors, accept the alteration" },
+            { "q": "It is useful for pupils to see that their teachers also produce unsuccessful work.", "key": "YES", "ex": "Guru yang baik membiarkan murid melihat sebagian percobaan pertama mereka sendiri yang buruk.", "ev": "allow time for bad first attempts, and let their pupils see some of their own" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Land use in one region",
+      "prompt": "The three pie charts below show how land was used in a particular region in 1960, 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "pie",
+        "title": "Land use in the region, 1960, 1990 and 2020",
+        "unit": "%",
+        "charts": [
+          { "title": "1960", "slices": [["Farmland", 52], ["Forest", 28], ["Built-up areas", 8], ["Water and wetland", 7], ["Other", 5]] },
+          { "title": "1990", "slices": [["Farmland", 44], ["Forest", 22], ["Built-up areas", 19], ["Water and wetland", 6], ["Other", 9]] },
+          { "title": "2020", "slices": [["Farmland", 34], ["Forest", 26], ["Built-up areas", 27], ["Water and wetland", 6], ["Other", 7]] }
+        ]
+      },
+      "sampleAnswer": "The three pie charts illustrate how the land in one region was divided between different uses in 1960, 1990 and 2020.\n\nOverall, farming occupied the largest share of the land throughout, but its dominance weakened steadily as towns and other built-up areas expanded. By the end of the period, the three main categories were far closer in size than they had been at the beginning.\n\nIn 1960 just over half of the region, 52%, was farmland, and a further 28% was covered by forest. Built-up areas accounted for a mere 8%, only slightly more than water and wetland. Over the next thirty years the proportion of farmland fell to 44%, while that of built-up land more than doubled, to 19%.\n\nBoth trends continued after 1990, so that by 2020 farmland had dropped to 34% and built-up areas had risen to 27%, more than three times their original share. Forest followed a different course: having shrunk to 22% in 1990, it recovered to 26%, although this left it marginally behind built-up land for the first time.\n\nWater and wetland hardly changed, at 6% or 7%, whereas other uses peaked at 9% in 1990.",
+      "sampleNotes": "Task Achievement: gambaran umum menyoroti pergeseran utama (lahan tani turun, kawasan terbangun naik, tiga kategori makin seimbang) dan semua angka sesuai diagram. Coherence: detail diurutkan menurut waktu, lalu kategori yang polanya berbeda dibahas tersendiri. Lexical Resource: occupied, accounted for a mere 8%, followed a different course, marginally. Grammar: participle clause (having shrunk), past perfect, dan perbandingan kelipatan dipakai tepat."
+    },
+    "task2": {
+      "title": "The gap between rich and poor",
+      "essayType": "two-part question",
+      "prompt": "In many countries, the difference in wealth between the richest people and the rest of society is becoming greater.\n\nWhy is this happening? What can be done to reduce the gap?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In much of the world, a small group of people has pulled steadily away from everybody else. This essay will argue that the trend stems chiefly from the way in which property and technology reward those who already have an advantage, and that taxation and education are the most promising responses.\n\nThe first cause is that wealth tends to feed on itself. A family that owns several flats or a portfolio of shares receives an income without working for it, and can use that income to buy more. A family that rents, by contrast, sees much of its salary disappear every month and has little left to invest. When house prices rise faster than wages, as they have in many large cities, the two households drift further apart each year, however hard the second one works.\n\nTechnology has reinforced this pattern. Software can be sold to millions of customers at almost no extra cost, so its owners may become enormously rich while employing relatively few people. At the same time, automation has removed many of the secure, moderately paid jobs in factories and offices that once supported a comfortable life without a degree.\n\nWhat can be done? To begin with, governments could shift some of the tax burden from work to wealth, for instance by taxing large inheritances and closing the loopholes that allow fortunes to be moved abroad. Since capital crosses borders easily, this will succeed only if countries act together. The revenue should then be spent where it widens opportunity most, namely on nurseries, good schools in poor districts and affordable housing.\n\nIn conclusion, inequality grows because advantages accumulate, and it will not correct itself. Fairer taxes and early investment in children cannot make everyone equally rich, but they can ensure that a person's prospects depend less on who their parents were.",
+      "sampleNotes": "Task Response: kedua pertanyaan dijawab penuh dan solusi terhubung langsung dengan sebab yang diuraikan. Coherence: kemajuan gagasan jelas (sebab 1, sebab 2, solusi) dengan pertanyaan retoris sebagai jembatan. Lexical Resource: wealth tends to feed on itself, portfolio of shares, tax burden, loopholes menunjukkan kolokasi yang luas dan tepat. Grammar: struktur beragam, termasuk klausa however hard dan pengandaian bersyarat only if, hampir tanpa kesalahan."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Colours", "questions": ["Is there a colour that you especially like to wear?", "What colours have you chosen for your room?", "Did you have a favourite colour when you were a child?", "Do colours affect your mood?"] },
+        { "topic": "Insects", "questions": ["Are there many insects where you live?", "Were you interested in insects as a child?", "Is there an insect that you really dislike?", "Do people in your country eat insects or honey?"] },
+        { "topic": "Making things", "questions": ["Do you enjoy making things with your hands?", "What was the last thing you made?", "Did you have art lessons at school?", "Would you rather receive a handmade present or one from a shop?"] }
+      ],
+      "modelAnswer": "Do colours affect your mood? — I'd like to say no, because it sounds a bit mystical, but I painted my study dark green last year and I do seem to settle down more quickly in there. It might simply be that I tidied up before I painted it, mind you.\n\nIs there an insect that you really dislike? — Mosquitoes, without question. It isn't the bite so much as the whining noise at three in the morning. I've been known to get up, switch all the lights on and hunt a single mosquito for half an hour, and I usually lose.\n\nWhat was the last thing you made? — A bookshelf, if you're feeling generous. It leans slightly to the left. A friend who's a proper carpenter looked at it for a long time and then said it had character. Still, it's held up a whole row of dictionaries since March, so I'm rather proud of it."
+    },
+    "part2": {
+      "promptText": "Describe a clever idea that you had or that someone you know had.",
+      "points": ["what the idea was", "who had it, and in what situation", "what happened as a result", "and explain why you think it was clever"],
+      "modelAnswer": "I'm going to talk about an idea that my neighbour, Mrs Hadi, had about five years ago, which changed our street more than anything the council has ever done.\n\nWe live in a row of small houses, and at the end there was a patch of ground that nobody owned, or at least nobody admitted to owning. People dumped things there. You'd see old mattresses, bags of rubbish, once an entire sink. We'd put up signs saying no dumping, somebody had written to the newspaper, and there'd even been talk of a camera. None of it made the slightest difference.\n\nMrs Hadi is in her seventies, and she used to be a primary school teacher. One Sunday she cleared a space about the size of a dining table, planted some sunflowers, and next to each one she put a stick with a child's name on it. She'd simply asked all the children in the street if they'd like a flower of their own. And that was it. That was the whole idea.\n\nWell, the dumping stopped almost overnight. The children went down there every evening to measure their sunflowers, so the parents went too, and people who'd nodded at one another for years started having actual conversations. These days there's a bench, some fruit trees and a rather fierce rota for the watering.\n\nWhat I admire about it is that everyone else had been thinking about how to keep people out, and she thought about how to bring people in. It cost practically nothing. And I think she'd understood something about human nature, which is that it's easy to throw rubbish on an empty space, but very hard to throw it on a flower that belongs to a six-year-old called Nina."
+    },
+    "part3": {
+      "topic": "Creativity and new ideas",
+      "questions": ["Do you think that some people are born more creative than others?", "In what ways can schools encourage or discourage original thinking?", "Do companies really want employees with new ideas?", "Is it better to develop ideas alone or in a group?", "Should people be able to own an idea?", "Could computers ever be described as truly creative?"],
+      "modelAnswer": "Do companies really want employees with new ideas? — They say so, certainly; you'd be hard pressed to find a job advertisement that doesn't. But I suspect that what many of them want is the results of new ideas without the inconvenience. Somebody who's always asking why we do things this way is exhausting to manage, and most of their suggestions won't work, because most suggestions don't. The firms that mean it are the ones that put up with the failures, that give people time for projects which may come to nothing. I'd judge a company by what happens to the person whose idea went wrong, rather than by the poster in the entrance hall.\n\nIs it better to develop ideas alone or in a group? — I'd say it depends on the stage you've reached. When I'm trying to come up with something in the first place, other people tend to get in the way, partly because whoever speaks first sets the direction for everyone else. But once I've got something, however rough, I need others to pull it apart. So alone first, and then together. The mistake is doing it the other way round, which is more or less what happens in the average meeting."
+    }
+  }
+}

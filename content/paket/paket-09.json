@@ -1,0 +1,410 @@
+{
+  "code": "PAKET-09",
+  "order": 9,
+  "title": "Paket 09 — Waktu, Malam, dan Perayaan",
+  "description": "Paket tryout tingkat pra-menengah: klaim asuransi mobil, festival perahu, pemilihan topik skripsi, sejarah beton, gurun di malam hari, jam dan dunia kerja, serta sifat pemalu.",
+  "tier": "PRE_INTERMEDIATE",
+  "targetBand": "5.0–5.5",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Making a car insurance claim",
+      "topic": "everyday-services",
+      "voices": { "Neil": "m", "Joanna": "f" },
+      "script": [
+        ["Neil", "Good morning, Beacon Car Insurance, claims department. You're speaking to Neil."],
+        ["Joanna", "Hello. Somebody hit my car last week, and I'd like to make a claim, please. I've never done this before."],
+        ["Neil", "I'm sorry to hear that. I hope nobody was hurt?"],
+        ["Joanna", "No, luckily. I'm fine, and so is the other driver."],
+        ["Neil", "Good. Then let's fill in the form together. Have you got your policy number? It's at the top of your certificate."],
+        ["Joanna", "Yes, just a second. It's C, K, five, five, zero, three, eight."],
+        ["Neil", "Five, five, zero, three, eight. Thank you. And your full name?"],
+        ["Joanna", "Joanna Burridge. That's B, U, double R, I, D, G, E."],
+        ["Neil", "Thank you, Ms Burridge. Now, when did the accident happen?"],
+        ["Joanna", "It was on the thirteenth of March. No, wait a minute. It was a Friday, because I'd just finished work for the week. So it was the fourteenth."],
+        ["Neil", "The fourteenth of March. And where were you at the time? On the road?"],
+        ["Joanna", "No, I was in a car park. I'd planned to go to the supermarket, but first I went to visit my aunt, who was in hospital. It happened there, in the hospital car park, just as I was leaving."],
+        ["Neil", "I see. Can you tell me in your own words what happened?"],
+        ["Joanna", "Well, I was driving very slowly towards the exit, and a grey car came backwards out of a space and hit the side of mine. The driver was very honest about it. He told me that he hadn't looked behind him, because he was trying to find his ticket."],
+        ["Neil", "His parking ticket?"],
+        ["Joanna", "Yes. He'd dropped it on the floor somewhere."],
+        ["Neil", "That's useful, thank you. And what damage is there to your car?"],
+        ["Joanna", "It isn't too terrible. I was worried about the lights, but they're all working. The mirror on the left side is broken, though, and there's a mark on the door."],
+        ["Neil", "Broken left mirror, and a mark on the door. Did anyone else see the accident?"],
+        ["Joanna", "Yes. I looked for a security guard, but there wasn't one. Then a nurse who was walking to her car came over to help. She saw everything, and she gave me her phone number."],
+        ["Neil", "Excellent. A witness always makes things easier. I'll take her number at the end. Now, let me explain what happens next. First, I need you to send us some photographs of the damage. You can just take them with your phone and email them to us."],
+        ["Joanna", "That's easy. Do you need a report from the police as well?"],
+        ["Neil", "No, not when nobody's been hurt. Then we have to talk about money. With your policy, you pay the first part of the cost yourself. For most drivers it's two hundred pounds, but you've been with us for more than five years, so you'll only pay one hundred and fifty."],
+        ["Joanna", "Oh. Even though it wasn't my fault?"],
+        ["Neil", "You pay it for now, but if the other driver's company agrees that he was responsible, you'll get it all back."],
+        ["Joanna", "That sounds fair. And where can I have the car repaired? There's a garage at the end of my street."],
+        ["Neil", "We'd prefer you to use one of ours, because we pay them directly. The nearest one to you is Weston's, in Kiln Road. That's K, I, L, N."],
+        ["Joanna", "Oh yes, I know it. It's near the river. How long will they need the car for?"],
+        ["Neil", "Probably three days. I know that can be difficult, so they'll lend you something to drive. Let me see what they've got. Hmm, all their cars are out until the end of the month, but there's a small van. Would that be all right?"],
+        ["Joanna", "A van? I've never driven one, but if it's a small one, I'm sure I can manage. My son will love it!"],
+        ["Neil", "Great. I'll ring them this afternoon, and they'll call you to arrange a day. Now, let me take that witness's phone number."],
+        ["Joanna", "Of course. I've got it here."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Beacon Car Insurance – Claim form",
+          "limit": 2,
+          "items": [
+            { "q": "Policy number: CK ____", "key": "55038", "ex": "Penelepon menyebut C, K, lalu lima, lima, nol, tiga, delapan.", "ev": "It's C, K, five, five, zero, three, eight." },
+            { "q": "Name: Joanna ____", "key": "Burridge", "ex": "Nama dieja B-U-double R-I-D-G-E. 'Double R' berarti dua huruf R.", "ev": "Joanna Burridge. That's B, U, double R, I, D, G, E." },
+            { "q": "Date of accident: ____ March", "key": "14", "alt": ["fourteenth", "14th", "fourteen"], "ex": "Ia mula-mula menyebut tanggal 13, lalu mengoreksi menjadi 14 karena kejadiannya hari Jumat.", "ev": "It was a Friday, because I'd just finished work for the week. So it was the fourteenth." },
+            { "q": "Place of accident: car park of a ____", "key": "hospital", "ex": "Kecelakaan terjadi di tempat parkir rumah sakit; supermarket baru rencana berikutnya.", "ev": "It happened there, in the hospital car park" },
+            { "q": "Cause: the other driver was looking for his ____", "key": "ticket", "alt": ["parking ticket"], "ex": "Pengemudi lain tidak menengok ke belakang karena sedang mencari tiket parkirnya.", "ev": "he was trying to find his ticket" },
+            { "q": "Damage: broken ____ on the left side and a mark on the door", "key": "mirror", "ex": "Yang pecah kaca spion kiri; semua lampu masih berfungsi.", "ev": "The mirror on the left side is broken" },
+            { "q": "Person who saw the accident: a ____", "key": "nurse", "ex": "Saksinya seorang perawat yang sedang berjalan ke mobilnya. Petugas keamanan tidak ada.", "ev": "a nurse who was walking to her car came over to help" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "What happens next",
+          "limit": 2,
+          "items": [
+            { "q": "Joanna must email some ____ of the damage", "key": "photographs", "alt": ["photos", "pictures"], "ex": "Perusahaan meminta foto kerusakan. Laporan polisi tidak diperlukan karena tidak ada yang terluka.", "ev": "I need you to send us some photographs of the damage" },
+            { "q": "Joanna will pay the first £____ of the cost", "key": "150", "ex": "Umumnya £200, tetapi karena sudah lebih dari lima tahun menjadi pelanggan, ia hanya membayar £150.", "ev": "so you'll only pay one hundred and fifty" },
+            { "q": "While her car is being repaired, Joanna can drive a small ____", "key": "van", "ex": "Semua mobil pinjaman sedang dipakai, jadi yang tersedia hanya van kecil.", "ev": "all their cars are out until the end of the month, but there's a small van" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Tarn Harbour Boat Festival",
+      "topic": "society-culture",
+      "voices": { "Presenter": "f" },
+      "script": [
+        ["Presenter", "Hello, and welcome to What's On, the programme that tells you what's happening in our area. I'm Ruth Dyer, and today I'm going to tell you about the Tarn Harbour Boat Festival, which takes place next weekend. I've been every year since I was a child, and I can promise you that it's a wonderful day out."],
+        ["Presenter", "Let me begin with a bit of history. A lot of people think that the festival was started to bring tourists to the town, and it certainly does that today. But in fact it began about sixty years ago, when a storm destroyed several fishing boats. The people of the town organised a boat race to collect money for the families who had lost them. It was such a success that they decided to do it again the following year, and it's been held every summer since then."],
+        ["Presenter", "In the past, the festival was always in August. This year, for the first time, it's been moved to June. That's not because of the weather, although we all hope for sunshine, of course. It's because the harbour walls are going to be repaired in August, and there won't be any space for visitors. The organisers say they may keep the new date if it works well."],
+        ["Presenter", "So how do you get there? Tarn Harbour is a small place, and the car parks fill up very early, so I wouldn't recommend driving. There used to be a special train, but that's stopped now. The best way to come is by bus from the centre of Milford. There's one every fifteen minutes, and it's free if you show your festival ticket. Some people like to walk along the coast path, but that takes over two hours, so you'd miss half of the fun."],
+        ["Presenter", "Now, tickets. An adult ticket costs twelve pounds for one day, and children under ten don't pay anything. You can buy tickets at the gate, but the queues can be long. If you get yours on the festival website before Thursday, you'll receive a free programme with a map in it. The price is exactly the same, so it's just a little present for people who plan ahead."],
+        ["Presenter", "And what should you bring? You won't need to carry food, because there'll be more than thirty stalls, selling everything from fish soup to pancakes. There's plenty of drinking water too. But it can be surprisingly cold beside the sea, even in summer, so don't forget to take a warm jacket. I forgot mine last year, and I was sorry about it by four o'clock."],
+        ["Presenter", "Let me finish with some of the highlights on Saturday. At ten o'clock, the festival is opened by the local school, whose band will play on the main stage. I've heard them before, and they're very good. Then at eleven thirty, there's a talk in the old lifeboat house. The speaker is a retired captain, who'll describe his forty years at sea. He's a very funny man, so get there early if you want a seat."],
+        ["Presenter", "If you like doing things with your hands, there's a workshop at one o'clock, where you can learn to make a basket from local grasses. It's for adults and older children, and all the materials are provided. The biggest event of the day starts at three. That's the famous race, and the special thing about it is that every boat has to be made of cardboard. Some of them go under the water after about ten seconds, and the crowd loves it! The best place to watch is from the bridge. And finally, at half past nine, when it's getting dark, everybody goes to the beach. There used to be fireworks, but they frightened the sea birds, so now there's a show of coloured lanterns on the water instead. It's quiet, it's beautiful, and it's my favourite moment of the whole weekend. So, I hope to see you there!"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why was the first festival held?", "options": [["A", "to help local families"], ["B", "to attract tourists"], ["C", "to celebrate the end of a storm"]], "key": "A", "ex": "Lomba perahu pertama diadakan untuk mengumpulkan uang bagi keluarga yang kehilangan perahu akibat badai. Wisatawan baru menjadi manfaat sekarang.", "ev": "to collect money for the families who had lost them" },
+            { "q": "Why has the date of the festival been changed this year?", "options": [["A", "The weather is better in June."], ["B", "Visitors asked for an earlier date."], ["C", "Building work is planned for August."]], "key": "C", "ex": "Dinding pelabuhan akan diperbaiki pada Agustus. Pembicara menegaskan alasannya bukan cuaca.", "ev": "because the harbour walls are going to be repaired in August" },
+            { "q": "How does the speaker advise people to travel to the festival?", "options": [["A", "by train"], ["B", "by bus"], ["C", "on foot"]], "key": "B", "ex": "Cara terbaik adalah bus dari pusat kota Milford. Kereta khusus sudah tidak ada dan jalan kaki memakan lebih dari dua jam.", "ev": "The best way to come is by bus from the centre of Milford." },
+            { "q": "What do people get if they buy their tickets online before Thursday?", "options": [["A", "a cheaper ticket"], ["B", "a free programme"], ["C", "a free ticket for a child"]], "key": "B", "ex": "Pembeli daring mendapat buku acara gratis; harganya tetap sama. Anak di bawah sepuluh tahun memang selalu gratis.", "ev": "you'll receive a free programme with a map in it. The price is exactly the same" },
+            { "q": "What does the speaker tell people to bring?", "options": [["A", "drinking water"], ["B", "some food"], ["C", "warm clothes"]], "key": "C", "ex": "Udara di tepi laut bisa dingin, jadi pengunjung perlu jaket hangat. Makanan dan air minum tersedia di lokasi.", "ev": "don't forget to take a warm jacket" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+          "heading": "Tarn Harbour Boat Festival – Saturday programme",
+          "limit": 1,
+          "items": [
+            { "q": "10.00 – Main stage – music by a ____ band", "key": "school", "ex": "Festival dibuka oleh band dari sekolah setempat.", "ev": "the festival is opened by the local school, whose band will play on the main stage" },
+            { "q": "11.30 – Lifeboat house – talk by a retired ____", "key": "captain", "ex": "Pembicaranya seorang kapten pensiunan yang bercerita tentang 40 tahun di laut.", "ev": "The speaker is a retired captain" },
+            { "q": "1.00 – Workshop – how to make a ____", "key": "basket", "ex": "Peserta belajar membuat keranjang dari rumput setempat.", "ev": "where you can learn to make a basket from local grasses" },
+            { "q": "3.00 – Race for boats made of ____ – best view from the bridge", "key": "cardboard", "ex": "Semua perahu dalam lomba harus dibuat dari kardus.", "ev": "every boat has to be made of cardboard" },
+            { "q": "9.30 – Beach – show of coloured ____", "key": "lanterns", "ex": "Kembang api diganti pertunjukan lentera berwarna karena burung laut ketakutan.", "ev": "now there's a show of coloured lanterns on the water instead" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Choosing a dissertation topic",
+      "topic": "academic-discussion",
+      "voices": { "Tutor": "f", "Amir": "m" },
+      "script": [
+        ["Tutor", "Come in, Amir. Have a seat. You wanted to talk about your dissertation, didn't you?"],
+        ["Amir", "Yes, thank you, Doctor Collins. I've got a list of five ideas, but I can't decide which one to choose. They're all about cities and the way people use them."],
+        ["Tutor", "Well, that's a good start for a geography student. Let's go through them one by one, and I'll tell you what I think."],
+        ["Amir", "OK. The first one is how cities have changed since the year two thousand."],
+        ["Tutor", "Hmm. Which cities? And which changes? You could write ten books about that. A dissertation is only ten thousand words, so you need something much smaller."],
+        ["Amir", "Yes, I was afraid you'd say that. My second idea is about street markets. I'd like to find out why some markets are still popular when there are so many supermarkets."],
+        ["Tutor", "Now, that's a nice question. There are three markets near here, so you could go and talk to people. You'd have plenty of time to do it, and it's something I'd enjoy reading."],
+        ["Amir", "Great. I'll put a star next to that one. The third is about house prices near the new airport."],
+        ["Tutor", "It's an important subject, but I'm not sure that you could get the figures. The companies that sell the houses don't like to give them to students. Somebody tried two years ago, and he had to give up."],
+        ["Amir", "Oh, I didn't know that. The fourth one is about cycling in Copenhagen."],
+        ["Tutor", "Copenhagen! Everybody writes about cycling in Copenhagen. There are hundreds of articles already, and it would be very hard for you to say anything new."],
+        ["Amir", "That's true. I found lots of them in the library. And the last one's about how people use parks in winter. I thought I could compare a park in Norway with one here."],
+        ["Tutor", "I like the idea, but think about the cost. You'd have to fly to Norway at least twice and stay in a hotel, and the department can't help with that, I'm afraid."],
+        ["Amir", "No, I couldn't pay for it myself. So it looks as if the street markets are the winner."],
+        ["Tutor", "I think so too. But why does the subject interest you? You should have a personal reason, because you're going to spend six months on it."],
+        ["Amir", "Well, my grandparents had a vegetable stall when I was small. I've never worked on one, but I used to sit under the table and listen to the customers. I noticed that they didn't only come to buy things. They came to chat."],
+        ["Tutor", "That's lovely. And it's also a good research question. Are markets important because of the prices, or because people meet there? Now, how would you collect your information?"],
+        ["Amir", "I was thinking of an online questionnaire. It would be quick, and I could get hundreds of answers."],
+        ["Tutor", "You could, but a lot of market customers are older, and they might not answer it. I'd suggest that you interview people face to face. Twenty good interviews would be enough."],
+        ["Amir", "All right, I'll do that. I could also count the number of visitors."],
+        ["Tutor", "You could, but leave that for later, if you have time. What are you most worried about?"],
+        ["Amir", "Not the reading. I enjoy that. And I've got a good plan for my time. It's the writing, really. In my last essay, you said that my ideas were good, but that they weren't in a clear order."],
+        ["Tutor", "Yes, I remember. But you can learn to do that. The university has a writing centre, and they run a short course in October. I'd really advise you to go to it."],
+        ["Amir", "I will. Is there a book that I should read first?"],
+        ["Tutor", "I'll send you a list next week. Before that, I'd like you to do one small thing. Go to one of the markets this Saturday, just look around, and write down what you see. One page is enough."],
+        ["Amir", "Not the whole plan, then?"],
+        ["Tutor", "No, no. The plan can wait until November. Bring me your page, and we'll talk about it on Tuesday."],
+        ["Amir", "That sounds like fun. Thank you very much, Doctor Collins."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What does the tutor say about each of Amir's ideas? Choose the correct letter, A–G.",
+          "options": [["A", "It would be too expensive."], ["B", "It is not connected with his course."], ["C", "The subject is too large."], ["D", "It would be difficult to get the information."], ["E", "It is a good and practical idea."], ["F", "Too much has been written about it."], ["G", "It could be dangerous."]],
+          "items": [
+            { "q": "changes in cities since 2000", "key": "C", "ex": "Menurut dosen, topik itu cukup untuk sepuluh buku; skripsi perlu topik yang jauh lebih kecil.", "ev": "You could write ten books about that. ... you need something much smaller" },
+            { "q": "street markets", "key": "E", "ex": "Ada tiga pasar di dekat kampus dan waktunya cukup, jadi topik ini menarik sekaligus dapat dikerjakan.", "ev": "Now, that's a nice question. ... You'd have plenty of time to do it" },
+            { "q": "house prices near the airport", "key": "D", "ex": "Perusahaan penjual rumah tidak suka memberikan data harga kepada mahasiswa.", "ev": "I'm not sure that you could get the figures" },
+            { "q": "cycling in Copenhagen", "key": "F", "ex": "Sudah ada ratusan artikel sehingga sulit menyampaikan hal baru.", "ev": "There are hundreds of articles already" },
+            { "q": "parks in winter", "key": "A", "ex": "Amir harus terbang ke Norwegia dan menginap di hotel tanpa bantuan dana jurusan.", "ev": "I like the idea, but think about the cost." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why is Amir interested in markets?", "options": [["A", "He has a job at one."], ["B", "People in his family worked at one."], ["C", "He buys his vegetables at one."]], "key": "B", "ex": "Kakek dan neneknya dulu punya lapak sayur. Amir sendiri tidak pernah bekerja di sana.", "ev": "my grandparents had a vegetable stall when I was small" },
+            { "q": "How will Amir collect information for his dissertation?", "options": [["A", "by interviewing people"], ["B", "by using an online questionnaire"], ["C", "by watching films of the markets"]], "key": "A", "ex": "Dosen menyarankan wawancara tatap muka karena pelanggan lanjut usia mungkin tidak mengisi angket daring, dan Amir setuju.", "ev": "I'd suggest that you interview people face to face. ... All right, I'll do that." },
+            { "q": "What is Amir most worried about?", "options": [["A", "finding enough time"], ["B", "reading difficult books"], ["C", "organising his ideas in writing"]], "key": "C", "ex": "Ia khawatir soal menulis karena gagasan dalam esainya tidak tersusun jelas. Membaca ia nikmati dan waktu sudah direncanakan.", "ev": "you said that my ideas were good, but that they weren't in a clear order" },
+            { "q": "What does the tutor recommend that Amir should do in October?", "options": [["A", "join a course"], ["B", "finish his plan"], ["C", "read all the books on a list"]], "key": "A", "ex": "Dosen menganjurkan kursus singkat di pusat penulisan pada bulan Oktober. Rencana baru diperlukan pada November.", "ev": "they run a short course in October. I'd really advise you to go to it." },
+            { "q": "What does Amir have to do before the next meeting?", "options": [["A", "write a plan of the dissertation"], ["B", "visit a market and make notes"], ["C", "talk to some market workers"]], "key": "B", "ex": "Ia diminta pergi ke pasar hari Sabtu dan mencatat apa yang dilihat sepanjang satu halaman, bukan mewawancarai pedagang.", "ev": "Go to one of the markets this Saturday, just look around, and write down what you see." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The history of concrete",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. Today's lecture is about a material that you've probably walked on, sat on and slept under in the last twenty-four hours: concrete. After water, it's the substance that human beings use most. Yet we hardly ever think about it. So let me tell you where it came from."],
+        ["Lecturer", "First, what is concrete? People often use the words cement and concrete as if they were the same thing, but they aren't. Cement is a grey powder, and it's only one part of concrete. If you mix cement with water, sand and small stones, you get concrete. The cement works like glue. And here's something that surprises many students. Concrete doesn't get hard because it dries. It gets hard because the cement and the water react together to form tiny crystals. That's why concrete can even become hard under the sea."],
+        ["Lecturer", "The first people to use concrete on a really large scale were the Romans, about two thousand years ago. They mixed lime with volcanic ash, which they found near the Bay of Naples. This gave them a very strong material, and they used it for harbours, baths and temples. The most famous example is the Pantheon in Rome. Its roof is a huge dome, forty-three metres across, and it's still in very good condition today. How did they stop such a heavy roof from falling down? They were clever. Near the bottom they used heavy stones in the concrete, but near the top they used pumice, a volcanic stone that's so light it can float on water. And right in the centre they left a round hole, which made the roof lighter still and also let in the sun."],
+        ["Lecturer", "After the Roman Empire ended, most of this knowledge was lost in Europe. For more than a thousand years, builders used mainly wood, brick and stone. The story starts again in the seventeen fifties, when an English engineer called John Smeaton was asked to build a lighthouse on a dangerous rock in the sea. He needed something to hold the stones together that wouldn't be washed away by the waves. He did a lot of experiments, and he discovered that the best lime came from limestone that contained some clay."],
+        ["Lecturer", "In eighteen twenty-four, Joseph Aspdin, who worked as a bricklayer in the north of England, went one step further. He heated limestone and clay together, and made them into a fine powder. He called it Portland cement. Portland is the name of a place on the south coast, and its stone was very popular for expensive buildings. Aspdin thought that his cement had the same colour as this stone, and it was a good name for selling it. We still use the name today."],
+        ["Lecturer", "But concrete had one great weakness. You can put a very heavy weight on top of it, and it won't break. But if you pull it or bend it, it cracks quite easily. The answer came from a surprising person: a French gardener, Joseph Monier. He was tired of his flower pots breaking, so in the eighteen sixties he began to make them from concrete with a net of iron inside. It worked so well that he went on to make pipes, and even a small bridge. Today we use steel instead of iron, but the idea is the same. Steel and concrete are perfect partners. When they get hot, they grow by almost the same amount, so they don't pull apart."],
+        ["Lecturer", "This made it possible to build tall buildings, long bridges and enormous dams. When the Hoover Dam was built in the United States in the nineteen thirties, there was so much concrete that engineers had to put pipes with cold water inside it. Without them, the heat from the concrete would have taken many years to disappear, and the dam might have cracked."],
+        ["Lecturer", "Concrete is cheap, strong and safe in a fire. But it also has a dark side. Making cement needs very high temperatures, and it produces a lot of carbon dioxide, about eight per cent of the world's total. So researchers are looking for cleaner kinds. Some of them are studying the old Roman harbours, which have become stronger, not weaker, after two thousand years in sea water. Perhaps the future of concrete can be found in its past. We'll talk about these new materials next week."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the lecturer say about cement?", "options": [["A", "It is another name for concrete."], ["B", "It is stronger than concrete."], ["C", "It is used to make concrete."]], "key": "C", "ex": "Semen hanyalah salah satu bahan beton; banyak orang keliru menganggap keduanya sama.", "ev": "it's only one part of concrete" },
+            { "q": "Concrete becomes hard because", "options": [["A", "the water in it dries up."], ["B", "the cement and the water react together."], ["C", "the sand and the stones stick to each other."]], "key": "B", "ex": "Beton mengeras karena reaksi semen dan air yang membentuk kristal, bukan karena mengering.", "ev": "It gets hard because the cement and the water react together" },
+            { "q": "What happened in Europe after the end of the Roman Empire?", "options": [["A", "Builders forgot how to make Roman concrete."], ["B", "Most Roman buildings were destroyed."], ["C", "Builders improved the Roman method."]], "key": "A", "ex": "Sebagian besar pengetahuan itu hilang selama lebih dari seribu tahun, dan tukang memakai kayu, bata, serta batu.", "ev": "most of this knowledge was lost in Europe" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Modern concrete",
+          "limit": 1,
+          "items": [
+            { "q": "1750s: John Smeaton needed a strong material for building a ____", "key": "lighthouse", "ex": "Smeaton diminta membangun mercusuar di atas batu karang berbahaya di laut.", "ev": "was asked to build a lighthouse on a dangerous rock in the sea" },
+            { "q": "He found that limestone containing some ____ gave the best results", "key": "clay", "ex": "Kapur terbaik berasal dari batu kapur yang mengandung tanah liat.", "ev": "the best lime came from limestone that contained some clay" },
+            { "q": "1824: Joseph Aspdin thought that his cement had the same ____ as Portland stone", "key": "colour", "alt": ["color"], "ex": "Nama Portland dipilih karena warna semennya mirip batu Portland.", "ev": "Aspdin thought that his cement had the same colour as this stone" },
+            { "q": "1860s: Joseph Monier, a French ____, put iron inside concrete", "key": "gardener", "ex": "Monier adalah tukang kebun yang kesal karena pot bunganya sering pecah.", "ev": "a French gardener, Joseph Monier" },
+            { "q": "1930s: in the Hoover Dam, ____ carrying cold water were placed inside the concrete", "key": "pipes", "ex": "Pipa berisi air dingin dipasang agar panas beton cepat hilang dan bendungan tidak retak.", "ev": "engineers had to put pipes with cold water inside it" },
+            { "q": "Advantages of concrete: it is cheap, strong and safe if there is a ____", "key": "fire", "ex": "Dosen menyebut tiga kelebihan: murah, kuat, dan aman saat kebakaran.", "ev": "Concrete is cheap, strong and safe in a fire." },
+            { "q": "Future: researchers are studying old Roman ____ in order to find better materials", "key": "harbours", "alt": ["harbors"], "ex": "Pelabuhan Romawi justru makin kuat setelah dua ribu tahun di air laut, sehingga diteliti.", "ev": "Some of them are studying the old Roman harbours" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Desert after Dark",
+      "topic": "environment",
+      "paragraphs": [
+        "Most people think of deserts as places of burning heat, and during the day they are often right. In summer, the surface of the sand can become hot enough to burn bare feet. After sunset, however, the temperature drops quickly, and on a winter night it can fall below zero. The reason is found in the sky. In many parts of the world, clouds and damp air act like a blanket that keeps the warmth of the day near the ground. Desert air is extremely dry, and there are few clouds, so the heat simply escapes into space.",
+        "A visitor who walks through a desert at noon may see nothing except a few birds and lizards, and may decide that hardly anything lives there. In fact, most of the inhabitants are hiding under the ground. Even half a metre below the surface, the temperature is much lower and changes very little between day and night. The air in a burrow, as an animal's underground home is called, also holds more water than the air above it, partly because of the animal's own breath. Some animals even close the entrance with sand to keep this precious moisture inside. They rest during the hottest hours and come out when it is dark.",
+        "One of the best known of these night animals is the fennec fox of North Africa, which is smaller than most pet cats. Its ears, which can be fifteen centimetres long, seem much too big for its head. They help the fox to lose heat, but they are also excellent tools for hunting, because they can pick up the sound of an insect moving under the sand. Thick fur on the bottom of its feet works like a pair of shoes and protects the fox when the ground is hot.",
+        "In the deserts of North America, the kangaroo rat has solved a different problem. This little animal hardly ever drinks. It gets almost all the water it needs from the dry seeds that it eats, because its body produces water when it breaks the food down. It also wastes very little of it. The kangaroo rat has many enemies, but it is not easy to catch. It moves on its long back legs and can suddenly jump more than two metres to escape.",
+        "Among those enemies is the rattlesnake. On each side of its face, between the eye and the nose, there is a small hole that can feel heat. In total darkness, the snake can therefore notice the warm body of a mouse or a rat against the cool sand. Scorpions, on the other hand, depend on touch. With special hairs and other organs on their legs, they can feel the tiny movements that an insect makes when it walks nearby. Scorpions have another surprising quality: under ultraviolet light they shine with a bright blue-green colour. Scientists have suggested several explanations for this, but nobody is certain which one is correct.",
+        "Plants are also busy at night. Like all plants, a cactus needs to take in carbon dioxide through very small openings in its skin. If it opened them during the day, it would lose too much water. For this reason, it opens them only when the air is cool, stores the gas until morning, and then uses it when the sun is shining. The giant saguaro cactus of Arizona and Mexico even waits until evening to open its large white flowers. Their strong smell, a little like a ripe melon, attracts bats, which drink the sweet liquid inside and carry the yellow dust, or pollen, from one plant to the next. By the following afternoon, each flower has closed for ever.",
+        "In the Namib Desert in south-west Africa, it hardly ever rains, but thick fog often moves in from the ocean during the night. A small black beetle knows how to use it. Before sunrise, it climbs to the top of a sand hill, turns to face the wind and stands with its head down. Tiny drops of water collect on its back and run slowly into its mouth. The beetle has given engineers ideas for materials that can collect drinking water from the air. In several dry regions, villages already catch fog with large nets. So the desert at night is not empty at all. It is full of clever solutions to one simple problem: how to live with very little water."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Deserts cool down at night because there is little cloud or moisture in the air.", "key": "TRUE", "ex": "Udara gurun sangat kering dan hanya ada sedikit awan, sehingga panas lepas ke angkasa.", "ev": "Desert air is extremely dry, and there are few clouds, so the heat simply escapes into space." },
+            { "q": "Birds are the most common animals in the desert.", "key": "NOT GIVEN", "ex": "Pengunjung mungkin hanya melihat beberapa burung di siang hari, tetapi teks tidak mengatakan hewan mana yang paling banyak.", "ev": "may see nothing except a few birds and lizards" },
+            { "q": "A burrow must be several metres deep in order to stay cool.", "key": "FALSE", "ex": "Pada kedalaman setengah meter saja suhu sudah jauh lebih rendah.", "ev": "Even half a metre below the surface, the temperature is much lower" },
+            { "q": "The air inside a burrow is drier than the air outside.", "key": "FALSE", "ex": "Udara di dalam liang justru mengandung lebih banyak air daripada udara di atasnya.", "ev": "also holds more water than the air above it" },
+            { "q": "Some animals block the way into their underground homes.", "key": "TRUE", "ex": "Beberapa hewan menutup pintu liang dengan pasir untuk menjaga kelembapan.", "ev": "Some animals even close the entrance with sand" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of animals below. Match each statement with the correct animal, A–E.",
+          "options": [["A", "fennec fox"], ["B", "kangaroo rat"], ["C", "rattlesnake"], ["D", "scorpion"], ["E", "Namib beetle"]],
+          "items": [
+            { "q": "It finds other animals by noticing their body heat.", "key": "C", "ex": "Ular derik memiliki lubang kecil di wajah yang dapat merasakan panas tubuh tikus.", "ev": "there is a small hole that can feel heat" },
+            { "q": "It gets water from the air.", "key": "E", "ex": "Kumbang Namib mengumpulkan tetes kabut di punggungnya.", "ev": "Tiny drops of water collect on its back and run slowly into its mouth." },
+            { "q": "It can hear creatures that are below the ground.", "key": "A", "ex": "Telinga besar rubah fennec menangkap suara serangga yang bergerak di bawah pasir.", "ev": "they can pick up the sound of an insect moving under the sand" },
+            { "q": "It changes its appearance under a special type of light.", "key": "D", "ex": "Kalajengking bersinar biru kehijauan di bawah sinar ultraviolet.", "ev": "under ultraviolet light they shine with a bright blue-green colour" },
+            { "q": "It gets nearly all its water from its food.", "key": "B", "ex": "Tikus kanguru hampir tidak pernah minum; airnya berasal dari biji kering yang dimakan.", "ev": "It gets almost all the water it needs from the dry seeds that it eats" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What does the smell of the saguaro flower resemble?", "key": "ripe melon", "alt": ["melon", "a melon"], "ex": "Bau bunga saguaro sedikit mirip melon matang.", "ev": "Their strong smell, a little like a ripe melon" },
+            { "q": "Which animals carry pollen between saguaro plants?", "key": "bats", "ex": "Kelelawar tertarik pada baunya, minum nektar, lalu membawa serbuk sari ke tanaman lain.", "ev": "attracts bats, which drink the sweet liquid inside and carry the yellow dust, or pollen, from one plant to the next" },
+            { "q": "What do people in some villages use to collect water from fog?", "key": "large nets", "alt": ["nets"], "ex": "Beberapa desa di daerah kering menangkap kabut dengan jaring besar.", "ev": "villages already catch fog with large nets" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Clocks Changed Work",
+      "topic": "workplace",
+      "paragraphs": [
+        "Ask someone today how long they work, and they will probably answer in hours. For most of history, this would have been a strange question. A farmer got up when it was light, milked the cows because they needed it, and cut the corn when it was ripe. In summer the days were long and tiring; in winter there was less to do. A shoemaker or a weaver who worked at home might do very little on Monday and then work late into the night on Friday to finish an order. What mattered was the job, not the time that it took.",
+        "Not everybody lived like this, of course. In the monasteries of Europe, monks had to pray at fixed times during the day and night, and they needed a signal to call them together. The first mechanical clocks, which appeared around the end of the thirteenth century, were probably made for this purpose. Many of them had no face and no hands at all; they simply rang a bell. Soon towns wanted clocks too. Their bells told people when the market was open, when the gates would close and, in some places, when workers had to begin and stop.",
+        "The real change came in the eighteenth and nineteenth centuries, with the growth of factories. A single water wheel or steam engine gave power to dozens of machines, and it was expensive to keep it running. The owner could not wait for each worker to arrive when he or she liked. Everybody had to start at the same moment, and for many people, who had grown up in villages, this was very hard to accept. Factories therefore introduced strict rules. In some of them, workers who arrived a few minutes late found the door locked, or lost part of their pay.",
+        "Time had become money, and it soon became a reason for arguments. In some factories, workers believed that the clock was made to run slowly in the afternoon, so that the owner got extra minutes of work for nothing. They could not easily prove it, because few of them had a watch, and there are reports of factories where bringing one to work was forbidden. Whether or not this happened often, it shows how little the two sides trusted each other. The person who controlled the clock controlled the day.",
+        "There was another difficulty: how could people who had no clock at home wake up in time? In the industrial towns of Britain, the answer was the 'knocker-up'. For a few pennies a week, this person walked through the dark streets before dawn and knocked on the bedroom windows of the customers with a long stick. One woman in London was well known for using a tube to blow dried peas at the glass. Knockers-up did not leave until they were sure that the customer was awake. As alarm clocks became cheaper, there was less need for them, but in a few towns they could still be seen in the middle of the twentieth century.",
+        "Towards the end of the nineteenth century, employers found a new way to check when people came and went. Willard Bundy, a jeweller in the state of New York, invented a clock that could record the arrival of each worker. Every employee had a key with a number on it. When the key was turned in the clock, the number and the time were printed on a strip of paper. Later machines used cards instead of keys. These clocks made it easier to calculate wages and, in theory, they were fair to everyone, but many workers felt that a machine was watching them.",
+        "Clocks were also useful to the workers themselves. Once work was measured in hours, people could ask for fewer of them. The demand for 'eight hours' work, eight hours' rest and eight hours for what we will' was heard in many countries. In 1856, building workers in the Australian city of Melbourne became some of the first to win an eight-hour day without losing any pay. Others had to wait much longer, but by the middle of the twentieth century, a working week of about forty hours was normal in many industrial countries. Evenings and weekends now belonged to the worker.",
+        "Today the picture is changing again. Many people can choose when they start work, and some do their job at the kitchen table. In a way, they are more like the weaver who worked at home than the factory worker who ran to the gate. But this freedom has a price. With a phone in every pocket, messages from the office can arrive at any time, and it is not always clear when the working day is over. Some countries have even passed laws that give employees the right not to answer. Two hundred years ago, people complained that the clock told them when to start. Now, perhaps, they miss a clock that tells them when to stop."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "How work time was measured by a machine"], ["ii", "A lack of trust between workers and owners"], ["iii", "Winning a shorter working day"], ["iv", "The high price of the first clocks"], ["v", "Jobs, not hours"], ["vi", "The disadvantage of working at any time"], ["vii", "Making sure that people got out of bed"], ["viii", "Why everyone had to begin together"], ["ix", "Clocks that were heard, not seen"], ["x", "How children learned to tell the time"]],
+          "items": [
+            { "q": "Paragraph A", "key": "v", "ex": "Dahulu yang penting adalah pekerjaannya, bukan lamanya waktu.", "ev": "What mattered was the job, not the time that it took." },
+            { "q": "Paragraph B", "key": "ix", "ex": "Jam mekanis pertama banyak yang tidak bermuka dan hanya membunyikan lonceng.", "ev": "Many of them had no face and no hands at all; they simply rang a bell." },
+            { "q": "Paragraph C", "key": "viii", "ex": "Mesin mahal bila terus berjalan, sehingga semua pekerja harus mulai bersamaan.", "ev": "Everybody had to start at the same moment" },
+            { "q": "Paragraph D", "key": "ii", "ex": "Pekerja menduga jam sengaja diperlambat; ini menunjukkan kurangnya kepercayaan kedua pihak.", "ev": "it shows how little the two sides trusted each other" },
+            { "q": "Paragraph E", "key": "vii", "ex": "Paragraf ini tentang 'knocker-up' yang membangunkan pekerja sebelum fajar.", "ev": "how could people who had no clock at home wake up in time?" },
+            { "q": "Paragraph F", "key": "i", "ex": "Mesin buatan Bundy mencatat waktu datang setiap pekerja.", "ev": "invented a clock that could record the arrival of each worker" },
+            { "q": "Paragraph G", "key": "iii", "ex": "Karena kerja dihitung per jam, pekerja bisa menuntut hari kerja delapan jam dan akhirnya berhasil.", "ev": "some of the first to win an eight-hour day without losing any pay" },
+            { "q": "Paragraph H", "key": "vi", "ex": "Kebebasan memilih waktu kerja ada ruginya: pesan kantor bisa datang kapan saja.", "ev": "But this freedom has a price." }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Clocks and workers in the industrial age",
+          "limit": 1,
+          "items": [
+            { "q": "In some early factories, workers who came late could not get in because the ____ was locked.", "key": "door", "ex": "Pekerja yang terlambat beberapa menit mendapati pintu terkunci.", "ev": "workers who arrived a few minutes late found the door locked" },
+            { "q": "Workers could not check the factory clock, because few of them owned a ____.", "key": "watch", "ex": "Hanya sedikit pekerja yang punya jam saku, sehingga sulit membuktikan kecurangan.", "ev": "because few of them had a watch" },
+            { "q": "In British towns, 'knockers-up' woke their customers by hitting the windows with a long ____.", "key": "stick", "ex": "Mereka mengetuk jendela kamar tidur dengan tongkat panjang. Kacang polong kering ditiup lewat tabung, bukan dipukulkan.", "ev": "knocked on the bedroom windows of the customers with a long stick" },
+            { "q": "With the clock that Willard Bundy invented, each worker had a ____ with a different number.", "key": "key", "ex": "Setiap pekerja punya kunci bernomor; kartu baru dipakai pada mesin berikutnya.", "ev": "Every employee had a key with a number on it." },
+            { "q": "The new clocks helped employers to work out the ____ of their staff.", "key": "wages", "ex": "Jam pencatat memudahkan penghitungan upah.", "ev": "These clocks made it easier to calculate wages" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "In Defence of Shyness",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Imagine that you arrive at a party where you know only one person, and that person has not come yet. Some people would enter the room with a smile and introduce themselves to the first group they saw. Others would look for a quiet corner or study the food with great interest. If you belong to the second group, you are not unusual. In the 1970s, the American psychologist Philip Zimbardo asked large numbers of people whether they were shy, and about four in ten said that they were. Many of the others said that they had been shy at some time in the past. Something so common can hardly be called an illness.",
+        "Where does shyness come from? Part of the answer seems to be present very early in life. Another American, Jerome Kagan, showed new toys and played unfamiliar sounds to babies who were only four months old. Most of them stayed fairly calm, but about one in five kicked their legs and cried. As they grew up, the babies in this second group were more likely to become shy and careful children. More likely, however, does not mean certain. Many of them did not become shy at all, which suggests that parents, friends and experience also play an important part.",
+        "It is useful to separate shyness from something that it is often confused with. Some people like being alone. They enjoy a quiet evening with a book, and too much company makes them tired. Psychologists call them introverts, but introverts are not necessarily shy. A shy person often wants to join the conversation but is afraid of what other people will think. The introvert stays at home happily; the shy person stays at home and wishes that he or she had gone out.",
+        "That fear is usually greater than it needs to be. In a well-known study, Thomas Gilovich and his colleagues asked students to put on a T-shirt with an embarrassing picture on it, and to walk into a room full of other students. Afterwards, those who had worn it guessed that about half of the people in the room had noticed the picture. The real number was only about half as large as that. We feel as if a bright light were shining on us, but most people are too busy thinking about themselves to look. I wish that somebody had told me this when I was fifteen.",
+        "The way we judge shyness also depends on where and when we live. In the 1990s, Xinyin Chen compared schoolchildren in Canada and China. In Canada, shy children were often left out by their classmates. In China, by contrast, quiet and careful children were popular with their classmates, and teachers thought highly of them. But when the research was repeated some years later in Chinese cities, where life had become faster and more competitive, shy children were no longer so well liked. The children had not changed. What had changed was the idea of how a successful person should behave.",
+        "This should make us think about our own schools and offices. In many classrooms, pupils now get marks for speaking in front of others, and in many companies the person who talks first in a meeting is thought to be the one with the best ideas. I do not believe that there is any good reason for this. Shy people often listen carefully, notice small details and think before they speak, and these are qualities that every team needs. A teacher who gives the class two minutes to write down their ideas before the discussion will hear from more pupils, and will probably hear better answers.",
+        "I do not want to pretend that shyness is always pleasant. For a small number of people, the fear of others is so strong that they cannot go to work or make friends. They need help from a professional, and with the right treatment, most of them get better. For the rest of us, small steps are enough: asking one question in a shop, or arriving early at a party, when there are only a few people to talk to. What does not help is being told to 'just relax'. In my experience, nobody has ever become relaxed because of an order.",
+        "So should we try to remove shyness from the world? I think we would lose something. Many writers, scientists and artists have described themselves as shy, and perhaps the hours that they spent watching and thinking were useful to their work. A world in which everybody was talking and nobody was listening would be a noisy and rather stupid place. It is better to help shy people to do the things that they really want to do, and then to leave them in peace."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following findings and the list of researchers below. Match each finding with the correct researcher, A–D. You may use any letter more than once.",
+          "options": [["A", "Philip Zimbardo"], ["B", "Jerome Kagan"], ["C", "Thomas Gilovich"], ["D", "Xinyin Chen"]],
+          "items": [
+            { "q": "People believe that others notice them more than they really do.", "key": "C", "ex": "Mahasiswa berkaus memalukan mengira separuh ruangan melihatnya, padahal hanya sekitar setengah dari jumlah itu.", "ev": "guessed that about half of the people in the room had noticed the picture. The real number was only about half as large as that." },
+            { "q": "The same behaviour can be judged differently in different countries.", "key": "D", "ex": "Chen membandingkan Kanada dan Tiongkok: anak pemalu dijauhi di satu negara tetapi disukai di negara lain.", "ev": "Xinyin Chen compared schoolchildren in Canada and China" },
+            { "q": "A large number of people say that they are shy.", "key": "A", "ex": "Dalam survei Zimbardo, sekitar empat dari sepuluh orang mengaku pemalu.", "ev": "asked large numbers of people whether they were shy, and about four in ten said that they were" },
+            { "q": "Signs of a shy character can be seen before the age of one.", "key": "B", "ex": "Kagan meneliti bayi empat bulan; yang bereaksi kuat lebih mungkin tumbuh menjadi anak pemalu.", "ev": "babies who were only four months old" },
+            { "q": "Attitudes to shy people can change in a fairly short time.", "key": "D", "ex": "Beberapa tahun kemudian, anak pemalu di kota-kota Tiongkok tidak lagi disukai seperti dulu.", "ev": "when the research was repeated some years later in Chinese cities ... shy children were no longer so well liked" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer say about the babies who kicked and cried?", "options": [["A", "All of them became shy children."], ["B", "They had less experience of toys than other babies."], ["C", "Their parents were also shy."], ["D", "Some of them did not grow up to be shy."]], "key": "D", "ex": "Mereka lebih mungkin menjadi pemalu, tetapi banyak yang sama sekali tidak. Sifat orang tua tidak disebut.", "ev": "Many of them did not become shy at all" },
+            { "q": "According to the writer, what is the difference between introverts and shy people?", "options": [["A", "Introverts are happy to be alone, but shy people may not be."], ["B", "Introverts have fewer friends than shy people."], ["C", "Shy people read more than introverts."], ["D", "Shy people get tired more easily than introverts."]], "key": "A", "ex": "Introver senang di rumah, sedangkan orang pemalu di rumah sambil berharap ia pergi. Rasa lelah justru dikaitkan dengan introver.", "ev": "The introvert stays at home happily; the shy person stays at home and wishes that he or she had gone out." },
+            { "q": "Why does the writer mention a teacher who gives pupils two minutes to write?", "options": [["A", "to show that writing is more important than speaking"], ["B", "to suggest a way of helping quiet pupils to take part"], ["C", "to explain why some pupils get low marks"], ["D", "to describe how discussions waste time"]], "key": "B", "ex": "Dengan waktu menulis lebih dulu, lebih banyak murid ikut menjawab; ini saran untuk melibatkan murid pendiam.", "ev": "will hear from more pupils, and will probably hear better answers" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Shyness should be considered an illness.", "key": "NO", "ex": "Penulis menilai sesuatu yang begitu umum sulit disebut penyakit.", "ev": "Something so common can hardly be called an illness." },
+            { "q": "The person who speaks first in a meeting usually has the best ideas.", "key": "NO", "ex": "Penulis menyebut anggapan itu, lalu menyatakan tidak ada alasan yang baik untuk mempercayainya.", "ev": "I do not believe that there is any good reason for this." },
+            { "q": "Shy people have abilities that are useful in a team.", "key": "YES", "ex": "Mendengarkan dengan cermat dan berpikir sebelum bicara adalah sifat yang dibutuhkan setiap tim.", "ev": "these are qualities that every team needs" },
+            { "q": "Shy people should avoid jobs in which they have to meet customers.", "key": "NOT GIVEN", "ex": "Penulis membahas orang yang takut bekerja dan memberi latihan kecil, tetapi tidak memberi saran tentang jenis pekerjaan.", "ev": "the fear of others is so strong that they cannot go to work or make friends" },
+            { "q": "Telling shy people to relax is useful.", "key": "NO", "ex": "Menurut penulis, menyuruh orang 'just relax' tidak membantu.", "ev": "What does not help is being told to 'just relax'." },
+            { "q": "The world would be a worse place if there were no shy people.", "key": "YES", "ex": "Penulis berpendapat kita akan kehilangan sesuatu dan dunia menjadi bising serta bodoh bila tak ada yang mendengarkan.", "ev": "I think we would lose something. ... would be a noisy and rather stupid place" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Electricity from four energy sources",
+      "prompt": "The line graph below shows the amount of electricity produced from four energy sources in one country between 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "line",
+        "title": "Electricity production by energy source, 1990–2020",
+        "unit": "terawatt hours (TWh)",
+        "categories": ["1990", "1995", "2000", "2005", "2010", "2015", "2020"],
+        "series": [
+          { "name": "Coal", "values": [120, 115, 105, 95, 70, 40, 15] },
+          { "name": "Natural gas", "values": [30, 45, 60, 75, 85, 90, 80] },
+          { "name": "Nuclear", "values": [50, 52, 55, 50, 48, 45, 40] },
+          { "name": "Wind and solar", "values": [5, 6, 8, 15, 35, 60, 95] }
+        ]
+      },
+      "sampleAnswer": "The line graph shows how much electricity one country produced from coal, natural gas, nuclear power, and wind and solar energy between 1990 and 2020.\n\nOverall, coal changed from being the most important source to the least important one, while wind and solar energy moved in the opposite direction. Gas also became much more important, whereas nuclear power changed the least.\n\nIn 1990, coal produced 120 TWh, which was more than the other three sources together. The figure fell slowly to 95 TWh in 2005, and then dropped sharply to only 15 TWh in 2020. By contrast, wind and solar energy produced just 5 TWh at the beginning of the period and stayed below 10 TWh until 2000. After that, production grew faster and faster and reached 95 TWh in 2020, the highest figure in that year.\n\nElectricity from natural gas tripled from 30 TWh in 1990 to a peak of 90 TWh in 2015, before falling slightly to 80 TWh. Nuclear production rose a little to 55 TWh in 2000, but then declined gradually to 40 TWh at the end of the period.",
+      "sampleNotes": "Task Achievement: overview menangkap pertukaran posisi batu bara dan energi terbarukan, lalu angka awal, puncak, dan akhir dilaporkan dengan benar. Coherence and Cohesion: dua sumber yang berlawanan dibahas bersama, dihubungkan dengan 'By contrast' dan 'before falling'. Lexical Resource: variasi bahasa tren seperti 'dropped sharply', 'tripled', 'declined gradually'. Grammatical Range and Accuracy: past simple konsisten dengan klausa relatif dan frasa partisip."
+    },
+    "task2": {
+      "title": "Free public transport",
+      "essayType": "Opinion (agree or disagree)",
+      "prompt": "Some people believe that buses and trains in cities should be free for everyone.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "It is sometimes suggested that nobody should have to pay to use public transport in cities. Although this idea is attractive, I mostly disagree with it, because I think that the money could be used in better ways.\n\nThose who support free transport make some reasonable points. If buses cost nothing, people with low incomes could travel to work, school or hospital more easily. In addition, some drivers might leave their cars at home, so there would be less traffic and cleaner air. These are important aims, and I agree that cities should try to reach them.\n\nHowever, I doubt that free tickets are the best method. Most people who drive do not choose the car because the bus is expensive. They choose it because the bus is slow, crowded or does not come near their home. In my own city, for example, a ticket is very cheap, but thousands of people still use motorbikes because the buses are often late. If the system became free, it would lose the income from tickets, and there might be even less money for new buses and more routes. As a result, the service could become worse, not better.\n\nIt would also be unnecessary to give the same help to everybody. A person with a good salary does not need a free ticket, but a student, a retired person or someone without a job may need one very much. Cities could offer free or cheap travel to these groups and ask others to pay a fair price. In this way, the people who need help would receive it, and the system would still have money to improve.\n\nIn conclusion, I believe that public transport should be cheap and reliable for all, but free only for those who cannot afford it.",
+      "sampleNotes": "Task Response: posisi 'mostly disagree' jelas sejak awal, argumen pihak lain diakui, dan kesimpulan menawarkan solusi yang konsisten. Coherence and Cohesion: urutan pengakuan–bantahan–alternatif mudah diikuti dengan 'However', 'As a result', 'In this way'. Lexical Resource: kosakata topik seperti 'low incomes', 'routes', 'reliable', 'a fair price'. Grammatical Range and Accuracy: kalimat pengandaian, klausa sebab, dan perbandingan dipakai dengan tepat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your daily routine", "questions": ["What time do you usually get up?", "What is the busiest part of your day?", "Is your weekend routine different from your weekday routine?", "Is there anything you would like to change about your day?"] },
+        { "topic": "Weather", "questions": ["What is the weather like in your town?", "What kind of weather do you like best?", "Do you check the weather forecast every day?", "Does the weather ever change your plans?"] },
+        { "topic": "Watches and clocks", "questions": ["Do you wear a watch?", "Are you usually on time when you meet friends?", "Do you use an alarm to wake up?", "Would you like to receive a watch as a present?"] }
+      ],
+      "modelAnswer": "What is the busiest part of your day? — Definitely the morning. I have to get ready, make breakfast for my little sister and catch a bus before seven, so there's no time to sit down.\n\nWhat kind of weather do you like best? — I like it when it's cloudy but dry. It's hot for most of the year in my town, so a cool, grey day feels like a holiday to me.\n\nAre you usually on time when you meet friends? — I try to be, yes. I hate it when people wait for me. But my friends are usually late, so I often end up sitting in a café alone for twenty minutes. These days I always bring a book."
+    },
+    "part2": {
+      "promptText": "Describe a festival or public event that you enjoyed.",
+      "points": ["what the event was", "where and when it took place", "what you did there", "and explain why you enjoyed it"],
+      "modelAnswer": "I'd like to tell you about a kite festival that I went to about two years ago. It was on a beach in the south of my island, roughly an hour from my house by motorbike, and it took place in July, because that's when the wind is strongest.\n\nI went with my cousin and two friends from college. We left very early, at about six, because we'd heard that the road gets really busy. When we arrived, there were already hundreds of people there. Teams from different villages had brought their own kites, and some of them were huge. I remember one in the shape of a fish that was as long as a bus, and it needed about ten men to hold the rope.\n\nIn the morning we mostly just watched the competition and took lots of pictures. Each team had its own music, so there were drums everywhere. Then, after lunch, there was a tent where visitors could make a small kite from bamboo and paper. Mine looked terrible, to be honest. It went up for about five seconds and then fell into the sea! My friends still laugh about it.\n\nI think I enjoyed it for a few reasons. First, it was something completely different from my normal weekend, which is usually shopping or watching films. Second, I liked the atmosphere. Old people, small children, tourists, everybody was looking up at the sky and smiling. And I also learned something, because an old man explained to us that farmers used to fly kites after the harvest to say thank you. So it wasn't only fun, it also taught me a bit about the traditions of my own area. I'd love to go again next year."
+    },
+    "part3": {
+      "topic": "Festivals and public events",
+      "questions": ["What kinds of festivals are popular in your country?", "Why are festivals important to people?", "Do you think that some festivals have become too commercial?", "What are the advantages and disadvantages of holding a big event in a small town?", "Should children learn about traditional festivals at school?", "Do you think people will still celebrate traditional festivals in the future?"],
+      "modelAnswer": "Do you think that some festivals have become too commercial? — Yes, some of them have. A few weeks before a big holiday, every shop is full of special offers, and you feel that you have to buy new clothes and presents for everybody. It can be stressful, especially for families without much money. But I don't think the real meaning has disappeared completely. In my family, the best part is still cooking and eating together, and that doesn't cost very much.\n\nWhat are the advantages and disadvantages of holding a big event in a small town? — Well, the main advantage is money. Hotels and food sellers can earn more in one weekend than they normally do in a month, and the town may become better known. On the other hand, a small town doesn't have many car parks or toilets, so there can be a lot of traffic and rubbish. I suppose it's fine if it's well organised and if the local people are asked what they think first."
+    }
+  }
+}

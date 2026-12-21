@@ -171,7 +171,7 @@
         "instructions": "Tulis bentuk kata yang tepat."
       },
       "answerKey": "educational",
-      "explanation": "Sebelum noun 'programmes' dibutuhkan adjective: educational.",
+      "explanation": "Sebelum noun 'programmes' dibutuhkan adjective: 'educational' (bersifat mendidik). 'Educated' juga adjective, tetapi berarti 'berpendidikan' dan dipakai untuk orang, sedangkan 'education' adalah noun.",
       "topics": ["education"],
       "estimatedSeconds": 20
     },
@@ -194,10 +194,11 @@
       "difficulty": 2,
       "prompt": {
         "text": "Find and fix the error: \"I made a lot of exercise last weekend.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki; ubah kata kerjanya saja."
+        "instructions": "Ganti kata kerjanya saja dengan bentuk lampau dari do, take, atau have. Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "I did a lot of exercise last weekend.",
-      "explanation": "Collocation yang benar adalah 'do exercise'. Bentuk lampau dari do adalah did.",
+      "acceptedAnswers": ["I took a lot of exercise last weekend."],
+      "explanation": "Collocation yang benar adalah 'do exercise'. Bentuk lampau dari do adalah did. ('Take exercise' juga dipakai dalam bahasa Inggris Britania, tetapi 'do exercise' lebih umum; 'make exercise' selalu salah.)",
       "topics": ["health"],
       "estimatedSeconds": 25
     },
@@ -247,6 +248,52 @@
       "explanation": "Pengalaman menyenangkan memakai 'have a good/great time'. 'Made/did/took a great time' bukan collocation dalam bahasa Inggris.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-VOCAB-001-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The hotel is looking for ten new ____ (employ) who can speak English well.",
+        "instructions": "Tulis bentuk kata yang tepat."
+      },
+      "answerKey": "employees",
+      "explanation": "Setelah 'ten new' dibutuhkan noun orang dalam bentuk jamak. Yang dicari hotel adalah karyawan: employee → 'employees'. 'Employers' berarti pemberi kerja, dan 'employment' (pekerjaan) tidak bisa dihitung dengan 'ten'.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-VOCAB-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"I need to do a decision soon because I want to be success.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "I need to make a decision soon because I want to be successful.",
+      "acceptedAnswers": ["I need to take a decision soon because I want to be successful."],
+      "explanation": "Collocation-nya 'make a decision', bukan 'do a decision'. Setelah 'be' dibutuhkan adjective: 'successful'; 'success' adalah noun. Kesalahan kedua muncul karena 'sukses' dalam bahasa Indonesia bisa menjadi kata benda maupun kata sifat.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-VOCAB-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the verbs that complete the text in the correct order.",
+        "context": "\"On the day you ____ the exam, just ____ your best. And please don't ____ a noise outside the exam room.\""
+      },
+      "options": [
+        { "id": "A", "text": "make / do / take" },
+        { "id": "B", "text": "take / make / do" },
+        { "id": "C", "text": "take / have / do" },
+        { "id": "D", "text": "take / do / make" }
+      ],
+      "answerKey": "D",
+      "explanation": "Take the exam (mengikuti ujian), do your best (berusaha sebaik mungkin), make a noise (membuat keributan). A salah karena 'make the exam' berarti membuat soal ujian. B menukar 'do' dan 'make', dan C salah di 'have your best' serta 'do a noise'.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
     }
   ]
 }

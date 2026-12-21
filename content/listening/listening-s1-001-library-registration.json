@@ -136,7 +136,7 @@
         "instructions": "Tulis jawaban singkat dalam bahasa Inggris."
       },
       "answerKey": "three o'clock",
-      "acceptedAnswers": ["3 o'clock", "after three o'clock", "three", "3:00", "3pm", "3 pm"],
+      "acceptedAnswers": ["3 o'clock", "after three o'clock", "three", "3:00", "3pm", "3 pm", "after 3 o'clock", "after 3", "after three", "3 p.m.", "3:00 pm", "3:00 p.m.", "after 3 pm", "after 3 p.m."],
       "explanation": "Resepsionis berkata kartunya siap diambil \"after three o'clock this afternoon.\"",
       "topics": ["everyday-services"],
       "estimatedSeconds": 30

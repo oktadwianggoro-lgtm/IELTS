@@ -246,6 +246,54 @@
       "explanation": "Frasa seperti 'That's an interesting question' atau 'Let me think' memberi waktu berpikir secara alami tanpa diam terlalu lama. A dan C menghentikan percakapan sehingga sampel bahasa Anda sangat sedikit, dan D tidak mungkin karena tes harus dijawab dalam bahasa Inggris.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-SPEAK-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence best adds the CONTRAST step (O-R-E-C) to this Part 3 answer?",
+        "context": "Examiner: Are public parks becoming more important in cities? Candidate: I'd say yes, definitely. Apartments are getting smaller, so people need somewhere to relax. In Surabaya, for example, some parks are full every evening."
+      },
+      "options": [
+        { "id": "A", "text": "In addition, parks have many trees and flowers." },
+        { "id": "B", "text": "That's why I think parks are very important in cities." },
+        { "id": "C", "text": "My favourite park is only five minutes from my house." },
+        { "id": "D", "text": "That said, in smaller towns people can often relax in their own gardens." }
+      ],
+      "answerKey": "D",
+      "explanation": "'That said' memperkenalkan sisi lain: di kota kecil kebutuhan akan taman tidak sebesar itu. A menambah informasi searah, B hanya mengulang opini, dan C kembali ke pengalaman pribadi tanpa kontras.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B1-SPEAK-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the Part 3 answer: \"In the past, most families cooked at home every day, ____ nowadays many of them order food online.\"",
+        "instructions": "Isi dengan SATU kata penghubung yang membandingkan dua keadaan."
+      },
+      "answerKey": "whereas",
+      "acceptedAnswers": ["while", "whilst", "but", "yet"],
+      "wordLimit": 1,
+      "explanation": "'Whereas' (atau 'while') membandingkan masa lalu dan masa kini dalam satu kalimat; 'but' juga benar tetapi lebih sederhana. 'However' tidak tepat di antara dua klausa dengan koma saja: kata itu harus memulai kalimat baru.",
+      "topics": ["society-culture", "technology"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "B1-SPEAK-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the tense errors in this Part 2 story: \"When I was in Grade 5, my uncle teaches me to swim, and after a month I can cross the whole pool.\"",
+        "instructions": "Tulis ulang seluruh kalimat; perbaiki HANYA dua bentuk kata kerja (teaches, can)."
+      },
+      "answerKey": "When I was in Grade 5, my uncle taught me to swim, and after a month I could cross the whole pool.",
+      "acceptedAnswers": ["When I was in Grade 5, my uncle taught me to swim, and after a month I was able to cross the whole pool.", "When I was in Grade 5, my uncle taught me to swim and after a month I could cross the whole pool.", "When I was in Grade 5 my uncle taught me to swim, and after a month I could cross the whole pool."],
+      "explanation": "Seluruh cerita terjadi di masa lalu ('When I was in Grade 5'): teaches → taught (bukan 'teached') dan can → could. Kata kerja modal pun harus ikut berubah, dan ini yang sering terlewat saat bercerita spontan.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 60
     }
   ]
 }

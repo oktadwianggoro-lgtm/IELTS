@@ -206,7 +206,7 @@
         "instructions": "Tulis TIDAK LEBIH DARI TIGA KATA."
       },
       "answerKey": "small sample size",
-      "acceptedAnswers": ["small sample", "a small sample", "sample too small"],
+      "acceptedAnswers": ["small sample", "a small sample", "sample too small", "the small sample", "sample size", "the sample size", "its sample size"],
       "explanation": "Josh: kelemahan utamanya \"the sample size was too small\"; mereka hanya meneliti sekitar empat puluh porsi makanan. Jawaban \"forty meals\" tidak tepat karena itu contoh, bukan nama kelemahannya.",
       "evidence": "Josh: \"its main weakness was that the sample size was too small. They only looked at about forty meals...\"",
       "topics": ["academic-discussion", "science"],

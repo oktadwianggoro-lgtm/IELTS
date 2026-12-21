@@ -1,0 +1,405 @@
+{
+  "code": "PAKET-28",
+  "order": 28,
+  "title": "Paket 28 — Bukti, Kepercayaan, dan Pilihan",
+  "description": "Paket tingkat ahli tentang bagaimana bukti dinilai dan keputusan dibentuk: dari krisis replikasi dan spesies kembar hingga etika nudging. Naskah padat dengan parafrase jauh dan soal inferensi.",
+  "tier": "EXPERT",
+  "targetBand": "8.0–9.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Translation agency contract",
+      "topic": "economy-business",
+      "voices": { "Marcus": "m", "Ingrid": "f" },
+      "script": [
+        ["Marcus", "Good morning, Penrose Language Services, Marcus speaking."],
+        ["Ingrid", "Good morning. You sent us a draft contract on Tuesday for some translation work. We're nearly ready to sign, but a few of the details have moved since we first spoke, so I'd like to go through it with you."],
+        ["Marcus", "By all means. Let me bring up the file. Which company is it?"],
+        ["Ingrid", "Hallam Respiratory. We make breathing equipment for hospitals. You've got my colleague Peter down as the contact, but he's moved to another department, so could you put my name instead? It's Ingrid Thorvald."],
+        ["Marcus", "Is that with an E on the end?"],
+        ["Ingrid", "People always add one, but no. It's T, H, O, R, V, A, L, D."],
+        ["Marcus", "Thank you. Now, the draft describes the job as an operating manual for a portable ventilator."],
+        ["Ingrid", "Yes, that's the first thing that's changed. The engineers are still revising the manual, so that'll have to wait until the summer. What we need now is the training handbook that goes with it, the one we give to ward staff."],
+        ["Marcus", "Right, I'll amend that. And does that affect the length? I've quoted for forty-two thousand words."],
+        ["Ingrid", "It does. The handbook was going to be about forty-two thousand as well, funnily enough, but we've taken out an appendix, which brings it down to thirty-eight thousand five hundred."],
+        ["Marcus", "That's helpful. And the target languages are Portuguese and Spanish?"],
+        ["Ingrid", "Portuguese, certainly. We've since discovered that our Madrid office can deal with the Spanish themselves. But we've just won an order from a hospital group in Warsaw, so the second language should be Polish."],
+        ["Marcus", "We have a strong team for that, so it's no problem. Did you have any particular requirements about who does the work? For medical texts some clients ask for a translator who's a qualified doctor."],
+        ["Ingrid", "I don't think we need to go that far, and I imagine it would be expensive. What matters is that the instructions sound natural to the people who'll use them. So we'd want someone who has worked in nursing at some stage. That's not negotiable, I'm afraid."],
+        ["Marcus", "Understood. I can think of two people straight away. One thing that would help us is any reference material. Previous translations, for example, or a style guide."],
+        ["Ingrid", "We've nothing translated that I'd want you to copy, frankly. But we do have a glossary of about three hundred technical terms that our regulator has approved, and those have to be used exactly as they stand. I'll email it this afternoon."],
+        ["Marcus", "Perfect. I'll add a clause saying so. Let's look at the timetable. I've got the complete translation being delivered on the third of March."],
+        ["Ingrid", "That's still fine for the whole thing. But could we have the first half earlier, so that our reviewers can make a start? I was hoping for the eleventh of February."],
+        ["Marcus", "Hmm, with the change of language I'd be nervous about promising that. Could you live with the eighteenth?"],
+        ["Ingrid", "The eighteenth of February. Yes, that would still leave us enough time."],
+        ["Marcus", "Good. Then there's the price. Our normal rate for medical material is sixteen pence a word. However, for anything over thirty thousand words there's a reduction, so you'd be paying fourteen."],
+        ["Ingrid", "And that covers a second translator checking the text?"],
+        ["Marcus", "It does. Checking is always included; it's only page design that we charge for separately, and you haven't asked for that."],
+        ["Ingrid", "No, our own people will do the layout. What about payment terms? The draft says a quarter in advance, which is fine, and the balance within thirty days of the invoice. The trouble is that our finance department never pays anybody in under forty-five."],
+        ["Marcus", "I'd have to ask my director. Actually, no, she agreed to the same thing for another manufacturer last month, so I'm happy to write in forty-five days."],
+        ["Ingrid", "That's a relief. So once you've made all those changes, will you email me a version that I can sign electronically?"],
+        ["Marcus", "I'll email it for you to check. But because this is regulated material, our insurers want an original signature on paper. Please don't trust it to the ordinary post, though, as we've had things go astray. If you send it by courier, we'll cover the cost."],
+        ["Ingrid", "That's no trouble at all. I'll look out for your email, then. Thanks for being so flexible."],
+        ["Marcus", "A pleasure. You should have it by lunchtime tomorrow."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Changes to draft contract – Hallam Respiratory",
+          "limit": 2,
+          "items": [
+            { "q": "New contact person: Ingrid ____", "key": "Thorvald", "ex": "Nama dieja T-H-O-R-V-A-L-D. Ia menegaskan tidak ada huruf E di akhir, meskipun orang sering menambahkannya.", "ev": "It's T, H, O, R, V, A, L, D." },
+            { "q": "Document to be translated first: training ____", "key": "handbook", "ex": "Manual pengoperasian ditunda sampai musim panas; yang dibutuhkan sekarang adalah training handbook.", "ev": "What we need now is the training handbook that goes with it" },
+            { "q": "Revised length: ____ words", "key": "38,500", "alt": ["38500", "38 500"], "ex": "Angka 42.000 adalah jumlah sebelum lampiran dihapus. Setelah dihapus, panjangnya menjadi 38.500 kata.", "ev": "which brings it down to thirty-eight thousand five hundred" },
+            { "q": "Target languages: Portuguese and ____", "key": "Polish", "ex": "Bahasa Spanyol dikerjakan sendiri oleh kantor Madrid, sehingga bahasa kedua diganti menjadi Polandia.", "ev": "so the second language should be Polish" },
+            { "q": "Translator must have experience of ____", "key": "nursing", "ex": "Ingrid tidak mensyaratkan dokter, tetapi penerjemah harus pernah bekerja di bidang keperawatan dan syarat itu tidak bisa ditawar.", "ev": "we'd want someone who has worked in nursing at some stage" },
+            { "q": "Client will supply a ____ that must be followed exactly", "key": "glossary", "ex": "Klien akan mengirim glosarium istilah teknis yang harus dipakai persis. Terjemahan lama justru tidak ingin ditiru.", "ev": "we do have a glossary of about three hundred technical terms that our regulator has approved, and those have to be used exactly as they stand" },
+            { "q": "First half to be delivered by: ____", "key": "18 February", "alt": ["18th February", "February 18", "February 18th", "18 Feb"], "ex": "Ingrid semula meminta 11 Februari, tetapi keduanya sepakat pada tanggal 18. Tanggal 3 Maret adalah untuk terjemahan lengkap.", "ev": "The eighteenth of February. Yes, that would still leave us enough time." },
+            { "q": "Agreed rate: ____ pence per word", "key": "14", "alt": ["fourteen"], "ex": "Tarif normal 16 pence, tetapi teks di atas 30.000 kata mendapat potongan menjadi 14 pence.", "ev": "for anything over thirty thousand words there's a reduction, so you'd be paying fourteen" },
+            { "q": "Balance to be paid within ____ days of the invoice", "key": "45", "alt": ["forty-five"], "ex": "Draf menyebut 30 hari, tetapi Marcus setuju mengubahnya menjadi 45 hari.", "ev": "I'm happy to write in forty-five days" },
+            { "q": "Signed paper contract to be returned by ____", "key": "courier", "ex": "Tanda tangan asli harus dikirim lewat kurir; Marcus meminta agar tidak memakai pos biasa.", "ev": "If you send it by courier, we'll cover the cost." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Conserving Wexcombe Cathedral",
+      "topic": "society-culture",
+      "voices": { "Helena": "f" },
+      "script": [
+        ["Helena", "Good evening, everyone, and thank you for coming to this open evening at Wexcombe Cathedral. I'm Helena Marsh, and I'm in charge of the works department, which means that everything from the spire to the drains is my responsibility. I'll explain how we go about looking after the building, and then I'll describe what you'll see if you come on one of our tours of the current projects."],
+        ["Helena", "People often ask me when the restoration will be finished, and I have to disappoint them. A building of this size is never finished. We used to wait until something fell off and then launch a huge appeal for money. That changed about fifteen years ago. Now we inspect a fifth of the building every year, so that small defects are dealt with while they're still small. It hasn't actually reduced our annual spending, I should admit, but it has put a stop to the sudden crises, and those were what really frightened the trustees."],
+        ["Helena", "Now, how do we decide what to replace? The answer surprises visitors. We're not trying to make the cathedral look as it did when it was completed. If a carved face has lost its nose, it stays without a nose. We cut new stone only where the old stone has stopped doing its job, for instance where it no longer throws rainwater clear of the wall. And when we do carve something new, we don't stain it to look old. It's a different colour for a few decades, and we feel that's simply being truthful."],
+        ["Helena", "Finding the right stone is a story in itself. The medieval quarry was only three miles away, but there's now a housing estate on top of it. For years we bought a similar limestone from abroad. It was a perfect match for colour, and cheap too, but it turned out to be less porous than ours, so moisture was forced into the old blocks around it and damaged them. We now use a quarry in the next county. It's a little yellower than I'd like, but it behaves in the same way as the original."],
+        ["Helena", "The department has eleven permanent staff, and we take on two apprentices each year. I'm sometimes told that computers will replace them. We do scan the building with lasers, and a machine can rough out a block faster than any mason. But what I value most in an experienced mason is the ear. They tap a stone, and from the ring they can tell whether it's sound inside. Our apprentices take years to develop that, and I haven't seen a device that does it reliably on site."],
+        ["Helena", "So, the tours. If you join one this season, you'll visit five places. The first is the north tower, where the scaffolding is. Unfortunately I can't promise that you'll reach the top, because a pair of peregrine falcons has nested on the parapet, and by law we can't go near them until the chicks have left. In the cloister, you'll see the opposite of what I've been describing. In the nineteenth century, an over-enthusiastic architect replaced almost all of the carving according to his own ideas of what the Middle Ages looked like. Scholars used to be scornful about it, but it's now protected in its own right."],
+        ["Helena", "Next is the east window. The glass was taken out in nineteen forty and stored in a cellar for safety. When it was put back, some of the panels went into the wrong openings, and nobody spotted it until a student compared them with an old engraving. We've decided to correct that, and you can watch the glaziers at work. Then we climb into the roof space over the nave. Tree-ring dating has shown that the timbers were felled some seventy years later than the documents had led us to believe, so the guidebooks are having to be rewritten."],
+        ["Helena", "And we end in the crypt, which is below the level of the river in winter. Every previous attempt to keep the water out simply drove it somewhere else, so we've stopped fighting. We let it come in, and we've moved everything that could be harmed. It's rather beautiful with a few inches of water on the floor, though you will need sensible shoes. Tours are on Thursdays, and you can book at the desk behind you. Now, who has a question?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does Helena say has been the main benefit of the present system of inspection?", "options": [["A", "The cathedral spends less on repairs each year."], ["B", "Unexpected emergencies no longer occur."], ["C", "It is easier to raise money from the public."]], "key": "B", "ex": "Sistem itu menghentikan krisis mendadak. Helena mengakui pengeluaran tahunan justru tidak turun, jadi A salah.", "ev": "it has put a stop to the sudden crises" },
+            { "q": "According to Helena, stone is replaced only when it", "options": [["A", "no longer performs its function."], ["B", "spoils the appearance of a carving."], ["C", "is a different colour from the stone around it."]], "key": "A", "ex": "Batu baru dipahat hanya bila batu lama 'stopped doing its job'. Wajah pahatan yang rusak dibiarkan, sehingga B salah.", "ev": "We cut new stone only where the old stone has stopped doing its job" },
+            { "q": "Why did the cathedral stop using imported limestone?", "options": [["A", "It became too expensive."], ["B", "It did not look like the original."], ["C", "It caused harm to neighbouring stone."]], "key": "C", "ex": "Batu impor kurang berpori sehingga kelembapan terdorong ke blok lama dan merusaknya. Warnanya cocok dan harganya murah, jadi A dan B salah.", "ev": "so moisture was forced into the old blocks around it and damaged them" },
+            { "q": "What does Helena particularly admire about experienced masons?", "options": [["A", "the speed at which they can shape a block"], ["B", "their ability to judge stone by its sound"], ["C", "their willingness to work with new technology"]], "key": "B", "ex": "Yang paling ia hargai adalah 'the ear': mengetuk batu dan menilai dari bunyinya. Soal kecepatan, mesin justru lebih unggul.", "ev": "what I value most in an experienced mason is the ear" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Helena say about each of the following parts of the cathedral? Choose the correct letter, A–H.",
+          "options": [["A", "Earlier work on it is now valued more highly than before."], ["B", "It is being altered to improve access for visitors."], ["C", "Access to part of it is restricted because of wildlife."], ["D", "A past mistake in reassembling it is being put right."], ["E", "Natural conditions there are now accepted rather than resisted."], ["F", "It has turned out to be less old than was thought."], ["G", "It was damaged by fire."], ["H", "Work there has been delayed by a shortage of money."]],
+          "items": [
+            { "q": "north tower", "key": "C", "ex": "Sepasang alap-alap bersarang di puncak, dan hukum melarang siapa pun mendekat, sehingga akses dibatasi.", "ev": "a pair of peregrine falcons has nested on the parapet, and by law we can't go near them" },
+            { "q": "cloister", "key": "A", "ex": "Pahatan abad ke-19 dulu dicemooh para ahli, tetapi kini dilindungi karena nilainya sendiri.", "ev": "Scholars used to be scornful about it, but it's now protected in its own right." },
+            { "q": "east window", "key": "D", "ex": "Beberapa panel kaca dipasang di bukaan yang salah ketika dikembalikan, dan kesalahan itu sekarang diperbaiki.", "ev": "some of the panels went into the wrong openings ... We've decided to correct that" },
+            { "q": "nave roof", "key": "F", "ex": "Penanggalan lingkar pohon menunjukkan kayunya ditebang sekitar 70 tahun lebih lambat daripada menurut dokumen, jadi usianya lebih muda.", "ev": "the timbers were felled some seventy years later than the documents had led us to believe" },
+            { "q": "crypt", "key": "E", "ex": "Air sungai kini dibiarkan masuk; mereka 'stopped fighting', artinya kondisi alam diterima.", "ev": "so we've stopped fighting. We let it come in" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the question below. Write ONE WORD ONLY for the answer.",
+          "limit": 1,
+          "items": [
+            { "q": "On which day of the week do the tours take place?", "key": "Thursdays", "alt": ["Thursday"], "ex": "Helena menutup dengan informasi bahwa tur diadakan setiap Kamis.", "ev": "Tours are on Thursdays" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Seminar on the replication crisis",
+      "topic": "academic-discussion",
+      "voices": { "Dr Okafor": "m", "Priya": "f", "Daniel": "m" },
+      "script": [
+        ["Dr Okafor", "Right, let's begin. This week's reading was about the large projects in which teams of psychologists repeated dozens of published experiments. Before we get to remedies, I'd like your reactions. Priya, what struck you?"],
+        ["Priya", "Well, everyone quotes the number of studies that failed, and I'd heard that before, so I was expecting it. What I hadn't appreciated was that even among the experiments that did work the second time, the effects had shrunk, often to about half of what was originally claimed. That's not something the newspapers mentioned."],
+        ["Dr Okafor", "No, and it matters a good deal. Daniel?"],
+        ["Daniel", "I kept being irritated by the word crisis, actually. I'm not saying the situation isn't serious. But it makes it sound as if something suddenly went wrong around twenty ten, when people were complaining about exactly these weaknesses in the nineteen sixties. They were just ignored."],
+        ["Priya", "Though maybe we needed a dramatic word for anyone to listen."],
+        ["Daniel", "Maybe. I'll give you that."],
+        ["Dr Okafor", "Let me add something that wasn't on the reading list. Twenty-nine teams of analysts were given one identical set of data about red cards in football, and were asked whether players with darker skin received more of them. Some teams found a clear effect and others found none at all. Now, nobody had cheated. Nobody had been careless either; their methods were all defensible. So when a result can't be repeated, what should we be slow to assume?"],
+        ["Priya", "That somebody behaved badly."],
+        ["Dr Okafor", "Precisely. Honest people make different, reasonable choices. So where does the root of the problem lie, in your view?"],
+        ["Daniel", "I started out blaming statistics teaching. You read some of these papers and it's obvious that the authors didn't understand their own tests."],
+        ["Priya", "But if that were the main thing, better courses would have cured it decades ago. People do what gets them a job. If journals want surprising, positive findings, that's what they'll be sent."],
+        ["Daniel", "Yes, I came round to that as well. You could train everyone perfectly and they'd still be rewarded for the wrong things."],
+        ["Dr Okafor", "Good. Now, you two are presenting next week. Have you settled on an approach?"],
+        ["Priya", "We'd talked about surveying several disciplines, medicine and economics as well as psychology."],
+        ["Daniel", "But fifteen minutes isn't long, and it would just turn into a list. So we thought we'd take a single well-known experiment, the one about willpower being used up like a fuel, and follow what happened to it over twenty years."],
+        ["Priya", "And let the general points come out of that."],
+        ["Dr Okafor", "Excellent. You'll still have to cover the proposed reforms, so let's rehearse those. What about preregistration, that is, publishing your plan before you collect data?"],
+        ["Priya", "I'm in favour, on the whole. My worry is about people who are just looking around to see what's there. Some of the best discoveries came from noticing something odd that nobody had planned for, and I can imagine researchers feeling that kind of work is no longer respectable."],
+        ["Dr Okafor", "That's a common anxiety. And registered reports go a step further. There, the journal agrees to publish on the basis of the plan, whatever the outcome."],
+        ["Daniel", "For me that's the strongest of the lot, because the decision is taken before anyone knows how it turned out. The temptation to tidy things up just disappears."],
+        ["Priya", "Agreed. It goes to the cause and not the symptoms."],
+        ["Dr Okafor", "What about simply demanding larger samples?"],
+        ["Daniel", "Nobody could object in principle. But testing two thousand people costs a fortune. The big, wealthy laboratories would manage, and a lecturer at a small college would be shut out."],
+        ["Priya", "Unless they pooled their efforts, but yes, that's how it would work out in the short term."],
+        ["Dr Okafor", "And open data? Requiring everyone to post their raw figures online?"],
+        ["Priya", "It sounds obviously right until you think about what's in the files. My sister took part in a study on depression. Even with the names removed, somebody who knew her age, her town and her job could work out who she was."],
+        ["Daniel", "I hadn't considered that. So it would need safeguards."],
+        ["Dr Okafor", "It would. Finally, there's the proposal to tighten the threshold for statistical significance, so that weaker results no longer count."],
+        ["Daniel", "I can see the appeal, but you'd still have a line, and people would still do whatever it took to get over it. You'd have the same game with the goalposts in a different place."],
+        ["Priya", "That's rather good. Can we put that on a slide?"],
+        ["Dr Okafor", "By all means. Just make sure you explain the alternatives too."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What did Priya find most surprising in the reading?", "options": [["A", "how many of the experiments could not be repeated"], ["B", "how much weaker the successfully repeated results were"], ["C", "how inaccurately newspapers had reported the figures"]], "key": "B", "ex": "Ia sudah menduga banyaknya kegagalan; yang baru baginya adalah efek yang menyusut pada studi yang berhasil diulang. Media hanya tidak menyebutkannya, bukan salah melaporkan angka.", "ev": "even among the experiments that did work the second time, the effects had shrunk" },
+            { "q": "Daniel objects to the word 'crisis' because it", "options": [["A", "exaggerates how serious the situation is."], ["B", "discourages people from listening to criticism."], ["C", "implies that the difficulties arose recently."]], "key": "C", "ex": "Menurut Daniel, kata itu memberi kesan masalah muncul tiba-tiba, padahal sudah dikeluhkan sejak 1960-an. Ia menyatakan situasinya memang serius, jadi A salah.", "ev": "it makes it sound as if something suddenly went wrong around twenty ten" },
+            { "q": "Dr Okafor mentions the football data in order to show that", "options": [["A", "conflicting results do not prove misconduct."], ["B", "large sets of data are often analysed carelessly."], ["C", "analysts should agree on a method in advance."]], "key": "A", "ex": "Tim-tim itu berbeda hasil tanpa curang atau ceroboh, jadi kegagalan mengulang hasil tidak membuktikan perilaku buruk.", "ev": "Honest people make different, reasonable choices." },
+            { "q": "The students agree that the main cause of the problem is", "options": [["A", "poor training in statistics."], ["B", "a lack of secure jobs in universities."], ["C", "the kind of work that is rewarded."]], "key": "C", "ex": "Daniel semula menyalahkan pengajaran statistik, tetapi akhirnya setuju dengan Priya bahwa insentif yang salah adalah akar masalahnya.", "ev": "You could train everyone perfectly and they'd still be rewarded for the wrong things." },
+            { "q": "What will the students' presentation concentrate on?", "options": [["A", "the history of one famous experiment"], ["B", "a comparison of several academic subjects"], ["C", "a list of recent failed studies"]], "key": "A", "ex": "Mereka memilih satu eksperimen terkenal dan mengikuti nasibnya selama 20 tahun; perbandingan antardisiplin ditinggalkan karena waktunya singkat.", "ev": "So we thought we'd take a single well-known experiment" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What comment is made about each of the following proposed reforms? Choose the correct letter, A–G.",
+          "options": [["A", "It would benefit those who already have most resources."], ["B", "It is already compulsory in some subjects."], ["C", "It may make unplanned investigation seem less acceptable."], ["D", "It might allow individuals to be identified."], ["E", "It would leave the underlying behaviour unchanged."], ["F", "It is effective because results cannot influence a decision."], ["G", "It would slow down the publication of important findings."]],
+          "items": [
+            { "q": "preregistration", "key": "C", "ex": "Priya khawatir penelitian yang sekadar menjelajah tanpa rencana akan dianggap tidak terhormat lagi.", "ev": "I can imagine researchers feeling that kind of work is no longer respectable" },
+            { "q": "registered reports", "key": "F", "ex": "Keputusan penerbitan diambil sebelum hasil diketahui, sehingga hasil tidak bisa memengaruhinya.", "ev": "the decision is taken before anyone knows how it turned out" },
+            { "q": "larger samples", "key": "A", "ex": "Hanya laboratorium besar dan kaya yang sanggup membiayainya, sedangkan dosen di kampus kecil akan tersisih.", "ev": "The big, wealthy laboratories would manage, and a lecturer at a small college would be shut out." },
+            { "q": "open data", "key": "D", "ex": "Walau nama dihapus, seseorang masih bisa dikenali dari umur, kota, dan pekerjaannya.", "ev": "somebody who knew her age, her town and her job could work out who she was" },
+            { "q": "a stricter significance threshold", "key": "E", "ex": "Orang tetap akan melakukan apa saja untuk melewati batas; hanya letak batasnya yang berubah.", "ev": "You'd have the same game with the goalposts in a different place." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Acoustic archaeology",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good afternoon. Archaeology is, by tradition, a silent subject. We dig up things that can be looked at, drawn and photographed, and museums put them behind glass. Today I want to introduce a small but growing field known as acoustic archaeology, or archaeoacoustics, which asks what the past sounded like, and whether the people who built ancient places cared about sound."],
+        ["Lecturer", "Let me start with the oldest evidence, which comes from painted caves in France. In the nineteen eighties, researchers walked through several of these caves in the dark, humming and singing, and noted where the cave answered them most strongly. They then compared those spots with a plan of the paintings. They reported that images tended to cluster where the resonance was greatest. In some narrow passages, too tight for elaborate painting, there were simply red dots at the most responsive points. More recent surveys, with better equipment, have found the connection to be real but rather weaker than was first claimed."],
+        ["Lecturer", "My second example is a ceremonial centre in the Andes of Peru, called Chavín de Huántar, which is around three thousand years old. Beneath its stone platforms runs a maze of underground galleries. In two thousand and one, excavators found twenty trumpets there, made from large sea shells. They'd clearly been played for generations, because the surfaces were worn smooth where fingers had held them. When similar instruments are sounded inside the galleries, the walls scatter the sound so thoroughly that a listener can't tell what direction it's coming from. Many archaeologists suspect that this was deliberate, and that the priests used the confusion to strengthen their authority."],
+        ["Lecturer", "Now, Stonehenge, in the south of England. The difficulty here is that many of the original stones have fallen or been removed, so measurements taken on the site today can't tell us much. A concrete replica of the monument exists in the United States, and that's been useful, but its blocks lack the irregular shape of real stones. So a British team built a model, one twelfth of the original size, with every stone in place. And because the model was twelve times smaller, they had to test it with sounds of twelve times the normal frequency, in other words with ultrasound, well beyond human hearing."],
+        ["Lecturer", "What they found was interesting. Within the circle, reflections from the stones reinforced the human voice, so that a speaker would've been heard clearly even when facing away from the audience. Yet very little of this reached anyone standing outside. That suggests that whatever took place there was meant for a small group, and not for a crowd in the surrounding fields. The team also noticed that there was no distinct echo, which visitors tend to expect, because the inner stones break up the reflections."],
+        ["Lecturer", "Let me say a word about method. To record how a space behaves, you need a sound that contains every frequency. Early researchers burst balloons, or fired a starting pistol. These are cheap, but no two bangs are identical. The preferred technique now is to play a tone that sweeps slowly from low to high through a loudspeaker, and record the result. From that recording, a computer can calculate how any other sound would have behaved in the same place, so we can listen to speech or singing as if we were there. We should remember, though, that a bare ruin isn't the building people knew. Ancient interiors often contained textiles, which soak up sound, and those have nearly always rotted away. And of course bodies absorb sound as well, so a full room and an empty one are quite different."],
+        ["Lecturer", "That brings me to the greatest problem in the field, which is intention. Every enclosed space has some acoustic effect. At the Maya pyramid of Chichén Itzá in Mexico, if you clap your hands at the foot of the staircase, the echo that comes back resembles the chirp of the quetzal, a bird that was sacred to the Maya. It's a delightful experience. But any long flight of steps with those proportions will do much the same, so we can't conclude that the architects planned it. To make a convincing case, we need several kinds of evidence pointing in the same direction: instruments, for instance, or written texts, or a pattern that's repeated at many sites. Without that, we risk hearing only what we'd like to hear."],
+        ["Lecturer", "Next week we'll look at medieval churches, where, happily, we do have documents. For that session, please read chapter four."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Notes on acoustic archaeology",
+          "limit": 1,
+          "items": [
+            { "q": "French caves: paintings were often located where ____ was strongest", "key": "resonance", "ex": "Gambar cenderung berkumpul di tempat resonansi paling kuat.", "ev": "images tended to cluster where the resonance was greatest" },
+            { "q": "French caves: in narrow passages, responsive points were marked with red ____", "key": "dots", "ex": "Di lorong yang terlalu sempit untuk lukisan rumit hanya ada titik-titik merah.", "ev": "there were simply red dots at the most responsive points" },
+            { "q": "Chavín de Huántar, Peru: excavators discovered trumpets made of ____", "key": "shells", "alt": ["shell", "seashells", "seashell"], "ex": "Dua puluh terompet itu dibuat dari cangkang laut besar.", "ev": "excavators found twenty trumpets there, made from large sea shells" },
+            { "q": "Chavín de Huántar: in the galleries, listeners cannot judge the ____ of a sound", "key": "direction", "ex": "Dinding menghamburkan bunyi sehingga pendengar tidak tahu arah datangnya.", "ev": "a listener can't tell what direction it's coming from" },
+            { "q": "Stonehenge: scale model had to be tested using ____", "key": "ultrasound", "ex": "Karena model 12 kali lebih kecil, frekuensi uji harus 12 kali lebih tinggi, yaitu ultrasonik.", "ev": "in other words with ultrasound, well beyond human hearing" },
+            { "q": "Stonehenge: contrary to visitors' expectations, there was no clear ____", "key": "echo", "ex": "Pengunjung biasanya mengharapkan gema, tetapi batu bagian dalam memecah pantulan sehingga tidak ada gema yang jelas.", "ev": "there was no distinct echo, which visitors tend to expect" },
+            { "q": "Methods: early researchers used a pistol or burst ____", "key": "balloons", "ex": "Peneliti awal meletuskan balon atau menembakkan pistol start.", "ev": "Early researchers burst balloons, or fired a starting pistol." },
+            { "q": "Problem: sound-absorbing ____ from ancient interiors have rarely survived", "key": "textiles", "ex": "Kain menyerap bunyi, tetapi hampir selalu sudah lapuk sehingga reruntuhan tidak mewakili bangunan aslinya.", "ev": "Ancient interiors often contained textiles, which soak up sound, and those have nearly always rotted away." },
+            { "q": "The main difficulty in the field is proving ____", "key": "intention", "ex": "Dosen menyebut masalah terbesar adalah niat: apakah efek bunyi memang direncanakan.", "ev": "the greatest problem in the field, which is intention" },
+            { "q": "Chichén Itzá, Mexico: a clap at the pyramid produces a noise similar to that of a sacred ____", "key": "bird", "alt": ["quetzal"], "ex": "Gema tepukan menyerupai suara quetzal, burung yang suci bagi bangsa Maya.", "ev": "the echo that comes back resembles the chirp of the quetzal, a bird that was sacred to the Maya" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Hidden in Plain Sight: The Puzzle of Cryptic Species",
+      "topic": "science",
+      "paragraphs": [
+        "For most of the twentieth century, the small bat that flits around British gardens at dusk was thought to be a single species, the common pipistrelle. Doubts arose when naturalists began to carry electronic detectors that convert the animals' ultrasonic calls into sounds that people can hear. Some pipistrelles were calling at a frequency of about 45 kilohertz and others at about 55, with very little in between. Closer study revealed that the two groups roosted separately, preferred somewhat different feeding grounds and did not interbreed. In the 1990s it was accepted that there were two species, and the higher-pitched animal is now called the soprano pipistrelle. Nobody had overlooked a rare creature in a remote forest. One of the commonest mammals in the country had simply been miscounted.",
+        "Biologists describe such animals as cryptic species: two or more species that have been classified as one because they look the same, or nearly the same, to human observers. The qualification is important, since the animals themselves are seldom confused. Taxonomy, the science of classification, grew up around museum collections of skins, shells and pinned insects, and therefore came to depend on what could be seen in a dead specimen. Animals that tell each other apart by scent, by song or by the timing of their courtship leave little trace of this in a drawer.",
+        "What transformed the subject was cheap genetic analysis. A celebrated case involves a skipper butterfly from north-west Costa Rica, first described in the eighteenth century and regarded ever since as one widespread species. Ecologists who reared thousands of its caterpillars were puzzled to find that these came in several distinct colour patterns, and that caterpillars of each pattern fed on particular plants, even though the adults that emerged were almost indistinguishable. When a short, standard section of DNA was compared, the specimens fell into about ten clusters that matched the differences among the caterpillars. The genetic evidence had not so much contradicted the field observations as explained them.",
+        "Why should evolution divide a population without altering its appearance? One answer is that the split may be recent, and that visible differences have not had time to accumulate. This cannot be the whole story, however, because some cryptic species are known to have been separate for millions of years. A second possibility is that the environment allows only one workable design. In extreme habitats such as deep caves or polar seas, any departure from a proven body plan may be fatal, so lineages go their separate ways genetically while remaining outwardly alike. A third is that the crucial changes occurred in signals that we do not perceive.",
+        "The matter is not merely academic. In the early twentieth century, doctors in Europe were baffled by districts where a mosquito known to transmit malaria was abundant but the disease was absent. The solution came in the 1920s, when it was noticed that the insect's eggs, unlike the adults, carried several different patterns. The supposed carrier was a group of species, only some of which habitually fed on human beings; others preferred cattle. Control programmes could then be aimed at the culprits. Similar complexes have since been identified among the malaria mosquitoes of Africa, whose members differ in where they rest and when they bite, and consequently in how well bed nets and indoor spraying work against them.",
+        "Conservation is affected too. When a species is divided, each of the resulting species has a smaller population and a smaller range than the original, and may turn out to be in far greater danger. African elephants were long managed as one species. Separate assessments of the forest elephant and its larger savanna relative showed that the former was in a much more critical position, a fact previously concealed by the combined total. There is a practical risk in captivity as well: animals from two unrecognised species that are paired in a breeding programme may produce infertile young, or none.",
+        "Not everyone welcomes the flood of new names. Some taxonomists complain that species are being multiplied on the strength of small genetic differences that might equally well indicate regional populations. They point out that no agreed figure exists for the amount of divergence that separates one species from another, and that a single gene can give a misleading picture of an animal's history. Officials who enforce wildlife laws, meanwhile, may be asked to distinguish between species that cannot be told apart without a laboratory. For these reasons, most specialists now insist on several independent lines of evidence, combining genetics with behaviour, ecology or a renewed search for physical features. Such a search is often rewarded. Once researchers know that there are two species, they frequently find a small difference, in the shape of a bone or the spacing of teeth, that had been visible all along.",
+        "How many cryptic species there may be is anyone's guess. They have been reported in almost every major group of animals, but some groups have been examined far more intensively than others, so apparent patterns may reflect the interests of scientists more than the workings of nature. What does seem certain is that estimates of the planet's biological diversity based on appearance alone are too low."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "The two kinds of pipistrelle were first distinguished by means of their calls.", "key": "TRUE", "ex": "Keraguan muncul saat detektor menunjukkan dua kelompok frekuensi panggilan, sebelum penelitian lanjutan.", "ev": "Some pipistrelles were calling at a frequency of about 45 kilohertz and others at about 55" },
+            { "q": "The soprano pipistrelle is less numerous in Britain than the common pipistrelle.", "key": "NOT GIVEN", "ex": "Teks hanya menyatakan ada dua spesies dan hewan ini sangat umum; jumlah keduanya tidak dibandingkan.", "ev": "One of the commonest mammals in the country had simply been miscounted." },
+            { "q": "Members of cryptic species usually have difficulty recognising their own kind.", "key": "FALSE", "ex": "Teks mengatakan hewan itu sendiri jarang keliru; yang tertipu adalah pengamat manusia.", "ev": "the animals themselves are seldom confused" },
+            { "q": "Observations of the Costa Rican caterpillars were consistent with the results of DNA analysis.", "key": "TRUE", "ex": "Sekitar sepuluh kelompok DNA cocok dengan perbedaan pada ulat; bukti genetik menjelaskan pengamatan lapangan.", "ev": "the specimens fell into about ten clusters that matched the differences among the caterpillars" },
+            { "q": "All cryptic species have become separate relatively recently.", "key": "FALSE", "ex": "Sebagian diketahui terpisah selama jutaan tahun, jadi pemisahan baru bukan penjelasan untuk semuanya.", "ev": "some cryptic species are known to have been separate for millions of years" },
+            { "q": "Cryptic species are more common in polar seas than in deep caves.", "key": "NOT GIVEN", "ex": "Keduanya hanya disebut sebagai contoh habitat ekstrem, tanpa perbandingan jumlah spesies.", "ev": "In extreme habitats such as deep caves or polar seas, any departure from a proven body plan may be fatal" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What part of the mosquito's life cycle enabled scientists to tell the European species apart?", "key": "eggs", "alt": ["the eggs", "its eggs", "egg"], "ex": "Pola pada telur berbeda-beda, sedangkan nyamuk dewasanya tampak sama.", "ev": "the insect's eggs, unlike the adults, carried several different patterns" },
+            { "q": "Which animals did the relatively harmless European mosquitoes prefer to feed on?", "key": "cattle", "ex": "Sebagian spesies biasa menggigit manusia, sedangkan yang lain lebih menyukai sapi.", "ev": "only some of which habitually fed on human beings; others preferred cattle" },
+            { "q": "Which type of African elephant was found to be in greater danger?", "key": "forest elephant", "alt": ["forest", "forest elephants", "the forest"], "ex": "'The former' merujuk ke gajah hutan yang disebut lebih dahulu, bukan gajah sabana.", "ev": "Separate assessments of the forest elephant and its larger savanna relative showed that the former was in a much more critical position" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "If two unrecognised species are paired in captivity, any young may be ____.", "key": "infertile", "ex": "Pasangan dari dua spesies yang tidak dikenali dapat menghasilkan anak yang mandul atau tidak sama sekali.", "ev": "may produce infertile young, or none" },
+            { "q": "Critics believe that some supposed new species may in fact be regional ____.", "key": "populations", "ex": "Perbedaan genetik kecil bisa saja hanya menandakan populasi regional, bukan spesies baru.", "ev": "small genetic differences that might equally well indicate regional populations" },
+            { "q": "To tell certain species apart, enforcement officials would need the help of a ____.", "key": "laboratory", "ex": "Beberapa spesies tidak bisa dibedakan tanpa laboratorium, sehingga menyulitkan penegak hukum satwa.", "ev": "species that cannot be told apart without a laboratory" },
+            { "q": "Estimates of global diversity are too low if they rely only on ____.", "key": "appearance", "ex": "Perkiraan yang hanya berdasar penampilan pasti terlalu rendah karena spesies kembar tidak terhitung.", "ev": "estimates of the planet's biological diversity based on appearance alone are too low" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Counts as Proof? How Science Set Its Standards",
+      "topic": "education",
+      "paragraphs": [
+        "When the Royal Society of London was founded in 1660, its members took as their motto the Latin phrase Nullius in verba, usually translated as 'take nobody's word for it'. The target was a long-standing habit of settling questions about nature by consulting respected authors. In the medieval universities, a claim could be defended by showing that it agreed with Aristotle or with one of the great medical writers of antiquity, and careful reasoning from accepted principles was rated above the reports of craftsmen and travellers. There had been notable exceptions, among them the eleventh-century scholar Ibn al-Haytham, who tested theories of vision by experiment. It was in the seventeenth century, however, that institutions began to form around the idea that nature should be questioned directly.",
+        "This created a new difficulty. If books could not be trusted, why should anyone trust a gentleman who claimed to have seen something unusual in his own house? Robert Boyle, whose air pump produced startling effects in an emptied glass vessel, approached the matter rather as a court of law would. He performed his trials before reliable witnesses and recorded their names. Air pumps were costly and prone to leaks, and few people could hope to own one, so he also published lengthy accounts, complete with detailed engravings and descriptions of his failures. His hope was that readers would be able to picture the scene so vividly that they became, in effect, witnesses themselves.",
+        "Watching an event, even in good company, does not reveal its cause. That lesson was driven home in 1784, when the French king appointed a commission, which included Benjamin Franklin and the chemist Antoine Lavoisier, to investigate the methods of a fashionable healer named Franz Mesmer. He and his followers claimed to cure the sick with an invisible magnetic fluid, and there was no doubt that patients responded dramatically. The commissioners' masterstroke was to blindfold the subjects. People who had been told that they were being magnetised fell into convulsions when nothing had been done to them, while those who were secretly magnetised felt nothing. The effects were genuine; the fluid was not. Concealing information from participants has been part of the experimenter's equipment ever since.",
+        "Medicine was slow to absorb the implications. Physicians prided themselves on treating each patient as unique, and regarded counting as beneath them. In the 1830s the Parisian doctor Pierre Louis recorded the progress of groups of patients with pneumonia and compared those who had been bled early in their illness with those bled later. Bloodletting, one of the oldest treatments in Europe, proved to be of far less value than was supposed. Many colleagues were outraged. An average, they objected, describes nobody in particular, and a doctor who followed such figures would be abandoning judgement for arithmetic. It was an argument about who had the right to decide as much as about what was true.",
+        "The mathematical tools for handling variation were developed a century later in an unlikely setting, an agricultural research station north of London. Ronald Fisher, who arrived there in 1919, had to work out whether differences in crop yields were due to fertiliser or simply to patches of better soil. His solution was to allocate treatments to plots at random, so that hidden advantages would tend to even out, and to calculate how often a difference as large as the one observed would turn up by chance. He suggested one time in twenty as a convenient limit. Fisher regarded this as a guide to which results deserved a second look, and expected experiments to be repeated, but in the hands of later researchers a rule of thumb hardened into a pass mark.",
+        "Random allocation reached the hospital ward in the 1940s, when British researchers tested streptomycin as a treatment for tuberculosis. The new drug was in short supply, and this turned out to be an advantage. As there was not enough for everyone, it could hardly be called unjust to choose patients by chance, and those who missed out received the standard treatment of the day, which was bed rest. The specialists who studied the X-ray photographs were not told which patients had been given the drug. The published report of 1948 became a model for clinical trials throughout the world, and in the following decades regulators came to demand such evidence before a medicine could be sold.",
+        "It would be wrong to conclude that science has at last arrived at a single test of truth. Particle physicists, who sift through immense numbers of collisions, insist on odds of millions to one before announcing a discovery, a level that would bring research on human beings to a halt. Geologists and astronomers can seldom experiment at all, and look instead for separate kinds of evidence that converge. Even review by fellow experts before publication, often assumed to be as old as science itself, did not become routine at many journals until the second half of the twentieth century. Standards of proof are better understood as a set of remedies, each devised when a particular way of being deceived had come to light. There is no reason to suppose that the list is complete."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "Scarcity makes a fair test possible"], ["ii", "Making absent readers feel present"], ["iii", "A guideline that became a rigid rule"], ["iv", "The high price of scientific equipment"], ["v", "Different subjects, different demands"], ["vi", "Turning away from respected texts"], ["vii", "A cure that worked without its supposed cause"], ["viii", "Resistance to the use of numbers"], ["ix", "Farmers who rejected expert advice"], ["x", "How the law borrowed from science"]],
+          "items": [
+            { "q": "Paragraph A", "key": "vi", "ex": "Paragraf A membahas penolakan terhadap kebiasaan menyelesaikan pertanyaan dengan merujuk penulis yang dihormati.", "ev": "The target was a long-standing habit of settling questions about nature by consulting respected authors." },
+            { "q": "Paragraph B", "key": "ii", "ex": "Boyle menulis laporan rinci agar pembaca seolah menjadi saksi. Mahalnya pompa (iv) hanya detail, dan justru Boyle yang meniru pengadilan, bukan sebaliknya (x).", "ev": "readers would be able to picture the scene so vividly that they became, in effect, witnesses themselves" },
+            { "q": "Paragraph C", "key": "vii", "ex": "Pasien benar-benar bereaksi, tetapi cairan magnetis yang diklaim sebagai penyebabnya tidak ada.", "ev": "The effects were genuine; the fluid was not." },
+            { "q": "Paragraph D", "key": "viii", "ex": "Para dokter menentang penghitungan dan angka rata-rata yang dipakai Louis.", "ev": "Physicians prided themselves on treating each patient as unique, and regarded counting as beneath them." },
+            { "q": "Paragraph E", "key": "iii", "ex": "Batas satu banding dua puluh dari Fisher hanyalah pedoman, tetapi mengeras menjadi nilai kelulusan. Petani tidak dibahas menolak saran (ix).", "ev": "a rule of thumb hardened into a pass mark" },
+            { "q": "Paragraph F", "key": "i", "ex": "Karena obat langka, pemilihan pasien secara acak tidak dianggap tidak adil, sehingga uji yang adil dapat dilakukan.", "ev": "The new drug was in short supply, and this turned out to be an advantage." },
+            { "q": "Paragraph G", "key": "v", "ex": "Fisika partikel, penelitian manusia, geologi, dan astronomi menuntut standar bukti yang berbeda.", "ev": "It would be wrong to conclude that science has at last arrived at a single test of truth." }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Guarding against error",
+          "limit": 1,
+          "items": [
+            { "q": "Boyle carried out his experiments in front of ____ whose identities he noted down.", "key": "witnesses", "ex": "Boyle melakukan percobaan di depan saksi tepercaya dan mencatat nama mereka.", "ev": "He performed his trials before reliable witnesses and recorded their names." },
+            { "q": "The commission of 1784 used a ____ to prevent subjects from knowing whether they were being treated.", "key": "blindfold", "ex": "Komisi menutup mata subjek agar mereka tidak tahu apakah sedang dimagnetisasi. Kata 'blindfold' juga berfungsi sebagai kata benda.", "ev": "The commissioners' masterstroke was to blindfold the subjects." },
+            { "q": "Louis's figures showed that the traditional practice of ____ was less useful than doctors had believed.", "key": "bloodletting", "ex": "Data Louis menunjukkan pengeluaran darah jauh kurang bermanfaat daripada yang dikira.", "ev": "Bloodletting, one of the oldest treatments in Europe, proved to be of far less value than was supposed." },
+            { "q": "Fisher, whose problem was that some areas had better ____, distributed treatments at random.", "key": "soil", "ex": "Perbedaan hasil panen bisa disebabkan petak tanah yang lebih baik, sehingga perlakuan dibagi secara acak.", "ev": "due to fertiliser or simply to patches of better soil" },
+            { "q": "In the streptomycin trial, patients who did not get the drug were prescribed bed ____.", "key": "rest", "ex": "Pasien yang tidak mendapat obat menerima pengobatan standar saat itu, yaitu istirahat di tempat tidur.", "ev": "those who missed out received the standard treatment of the day, which was bed rest" },
+            { "q": "Specialists who examined the patients' ____ were unaware of who had received it.", "key": "photographs", "alt": ["X-rays", "X-ray", "x-rays"], "ex": "Ahli yang mempelajari foto sinar-X tidak diberi tahu pasien mana yang mendapat obat.", "ev": "The specialists who studied the X-ray photographs were not told which patients had been given the drug." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Gentle Push: Nudging and the Problem of Autonomy",
+      "topic": "government-law",
+      "paragraphs": [
+        "Enrol workers in a pension scheme unless they object, and most will stay in it; ask them to fill in a form to join, and many will never get round to it. The money at stake is the same in both cases, and so is the freedom to say no. Findings of this kind lie behind the policy known as nudging, which its founders defined as arranging the context of a choice so that people are steered in a predictable direction without any option being forbidden or made significantly more expensive. Governments of the left and the right have adopted the idea with enthusiasm. It is cheap, it is popular with ministers who dislike passing laws, and it appears to reconcile two aims that usually pull apart: improving people's lives and leaving them alone.",
+        "Whether it really does so is another matter. The usual defence begins with the observation that there is no neutral way to present a choice. A canteen must put something at the front of the counter, and a form must have some box ticked or none. Since influence is unavoidable, the argument runs, it may as well be benign. The premise is sound, but the conclusion is too quick. It is true that I cannot walk down a street without affecting the people around me; it does not follow that there is no difference between brushing past a stranger by accident and steering him by the elbow towards a shop of my choosing. What makes a nudge a nudge is precisely that somebody intended it, and intentions can be questioned in a way that accidents cannot.",
+        "Critics have been equally hasty in the other direction. Some speak as if every default setting were a species of mind control. This rests on a flattering picture of the person who is supposedly being invaded, a sovereign reasoner who weighs each decision afresh and would do so always if only the experts would go away. No such person exists. We rely on habit, imitation and convenience for the great majority of what we do, and are none the less ourselves for it. If autonomy required constant deliberation, breakfast would defeat most of us. A sensible notion of autonomy concerns whether we could reconsider when it mattered, and whether we would endorse the way in which we had been influenced if we came to know of it.",
+        "That last condition has a practical consequence. A nudge that can be announced without losing its effect is on much safer ground than one that works only in the dark. In experiments, telling people that a default had been chosen in order to influence them has generally done little to weaken it, which is encouraging. It suggests that officials have no good reason to be secretive. Suppose, by contrast, that a department were to discover that a policy worked only as long as nobody noticed it. The need for concealment would itself be evidence that citizens were being handled and not addressed, and the policy ought to be dropped, however admirable its purpose.",
+        "Openness, though, is not enough. My greater anxiety about nudging concerns what it does over time. A person who is automatically enrolled in a pension may retire more comfortably than one who was not, but has learned nothing about saving, and will be no better prepared for the next financial decision, which may not come with a helpful default attached. Some psychologists have therefore proposed an alternative that they call boosting. In place of rearranging the counter, one teaches people a simple rule for composing a meal, or presents medical risks as plain numbers that a patient can interpret. A boost requires the learner's cooperation and is consequently harder to impose. It is also slower, and it will always reach fewer people. I do not see that as a decisive objection, because a skill travels with its owner, whereas a default stays where the architect put it.",
+        "Neither approach should be allowed to crowd out a third. Consider obesity. A government may shrink the plates in public canteens, or teach shoppers to decode labels, and may point to modest gains from each. Meanwhile, the price of fresh food, the hours that people work and the freedom of manufacturers to advertise to children remain exactly as they were. Techniques that operate on individuals carry the quiet suggestion that individuals are where the problem lies. This suits industries that would much rather sponsor an information campaign than face regulation. It is not an accident, I suspect, that nudging became fashionable at a moment when governments had lost confidence in their ability to do anything larger.",
+        "None of this amounts to a case for abolition. Defaults have to be set by somebody, and it would be perverse to set them badly out of respect for freedom. What the critics have rightly exposed is a temptation: to treat the mild character of the instrument as an excuse for not asking who holds it. A law is debated, voted upon and, if it proves foolish, repealed. A nudge can be introduced by a small team on a Tuesday afternoon. If such measures are to be compatible with self-government, they should be published, evaluated and open to challenge like any other exercise of public power. A gentle push is still a push, and those who are pushed are entitled to know by whom, and why."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What is the writer's purpose in describing pension schemes in the first paragraph?", "options": [["A", "to argue that workers should be obliged to save"], ["B", "to show that the form in which a choice is offered affects behaviour"], ["C", "to explain why different governments have opposed nudging"], ["D", "to illustrate how nudges can reduce people's options"]], "key": "B", "ex": "Uang dan kebebasan menolak sama pada kedua cara; hanya penyajian pilihan yang mengubah perilaku. Opsi tidak dikurangi, jadi D salah.", "ev": "The money at stake is the same in both cases, and so is the freedom to say no." },
+            { "q": "The writer refers to steering a stranger by the elbow in order to", "options": [["A", "demonstrate that physical force differs from persuasion."], ["B", "support the view that influence cannot be avoided."], ["C", "suggest that nudges are usually unwelcome."], ["D", "distinguish deliberate influence from influence that is unintended."]], "key": "D", "ex": "Contoh itu membedakan menyenggol secara tidak sengaja dengan mengarahkan secara sengaja. Penulis menerima premis bahwa pengaruh tak terhindarkan, tetapi justru menolak kesimpulannya, jadi B salah.", "ev": "What makes a nudge a nudge is precisely that somebody intended it" },
+            { "q": "In the third paragraph, the writer criticises some opponents of nudging for", "options": [["A", "having an unrealistic idea of how people normally make decisions."], ["B", "relying too much on the opinions of experts."], ["C", "ignoring the harm that habits can do."], ["D", "defining autonomy in terms that are too vague."]], "key": "A", "ex": "Pengkritik membayangkan manusia yang selalu menimbang setiap keputusan, padahal orang seperti itu tidak ada.", "ev": "a sovereign reasoner who weighs each decision afresh ... No such person exists." },
+            { "q": "What does the writer imply about information campaigns in the sixth paragraph?", "options": [["A", "They are more effective than changes to canteens."], ["B", "They are rejected by most shoppers."], ["C", "They may serve the interests of companies that wish to avoid stricter rules."], ["D", "They are generally paid for by governments."]], "key": "C", "ex": "Industri lebih suka mensponsori kampanye informasi daripada menghadapi regulasi, jadi kampanye itu menguntungkan mereka.", "ev": "This suits industries that would much rather sponsor an information campaign than face regulation." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the reading passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "A person who acts out of habit can still be regarded as autonomous.", "key": "YES", "ex": "Penulis menyatakan kita mengandalkan kebiasaan dan tetap menjadi diri sendiri; otonomi tidak menuntut pertimbangan terus-menerus.", "ev": "We rely on habit, imitation and convenience for the great majority of what we do, and are none the less ourselves for it." },
+            { "q": "Officials are justified in hiding the purpose of a nudge if the goal is sufficiently worthwhile.", "key": "NO", "ex": "Kebijakan yang hanya berhasil bila disembunyikan harus dihentikan, betapapun mulia tujuannya.", "ev": "the policy ought to be dropped, however admirable its purpose" },
+            { "q": "Boosting costs governments more than nudging does.", "key": "NOT GIVEN", "ex": "Penulis menyebut boosting lebih lambat, lebih sulit dipaksakan, dan menjangkau lebih sedikit orang, tetapi tidak membandingkan biayanya.", "ev": "It is also slower, and it will always reach fewer people." },
+            { "q": "The limited reach of boosting is a sufficient reason to prefer nudging.", "key": "NO", "ex": "Penulis tidak menganggap jangkauan terbatas sebagai keberatan yang menentukan, karena keterampilan dibawa oleh pemiliknya.", "ev": "I do not see that as a decisive objection" },
+            { "q": "It would be unreasonable to choose poor defaults for the sake of freedom.", "key": "YES", "ex": "Kata 'perverse' menunjukkan bahwa memilih default yang buruk demi kebebasan dianggap tidak masuk akal.", "ev": "it would be perverse to set them badly out of respect for freedom" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–H.",
+          "options": [["A", "because it can be put in place without public debate."], ["B", "because it can be applied in situations nobody planned for."], ["C", "because it implies that personal behaviour is the source of the trouble."], ["D", "because it generally survives being made public."], ["E", "because it makes certain options illegal."], ["F", "because it seems to combine welfare with liberty."], ["G", "because it has been shown to fail in most countries."], ["H", "because it depends on advanced technology."]],
+          "items": [
+            { "q": "Nudging has attracted politicians", "key": "F", "ex": "Nudging tampak mendamaikan dua tujuan: memperbaiki hidup orang dan membiarkan mereka bebas.", "ev": "it appears to reconcile two aims that usually pull apart: improving people's lives and leaving them alone" },
+            { "q": "The influence of a default need not be kept secret", "key": "D", "ex": "Eksperimen menunjukkan pemberitahuan hampir tidak melemahkan efek default.", "ev": "telling people that a default had been chosen in order to influence them has generally done little to weaken it" },
+            { "q": "A skill that has been learned is valuable", "key": "B", "ex": "Keterampilan ikut bersama pemiliknya, termasuk ke keputusan yang tidak dilengkapi default penolong.", "ev": "a skill travels with its owner, whereas a default stays where the architect put it" },
+            { "q": "Concentrating on techniques aimed at individuals can mislead", "key": "C", "ex": "Teknik semacam itu diam-diam menyiratkan bahwa masalahnya terletak pada individu, bukan harga, jam kerja, atau iklan.", "ev": "Techniques that operate on individuals carry the quiet suggestion that individuals are where the problem lies." },
+            { "q": "A nudge requires formal scrutiny", "key": "A", "ex": "Berbeda dari undang-undang yang diperdebatkan, nudge bisa diperkenalkan tim kecil kapan saja, sehingga perlu dipublikasikan dan dievaluasi.", "ev": "A nudge can be introduced by a small team on a Tuesday afternoon." }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "How semiconductor chips are manufactured",
+      "prompt": "The diagram below shows the process by which semiconductor chips are manufactured.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "process",
+        "title": "Manufacture of semiconductor chips",
+        "steps": [
+          "Sand is heated and refined to produce pure silicon",
+          "Silicon is melted and drawn into a cylindrical crystal",
+          "Crystal is sliced into thin wafers, which are polished",
+          "Wafer is coated with light-sensitive material",
+          "Ultraviolet light is shone through a patterned mask",
+          "Exposed areas are washed away and the pattern is etched",
+          "Selected areas are treated with chemicals; metal connections are added (steps 4–7 repeated many times)",
+          "Each chip on the wafer is tested electronically",
+          "Wafer is cut into individual chips; faulty ones are discarded",
+          "Working chips are sealed in protective packages and dispatched"
+        ]
+      },
+      "sampleAnswer": "The diagram illustrates how semiconductor chips are made from sand. Overall, the process is linear apart from one repeated sequence, and it consists of ten steps that fall into three broad phases: the preparation of silicon wafers, the creation of circuits on their surface, and the testing and packaging of the finished chips.\n\nIn the first phase, sand is heated and refined until pure silicon is obtained. This is then melted and drawn into a cylindrical crystal, which is sliced into thin wafers that are subsequently polished.\n\nThe second phase is the most intricate. Each wafer is given a light-sensitive coating, after which ultraviolet light is shone onto it through a patterned mask. The exposed areas are washed away and the pattern is etched into the surface. Selected areas are then treated with chemicals and metal connections are added. Unlike the other stages, which take place only once, this cycle is repeated many times.\n\nFinally, every chip is tested electronically while it is still part of the wafer. Only then is the wafer cut into individual chips, with any faulty ones being discarded. Those that work are sealed in protective packages, ready to be dispatched.",
+      "sampleNotes": "Task Achievement: ikhtisar menyebut jumlah langkah, tiga fase, dan satu siklus berulang; semua tahap dilaporkan tanpa opini. Coherence: paragraf mengikuti fase dan memakai penanda urutan yang bervariasi (after which, subsequently, only then). Lexical Resource: kosakata proses tepat (refined, etched, discarded) dengan parafrase alami. Grammar: kalimat pasif, klausa relatif, dan struktur partisip dipakai akurat."
+    },
+    "task2": {
+      "title": "Privacy versus security",
+      "essayType": "Opinion (agree/disagree)",
+      "prompt": "Some people believe that governments should be allowed to monitor citizens' private communications in order to keep the public safe. Others regard this as an unacceptable loss of privacy.\n\nTo what extent do you agree that public security is more important than individual privacy?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Few would deny that a state has a duty to protect its people, and modern criminals undoubtedly organise themselves online. Nevertheless, I largely disagree with the claim that security should take priority over privacy, because the two are less opposed than the question implies, and because surveillance on a mass scale damages the very society it is supposed to defend.\n\nThe strongest argument for monitoring is that it can prevent serious harm. If investigators can read the messages of a person who is planning an attack, lives may be saved, and it would be irresponsible to deny them that power altogether. What this justifies, however, is the observation of particular suspects, authorised by a judge on the basis of evidence. It does not justify collecting everybody's messages in case they prove useful. A police officer with good reason may search a house; we would not accept a law that allowed every house to be searched each night.\n\nThere are also practical and political objections to general surveillance. Investigators who are overwhelmed with information about innocent people may find it harder, not easier, to notice the few who are dangerous. More importantly, people behave differently when they believe that they are being watched. A journalist's source may stay silent, and an employee may decide not to report corruption. These losses are invisible, but they weaken the institutions that hold the powerful to account. Moreover, a database built by a trustworthy government will be inherited by its successors, whose intentions nobody can guarantee.\n\nIn conclusion, although I accept that privacy is not absolute and must sometimes yield to a specific and proven need, I do not believe that security in general outranks it. A sensible policy would permit targeted monitoring under independent supervision while protecting everyone else, since citizens who cannot speak freely are not truly secure.",
+      "sampleNotes": "Task Response: posisi jelas (largely disagree) sejak pembuka, mengakui argumen lawan lalu membatasinya, dan konsisten sampai simpulan. Coherence: setiap paragraf punya satu fungsi dan rujukan halus (what this justifies, these losses). Lexical Resource: kolokasi presisi (hold the powerful to account, independent supervision) tanpa klise. Grammar: kondisional, klausa relatif, dan kontras titik koma dikendalikan dengan baik."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Making choices when shopping", "questions": ["Do you usually decide what to buy before you go shopping?", "How much do you rely on other people's reviews?", "Do you find it easy to return things you don't like?", "Has the way you shop changed in the last few years?"] },
+        { "topic": "Old buildings", "questions": ["Are there many old buildings where you live?", "Did you visit historic buildings as a child?", "Would you like to live in a very old house?", "Do people in your country take good care of old buildings?"] },
+        { "topic": "Sounds", "questions": ["What sounds do you hear when you wake up?", "Are there any sounds that you find relaxing?", "Do you prefer to study in silence or with music?", "Which sounds remind you of your childhood?"] }
+      ],
+      "modelAnswer": "Do you usually decide what to buy before you go shopping? — In theory, yes. I write a list, and with groceries I'm fairly disciplined about it. Clothes are another story, though. I'll go out for a pair of socks and come home with a jacket.\n\nWould you like to live in a very old house? — I love the idea of it, the thick walls and the creaking stairs, but I suspect the reality would wear me down. My aunt has one, and there's always something leaking. I'd happily stay in one for a week.\n\nWhat sounds do you hear when you wake up? — Mostly motorbikes, I'm afraid, because our house is on a main road. If I'm up before five, though, it's surprisingly quiet, and you can hear the neighbour's birds."
+    },
+    "part2": {
+      "promptText": "Describe a leader you admire. This can be someone you know or someone famous.",
+      "points": ["who this person is", "what this person leads or led", "how he or she treats other people", "and explain why you admire this person as a leader"],
+      "modelAnswer": "I'd like to talk about someone who isn't famous at all, which is Mrs Ratna, who ran the volunteer clinic where I helped out for a couple of years when I was a student.\n\nIt was a tiny place, really, just three rooms behind a market, and it was open two evenings a week for people who couldn't afford to see a doctor. She wasn't a doctor herself, she was a retired accountant, so on paper she was the least qualified person in the building. But she was the one who held it all together. She found the money, she organised the rota, and she somehow persuaded very busy doctors to turn up after a full day's work.\n\nWhat I remember most is how she dealt with people. She was never loud. If something had gone wrong, she'd ask you to walk to the storeroom with her, and she'd say, right, tell me what happened, and then she'd actually listen. I once mixed up two patients' appointment cards, and it caused about an hour of chaos. I was expecting a real telling-off. Instead she asked me what would have made the mistake impossible, and the next week we had cards in two different colours. That was my idea, but only because she'd left room for it.\n\nAnd I think that's why I admire her. A lot of leaders want you to notice how much they're doing. With her it was the other way round. When she eventually moved away, the clinic carried on almost without a hiccup, because she'd quietly taught everyone to manage without her. I used to think leadership was about being indispensable, and she completely changed my mind about that."
+    },
+    "part3": {
+      "topic": "Leadership in society",
+      "questions": ["What qualities do people in your country expect from a political leader?", "Do you think leadership can be taught, or are some people born with it?", "Why do some very talented people make poor managers?", "Should leaders admit their mistakes in public?", "How might the skills that leaders need change in the future?", "Is it a good idea for schools to choose certain pupils as leaders?"],
+      "modelAnswer": "Do you think leadership can be taught, or are some people born with it? — I'd say a bit of both, but we tend to overestimate the born part. Some children are naturally confident, and because of that they get picked to be captain or to speak for the class, so they get years of practice that the quieter ones never have. By the time they're thirty it looks like a gift, but a good deal of it is experience. Things like running a meeting or giving honest feedback can certainly be learned. What's harder to teach is actually caring about the people you're responsible for.\n\nShould leaders admit their mistakes in public? — On the whole, yes, although I can see why they're reluctant. The moment a politician says sorry, the clip is all over the internet and their opponents use it for years. But if they never admit anything, people stop believing them even when they're telling the truth. I think it depends on what comes next. An apology on its own is cheap; an apology plus a clear change of course can really build trust."
+    }
+  }
+}

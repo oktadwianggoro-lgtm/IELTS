@@ -190,7 +190,7 @@
         "instructions": "Tulis angka band saja, misalnya 6.0."
       },
       "answerKey": "6.0",
-      "acceptedAnswers": ["6", "6.0"],
+      "acceptedAnswers": ["6", "6.0", "6,0"],
       "explanation": "Jumlah 24.5 ÷ 4 = 6.125. Angka .125 lebih dekat ke 6.0 daripada 6.5, jadi overall 6.0.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 45
@@ -204,7 +204,7 @@
         "instructions": "Tulis angka band saja."
       },
       "answerKey": "7.0",
-      "acceptedAnswers": ["7", "7.0"],
+      "acceptedAnswers": ["7", "7.0", "7,0"],
       "explanation": "7.0 + 6.5 + 6.0 + 7.5 = 27.0 ÷ 4 = 6.75 → dibulatkan naik ke 7.0.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 45
@@ -263,6 +263,7 @@
         "instructions": "Tulis angka band."
       },
       "answerKey": "5.5",
+      "acceptedAnswers": ["5,5"],
       "explanation": "Rata-rata yang berakhir .25 dibulatkan naik ke .5, jadi 5.25 → 5.5.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
@@ -279,6 +280,53 @@
       "explanation": "Lesson menjelaskan bahwa isi dan tingkat kesulitan kedua format sama; yang berbeda hanya cara mengerjakan.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STRAT-001-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Listening 6.0, Reading 5.5, Writing 5.5, Speaking 6.5. What is the overall band?",
+        "instructions": "Tulis angka band saja."
+      },
+      "answerKey": "6.0",
+      "acceptedAnswers": ["6", "6,0"],
+      "explanation": "Jumlah 23.5 ÷ 4 = 5.875. Angka ini lebih dekat ke 6.0 (selisih 0.125) daripada ke 5.5 (selisih 0.375), jadi overall 6.0.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "STRAT-001-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Dina has Listening 7.0, Reading 6.5 and Writing 6.0. What is the LOWEST Speaking band that gives her an overall band of 6.5?",
+        "instructions": "Tulis angka band saja."
+      },
+      "answerKey": "5.5",
+      "acceptedAnswers": ["5,5"],
+      "explanation": "Overall 6.5 tercapai mulai dari rata-rata 6.25, yaitu total 25.0. Dina sudah punya 7.0 + 6.5 + 6.0 = 19.5, jadi ia butuh 25.0 − 19.5 = 5.5. Dengan 5.0, rata-ratanya 6.125 dan dibulatkan turun ke 6.0.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "STRAT-001-Q11",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which applicant meets the requirement?",
+        "context": "University requirement: IELTS Academic, overall 6.5, no band below 6.0."
+      },
+      "options": [
+        { "id": "A", "text": "Academic: L 8.0, R 7.5, W 5.5, S 7.0" },
+        { "id": "B", "text": "Academic: L 6.5, R 6.0, W 6.0, S 6.5" },
+        { "id": "C", "text": "Academic: L 6.5, R 6.0, W 6.0, S 6.0" },
+        { "id": "D", "text": "General Training: L 7.0, R 7.0, W 7.0, S 7.0" }
+      ],
+      "answerKey": "B",
+      "explanation": "B: total 25.0 ÷ 4 = 6.25 → overall 6.5, dan semua skill minimal 6.0. A gagal karena Writing 5.5 walaupun overall-nya tinggi. C hanya 24.5 ÷ 4 = 6.125 → 6.0. D memakai jenis tes yang salah (General Training).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 75
     }
   ]
 }

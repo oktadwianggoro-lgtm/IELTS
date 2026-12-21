@@ -1,0 +1,536 @@
+{
+  "code": "PAKET-10",
+  "order": 10,
+  "title": "Paket 10 — Rumah, Kebun, dan Pilihan",
+  "description": "Tes lengkap tingkat pra-menengah: melaporkan pemanas rusak, kebun sewa, ulasan magang, cacing tanah, sejarah es krim dan peta, serta mengapa terlalu banyak pilihan bisa membingungkan.",
+  "tier": "PRE_INTERMEDIATE",
+  "targetBand": "5.0–5.5",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Reporting a broken heater",
+      "topic": "everyday-services",
+      "voices": { "Sandra": "f", "Daniel": "m" },
+      "script": [
+        ["Sandra", "Good morning, Harbour Lettings, repairs desk. Sandra speaking. How can I help?"],
+        ["Daniel", "Oh, hello. I'm renting one of your flats, and the heater in my living room has stopped working. It's really cold in there now."],
+        ["Sandra", "I'm sorry to hear that. Let me open a repair form for you. Could I take your surname first, please?"],
+        ["Daniel", "Yes, it's Merrick. Daniel Merrick."],
+        ["Sandra", "Is that M, E, R, I, C, K?"],
+        ["Daniel", "Nearly. There are two Rs in it. So it's M, E, double R, I, C, K."],
+        ["Sandra", "Thank you. And you're in Orchard House, is that right? I can see a Merrick in flat twenty."],
+        ["Daniel", "That was my first flat. I moved in September, and I'm in flat twelve now. It's in the same building, but two floors lower."],
+        ["Sandra", "Right, I'll change that on our system. Flat twelve. Now, let's talk about the heater. Is it a gas one?"],
+        ["Daniel", "No. There used to be a gas heater, but the landlord took it out last year. The new one is electric."],
+        ["Sandra", "That's useful to know, because we send a different engineer for those. And when did it stop working?"],
+        ["Daniel", "Well, it started making a strange noise on Monday, but it was still warm then. It was on Tuesday evening that it stopped completely."],
+        ["Sandra", "So, Tuesday. OK. Is there a small light on the front of the heater?"],
+        ["Daniel", "Yes, there is. It's normally green when the heater's on, but at the moment it's red. I tried pressing all the buttons, but nothing changed."],
+        ["Sandra", "Good, I'll tell the engineer about that. It may just need a new part. Do you have any other heating in the flat?"],
+        ["Daniel", "The bedroom's fine, and my neighbour has lent me a little fan, so I can manage for a few days. But while I'm on the phone, there's one more thing. In the bathroom, the tap won't stop dripping. It isn't serious, but it keeps me awake at night."],
+        ["Sandra", "No problem. I'll add the tap to the form, and the engineer can look at both things in one visit. Now, let me check the diary. He could come tomorrow, that's Friday, between eight and ten in the morning."],
+        ["Daniel", "Oh, I work on Friday mornings. Is there anything at the weekend?"],
+        ["Sandra", "Let me see. Yes, he's free on Saturday morning. He could be with you between nine and eleven."],
+        ["Daniel", "Saturday's perfect. I'll be at home all morning."],
+        ["Sandra", "Lovely. I've put that in the diary."],
+        ["Daniel", "Is there anything I should do before he comes? Should I turn the heater off at the wall?"],
+        ["Sandra", "No, please leave it on, because he'll want to see that red light himself. But he does need enough space to work, so if there's any furniture near the heater, could you move it?"],
+        ["Daniel", "Yes, there's a sofa right in front of it. I'll push that to the other side of the room. Do you want me to send you a photo of the heater?"],
+        ["Sandra", "That's kind, but we don't need one. You've described it very clearly."],
+        ["Daniel", "Great. And, um, what about the cost? Do I have to pay anything?"],
+        ["Sandra", "No, the landlord pays for repairs, however long the job takes."],
+        ["Daniel", "And what if it can't be repaired, and I need a completely new heater?"],
+        ["Sandra", "The landlord pays for that too. The only thing we charge tenants for is a missed visit. If the engineer arrives and there's nobody in to open the door, it's twenty-five pounds."],
+        ["Daniel", "That's fair. Don't worry, I'll be there."],
+        ["Sandra", "And one last thing. We used to phone everyone after a repair, but people were often busy. So these days you'll just get a text message asking if you're happy with the work. Please do answer it, because it helps us."],
+        ["Daniel", "I will. Will I get the engineer's report as well?"],
+        ["Sandra", "No, that goes to the landlord by email. But you can always ring me if you have a question."],
+        ["Daniel", "That's great. Thanks very much for your help, Sandra."],
+        ["Sandra", "You're welcome. Keep warm! Goodbye."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Harbour Lettings: repair form",
+          "limit": 2,
+          "items": [
+            { "q": "Tenant's name: Daniel ____", "key": "Merrick", "ex": "Sandra salah mengeja dengan satu R; Daniel membetulkannya: ada dua R, jadi Merrick.", "ev": "M, E, double R, I, C, K" },
+            { "q": "Address: Flat ____, Orchard House", "key": "12", "alt": ["twelve"], "ex": "Flat 20 adalah tempat tinggalnya yang lama; sekarang ia tinggal di flat 12.", "ev": "I'm in flat twelve now" },
+            { "q": "Type of heater: ____", "key": "electric", "ex": "Pemanas gas sudah dilepas tahun lalu. Pemanas yang baru memakai listrik.", "ev": "The new one is electric" },
+            { "q": "Day when the heater stopped working: ____", "key": "Tuesday", "ex": "Hari Senin baru terdengar bunyi aneh dan pemanas masih hangat. Pemanas mati total pada Selasa malam.", "ev": "It was on Tuesday evening that it stopped completely" },
+            { "q": "Colour of the light on the heater at present: ____", "key": "red", "ex": "Lampu biasanya hijau, tetapi saat ini berwarna merah.", "ev": "at the moment it's red" },
+            { "q": "Other problem: the ____ in the bathroom is dripping", "key": "tap", "ex": "Daniel menambahkan bahwa keran di kamar mandi terus menetes.", "ev": "In the bathroom, the tap won't stop dripping" },
+            { "q": "Engineer's visit: Saturday, between 9 a.m. and ____ a.m.", "key": "11", "alt": ["eleven"], "ex": "Pukul 8–10 adalah tawaran untuk hari Jumat, yang ditolak. Jadwal hari Sabtu adalah pukul 9–11.", "ev": "He could be with you between nine and eleven" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "What does Sandra ask Daniel to do before the engineer comes?",
+              "options": [["A", "make some space around the heater"], ["B", "switch the heater off"], ["C", "send a picture of the heater"]],
+              "key": "A",
+              "ex": "Sandra meminta perabot di dekat pemanas dipindahkan. Pemanas justru harus dibiarkan menyala, dan foto tidak diperlukan.",
+              "ev": "if there's any furniture near the heater, could you move it"
+            },
+            {
+              "q": "Daniel will have to pay if",
+              "options": [["A", "the repair takes a long time."], ["B", "a new heater is needed."], ["C", "he is not at home for the visit."]],
+              "key": "C",
+              "ex": "Penyewa hanya ditagih jika tidak ada orang di rumah saat teknisi datang. Perbaikan lama dan pemanas baru dibayar pemilik.",
+              "ev": "If the engineer arrives and there's nobody in to open the door, it's twenty-five pounds"
+            },
+            {
+              "q": "After the repair, the company will contact Daniel by",
+              "options": [["A", "telephone."], ["B", "text message."], ["C", "email."]],
+              "key": "B",
+              "ex": "Telepon adalah cara lama, sedangkan email dipakai untuk mengirim laporan kepada pemilik. Daniel akan menerima pesan teks.",
+              "ev": "these days you'll just get a text message asking if you're happy with the work"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to the allotment gardens",
+      "topic": "society-culture",
+      "voices": { "Margaret": "f" },
+      "script": [
+        ["Margaret", "Good morning, everyone, and welcome to the Mill Lane allotments. My name's Margaret Doyle, and I'm the secretary here. For anyone who is new to the idea, an allotment is a small piece of land that you rent so that you can grow your own fruit, vegetables and flowers. We have eighty of them on this site, and today you're all getting your first one, so congratulations!"],
+        ["Margaret", "First, a little about the place. People see the old wooden gate and think this must have been a farm. In fact, the railway company used to keep its coal here, next to the line. When the trains stopped using coal, the land was empty for years. The school next door hoped to turn it into a sports field, but in the end the council gave it to local gardeners. You may still find a few black stones when you dig!"],
+        ["Margaret", "Now, you've probably noticed that new members get half a plot, not a whole one. Some people think that's because we don't have enough land, but we actually have three full plots empty at the moment. It isn't about money either, although of course you do pay less. The reason is simply that in the past, beginners took a full plot, found that it was far too much work, and gave up after a few months. So start small, and after a year you can ask for more."],
+        ["Margaret", "We don't have many rules, and we try to be friendly about them. If you forget to pay your rent on time, we'll send you a reminder, and that's all. You can sell a few vegetables to your friends if you have too many. But there is one thing we are strict about, and that's weeds. If your plot is full of weeds, their seeds blow onto everybody else's. So if we've written to you twice and you've done nothing, we will give your plot to another person."],
+        ["Margaret", "So, what should you do first? Most people want to run out and plant potatoes straight away. Others go home and draw a beautiful plan. Those things can wait until next week. This afternoon, I'd like you to walk around and have a chat with the people whose plots are next to yours. They know the soil, they know where the wind comes from, and they often have extra plants to give away."],
+        ["Margaret", "Right, let me tell you about the things we share. By the main gate is the tool shed, where you can borrow spades, forks and so on. It's locked, so you'll need to enter a four-number code to open the door. You'll find the code on your membership card. Next to the shed is the greenhouse, which is great for young plants. It's lovely, isn't it? We only finished building it last month, so please be careful with the glass."],
+        ["Margaret", "In the middle of the site you'll see the little green tea hut. It sells hot drinks and cakes at the weekend. The people who work there are all members, and they do it in their free time, without any pay, so please be nice to them. Then there are the water taps. There's one at the end of every path. Remember that we turn the water off from November to March, because the pipes can freeze and break in cold weather."],
+        ["Margaret", "If you need to move something heavy, such as wood or bags of soil, we have a small trailer. It's very popular, so you can't just come and take it. You have to put your name on the list on the office door at least two days before. And finally, down by the stream, there's the picnic area. I'm afraid you can't use it just now. Some of the tables were damaged in the storm, and we're having them mended. It should be open again by the end of the month. Now, are there any questions before we look around?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "In the past, the land was used",
+              "options": [["A", "to store fuel."], ["B", "for playing sports."], ["C", "as a farm."]],
+              "key": "A",
+              "ex": "Perusahaan kereta menyimpan batu bara (bahan bakar) di sana. Peternakan hanya dugaan orang, dan lapangan olahraga hanya harapan sekolah.",
+              "ev": "the railway company used to keep its coal here"
+            },
+            {
+              "q": "Why do new members get half a plot?",
+              "options": [["A", "There is not enough land for everyone."], ["B", "Half a plot costs less to rent."], ["C", "A full plot is too hard for beginners."]],
+              "key": "C",
+              "ex": "Pemula dulu menyerah karena petak penuh terlalu berat. Lahan masih ada, dan Margaret berkata alasannya bukan uang.",
+              "ev": "beginners took a full plot, found that it was far too much work, and gave up after a few months"
+            },
+            {
+              "q": "A member can lose a plot by",
+              "options": [["A", "paying the rent late."], ["B", "not controlling weeds."], ["C", "selling vegetables."]],
+              "key": "B",
+              "ex": "Setelah dua surat tidak ditanggapi, petak yang penuh gulma diberikan kepada orang lain. Telat membayar hanya mendapat pengingat.",
+              "ev": "if we've written to you twice and you've done nothing, we will give your plot to another person"
+            },
+            {
+              "q": "What does Margaret want the new members to do today?",
+              "options": [["A", "meet the gardeners near them"], ["B", "make a drawing of their plot"], ["C", "plant their first vegetables"]],
+              "key": "A",
+              "ex": "Ia meminta mereka mengobrol dengan pemilik petak di sebelahnya. Menggambar rencana dan menanam kentang bisa menunggu.",
+              "ev": "have a chat with the people whose plots are next to yours"
+            }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What information does Margaret give about each of the following? Choose SIX answers from the box and write the correct letter, A–H.",
+          "heading": "Shared facilities",
+          "options": [
+            ["A", "It is free only on certain days."],
+            ["B", "It must be booked in advance."],
+            ["C", "Members need a code to use it."],
+            ["D", "It is very new."],
+            ["E", "It is not available in winter."],
+            ["F", "It is run by unpaid helpers."],
+            ["G", "It is closed for repairs."],
+            ["H", "It is only for people with a full plot."]
+          ],
+          "items": [
+            { "q": "the tool shed", "key": "C", "ex": "Pintu gudang alat terkunci dan dibuka dengan kode empat angka.", "ev": "you'll need to enter a four-number code to open the door" },
+            { "q": "the greenhouse", "key": "D", "ex": "Rumah kaca baru selesai dibangun bulan lalu.", "ev": "We only finished building it last month" },
+            { "q": "the tea hut", "key": "F", "ex": "Anggota yang bekerja di sana melakukannya tanpa bayaran.", "ev": "they do it in their free time, without any pay" },
+            { "q": "the water taps", "key": "E", "ex": "Air dimatikan dari November sampai Maret, yaitu selama musim dingin.", "ev": "we turn the water off from November to March" },
+            { "q": "the trailer", "key": "B", "ex": "Nama harus ditulis di daftar sedikitnya dua hari sebelumnya, artinya harus dipesan.", "ev": "You have to put your name on the list on the office door at least two days before" },
+            { "q": "the picnic area", "key": "G", "ex": "Meja rusak karena badai dan sedang diperbaiki, jadi area itu belum bisa dipakai.", "ev": "Some of the tables were damaged in the storm, and we're having them mended" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reviewing a student internship",
+      "topic": "workplace",
+      "voices": { "Dr Hale": "m", "Nadia": "f" },
+      "script": [
+        ["Dr Hale", "Come in, Nadia. Have a seat. So, today we're going to talk about your internship and then plan your final report. You spent six weeks at Brightwood, the furniture company, didn't you?"],
+        ["Nadia", "Yes, that's right. I finished two weeks ago."],
+        ["Dr Hale", "I was a little surprised when you chose it. Most of your classmates wanted a famous name on their CV."],
+        ["Nadia", "I know, and I did think about that. And Brightwood wasn't easy to get to, either. It took me an hour on the bus every morning. But only forty people work there, and I thought that in a company of that size I'd be able to see how every department works."],
+        ["Dr Hale", "That was good thinking. And how was the beginning? The first week is often hard."],
+        ["Nadia", "It was, but not in the way I expected. I'd worried that the work would be too difficult for me. In fact, my manager was on holiday, and nobody else knew what to give me. I had a nice desk and a new computer, but I just sat there with almost nothing to do."],
+        ["Dr Hale", "Oh dear. I'll mention that to the company, so that it doesn't happen to the next student. But things got better?"],
+        ["Nadia", "Much better. When my manager came back, I was busy all the time. I helped to take photographs for the website, and I sat in on the design meetings, which were quite interesting. But the thing I enjoyed most was going out with the sales team to see customers in their own homes. You suddenly understand how people really use a table!"],
+        ["Dr Hale", "That sounds like a valuable experience. Now, your manager has sent me his comments, and they're very positive. But I'd like to hear your own opinion. Is there anything you didn't do well?"],
+        ["Nadia", "Well, he was pleased with my reports, and I was never late. But I think I waited too long before asking for help. Once I spent two whole days trying to find a mistake in some figures. Then a colleague found it in five minutes. I should have spoken to her on the first day."],
+        ["Dr Hale", "Lots of people do that in their first job. It's good that you've noticed it. Now, I've also read the diary you kept."],
+        ["Nadia", "Was it all right? I was afraid it was too long."],
+        ["Dr Hale", "No, the length is fine, and your writing is clear. The thing is, it's mostly a list of what you did each day. You hardly ever say what you learned from it. When you write the report, that's what I want to see."],
+        ["Nadia", "OK, I understand. Could we go through the report now? I'm not sure how to organise it."],
+        ["Dr Hale", "Of course. Start with an introduction. Don't give me pages and pages about furniture. Just write a short history of the company, about half a page, so that the reader knows how it began."],
+        ["Nadia", "Right. And then, in the main part, should I describe all the different jobs I did?"],
+        ["Dr Hale", "No, that would be too much like the diary. Choose one project, and describe it in detail. Tell me what the problem was, what you did, and what the result was."],
+        ["Nadia", "I could write about the new website. Can I include some sales figures to show that it worked?"],
+        ["Dr Hale", "I'm afraid not. Those are private, and the company wouldn't like it. But you can use some photographs, as long as your manager agrees. Send him an email and ask."],
+        ["Nadia", "I'll do that today. And how should I finish?"],
+        ["Dr Hale", "Usually, students end by saying thank you to everybody, which is nice, but not very useful. I'd prefer you to give some advice to students who'll do an internship next year. What should they do, and what should they avoid?"],
+        ["Nadia", "I like that idea. I've got plenty to say! When do you need the report? Is it the end of April?"],
+        ["Dr Hale", "It was, but we've given everyone a bit more time. The new date is the fourteenth of May. And please don't email it to me. We need a printed copy, so take it to the department office. It's on the ground floor, next to the library."],
+        ["Nadia", "Great. Thank you, Dr Hale. That's really helped."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "Why did Nadia choose to work at Brightwood?",
+              "options": [["A", "It was easy to travel to."], ["B", "It was a small company."], ["C", "It was well known."]],
+              "key": "B",
+              "ex": "Hanya empat puluh orang bekerja di sana sehingga ia bisa melihat semua bagian. Perjalanannya satu jam dan perusahaannya bukan nama terkenal.",
+              "ev": "only forty people work there, and I thought that in a company of that size I'd be able to see how every department works"
+            },
+            {
+              "q": "What was the problem in Nadia's first week?",
+              "options": [["A", "She did not have her own computer."], ["B", "Her tasks were too difficult."], ["C", "She was not given enough work."]],
+              "key": "C",
+              "ex": "Manajernya sedang berlibur sehingga hampir tidak ada pekerjaan. Tugas sulit hanya kekhawatirannya, dan ia sudah punya komputer baru.",
+              "ev": "I just sat there with almost nothing to do"
+            },
+            {
+              "q": "Which activity did Nadia like best?",
+              "options": [["A", "visiting customers"], ["B", "taking photographs"], ["C", "attending design meetings"]],
+              "key": "A",
+              "ex": "Yang paling ia nikmati adalah pergi bersama tim penjualan ke rumah pelanggan. Dua kegiatan lain hanya disebut sebagai tugas biasa.",
+              "ev": "the thing I enjoyed most was going out with the sales team to see customers in their own homes"
+            },
+            {
+              "q": "What does Nadia think she did badly?",
+              "options": [["A", "She sometimes arrived late."], ["B", "She wrote unclear reports."], ["C", "She did not ask for help quickly."]],
+              "key": "C",
+              "ex": "Ia mengaku terlalu lama menunggu sebelum meminta bantuan. Laporannya dipuji dan ia tidak pernah terlambat.",
+              "ev": "I waited too long before asking for help"
+            },
+            {
+              "q": "What does Dr Hale say about Nadia's diary?",
+              "options": [["A", "It is too long."], ["B", "It does not say enough about what she learned."], ["C", "It is difficult to understand."]],
+              "key": "B",
+              "ex": "Buku harian itu sebagian besar hanya daftar kegiatan. Panjangnya sudah pas dan tulisannya jelas.",
+              "ev": "You hardly ever say what you learned from it"
+            }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Plan for the final report",
+          "limit": 1,
+          "items": [
+            { "q": "Introduction: write a short ____ of the company", "key": "history", "ex": "Dr Hale meminta sejarah singkat perusahaan, sekitar setengah halaman.", "ev": "Just write a short history of the company" },
+            { "q": "Main part: give a detailed description of one ____", "key": "project", "ex": "Nadia tidak perlu menulis semua pekerjaannya; cukup satu proyek yang dijelaskan rinci.", "ev": "Choose one project, and describe it in detail" },
+            { "q": "Include some ____ if the manager gives permission", "key": "photographs", "alt": ["photos"], "ex": "Angka penjualan bersifat rahasia, tetapi foto boleh dipakai jika manajer setuju.", "ev": "you can use some photographs, as long as your manager agrees" },
+            { "q": "Final part: give ____ to next year's students", "key": "advice", "ex": "Dr Hale lebih suka laporan ditutup dengan nasihat bagi mahasiswa tahun depan, bukan ucapan terima kasih.", "ev": "I'd prefer you to give some advice to students who'll do an internship next year" },
+            { "q": "Take a printed copy to the department ____ by 14 May", "key": "office", "ex": "Laporan cetak diserahkan ke kantor jurusan. Perpustakaan hanya petunjuk letaknya.", "ev": "take it to the department office" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The quiet work of earthworms",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good afternoon. Today's lecture is about an animal that you have all seen, but probably never studied: the earthworm. It isn't beautiful, and it doesn't do anything exciting. But I hope to show you that it is one of the most useful animals on Earth. We'll look at its body, then at what it does for the soil, then at some famous experiments, and finally at a place where worms are causing trouble."],
+        ["Lecturer", "Let's begin with the body. An earthworm has no eyes, no ears and no lungs. So how does it breathe? The answer is that oxygen passes directly through its skin. This only works if the worm stays wet, and that's why you see worms after rain, but not on a hot, dry day. The body is made of many rings, and on nearly every ring there are tiny, stiff hairs. You can't easily see them, but you can feel them. When the worm moves, these hairs hold on to the soil, a bit like the bottom of a sports shoe. They are also the reason why it's so hard for a bird to pull a worm out of the ground."],
+        ["Lecturer", "A worm eats dead leaves and other plant material, and it swallows a lot of soil too. Now, it doesn't have any teeth, so how does it break up its food? Well, inside its body there's a kind of strong stomach. The worm swallows grains of sand, and these rub against the food and turn it into very small pieces."],
+        ["Lecturer", "So, what does all this eating and digging do for the soil? First of all, the tunnels that worms make are important. Plant roots, like us, need air, and the tunnels carry it down to them, together with water. The tunnels are also useful after a storm. In a field with plenty of worms, rain goes quickly down into the earth and doesn't stay on the surface. So there's less danger of flooding."],
+        ["Lecturer", "Secondly, there's the material that comes out of the other end of the worm! You may have seen small piles of it on the grass. We call these piles casts, and they're excellent for the garden, because they're rich in nutrients which plants can use straight away. Farmers sometimes pay a lot of money to add the same things to their fields."],
+        ["Lecturer", "One of the first people to take worms seriously was the English scientist Charles Darwin. Most people know him for his work on evolution, but he was also interested in worms for more than forty years, and his last book was about them. He did some rather funny experiments at home. For example, he wanted to know if worms could hear. His family made loud noises and played musical instruments near them, and the worms did nothing at all. But then he put the pots of worms on top of a piano. When somebody played a note, the worms quickly went down into their holes. So they couldn't hear the music, but they could feel the movement."],
+        ["Lecturer", "Darwin also wanted to know how much soil worms can move. In a field near his house, he put a large, flat stone on the ground. Then, over many years, the family measured how far it went down as worms brought soil up from below. It was only a couple of millimetres a year. But that is how, slowly, old walls and even whole buildings can disappear under a field."],
+        ["Lecturer", "Finally, I should say that worms aren't welcome everywhere. In the north of North America, thick ice covered the land thousands of years ago, and after that there were no earthworms in many of the forests. The trees and flowers there grew without them. Then people arrived from Europe, and they brought plants with them. In the soil around the roots, there were worms. In these forests, the worms eat the thick layer of dead leaves on the ground very quickly, and many wild flowers need that layer to grow. Worms can't travel far without help, of course. But people use them to catch fish, and then throw away the ones they don't need. So today, in some areas, visitors are asked to take their worms home after fishing. The lesson is that an animal can be a friend in one place and a problem in another. Next week, we'll move on to beetles."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Notes on earthworms",
+          "limit": 1,
+          "items": [
+            { "q": "The body: a worm takes in oxygen through its ____", "key": "skin", "ex": "Cacing tidak punya paru-paru; oksigen masuk langsung melalui kulitnya.", "ev": "oxygen passes directly through its skin" },
+            { "q": "Tiny ____ help the worm to hold on to the soil", "key": "hairs", "ex": "Rambut kecil yang kaku pada setiap cincin tubuh mencengkeram tanah.", "ev": "these hairs hold on to the soil" },
+            { "q": "It swallows ____ to help break up its food", "key": "sand", "ex": "Karena tidak bergigi, cacing menelan butiran pasir yang menggiling makanan.", "ev": "The worm swallows grains of sand" },
+            { "q": "Helping the soil: tunnels bring water and ____ to the roots of plants", "key": "air", "ex": "Akar membutuhkan udara, dan terowongan membawanya ke bawah bersama air.", "ev": "Plant roots, like us, need air, and the tunnels carry it down to them, together with water" },
+            { "q": "Rain enters the ground quickly, so ____ is less likely", "key": "flooding", "ex": "Air hujan cepat meresap sehingga bahaya banjir berkurang.", "ev": "there's less danger of flooding" },
+            { "q": "Worm casts contain a lot of ____ for plants", "key": "nutrients", "ex": "Casts (kotoran cacing) kaya nutrisi yang langsung bisa dipakai tanaman.", "ev": "they're rich in nutrients which plants can use straight away" },
+            { "q": "Darwin's experiments: worms reacted when their pots were placed on a ____", "key": "piano", "ex": "Cacing tidak bereaksi terhadap suara, tetapi merasakan getaran saat potnya diletakkan di atas piano.", "ev": "he put the pots of worms on top of a piano" },
+            { "q": "Darwin's family measured how a large ____ slowly sank into the ground", "key": "stone", "ex": "Darwin meletakkan batu besar yang datar di lapangan, lalu keluarganya mengukur seberapa jauh batu itu turun.", "ev": "he put a large, flat stone on the ground" },
+            { "q": "North American forests: worms arrived in the soil of ____ that people brought from Europe", "key": "plants", "ex": "Para pendatang membawa tanaman, dan cacing ada di tanah di sekitar akarnya.", "ev": "they brought plants with them. In the soil around the roots, there were worms" },
+            { "q": "Visitors in some areas are asked to take worms home after ____", "key": "fishing", "ex": "Cacing dipakai sebagai umpan; pengunjung diminta membawa pulang sisanya setelah memancing.", "ev": "visitors are asked to take their worms home after fishing" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Ice Cream and the Search for Cold",
+      "topic": "technology",
+      "paragraphs": [
+        "For most of history, eating something frozen in the middle of summer was a sign of great wealth. Nobody knew how to make ice, so it had to be collected in winter and kept until it was needed. More than two thousand years ago, builders in Persia found a clever way to do this. They made tall, cone-shaped buildings of mud brick, with a deep pit in the ground below for the ice. The thick walls kept out the heat of the desert. In China and Rome, too, rich people enjoyed snow that had been carried down from the mountains. However, most of these cold treats were closer to chilled drinks than to the ice cream we know today.",
+        "The next step depended on a common kitchen material: salt. When salt is mixed with crushed ice, the ice begins to melt, but the mixture becomes much colder than ice alone. If a metal pot is placed in the mixture, the liquid inside the pot will freeze. Writers in Italy described this effect in the sixteenth century, and by the end of the seventeenth century, cooks in cities such as Naples and Paris were using it to make sweet ices flavoured with fruit, chocolate or cream. The mixture had to be stirred by hand again and again. If it was left alone, it became a hard block, full of large pieces of ice.",
+        "This was slow and tiring work. In 1843, an American woman called Nancy Johnson received a patent for a machine that made it far easier. It had a wooden bucket for the ice and salt, a metal container inside it, and a handle on the top. When the handle was turned, a paddle scraped the frozen mixture from the sides of the container. At the same time, it beat air into the mixture, which made the ice cream soft and light. Families could now make good ice cream in their own kitchens, and machines with the same basic design are still sold today.",
+        "But where did all the ice come from? In North America, the answer was the lakes of the cold north-east. In 1806, a young merchant from Boston, Frederic Tudor, sent a ship full of lake ice to the hot Caribbean island of Martinique. People laughed at him, and at first they seemed to be right: much of the ice melted, and he lost a lot of money. Tudor did not give up. He learned to pack the blocks in sawdust, a waste product from cutting wood, which kept the warm air away. By 1833, his ice was reaching India, after a journey of about four months. As ice became cheaper, so did ice cream. In 1851, Jacob Fussell, a Baltimore businessman who sold milk, found that he often had too much cream. He turned it into ice cream, and opened what is usually described as the first large ice cream factory.",
+        "In the cities of Europe, meanwhile, ice cream was becoming a street food. In London, much of it was sold from carts by Italian immigrants. A customer who paid a penny was given a little ice cream in a small, thick glass. He or she licked it clean and gave it back, and the seller used it again for the next person, often without washing it properly. Doctors feared that disease was being spread in this way, and in 1899 the glasses were banned in London. A better answer was the cone, a container that could be eaten. It became famous after a world's fair in the American city of St Louis in 1904, although several different sellers later said that the idea had been theirs.",
+        "Natural ice had its own problems. A warm winter meant there was little to sell, and many lakes near cities were becoming dirty. Engineers had known since the 1830s that a liquid takes in heat when it changes into a gas. If the gas is then pressed back into a liquid, the process can be repeated, and heat can be moved out of a closed space. In the 1870s, the German engineer Carl von Linde built the first really reliable machines of this kind. His early customers were not ice cream makers but breweries, which needed low temperatures in order to make beer all year round. Soon factories were producing clean ice in every season, and the trade in lake ice slowly came to an end.",
+        "The new machines took longer to reach the home. In the early 1920s, an electric refrigerator could cost more than a car, and its freezing section was only big enough for a tray of ice cubes. Larger home freezers became common in the second half of the twentieth century, and ice cream changed from a special treat into an ordinary item on the shopping list. Modern factories freeze the mixture in a few minutes. Speed is important because fast freezing keeps the ice crystals small, and small crystals feel smooth on the tongue. A food that once belonged to kings now travels through a long chain of cold lorries, shops and kitchens. We hardly think about that chain until the electricity fails."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "In Persia, ice was kept below the level of the ground.", "key": "TRUE", "ex": "Es disimpan dalam lubang dalam di bawah bangunan berbentuk kerucut, jadi di bawah permukaan tanah.", "ev": "with a deep pit in the ground below for the ice" },
+            { "q": "Ice becomes warmer when salt is added to it.", "key": "FALSE", "ex": "Campuran garam dan es justru menjadi jauh lebih dingin daripada es saja.", "ev": "the mixture becomes much colder than ice alone" },
+            { "q": "Fruit ices were more popular in Naples than in Paris.", "key": "NOT GIVEN", "ex": "Kedua kota disebut sebagai tempat pembuatan es manis, tetapi popularitasnya tidak dibandingkan.", "ev": "cooks in cities such as Naples and Paris were using it to make sweet ices" },
+            { "q": "Nancy Johnson's machine added air to the ice cream.", "key": "TRUE", "ex": "Pengaduknya memasukkan udara ke dalam adonan sehingga es krim lembut dan ringan.", "ev": "it beat air into the mixture, which made the ice cream soft and light" },
+            { "q": "Nancy Johnson earned a lot of money from her machine.", "key": "NOT GIVEN", "ex": "Teks menyebut paten dan bahwa desainnya masih dijual, tetapi tidak menyebut penghasilan Johnson.", "ev": "machines with the same basic design are still sold today" },
+            { "q": "Frederic Tudor's first delivery of ice was a financial success.", "key": "FALSE", "ex": "Banyak es mencair dan ia kehilangan banyak uang, jadi pengiriman pertama gagal secara keuangan.", "ev": "much of the ice melted, and he lost a lot of money" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How ice cream became an everyday food",
+          "limit": 1,
+          "items": [
+            { "q": "Tudor kept his ice cold by packing it in ____.", "key": "sawdust", "ex": "Balok es dibungkus serbuk gergaji yang menahan udara hangat.", "ev": "He learned to pack the blocks in sawdust" },
+            { "q": "Before he opened his factory, Jacob Fussell's business was selling ____.", "key": "milk", "ex": "Fussell adalah pengusaha yang menjual susu; krim adalah kelebihan yang kemudian ia olah.", "ev": "a Baltimore businessman who sold milk" },
+            { "q": "In London, ice cream was served in small containers made of ____.", "key": "glass", "ex": "Pembeli menerima es krim dalam gelas kaca kecil yang tebal.", "ev": "in a small, thick glass" },
+            { "q": "These containers were banned because they might spread ____.", "key": "disease", "ex": "Para dokter khawatir penyakit menyebar karena wadah dipakai ulang tanpa dicuci dengan benar.", "ev": "Doctors feared that disease was being spread in this way" },
+            { "q": "They were replaced by the ____, which people could eat.", "key": "cone", "ex": "Solusi yang lebih baik adalah cone, wadah yang bisa dimakan.", "ev": "A better answer was the cone, a container that could be eaten" },
+            { "q": "The first businesses to use Linde's cooling machines were ____.", "key": "breweries", "ex": "Pelanggan awal Linde adalah pabrik bir, bukan pembuat es krim.", "ev": "His early customers were not ice cream makers but breweries" },
+            { "q": "Today, ice cream is frozen quickly so that the ice ____ do not become large.", "key": "crystals", "ex": "Pembekuan cepat menjaga kristal es tetap kecil sehingga terasa halus.", "ev": "fast freezing keeps the ice crystals small" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How People Learned to Draw the World",
+      "topic": "society-culture",
+      "paragraphs": [
+        "People have probably drawn simple maps for as long as they have needed to find food and return home. Very few of the earliest ones survive, but those that do show that maps could have more than one use. A small tablet from Babylon, about two and a half thousand years old, shows the world as a flat circle surrounded by a ring of water. It was cut into clay, and no traveller could have used it to find the way. It explained how the world was believed to be arranged. An even older Egyptian map, painted on papyrus, is quite different. It shows the hills and roads of a desert valley, and it marks the places where gold and building stone could be found.",
+        "The greatest step forward in the ancient world was made by Ptolemy, a scholar who lived in Alexandria in the second century. In his book on geography, he covered the Earth with a net of imaginary lines, and he used numbers to describe where each place lay on them. This meant that a map did not need to be copied by eye, which always led to mistakes. Anyone who had his lists of numbers could draw the map again. Many of Ptolemy's positions were wrong, and he thought the Earth was smaller than it really is, but his basic system of latitude and longitude is the one we still use.",
+        "In Europe, his book was forgotten for hundreds of years. The large world maps made there in the Middle Ages may look like the work of people who knew nothing about geography, but this is unfair. A famous example in Hereford, in England, was made in about 1300. It has east at the top and Jerusalem in the centre, and it is covered with pictures of animals, kings and stories from the Bible. The makers were not trying to help travellers to measure a journey. They wanted to show what was important in their religion and in human history, and they gave the most space to the places that mattered most to them.",
+        "Scholars in the Islamic world, on the other hand, had continued to read Ptolemy and to correct him. In the twelfth century, one of them, al-Idrisi, was invited to work for the king of Sicily, an island where ships from many countries stopped. For about fifteen years he and his helpers questioned merchants and sailors who had visited distant places. When two visitors agreed about a fact, it was accepted; when they did not, more people were asked. The result, finished in 1154, was one of the best descriptions of the known world at that time. Like many maps from that tradition, it has south at the top, so it looks upside down to modern eyes.",
+        "As European ships began to cross the oceans, captains needed a new kind of map. The surface of a ball cannot be made flat without stretching some parts of it, so every world map is wrong in some way. In 1569, Gerardus Mercator chose his mistake carefully. On his map, a straight line always follows a steady direction, so a captain could draw a line between two ports and follow it with a compass. The price of this was that lands far from the middle of the Earth appear much too large. On a Mercator map, Greenland looks about as big as Africa. In reality, Africa is about fourteen times bigger.",
+        "Mapping the land in detail took far more time. In France, the work of measuring the whole country was led by the Cassini family, and it passed from father to son for four generations. Their teams climbed church towers and hills, measured the angles between them, and used mathematics to calculate the distances. It was not always easy. In some villages, local people did not understand what the strangers were doing with their unusual instruments, and they attacked them. When the great map was almost complete, at the end of the eighteenth century, France could be seen for the first time as a single, carefully measured country, and other governments soon wanted the same.",
+        "More detail, however, is not always better. In the early 1930s, Harry Beck, who had worked for London's underground railway, noticed that passengers did not care about the exact position of each station. They only wanted to know where to change trains. He therefore drew the lines straight, made the distances between stations nearly equal, and removed almost everything above the ground. The company was not sure that the public would accept such a strange map, and it refused the idea at first. When a small number were printed as a test in 1932, passengers loved them, and transport companies around the world have copied the style. The map on a modern phone does something similar. It hides thousands of facts so that we can see the one road that we need."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "heading": "List of headings",
+          "options": [
+            ["i", "A project that lasted for generations"],
+            ["ii", "Using numbers to record positions"],
+            ["iii", "The high cost of printing maps"],
+            ["iv", "Making a map simpler to make it more useful"],
+            ["v", "Maps that showed beliefs, not distances"],
+            ["vi", "Two early maps with different purposes"],
+            ["vii", "Collecting facts from people who had travelled"],
+            ["viii", "Why sailors stopped using maps"],
+            ["ix", "Good for finding directions, bad for showing size"]
+          ],
+          "items": [
+            { "q": "Paragraph A", "key": "vi", "ex": "Paragraf A membandingkan tablet Babilonia (menjelaskan bentuk dunia) dan peta Mesir (menunjukkan lokasi emas dan batu).", "ev": "maps could have more than one use" },
+            { "q": "Paragraph B", "key": "ii", "ex": "Inti paragraf ini adalah sistem angka Ptolemy untuk menyatakan letak suatu tempat.", "ev": "he used numbers to describe where each place lay on them" },
+            { "q": "Paragraph C", "key": "v", "ex": "Peta abad pertengahan menampilkan hal yang penting bagi agama, bukan jarak perjalanan.", "ev": "They wanted to show what was important in their religion and in human history" },
+            { "q": "Paragraph D", "key": "vii", "ex": "Al-Idrisi menanyai pedagang dan pelaut yang pernah mengunjungi tempat jauh.", "ev": "he and his helpers questioned merchants and sailors who had visited distant places" },
+            { "q": "Paragraph E", "key": "ix", "ex": "Peta Mercator memudahkan arah kapal, tetapi ukuran daratan yang jauh dari khatulistiwa menjadi terlalu besar.", "ev": "a straight line always follows a steady direction ... lands far from the middle of the Earth appear much too large" },
+            { "q": "Paragraph F", "key": "i", "ex": "Pemetaan Prancis diteruskan keluarga Cassini selama empat generasi.", "ev": "it passed from father to son for four generations" },
+            { "q": "Paragraph G", "key": "iv", "ex": "Beck membuang detail yang tidak perlu agar peta lebih mudah dipakai penumpang.", "ev": "More detail, however, is not always better" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What material was the Babylonian map made from?", "key": "clay", "ex": "Peta Babilonia digoreskan pada tanah liat; papirus adalah bahan peta Mesir.", "ev": "It was cut into clay" },
+            { "q": "Which direction is at the top of the Hereford map?", "key": "east", "alt": ["the east"], "ex": "Timur berada di bagian atas peta Hereford. Selatan di atas adalah ciri peta al-Idrisi.", "ev": "It has east at the top and Jerusalem in the centre" },
+            { "q": "What did captains use together with Mercator's map to follow a line?", "key": "compass", "alt": ["a compass"], "ex": "Kapten menarik garis antara dua pelabuhan lalu mengikutinya dengan kompas.", "ev": "draw a line between two ports and follow it with a compass" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of maps below. Match each statement with the correct map, A–E.",
+          "heading": "List of maps",
+          "options": [["A", "the Egyptian papyrus map"], ["B", "the Hereford map"], ["C", "al-Idrisi's map"], ["D", "the Cassini family's map"], ["E", "Harry Beck's map"]],
+          "items": [
+            { "q": "Some of the people who helped to make this map were attacked.", "key": "D", "ex": "Di beberapa desa, penduduk menyerang tim pengukur keluarga Cassini karena tidak memahami pekerjaan mereka.", "ev": "they attacked them" },
+            { "q": "It showed where valuable materials were located.", "key": "A", "ex": "Peta papirus Mesir menandai lokasi emas dan batu bangunan.", "ev": "it marks the places where gold and building stone could be found" },
+            { "q": "It was not accepted when it was first offered.", "key": "E", "ex": "Perusahaan kereta bawah tanah mula-mula menolak gagasan Beck.", "ev": "it refused the idea at first" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Can We Have Too Much Choice?",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Walk into a large supermarket and you may find fifty kinds of breakfast cereal and more than a hundred kinds of shampoo. Few people think that this is strange. Most of us believe that choice is a good thing, and there are sensible reasons for the belief. People like different things, so a longer list of products should make it more likely that each person will find something suitable. Choosing for ourselves also makes us feel free. For the last twenty-five years, however, psychologists have been asking whether there is a point at which more choice stops helping us and starts to make life harder.",
+        "The best-known experiment on this question was published in 2000. Researchers put a table of jams in a food shop in California and invited customers to taste them. At some times there were twenty-four jams on the table, and at other times only six. The large table was better at attracting attention: about 60 per cent of the people passing by stopped to look, compared with 40 per cent for the small one. The surprise came later. Of the people who had stopped at the small table, about 30 per cent bought a jar of jam. Of those who had seen the large selection, only 3 per cent did.",
+        "Several explanations have been offered. The simplest is that comparing many things is hard work, and tired people prefer to put off a decision. A second explanation is about feelings. If a shop sells only one kind of jeans and they do not fit well, we can blame the shop. If it sells forty kinds and we still go home with the wrong pair, we feel that the mistake is our own. We also think about all the good products that we did not choose, and this can spoil our pleasure in the one we did. In this way, a large choice can leave people less satisfied, even when they have bought something perfectly good.",
+        "The idea that 'less is more' soon became popular. It was repeated in newspapers, business books and talks, often as if it were a law of nature. This was a mistake. When other researchers repeated the experiment with different products, many of them did not get the same result. In 2010, a group of scientists put together the results of fifty experiments and found that, on average, the size of the choice made almost no difference. In some studies people bought less when there was more to choose from, but in others they bought more. One interesting study in one shop had been asked to carry more weight than it could bear.",
+        "This does not mean that the problem is imaginary. More recent work has looked for the conditions in which too much choice does harm. The first is when the products are difficult to compare, for example when one phone has a better camera, another has a longer battery life and a third is lighter. The second is when people have to decide in a hurry. The third, and perhaps the most important, is when they do not know what they like. A person who loves strawberry jam will walk up to a table of twenty-four jars, pick up the strawberry one and leave happily. The other twenty-three are no trouble at all.",
+        "People also differ in how they choose. Some want the best possible product and will go on searching until they are sure that they have found it. Others look for something that is good enough, and stop as soon as they see it. One American study followed students who were looking for their first job after university. Those who always wanted the best found jobs with salaries about 20 per cent higher than the others. Yet they were less happy with the jobs they had accepted. They had done better, but they felt worse, probably because they were still thinking about the jobs they had not got.",
+        "What should we learn from all this? Some writers argue that shops should simply sell fewer things. I do not agree, because somebody will miss every product that is taken away. A better answer is to organise choice more carefully. When wine is arranged by taste, or when a website lets customers remove everything outside their price range, a hundred products can feel like ten. Buyers can help themselves too. Before you start looking, decide which two or three qualities really matter to you, and when you find something that has them, stop. And for small things, such as a jar of jam, it is not worth worrying at all. The time that you save is worth more than the slightly better jam that you might have found."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "q": "What does the writer say about choice in the first paragraph?",
+              "options": [["A", "People have good reasons for wanting it."], ["B", "It has grown too quickly in supermarkets."], ["C", "Customers often complain about it."], ["D", "It is more important to some people than to others."]],
+              "key": "A",
+              "ex": "Penulis berkata ada alasan masuk akal untuk percaya bahwa pilihan itu baik. Keluhan pelanggan dan laju pertumbuhan tidak disebut.",
+              "ev": "Most of us believe that choice is a good thing, and there are sensible reasons for the belief"
+            },
+            {
+              "q": "In the experiment in 2000, the table with twenty-four jams",
+              "options": [["A", "was visited by the same number of people as the small table."], ["B", "sold more jam than the small table."], ["C", "made more people stop but fewer of them buy."], ["D", "was liked best by people who already knew the shop."]],
+              "key": "C",
+              "ex": "Meja besar menarik 60 persen pejalan, tetapi hanya 3 persen dari yang berhenti membeli, dibanding 30 persen di meja kecil.",
+              "ev": "The large table was better at attracting attention ... Of those who had seen the large selection, only 3 per cent did"
+            },
+            {
+              "q": "The writer mentions jeans in order to show that",
+              "options": [["A", "clothes are harder to choose than food."], ["B", "people may blame themselves when there is a lot of choice."], ["C", "shops often sell products of poor quality."], ["D", "customers get tired when they try on clothes."]],
+              "key": "B",
+              "ex": "Dengan empat puluh jenis jeans, kesalahan terasa sebagai kesalahan sendiri. Kelelahan adalah penjelasan pertama, bukan tujuan contoh jeans.",
+              "ev": "If it sells forty kinds and we still go home with the wrong pair, we feel that the mistake is our own"
+            },
+            {
+              "q": "What did the study in 2010 find?",
+              "options": [["A", "People usually buy more when there is more choice."], ["B", "The jam experiment had been done badly."], ["C", "Too much choice is a problem in most shops."], ["D", "In general, the amount of choice had little effect."]],
+              "key": "D",
+              "ex": "Rata-rata dari lima puluh eksperimen menunjukkan hampir tidak ada perbedaan. Efeknya berlawanan di berbagai studi, jadi A dan C salah.",
+              "ev": "on average, the size of the choice made almost no difference"
+            }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "It was wrong to present 'less is more' as a fact that is always true.", "key": "YES", "ex": "Penulis menyebut kebiasaan mengulang gagasan itu seperti hukum alam sebagai kesalahan.", "ev": "often as if it were a law of nature. This was a mistake" },
+            { "q": "Newspapers should ask scientists to check their articles about research.", "key": "NOT GIVEN", "ex": "Penulis mengkritik cara gagasan itu disebarkan, tetapi tidak menyarankan pemeriksaan oleh ilmuwan.", "ev": "It was repeated in newspapers, business books and talks" },
+            { "q": "A large choice causes difficulty for people who know what they want.", "key": "NO", "ex": "Orang yang menyukai selai stroberi langsung mengambilnya; pilihan lain tidak merepotkan sama sekali.", "ev": "The other twenty-three are no trouble at all" },
+            { "q": "Shops should reduce the number of products that they sell.", "key": "NO", "ex": "Penulis tidak setuju dengan gagasan itu karena setiap produk yang dihilangkan akan dirindukan seseorang.", "ev": "Some writers argue that shops should simply sell fewer things. I do not agree" },
+            { "q": "People should not spend much time on unimportant purchases.", "key": "YES", "ex": "Untuk barang kecil seperti selai, menurut penulis tidak ada gunanya khawatir; waktu lebih berharga.", "ev": "for small things, such as a jar of jam, it is not worth worrying at all" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "When and for whom choice is difficult",
+          "limit": 1,
+          "items": [
+            { "q": "Recent research suggests that choice is a problem when products are hard to ____, as phones often are.", "key": "compare", "ex": "Kondisi pertama adalah produk yang sulit dibandingkan, dengan contoh telepon.", "ev": "The first is when the products are difficult to compare" },
+            { "q": "It can also cause trouble when people must make a decision in a ____.", "key": "hurry", "ex": "Kondisi kedua adalah ketika orang harus memutuskan dengan tergesa-gesa.", "ev": "The second is when people have to decide in a hurry" },
+            { "q": "Personality matters too. Some people keep ____ until they are certain they have the best product.", "key": "searching", "ex": "Sebagian orang terus mencari sampai yakin sudah menemukan yang terbaik.", "ev": "will go on searching until they are sure that they have found it" },
+            { "q": "In one study of students leaving university, such people got jobs with higher ____.", "key": "salaries", "ex": "Mereka mendapat pekerjaan dengan gaji sekitar 20 persen lebih tinggi.", "ev": "found jobs with salaries about 20 per cent higher than the others" },
+            { "q": "However, they were less ____ with these jobs than the other students were.", "key": "happy", "alt": ["satisfied"], "ex": "Walaupun gajinya lebih tinggi, mereka kurang bahagia dengan pekerjaan yang diterima.", "ev": "they were less happy with the jobs they had accepted" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "How river water is treated for homes",
+      "prompt": "The diagram below shows how water from a river is treated so that it can be used in homes.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "process",
+        "title": "Treating river water for use in homes",
+        "steps": [
+          "Water is pumped from the river",
+          "Metal screens remove leaves, branches and rubbish",
+          "Chemicals are added and small pieces of dirt stick together",
+          "The dirt sinks to the bottom of a large tank and is removed",
+          "The water passes through layers of sand and gravel",
+          "Chlorine is added to kill bacteria",
+          "The clean water is stored in a covered reservoir",
+          "Water is sent through underground pipes to homes"
+        ]
+      },
+      "sampleAnswer": "The diagram illustrates how river water is cleaned before it is supplied to homes. Overall, it is a linear process with eight stages, which begins when water is taken from a river and ends when it reaches people's houses. The water is cleaned in several different ways, with the largest objects removed first and bacteria killed last.\n\nTo begin with, water is pumped from the river and passes through metal screens, which hold back large items such as leaves, branches and rubbish. After that, chemicals are added so that small pieces of dirt stick together. The water then stands in a large tank, where this dirt sinks to the bottom and is taken away.\n\nIn the next stage, the water flows through layers of sand and gravel, which act as a filter. Unlike the earlier steps, the following one deals with things that are too small to see: chlorine is added in order to kill any bacteria. Once the water is safe, it is kept in a covered reservoir. Finally, it is sent to homes through underground pipes.",
+      "sampleNotes": "Task Achievement: overview jelas (delapan tahap, linear, dari benda besar ke bakteri) dan semua tahap dilaporkan. Coherence: urutan ditandai dengan To begin with, After that, In the next stage, Finally. Lexical Resource: parafrase wajar seperti hold back, act as a filter, is supplied to. Grammar: kalimat pasif present simple tepat untuk proses, ditambah klausa which, so that, dan once."
+    },
+    "task2": {
+      "title": "Teenagers earning money from home",
+      "essayType": "Advantages and disadvantages",
+      "prompt": "Today, some teenagers earn money by working from home, for example by selling things online or doing small jobs on a computer.\n\nWhat are the advantages and disadvantages of this?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In the past, teenagers who wanted to earn some money usually worked in shops or cafés. Now many of them can work from their own bedrooms by selling products online or doing small computer tasks. This essay will look at the benefits and the problems of this kind of work.\n\nThere are two main advantages. The first is that working from home is convenient and quite safe. Teenagers do not have to travel late at night, and they can often choose their own hours, so it is easier to fit the work around their lessons. The second advantage is that they can learn useful skills. For example, my cousin started selling second-hand clothes on the internet when she was sixteen. She learned how to take good photographs, answer customers politely and keep a record of her money. These are things that she did not learn at school, and they later helped her to find a job in a marketing company.\n\nHowever, there are also some serious disadvantages. Firstly, young people who work at home spend even more time in front of a screen. If they already study on a computer, this can be bad for their sleep and their health, and they may see less of their friends. Secondly, there is often no manager to protect them. In a shop, there are rules about hours and pay, but on the internet a dishonest customer may refuse to pay, and a teenager may not know what to do. Finally, because the work is always there, some students may find it hard to stop and may forget their homework.\n\nIn conclusion, working from home gives teenagers freedom and practical experience, but it can also harm their health and leave them without protection. I believe it can be a good way to earn money if parents help them to set clear limits.",
+      "sampleNotes": "Task Response: kelebihan dan kekurangan dibahas seimbang, disertai contoh nyata tentang sepupu. Coherence: satu paragraf untuk setiap sisi, dengan penanda Firstly, Secondly, Finally. Lexical Resource: kolokasi seperti fit the work around, keep a record, set clear limits. Grammar: campuran kalimat sederhana dan kompleks (relative clause, if, because) dengan kesalahan sangat sedikit."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        {
+          "topic": "Your home",
+          "questions": ["Do you live in a house or a flat?", "Which room do you spend most of your time in?", "Is there anything in your home that often breaks?", "Would you like to change anything about your home?"]
+        },
+        {
+          "topic": "Gardens and plants",
+          "questions": ["Do you have any plants at home?", "Did you grow anything when you were a child?", "Are gardens popular in your country?", "Would you like to grow your own vegetables one day?"]
+        },
+        {
+          "topic": "Maps",
+          "questions": ["How often do you use a map?", "Do you prefer paper maps or maps on your phone?", "Have you ever got lost?", "Did you learn to read maps at school?"]
+        }
+      ],
+      "modelAnswer": "Do you live in a house or a flat? – I live in a small house with my parents and my younger brother. It's quite old, but it's comfortable, and it's only ten minutes from the bus station.\n\nIs there anything in your home that often breaks? – Yes, our water pump! It stops working about twice a year, and always at the worst time, like early in the morning before school. Luckily, my father knows how to fix it.\n\nDo you prefer paper maps or maps on your phone? – On my phone, definitely, because it shows me exactly where I am. But I do like looking at big paper maps on a wall. They make me want to travel."
+    },
+    "part2": {
+      "promptText": "Describe a useful skill that you learned.",
+      "points": ["what the skill is", "when and how you learned it", "how difficult it was to learn", "and explain why this skill is useful to you"],
+      "modelAnswer": "I'd like to talk about cooking, which is probably the most useful skill I've ever learned. I don't mean anything fancy, just ordinary meals like fried rice, soup and vegetables.\n\nI started learning about four years ago, when I moved to another city to study. Before that, my mother did all the cooking, and honestly, I couldn't even boil an egg properly. In the first month I ate in cheap restaurants every day, but it was expensive and I didn't feel very healthy. So one evening I called my mother and asked her to teach me. She put her phone on the kitchen table, I put mine next to my cooker, and we cooked the same dish together, about five hundred kilometres apart.\n\nWas it difficult? Well, at the beginning, yes. The cutting and washing were easy, but I had no idea about time. I burned the garlic again and again, because the pan was too hot. And my mother never gives exact amounts. She just says, 'Add enough salt', and I'd say, 'But how much is enough?' It took me maybe three months before my friends really wanted to eat my food.\n\nThis skill is useful for a few reasons. First, I save quite a lot of money. Second, I know what's in my food, so I eat less oil and sugar. But the main reason is that cooking helps me to relax. After a long day in front of a computer, I like doing something with my hands. And it's a nice way to make friends too. When somebody new comes to our building, I usually invite them for dinner, and we talk much more easily over a bowl of soup."
+    },
+    "part3": {
+      "topic": "Learning skills and learning at work",
+      "questions": [
+        "What skills do young people in your country need when they start work?",
+        "Is it better to learn a job from a book or by doing it?",
+        "Why do some companies pay for training for their workers?",
+        "Do you think older workers find it harder to learn new skills?",
+        "Which skills will be less important in the future?",
+        "Should schools teach more practical skills, such as cooking or repairing things?"
+      ],
+      "modelAnswer": "Is it better to learn a job from a book or by doing it? – I think you need both, but doing it is more important for most jobs. Take a nurse, for example. She has to read about medicines first, because mistakes are dangerous. But she can't learn how to talk to a frightened patient from a book. She learns that by watching other nurses and then trying it herself.\n\nDo you think older workers find it harder to learn new skills? – Sometimes, but maybe not for the reason people think. My uncle is fifty-eight, and he was afraid of the new computer system at his office because he didn't want to look silly in front of younger people. When somebody explained it slowly, he learned it in a week. So I'd say it's more about confidence than age."
+    }
+  }
+}

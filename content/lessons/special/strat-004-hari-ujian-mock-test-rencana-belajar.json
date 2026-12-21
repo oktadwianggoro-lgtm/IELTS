@@ -194,8 +194,8 @@
         "instructions": "Tulis satu kata."
       },
       "answerKey": "repeat",
-      "acceptedAnswers": ["rephrase"],
-      "explanation": "Meminta pengulangan pertanyaan adalah hal yang wajar di Speaking: 'Could you repeat the question, please?'",
+      "acceptedAnswers": ["rephrase", "clarify", "explain", "paraphrase"],
+      "explanation": "Meminta pengulangan pertanyaan adalah hal yang wajar di Speaking: 'Could you repeat the question, please?' Kata seperti 'rephrase' atau 'explain' juga tepat jika Anda ingin pertanyaannya disampaikan dengan cara lain.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
     },
@@ -227,6 +227,53 @@
       "explanation": "Lesson menekankan untuk membawa dokumen identitas yang sama dengan yang dipakai saat mendaftar, sesuai ketentuan resmi.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "STRAT-004-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What should this learner work on first?",
+        "context": "Reading mock test notes: Passage 1 took 31 minutes, and all the answers were correct. Passage 2 had two mistakes. In Passage 3, nine questions were left blank."
+      },
+      "options": [
+        { "id": "A", "text": "Spelling" },
+        { "id": "B", "text": "Time management" },
+        { "id": "C", "text": "Matching headings only" },
+        { "id": "D", "text": "Handwriting" }
+      ],
+      "answerKey": "B",
+      "explanation": "Passage 1 benar semua tetapi memakan 31 menit (idealnya sekitar 20), sehingga sembilan soal di Passage 3 kosong. Penyebab utamanya adalah waktu. Catatan ini tidak menunjukkan masalah ejaan, tipe soal tertentu, atau tulisan tangan.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "STRAT-004-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which skill did NOT improve?",
+        "context": "Mock test 1: Listening 5.5, Reading 6.0, Writing 5.0, Speaking 5.5\nMock test 2: Listening 6.5, Reading 6.0, Writing 5.5, Speaking 6.0",
+        "instructions": "Tulis nama skill dalam Bahasa Inggris (satu kata)."
+      },
+      "answerKey": "Reading",
+      "explanation": "Reading tetap 6.0 di kedua tes. Listening naik 1.0, sedangkan Writing dan Speaking naik 0.5. Writing masih yang terendah, tetapi skornya naik, jadi bukan jawaban pertanyaan ini.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STRAT-004-Q10",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put these actions in order, from one week before the test to test day: (A) the night before: prepare your ID and sleep early, (B) read the confirmation email and check the location, (C) follow the staff's instructions in the test room, (D) 2-3 days before: reduce study time and review your list of mistakes.",
+        "instructions": "Tulis urutan huruf tanpa spasi."
+      },
+      "answerKey": "BDAC",
+      "acceptedAnswers": ["B D A C", "B,D,A,C", "B-D-A-C"],
+      "explanation": "Seminggu sebelumnya: cek email dan lokasi (B). Dua-tiga hari sebelumnya: kurangi intensitas dan ulang catatan kesalahan (D). Malam sebelumnya: siapkan identitas dan tidur cukup (A). Saat tes: ikuti petugas (C).",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 50
     }
   ]
 }

@@ -247,6 +247,50 @@
       "explanation": "Pendapat atau klaim penulis diuji dengan YES/NO/NOT GIVEN; fakta diuji dengan TRUE/FALSE/NOT GIVEN.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-READ-001-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Statement: Some traders continue to sell their goods in the open air.",
+        "context": "Night markets have existed in the port of Selvara for more than a century, but the largest of them moved into a covered hall only in 2016. Traders had complained for years about losing income during the rainy season. Since the move, most stalls have stayed open throughout the year, although a few fish sellers still prefer to work outside on the quay.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "TRUE",
+      "explanation": "'A few fish sellers still prefer to work outside on the quay' = sebagian pedagang masih berjualan di udara terbuka. Jangan terkecoh oleh 'moved into a covered hall': kata 'although a few' memberi pengecualian.",
+      "evidence": "'a few fish sellers still prefer to work outside on the quay'",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-READ-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The number of customers has grown since the largest market moved.",
+        "context": "Night markets have existed in the port of Selvara for more than a century, but the largest of them moved into a covered hall only in 2016. Traders had complained for years about losing income during the rainy season. Since the move, most stalls have stayed open throughout the year, although a few fish sellers still prefer to work outside on the quay.",
+        "instructions": "Tulis TRUE, FALSE, atau NOT GIVEN."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks hanya menyebut kios buka sepanjang tahun setelah pindah; jumlah pembeli tidak dibahas. Menyimpulkan 'buka lebih lama, pasti pembeli bertambah' berarti memakai logika sendiri. FALSE juga salah karena tidak ada informasi bahwa pembeli berkurang atau tetap.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B1-READ-001-Q10",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The writer agrees that reading on a screen does not count as real reading.",
+        "context": "Critics say that reading on a screen is not real reading. I find this hard to accept: the words are the same, and many students now finish more books than they did on paper. What matters is whether young people read at all.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NO",
+      "explanation": "Pendapat 'not real reading' adalah milik critics. Penulis menolaknya dengan 'I find this hard to accept', jadi pernyataan bertentangan dengan pandangan penulis → NO. YES adalah jebakan bagi yang hanya mencocokkan kata di kalimat pertama.",
+      "evidence": "'I find this hard to accept: the words are the same'",
+      "topics": ["education", "technology"],
+      "estimatedSeconds": 55
     }
   ]
 }

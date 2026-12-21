@@ -235,6 +235,55 @@
       "explanation": "Dalam daftar, nada naik pada setiap item lalu turun pada item terakhir ('cooking').",
       "topics": ["pronunciation"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "PRON-003-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "You hear: 'I /kən/ help you tomorrow.' What does the speaker mean?" },
+      "options": [
+        { "id": "A", "text": "He is able to help tomorrow." },
+        { "id": "B", "text": "He is not able to help tomorrow." },
+        { "id": "C", "text": "He helped you before." },
+        { "id": "D", "text": "He does not know if he can help." }
+      ],
+      "answerKey": "A",
+      "explanation": "/kən/ adalah weak form dari 'can' dalam kalimat positif, jadi pembicara bisa membantu. Bentuk negatif 'can't' tidak dilemahkan: vokalnya penuh dan kata itu ditekan (/kɑːnt/ atau /kænt/). Membedakan keduanya penting di Listening.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-003-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Say 'an old apple' smoothly. Which consonant sound links 'old' to 'apple'?",
+        "instructions": "Tulis satu huruf atau bunyi."
+      },
+      "answerKey": "d",
+      "acceptedAnswers": ["/d/", "the d"],
+      "explanation": "Konsonan akhir 'old' adalah /d/, dan 'apple' diawali vokal, sehingga keduanya tersambung: 'ol-dapple'. Bunyi /n/ menyambungkan 'an' ke 'old', bukan 'old' ke 'apple'.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-003-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which version has the most natural pauses?",
+        "context": "When I finished university I moved to Bandung to look for a job."
+      },
+      "options": [
+        { "id": "A", "text": "When I finished | university I moved | to Bandung to look | for a job." },
+        { "id": "B", "text": "When I | finished university I | moved to Bandung | to look for a job." },
+        { "id": "C", "text": "When I finished university | I moved to Bandung | to look for a job." },
+        { "id": "D", "text": "When I finished university I | moved | to Bandung to | look for a job." }
+      ],
+      "answerKey": "C",
+      "explanation": "C berhenti di batas makna: klausa waktu | kejadian utama | tujuan. Versi lain memotong frasa di tengah, misalnya A memisahkan 'finished' dari objeknya 'university', dan B serta D memisahkan 'I' dari kata kerjanya.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 40
     }
   ]
 }

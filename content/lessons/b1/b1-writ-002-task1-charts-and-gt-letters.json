@@ -165,7 +165,7 @@
         "instructions": "Tulis satu kata kerja tren dalam bentuk past simple yang berarti 'naik'."
       },
       "answerKey": "rose",
-      "acceptedAnswers": ["increased", "grew", "climbed"],
+      "acceptedAnswers": ["increased", "grew", "climbed", "jumped", "surged", "soared"],
       "explanation": "Data masa lalu memakai past simple. Kata kerja 'naik': rose, increased, grew, climbed.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 25
@@ -242,6 +242,58 @@
       "explanation": "Ketiga bullet point wajib dijawab. Melewatkan satu bullet menurunkan skor Task Achievement, berapa pun panjang bagian lainnya.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "B1-WRIT-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which is the best overview for this table?",
+        "context": "Table: Percentage of households owning each item, 2000 and 2020. Landline phone: 85% → 30%. Mobile phone: 25% → 95%. Computer: 30% → 70%."
+      },
+      "options": [
+        { "id": "A", "text": "Overall, mobile phone ownership was 95% in 2020, while computer ownership was 70% and landline ownership was 30%." },
+        { "id": "B", "text": "Overall, ownership of all three items became more common over the period." },
+        { "id": "C", "text": "Overall, landline phones disappeared because mobile phones are more convenient." },
+        { "id": "D", "text": "Overall, mobile phone and computer ownership rose while landline ownership fell, and mobile phones became the most common item." }
+      ],
+      "answerKey": "D",
+      "explanation": "D menyebut dua arah tren dan perubahan posisi tertinggi tanpa angka detail. A hanya mendaftar angka, B salah data (landline justru turun), dan C menambahkan penyebab yang tidak ada di tabel serta keliru karena 30% rumah masih memilikinya.",
+      "topics": ["technology"],
+      "estimatedSeconds": 75
+    },
+    {
+      "code": "B1-WRIT-002-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite using a noun phrase: \"The number of tourists fell gradually between 2012 and 2016.\"",
+        "instructions": "Mulai dengan 'There was a…' dan pertahankan 'the number of tourists between 2012 and 2016'."
+      },
+      "answerKey": "There was a gradual fall in the number of tourists between 2012 and 2016.",
+      "acceptedAnswers": ["There was a gradual decline in the number of tourists between 2012 and 2016.", "There was a gradual decrease in the number of tourists between 2012 and 2016.", "There was a gradual drop in the number of tourists between 2012 and 2016.", "There was a gradual reduction in the number of tourists between 2012 and 2016."],
+      "explanation": "Verb + adverb (fell gradually) → adjective + noun (a gradual fall), diikuti preposisi 'in'. Mengganti-ganti dua pola ini memberi variasi kalimat di Task 1. 'A gradually fall' salah karena noun diterangkan adjective.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-WRIT-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The task asks you to: (1) describe the bag, (2) say where in the hotel you think you left it, (3) explain what you would like the manager to do. What is missing from this letter?",
+        "context": "Dear Sir or Madam, I am writing about a bag that I left behind after my stay at your hotel last week. It is a small black backpack with a red zip, and it contains my glasses and a notebook. I would be grateful if you could post it to me, and I will of course pay the cost. Yours faithfully, Rina Wijaya"
+      },
+      "options": [
+        { "id": "A", "text": "a description of the bag" },
+        { "id": "B", "text": "the place in the hotel where it was probably left" },
+        { "id": "C", "text": "the action the manager should take" },
+        { "id": "D", "text": "the purpose of the letter" }
+      ],
+      "answerKey": "B",
+      "explanation": "Surat hanya menyebut tas tertinggal setelah menginap di hotel, tanpa lokasi di dalam hotel (misalnya kamar atau lobi), jadi bullet 2 belum terjawab. Deskripsi tas (small black backpack), tindakan yang diminta (post it to me), dan tujuan surat sudah ada.",
+      "topics": ["everyday-services", "travel-tourism"],
+      "estimatedSeconds": 70
     }
   ]
 }

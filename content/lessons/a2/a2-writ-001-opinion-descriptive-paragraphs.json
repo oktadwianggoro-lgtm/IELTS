@@ -157,7 +157,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "Put the sentences in the correct order to make a paragraph: (A) For example, my uncle walks to the market every morning and he rarely gets sick. (B) Walking is the easiest way to stay healthy. (C) That is why everyone should try to walk more. (D) It does not cost anything and you can do it almost anywhere.",
-        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+        "instructions": "Ikuti pola topic sentence → support → example → concluding sentence. Tulis urutan huruf, mis. A-B-C-D."
       },
       "answerKey": "B-D-A-C",
       "acceptedAnswers": ["BDAC", "B, D, A, C", "B D A C"],
@@ -192,7 +192,7 @@
         "instructions": "Tulis kembali sebagai satu kalimat yang benar."
       },
       "answerKey": "Many people like this park because it is quiet and clean.",
-      "acceptedAnswers": ["Many people like this park because it is quiet and clean"],
+      "acceptedAnswers": ["Many people like this park because it is quiet and clean", "Because it is quiet and clean, many people like this park."],
       "explanation": "Klausa 'because…' tidak boleh berdiri sendiri sebagai kalimat (sentence fragment). Gabungkan dengan main clause: hapus titik dan ubah 'Because' menjadi 'because'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
@@ -240,6 +240,57 @@
       "explanation": "'In my opinion' dan 'I think' memiliki fungsi yang sama; cukup pakai salah satunya.",
       "topics": ["education"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A2-WRIT-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Topic sentence: \"In my opinion, every school should have a garden.\" Which sentence is the best EXPLAIN (reason) to write next?"
+      },
+      "options": [
+        { "id": "A", "text": "For example, my old school grew tomatoes behind the kitchen." },
+        { "id": "B", "text": "That is why schools should start a garden this year." },
+        { "id": "C", "text": "My school also has a large library." },
+        { "id": "D", "text": "This is because students can learn where their food comes from." }
+      ],
+      "answerKey": "D",
+      "explanation": "D memberi alasan mengapa sekolah perlu kebun, ditandai 'This is because'. A adalah Example, B adalah Link (penutup), dan C keluar dari topik karena membahas perpustakaan. Dalam pola PEEL, alasan datang tepat setelah topic sentence.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-WRIT-001-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Correct this descriptive sentence: \"In my village has many old houses.\"",
+        "instructions": "Mulai dengan 'There are'. Tulis satu kalimat lengkap."
+      },
+      "answerKey": "There are many old houses in my village.",
+      "acceptedAnswers": ["There are a lot of old houses in my village.", "There are lots of old houses in my village."],
+      "explanation": "Untuk menyatakan 'di … ada …', bahasa Inggris memakai 'there is/there are', bukan 'has' tanpa subjek. 'Houses' jamak → 'There are'. Kesalahan ini berasal dari terjemahan langsung 'Di desa saya ada banyak rumah tua'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-WRIT-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the linking words that complete the paragraph in the correct order.",
+        "context": "City parks help people stay healthy. ____, my neighbours exercise in our local park every morning. ____, some parks are dark at night, so cities should add more lights."
+      },
+      "options": [
+        { "id": "A", "text": "For example / However" },
+        { "id": "B", "text": "However / For example" },
+        { "id": "C", "text": "For example / Therefore" },
+        { "id": "D", "text": "That is why / Also" }
+      ],
+      "answerKey": "A",
+      "explanation": "Kalimat kedua memberi contoh konkret (my neighbours) → 'For example'. Kalimat ketiga berlawanan dengan manfaat tadi (gelap di malam hari) → 'However'. B menukar keduanya. 'Therefore' dan 'That is why' (C, D) menyatakan akibat, padahal tidak ada hubungan sebab-akibat di sana.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
     }
   ]
 }

@@ -202,7 +202,12 @@
         "This trend has its advantages.",
         "This phenomenon has advantages.",
         "This transition has advantages.",
-        "This pattern has advantages."
+        "This pattern has advantages.",
+        "This flexibility has advantages.",
+        "This situation has advantages.",
+        "This model has advantages.",
+        "This system has advantages.",
+        "This setup has advantages."
       ],
       "explanation": "'This + noun' (shift/trend/arrangement) membuat rujukan jelas dan sekaligus membangun lexical chain.",
       "topics": ["workplace"],
@@ -250,6 +255,54 @@
       "explanation": "Lesson menyatakan bahwa overuse connectors terasa mekanis; cohesion band 8-9 terutama berasal dari referencing, lexical chain, dan thematic progression.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-WRIT-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Some firms have raised wages this year; most, however, have not ____ so.",
+        "instructions": "Isi dengan satu kata substitusi agar 'raised wages' tidak diulang."
+      },
+      "answerKey": "done",
+      "wordLimit": 1,
+      "explanation": "'Have not done so' menggantikan 'have not raised wages'. Setelah 'have' dibutuhkan V3, jadi 'do' atau 'did' salah.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "ENR-WRIT-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence contains an ambiguous reference?" },
+      "options": [
+        { "id": "A", "text": "The teachers met the parents because they were worried about the exam." },
+        { "id": "B", "text": "The factory closed in May, and its workers received three months' pay." },
+        { "id": "C", "text": "Voters rejected the plan, which would have doubled the toll." },
+        { "id": "D", "text": "Several schools have banned phones, and this rule has proved popular with staff." }
+      ],
+      "answerKey": "A",
+      "explanation": "Pada A, 'they' bisa merujuk ke guru atau orang tua, sehingga perlu diganti noun ('because the parents were worried…'). Pada B, C, dan D, 'its', 'which', dan 'this rule' masing-masing hanya punya satu rujukan yang masuk akal.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-WRIT-002-Q10",
+      "type": "ORDERING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Put the sentences in order so that each one begins with information given in the sentence before it. Write the letters in order, e.g. A, B, C, D.",
+        "context": "A. These gardens need regular watering, which volunteers usually organise among themselves.\nB. Several cities have turned empty plots into community gardens.\nC. This shared work often brings together neighbours who had never spoken before.\nD. Such new friendships, in turn, can make a street feel safer."
+      },
+      "answerKey": "B-A-C-D",
+      "acceptedAnswers": [
+        "BACD",
+        "B, A, C, D",
+        "B A C D"
+      ],
+      "explanation": "Rantai given → new: 'community gardens' → 'These gardens', 'volunteers … organise' → 'This shared work', 'brings together neighbours' → 'Such new friendships'. Setiap frasa pembuka membutuhkan kalimat sebelumnya sebagai rujukan, jadi hanya satu urutan yang mungkin.",
+      "topics": ["cities-housing", "society-culture"],
+      "estimatedSeconds": 65
     }
   ]
 }

@@ -1,0 +1,105 @@
+{
+  "pelajaran": 26,
+  "soalDiperiksa": 181,
+  "soalBaru": 78,
+  "klasifikasi": {
+    "benar": 171,
+    "salah": 0,
+    "ambigu": 10,
+    "tidakRelevan": 0,
+    "pembahasanKurang": 0,
+    "butuhReferensi": 0
+  },
+  "temuan": [
+    {
+      "kode": "B1-GRAM-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "'had left already' juga gramatikal tetapi dinilai salah.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B1-GRAM-003-Q4",
+      "jenis": "ambigu",
+      "masalah": "'talked about the new timetable' juga memperbaiki kalimat dengan benar.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B1-VOCAB-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "Noun 'advancements' dan 'developments' juga benar tetapi tidak diterima.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B1-VOCAB-001-Q7",
+      "jenis": "ambigu",
+      "masalah": "Collocation lain dengan 'attention' (give greater / focus more / devote more) tidak diterima.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B1-WRIT-002-Q2",
+      "jenis": "ambigu",
+      "masalah": "'jumped', 'surged', dan 'soared' juga berarti naik tajam.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B2-SPEAK-001-Q6",
+      "jenis": "ambigu",
+      "masalah": "'While we walked' juga gramatikal; instruksi tidak meminta past continuous.",
+      "tindakan": "diperbaiki: instruksi meminta 2 kata untuk aksi latar yang sedang berlangsung"
+    },
+    {
+      "kode": "B2-SPEAK-002-Q4",
+      "jenis": "ambigu",
+      "masalah": "'yet' juga penghubung kontras yang benar.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B2-VOCAB-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "'increase/build/promote awareness' juga alami; pembahasan terlalu singkat.",
+      "tindakan": "diperbaiki: acceptedAnswers dan pembahasan dilengkapi"
+    },
+    {
+      "kode": "B2-VOCAB-001-Q6",
+      "jenis": "ambigu",
+      "masalah": "Pengecoh 'step' bisa dibela karena 'keep step with' ada dalam bahasa Inggris.",
+      "tindakan": "diperbaiki: opsi C diganti 'track' dan pembahasan dilengkapi"
+    },
+    {
+      "kode": "B2-VOCAB-002-Q5",
+      "jenis": "ambigu",
+      "masalah": "'came upon', 'stumbled on', dan 'happened on' juga berarti menemukan tanpa sengaja.",
+      "tindakan": "diperbaiki: ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "B2-LIST-001",
+      "jenis": "materi",
+      "masalah": "Alasan contoh mengutip kata 'now' yang tidak ada di ucapan tutor.",
+      "tindakan": "diperbaiki: merujuk ke 'originally' dan 'but'"
+    },
+    {
+      "kode": "B2-LIST-002",
+      "jenis": "materi",
+      "masalah": "Contoh jamak memakai 'specie/species', padahal bentuk tunggal dan jamaknya sama-sama 'species'.",
+      "tindakan": "diperbaiki: diganti 'method/methods'"
+    },
+    {
+      "kode": "B2-SPEAK-001",
+      "jenis": "materi",
+      "masalah": "Petunjuk latihan memakai 'had already started 20 minutes earlier' yang janggal.",
+      "tindakan": "diperbaiki: 'already' dihapus"
+    },
+    {
+      "kode": "B1-WRIT-001",
+      "jenis": "materi",
+      "masalah": "Spasi hilang sebelum teks tebal Task Achievement.",
+      "tindakan": "diperbaiki: spasi ditambahkan"
+    },
+    {
+      "kode": "B2-READ-001",
+      "jenis": "materi",
+      "masalah": "Contoh 'may widen access' vs 'will guarantee equal access for all' diberi jawaban NO; sebagian pengajar akan memilih NOT GIVEN.",
+      "tindakan": "dibiarkan: tidak memengaruhi soal, dan materi sudah menjelaskan bahwa kasus ini bisa NO atau NOT GIVEN"
+    }
+  ]
+}

@@ -249,6 +249,57 @@
       "explanation": "'Actually' sering menandakan koreksi atau informasi yang berbeda dari sebelumnya. 'Also', 'and', dan 'for example' menambahkan informasi.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B1-LIST-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript. How many people in total will take the boat trip?",
+        "context": "Agent: So that's three adults and two children for the boat trip? Caller: Well, my sister was going to join us, but she's working that weekend. So just the two adults, and the children, of course. Agent: Lovely, I'll change that for you.",
+        "instructions": "Tulis SATU angka."
+      },
+      "answerKey": "4",
+      "acceptedAnswers": ["four", "4 people", "four people"],
+      "wordLimit": 1,
+      "explanation": "Setelah 'but', jumlah orang dewasa berubah dari tiga menjadi dua. Dua orang dewasa + dua anak = 4. Angka 5 (3 + 2) adalah distractor dari informasi lama, dan 2 hanya menghitung orang dewasa.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-LIST-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Read the transcript and complete the note: Collect the key from the ____.",
+        "context": "Manager: Guests normally pick up the key at reception, but that closes at five. Since you're arriving at eight, go to the security office instead. The café next door sometimes helps, but it'll be shut by then too.",
+        "instructions": "Tulis NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "security office",
+      "acceptedAnswers": ["the security office"],
+      "wordLimit": 2,
+      "explanation": "'Instead' menandai pengganti: security office. 'Reception' ditolak karena tutup pukul lima, dan 'café' disebut terakhir tetapi juga sudah tutup. Jadi jawaban tidak selalu kata yang terakhir terdengar.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-LIST-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the transcript. Which gym membership does the woman choose?",
+        "context": "Assistant: Full membership is £40 a month. Woman: Hmm, that's more than I expected. Assistant: There's an off-peak one for £25, but you can't come after 4 p.m. Woman: I don't finish work until five, so that's no good to me. I suppose I'll have to go for the other one, then."
+      },
+      "options": [
+        { "id": "A", "text": "the full membership" },
+        { "id": "B", "text": "the off-peak membership" },
+        { "id": "C", "text": "a free trial" },
+        { "id": "D", "text": "no membership at all" }
+      ],
+      "answerKey": "A",
+      "explanation": "'The other one' merujuk kembali ke full membership setelah off-peak ditolak ('that's no good to me'). B menjebak karena lebih murah, tetapi jamnya tidak cocok. D menjebak karena ia sempat mengeluh soal harga, padahal akhirnya tetap mendaftar.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 50
     }
   ]
 }

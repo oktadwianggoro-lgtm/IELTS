@@ -17,7 +17,7 @@
     "Menyeimbangkan kepadatan dengan keterbacaan agar tulisan tidak berubah menjadi 'noun soup'"
   ],
   "content": {
-    "explanationId": "Tulisan akademik bernilai tinggi cenderung **padat informasi**: banyak ide dikemas dalam sedikit kata tanpa kehilangan kejelasan. Dua teknik gramatikal yang paling bertanggung jawab atas kepadatan ini adalah participle clauses dan nominalisation. Keduanya membantu Anda menulis kalimat kompleks yang terasa ringkas — ciri khas band 7 ke atas pada kriteria Grammatical Range and Accuracy.\n\n**Participle clauses** adalah klausa tanpa subjek dan tanpa tense penuh, dibentuk dengan -ing (present participle), -ed/V3 (past participle), atau having + V3 (perfect participle). Fungsinya:\n- Mereduksi relative clause: 'Students who live in dormitories…' → 'Students living in dormitories…'; 'Data which were collected in 2020…' → 'Data collected in 2020…'.\n- Mengganti klausa adverbial (sebab, waktu, cara, hasil): 'Because it lacked funding, the project stalled.' → 'Lacking funding, the project stalled.'\n- Menunjukkan urutan: 'Having reviewed the evidence, the panel recommended…' (review terjadi lebih dulu).\n- Menyatakan hasil/konsekuensi di akhir kalimat: '…prices rose sharply, forcing many families to relocate.'\n\nAturan emas participle clause: **subjek tersirat dari participle harus sama dengan subjek klausa utama**. 'Walking into the lab, the smell of chemicals was overwhelming' salah (dangling participle) karena yang berjalan bukan 'the smell'. Perbaikan: 'Walking into the lab, I noticed an overwhelming smell of chemicals.' Pengecualian terbatas pada ungkapan baku seperti 'Generally speaking', 'Considering…', 'Given…', 'Judging by…'.\n\n**Nominalisation** mengubah kata kerja atau adjektiva menjadi kata benda: decide → decision, fail → failure, available → availability, rise → a rise in. Efeknya: (1) kalimat menjadi lebih objektif karena pelaku bisa disembunyikan; (2) ide yang panjang bisa menjadi subjek kalimat berikutnya, sehingga kohesi meningkat; (3) jumlah klausa berkurang. Bandingkan: 'Because the government cut funding, universities raised fees, and so fewer poor students enrolled.' → 'Government funding cuts led to higher fees and, consequently, lower enrolment among low-income students.'\n\nNamun kepadatan punya batas. Rangkaian kata benda yang terlalu panjang ('the government university funding allocation reduction policy') sulit dibaca dan justru menurunkan skor Coherence. Target yang sehat: campurkan kalimat nominal yang padat dengan kalimat verbal yang lebih ringan, dan pastikan setiap frasa nominal masih bisa diurai oleh pembaca dalam sekali baca.",
+    "explanationId": "Tulisan akademik bernilai tinggi cenderung **padat informasi**: banyak ide dikemas dalam sedikit kata tanpa kehilangan kejelasan. Dua teknik gramatikal yang paling bertanggung jawab atas kepadatan ini adalah participle clauses dan nominalisation. Keduanya membantu Anda menulis kalimat kompleks yang terasa ringkas — ciri khas band 7 ke atas pada kriteria Grammatical Range and Accuracy.\n\n**Participle clauses** adalah klausa tanpa subjek dan tanpa tense penuh, dibentuk dengan -ing (present participle), -ed/V3 (past participle), atau having + V3 (perfect participle). Fungsinya:\n- Mereduksi relative clause: 'Students who live in dormitories…' → 'Students living in dormitories…'; 'Data which were collected in 2020…' → 'Data collected in 2020…'.\n- Mengganti klausa adverbial (sebab, waktu, cara, hasil): 'Because it lacked funding, the project stalled.' → 'Lacking funding, the project stalled.'\n- Menunjukkan urutan: 'Having reviewed the evidence, the panel recommended…' (review terjadi lebih dulu).\n- Menyatakan hasil/konsekuensi di akhir kalimat: '…prices rose sharply, forcing many families to relocate.'\n\nAturan emas participle clause: **subjek tersirat dari participle harus sama dengan subjek klausa utama**. 'Walking into the lab, the smell of chemicals was overwhelming' salah (dangling participle) karena yang berjalan bukan 'the smell'. Perbaikan: 'Walking into the lab, I noticed an overwhelming smell of chemicals.' Pengecualian terbatas pada ungkapan baku seperti 'Generally speaking', 'Considering…', 'Given…', 'Judging by…'. Selain itu, '-ing' penanda akibat di akhir kalimat boleh merujuk ke seluruh klausa sebelumnya ('Prices rose, forcing families to move').\n\n**Nominalisation** mengubah kata kerja atau adjektiva menjadi kata benda: decide → decision, fail → failure, available → availability, rise → a rise in. Efeknya: (1) kalimat menjadi lebih objektif karena pelaku bisa disembunyikan; (2) ide yang panjang bisa menjadi subjek kalimat berikutnya, sehingga kohesi meningkat; (3) jumlah klausa berkurang. Bandingkan: 'Because the government cut funding, universities raised fees, and so fewer poor students enrolled.' → 'Government funding cuts led to higher fees and, consequently, lower enrolment among low-income students.'\n\nNamun kepadatan punya batas. Rangkaian kata benda yang terlalu panjang ('the government university funding allocation reduction policy') sulit dibaca dan justru menurunkan skor Coherence. Target yang sehat: campurkan kalimat nominal yang padat dengan kalimat verbal yang lebih ringan, dan pastikan setiap frasa nominal masih bisa diurai oleh pembaca dalam sekali baca.",
     "coreConcept": "Participle clauses (implied subject = main clause subject):\n- Active, simultaneous: V-ing → 'Facing rising costs, many firms automated.'\n- Passive: V3 → 'Designed for urban use, the vehicle performs poorly off-road.'\n- Prior action: Having + V3 → 'Having analysed the data, the team revised its model.'\n- Result: main clause, + V-ing → 'Wages stagnated, widening inequality.'\nNominalisation:\n- verb → noun: reduce → reduction, expand → expansion, rely → reliance\n- adjective → noun: accessible → accessibility, scarce → scarcity\n- Pattern: The + NOUN + of + NP + VERB (cause/lead to/result in/contribute to) + NP",
     "examples": [
       {
@@ -181,7 +181,7 @@
         "instructions": "Isi dengan bentuk yang tepat dari kata dalam kurung."
       },
       "answerKey": "forcing",
-      "explanation": "Participle '-ing' di akhir kalimat menyatakan akibat dari klausa utama dengan subjek tersirat yang sama (kenaikan sewa).",
+      "explanation": "Participle '-ing' di akhir kalimat menyatakan akibat. Yang 'memaksa' pekerja adalah seluruh peristiwa di klausa utama (sewa naik dua kali lipat), jadi maknanya sama dengan '…, which forced many key workers…'. Bentuk 'forced' salah karena tidak ada konjungsi yang menyambungnya dengan 'doubled'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
     },
@@ -215,7 +215,11 @@
         "After analyzing the survey results, the researchers revised their hypothesis.",
         "Having analyzed the survey results, the researchers revised their hypothesis.",
         "After having analysed the survey results, the researchers revised their hypothesis.",
-        "After having analyzed the survey results, the researchers revised their hypothesis."
+        "After having analyzed the survey results, the researchers revised their hypothesis.",
+        "After they had analysed the survey results, the researchers revised their hypothesis.",
+        "After they had analyzed the survey results, the researchers revised their hypothesis.",
+        "After they analysed the survey results, the researchers revised their hypothesis.",
+        "After they analyzed the survey results, the researchers revised their hypothesis."
       ],
       "explanation": "Setelah preposisi 'after' dibutuhkan V-ing ('analysing'), atau ganti dengan perfect participle 'Having analysed'.",
       "topics": ["science"],
@@ -249,6 +253,56 @@
       "explanation": "B padat namun terurai jelas dengan klausa dan preposisi. A adalah 'noun soup', C terlalu informal dan vague, D mengandung dangling participle (ekonom tidak mengumumkan pemotongan dana).",
       "topics": ["economy-business"],
       "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-GRAM-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The committee had rejected the first proposal, so it asked for a cheaper design.\nBegin: Having …",
+        "instructions": "Tulis ulang kalimat lengkap dengan makna yang sama."
+      },
+      "answerKey": "Having rejected the first proposal, the committee asked for a cheaper design.",
+      "acceptedAnswers": [
+        "Having rejected the first proposal the committee asked for a cheaper design.",
+        "Having rejected the first proposal, the committee then asked for a cheaper design."
+      ],
+      "explanation": "'Having + V3' menandai tindakan yang selesai lebih dulu. Setelah koma, subjeknya harus 'the committee' karena merekalah yang menolak. Kalimat 'Having rejected the first proposal, a cheaper design was requested' akan menjadi dangling participle.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "C1-GRAM-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which revision removes the dangling participle and keeps the intended meaning?",
+        "context": "Draft: Using satellite images, illegal logging was detected within days.\nIntended meaning: Forest rangers used the images and found the logging."
+      },
+      "options": [
+        { "id": "A", "text": "Using satellite images, forest rangers detected illegal logging within days." },
+        { "id": "B", "text": "Used satellite images, illegal logging was detected by forest rangers within days." },
+        { "id": "C", "text": "Illegal logging, using satellite images, was detected by forest rangers within days." },
+        { "id": "D", "text": "Having been used satellite images, forest rangers detected illegal logging within days." }
+      ],
+      "answerKey": "A",
+      "explanation": "Pelaku 'using' adalah para penjaga hutan, jadi 'forest rangers' harus menjadi subjek klausa utama. Pada C, subjeknya masih 'illegal logging' sehingga participle tetap menggantung. B dan D memakai bentuk participle yang salah.",
+      "topics": ["environment"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "C1-GRAM-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the nominalised version: The failure of the dam was attributed to the engineers' excessive ____ on outdated data.",
+        "context": "Original: The dam failed because the engineers had relied too heavily on outdated data.",
+        "instructions": "Isi dengan satu kata benda yang dibentuk dari 'rely'."
+      },
+      "answerKey": "reliance",
+      "explanation": "'Rely' menjadi noun 'reliance', dan preposisinya tetap 'on'. 'Too heavily' ikut berubah menjadi adjektiva 'excessive'. 'Reliability' juga berkaitan dengan 'rely', tetapi artinya 'keandalan', bukan 'ketergantungan'.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
     }
   ]
 }

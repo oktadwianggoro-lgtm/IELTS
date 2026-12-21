@@ -277,7 +277,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "Put the sentences in the correct order: (A) Then, I have lunch with my friends. (B) My Saturdays are always fun. (C) It is my favourite day of the week. (D) First, I play football in the morning.",
-        "instructions": "Tulis urutan huruf, mis. A-B-C-D."
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D. Paragraf ini ditutup dengan concluding sentence."
       },
       "answerKey": "B-D-A-C",
       "acceptedAnswers": [
@@ -333,7 +333,7 @@
         }
       ],
       "answerKey": "A",
-      "explanation": "Kalimat penutup yang baik mengulang ide utama (kampung halaman yang indah) dan menambah perasaan penulis.",
+      "explanation": "Kalimat penutup yang baik mengulang ide utama (kampung halaman yang indah) dan menambah perasaan penulis. B keluar dari topik, C adalah kalimat pendukung pertama sebuah rutinitas, dan D hanya ucapan kepada pembaca, bukan isi paragraf.",
       "topics": [
         "cities-housing"
       ],
@@ -354,6 +354,53 @@
         "personal-information"
       ],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-WRIT-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which is the best topic sentence for the gap?",
+        "context": "____ First, I buy fresh vegetables at the market. Then, I cook lunch with my mother. After that, my cousins come and we eat together. Finally, we play cards until the evening."
+      },
+      "options": [
+        { "id": "A", "text": "My mother is a very good cook." },
+        { "id": "B", "text": "I buy vegetables every week." },
+        { "id": "C", "text": "Sunday is a happy family day for me." },
+        { "id": "D", "text": "I like to be alone on Sundays." }
+      ],
+      "answerKey": "C",
+      "explanation": "Semua kalimat pendukung menceritakan satu hari bersama keluarga, jadi C mencakup seluruh isi paragraf. A hanya cocok untuk kalimat tentang memasak, B hanya satu detail, dan D bertentangan dengan isi paragraf yang penuh kegiatan bersama.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-WRIT-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "First, I boil some water. ____ that, I add the noodles. Finally, I put an egg on top.",
+        "instructions": "Isi dengan satu kata untuk membentuk sequencing phrase."
+      },
+      "answerKey": "After",
+      "acceptedAnswers": ["Following"],
+      "explanation": "'After that' (setelah itu) menghubungkan langkah pertama dengan langkah berikutnya. 'Then' tidak bisa dipakai di sini karena sudah ada kata 'that' setelah gap: 'Then that' bukan frasa yang benar.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-WRIT-002-Q10",
+      "type": "ORDERING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Put the sentences in the correct order: (A) Finally, I lock the door at nine o'clock. (B) After that, I clean the tables. (C) My evenings at the café are always busy. (D) First, I serve dinner to the customers. (E) It is hard work, but I love my job.",
+        "instructions": "Tulis urutan huruf, mis. A-B-C-D-E. Paragraf ini ditutup dengan concluding sentence."
+      },
+      "answerKey": "C-D-B-A-E",
+      "acceptedAnswers": ["CDBAE", "C, D, B, A, E", "C D B A E"],
+      "explanation": "C adalah topic sentence (ide utama), lalu D, B, A mengikuti urutan waktu (First → After that → Finally), dan E menutup paragraf dengan perasaan penulis. A bukan kalimat terakhir: 'Finally' menandai langkah terakhir rutinitas, bukan penutup paragraf.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 60
     }
   ]
 }

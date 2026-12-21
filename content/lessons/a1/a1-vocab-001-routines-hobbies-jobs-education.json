@@ -22,7 +22,7 @@
     "Memakai kosakata pendidikan dasar (subject, degree, course, primary/secondary school)"
   ],
   "content": {
-    "explanationId": "Empat topik ini — rutinitas harian, hobi, pekerjaan, dan pendidikan — adalah topik yang PALING sering muncul di IELTS Speaking Part 1. Examiner hampir selalu bertanya 'Do you work or are you a student?', 'What do you do in your free time?', atau 'What is your daily routine like?'. Jika Anda menguasai kosakata dasar keempat topik ini, Anda sudah siap menjawab sebagian besar pertanyaan awal tes.\n\nUntuk **rutinitas harian**, bahasa Inggris banyak memakai kata kerja frasa (phrasal verb) dan kolokasi: get up (bangun dari tempat tidur), have breakfast (sarapan — bukan 'eat breakfast' yang kurang natural), take a shower (mandi), go to work, commute (pulang-pergi kerja), get home, go to bed. Perhatikan bahwa 'wake up' artinya membuka mata, sedangkan 'get up' artinya bangkit dari kasur.\n\nUntuk **hobi**, ada tiga kata kerja utama yang sering tertukar:\n- **play** + olahraga dengan bola/permainan: play football, play badminton, play chess\n- **go** + aktivitas berakhiran -ing: go swimming, go cycling, go shopping, go hiking\n- **do** + aktivitas individu tanpa bola: do yoga, do karate, do exercise\nUntuk alat musik, pakai 'play the': play the guitar, play the piano.\n\nUntuk **pekerjaan**, bahasa Inggris wajib memakai artikel a/an: 'I am a teacher', 'She is an engineer' (an sebelum bunyi vokal). Bahasa Indonesia tidak memakai artikel ('Saya guru'), sehingga ini kesalahan yang sangat umum. Anda juga bisa berkata 'I work as a nurse' atau 'I work in a hospital / at a bank / for a big company'.\n\nUntuk **pendidikan**, kenali jenjang sekolah: primary school (SD), secondary/high school (SMP/SMA), university/college, lalu kata seperti subject (mata pelajaran), course (kursus/program), degree (gelar), major (jurusan), lecturer (dosen), dan homework (PR — tidak bisa dijamakkan: bukan 'homeworks').",
+    "explanationId": "Empat topik ini — rutinitas harian, hobi, pekerjaan, dan pendidikan — adalah topik yang PALING sering muncul di IELTS Speaking Part 1. Examiner hampir selalu bertanya 'Do you work or are you a student?', 'What do you do in your free time?', atau 'What is your daily routine like?'. Jika Anda menguasai kosakata dasar keempat topik ini, Anda sudah siap menjawab sebagian besar pertanyaan awal tes.\n\nUntuk **rutinitas harian**, bahasa Inggris banyak memakai kata kerja frasa (phrasal verb) dan kolokasi: get up (bangun dari tempat tidur), have breakfast (sarapan — 'eat breakfast' juga benar, tetapi 'have breakfast' lebih umum), take a shower (mandi), go to work, commute (pulang-pergi kerja), get home, go to bed. Perhatikan bahwa 'wake up' artinya membuka mata, sedangkan 'get up' artinya bangkit dari kasur.\n\nUntuk **hobi**, ada tiga kata kerja utama yang sering tertukar:\n- **play** + olahraga dengan bola/permainan: play football, play badminton, play chess\n- **go** + aktivitas berakhiran -ing: go swimming, go cycling, go shopping, go hiking\n- **do** + aktivitas individu tanpa bola: do yoga, do karate, do exercise\nUntuk alat musik, pakai 'play the': play the guitar, play the piano.\n\nUntuk **pekerjaan**, bahasa Inggris wajib memakai artikel a/an: 'I am a teacher', 'She is an engineer' (an sebelum bunyi vokal). Bahasa Indonesia tidak memakai artikel ('Saya guru'), sehingga ini kesalahan yang sangat umum. Anda juga bisa berkata 'I work as a nurse' atau 'I work in a hospital / at a bank / for a big company'.\n\nUntuk **pendidikan**, kenali jenjang sekolah: primary school (SD), secondary/high school (SMP/SMA), university/college, lalu kata seperti subject (mata pelajaran), course (kursus/program), degree (gelar), major (jurusan), lecturer (dosen), dan homework (PR — tidak bisa dijamakkan: bukan 'homeworks').",
     "coreConcept": "Key collocations for A1 topics:\n- Routine: get up, have breakfast/lunch/dinner, take a shower, go to work/school, get home, go to bed\n- Hobbies: play + ball games/games (play football), go + -ing (go swimming), do + individual activities (do yoga), play the + instrument (play the guitar)\n- Jobs: I am a/an + job (I am an engineer); I work as a/an + job; I work in/at/for + place/company\n- Education: I study + subject (I study economics); I am in my second year; homework/information are uncountable",
     "examples": [
       {
@@ -343,7 +343,7 @@
         }
       ],
       "answerKey": "A",
-      "explanation": "'Lecturer' adalah dosen, orang yang mengajar di universitas.",
+      "explanation": "'Lecturer' adalah dosen, orang yang mengajar di universitas. 'Student' justru orang yang belajar di sana, 'civil servant' adalah pegawai negeri, dan 'shop assistant' adalah pramuniaga.",
       "topics": [
         "education"
       ],
@@ -363,6 +363,53 @@
         "workplace"
       ],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-VOCAB-001-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "My brother ____ yoga on Mondays and ____ cycling on Saturdays.",
+        "instructions": "Isi dengan bentuk play, go, atau do yang tepat. Tulis dua kata, dipisahkan koma."
+      },
+      "answerKey": "does, goes",
+      "acceptedAnswers": ["does,goes", "does goes", "does and goes", "does / goes"],
+      "explanation": "Yoga adalah aktivitas individu tanpa bola → do; cycling berakhiran -ing → go. Subjeknya 'my brother' (he), jadi do → does dan go → goes. 'Plays yoga' dan 'does cycling' adalah kolokasi yang keliru.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-VOCAB-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"My mother is nurse and she take a bus to work.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "My mother is a nurse and she takes a bus to work.",
+      "acceptedAnswers": ["My mother is a nurse, and she takes a bus to work.", "My mother is a nurse and she takes the bus to work.", "My mother is a nurse, and she takes the bus to work."],
+      "explanation": "Pekerjaan tunggal wajib memakai artikel: 'a nurse'. Subjek 'she' butuh akhiran -s: 'takes'. Bahasa Indonesia tidak punya artikel maupun akhiran -s ini, sehingga keduanya mudah terlupa.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-VOCAB-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What time does Sari get up?",
+        "context": "Sari wakes up at 5.30, but she stays in bed and reads messages for half an hour. Then she takes a shower, has breakfast at 6.30 and leaves for work at 7.15."
+      },
+      "options": [
+        { "id": "A", "text": "5.30" },
+        { "id": "B", "text": "6.00" },
+        { "id": "C", "text": "6.30" },
+        { "id": "D", "text": "7.15" }
+      ],
+      "answerKey": "B",
+      "explanation": "'Get up' berarti bangkit dari kasur, bukan sekadar membuka mata. Sari terbangun (wakes up) pukul 5.30, lalu tetap di kasur setengah jam, jadi ia get up pukul 6.00. A adalah waktu 'wake up', C waktu sarapan, dan D waktu berangkat kerja.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
     }
   ]
 }

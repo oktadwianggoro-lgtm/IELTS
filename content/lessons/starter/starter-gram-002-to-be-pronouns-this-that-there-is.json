@@ -230,7 +230,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "There is a big market in my city.",
-      "acceptedAnswers": ["There is a big market in my city", "There's a big market in my city.", "In my city there is a big market.", "In my city, there is a big market.", "There's a big market in my city", "In my city there's a big market.", "In my city, there's a big market.", "In my city there is a big market", "In my city, there is a big market"],
+      "acceptedAnswers": ["There is a big market in my city", "There's a big market in my city.", "In my city there is a big market.", "In my city, there is a big market.", "There's a big market in my city", "In my city there's a big market.", "In my city, there's a big market.", "In my city there is a big market", "In my city, there is a big market", "My city has a big market."],
       "explanation": "Arti 'ada' dalam Bahasa Inggris memakai 'there is/there are', bukan 'have'. Satu market → 'there is'.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
@@ -248,6 +248,50 @@
       "explanation": "Jawaban pendek untuk 'Are you...?' memakai 'I am': 'No, I'm not.' Jangan menulis 'No, I amn't' (bentuk ini tidak ada) atau 'No, I don't' (pertanyaan memakai 'are', bukan 'do').",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-GRAM-002-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"These bag are heavy.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "These bags are heavy.",
+      "acceptedAnswers": ["This bag is heavy."],
+      "explanation": "'These' dan 'are' dipakai untuk benda jamak, jadi noun-nya harus 'bags'. Jika maksudnya hanya satu tas, seluruh kalimat berubah: 'This bag is heavy.'",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-GRAM-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "'Is there a bank near here?' Choose the correct short answer." },
+      "options": [
+        { "id": "A", "text": "Yes, it has." },
+        { "id": "B", "text": "Yes, there is." },
+        { "id": "C", "text": "Yes, is there." },
+        { "id": "D", "text": "Yes, there's." }
+      ],
+      "answerKey": "B",
+      "explanation": "Pertanyaan 'Is there...?' dijawab dengan 'Yes, there is.' A memakai 'has', padahal arti 'ada' memakai 'there is'. C salah urutan karena itu susunan pertanyaan. D salah karena bentuk pendek tidak dipakai di akhir jawaban positif.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-GRAM-002-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the second sentence so it means the same: \"My town has three hospitals.\" → \"There ____ in my town.\"",
+        "instructions": "Tulis tiga kata."
+      },
+      "answerKey": "are three hospitals",
+      "acceptedAnswers": ["are 3 hospitals", "There are three hospitals in my town."],
+      "explanation": "Untuk arti 'ada' dengan benda jamak, pakai 'there are': 'There are three hospitals in my town.' 'There is' salah karena jumlahnya tiga, dan 'have' tidak dipakai setelah 'there'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 35
     }
   ]
 }

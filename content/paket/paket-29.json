@@ -1,0 +1,433 @@
+{
+  "code": "PAKET-29",
+  "order": 29,
+  "title": "Paket 29 — Penemuan, Aturan, dan Batas",
+  "description": "Paket tingkat ahli tentang gagasan baru dan batasnya: hak hukum sungai, hewan yang bertahan dalam kondisi ekstrem, studi waktu dan gerak, serta tipu daya pada hewan dan manusia.",
+  "tier": "EXPERT",
+  "targetBand": "8.0–9.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Leasing laboratory equipment",
+      "topic": "workplace",
+      "voices": { "Rosalind": "f", "Tariq": "m" },
+      "script": [
+        ["Rosalind", "Cotterill Scientific, Rosalind speaking. How can I help?"],
+        ["Tariq", "Hello. I look after the laboratories at a research institute, and we're thinking of leasing a piece of equipment instead of buying one. I've read your brochure, but I've got quite a few questions."],
+        ["Rosalind", "Fire away. Could I start with the name of the institute?"],
+        ["Tariq", "It's the Brackenbury Institute. That's B, R, A, C, K, E, N, B, U, R, Y."],
+        ["Rosalind", "Brackenbury. Thank you. And was it one of our microscopes you were interested in? We've got an offer on those at present."],
+        ["Tariq", "We had one from you last year, and it's been excellent. But no, this time it's a centrifuge. Ours is fifteen years old, and it's started to make a very worrying noise."],
+        ["Rosalind", "I see. Then you'd probably want the floor-standing model on page twelve. How long would you need it for? The standard agreement's twenty-four months."],
+        ["Tariq", "Ah. Our project funding runs out before that. It would have to be eighteen, if that's possible."],
+        ["Rosalind", "It is. The minimum's a year, so eighteen months is fine. It does affect the price, though. On the two-year agreement you'd pay six hundred and forty pounds a month, and on the shorter one it goes up to six hundred and eighty-five."],
+        ["Tariq", "Six hundred and eighty-five. Does that include servicing?"],
+        ["Rosalind", "Yes, one visit every six months. Tax is extra. Now, where would the machine be installed? I ask because it's heavy, and it shouldn't stand anywhere that vibrates."],
+        ["Tariq", "The old one's on the second floor, and I think that's been part of the trouble. We've cleared a space in the basement for the new one. It has a solid concrete floor."],
+        ["Rosalind", "That's ideal. Is there a lift down to it?"],
+        ["Tariq", "There is, and the lift's enormous. The problem is the door to the room itself. I measured it this morning, and it's ninety-four centimetres wide."],
+        ["Rosalind", "Let me check. The machine's eighty-eight centimetres across, so it'll go through, but only just. I'll put ninety-four on the form so that the delivery team know to bring the narrow trolley."],
+        ["Tariq", "Good idea. And you provide training, I believe?"],
+        ["Rosalind", "We do. An engineer spends a morning with your staff. It's designed for up to eight people."],
+        ["Tariq", "We've only got six who'd be using it, so that's plenty."],
+        ["Rosalind", "I'll put down six, then, so that he brings the right number of manuals."],
+        ["Tariq", "Now, what worries me is what happens if it breaks down. We can't have samples sitting around for a week."],
+        ["Rosalind", "No, of course not. We'd aim to have somebody with you within two working days. If he can't fix it on the spot, we don't take it away and leave you with nothing. We deliver a substitute the following day, and you keep that until yours is ready."],
+        ["Tariq", "And we'd go on paying as normal?"],
+        ["Rosalind", "You would, yes, since you'd still have a working machine."],
+        ["Tariq", "That seems fair. There was one thing in the sample contract that I wasn't happy about. It says the equipment can't be moved without your written permission. I understand that. And it says we have to insure it, which we'd do anyway. But it also says that only employees of the institute may use it. We have visiting researchers from other universities nearly every month."],
+        ["Rosalind", "That's a fair point. The clause is really there to stop people renting it out. I'll ask our legal team to reword it so that your guests are covered, provided they've had the training."],
+        ["Tariq", "Thank you, I'd need that in writing. And when the lease comes to an end, do we have the option of buying the machine?"],
+        ["Rosalind", "People often ask that. We used to offer it, but these days everything comes back to us to be reconditioned. What you could do is extend. After the first term you'd carry on from month to month at a lower rate, and you could stop whenever you liked."],
+        ["Tariq", "That might suit us rather well, in fact, if our next grant is delayed. Could you send me all of this as a formal quotation?"],
+        ["Rosalind", "I'll do it today. What's the best address?"],
+        ["Tariq", "Just use the one you've got from last year. It hasn't changed."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Equipment lease enquiry",
+          "limit": 2,
+          "items": [
+            { "q": "Customer: ____ Institute", "key": "Brackenbury", "ex": "Nama lembaga dieja B-R-A-C-K-E-N-B-U-R-Y.", "ev": "B, R, A, C, K, E, N, B, U, R, Y" },
+            { "q": "Equipment required: a ____", "key": "centrifuge", "ex": "Mikroskop disewa tahun lalu; kali ini yang dibutuhkan adalah centrifuge.", "ev": "But no, this time it's a centrifuge." },
+            { "q": "Length of lease: ____ months", "key": "18", "alt": ["eighteen"], "ex": "Perjanjian standar 24 bulan, tetapi dana proyek habis lebih awal sehingga disepakati 18 bulan.", "ev": "so eighteen months is fine" },
+            { "q": "Monthly payment: £____ plus tax", "key": "685", "alt": ["£685"], "ex": "£640 berlaku untuk perjanjian dua tahun; untuk masa lebih pendek biayanya £685.", "ev": "on the shorter one it goes up to six hundred and eighty-five" },
+            { "q": "To be installed in the ____", "key": "basement", "ex": "Mesin lama berada di lantai dua dan bermasalah; tempat baru disiapkan di ruang bawah tanah.", "ev": "We've cleared a space in the basement for the new one." },
+            { "q": "Width of door: ____ centimetres", "key": "94", "alt": ["ninety-four"], "ex": "Lebar pintu 94 cm. Angka 88 cm adalah lebar mesinnya.", "ev": "I measured it this morning, and it's ninety-four centimetres wide." },
+            { "q": "Number of staff to be trained: ____", "key": "6", "alt": ["six"], "ex": "Pelatihan bisa untuk delapan orang, tetapi hanya enam staf yang akan memakai mesin itu.", "ev": "I'll put down six, then" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "If the machine cannot be repaired on site, the company will", "options": [["A", "reduce the monthly payment."], ["B", "refund the cost of damaged samples."], ["C", "lend the customer another machine."]], "key": "C", "ex": "Perusahaan mengirim mesin pengganti keesokan harinya, dan pembayaran tetap berjalan seperti biasa.", "ev": "We deliver a substitute the following day, and you keep that until yours is ready." },
+            { "q": "Which part of the contract does Tariq want to be changed?", "options": [["A", "the rule about who can use the machine"], ["B", "the rule about moving the machine"], ["C", "the rule about insuring the machine"]], "key": "A", "ex": "Ia menerima aturan pemindahan dan asuransi, tetapi keberatan bahwa hanya pegawai yang boleh memakai mesin.", "ev": "But it also says that only employees of the institute may use it." },
+            { "q": "What can the customer do at the end of the lease?", "options": [["A", "buy the machine at a reduced price"], ["B", "continue to rent the machine more cheaply"], ["C", "exchange the machine for a reconditioned one"]], "key": "B", "ex": "Opsi membeli sudah tidak ada; pelanggan dapat memperpanjang dari bulan ke bulan dengan tarif lebih rendah.", "ev": "After the first term you'd carry on from month to month at a lower rate" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Harrow Fell Dark-Sky Park",
+      "topic": "travel-tourism",
+      "voices": { "Gethin": "m" },
+      "script": [
+        ["Gethin", "Good evening, and welcome to Harrow Fell Dark-Sky Park. My name's Gethin, and I'm one of the rangers. Before you set off, I'd like to tell you a little about the park, how to get the most out of your night here, and where the main sites are."],
+        ["Gethin", "So, what is a dark-sky park? It isn't simply a place where nobody has got round to putting up street lamps. To earn the title, we had to show that the sky is exceptionally dark, but also that we're actively protecting it. When we began, eight years ago, the biggest obstacle wasn't the towns, as you might suppose. It was the farms. Many had powerful floodlights in their yards that were left on all night. We couldn't force anybody to change, so we offered to replace the lamps free of charge with ones that point downwards. The farmers soon noticed that their electricity bills had dropped, and after that the scheme sold itself."],
+        ["Gethin", "It's been good for wildlife too. Moths had been circling the lamps until they were exhausted, and since the change they've returned to the meadows in large numbers. That in turn has helped the bats that feed on them, though it'll be some years before we can say how much."],
+        ["Gethin", "Now, some advice for tonight. The most important piece of equipment you have is your own eyes. They need about twenty-five minutes to adapt fully to the dark, and a single glance at a phone will undo all of that. So please put phones away. If you need light to see the path, use one of the torches we've handed out, which have a red filter, because that colour hardly affects your night vision at all. And do dress warmly. People come prepared for a walk, but you'll mostly be standing still, and the cold comes up from the ground. If you've only brought one extra item, I hope it's a pair of thick socks."],
+        ["Gethin", "I'm often asked when's the best time to come. Most visitors avoid cloudy nights, naturally, but they forget about the moon. A full moon is lovely, but it drowns out all but the brightest stars. And although August is our busiest month because of the famous meteor shower, I'd personally recommend the end of February. The nights are still long, the air's very clear, and you may well have the hillside to yourself."],
+        ["Gethin", "Right, let me describe the sites on your map. Nearest to us is the Old Sheepfold, a circle of stone walls about chest height. If there's any wind tonight, and the forecast says there might be, go there, as it's the one place where you'll be out of it. Further along the same track is Tarn Point, beside the lake. On a calm night you'll see the stars both above you and in the water, and that's why you'll find the photographers there. They need long exposures, so be especially careful with your torches."],
+        ["Gethin", "If you cross the footbridge, you'll come to the Meadow Platform. We built that last year with a smooth, level path all the way from the car park, and there are telescopes there set at two heights, so it's the site we suggest for anyone using a wheelchair. Beyond that is Beacon Hill. It's a stiff climb of about forty minutes. You'll be rewarded with a view right down to the horizon in every direction, which none of the other sites can offer, so if you're hoping for the northern lights, which only ever appear low in the sky from here, that's your best chance."],
+        ["Gethin", "Lastly, there's Quarry House. Its roof slides back, and inside we have our largest telescope. You can't just turn up there, I'm afraid. Groups of ten are taken round by an astronomer, and places have to be reserved. There are two or three left for the ten o'clock session, so see me straight afterwards if you're interested. The park closes at one in the morning. Enjoy the dark, everybody."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Harrow Fell Dark-Sky Park",
+          "limit": 2,
+          "items": [
+            { "q": "The main difficulty at first was lighting on ____", "key": "farms", "alt": ["the farms"], "ex": "Hambatan terbesar bukan kota, melainkan lampu sorot di pertanian yang menyala semalaman.", "ev": "It was the farms. Many had powerful floodlights in their yards" },
+            { "q": "Insects that have returned to the area: ____", "key": "moths", "ex": "Ngengat kembali ke padang rumput setelah lampu diganti; kelelawar bukan serangga.", "ev": "Moths had been circling the lamps until they were exhausted, and since the change they've returned to the meadows" },
+            { "q": "Time needed for eyes to adjust: about ____ minutes", "key": "25", "alt": ["twenty-five"], "ex": "Mata memerlukan sekitar 25 menit untuk beradaptasi penuh dengan gelap.", "ev": "They need about twenty-five minutes to adapt fully to the dark" },
+            { "q": "Visitors should use torches with a ____ filter", "key": "red", "ex": "Senter yang dibagikan memakai filter merah karena warna itu hampir tidak mengganggu penglihatan malam.", "ev": "which have a red filter" },
+            { "q": "Month recommended by the ranger: ____", "key": "February", "ex": "Agustus adalah bulan teramai, tetapi Gethin secara pribadi menyarankan akhir Februari.", "ev": "I'd personally recommend the end of February" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What is the special feature of each of the following sites? Choose the correct letter, A–G.",
+          "options": [["A", "It can be visited only by prior arrangement."], ["B", "It is the easiest place to reach for people with limited mobility."], ["C", "It offers shelter from the weather."], ["D", "It is the only place where food is sold."], ["E", "It offers an uninterrupted view in all directions."], ["F", "It is especially popular with people taking pictures."], ["G", "It is closed at certain times of year."]],
+          "items": [
+            { "q": "Old Sheepfold", "key": "C", "ex": "Dinding batunya melindungi pengunjung dari angin; ini satu-satunya tempat yang terlindung.", "ev": "it's the one place where you'll be out of it" },
+            { "q": "Tarn Point", "key": "F", "ex": "Pantulan bintang di danau menarik para fotografer.", "ev": "that's why you'll find the photographers there" },
+            { "q": "Meadow Platform", "key": "B", "ex": "Ada jalur rata dari tempat parkir, sehingga disarankan bagi pengguna kursi roda.", "ev": "it's the site we suggest for anyone using a wheelchair" },
+            { "q": "Beacon Hill", "key": "E", "ex": "Dari puncaknya cakrawala terlihat ke segala arah, dan situs lain tidak menawarkan ini.", "ev": "You'll be rewarded with a view right down to the horizon in every direction" },
+            { "q": "Quarry House", "key": "A", "ex": "Pengunjung tidak bisa datang begitu saja; tempat harus dipesan lebih dahulu.", "ev": "Groups of ten are taken round by an astronomer, and places have to be reserved." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Debating the structure of a thesis",
+      "topic": "education",
+      "voices": { "Dr Lindgren": "f", "Tom": "m", "Aisha": "f" },
+      "script": [
+        ["Dr Lindgren", "Come in, both of you. As you're writing on related subjects, I thought it'd be useful to discuss the structure of your theses together. Tom, you sent me an outline last week. How do you feel about it now?"],
+        ["Tom", "Less confident than I did. I'm looking at how night-shift workers organise their meals, and I'd followed the pattern in the department's handbook: introduction, literature review, methods, results, discussion. It's tidy. But when I tried to summarise it for a friend, I realised that you don't find out what I'm actually arguing until chapter five."],
+        ["Aisha", "I'd noticed that too, to be honest. I got to the end of your outline and thought, oh, so that's the point."],
+        ["Dr Lindgren", "That's a useful thing to have spotted now. What about the separate literature review, Tom? You've given it eleven thousand words."],
+        ["Tom", "I'd be sorry to lose it. I've read a huge amount, and I want the examiners to see that."],
+        ["Aisha", "But isn't that a bit like showing your receipts? I've scattered mine through the chapters, so that each study turns up at the moment when the reader needs it. It was harder to write, but there's much less repetition."],
+        ["Dr Lindgren", "Both approaches are legitimate. The question I'd put to you, Tom, is who the chapter's for. If the answer is that it's for you, it belongs in your notes."],
+        ["Tom", "Ouch. Yes, all right. That's hard to argue with. I'll break it up."],
+        ["Dr Lindgren", "Aisha, your own plan is much bolder. You've organised the whole thing around three individual workers. What made you choose that?"],
+        ["Aisha", "Well, originally I'd sorted my interviews by theme: family, health, money. It worked perfectly well. But each person's story was getting chopped into little pieces. You couldn't see how, for this one nurse, the money problem had caused the health problem. I wanted to keep those connections."],
+        ["Tom", "I love it, but I wondered whether an examiner might say that three people don't prove anything."],
+        ["Aisha", "They might. I'm not claiming they're typical, though. I've got forty other interviews in the background."],
+        ["Dr Lindgren", "Then say so, and say it early. My reservation's a different one. The three chapters are vivid, but at present each one stops when the story stops. The reader's left to work out what they have in common. You need to step back at the end of each and spell out what we've learned."],
+        ["Aisha", "So, a short section of analysis every time. That makes sense."],
+        ["Tom", "Can I ask about the word limit? I've heard that people get marked down for being under it."],
+        ["Dr Lindgren", "That's a myth that refuses to die. Eighty thousand is a ceiling, not a target. I've examined excellent theses of fifty-five thousand, and I can't recall anybody complaining that a thesis was too short. What examiners do resent is having to hunt for the argument."],
+        ["Aisha", "That's reassuring."],
+        ["Dr Lindgren", "Now, let's agree on how you'll go about the next few weeks. I'd suggest the same procedure for both of you. Don't go back to the chapters yet. To begin with, write your central claim in one sentence, and put it on a card above your desk."],
+        ["Tom", "Just one sentence? That'll take me a week."],
+        ["Dr Lindgren", "It may well. After that, take the draft that you've got, and beside every paragraph write in the margin what question it answers. Not what it's about, but what question it answers."],
+        ["Aisha", "And if it doesn't answer one?"],
+        ["Dr Lindgren", "Then it goes. Not into the bin, necessarily. Move it to a separate file, so that you don't feel you're destroying anything. People find it much easier to cut that way. Once you've done that, you'll have a list of questions, and you can arrange them in the order in which a curious stranger would ask them."],
+        ["Tom", "And that's the new structure."],
+        ["Dr Lindgren", "That's the skeleton of it. Then, before you write another word, test it. Explain it aloud to someone outside the university, a neighbour, say, and watch their face. You'll soon see where they get lost."],
+        ["Aisha", "And then we bring it to you?"],
+        ["Dr Lindgren", "Yes, but not the chapters. What I'd like is a diagram on a single page showing how the parts connect. Let's say in three weeks' time. If you can draw it, you can write it."],
+        ["Tom", "Three weeks. Right. I'd better go and find that card."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does Tom now see as the weakness of his outline?", "options": [["A", "It does not follow the department's guidelines."], ["B", "The main argument appears too late."], ["C", "The chapters are of unequal length."]], "key": "B", "ex": "Pembaca baru tahu argumennya di bab lima. Struktur itu justru mengikuti buku panduan jurusan, jadi A salah.", "ev": "you don't find out what I'm actually arguing until chapter five" },
+            { "q": "Why was Tom reluctant to remove the literature review chapter?", "options": [["A", "He wanted to demonstrate how much he had read."], ["B", "He thought readers would need the information."], ["C", "He believed that examiners required one."]], "key": "A", "ex": "Ia ingin penguji melihat betapa banyak yang telah ia baca, bukan karena bab itu diwajibkan.", "ev": "I've read a huge amount, and I want the examiners to see that" },
+            { "q": "Aisha decided to organise her thesis around three people because", "options": [["A", "they represented the other workers well."], ["B", "she had too few interviews to identify themes."], ["C", "she wished to show how their problems were linked."]], "key": "C", "ex": "Susunan per tema memotong cerita sehingga hubungan antarmasalah hilang. Ia tidak mengklaim mereka mewakili semua orang dan punya 40 wawancara lain.", "ev": "I wanted to keep those connections." },
+            { "q": "What does Dr Lindgren criticise about Aisha's chapters?", "options": [["A", "They lack a conclusion that draws out their significance."], ["B", "They contain too much personal detail."], ["C", "They are based on unreliable evidence."]], "key": "A", "ex": "Tiap bab berhenti ketika ceritanya selesai, sehingga pembaca harus menyimpulkan sendiri; ia perlu menjelaskan pelajarannya. Keraguan soal bukti berasal dari Tom.", "ev": "You need to step back at the end of each and spell out what we've learned." },
+            { "q": "What does Dr Lindgren say about the word limit?", "options": [["A", "Students should aim to get as close to it as possible."], ["B", "Examiners tend to prefer longer theses."], ["C", "There is no harm in being well below it."]], "key": "C", "ex": "Batas itu adalah plafon, bukan target; tesis 55.000 kata pun sangat baik dan tak ada penguji yang mengeluh.", "ev": "Eighty thousand is a ceiling, not a target." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+          "heading": "Procedure for revising the thesis",
+          "limit": 1,
+          "items": [
+            { "q": "Step 1: Express the central claim in a single ____", "key": "sentence", "ex": "Langkah pertama adalah menulis klaim utama dalam satu kalimat dan menempelnya di atas meja.", "ev": "write your central claim in one sentence" },
+            { "q": "Step 2: Beside each paragraph, note the ____ that it answers", "key": "question", "ex": "Di margin ditulis pertanyaan yang dijawab paragraf itu, bukan topiknya.", "ev": "beside every paragraph write in the margin what question it answers" },
+            { "q": "Step 3: Transfer unnecessary paragraphs to a separate ____", "key": "file", "ex": "Paragraf yang tidak menjawab pertanyaan dipindahkan ke berkas terpisah, tidak dibuang.", "ev": "Move it to a separate file" },
+            { "q": "Step 4: Put the material in a new order and explain it to someone such as a ____", "key": "neighbour", "alt": ["neighbor"], "ex": "Struktur baru diuji dengan menjelaskannya kepada orang di luar universitas, misalnya tetangga.", "ev": "Explain it aloud to someone outside the university, a neighbour, say" },
+            { "q": "Step 5: Submit a one-page ____ to Dr Lindgren", "key": "diagram", "ex": "Yang diminta bukan bab, melainkan diagram satu halaman tentang hubungan antarbagian.", "ev": "What I'd like is a diagram on a single page showing how the parts connect." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rivers as legal persons",
+      "topic": "government-law",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. In today's lecture on environmental law, I want to look at an idea that would've sounded absurd to most lawyers fifty years ago: that a river can have rights, and can go to court to defend them."],
+        ["Lecturer", "The idea isn't quite as strange as it first appears. The law already recognises persons who aren't human beings. A company can own property, sign a contract and be sued. In some legal systems, so can a ship. In nineteen seventy-two, an American law professor, Christopher Stone, published an article asking whether trees should have the same standing. Until then, if a factory polluted a river, the court would only listen to people who'd suffered some loss themselves, a landowner downstream, for example. The harm to the river itself simply didn't count. Stone's suggestion was that a guardian should be appointed to speak for it, just as happens with a child."],
+        ["Lecturer", "It took more than thirty years for a country to act on this. In two thousand and eight, Ecuador became the first to write the rights of nature into its constitution. Three years later came a practical test. A provincial government had been widening a road and had dumped the rubble in the Vilcabamba River, which altered its course and caused flooding. Two residents brought a case, not on their own behalf but in the name of the river, and they won. I should add that getting the authorities to carry out the clean-up proved a good deal harder than winning the argument."],
+        ["Lecturer", "The best-known example, however, is the Whanganui River in New Zealand. The Maori communities who live along it have a saying that can be translated as: I am the river, and the river is me. For them it's an ancestor, not a possession. They'd been in dispute with the government over it since the nineteenth century, one of the longest-running legal arguments in the country's history. The settlement, passed by parliament in two thousand and seventeen, was ingenious. Neither side was given ownership of the river. Instead, the river was declared to be a legal person, with two guardians to act for it, one nominated by the Maori and one by the government. A fund was also set up to restore its health. So notice that the motive here wasn't purely environmental. Legal personality was a way out of a political problem, because it allowed two very different views of the world to be expressed in one document."],
+        ["Lecturer", "Elsewhere, courts have taken the lead and not parliaments. In Colombia, the Constitutional Court recognised the rights of the Atrato River, which had been poisoned by mercury from illegal gold mining. In India, judges in the state of Uttarakhand declared the Ganges and the Yamuna to be living persons, but within months the Supreme Court had suspended the decision. The state government had raised an awkward question. If a river is a person, and somebody drowns in it, or a flood destroys their house, who's to be sued? A person has duties as well as rights. The judges had chosen officials as guardians, and those officials feared that they'd be liable."],
+        ["Lecturer", "So, does any of this work? It's early days, but I'd draw your attention to three points. First, declarations by themselves achieve very little. Where there's no money, and no body with the independence to challenge polluters, a river with rights looks remarkably like a river without them. Second, wording matters. In the United States, voters in the city of Toledo approved a bill of rights for Lake Erie, and a federal judge struck it down the following year. He was sympathetic to its aims, but found the language so vague that nobody could know which activities were prohibited."],
+        ["Lecturer", "And third, there's the matter of who speaks. When people say that a river wants to flow freely, they're interpreting. A guardian might be someone who's lived beside it for generations, or an engineer, or a politician, and they won't all hear the same thing. Critics say this shows that the whole notion is a fiction. I'd reply that a company is a fiction too, and a very useful one. The real test is whether the fiction changes how decisions get made, and in New Zealand there's some evidence that it does. Developers now consult the guardians before drawing up their plans, and not afterwards. That's a modest change, perhaps, but laws often do their best work before anybody gets to court."],
+        ["Lecturer", "For next week, please compare the New Zealand act with the Colombian judgment. Both are on the course page."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Rivers and the law",
+          "limit": 1,
+          "items": [
+            { "q": "Non-human legal persons: a company and, in some legal systems, a ____", "key": "ship", "ex": "Selain perusahaan, di sebagian sistem hukum kapal juga dapat diperlakukan sebagai pribadi hukum.", "ev": "A company can own property, sign a contract and be sued. In some legal systems, so can a ship." },
+            { "q": "Stone's proposal (1972): natural objects should be represented by a ____", "key": "guardian", "ex": "Stone mengusulkan penunjukan wali yang berbicara atas nama alam, seperti pada anak-anak.", "ev": "Stone's suggestion was that a guardian should be appointed to speak for it" },
+            { "q": "Ecuador (2008): rights of nature were included in the ____", "key": "constitution", "ex": "Ekuador menjadi negara pertama yang memasukkan hak alam ke dalam konstitusinya.", "ev": "Ecuador became the first to write the rights of nature into its constitution" },
+            { "q": "Vilcabamba River: course was changed by material from work on a ____", "key": "road", "ex": "Puing dari pelebaran jalan dibuang ke sungai sehingga alirannya berubah.", "ev": "A provincial government had been widening a road and had dumped the rubble in the Vilcabamba River" },
+            { "q": "Whanganui River: the Maori regard it as an ____", "key": "ancestor", "ex": "Bagi masyarakat Maori, sungai itu adalah leluhur, bukan harta milik.", "ev": "For them it's an ancestor, not a possession." },
+            { "q": "Atrato River, Colombia: contaminated with ____ as a result of gold mining", "key": "mercury", "ex": "Sungai Atrato diracuni merkuri dari penambangan emas ilegal.", "ev": "which had been poisoned by mercury from illegal gold mining" },
+            { "q": "Ganges and Yamuna, India: ruling suspended; ____ appointed as guardians were afraid of being sued", "key": "officials", "ex": "Pejabat yang ditunjuk sebagai wali khawatir harus bertanggung jawab secara hukum.", "ev": "The judges had chosen officials as guardians, and those officials feared that they'd be liable." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the lecturer say about simply declaring that a river has rights?", "options": [["A", "It encourages polluters to act more responsibly."], ["B", "It has little effect without funding and independent enforcement."], ["C", "It is usually the first step towards effective protection."]], "key": "B", "ex": "Tanpa uang dan badan independen, sungai yang berhak tampak sama saja dengan yang tidak.", "ev": "Where there's no money, and no body with the independence to challenge polluters, a river with rights looks remarkably like a river without them." },
+            { "q": "Why did the judge reject the bill of rights for Lake Erie?", "options": [["A", "It was not expressed precisely enough."], ["B", "It had not been approved by voters."], ["C", "He disagreed with what it was trying to achieve."]], "key": "A", "ex": "Bahasanya terlalu kabur. Pemilih justru telah menyetujuinya, dan hakim bersimpati pada tujuannya.", "ev": "found the language so vague that nobody could know which activities were prohibited" },
+            { "q": "The lecturer compares rivers with companies in order to argue that legal personality", "options": [["A", "is more suitable for businesses than for nature."], ["B", "should be granted only to bodies that can speak for themselves."], ["C", "can be valuable even though it is invented."]], "key": "C", "ex": "Perusahaan juga fiksi, tetapi sangat berguna; jadi sifat fiktif bukan alasan menolak gagasan itu.", "ev": "I'd reply that a company is a fiction too, and a very useful one." }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Tardigrade: Survivor or Sleeper?",
+      "topic": "science",
+      "paragraphs": [
+        "In 1773 a German clergyman, Johann Goeze, was looking through his microscope at a drop of water when he saw a plump creature lumbering along on eight stubby legs. He called it a little water bear, and the nickname has stuck. A few years afterwards the Italian naturalist Lazzaro Spallanzani gave the group its scientific name, tardigrade, meaning 'slow stepper'. Well over a thousand species have since been described. Few are longer than a millimetre, and most are considerably shorter, yet each has a mouth, a gut, a nervous system and, in many cases, simple eyes. They inhabit ocean sediments, lakes and soil, but the easiest place to find them is a clump of moss taken from a garden wall.",
+        "The moss is a clue to their fame. A cushion of moss may be soaked by rain in the morning and baked dry by the afternoon, and any animal that lives there must cope or perish. When its surroundings lose their moisture, the tardigrade pulls in its head and legs, shrivels into a barrel shape known as a tun, and gives up almost all the water in its body. Its chemical activity falls until it can hardly be detected. In this state it neither feeds nor moves nor, as far as anyone can tell, ages. Add a drop of water, and within minutes or hours it unfolds itself and walks away.",
+        "It is as a tun that the tardigrade performs the feats that have made it a celebrity. Dried specimens have been cooled almost to absolute zero, heated briefly to well above the boiling point of water, and exposed to pressures greater than those at the bottom of the deepest ocean. In 2007 a group was carried into orbit and opened to the vacuum of space, and many of those shielded from the sun's ultraviolet radiation revived on their return, whereas hardly any of the others did. Japanese scientists have also reported the recovery of animals from a sample of Antarctic moss that had been kept in a freezer for three decades. One of them went on to lay eggs that hatched successfully.",
+        "Losing water is normally fatal because it causes the large molecules inside a cell to collapse and stick to one another. Many organisms that tolerate drying protect themselves with a sugar called trehalose, which takes the place of the missing water. For years it was assumed that tardigrades did the same, but careful measurement showed that several species produce very little of it, and some none that could be detected. Attention has since turned to a family of proteins that appears to be found in no other animals. In a well-watered cell these have no fixed shape. As the cell dries, they link up into a kind of gel, which holds everything in position until the water returns.",
+        "Resistance to radiation is more puzzling, since no natural habitat on Earth exposes animals to the doses that tardigrades can withstand. The probable explanation is that dryness and radiation cause similar damage, breaking the strands of DNA, so that an animal adapted to one is accidentally equipped for the other. In 2016 researchers identified a protein that wraps itself around tardigrade DNA like a shield. When the gene responsible was inserted into human cells grown in a laboratory, those cells suffered noticeably less damage from X-rays. Talk of radiation-proof astronauts is premature, but there is serious interest in protecting healthy tissue during cancer treatment.",
+        "Admirers of the tardigrade often describe it as the toughest animal on the planet, and this calls for some caution. Biologists reserve the term extremophile for organisms that thrive in harsh conditions and need them in order to reproduce, such as the bacteria that multiply in scalding springs. The tardigrade does nothing of the kind. It does not flourish in a vacuum or in boiling water; it merely waits for them to go away. In its active form it is surprisingly delicate, and experiments suggest that some species begin to die after a day in water at temperatures that a human bather would find pleasantly warm. Moreover, a tun must be formed slowly. An animal that is dried too quickly will not recover, however ideal the conditions to which it is restored.",
+        "Such qualifications do not make the creature less interesting. If its proteins can be manufactured cheaply, they may allow vaccines to be stored without refrigeration, which would be a great benefit in regions where the electricity supply is unreliable. They may also help to preserve donated blood. The deeper question is philosophical. We are used to thinking that an organism is either alive or dead, and that life consists of ceaseless activity. The tun, which does nothing at all and yet retains the ability to begin again, fits neither description. Perhaps the lesson of the tardigrade concerns not strength but the unexpected advantages of being able to stop."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a contrast between enduring certain conditions and depending on them", "key": "F", "ex": "Paragraf F membedakan ekstremofil, yang membutuhkan kondisi keras, dari tardigrada yang hanya menunggu kondisi itu berlalu.", "ev": "It does not flourish in a vacuum or in boiling water; it merely waits for them to go away." },
+            { "q": "a reference to offspring produced after a very long period of inactivity", "key": "C", "ex": "Salah satu hewan yang pulih setelah tiga dekade beku bertelur dan telurnya menetas.", "ev": "One of them went on to lay eggs that hatched successfully." },
+            { "q": "a challenge to a common assumption about what it means to be living", "key": "G", "ex": "Paragraf G menyatakan tun tidak cocok dengan anggapan bahwa organisme pasti hidup atau mati.", "ev": "We are used to thinking that an organism is either alive or dead" },
+            { "q": "the suggestion that an ability developed as a side effect of another", "key": "E", "ex": "Ketahanan radiasi kemungkinan muncul secara kebetulan dari adaptasi terhadap kekeringan.", "ev": "an animal adapted to one is accidentally equipped for the other" }
+          ]
+        },
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Goeze was responsible for the scientific name of the tardigrade.", "key": "FALSE", "ex": "Goeze hanya memberi julukan 'water bear'; nama ilmiahnya dari Spallanzani.", "ev": "the Italian naturalist Lazzaro Spallanzani gave the group its scientific name" },
+            { "q": "Most species of tardigrade live in moss.", "key": "NOT GIVEN", "ex": "Lumut hanya disebut tempat termudah untuk menemukannya; sebaran jumlah spesies tidak diberikan.", "ev": "the easiest place to find them is a clump of moss taken from a garden wall" },
+            { "q": "Protection from ultraviolet light improved the chances of survival of tardigrades in space.", "key": "TRUE", "ex": "Banyak dari yang terlindung dari sinar ultraviolet pulih setelah kembali, sedangkan yang tidak terlindung hampir tidak ada yang pulih.", "ev": "many of those shielded from the sun's ultraviolet radiation revived on their return, whereas hardly any of the others did" },
+            { "q": "Trehalose has been shown to be essential to the survival of all tardigrades.", "key": "FALSE", "ex": "Beberapa spesies menghasilkan sangat sedikit trehalosa, bahkan ada yang tidak terdeteksi.", "ev": "several species produce very little of it, and some none that could be detected" },
+            { "q": "Human cells that contained the tardigrade gene were also better able to survive drying.", "key": "NOT GIVEN", "ex": "Teks hanya melaporkan berkurangnya kerusakan akibat sinar-X pada sel manusia; ketahanannya terhadap kekeringan tidak disebut.", "ev": "those cells suffered noticeably less damage from X-rays" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How a tardigrade survives drying",
+          "limit": 1,
+          "items": [
+            { "q": "The animal contracts into a form resembling a ____.", "key": "barrel", "alt": ["tun"], "ex": "Tardigrada mengerut menjadi bentuk seperti tong yang disebut tun.", "ev": "shrivels into a barrel shape known as a tun" },
+            { "q": "Special proteins join together to form a ____, which keeps the contents of the cell in place.", "key": "gel", "ex": "Saat sel mengering, protein saling terhubung menjadi semacam gel yang menahan semua isi sel.", "ev": "they link up into a kind of gel, which holds everything in position" },
+            { "q": "The process will fail if the animal is dried too ____.", "key": "quickly", "ex": "Tun harus terbentuk perlahan; hewan yang dikeringkan terlalu cepat tidak akan pulih.", "ev": "An animal that is dried too quickly will not recover" },
+            { "q": "Possible use: storing ____ in places without a dependable power supply.", "key": "vaccines", "ex": "Protein ini mungkin memungkinkan vaksin disimpan tanpa pendingin di daerah yang listriknya tidak andal.", "ev": "they may allow vaccines to be stored without refrigeration" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Stopwatch and the Camera: A History of Time-and-Motion Study",
+      "topic": "workplace",
+      "paragraphs": [
+        "In the early 1880s, a young foreman at a steelworks in Philadelphia became convinced that his men were deliberately working below their capacity. Frederick Winslow Taylor had been a labourer in the same works, and knew the reason: if output rose, the managers would simply cut the rate they paid for each piece. The remedy, he believed, was knowledge. If it could be established exactly how long a job ought to take, a fair rate could be fixed, and there would be nothing left to quarrel about. He began to break jobs down into their smallest elements and to time each of them with a stopwatch.",
+        "Taylor went on to apply his method to every kind of task. At another steel company he turned his attention to shovelling, and observed that men used the same shovel for heavy ore as for light ash. By varying the size of the blade, he worked out the load at which a strong worker would shift most in a day, and had different tools issued for different materials. His ideas reached a wide public in 1911 in The Principles of Scientific Management, a book that was soon translated into many languages. Its central message was that planning should be taken away from the workers and entrusted to specialists. Each man would be told not only what to do but precisely how to do it, and would be rewarded with higher pay for complying.",
+        "Not everybody was grateful. In the same year, moulders at a government arsenal in Massachusetts walked out when one of their number was dismissed for refusing to be timed. The dispute led to an inquiry in the United States Congress, at which Taylor was questioned for several days, and to a ban on the use of stopwatches in government workshops that lasted for decades. The strikers did not claim that the new methods were ineffective. What they resented was the indignity of being observed like machines, together with the suspicion, which experience had taught them, that today's bonus would become tomorrow's minimum.",
+        "Meanwhile, a rival approach was taking shape. Frank Gilbreth had started his career as a bricklayer, and had been struck by the fact that no two of the men who trained him laid bricks in the same way. By raising the bricks on an adjustable scaffold so that nobody had to stoop, and by eliminating needless movements, he reduced the number of motions required for each brick from eighteen to about five. Speed, in his opinion, was a by-product. The true enemy was fatigue, and the man with the stopwatch, who recorded how long a movement took without asking whether it was necessary, was looking in the wrong place.",
+        "Gilbreth's wife, Lillian, was his partner in this work, and in many respects the more original thinker. She held a doctorate in psychology, and insisted that a worker's state of mind was as important as the position of his elbows. Together they filmed people at work, placing in the picture a clock that registered tiny fractions of a minute, and attached small lamps to their subjects' hands so that a long exposure would record each movement as a ribbon of light. They classified all manual work into some seventeen basic elements, such as search, grasp and hold, which they named therbligs, their own surname spelled more or less backwards.",
+        "When Frank died suddenly in 1924, several clients cancelled their contracts, doubting that a woman could advise engineers. Lillian, who had eleven children to support, turned to a field in which her authority would not be disputed. She studied the kitchen as though it were a factory, interviewing thousands of women about the height of their worktops and measuring the distances they walked while preparing a meal. The compact arrangement of cooker, sink and work surface that we now take for granted owes much to her research, and she is widely credited with the shelves inside refrigerator doors and the bin opened by a pedal. She also helped to adapt tasks and tools for people who had been disabled in war, and in 1935 became a professor of management.",
+        "The two traditions were eventually merged under the bland title of 'work study', and their descendants are everywhere. From the Gilbreths come ergonomics and the design of tools that fit the hand. From Taylor comes the warehouse in which a scanner on the wrist counts down the seconds to the next parcel. The technology would have astonished him, but the arrangement would not: decisions are made in one place and carried out in another. Whether the measurement of work serves those who do it or merely those who pay for it was the question raised by the men who walked out in 1911, and no stopwatch has yet been able to settle it."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B or C. You may use any letter more than once.",
+          "options": [["A", "Frederick Winslow Taylor"], ["B", "Frank Gilbreth"], ["C", "Lillian Gilbreth"]],
+          "items": [
+            { "q": "This person's main objective was to make work less tiring.", "key": "B", "ex": "Bagi Frank Gilbreth, musuh sejati adalah kelelahan; kecepatan hanya hasil sampingan.", "ev": "Speed, in his opinion, was a by-product. The true enemy was fatigue" },
+            { "q": "This person thought that disagreements about pay could be ended by precise information.", "key": "A", "ex": "Taylor yakin jika lama pekerjaan diketahui pasti, tarif yang adil bisa ditetapkan dan tak ada lagi yang dipertengkarkan.", "ev": "a fair rate could be fixed, and there would be nothing left to quarrel about" },
+            { "q": "This person faced prejudice when trying to continue in business.", "key": "C", "ex": "Setelah Frank wafat, beberapa klien membatalkan kontrak karena meragukan perempuan bisa menasihati insinyur.", "ev": "several clients cancelled their contracts, doubting that a woman could advise engineers" },
+            { "q": "This person believed that workers should not decide how to carry out their tasks.", "key": "A", "ex": "Pesan utama Taylor: perencanaan diambil dari pekerja dan diserahkan kepada ahli.", "ev": "planning should be taken away from the workers and entrusted to specialists" },
+            { "q": "This person emphasised the importance of workers' mental condition.", "key": "C", "ex": "Lillian, seorang doktor psikologi, menekankan bahwa keadaan pikiran pekerja sama pentingnya dengan posisi tubuh.", "ev": "insisted that a worker's state of mind was as important as the position of his elbows" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "According to the first paragraph, why were the steelworkers producing less than they could?", "options": [["A", "They had not been properly trained."], ["B", "They expected to be paid less per item if they produced more."], ["C", "They did not trust foremen who had been labourers."], ["D", "They had no means of measuring their own output."]], "key": "B", "ex": "Jika hasil naik, manajer akan memotong tarif per potong, sehingga pekerja sengaja menahan produksi.", "ev": "if output rose, the managers would simply cut the rate they paid for each piece" },
+            { "q": "What did Taylor discover about shovelling?", "options": [["A", "Stronger workers should be given heavier shovels."], ["B", "Workers were lifting ore and ash in the wrong order."], ["C", "Specialists could do the work better than labourers."], ["D", "The same tool should not be used for every material."]], "key": "D", "ex": "Taylor membagikan sekop berbeda untuk bahan berbeda setelah menemukan beban optimal. Ia tidak membagi sekop menurut kekuatan pekerja.", "ev": "had different tools issued for different materials" },
+            { "q": "The workers at the arsenal in Massachusetts objected to being timed because", "options": [["A", "they felt that it was degrading."], ["B", "they thought that the results were inaccurate."], ["C", "it reduced the quality of what they made."], ["D", "it had been forbidden by the government."]], "key": "A", "ex": "Mereka tersinggung karena diamati seperti mesin. Larangan stopwatch baru muncul setelah pemogokan, jadi D salah.", "ev": "What they resented was the indignity of being observed like machines" },
+            { "q": "What point does the writer make about the modern warehouse?", "options": [["A", "It has solved the problems that Taylor identified."], ["B", "It combines the best features of both traditions."], ["C", "It reflects Taylor's separation of planning from labour."], ["D", "It would be impossible without the work of the Gilbreths."]], "key": "C", "ex": "Keputusan dibuat di satu tempat dan dijalankan di tempat lain, persis pemisahan yang dianjurkan Taylor.", "ev": "decisions are made in one place and carried out in another" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The Gilbreths' methods",
+          "limit": 1,
+          "items": [
+            { "q": "Frank improved bricklaying by using a ____ whose height could be changed.", "key": "scaffold", "ex": "Batu bata diletakkan di perancah yang bisa disetel sehingga tukang tidak perlu membungkuk.", "ev": "By raising the bricks on an adjustable scaffold so that nobody had to stoop" },
+            { "q": "The couple made films of people working in which a ____ could be seen.", "key": "clock", "ex": "Sebuah jam yang mencatat pecahan menit ditempatkan di dalam gambar.", "ev": "placing in the picture a clock that registered tiny fractions of a minute" },
+            { "q": "They also fixed ____ to workers' hands in order to photograph the path of each movement.", "key": "lamps", "ex": "Lampu kecil dipasang di tangan sehingga gerakan terekam sebagai pita cahaya.", "ev": "attached small lamps to their subjects' hands" },
+            { "q": "Later, Lillian applied similar techniques to the design of the ____.", "key": "kitchen", "ex": "Setelah 1924 Lillian mempelajari dapur seolah-olah sebuah pabrik.", "ev": "She studied the kitchen as though it were a factory" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Honest Liars: Deception in Animals and People",
+      "topic": "science",
+      "paragraphs": [
+        "The fork-tailed drongo, a glossy black bird of the African savanna, makes part of its living by fraud. It keeps watch while other animals forage, and calls out when a predator approaches. The others learn to depend on it. Every so often, however, the drongo gives the alarm when there is no danger, its neighbours run for cover, and it helps itself to the food they have dropped. If they grow wise to the trick, it switches to imitating the alarm call of some other species, sometimes that of its victims. It is hard to describe this without using the vocabulary of crime, and harder still to decide whether we are entitled to it.",
+        "Biologists have generally sidestepped the difficulty by defining deception according to its effects. On this view, an animal deceives another if it sends a signal that causes the receiver to behave as though something were the case when it is not, to the sender's advantage. The definition has the merit that it can be tested in the field. It also casts a very wide net. An orchid that lures wasps by resembling a female wasp qualifies, though nobody supposes that a flower has intentions. If the word covers both the orchid and the confidence trickster, it is fair to ask whether it is telling us anything about either.",
+        "The opposite policy is to insist that real deception requires an intention to create a false belief, and hence some grasp of the fact that others have beliefs at all. Human children do not have this at birth. Most begin to tell simple lies at the age of about three, but these early efforts are easily exposed: the child who denies having peeped at a toy will cheerfully tell you what colour it is. Only later do children learn to keep the rest of the story consistent with the lie. Parents may be dismayed by the change, yet it marks real intellectual progress, for the child is now keeping track of two versions of the world, the true one and the one that exists in somebody else's head.",
+        "Can any animal do as much? Stories abound, particularly about apes and monkeys that conceal food or feign indifference when a stronger rival is near. I am inclined to take them seriously, but an anecdote is not an experiment, and there is nearly always a cheaper explanation. An animal that has once been robbed after looking at a hidden banana may learn not to look, without entertaining any theory of its rival's mind. The point is not that the cheaper explanation must be right. It is that the behaviour alone will not tell us, and that we ought to be suspicious of our own delight in recognising ourselves.",
+        "It may be more fruitful to ask a different question: not what goes on in the mind of the deceiver, but why anybody continues to be deceived. If false signals became common, receivers would profit by ignoring them, and the system of communication would collapse, taking the liars with it. Deceit can therefore exist only as a parasite on honesty. The drongo prospers because most of its alarms are genuine. This explains, too, why so many natural signals are expensive. A stag's roar is trusted because a feeble animal cannot sustain it for long. Where cheating would be easy, trust has to be secured in some other way.",
+        "Human beings face this problem in its most acute form, for nothing is cheaper than words. One might have expected evolution to furnish us with an excellent ability to spot a liar. It has not. Again and again, when volunteers are asked to judge whether a speaker is telling the truth, they do little better than if they had tossed a coin, and experienced police officers are, as a rule, no more accurate, although they are considerably more confident. Averted eyes and restless hands, the signs on which almost everybody relies, turn out to have hardly any connection with lying.",
+        "This failure is usually presented as an embarrassment. I would suggest that it is nothing of the sort. We are poor at detecting lies because, for most of the time, we do not need to be good at it. The great majority of what we are told is true, and a creature that paused to verify each remark would learn nothing from others and would soon have no friends. What we rely on instead is memory and gossip. The liar may well succeed on Monday, but by Friday the story has been compared with other stories, and the reputation that results is far harder to repair than it was to lose.",
+        "If that is correct, the danger of the present age does not lie in an increase in the number of liars, for which there is no convincing evidence. It lies in the weakening of the arrangements that used to catch up with them. A drongo that could move to a new savanna every morning, under a new name, would never have to give an honest alarm. Online, many of us now live in something resembling that savanna. The answer is not to train citizens in the reading of faces, a skill that was largely imaginary in the first place, but to rebuild the means by which a voice can be connected with its past."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "In the second paragraph, what criticism does the writer make of the biologists' definition of deception?", "options": [["A", "It cannot be applied to animals in the wild."], ["B", "It is so broad that it may not be informative."], ["C", "It assumes that plants have intentions."], ["D", "It ignores the benefit to the deceiver."]], "key": "B", "ex": "Definisi itu mencakup anggrek sekaligus penipu, sehingga mungkin tidak menjelaskan keduanya. Penulis justru memuji definisi itu dapat diuji di lapangan.", "ev": "If the word covers both the orchid and the confidence trickster, it is fair to ask whether it is telling us anything about either." },
+            { "q": "The writer mentions the child who describes the toy in order to show that", "options": [["A", "children are unable to resist temptation."], ["B", "parents misunderstand why children lie."], ["C", "children lie before they can remember events accurately."], ["D", "young children cannot make their other statements fit a lie."]], "key": "D", "ex": "Anak yang menyangkal mengintip malah menyebut warna mainannya, artinya ia belum bisa menjaga konsistensi cerita dengan kebohongannya.", "ev": "Only later do children learn to keep the rest of the story consistent with the lie." },
+            { "q": "What is the writer's attitude to stories of deceitful apes and monkeys?", "options": [["A", "They are plausible but do not settle the matter."], ["B", "They have been disproved by experiments."], ["C", "They are invented by people who are fond of animals."], ["D", "They prove that apes understand what others think."]], "key": "A", "ex": "Penulis cenderung menanggapinya serius, tetapi perilaku saja tidak cukup untuk memutuskan penjelasannya.", "ev": "I am inclined to take them seriously, but an anecdote is not an experiment" },
+            { "q": "Why does the writer refer to the roar of a stag?", "options": [["A", "to show that some animals can exaggerate their strength"], ["B", "to compare animal signals with human speech"], ["C", "to illustrate a signal that is reliable because it is hard to fake"], ["D", "to explain why weak animals avoid confrontation"]], "key": "C", "ex": "Auman dipercaya karena hewan lemah tidak sanggup mempertahankannya lama, jadi sulit dipalsukan.", "ev": "A stag's roar is trusted because a feeble animal cannot sustain it for long." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the reading passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Becoming a more skilful liar is a sign of a child's mental development.", "key": "YES", "ex": "Penulis menyebut perubahan itu sebagai kemajuan intelektual yang nyata karena anak melacak dua versi dunia.", "ev": "Parents may be dismayed by the change, yet it marks real intellectual progress" },
+            { "q": "Deception would be more successful if it were practised more widely.", "key": "NO", "ex": "Jika sinyal palsu menjadi umum, penerima akan mengabaikannya dan sistemnya runtuh, termasuk bagi pembohong.", "ev": "the system of communication would collapse, taking the liars with it" },
+            { "q": "Police officers overestimate their ability to recognise a lie.", "key": "YES", "ex": "Polisi tidak lebih akurat daripada orang lain tetapi jauh lebih percaya diri, jadi mereka menilai kemampuannya terlalu tinggi.", "ev": "no more accurate, although they are considerably more confident" },
+            { "q": "People who lie frequently become better at noticing when others are lying.", "key": "NOT GIVEN", "ex": "Penulis membahas kemampuan sukarelawan dan polisi, tetapi tidak pernah membahas kemampuan orang yang sering berbohong.", "ev": "when volunteers are asked to judge whether a speaker is telling the truth, they do little better than if they had tossed a coin" },
+            { "q": "Our inability to detect lies is a serious defect.", "key": "NO", "ex": "Penulis menolak anggapan bahwa ketidakmampuan itu memalukan, karena biasanya kita tidak memerlukannya.", "ev": "I would suggest that it is nothing of the sort." },
+            { "q": "An increase in the number of liars is a less serious threat than the difficulty of holding them to account.", "key": "YES", "ex": "Menurut penulis, bahaya zaman ini bukan bertambahnya pembohong, melainkan melemahnya mekanisme yang dulu membuat mereka ketahuan.", "ev": "It lies in the weakening of the arrangements that used to catch up with them." }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How liars are found out",
+          "limit": 1,
+          "items": [
+            { "q": "Most people look for signs such as restless ____, which are in fact unreliable.", "key": "hands", "ex": "Tangan yang gelisah disebut sebagai tanda andalan banyak orang yang ternyata hampir tak berhubungan dengan kebohongan.", "ev": "Averted eyes and restless hands, the signs on which almost everybody relies" },
+            { "q": "In practice, society depends on memory and ____ to identify those who are dishonest.", "key": "gossip", "ex": "Yang kita andalkan adalah ingatan dan gosip, bukan pembacaan raut wajah.", "ev": "What we rely on instead is memory and gossip." },
+            { "q": "A liar who is discovered suffers lasting damage to his or her ____.", "key": "reputation", "ex": "Reputasi yang rusak jauh lebih sulit diperbaiki daripada kehilangannya.", "ev": "the reputation that results is far harder to repair than it was to lose" },
+            { "q": "This safeguard is weaker online, where it is difficult to link a ____ with what it has said before.", "key": "voice", "ex": "Penulis ingin membangun kembali cara menghubungkan sebuah suara dengan masa lalunya, hal yang kini lemah di dunia daring.", "ev": "to rebuild the means by which a voice can be connected with its past" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Expansion of Melbury Airport",
+      "prompt": "The maps below show Melbury Airport in 2005 and in 2025, after its expansion.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "map",
+        "title": "Melbury Airport in 2005 and 2025",
+        "maps": [
+          {
+            "title": "2005",
+            "features": [
+              { "label": "Runway", "kind": "open", "x": 20, "y": 8, "w": 60, "h": 6 },
+              { "label": "Woodland", "kind": "green", "x": 5, "y": 20, "w": 27, "h": 36 },
+              { "label": "Terminal", "kind": "building", "x": 38, "y": 20, "w": 24, "h": 12 },
+              { "label": "Car park", "kind": "parking", "x": 38, "y": 40, "w": 24, "h": 14 },
+              { "label": "Farmland", "kind": "green", "x": 68, "y": 20, "w": 27, "h": 36 },
+              { "label": "Main road", "kind": "road", "x": 0, "y": 61, "w": 100, "h": 5 }
+            ]
+          },
+          {
+            "title": "2025",
+            "features": [
+              { "label": "Extended runway", "kind": "open", "x": 5, "y": 8, "w": 90, "h": 6 },
+              { "label": "Woodland", "kind": "green", "x": 5, "y": 20, "w": 27, "h": 18 },
+              { "label": "Hotel", "kind": "building", "x": 8, "y": 43, "w": 21, "h": 12 },
+              { "label": "Terminal 1", "kind": "building", "x": 38, "y": 20, "w": 24, "h": 12 },
+              { "label": "Walkway", "kind": "path", "x": 62, "y": 24, "w": 8, "h": 4 },
+              { "label": "Terminal 2", "kind": "building", "x": 70, "y": 20, "w": 25, "h": 12 },
+              { "label": "Multi-storey car park", "kind": "building", "x": 38, "y": 40, "w": 24, "h": 14 },
+              { "label": "Railway station", "kind": "building", "x": 70, "y": 40, "w": 25, "h": 14 },
+              { "label": "Main road", "kind": "road", "x": 0, "y": 61, "w": 100, "h": 5 }
+            ]
+          }
+        ]
+      },
+      "sampleAnswer": "The maps show how Melbury Airport was enlarged between 2005 and 2025. Overall, the airport grew from a modest site with a single terminal into a considerably larger one with better facilities and transport links. This was achieved at the expense of the surrounding countryside, while the original terminal and the main road to the south stayed where they were.\n\nIn 2005, a short runway lay along the northern edge of the site. Directly south of it stood the terminal, with a car park between this building and the main road. The central area was bordered by woodland to the west and farmland to the east.\n\nBy 2025, the runway had been extended in both directions. The most striking changes took place in the east, where the farmland had disappeared completely. A second terminal had been built in the northern half of this area, linked to the first by a walkway, and a railway station had been added to the south of it. To the west, roughly half of the woodland survived, but the southern part had been cleared and a hotel now occupied the site. Finally, the original car park had been replaced by a multi-storey one in the same position.",
+      "sampleNotes": "Task Achievement: ikhtisar menonjolkan pertumbuhan, hilangnya lahan hijau, dan hal yang tidak berubah; semua lokasi sesuai peta. Coherence: satu paragraf untuk 2005 dan satu untuk 2025, diatur menurut arah mata angin. Lexical Resource: bahasa lokasi dan perubahan bervariasi (at the expense of, cleared, occupied). Grammar: past perfect pasif dipakai tepat untuk perubahan yang selesai sebelum 2025."
+    },
+    "task2": {
+      "title": "Universal basic income",
+      "essayType": "Advantages and disadvantages (outweigh)",
+      "prompt": "Some economists suggest that every adult should receive a regular payment from the government, regardless of whether he or she works or how much he or she earns.\n\nDo the advantages of such a policy outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "The proposal that the state should pay every adult a fixed sum, with no questions asked, has moved from the margins of economics to serious political discussion. While its attractions are genuine, I believe that in most countries they are at present outweighed by its cost and by what would have to be sacrificed in order to pay for it.\n\nThe case in favour rests on simplicity and security. Conventional benefits require officials to check who deserves them, and many people who are entitled to help never claim it because the forms are confusing or the process is humiliating. A universal payment removes both problems. It also gives people a degree of independence: somebody who knows that the rent will be covered can leave an abusive employer, retrain, or care for a sick parent without falling into poverty. The fear that recipients would simply stop working seems exaggerated, since most people want more from life than the bare minimum.\n\nThe difficulty lies in the arithmetic. A payment large enough to live on would cost most governments a substantial share of everything they collect in tax, and much of that money would go to people who have no need of it. If taxes were not raised sharply, other services would have to be cut. It would be a poor bargain for a disabled person to gain a modest monthly sum and lose specialised care worth far more. If, on the other hand, the payment were kept small, it would be affordable but would achieve little.\n\nIn my view, therefore, the drawbacks are currently greater. The strengths of the idea, namely its simplicity and its respect for the recipient, could be built into existing systems by making them easier to use, and the money saved could be directed towards those whose needs are greatest.",
+      "sampleNotes": "Task Response: menjawab langsung pertanyaan 'outweigh', menimbang kedua sisi secara adil, dan memberi alasan mengapa kerugian lebih berat. Coherence: tiap paragraf berpusat pada satu gagasan (simplicity and security; arithmetic) dengan alur logis. Lexical Resource: kolokasi kebijakan publik yang tepat (entitled to help, specialised care). Grammar: kondisional tak nyata, kalimat kompleks, dan klausa relatif digunakan dengan luwes."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "The night sky", "questions": ["Can you see many stars where you live?", "Did you learn about the stars when you were at school?", "Would you enjoy spending a night outdoors looking at the sky?", "Do you prefer the early morning or late at night?"] },
+        { "topic": "Being organised", "questions": ["How do you keep track of the things you have to do?", "Are you more organised at work or at home?", "What do you do when your plans suddenly change?", "Do you think you waste much time during the day?"] },
+        { "topic": "Rivers and lakes", "questions": ["Is there a river or a lake near your home?", "What do people do there in their free time?", "Did you ever swim in a river as a child?", "Would you like to live beside the water?"] }
+      ],
+      "modelAnswer": "Can you see many stars where you live? — Hardly any, unfortunately. I live near a big shopping centre, so the sky's a sort of orange colour all night. When I visit my grandparents in the hills it's a shock, honestly. I'd forgotten there were so many.\n\nHow do you keep track of the things you have to do? — I've tried about ten different apps, and I always end up going back to a scrap of paper in my pocket. There's something satisfying about crossing things out with a pen. The only danger is when it goes through the wash.\n\nWhat do you do when your plans suddenly change? — I grumble for five minutes, and then I'm usually fine. If it's a cancelled meeting, I'm secretly delighted, to be honest."
+    },
+    "part2": {
+      "promptText": "Describe an invention that you think has made a big difference to people's lives.",
+      "points": ["what the invention is", "what people did before it existed", "how it has changed people's lives", "and explain why you think it is so important"],
+      "modelAnswer": "The invention I've chosen is something most people walk past every day without a second thought, and that's the washing machine.\n\nI started thinking about it because of my grandmother. She grew up in a village with no running water, and she told me that when she was a girl, washing clothes took up practically a whole day. They'd carry everything down to the river, scrub it on the stones, wring it out by hand, and then carry it all back again, and of course it's far heavier when it's wet. And it was always the women and the girls who did it. She said she used to miss school on washing days, and nobody thought that was odd.\n\nMy mother got a machine when I was about four. It was a noisy old thing that used to walk across the bathroom floor when it was spinning. But what changed wasn't really the clothes, it was the time. She started a small tailoring business from home, in the hours that she would've spent at the sink. So, in a roundabout way, that machine paid for part of my education.\n\nI suppose that's why I think it's so important. When people talk about great inventions, they usually go for something glamorous, like the aeroplane or the internet. And I'm not saying those don't matter. But I use the internet to waste time, half the time, whereas the washing machine actually gives time back to you. My grandmother has one now, and she still pulls up a chair and watches it going round. She says she's never got tired of seeing somebody else do the work."
+    },
+    "part3": {
+      "topic": "Innovation and society",
+      "questions": ["What kinds of invention are most needed in your country at the moment?", "Do you think most inventions come from individuals or from teams?", "Why do some people resist new technology?", "Should governments pay for research that has no obvious practical use?", "Can an invention ever do more harm than good?", "How could schools encourage children to be more inventive?"],
+      "modelAnswer": "Do you think most inventions come from individuals or from teams? — Teams, I'd say, although that's not how the story gets told. We like to picture one genius shouting eureka in a shed. But if you look closely, there's nearly always someone who made the parts, someone who paid the bills, and three other people who were working on the same thing at the same time. These days it's even more obvious. Nobody builds a phone or a vaccine alone. I think the lone inventor survives mainly because it makes a better film.\n\nShould governments pay for research that has no obvious practical use? — Yes, within reason. The trouble is that nobody can tell in advance what'll turn out to be useful. People who were studying light and atoms a hundred years ago weren't trying to invent a scanner for hospitals, but that's where some of it led. Private companies understandably want results in a few years, so if the state doesn't support the long-term, slightly odd projects, it's hard to see who will."
+    }
+  }
+}

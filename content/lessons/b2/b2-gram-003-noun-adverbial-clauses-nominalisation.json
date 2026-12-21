@@ -244,6 +244,50 @@
       "explanation": "Ada dua alternatif ('or simply…'), jadi noun clause dimulai dengan 'whether' (formal) atau 'if'.",
       "topics": ["government-law"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-GRAM-003-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Combine into one sentence with a noun clause: \"Why did the experiment fail? Nobody can explain it.\"",
+        "instructions": "Mulai dengan 'Nobody can explain why…'."
+      },
+      "answerKey": "Nobody can explain why the experiment failed.",
+      "explanation": "Di dalam noun clause susunannya kembali ke subjek + verb, jadi 'did' hilang dan 'fail' menjadi 'failed'. 'Nobody can explain why did the experiment fail' salah karena masih memakai susunan pertanyaan, dan 'it' dihapus karena sudah digantikan klausa.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B2-GRAM-003-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite using nominalisation: \"The government failed to invest in schools, and this led to lower literacy.\"",
+        "instructions": "Mulai dengan 'The government's…' dan pertahankan 'led to lower literacy'."
+      },
+      "answerKey": "The government's failure to invest in schools led to lower literacy.",
+      "explanation": "Verb 'failed' → noun 'failure', dan pola 'to invest' tetap: failure to do something. Dua klausa menjadi satu frasa subjek yang padat, sehingga 'and this' tidak diperlukan. 'Failure of investing' salah karena 'failure' di sini diikuti to-infinitive.",
+      "topics": ["government-law", "education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-GRAM-003-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the best subordinator: \"____ the new rail line is completed, journey times will be cut in half.\""
+      },
+      "options": [
+        { "id": "A", "text": "Once" },
+        { "id": "B", "text": "Although" },
+        { "id": "C", "text": "Whereas" },
+        { "id": "D", "text": "Unless" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Once' (= setelah/begitu) menyatakan urutan waktu: jalur selesai, lalu waktu tempuh berkurang. 'Unless' berarti 'jika tidak', sehingga maknanya terbalik. 'Although' dan 'whereas' menyatakan kontras, padahal kedua klausa ini searah.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
     }
   ]
 }

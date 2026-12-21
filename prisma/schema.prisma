@@ -63,6 +63,7 @@ model User {
   createdMockTests          MockTest[]           @relation("MockTestCreatedBy")
   reviewedMockTests         MockTest[]           @relation("MockTestReviewedBy")
   attempts                  Attempt[]
+  packageAttempts           PackageAttempt[]
   bookmarks                 Bookmark[]
   notes                     Note[]
   lessonProgress            LessonProgress[]
@@ -1191,6 +1192,9 @@ model MockTest {
   sections MockTestSection[]
   attempts Attempt[]
 
+  packageAsListening TestPackage? @relation("PackageListening")
+  packageAsReading   TestPackage? @relation("PackageReading")
+
   contentVersion Int           @default(1)
   reviewStatus   ContentStatus @default(DRAFT)
   sourceType     String        @default("original")
@@ -1245,6 +1249,9 @@ model Attempt {
   mockTest   MockTest @relation(fields: [mockTestId], references: [id], onDelete: Cascade)
 
   status      AttemptStatus @default(IN_PROGRESS)
+  /// "EXAM" (timer, tanpa kunci) atau "PRACTICE" (tanpa timer, kunci bisa
+  /// diperiksa per soal; tidak menghasilkan estimasi band).
+  mode        String        @default("EXAM")
   startedAt   DateTime      @default(now())
   deadlineAt  DateTime
   submittedAt DateTime?
@@ -1295,6 +1302,61 @@ model AttemptEvent {
   createdAt DateTime @default(now())
 
   @@map("attempt_events")
+}
+
+// ---------- Paket tryout 4 skill ----------
+
+/// Satu tes IELTS Academic lengkap. Listening dan Reading memakai MockTest
+/// biasa; Writing dan Speaking disimpan sebagai JSON (lib/content/pack-schema.ts)
+/// supaya soalnya tidak ikut muncul di lab.
+model TestPackage {
+  id          String @id @default(cuid())
+  code        String @unique
+  order       Int
+  title       String
+  description String
+  tier        String
+  targetBand  String
+
+  listeningTestId String   @unique
+  listeningTest   MockTest @relation("PackageListening", fields: [listeningTestId], references: [id])
+  readingTestId   String   @unique
+  readingTest     MockTest @relation("PackageReading", fields: [readingTestId], references: [id])
+  writing         Json
+  speaking        Json
+
+  attempts PackageAttempt[]
+
+  reviewStatus  ContentStatus @default(DRAFT)
+  createdAt     DateTime      @default(now())
+  lastUpdatedAt DateTime      @updatedAt
+
+  @@index([reviewStatus, order])
+  @@map("test_packages")
+}
+
+/// Pengerjaan Writing atau Speaking sebuah paket (Listening/Reading: Attempt).
+/// `selfBand` selalu hasil penilaian diri, tidak pernah skor otomatis.
+model PackageAttempt {
+  id        String      @id @default(cuid())
+  userId    String
+  user      User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  packageId String
+  package   TestPackage @relation(fields: [packageId], references: [id], onDelete: Cascade)
+  /// WRITING atau SPEAKING.
+  skill     SkillArea
+
+  status       AttemptStatus @default(IN_PROGRESS)
+  startedAt    DateTime      @default(now())
+  deadlineAt   DateTime?
+  submittedAt  DateTime?
+  /// WRITING: { task1, task2 }; SPEAKING: { recordings: { part1, ... } }.
+  data         Json          @default("{}")
+  selfCriteria Json?
+  selfBand     Float?
+
+  @@index([userId, packageId, skill])
+  @@map("package_attempts")
 }
 
 // ---------- Admin/Teacher CMS (Fase 13) ----------

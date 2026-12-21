@@ -233,6 +233,58 @@
       "explanation": "Checkpoint yang disarankan: passage 1 sekitar menit 18, passage 2 sekitar menit 38.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "ENR-READ-002-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "No vehicles were allowed on the bridge during the repairs.",
+        "context": "The bridge was closed to lorries in March after inspectors found cracks in two of its supports. Cars and buses continued to use it while the repairs were carried out.",
+        "instructions": "Write TRUE, FALSE or NOT GIVEN."
+      },
+      "answerKey": "FALSE",
+      "evidence": "'Cars and buses continued to use it while the repairs were carried out.'",
+      "explanation": "Bukti spesifiknya ada di kalimat kedua: mobil dan bus tetap lewat. Kandidat yang berhenti di kata 'closed' akan menjawab TRUE, padahal penutupan hanya berlaku untuk 'lorries'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-READ-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "A candidate answered FALSE to the statement 'The repairs cost more than expected' because 'the text doesn't support it'. What should the candidate do during the final check?",
+        "context": "The bridge was closed to lorries in March after inspectors found cracks in two of its supports. Cars and buses continued to use it while the repairs were carried out."
+      },
+      "options": [
+        { "id": "A", "text": "Keep FALSE, because the text does not support the statement." },
+        { "id": "B", "text": "Change to TRUE, because bridge repairs are usually expensive." },
+        { "id": "C", "text": "Change to NOT GIVEN, because the text says nothing about cost." },
+        { "id": "D", "text": "Delete the answer, because there is no evidence either way." }
+      ],
+      "answerKey": "C",
+      "explanation": "FALSE membutuhkan kalimat yang BERTENTANGAN. Teks tidak menyebut biaya sama sekali, jadi NOT GIVEN. A mencampur 'tidak didukung' dengan 'bertentangan', B memakai pengetahuan umum, dan D membuang peluang karena jawaban kosong pasti tidak bernilai.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "ENR-READ-002-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "A candidate finishes Passage 1 at minute 22 and then spends 20 minutes on Passage 2. How many minutes can go to Passage 3 if the last 2 minutes are kept for checking?",
+        "instructions": "Write A NUMBER."
+      },
+      "answerKey": "16",
+      "acceptedAnswers": [
+        "sixteen",
+        "16 minutes",
+        "16 min"
+      ],
+      "explanation": "22 + 20 = 42 menit terpakai, sisa 18 menit, dikurangi 2 menit cadangan = 16 menit. Itu jauh di bawah alokasi 20-22 menit untuk passage 3. Inilah alasan checkpoint di menit ke-18 penting.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 45
     }
   ]
 }

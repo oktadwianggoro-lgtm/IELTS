@@ -247,6 +247,54 @@
       "explanation": "'Every day except Monday' = setiap hari kecuali Senin. Jadi perpustakaan tutup hari Senin. Hari Minggu buka, karena tidak disebut sebagai pengecualian.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-READING-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "A customer parks for four hours. How much does the customer pay?",
+        "context": "CAR PARK\nCustomers only.\nFirst two hours: free.\nAfter that: $3 per hour."
+      },
+      "options": [
+        { "id": "A", "text": "$3" },
+        { "id": "B", "text": "$6" },
+        { "id": "C", "text": "$9" },
+        { "id": "D", "text": "$12" }
+      ],
+      "answerKey": "B",
+      "explanation": "Dua jam pertama gratis, jadi yang dibayar hanya dua jam sisanya: 2 × $3 = $6. Jika Anda memilih $12, Anda menghitung keempat jam dan melewatkan kata 'free'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "STARTER-READING-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Visitors can use the side door.",
+        "context": "SIDE DOOR: Staff only.\nVisitors, please use the main entrance on Park Street.",
+        "instructions": "Pilih TRUE, FALSE, atau NOT GIVEN berdasarkan pengumuman."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'Staff only' berarti pintu samping hanya untuk karyawan, dan pengunjung diminta memakai pintu utama. Ini berlawanan dengan pernyataan, jadi FALSE. Bukan NOT GIVEN, karena aturan untuk pengunjung disebut dengan jelas.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-READING-001-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the form for Tom. Date of Birth: ____",
+        "context": "My name is Tom Baker. I was born in Leeds on 4 June 2001. I moved to York on 10 March 2020.",
+        "instructions": "Tulis tanggal, bulan, dan tahun."
+      },
+      "answerKey": "4 June 2001",
+      "acceptedAnswers": ["4th June 2001", "04 June 2001", "June 4, 2001", "June 4 2001", "June 4th, 2001", "4 Jun 2001", "4/6/2001", "04/06/2001", "4-6-2001", "04-06-2001", "4th of June 2001"],
+      "explanation": "'Date of Birth' = tanggal lahir, dan kata kuncinya 'I was born': 4 June 2001. Tanggal 10 March 2020 adalah tanggal pindah ke York, bukan tanggal lahir.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
     }
   ]
 }

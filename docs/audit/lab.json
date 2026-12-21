@@ -1,0 +1,63 @@
+{
+  "pelajaran": 14,
+  "soalDiperiksa": 139,
+  "soalBaru": 0,
+  "klasifikasi": {
+    "benar": 131,
+    "salah": 0,
+    "ambigu": 7,
+    "tidakRelevan": 0,
+    "pembahasanKurang": 1,
+    "butuhReferensi": 0
+  },
+  "temuan": [
+    {
+      "kode": "LISTENING-S1-001-Q5",
+      "jenis": "ambigu",
+      "masalah": "Variasi penulisan jam 3 ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "LISTENING-S2-002-Q6",
+      "jenis": "ambigu",
+      "masalah": "Variasi penulisan 2 p.m. ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "LISTENING-S3-001-Q3",
+      "jenis": "ambigu",
+      "masalah": "Singkatan mins/min ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "LISTENING-S3-001-Q5",
+      "jenis": "ambigu",
+      "masalah": "Variasi penulisan tanggal ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "LISTENING-S3-002-Q10",
+      "jenis": "ambigu",
+      "masalah": "Bentuk dengan artikel dan sample size ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "READING-AC-001-Q9",
+      "jenis": "ambigu",
+      "masalah": "Bee stings / getting stung ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "READING-AC-002-Q10",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Pembahasan menyebut D bertentangan dengan teks, padahal keuntungan kayu tidak disebut.",
+      "tindakan": "diperbaiki: pembahasan opsi D"
+    },
+    {
+      "kode": "READING-GT-001-Q5",
+      "jenis": "ambigu",
+      "masalah": "Satu acceptedAnswers berisi 4 kata, melebihi batas 3 kata.",
+      "tindakan": "diperbaiki: varian itu dihapus"
+    }
+  ]
+}

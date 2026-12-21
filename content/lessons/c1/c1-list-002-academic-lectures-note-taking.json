@@ -256,6 +256,59 @@
       "explanation": "Catatan memparafrasekan 'which way to fly' sebagai 'direction', lalu celah berikutnya adalah 'the distance' yang memang diucapkan dosen. 'Richer' (kualitas sumber makanan) adalah distractor yang secara eksplisit ditolak dosen ('not a richer one'). Ingat: di Listening, jawaban note completion adalah kata yang benar-benar terdengar di audio.",
       "topics": ["science"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-LIST-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Notes: Cork flooring — first used in buildings that had to be kept ____.",
+        "context": "Lecture extract: 'People tend to associate cork with kitchens, but that came later. The earliest cork floors were laid in libraries and churches, and for one simple reason: cork kept the place quiet. Comfort had nothing to do with it.'",
+        "instructions": "Write ONE WORD ONLY."
+      },
+      "answerKey": "quiet",
+      "wordLimit": 1,
+      "explanation": "Setelah 'kept' dibutuhkan adjektiva, dan dosen berkata 'kept the place quiet'. 'Comfort' adalah pengecoh yang langsung ditolak ('had nothing to do with it'). Cek ejaan: 'quiet' (tenang), bukan 'quite' (cukup).",
+      "topics": ["science"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-LIST-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Notes: Desert beetle — gets its water from ____ rather than from dew on plants.",
+        "context": "Lecture extract: 'You might expect this beetle to drink the dew on plants, as many insects here do. In fact, it climbs to the top of a dune, tilts its body into the wind and lets the morning fog condense on its wing cases.'",
+        "instructions": "Write NO MORE THAN TWO WORDS."
+      },
+      "answerKey": "morning fog",
+      "acceptedAnswers": [
+        "fog",
+        "the fog"
+      ],
+      "wordLimit": 2,
+      "explanation": "'In fact' membatalkan dugaan awal (dew on plants), lalu sumber air sebenarnya disebut: 'the morning fog'. 'The morning fog' terdiri dari tiga kata sehingga melebihi batas.",
+      "topics": ["science", "environment"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-LIST-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Notes: Main problem for the builders — a shortage of trained ____ (ONE WORD ONLY). Which answer would be marked correct?",
+        "context": "Lecture extract: 'Timber, surprisingly, was plentiful. What the builders really struggled to find was enough trained carpenters.'"
+      },
+      "options": [
+        { "id": "A", "text": "timber" },
+        { "id": "B", "text": "trained carpenters" },
+        { "id": "C", "text": "carpenters" },
+        { "id": "D", "text": "carpenter" }
+      ],
+      "answerKey": "C",
+      "explanation": "Dosen menyebut 'enough trained carpenters', dan 'a shortage of' menuntut bentuk jamak untuk benda yang bisa dihitung. D kehilangan '-s'. B melebihi satu kata dan mengulang 'trained'. A justru bahan yang 'plentiful'.",
+      "topics": ["society-culture", "test-strategy"],
+      "estimatedSeconds": 45
     }
   ]
 }

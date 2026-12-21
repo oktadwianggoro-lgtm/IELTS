@@ -256,6 +256,58 @@
       "explanation": "B memakai register informal yang tetap sopan: kontraksi (I'm, can't), ungkapan akrab (make it), dan kata sehari-hari (party). A dan D masih sangat formal (regret to inform, shall, please be advised). C terlalu santai dan tidak sopan — singkatan chat seperti 'lol' tidak cocok bahkan untuk surat informal di IELTS.",
       "topics": ["personal-information"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-WRIT-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence reports the data accurately?",
+        "context": "Table: Average monthly household spending (US$), 2010 and 2020. Housing: 600 → 900. Food: 500 → 450. Transport: 200 → 300. Clothing: 150 → 150."
+      },
+      "options": [
+        { "id": "A", "text": "Spending on transport doubled over the period." },
+        { "id": "B", "text": "Food was the only category in which spending fell, dropping by 50 dollars." },
+        { "id": "C", "text": "Clothing costs decreased slightly between 2010 and 2020." },
+        { "id": "D", "text": "Spending on housing and food rose by half." }
+      ],
+      "answerKey": "B",
+      "explanation": "Food turun dari 500 ke 450 (turun 50), dan tidak ada kategori lain yang turun. A salah: 200 → 300 berarti naik setengahnya, bukan dua kali lipat. C salah karena clothing tetap 150. D hanya benar untuk housing.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B2-WRIT-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Correct the comparison: \"Transport spending was twice higher than clothing spending in 2020.\"",
+        "context": "Table: Average monthly household spending (US$), 2010 and 2020. Housing: 600 → 900. Food: 500 → 450. Transport: 200 → 300. Clothing: 150 → 150.",
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA 'twice higher than' menjadi pola 'as … as'."
+      },
+      "answerKey": "Transport spending was twice as high as clothing spending in 2020.",
+      "explanation": "Setelah 'twice', bahasa Inggris memakai 'as + adjective + as': twice as high as. 'Twice higher than' adalah terjemahan langsung dari 'dua kali lebih tinggi daripada'. Datanya cocok: 300 adalah dua kali 150.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B2-WRIT-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence breaks the register of this semi-formal letter?",
+        "context": "(1) Dear Mr Lim, (2) I am writing to ask whether I could change my shift next Friday. (3) My sister is graduating that day, and I would love to attend the ceremony. (4) Let me know ASAP, yeah? (5) Kind regards, Dewi Lestari"
+      },
+      "options": [
+        { "id": "A", "text": "Sentence 1" },
+        { "id": "B", "text": "Sentence 3" },
+        { "id": "C", "text": "Sentence 4" },
+        { "id": "D", "text": "Sentence 5" }
+      ],
+      "answerKey": "C",
+      "explanation": "'ASAP' dan 'yeah?' adalah bahasa santai yang tidak cocok untuk atasan; versi semi-formalnya 'I hope to hear from you soon.' Kalimat 3 menjebak karena terdengar hangat ('I would love to'), tetapi nada seperti itu wajar dalam surat semi-formal.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 50
     }
   ]
 }

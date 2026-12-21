@@ -1,0 +1,408 @@
+{
+  "code": "PAKET-30",
+  "order": 30,
+  "title": "Paket 30 — Asal-usul, Angka, dan Bahasa",
+  "description": "Paket penutup tingkat ahli: asal unsur kimia, sejarah statistik negara, perdebatan spesies invasif, dan pengaruh teknologi terhadap bahasa. Menuntut inferensi, parafrase jauh, dan kendali penuh atas argumen.",
+  "tier": "EXPERT",
+  "targetBand": "8.0–9.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Valuation at an auction house",
+      "topic": "economy-business",
+      "voices": { "Beatrix": "f", "Leonard": "m" },
+      "script": [
+        ["Beatrix", "Good afternoon, Farrant and Sons, valuations department. Beatrix speaking."],
+        ["Leonard", "Oh, hello. I sent you some photographs last week of something I inherited from my uncle. My name's Leonard Ashby. I was wondering whether you'd had a chance to look at them."],
+        ["Beatrix", "Mr Ashby, yes, I've got them here on my screen. It's the clock, isn't it?"],
+        ["Leonard", "People always think it's a clock, because of the shape. It's actually a barometer. It hung in my uncle's hall, and he used to tap it every morning to see if it was going to rain."],
+        ["Beatrix", "Of course it is. Forgive me, I had two files open. It's a very handsome one. Now, there's a maker's name engraved at the bottom, but it's blurred in the photograph. Can you read it?"],
+        ["Leonard", "I've got it in front of me. It says Pemberthy. That's P, E, M, B, E, R, T, H, Y."],
+        ["Beatrix", "Pemberthy, with an H. How interesting. He had a small workshop in Exeter, and not many of his pieces have survived. And you described the case as mahogany in your email?"],
+        ["Leonard", "That's what my uncle always told us, but a friend of mine who restores furniture had a look at it on Sunday, and he's quite certain that it's walnut."],
+        ["Beatrix", "I must say the grain in the picture suggests that he's right. I'll correct that. It's to your advantage, in fact, as it's less common for this type of instrument. Did your uncle have any idea of its age?"],
+        ["Leonard", "He used to say eighteen hundred, but I think he'd just picked a round number."],
+        ["Beatrix", "I'd put it a little earlier. The workshop moved in seventeen ninety, and the address on yours is the old one. The style of the decoration points to about seventeen eighty-five, so I'll put that down for the moment."],
+        ["Leonard", "Goodness. I'd no idea."],
+        ["Beatrix", "What about its condition? Is the glass original, as far as you know?"],
+        ["Leonard", "I believe so. It has one or two bubbles in it, but there aren't any cracks. The only thing that's obviously wrong is the little door at the front. It won't close, because the hinge is broken."],
+        ["Beatrix", "That's easily put right, but please don't do it yourself. Buyers prefer to see things as they were found. Now, the most useful thing of all would be some evidence of where it's been. Are there any papers with it? Letters, or an old photograph?"],
+        ["Leonard", "I hoped there'd be a letter, but I've been through the whole house. What I did find, folded up behind the back plate, was a receipt from nineteen twenty-six, when my great-grandfather bought it from a dealer in Bath."],
+        ["Beatrix", "Oh, that's excellent. Do keep it safe, because it could make a real difference to the price."],
+        ["Leonard", "And what sort of price are we talking about, if you don't mind my asking?"],
+        ["Beatrix", "When I first saw the pictures, I was thinking of six to eight hundred pounds. With the name confirmed, and the paperwork, I'd say between nine hundred and twelve hundred."],
+        ["Leonard", "As much as twelve hundred? That's rather more than I'd expected. And what do you charge?"],
+        ["Beatrix", "Our standard commission for sellers is eighteen per cent of the sale price. For anything that we expect to fetch over a thousand, though, it's fifteen, and I'd be happy to apply that here. It includes photography and insurance."],
+        ["Leonard", "Fifteen per cent, then. That sounds reasonable. When would it be sold?"],
+        ["Beatrix", "We've got a general sale on the twenty-fifth of April, but I'd advise you to wait. There's a specialist sale of scientific instruments on the ninth of May, and collectors come from all over Europe for that."],
+        ["Leonard", "The ninth of May suits me. Do I bring it to your saleroom in the High Street?"],
+        ["Beatrix", "Not there, please, as we've very little space and the parking's dreadful. Everything goes to our warehouse on the Tiverton road. It's open from eight until four, and somebody will check it in while you wait."],
+        ["Leonard", "I know the one. Should I lay it flat in the car?"],
+        ["Beatrix", "No, whatever you do, keep it upright. There's mercury in the tube, and you don't want that escaping. I'll email you the agreement this afternoon."],
+        ["Leonard", "Thank you so much. My uncle would've been delighted."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Valuation record – Mr L. Ashby",
+          "limit": 2,
+          "items": [
+            { "q": "Object: antique ____", "key": "barometer", "ex": "Beatrix mengira itu jam, tetapi Leonard mengoreksi bahwa benda itu barometer.", "ev": "It's actually a barometer." },
+            { "q": "Name of maker: ____", "key": "Pemberthy", "ex": "Nama pembuat dieja P-E-M-B-E-R-T-H-Y.", "ev": "P, E, M, B, E, R, T, H, Y" },
+            { "q": "Case made of: ____", "key": "walnut", "ex": "Paman Leonard menyebut mahoni, tetapi pemugar mebel memastikan bahannya kayu kenari dan Beatrix sependapat.", "ev": "he's quite certain that it's walnut" },
+            { "q": "Approximate date: ____", "key": "1785", "alt": ["seventeen eighty-five"], "ex": "Tahun 1800 hanya tebakan paman dan 1790 adalah tahun bengkel pindah; Beatrix memperkirakan 1785.", "ev": "The style of the decoration points to about seventeen eighty-five" },
+            { "q": "Condition: glass undamaged, but the ____ is broken", "key": "hinge", "alt": ["door hinge"], "ex": "Pintu kecil tidak bisa menutup karena engselnya rusak; kacanya tidak retak.", "ev": "It won't close, because the hinge is broken." },
+            { "q": "Supporting document: ____ from 1926", "key": "receipt", "alt": ["a receipt"], "ex": "Leonard tidak menemukan surat, tetapi menemukan kuitansi tahun 1926 di balik pelat belakang.", "ev": "was a receipt from nineteen twenty-six" },
+            { "q": "Estimated value: £900 to £____", "key": "1,200", "alt": ["1200", "£1,200", "£1200", "twelve hundred"], "ex": "Perkiraan awal £600–800 dinaikkan menjadi £900–1.200 setelah nama pembuat dan dokumen dipastikan.", "ev": "I'd say between nine hundred and twelve hundred" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What percentage of the sale price will Leonard pay in commission?", "key": "15", "alt": ["fifteen", "15%", "15 percent", "fifteen percent"], "ex": "Komisi standar 18%, tetapi untuk barang yang diperkirakan laku di atas £1.000 berlaku 15%.", "ev": "it's fifteen, and I'd be happy to apply that here" },
+            { "q": "On what date will the object be sold?", "key": "9 May", "alt": ["9th May", "May 9", "May 9th"], "ex": "Lelang umum 25 April tidak dipilih; mereka sepakat pada lelang instrumen ilmiah 9 Mei.", "ev": "The ninth of May suits me." },
+            { "q": "Where should Leonard take the object?", "key": "warehouse", "alt": ["the warehouse", "their warehouse"], "ex": "Barang tidak dibawa ke ruang lelang di High Street, melainkan ke gudang.", "ev": "Everything goes to our warehouse on the Tiverton road." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The story of Ashenwell Springs",
+      "topic": "travel-tourism",
+      "voices": { "Miriam": "f" },
+      "script": [
+        ["Miriam", "Good morning, and welcome to Ashenwell Springs. I'm Miriam, and before you change and get into the water, I'd like to tell you something about the place. People have been coming here for a very long time, though not always for the reasons you'd imagine."],
+        ["Miriam", "The earliest visitors we know about came in prehistoric times, perhaps two and a half thousand years ago. As far as we can tell, they didn't bathe at all. When the main pool was drained for repairs, archaeologists found dozens of bronze pins and small carved figures at the bottom. They'd been dropped in deliberately, as gifts, we suppose, to whatever power was thought to live there. Then came the Romans, who took a more practical view. The water comes out of the ground at sixty-one degrees, which is far too hot to sit in. So they dug a channel from the river, and mixed cold water with hot until it was comfortable. Part of that channel is still in use today."],
+        ["Miriam", "After the Romans left, the buildings fell into ruin, and in the Middle Ages the land passed to a monastery. You might picture the monks relaxing in the pools, but they disapproved strongly of bathing for pleasure. What they valued was a free supply of hot water, which was perfect for washing wool, and the cloth made here was sold as far away as Italy. The eighteenth century changed everything. Doctors began recommending the springs for every illness you can name, and an elegant little town sprang up. But if you read the letters that visitors sent home, they hardly mention their health. They write about concerts, card games and who was engaged to whom. That's what they'd really come for."],
+        ["Miriam", "The last great change came in the nineteen forties. The hotels were empty, because nobody was taking holidays, and the government took over the baths as a hospital for wounded soldiers. The warm water helped them to move damaged limbs, and some of the exercises developed here are still taught to physiotherapists."],
+        ["Miriam", "Now, why is the water hot? Visitors often assume that there must be a volcano nearby. In fact, there's never been one within three hundred kilometres. What happens is that rain falls on the hills to the north, and sinks slowly through cracks in the limestone to a depth of about three kilometres. The rocks down there are naturally warm, as they are everywhere on Earth. Then a break in the rock layers lets the heated water rise quickly, before it has time to cool. The whole journey takes thousands of years, so you'll be sitting in rain that fell long before the Romans arrived."],
+        ["Miriam", "You may have heard that the baths were shut for almost thirty years, from nineteen seventy-eight. There's a popular story that the spring ran dry, but it's never failed. Others say that people had simply lost interest, whereas the numbers were actually rising. The truth is that a dangerous organism was discovered in the old pipes, and there wasn't the money to replace them. We now draw the water from a new borehole, and it's tested every day."],
+        ["Miriam", "The reopening owes a good deal to the people of the town. A development company had offered to build a luxury hotel, with the pools reserved for its guests. The residents didn't object to a hotel as such, or to the prices. What they couldn't accept was that they'd be locked out of something that had always been open to everybody. They collected signatures for two years, and in the end the council agreed to run the baths itself. That's why there's still a morning each week when local people come in free."],
+        ["Miriam", "When you look round the new building, notice what you can't see. There are no radiators. The architect was asked for something striking, and I think she achieved that, but what's won all the prizes is the heating. The water that leaves the pools is still warm, so it's passed under the floors, and then through the greenhouses next door, before it's returned to the river. By then it's cool enough not to harm the fish."],
+        ["Miriam", "One last word of advice. The minerals in the water will turn silver black, so please leave any jewellery in your locker. There's no need to shower beforehand, whatever the old signs say, as long as you've used the foot bath. But do limit yourselves to twenty minutes at a time. It's so relaxing that people forget, and then feel faint when they stand up. Enjoy your morning."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What does Miriam say about Ashenwell Springs in each of the following periods? Choose the correct letter, A–G.",
+          "options": [["A", "The water was used in an industry."], ["B", "The site was closed because of fighting nearby."], ["C", "A way of lowering the temperature was introduced."], ["D", "Visitors were chiefly interested in social life."], ["E", "The water was bottled and sold."], ["F", "Objects were placed in the water as offerings."], ["G", "The site was used for medical treatment only."]],
+          "items": [
+            { "q": "prehistoric times", "key": "F", "ex": "Peniti perunggu dan patung kecil sengaja dijatuhkan ke kolam sebagai persembahan.", "ev": "They'd been dropped in deliberately, as gifts, we suppose" },
+            { "q": "the Roman period", "key": "C", "ex": "Orang Romawi menggali saluran dari sungai untuk mencampur air dingin dengan air 61 derajat.", "ev": "So they dug a channel from the river, and mixed cold water with hot until it was comfortable." },
+            { "q": "the Middle Ages", "key": "A", "ex": "Para biarawan memakai air panas untuk mencuci wol dan kainnya dijual sampai Italia.", "ev": "What they valued was a free supply of hot water, which was perfect for washing wool" },
+            { "q": "the eighteenth century", "key": "D", "ex": "Surat pengunjung jarang menyebut kesehatan, tetapi penuh cerita konser, permainan kartu, dan pertunangan. Karena itu G salah untuk periode ini.", "ev": "They write about concerts, card games and who was engaged to whom. That's what they'd really come for." },
+            { "q": "the 1940s", "key": "G", "ex": "Pemandian diambil alih pemerintah sebagai rumah sakit bagi tentara yang terluka, sementara orang berlibur tidak ada.", "ev": "the government took over the baths as a hospital for wounded soldiers" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why is the water at Ashenwell hot?", "options": [["A", "It passes close to an ancient volcano."], ["B", "It is warmed by rocks deep underground."], ["C", "It reacts with minerals in the limestone."]], "key": "B", "ex": "Air hujan meresap hingga sekitar tiga kilometer dan dihangatkan batuan di sana. Tidak pernah ada gunung api di dekatnya.", "ev": "The rocks down there are naturally warm, as they are everywhere on Earth." },
+            { "q": "The baths were closed in 1978 because", "options": [["A", "the water was found to be unsafe."], ["B", "visitor numbers had fallen."], ["C", "the spring had stopped flowing."]], "key": "A", "ex": "Organisme berbahaya ditemukan di pipa tua. Jumlah pengunjung justru naik dan mata air tidak pernah kering.", "ev": "a dangerous organism was discovered in the old pipes" },
+            { "q": "What was the residents' main objection to the development company's plan?", "options": [["A", "The hotel would spoil the town's appearance."], ["B", "The entrance charges would be too high."], ["C", "The public would no longer have access."]], "key": "C", "ex": "Kolam hanya untuk tamu hotel sehingga warga terkunci di luar; mereka tidak keberatan pada hotel atau harganya.", "ev": "What they couldn't accept was that they'd be locked out of something that had always been open to everybody." },
+            { "q": "What has received most praise in the new building?", "options": [["A", "the way in which heat is reused"], ["B", "the striking design of the exterior"], ["C", "the attractive greenhouses"]], "key": "A", "ex": "Yang memenangkan penghargaan adalah sistem pemanasnya: air hangat bekas kolam dialirkan ke bawah lantai lalu ke rumah kaca.", "ev": "what's won all the prizes is the heating" },
+            { "q": "What does Miriam advise visitors to do?", "options": [["A", "take a shower before they enter the pool"], ["B", "avoid staying in the water too long"], ["C", "keep valuable items with them"]], "key": "B", "ex": "Ia menyarankan paling lama 20 menit sekali berendam. Mandi tidak wajib, dan perhiasan harus ditinggal di loker.", "ev": "But do limit yourselves to twenty minutes at a time." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Planning linguistics fieldwork",
+      "topic": "academic-discussion",
+      "voices": { "Professor Adair": "m", "Noor": "f", "Felix": "m" },
+      "script": [
+        ["Professor Adair", "Come in and sit down. So, in ten weeks' time you'll be in a mountain village, recording a language with fewer than two thousand speakers. I've read your proposal, and I think it's promising. Noor, how did you settle on this particular community?"],
+        ["Noor", "Well, there are other languages in the region that are in greater danger, and we did consider those. But the village council wrote to the department last year, asking for help with a dictionary for their school. It seemed right to go where we'd been invited, instead of turning up and announcing that we'd come to save somebody's language."],
+        ["Professor Adair", "I couldn't agree more. That said, there's something in the proposal that worries me. Felix, you've allowed two days to settle in, and then recording starts at eight in the morning, six days a week."],
+        ["Felix", "I know it's intensive. I was thinking about the cost of getting there."],
+        ["Professor Adair", "It isn't your stamina that concerns me. It's that you'll be there in the harvest season. Nobody's going to sit indoors describing verbs to you when there's grain to bring in. You'll have to fit round them, and that probably means evenings."],
+        ["Noor", "Could we help with the harvest? We'd hear far more natural speech in the fields than we would sitting at a table."],
+        ["Professor Adair", "That's an excellent thought. You'll get blisters, but you'll also get trust. Now, equipment. Felix, that's your side."],
+        ["Felix", "Yes. The department's offered us a video camera, and I'd like to take it, because gestures matter so much with words for direction. My only hesitation was the electricity. It comes and goes, apparently. But I've found a solar charger that'll run everything, so that's solved."],
+        ["Noor", "What I'm still nervous about is people's reaction to it. My aunt freezes the moment anybody points a camera at her."],
+        ["Felix", "True. We could just record sound for the first fortnight, and bring out the camera when they're used to us."],
+        ["Noor", "Yes, let's do that."],
+        ["Professor Adair", "Good. And what happens to the recordings when you come home? You've written that they'll be placed in the university archive, open to all."],
+        ["Felix", "Isn't that what the funding body wants?"],
+        ["Professor Adair", "It is, as a rule. But suppose that somebody tells you a story that should only be heard by members of the family, or only in winter. That does happen. They may not think to mention it, because to them it's obvious. So ask about each recording separately, and not once at the beginning with a form."],
+        ["Noor", "So consent's something you keep coming back to."],
+        ["Professor Adair", "Exactly that. Let's turn to your methods. You've listed five, and I'd like to comment on each. First, word lists. Every student begins with these: hand, water, sun. I wouldn't be without them, but don't go on for more than twenty minutes. People get bored, and then they'll say anything to make you stop."],
+        ["Felix", "Right. We thought of asking them to translate sentences as well."],
+        ["Professor Adair", "Be careful there. If you say an English sentence and ask for the equivalent, you'll tend to get their words in your order. It'll look like data, but what you're seeing is the shadow of English."],
+        ["Noor", "That's rather alarming. What about the picture book, the one with no words, where people tell the story themselves?"],
+        ["Professor Adair", "It's a lovely tool, and since it's been used with hundreds of languages, you'll be able to set your results beside other people's. That's its great strength."],
+        ["Felix", "And then the map game. One person has a route marked on a map, and has to explain it to a partner who can't see it."],
+        ["Professor Adair", "For your topic, that's the one I'd put most faith in. You're studying expressions of direction, and with this they can't avoid producing them. With the others you might wait all week for a single example."],
+        ["Noor", "And finally, ordinary conversation. We'd just leave the recorder running."],
+        ["Professor Adair", "It's the richest material you'll ever collect, and it's the reason students are still writing up five years later. Allow at least thirty hours to transcribe every hour you record. So be realistic, and choose a few short passages."],
+        ["Felix", "Thirty hours? I'd put down five."],
+        ["Professor Adair", "Everybody does. Now, before you go, book an appointment for your vaccinations. Those need to be done this week."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the students choose this community?", "options": [["A", "Its language is the most endangered in the region."], ["B", "Its leaders had requested assistance."], ["C", "Their department had worked there before."]], "key": "B", "ex": "Dewan desa menulis surat meminta bantuan pembuatan kamus. Noor mengakui ada bahasa lain yang lebih terancam, jadi A salah.", "ev": "the village council wrote to the department last year, asking for help with a dictionary for their school" },
+            { "q": "What concerns Professor Adair about the timetable?", "options": [["A", "The villagers will be busy with other work."], ["B", "The students will become too tired."], ["C", "The journey will take longer than expected."]], "key": "A", "ex": "Kunjungan bertepatan dengan musim panen. Ia menegaskan bukan stamina mahasiswa yang ia khawatirkan.", "ev": "It's that you'll be there in the harvest season." },
+            { "q": "The students decide to delay using the video camera because", "options": [["A", "the electricity supply is unreliable."], ["B", "gestures are not relevant to their topic."], ["C", "people may feel uncomfortable at first."]], "key": "C", "ex": "Noor khawatir orang menjadi kaku di depan kamera, sehingga kamera baru dipakai setelah warga terbiasa. Masalah listrik sudah teratasi dengan pengisi daya surya.", "ev": "bring out the camera when they're used to us" },
+            { "q": "What does Professor Adair recommend about permission to share recordings?", "options": [["A", "It should be obtained in writing before the work begins."], ["B", "It should be discussed for every recording individually."], ["C", "It should be requested from the head of each family."]], "key": "B", "ex": "Izin perlu ditanyakan untuk setiap rekaman, bukan sekali di awal dengan formulir.", "ev": "So ask about each recording separately, and not once at the beginning with a form." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What comment does Professor Adair make about each of the following methods? Choose the correct letter, A–G.",
+          "options": [["A", "It allows comparison with other studies."], ["B", "It is suitable only for younger speakers."], ["C", "It creates a great deal of work afterwards."], ["D", "It should be kept brief to hold people's attention."], ["E", "It is likely to produce language influenced by the researcher's own."], ["F", "It is the best way of obtaining the forms being studied."], ["G", "It requires special training."]],
+          "items": [
+            { "q": "word lists", "key": "D", "ex": "Tidak lebih dari 20 menit, sebab orang bosan dan akan menjawab asal-asalan.", "ev": "don't go on for more than twenty minutes. People get bored" },
+            { "q": "translating sentences", "key": "E", "ex": "Hasilnya cenderung mengikuti urutan kata bahasa Inggris, yaitu 'bayangan' bahasa peneliti.", "ev": "you'll tend to get their words in your order" },
+            { "q": "picture book", "key": "A", "ex": "Buku itu sudah dipakai pada ratusan bahasa sehingga hasilnya dapat disandingkan dengan penelitian lain.", "ev": "you'll be able to set your results beside other people's" },
+            { "q": "map game", "key": "F", "ex": "Permainan peta memaksa penutur memakai ungkapan arah, yang memang menjadi topik penelitian mereka.", "ev": "You're studying expressions of direction, and with this they can't avoid producing them." },
+            { "q": "ordinary conversation", "key": "C", "ex": "Setiap jam rekaman memerlukan sedikitnya 30 jam transkripsi.", "ev": "Allow at least thirty hours to transcribe every hour you record." }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the question below. Write ONE WORD ONLY for the answer.",
+          "limit": 1,
+          "items": [
+            { "q": "What must the students arrange this week?", "key": "vaccinations", "alt": ["vaccination", "appointment"], "ex": "Di akhir percakapan, profesor meminta mereka memesan jadwal vaksinasi yang harus dilakukan minggu ini.", "ev": "book an appointment for your vaccinations. Those need to be done this week." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The origin of the elements",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. If you're wearing a gold ring, have a look at it for a moment. The atoms in it are older than the Earth, and no natural process on this planet could have made them. This morning I want to explain where they came from, and where the rest of the periodic table came from too."],
+        ["Lecturer", "We begin at the beginning. In the first few minutes after the Big Bang, the whole universe was hot enough for nuclear reactions. That period produced hydrogen and helium in enormous quantities, and a tiny trace of lithium. And then it stopped. The universe was expanding, and as it expanded it cooled, so there was simply no time to build anything heavier. If that had been the end of the story, there'd be no rocks, no water and nobody to give lectures."],
+        ["Lecturer", "The next chapter takes place inside stars. A star like the sun shines because it's turning hydrogen into helium at its centre. For a long time, it was hard to see how nature got any further, because when two helium nuclei combine, the result falls apart almost at once. The solution is that, in an old and very hot star, a third helium nucleus sometimes arrives before that happens, and the three together make carbon. In the nineteen fifties the astronomer Fred Hoyle argued that this could only work if the carbon nucleus had a particular energy level that nobody had ever observed. Colleagues looked for it in the laboratory, and there it was. He'd predicted a property of the atom from the fact that we exist."],
+        ["Lecturer", "In stars much heavier than the sun, the process carries on. Carbon leads to neon, to oxygen, to silicon, with each stage quicker than the one before. The burning of hydrogen lasts for millions of years, while the last stage is over in a matter of days. The star ends up with layers, rather like an onion, and at the centre is iron. There the sequence comes to a halt. Joining lighter nuclei together releases energy, but with iron there's no more to be gained. The star has no fuel left to support its own weight, and so its core collapses in less than a second. What follows is a supernova, an explosion that scatters most of the material into space."],
+        ["Lecturer", "So how do we get beyond iron, to silver, or lead? The key is a particle with no electrical charge, the neutron. Since it isn't pushed away by the nucleus, it can slip inside quite easily. In certain old stars this happens slowly, with perhaps years between one capture and the next. We've had good evidence of this since nineteen fifty-two, when the element technetium was detected in the light of some red giant stars. All forms of technetium are radioactive, and they decay within a few million years, which is far less than the age of those stars. So it can't have been there from the start. The stars must be making it."],
+        ["Lecturer", "Other elements, including gold and uranium, need something far more violent, in which a nucleus is bombarded with so many neutrons that it has no time to decay between one hit and the next. For decades, supernovae were the favourite explanation. Then, in August twenty seventeen, detectors picked up gravitational waves from two neutron stars that had spiralled together and collided. Telescopes all over the world turned towards the spot, and the colour of the fading glow showed that heavy elements had just been created. Whether such collisions are frequent enough to account for all the gold in the universe is still being debated."],
+        ["Lecturer", "I should mention three awkward exceptions: lithium, beryllium and boron. Stars tend to destroy these and not to make them. Most of the beryllium and boron we find was formed in the space between the stars, when fast-moving particles, known as cosmic rays, struck heavier atoms and broke them into fragments. So here we have elements made by breaking things, not by building them."],
+        ["Lecturer", "To sum up, then. The material thrown out by one generation of stars becomes mixed into clouds of gas, and from those clouds the next generation is born. Our sun formed fairly late, about four and a half billion years ago, so it inherited the work of many earlier stars, and so did the planets around it. The calcium in your bones and the iron in your blood have been through that process. People sometimes say that we're made of stardust. As poetry it's a little worn, but as chemistry it's perfectly accurate. Next time, we'll look at how the abundance of each element is measured."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Where the elements came from",
+          "limit": 1,
+          "items": [
+            { "q": "Big Bang: produced hydrogen, helium and a very small amount of ____", "key": "lithium", "ex": "Beberapa menit pertama menghasilkan hidrogen, helium, dan sedikit sekali litium.", "ev": "hydrogen and helium in enormous quantities, and a tiny trace of lithium" },
+            { "q": "Old stars: three helium nuclei join to form ____", "key": "carbon", "ex": "Inti helium ketiga yang tiba tepat waktu menghasilkan karbon.", "ev": "the three together make carbon" },
+            { "q": "Heavy stars: structure compared to that of an ____", "key": "onion", "ex": "Bintang berat memiliki lapisan-lapisan seperti bawang.", "ev": "The star ends up with layers, rather like an onion" },
+            { "q": "Heavy stars: fusion stops when the centre consists of ____", "key": "iron", "ex": "Pada besi tidak ada lagi energi yang bisa diperoleh, sehingga rangkaian fusi berhenti.", "ev": "at the centre is iron. There the sequence comes to a halt." },
+            { "q": "Beyond this point: neutrons can enter a nucleus because they carry no electrical ____", "key": "charge", "ex": "Neutron tidak bermuatan listrik sehingga tidak ditolak oleh inti.", "ev": "The key is a particle with no electrical charge, the neutron." },
+            { "q": "Slow capture: technetium found in the light of red ____ stars", "key": "giant", "ex": "Teknesium terdeteksi pada cahaya bintang raksasa merah pada 1952, bukti bahwa bintang memproduksinya.", "ev": "the element technetium was detected in the light of some red giant stars" },
+            { "q": "Rapid capture: once believed to occur mainly in ____", "key": "supernovae", "alt": ["supernovas", "supernova"], "ex": "Selama puluhan tahun supernova menjadi penjelasan favorit untuk emas dan uranium.", "ev": "For decades, supernovae were the favourite explanation." },
+            { "q": "2017: heavy elements were observed after a collision detected by means of gravitational ____", "key": "waves", "ex": "Tabrakan dua bintang neutron terdeteksi melalui gelombang gravitasi.", "ev": "detectors picked up gravitational waves from two neutron stars" },
+            { "q": "Beryllium and boron: formed when cosmic ____ hit heavier atoms", "key": "rays", "ex": "Sinar kosmik menghantam atom yang lebih berat dan memecahnya menjadi berilium dan boron.", "ev": "fast-moving particles, known as cosmic rays, struck heavier atoms and broke them into fragments" },
+            { "q": "New stars are formed from ____ containing material from earlier ones", "key": "clouds", "alt": ["gas"], "ex": "Material dari generasi bintang sebelumnya bercampur ke awan gas, tempat lahirnya generasi berikutnya.", "ev": "from those clouds the next generation is born" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Unwelcome Arrivals: The Argument over Invasive Species",
+      "topic": "environment",
+      "paragraphs": [
+        "In 1935 around a hundred cane toads were brought to north-eastern Australia in the hope that they would eat the beetles that were ruining the sugar crop. They showed little interest in the beetles, which lived mostly out of their reach at the top of the plants, but a great deal in everything else. The toads have since multiplied into many millions and spread across the north of the continent. As their skin contains a powerful poison, native predators that try to eat them, such as the northern quoll, often die in the attempt. Few stories illustrate so clearly how badly human meddling with nature can turn out.",
+        "The systematic study of such events is usually dated to 1958, when the British ecologist Charles Elton published The Ecology of Invasions by Animals and Plants. Elton, who had advised on the control of rats and mice in wartime, compared the arrival of foreign species to a series of explosions, and warned that the world's distinct communities of wildlife were being thrown together. The book attracted only modest attention at first. It was not until the 1980s that the subject began to expand rapidly, but when it did, Elton's military vocabulary came with it. Species 'invade', establish 'beachheads' and must be 'eradicated'.",
+        "There is no shortage of evidence that some arrivals do immense damage. The brown tree snake, which probably reached the Pacific island of Guam in ships' cargo soon after the Second World War, eliminated most of the island's forest birds within a few decades. In North America, zebra mussels, carried across the Atlantic in the water that ships take on as ballast, have clogged the pipes of power stations and city water supplies. Islands and lakes are especially vulnerable, because the plants and animals there have often evolved without experience of certain kinds of predator or competitor.",
+        "Yet such cases are not typical. According to a widely quoted rule of thumb, only about one in ten of the species that are transported to a new region escapes into the wild, only one in ten of those establishes itself, and only one in ten of those becomes a pest. The precise proportions have been disputed, and they vary greatly between groups, but the general point is accepted: most newcomers disappear or settle down unnoticed. Many are positively welcome. Hardly any of the crops grown in Europe or North America originated there, and the honey bee, on which so many American farmers depend, was taken across the ocean by settlers.",
+        "In 2011 a group of nineteen ecologists published a short article in a leading scientific journal, urging their colleagues to judge species by what they do and not by where they come from. The division between native and alien, they argued, had become a prejudice that led to money being wasted on hopeless campaigns against plants that were causing little harm. Their example was tamarisk, a shrub introduced to the dry south-western United States in the nineteenth century. It had long been condemned for consuming too much water, and large sums had been spent on clearing it. Later research suggested that it used no more than the native trees it had replaced. Meanwhile, an endangered bird, the southwestern willow flycatcher, had taken to nesting in it.",
+        "The response was swift. More than a hundred specialists signed a reply which complained that they had been misrepresented. No serious biologist, they wrote, objected to species merely because they were foreign. Their concern was with those that did harm, and origin mattered because it was a useful guide to risk. The damage may take decades to become apparent, and by then it is usually too late to act. To wait for proof in each case, on this view, would be like declining to buy a smoke alarm until the house was on fire.",
+        "Attempts to put matters right carry dangers of their own. When the giant African snail became a pest on several Pacific islands, a predatory snail from Florida was released to control it. The predator preferred smaller prey, and before long it had driven dozens of harmless native species to extinction. Modern biological control is far more cautious, and candidates are tested for years before they are approved. Elsewhere the methods are blunter. Rats, cats and goats have been removed from hundreds of small islands by trapping, shooting and poison, and populations of seabirds have often recovered with remarkable speed.",
+        "Beneath the scientific quarrel lies a question that science alone cannot resolve, namely what sort of nature we wish to have. Some landscapes have been altered so thoroughly that no return to an earlier condition is possible, and a warming climate is now pushing species into new areas without any help from ships. Is an animal that moves north of its own accord a refugee or an invader? For the manager of a reserve, with a limited budget and a long list of threats, the answer may depend less on principle than on a practical calculation of which battles can still be won."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Cane toads succeeded in reducing the number of beetles in Australian sugar fields.", "key": "FALSE", "ex": "Kodok itu hampir tidak tertarik pada kumbang, yang hidup di puncak tanaman di luar jangkauan mereka.", "ev": "They showed little interest in the beetles, which lived mostly out of their reach" },
+            { "q": "Elton's book of 1958 had an immediate and widespread influence.", "key": "FALSE", "ex": "Buku itu awalnya hanya menarik sedikit perhatian; bidang ini baru berkembang pesat pada 1980-an.", "ev": "The book attracted only modest attention at first." },
+            { "q": "The brown tree snake also reduced the number of lizards living on Guam.", "key": "NOT GIVEN", "ex": "Teks hanya membahas burung hutan yang dimusnahkan ular itu. Pengaruhnya terhadap kadal tidak disebut sama sekali, jadi tidak bisa dinyatakan benar atau salah.", "ev": "eliminated most of the island's forest birds within a few decades" },
+            { "q": "Some island species are at risk because they evolved in the absence of certain types of animal.", "key": "TRUE", "ex": "Tumbuhan dan hewan pulau sering berevolusi tanpa pernah menghadapi jenis pemangsa atau pesaing tertentu, sehingga lebih rentan.", "ev": "the plants and animals there have often evolved without experience of certain kinds of predator or competitor" },
+            { "q": "Most species that are moved to a new region do not cause serious problems.", "key": "TRUE", "ex": "Sebagian besar pendatang menghilang atau menetap tanpa disadari.", "ev": "most newcomers disappear or settle down unnoticed" },
+            { "q": "Honey bees have reduced the numbers of native American bees.", "key": "NOT GIVEN", "ex": "Lebah madu hanya disebut dibawa pemukim dan berguna bagi petani; dampaknya terhadap lebah asli tidak dibahas.", "ev": "the honey bee, on which so many American farmers depend, was taken across the ocean by settlers" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The 2011 debate",
+          "limit": 1,
+          "items": [
+            { "q": "The nineteen ecologists believed that the distinction between native and alien species had turned into a ____.", "key": "prejudice", "ex": "Menurut mereka pembagian asli dan asing telah menjadi prasangka yang memboroskan uang.", "ev": "The division between native and alien, they argued, had become a prejudice" },
+            { "q": "Tamarisk had been criticised for its supposedly high consumption of ____.", "key": "water", "ex": "Tamarisk lama dikecam karena dianggap mengonsumsi terlalu banyak air.", "ev": "It had long been condemned for consuming too much water" },
+            { "q": "Opponents said that where a species came from was a helpful indication of ____.", "key": "risk", "ex": "Bagi para penentang, asal spesies penting karena menjadi petunjuk risiko.", "ev": "origin mattered because it was a useful guide to risk" },
+            { "q": "They compared waiting for evidence to refusing to purchase a smoke ____.", "key": "alarm", "ex": "Menunggu bukti disamakan dengan menolak membeli alarm asap sampai rumah terbakar.", "ev": "would be like declining to buy a smoke alarm until the house was on fire" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What happened when a predatory snail was introduced to Pacific islands?", "options": [["A", "It was eaten by the giant African snail."], ["B", "It failed to survive in the new environment."], ["C", "It interbred with local species."], ["D", "It destroyed creatures it was not intended to attack."]], "key": "D", "ex": "Siput itu lebih menyukai mangsa kecil sehingga puluhan spesies asli yang tidak berbahaya punah.", "ev": "The predator preferred smaller prey, and before long it had driven dozens of harmless native species to extinction." },
+            { "q": "What does the writer say about the removal of mammals from islands?", "options": [["A", "It is opposed by most conservationists."], ["B", "It has frequently been followed by a return of seabirds."], ["C", "It requires years of testing."], ["D", "It is less effective than biological control."]], "key": "B", "ex": "Populasi burung laut sering pulih sangat cepat setelahnya. Pengujian bertahun-tahun berlaku untuk pengendalian hayati, bukan pemindahan mamalia.", "ev": "populations of seabirds have often recovered with remarkable speed" },
+            { "q": "In the final paragraph, the writer suggests that", "options": [["A", "decisions about species also depend on values and resources."], ["B", "scientists will eventually settle the disagreement."], ["C", "damaged landscapes should be restored to their original state."], ["D", "species that move because of climate change should be stopped."]], "key": "A", "ex": "Penulis menyebut pertanyaan ini tidak bisa diselesaikan sains saja dan bergantung pada alam seperti apa yang diinginkan serta anggaran pengelola.", "ev": "a question that science alone cannot resolve, namely what sort of nature we wish to have" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Counting the Nation: Statistics and the State",
+      "topic": "government-law",
+      "paragraphs": [
+        "Rulers have always wanted to know how many people they could tax and how many they could send to war. Officials in ancient China counted households, the Incas recorded their subjects by means of knotted cords, and in 1086 the agents of William the Conqueror travelled through England listing ploughs, mills and pigs with a thoroughness that dismayed the inhabitants. These were inventories, however, not statistics in the modern sense. They were compiled for a particular purpose, consulted in secret, and seldom repeated in a form that would allow one generation to be compared with another. It occurred to hardly anybody that the figures might reveal something that no individual had intended or even noticed.",
+        "That discovery was made by a shopkeeper. For many years the parishes of London had published weekly lists of burials, chiefly so that wealthy citizens could tell when an outbreak of plague made it wise to leave town. In 1662 John Graunt, a dealer in cloth, brought out a small book in which he had gathered decades of these lists together and looked for patterns. He showed that slightly more boys than girls were born each year, that more people were buried in the city than were baptised there, and that London must therefore be growing by migration from the countryside. Nobody had set out to record these facts. They emerged only when the lists were added up.",
+        "The word 'statistics' itself came from Germany, where it originally meant the description of a state: its laws, its army, its climate and its trade. Figures played little part in it. In the 1790s the Scottish landowner Sir John Sinclair borrowed the term for a survey of his own country, for which he had sent a long list of questions to the minister of every parish. He admitted that he had chosen the word partly because it was new and would attract attention, and he gave it a different sense. His aim was to find out how much happiness the inhabitants enjoyed, and how it might be increased. Only gradually, in the course of the following century, did the term come to refer to numbers.",
+        "Regular censuses were meanwhile becoming a normal activity of government. Sweden had begun to collect population tables in 1749, the United States held its first census in 1790, as its constitution required, and Britain followed in 1801. The path had not been smooth. When a census was proposed in the British parliament in 1753, one member denounced it as the ruin of the last freedoms of the English people. Others feared that it would expose the country's weakness to its enemies, and a few recalled that in the Bible a king's decision to number his people had been punished with a plague. The bill was dropped, and it took nearly fifty years, a war and a series of bad harvests to change opinion.",
+        "The nineteenth century was seized by a passion for counting. Crimes, marriages, suicides and the chest measurements of soldiers were all tabulated, and it was found, to general astonishment, that the totals hardly altered from one year to the next. The Belgian astronomer Adolphe Quetelet concluded that society obeyed laws as regular as those of the planets, and invented a figure he called the average man. Others were alarmed. If the number of crimes could be predicted, in what sense was the criminal free? Reformers preferred to draw the opposite lesson. If crime had social causes, then governments could remove them. Florence Nightingale, who presented the deaths of soldiers in striking coloured diagrams, was among those who understood that a figure must be seen before it can persuade.",
+        "Success brought a crisis of its own. The population of the United States was growing so fast that the results of the 1880 census took most of the decade to process, and it was feared that the next would be out of date before it was finished. Herman Hollerith, a young engineer who had worked on the census, devised a machine that read information from holes punched in cards. It was used in 1890, with a great saving of time, and the company he founded later became part of the business known as IBM. An alternative was to count fewer people. In the 1890s the Norwegian statistician Anders Kiaer proposed that a carefully chosen part of the population could stand for the whole. His colleagues abroad were scandalised at first, and it was some decades before the theory of probability showed when, and how far, a sample could be trusted.",
+        "Today's governments publish figures on everything from inflation to well-being, and the difficulty has shifted from gathering numbers to knowing what they mean. When the economist Simon Kuznets prepared the first official estimates of American national income in 1934, he warned that the welfare of a nation could scarcely be inferred from them, a caution that has been quoted ever since and seldom heeded. A measure that is chosen as a target tends to lose its value, since people learn to improve the figure and neglect the thing it stood for. For this reason many countries have placed their statistical offices beyond the direct control of ministers. Graunt's readers had to be persuaded that numbers could tell them something. Ours may need to be reminded that they cannot tell us everything."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "Reasons for refusing to be counted"], ["ii", "The limits of what figures can show"], ["iii", "Two ways of coping with an excess of data"], ["iv", "Lists that served only their makers"], ["v", "The decline of public interest in numbers"], ["vi", "Unexpected regularity and what it implied"], ["vii", "A term that changed its meaning"], ["viii", "Knowledge hidden in existing records"], ["ix", "How the plague was finally defeated"]],
+          "items": [
+            { "q": "Paragraph A", "key": "iv", "ex": "Pencatatan kuno dibuat untuk tujuan tertentu dan dibaca secara rahasia oleh penguasa, bukan statistik modern.", "ev": "They were compiled for a particular purpose, consulted in secret" },
+            { "q": "Paragraph B", "key": "viii", "ex": "Graunt menemukan pola dari daftar pemakaman yang sudah ada. Wabah (ix) hanya alasan daftar itu diterbitkan.", "ev": "They emerged only when the lists were added up." },
+            { "q": "Paragraph C", "key": "vii", "ex": "Kata 'statistics' semula berarti deskripsi negara, lalu diubah Sinclair, dan akhirnya mengacu pada angka.", "ev": "Only gradually, in the course of the following century, did the term come to refer to numbers." },
+            { "q": "Paragraph D", "key": "i", "ex": "Paragraf ini memusatkan perhatian pada alasan penolakan sensus tahun 1753: kebebasan, musuh, dan ajaran agama.", "ev": "one member denounced it as the ruin of the last freedoms of the English people" },
+            { "q": "Paragraph E", "key": "vi", "ex": "Jumlah kejahatan dan lainnya ternyata hampir tetap tiap tahun, dan hal itu memunculkan perdebatan tentang kebebasan manusia.", "ev": "the totals hardly altered from one year to the next" },
+            { "q": "Paragraph F", "key": "iii", "ex": "Dua cara mengatasi banjir data: mesin kartu berlubang dan pengambilan sampel.", "ev": "An alternative was to count fewer people." },
+            { "q": "Paragraph G", "key": "ii", "ex": "Kuznets memperingatkan bahwa kesejahteraan sulit disimpulkan dari angka, dan penulis menutup bahwa angka tidak bisa menceritakan semuanya.", "ev": "Ours may need to be reminded that they cannot tell us everything." }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What did the Incas use to keep records of the population?", "key": "knotted cords", "alt": ["cords"], "ex": "Bangsa Inca mencatat penduduk dengan tali bersimpul.", "ev": "the Incas recorded their subjects by means of knotted cords" },
+            { "q": "What did John Graunt sell for a living?", "key": "cloth", "ex": "Graunt adalah pedagang kain ('a dealer in cloth'); daftar pemakaman hanya bahan penelitiannya, bukan barang dagangannya.", "ev": "John Graunt, a dealer in cloth" },
+            { "q": "What did Sinclair hope to measure and increase among the people of Scotland?", "key": "happiness", "alt": ["their happiness"], "ex": "Tujuan Sinclair adalah mengetahui seberapa besar kebahagiaan penduduk dan cara meningkatkannya.", "ev": "His aim was to find out how much happiness the inhabitants enjoyed" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B, C, D or E.",
+          "options": [["A", "Adolphe Quetelet"], ["B", "Florence Nightingale"], ["C", "Herman Hollerith"], ["D", "Anders Kiaer"], ["E", "Simon Kuznets"]],
+          "items": [
+            { "q": "His or her proposal initially shocked other experts.", "key": "D", "ex": "Usulan Kiaer untuk memakai sampel membuat rekan-rekannya di luar negeri terkejut pada awalnya.", "ev": "His colleagues abroad were scandalised at first" },
+            { "q": "He or she warned that his or her own figures could be misinterpreted.", "key": "E", "ex": "Kuznets menyusun perkiraan pendapatan nasional sekaligus mengingatkan bahwa kesejahteraan sulit disimpulkan darinya.", "ev": "he warned that the welfare of a nation could scarcely be inferred from them" },
+            { "q": "He or she thought that human behaviour followed fixed rules like those found in nature.", "key": "A", "ex": "Quetelet menyimpulkan masyarakat menaati hukum yang seteratur hukum planet.", "ev": "society obeyed laws as regular as those of the planets" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Does Technology Shape Language?",
+      "topic": "technology",
+      "paragraphs": [
+        "Complaints that a new device is ruining the language are a good deal older than the devices we complain about. In one of Plato's dialogues, Socrates tells the story of an Egyptian king who is offered the gift of writing and declines to be impressed. It will not strengthen people's memories, the king predicts, but weaken them, and will give learners the appearance of wisdom without the substance. There is a certain irony in the fact that we know of this objection only because Plato wrote it down. But the king had asked the right question. He did not wonder whether writing would introduce ugly words. He wondered what it would do to the people who used it.",
+        "The modern debate rarely reaches that level. For much of the first decade of this century, newspapers warned that text messaging was breeding a generation unable to spell. When linguists examined actual messages, the picture proved rather dull. David Crystal, who devoted a book to the subject, pointed out that abbreviations made up only a small part of the average text, and that many had a long pedigree: people were shortening words in letters well before anyone had a telephone. He also noted that a writer cannot play with spelling without having some idea of what the standard spelling is. Studies of schoolchildren tended to support him, finding that those who used most textisms were, if anything, slightly better readers.",
+        "John McWhorter took the argument a step further. In his view, texting ought not to be compared with writing at all. It is a kind of speech that happens to be produced with the fingers, and it has developed its own conventions for conveying what the voice conveys in conversation: hesitation, sympathy, a change of subject. To call it bad writing is as pointless as calling a chat over the garden fence a bad lecture. I find this persuasive as a defence. As an account of what technology does, however, it is incomplete, for it describes how speakers have adapted a tool to their needs, and says nothing of whether the tool has adapted them.",
+        "For a bolder claim one must turn to Walter Ong, whose Orality and Literacy appeared in 1982. Ong held that writing was no mere container for thoughts that would have occurred to us anyway. By fixing words on a surface, where they can be inspected, rearranged and compared, it made possible long chains of analysis that no unaided memory could sustain. A culture without writing must think in forms that can be remembered, such as proverbs, rhythm and stories. Critics have objected that he drew too sharp a line, and that sophisticated argument flourishes in many oral societies. I accept the correction. It seems to me, nevertheless, that his central intuition survives it: a technology can alter language most profoundly where it does not touch the vocabulary at all.",
+        "Printing offers a test. In the preface to a book published in 1490, William Caxton, who had brought the press to England, described a merchant who asked a farmer's wife for eggs and was told that she spoke no French; she knew them by the southern word, eyren. Which form, Caxton asked in some despair, was a printer to choose? The machine did not answer him. It had no preference for eggs. What it did was to make the question urgent, because a choice that had once affected a single manuscript now affected hundreds of identical copies. Standard English was the work of clerks, schoolmasters and merchants as much as of printers. The press did not dictate the outcome, but it greatly raised the stakes.",
+        "This suggests a more careful way of putting the matter. Technologies do not cause linguistic change in the sense in which heat causes ice to melt. They change what is cheap and what is dear. The telegraph, which charged by the word, encouraged a clipped style that left out whatever could be guessed, and the style vanished along with the charges. The telephone, which deprived callers of the sight of each other, needed a word with which to open a conversation between strangers. Alexander Graham Bell favoured 'ahoy'. The public settled on 'hello', until then a rather uncommon expression of surprise, and it has long since outgrown the telephone.",
+        "What, then, of the present? I doubt that emoji deserve the attention they receive; they do much the same work as a raised eyebrow. The innovation that ought to interest us is a quieter one. When a phone proposes the next word, or a program offers to finish our sentence, the cheapest thing to say becomes the thing that has most often been said before. No earlier tool did this. The pen did not have opinions about the end of the line. Each suggestion is harmless, and we are free to refuse it, but we are also busy, and early experiments indicate that people who write with such help tend to drift towards its phrasing, and even, in some cases, towards its views.",
+        "It would be easy to end with a lament, and unwise. Speakers have an excellent record of bending machines to their own purposes, and the young, who are always accused of destroying the language, have generally been the ones to renew it. But the Egyptian king's question has not gone away. Whether future writers will sound more alike than their ancestors is something we cannot yet know. That it should depend, for the first time, on decisions taken by a handful of companies is something we already do, and it is this, and not the spelling of teenagers, that seems to me to merit our concern."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The writer admires the Egyptian king's objection because it", "options": [["A", "was preserved in writing by Plato."], ["B", "proved to be correct about memory."], ["C", "considered the effect of a technology on its users."], ["D", "anticipated modern worries about vocabulary."]], "key": "C", "ex": "Raja mengajukan pertanyaan yang tepat: apa akibat tulisan bagi penggunanya, bukan soal kata-kata jelek. Fakta bahwa Plato menuliskannya hanya disebut ironis.", "ev": "He wondered what it would do to the people who used it." },
+            { "q": "What is the writer's opinion of McWhorter's view of texting?", "options": [["A", "It is convincing but leaves an important question unanswered."], ["B", "It confuses the features of speech with those of writing."], ["C", "It exaggerates the skill of people who send messages."], ["D", "It has been overtaken by more recent technology."]], "key": "A", "ex": "Penulis menganggapnya meyakinkan sebagai pembelaan, tetapi belum lengkap karena tidak membahas apakah alat itu mengubah penggunanya.", "ev": "I find this persuasive as a defence. As an account of what technology does, however, it is incomplete" },
+            { "q": "The writer uses the story of the merchant and the eggs to show that printing", "options": [["A", "was responsible for removing French words from English."], ["B", "favoured the language of merchants over that of farmers."], ["C", "was introduced before the public was ready for it."], ["D", "made decisions about language more important without determining them."]], "key": "D", "ex": "Mesin cetak tidak menentukan pilihan kata, tetapi membuat pilihan itu jauh lebih berdampak.", "ev": "The press did not dictate the outcome, but it greatly raised the stakes." },
+            { "q": "According to the seventh paragraph, what is new about predictive writing tools?", "options": [["A", "They prevent writers from rejecting suggestions."], ["B", "They make it easiest to repeat what is already common."], ["C", "They convey emotions that words cannot express."], ["D", "They correct errors that writers fail to notice."]], "key": "B", "ex": "Alat itu menjadikan ungkapan yang paling sering dipakai sebagai pilihan termudah. Penulis menegaskan kita tetap bebas menolak saran, jadi A salah.", "ev": "the cheapest thing to say becomes the thing that has most often been said before" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A–E.",
+          "options": [["A", "David Crystal"], ["B", "John McWhorter"], ["C", "Walter Ong"], ["D", "William Caxton"], ["E", "Alexander Graham Bell"]],
+          "items": [
+            { "q": "He had difficulty deciding between regional forms of a word.", "key": "D", "ex": "Caxton bingung memilih antara 'eggs' dan 'eyren' yang dipakai di selatan.", "ev": "Which form, Caxton asked in some despair, was a printer to choose?" },
+            { "q": "He argued that a certain practice had existed long before a modern device.", "key": "A", "ex": "Crystal menunjukkan bahwa orang sudah menyingkat kata dalam surat sebelum telepon ada.", "ev": "people were shortening words in letters well before anyone had a telephone" },
+            { "q": "He believed that a technology enabled more complex forms of reasoning.", "key": "C", "ex": "Ong berpendapat tulisan memungkinkan rantai analisis panjang yang tidak sanggup ditopang ingatan saja.", "ev": "it made possible long chains of analysis that no unaided memory could sustain" },
+            { "q": "He recommended an expression that failed to become popular.", "key": "E", "ex": "Bell menyukai 'ahoy' sebagai pembuka telepon, tetapi masyarakat memilih 'hello'.", "ev": "Alexander Graham Bell favoured 'ahoy'. The public settled on 'hello'" },
+            { "q": "He thought that a form of communication had been placed in the wrong category.", "key": "B", "ex": "Menurut McWhorter, texting tidak seharusnya dibandingkan dengan tulisan karena sebenarnya sejenis ujaran.", "ev": "texting ought not to be compared with writing at all" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the reading passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Ong was right to draw a strict division between oral and literate cultures.", "key": "NO", "ex": "Penulis menerima koreksi para pengkritik bahwa garis Ong terlalu tajam; yang ia pertahankan hanya gagasan intinya.", "ev": "Critics have objected that he drew too sharp a line ... I accept the correction." },
+            { "q": "The writing style associated with the telegraph disappeared because people found it hard to understand.", "key": "NO", "ex": "Gaya itu hilang bersama tarif per kata, jadi penyebabnya biaya, bukan sulit dipahami.", "ev": "the style vanished along with the charges" },
+            { "q": "Emoji receive more attention than they merit.", "key": "YES", "ex": "Penulis meragukan emoji layak mendapat perhatian sebesar itu; fungsinya mirip alis yang terangkat.", "ev": "I doubt that emoji deserve the attention they receive" },
+            { "q": "Young people have usually had a positive influence on the development of language.", "key": "YES", "ex": "Kaum muda selalu dituduh merusak bahasa, padahal umumnya merekalah yang memperbaruinya.", "ev": "the young, who are always accused of destroying the language, have generally been the ones to renew it" },
+            { "q": "Governments should regulate the companies that produce predictive writing tools.", "key": "NOT GIVEN", "ex": "Penulis khawatir karena keputusan ada di tangan segelintir perusahaan, tetapi tidak pernah menyarankan regulasi pemerintah.", "ev": "on decisions taken by a handful of companies" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Health spending and life expectancy",
+      "prompt": "The bar chart below shows annual health spending per person (in hundreds of US dollars) and average life expectancy (in years) in six countries in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Health spending per person and life expectancy in six countries, 2022",
+        "unit": "US$ hundreds / years",
+        "categories": ["Country A", "Country B", "Country C", "Country D", "Country E", "Country F"],
+        "series": [
+          { "name": "Health spending per person (US$ hundreds)", "values": [62, 48, 40, 22, 12, 6] },
+          { "name": "Life expectancy (years)", "values": [78, 82, 84, 79, 74, 66] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares six countries in terms of how much was spent on each person's health in 2022 and how long people could expect to live.\n\nOverall, life expectancy was lowest where spending was lowest, but the relationship was far from straightforward. Beyond a moderate level of expenditure, additional money did not guarantee longer lives, and the biggest spender was outperformed by three other countries. Spending also varied much more widely than life expectancy.\n\nCountry A spent by far the most, at $6,200 per person, yet its citizens lived for an average of only 78 years. In contrast, Country C had the highest life expectancy, 84 years, despite spending $4,000, roughly a third less. Country B came between the two for expenditure, with $4,800, and ranked second for longevity, at 82 years.\n\nThe figures for Country D are particularly striking: with an outlay of just $2,200, it achieved an average of 79 years, slightly above that of Country A. In the two remaining countries, low spending was accompanied by shorter lives. People in Country E, where $1,200 was spent, lived for 74 years on average, while in Country F, which spent only $600, the figure was 66.",
+      "sampleNotes": "Task Achievement: ikhtisar menangkap hubungan yang tidak lurus dan perbedaan rentang kedua ukuran; satuan ratusan dolar dikonversi dengan benar. Coherence: negara dikelompokkan menurut pola, bukan disebut satu per satu tanpa arah. Lexical Resource: variasi tepat (outperformed, outlay, longevity). Grammar: konsesi (despite, yet, while) dan klausa relatif menyisipkan data secara ringkas dan akurat."
+    },
+    "task2": {
+      "title": "Tradition and progress in cities",
+      "essayType": "Discuss both views",
+      "prompt": "Some people think that cities should preserve their traditional buildings and ways of life. Others believe that cities must change constantly in order to prosper.\n\nDiscuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Few arguments divide city dwellers as reliably as the proposal to knock something down. For some, every old street that disappears is an irreplaceable loss; for others, a city that refuses to change is condemning itself to decline. Both positions contain some truth, but I would argue that the choice between them is largely a false one.\n\nThose who favour preservation point out that historic districts give a place its identity. A visitor blindfolded and set down among glass towers might be anywhere, whereas a traditional market or a row of timber houses could belong to only one city. Such places also support ways of living that planners find hard to recreate. In many Asian cities, for instance, narrow lanes lined with family shops allow elderly residents to buy food, meet friends and be looked after by neighbours, all within a few minutes' walk. When these areas are cleared, the buildings can be photographed first, but the relationships cannot.\n\nThe opposite case is equally serious. Cities attract people because they offer work, and new industries need modern premises, transport and housing. Where development is blocked, rents tend to rise, and it is young and poor families who are pushed out. There is also something dishonest about treating a neighbourhood as a museum while its inhabitants put up with leaking roofs and unsafe wiring.\n\nMy own view is that preservation succeeds only when it is itself a form of change. An abandoned warehouse that becomes a library, or an old house that is given proper insulation, keeps its character precisely because it has found a new purpose. What deserves protection is therefore not every old wall, but whatever residents still use and value, and they should have a real voice in deciding what that is.\n\nIn short, cities need both memory and ambition, and the most successful ones build the second upon the first.",
+      "sampleNotes": "Task Response: kedua pandangan dibahas adil dengan contoh spesifik, lalu pendapat pribadi melampaui keduanya (pelestarian sebagai bentuk perubahan). Coherence: paragraf bergerak dari tesis, antitesis, ke sintesis dengan penghubung halus. Lexical Resource: diksi luwes dan idiomatis tanpa berlebihan (condemning itself to decline, a real voice). Grammar: kontras dengan titik koma, whereas, dan klausa nomina dikuasai penuh."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Talking to other people", "questions": ["Do you prefer to talk on the phone or send messages?", "Who do you talk to most in a typical day?", "Do you enjoy talking to people you don't know?", "Were you a talkative child?"] },
+        { "topic": "Old objects at home", "questions": ["Do you have anything at home that is very old?", "Do you find it hard to throw things away?", "Would you ever buy something second-hand?", "What object of yours would you like to pass on to someone in your family?"] },
+        { "topic": "Numbers", "questions": ["Are you good at remembering numbers?", "How often do you use maths in daily life?", "Is there a number that is lucky in your culture?", "Did you enjoy maths at school?"] }
+      ],
+      "modelAnswer": "Do you prefer to talk on the phone or send messages? — Messages for anything practical, because then I've got it in writing and I can't forget what time we're meeting. But if a friend's upset, I'd always ring. You can hear so much in somebody's voice that they'd never put in a text.\n\nDo you have anything at home that is very old? — We've got my great-grandfather's sewing table. He was a tailor, and there are still little scissor marks along the edge. Nobody uses it for sewing now, it's where we dump our keys, but I'd be heartbroken if anything happened to it.\n\nAre you good at remembering numbers? — Terrible! I know my own phone number and that's about it. My father can still recite the number plates of every car he's ever owned, so it clearly isn't hereditary."
+    },
+    "part2": {
+      "promptText": "Describe a conversation that had an important effect on you.",
+      "points": ["who you had the conversation with", "where and when it took place", "what you talked about", "and explain why it had an important effect on you"],
+      "modelAnswer": "The conversation I'm going to describe was with a man whose name I never found out, which is a bit odd when I think about how often it comes back to me.\n\nIt was about four years ago, on an overnight train. I'd just finished my first year at university, and I was going home to tell my parents that I wanted to give up. I was studying engineering, and I'd failed two exams, and I'd more or less decided that I wasn't clever enough. Anyway, there was an older man sitting opposite, sixty or so, peeling an orange, and he offered me half of it, and we got talking.\n\nTo start with it was just the usual things, where are you going, isn't it hot. And then he asked what I was studying, and it all came pouring out. I suppose it's easier with a stranger. I was expecting him to say, don't give up, you can do it, because that's what everybody says. But he didn't. He asked me which bit of the work I'd do even if nobody was marking it. And I had to think about that for quite a while. In the end I said it was the drawing, working out how something should look and fit together. And he just nodded and said, well, that sounds like information.\n\nThat was all, really. He got off before I woke up. But I didn't leave university. I changed to product design, and I've been happy with it ever since. And I think what stayed with me is that he didn't give me any advice at all. He simply asked a better question than the one I'd been asking myself. I try to do that now when friends come to me with a problem, although I must admit I usually end up giving advice as well."
+    },
+    "part3": {
+      "topic": "Communication today",
+      "questions": ["Are people today better or worse at listening than in the past?", "In what situations is it better to speak face to face than online?", "Why do some conversations between older and younger people go wrong?", "Should schools teach children how to discuss things they disagree about?", "How important is it for a leader to be a good communicator?", "Do you think that people will have more conversations with machines in the future?"],
+      "modelAnswer": "Are people today better or worse at listening than in the past? — It's tempting to say worse, because we've all been with someone who's nodding away while they look at a screen. But I'm a bit suspicious of that answer. I doubt that my great-grandparents were all wonderful listeners. What's changed, I think, is that there are more ways of escaping. If you were bored at dinner in nineteen fifty, you had to sit there, and now you've got an exit in your pocket. So the skill may be the same, but it's tested far more often.\n\nShould schools teach children how to discuss things they disagree about? — Definitely, and I'd start quite young. At my school we had debates, which were fun, but the whole point was to win. Nobody ever asked us to explain the other side so well that they'd agree with our summary, and that's much harder. If more adults could do it, I suspect we'd have fewer arguments that just go round in circles. It wouldn't solve everything, obviously, but it'd be a decent place to begin."
+    }
+  }
+}

@@ -243,6 +243,49 @@
       "explanation": "'What do you do?' adalah pertanyaan umum tentang pekerjaan atau studi. Jawab: 'I'm a student...' atau 'I work as...'.",
       "topics": ["workplace"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the question for this answer: \"My father starts work at seven o'clock.\" (Use 'What time')",
+        "instructions": "Tulis pertanyaan lengkap. Mulai dengan 'What time' dan tanyakan tentang 'your father'."
+      },
+      "answerKey": "What time does your father start work?",
+      "acceptedAnswers": ["What time does your father start working?", "What time does he start work?"],
+      "explanation": "Susunannya: What time + does + your father + start. 'Your father' = he, jadi pakai 'does', dan kata kerjanya kembali ke bentuk dasar 'start', bukan 'starts'. 'My' dalam jawaban menjadi 'your' dalam pertanyaan.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"What does your parents do?\"",
+        "instructions": "Tulis pertanyaan yang sudah diperbaiki."
+      },
+      "answerKey": "What do your parents do?",
+      "explanation": "'Your parents' jamak (= they), jadi kata bantunya 'do', bukan 'does'. 'Do' di akhir adalah kata kerja utama. Pertanyaan ini menanyakan pekerjaan orang tua Anda.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-SPEAKING-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 2,
+      "prompt": { "text": "Examiner: 'Why do you like your neighbourhood?' Which answer matches the question?" },
+      "options": [
+        { "id": "A", "text": "Yes, I do." },
+        { "id": "B", "text": "Every weekend." },
+        { "id": "C", "text": "I live near the station." },
+        { "id": "D", "text": "Because it's quiet and close to my office." }
+      ],
+      "answerKey": "D",
+      "explanation": "'Why' meminta alasan, jadi jawabannya dimulai dengan 'Because...'. A menjawab pertanyaan Yes/No, B menjawab 'How often?', dan C menjawab 'Where?', walaupun topiknya masih tentang tempat tinggal.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 30
     }
   ]
 }

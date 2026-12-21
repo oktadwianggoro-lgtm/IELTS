@@ -254,6 +254,48 @@
       "explanation": "Pilihan a/an ditentukan oleh BUNYI pertama, bukan huruf (a university, an hour).",
       "topics": ["education"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "GLAB-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "There is ____ European restaurant near my office, but I have never eaten there.",
+        "instructions": "Tulis a, an, atau the."
+      },
+      "answerKey": "a",
+      "explanation": "Restoran ini disebut pertama kali, jadi pakai a/an. 'European' ditulis dengan huruf vokal E, tetapi bunyi pertamanya /j/ (seperti 'yu'), yaitu konsonan. Karena itu yang benar 'a European', bukan 'an European'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Choose the correct pair: '___ coffee is grown in many countries, but ___ coffee I drank this morning was from Aceh.'" },
+      "options": [
+        { "id": "A", "text": "The / (no article)" },
+        { "id": "B", "text": "(no article) / (no article)" },
+        { "id": "C", "text": "(no article) / the" },
+        { "id": "D", "text": "A / the" }
+      ],
+      "answerKey": "C",
+      "explanation": "Yang pertama adalah kopi secara umum (uncountable), jadi tanpa artikel. Yang kedua adalah kopi tertentu karena dijelaskan oleh 'I drank this morning', jadi wajib 'the'. Pilihan B salah karena menganggap keduanya umum.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-002-Q11",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the TWO article errors: \"She works as engineer for a company in the Japan.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "She works as an engineer for a company in Japan.",
+      "explanation": "Profesi tunggal butuh a/an, dan 'engineer' diawali bunyi vokal: 'an engineer'. Nama negara tunggal seperti Japan tidak memakai 'the' (berbeda dengan 'the UK' atau 'the Philippines'). 'A company' sudah benar karena perusahaannya tidak spesifik.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 45
     }
   ]
 }

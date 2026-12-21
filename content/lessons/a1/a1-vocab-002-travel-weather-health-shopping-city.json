@@ -243,6 +243,51 @@
       "explanation": "Kata berakhiran -tion ditekan pada suku kata tepat sebelum -tion: in-for-MA-tion.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-VOCAB-002-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The passenger needs a ____ ticket.",
+        "instructions": "Isi dengan satu kata.",
+        "context": "Passenger: \"I'm going to Leeds today, but I'm not coming back by train. My brother is driving me home.\""
+      },
+      "answerKey": "single",
+      "acceptedAnswers": ["one-way", "one way"],
+      "explanation": "Penumpang hanya butuh tiket sekali jalan karena ia pulang dengan mobil kakaknya: 'a single ticket' (British) atau 'one-way ticket' (American). 'Return' salah karena itu tiket pulang-pergi.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-VOCAB-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the errors: \"I am a fever, and it is very wind today.\"",
+        "instructions": "Ada DUA kesalahan. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "I have a fever, and it is very windy today.",
+      "acceptedAnswers": ["I have a fever, and it's very windy today.", "I have a fever and it is very windy today.", "I have a fever and it's very windy today.", "I've got a fever, and it is very windy today.", "I've got a fever, and it's very windy today."],
+      "explanation": "Keluhan sakit memakai 'have a…', bukan 'am'. Setelah 'it is very' dibutuhkan kata sifat, jadi kata benda 'wind' menjadi 'windy'.",
+      "topics": ["health"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-VOCAB-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In which pair do BOTH words have the stress on the SECOND syllable?" },
+      "options": [
+        { "id": "A", "text": "ticket – weather" },
+        { "id": "B", "text": "station – return" },
+        { "id": "C", "text": "hospital – banana" },
+        { "id": "D", "text": "hotel – arrive" }
+      ],
+      "answerKey": "D",
+      "explanation": "ho-TEL dan ar-RIVE sama-sama ditekan di suku kedua. A: TICK-et dan WEA-ther ditekan di depan. B: STA-tion ditekan di depan, hanya re-TURN yang di belakang. C: HOS-pi-tal ditekan di depan, hanya ba-NA-na yang di suku kedua.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 45
     }
   ]
 }

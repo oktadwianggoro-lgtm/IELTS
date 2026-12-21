@@ -240,6 +240,50 @@
       "explanation": "'Dot' = titik (.) dan 'at' = @. Jadi 'rina dot k at mail dot com' ditulis rina.k@mail.com.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-GRAM-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Write the street name you hear.",
+        "context": "Transcript: 'The street name is spelled K, E, double T, L, E.'",
+        "instructions": "Tulis satu kata."
+      },
+      "answerKey": "Kettle",
+      "explanation": "'Double T' berarti dua huruf T, jadi hurufnya K-E-T-T-L-E = Kettle. Jika Anda menulis 'Ketle', satu huruf T hilang dan jawabannya salah.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-GRAM-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "You hear these letter names: 'jee - ay - eye - el'. Which name is it?" },
+      "options": [
+        { "id": "A", "text": "JAIL" },
+        { "id": "B", "text": "GEIL" },
+        { "id": "C", "text": "GAIL" },
+        { "id": "D", "text": "GIAL" }
+      ],
+      "answerKey": "C",
+      "explanation": "'Jee' = G, 'ay' = A, 'eye' = I, 'el' = L, jadi GAIL. JAIL salah karena J dibaca 'jay', bukan 'jee'. GEIL salah karena E dibaca 'ee', dan GIAL menukar urutan A dan I.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "STARTER-GRAM-001-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the email address you hear.",
+        "context": "Transcript: 'It's tono underscore two at school dash mail dot com. The two is a number.'",
+        "instructions": "Tulis alamat email lengkap dengan simbolnya. Tulis angka sebagai digit."
+      },
+      "answerKey": "tono_2@school-mail.com",
+      "explanation": "'Underscore' = _, 'at' = @, 'dash' = -, dan 'dot' = titik. Jadi alamatnya tono_2@school-mail.com. Jangan menukar underscore (_) dengan dash (-).",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 40
     }
   ]
 }

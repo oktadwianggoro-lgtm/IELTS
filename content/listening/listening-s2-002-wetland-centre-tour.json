@@ -128,7 +128,7 @@
         "instructions": "Tulis TIDAK LEBIH DARI DUA KATA DAN/ATAU SEBUAH ANGKA."
       },
       "answerKey": "2 pm",
-      "acceptedAnswers": ["2pm", "2 p.m.", "2p.m.", "2:00", "2.00", "2:00 pm", "2.00 pm", "two o'clock", "two pm", "14:00", "14.00", "2 o'clock"],
+      "acceptedAnswers": ["2pm", "2 p.m.", "2p.m.", "2:00", "2.00", "2:00 pm", "2.00 pm", "two o'clock", "two pm", "14:00", "14.00", "2 o'clock", "2:00 p.m.", "2.00 p.m.", "2:00pm", "2.00pm"],
       "explanation": "Dulu pukul 11 pagi (distraktor), tetapi musim ini \"The walk now starts at two o'clock in the afternoon\". Jawaban: 2 pm.",
       "evidence": "Guide: \"For many years the daily walk started at eleven o'clock... The walk now starts at two o'clock in the afternoon...\"",
       "topics": ["travel-tourism"],

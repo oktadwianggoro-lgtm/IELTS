@@ -141,7 +141,7 @@
         { "id": "D", "text": "The bank is inside the school." }
       ],
       "answerKey": "B",
-      "explanation": "'Opposite' berarti berhadapan di seberang jalan.",
+      "explanation": "'Opposite' berarti berhadapan di seberang jalan. A (next to) berarti bersebelahan di sisi jalan yang sama, C (behind) berarti di belakang, dan D (inside) berarti di dalam.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 20
     },
@@ -152,12 +152,12 @@
       "prompt": {
         "text": "Where is the café?",
         "context": "Transcript: \"Walk along Station Road. You'll see a bookshop and a cinema. The café is right between the bookshop and the cinema, so you can't miss it.\"",
-        "instructions": "NO MORE THAN FIVE WORDS."
+        "instructions": "NO MORE THAN SIX WORDS."
       },
       "answerKey": "between the bookshop and the cinema",
       "acceptedAnswers": ["between the bookshop and cinema", "between bookshop and cinema", "between the cinema and the bookshop", "between the cinema and bookshop", "between cinema and bookshop"],
       "explanation": "Pembicara menyatakan dengan jelas: 'between the bookshop and the cinema'. Jawaban harus memakai 'between ... and ...'; menulis 'next to the bookshop' saja tidak lengkap.",
-      "wordLimit": 5,
+      "wordLimit": 6,
       "topics": ["cities-housing"],
       "estimatedSeconds": 25
     },
@@ -189,8 +189,8 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "Go past the supermarket and turn right.",
-      "acceptedAnswers": ["Go past the supermarket and turn right", "go past the supermarket and turn right."],
-      "explanation": "Setelah 'go' gunakan preposisi 'past' (melewati), bukan kata kerja 'pass'.",
+      "acceptedAnswers": ["Go past the supermarket and turn right", "go past the supermarket and turn right.", "Pass the supermarket and turn right.", "Walk past the supermarket and turn right."],
+      "explanation": "Setelah 'go' gunakan preposisi 'past' (melewati), bukan kata kerja 'pass'. 'Pass the supermarket' tanpa 'go' juga benar karena 'pass' di situ menjadi kata kerjanya.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 25
     },
@@ -235,6 +235,59 @@
       "explanation": "Pola 'on the corner of A and B' dipakai untuk tempat di persimpangan dua jalan.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "A1-LIST-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which building faces the hotel from the other side of the road?",
+        "context": "Transcript: \"Come out of the station and turn left. Walk past the bank and take the first right. The hotel is on the corner, opposite the library and next to a small park.\""
+      },
+      "options": [
+        { "id": "A", "text": "the station" },
+        { "id": "B", "text": "the bank" },
+        { "id": "C", "text": "the park" },
+        { "id": "D", "text": "the library" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Faces … from the other side of the road' adalah paraphrase dari 'opposite', dan pembicara berkata 'opposite the library'. Park (C) berada di sebelah hotel ('next to'), bank (B) hanya dilewati, dan station (A) adalah titik awal.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-LIST-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The school is ____ the café and the cinema.",
+        "instructions": "Isi dengan satu preposisi.",
+        "context": "Transcript: \"There are four buildings on this side of the street. The first one is the bank, then the café, then the school, and the last one is the cinema.\""
+      },
+      "answerKey": "between",
+      "explanation": "Urutannya bank – café – school – cinema, jadi sekolah diapit café dan bioskop: 'between A and B'. 'Next to' terdiri dari dua kata, dan 'opposite' salah karena semua bangunan berada di sisi jalan yang sama.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "A1-LIST-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which direction are you walking in after the turn?",
+        "instructions": "Utara ada di bagian atas peta.",
+        "context": "You are walking south on a map, towards the bottom of the page. Transcript: \"Turn left at the traffic lights and then go straight on.\""
+      },
+      "options": [
+        { "id": "A", "text": "east" },
+        { "id": "B", "text": "west" },
+        { "id": "C", "text": "north" },
+        { "id": "D", "text": "south" }
+      ],
+      "answerKey": "A",
+      "explanation": "Saat menghadap ke selatan (bawah peta), kiri Anda adalah timur, yaitu sisi KANAN kertas. Jadi setelah belok kiri Anda berjalan ke timur. B (west) adalah jebakan bagi yang memakai kiri kertas, bukan kiri orang yang berjalan.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
     }
   ]
 }

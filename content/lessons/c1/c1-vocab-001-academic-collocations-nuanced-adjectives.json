@@ -178,7 +178,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "After examining the evidence, the committee ____ the conclusion that the policy had been ineffective.",
-        "instructions": "Isi dengan satu kata kerja (bentuk lampau)."
+        "instructions": "Isi dengan satu kata kerja (bentuk lampau) yang bersama 'the conclusion' berarti 'menarik/sampai pada kesimpulan'."
       },
       "answerKey": "reached",
       "acceptedAnswers": ["drew"],
@@ -200,7 +200,13 @@
         "The university carried out research into the effects of sleep on memory.",
         "The university carried out research on the effects of sleep on memory.",
         "The university conducted a study of the effects of sleep on memory.",
-        "The university conducted a study on the effects of sleep on memory."
+        "The university conducted a study on the effects of sleep on memory.",
+        "The university conducted a study into the effects of sleep on memory.",
+        "The university carried out a study of the effects of sleep on memory.",
+        "The university carried out a study on the effects of sleep on memory.",
+        "The university carried out a study into the effects of sleep on memory.",
+        "The university did research on the effects of sleep on memory.",
+        "The university did research into the effects of sleep on memory."
       ],
       "explanation": "'Research' tidak berkolokasi dengan 'make' dan biasanya uncountable (tanpa 'a'). Preposisi yang alami: research into/on.",
       "topics": ["science"],
@@ -233,10 +239,10 @@
         { "id": "A", "text": "The project was completed at considerable cost to taxpayers." },
         { "id": "B", "text": "Iceland is a considerable exception to the European trend." },
         { "id": "C", "text": "The results were considerable at the 5% level." },
-        { "id": "D", "text": "There was a considerable contrast between the two regions." }
+        { "id": "D", "text": "The most considerable feature of the building is its glass roof." }
       ],
       "answerKey": "A",
-      "explanation": "'At considerable cost' adalah kolokasi alami. Pengecualian → 'notable exception'; signifikansi statistik → 'significant'; kontras → 'marked contrast'.",
+      "explanation": "'At considerable cost' adalah kolokasi alami. Pengecualian → 'notable exception'; signifikansi statistik → 'significant'; ciri yang patut dicatat → 'notable feature'.",
       "topics": ["economy-business"],
       "estimatedSeconds": 40
     },
@@ -253,6 +259,55 @@
       "explanation": "'Highly unlikely' adalah kolokasi paling khas di register akademik. 'Extremely unlikely', 'very unlikely', dan 'most unlikely' (British, formal) juga benar, tetapi 'highly' paling presisi untuk tulisan akademik. Bandingkan: kita tidak mengatakan 'highly impossible'.",
       "topics": ["government-law"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "C1-VOCAB-001-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the collocation error: \"The scandal has raised a serious threat to the charity's reputation.\"",
+        "instructions": "Ganti hanya kata kerjanya dan tulis kalimat lengkap dalam present perfect."
+      },
+      "answerKey": "The scandal has posed a serious threat to the charity's reputation.",
+      "acceptedAnswers": [
+        "The scandal has presented a serious threat to the charity's reputation.",
+        "The scandal has represented a serious threat to the charity's reputation."
+      ],
+      "explanation": "'Threat' berkolokasi dengan 'pose'. 'Raise' menggoda karena kita mengatakan 'raise a concern' atau 'raise a question', tetapi bukan 'raise a threat'.",
+      "topics": ["media"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-VOCAB-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which adjective best completes the sentence? 'Funding fell in almost every region. The one ____ exception was the north, where it doubled.'" },
+      "options": [
+        { "id": "A", "text": "notable" },
+        { "id": "B", "text": "marked" },
+        { "id": "C", "text": "considerable" },
+        { "id": "D", "text": "substantial" }
+      ],
+      "answerKey": "A",
+      "explanation": "'A notable exception' adalah kolokasi tetap untuk pengecualian yang patut dicatat. 'Marked' cocok untuk perubahan atau kontras, sedangkan 'considerable' dan 'substantial' untuk jumlah, usaha, atau biaya.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-VOCAB-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which adverb is most natural? 'The two school systems are ____ different: one is built around exams, while the other has none.'" },
+      "options": [
+        { "id": "A", "text": "bitterly" },
+        { "id": "B", "text": "highly" },
+        { "id": "C", "text": "sorely" },
+        { "id": "D", "text": "fundamentally" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Fundamentally different' berarti berbeda sampai ke dasarnya, sesuai penjelasan setelah titik dua. 'Highly' tidak lazim dengan 'different', 'bitterly' berkolokasi dengan 'disappointed/opposed', dan 'sorely' dengan 'missed/needed'.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
     }
   ]
 }

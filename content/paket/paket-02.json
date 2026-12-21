@@ -1,0 +1,456 @@
+{
+  "code": "PAKET-02",
+  "order": 2,
+  "title": "Paket 02 — Minum Teh, Mercusuar, dan Musik",
+  "description": "Tes lengkap tingkat dasar dengan tema kehidupan kota dan sejarah ringan: barang hilang di bus, pusat olahraga baru, tarian lebah madu, teh, mercusuar, dan belajar musik.",
+  "tier": "FOUNDATION",
+  "targetBand": "4.0–5.0",
+  "level": "A2",
+  "listening": [
+    {
+      "title": "A Bag Left on the Bus",
+      "topic": "everyday-services",
+      "voices": { "Paul": "m", "Lucy": "f" },
+      "script": [
+        ["Paul", "City Buses, lost property office. Paul speaking."],
+        ["Lucy", "Oh, good morning. I think I left my bag on one of your buses yesterday. I'm hoping that somebody has found it."],
+        ["Paul", "OK, let's see if we can help. I'll just fill in a form. What's your name, please?"],
+        ["Lucy", "It's Lucy Barrett."],
+        ["Paul", "How do you spell your surname? Is it with one T?"],
+        ["Lucy", "No, with two. It's B, A, R, R, E, T, T."],
+        ["Paul", "Thank you. And which bus were you on?"],
+        ["Lucy", "The number forty-seven. Oh no, wait. That's the one I take in the morning. I was coming home, so it was the seventy-four."],
+        ["Paul", "Right, the seventy-four. And where did you get off?"],
+        ["Lucy", "I usually get off at the hospital, because I live opposite it. But yesterday I needed some fruit, so I stayed on and got off at the market."],
+        ["Paul", "The market stop. Do you remember what time that was?"],
+        ["Lucy", "Well, I finish work at half past four, and the bus was a bit late. It was five fifteen when I got off. I remember because I looked at the big clock there."],
+        ["Paul", "That's very helpful. I can find out who the driver was. Now, tell me about the bag. Is it a handbag?"],
+        ["Lucy", "No, it's a bag that I wear on my back. It's green, and it has black straps."],
+        ["Paul", "And what's it made of? Leather?"],
+        ["Lucy", "I wish it was! No, it's just cotton. It isn't an expensive bag."],
+        ["Paul", "And was there anything important inside it? Your phone, for example?"],
+        ["Lucy", "Luckily my phone and my money were in my coat. There was a notebook, my library card and a pair of gloves. My mother made the gloves for me, so I really want them back."],
+        ["Paul", "I'm sure you do. Now, can you tell me where you were sitting? That will help us, because the cleaners write down where they find things."],
+        ["Lucy", "Let me think. I normally go upstairs, but it was full. There was a free seat just behind the driver, but I gave that to an old man. So I went right to the back, downstairs. I put the bag on the floor by my feet."],
+        ["Paul", "At the back, downstairs. OK. Well, I'm looking at yesterday's list, and I can't see a green bag here yet. But don't worry. Some buses only come back to us in the evening, so things often arrive a day later."],
+        ["Lucy", "Oh, I see. And how long do you keep things?"],
+        ["Paul", "It used to be three months, but we've got a very small office, so now it's one month. After that, we give everything to a charity shop. Food is different, of course. We only keep that for two days."],
+        ["Lucy", "And if you find it, will you phone me?"],
+        ["Paul", "Yes, we will. Then you can come and collect it. We're next to the central bus station, and we're open every day except Sunday."],
+        ["Lucy", "Do I have to pay anything?"],
+        ["Paul", "No, it's free. But you must bring something with your name and address on it, a letter from your bank, for example. You don't need your bus ticket. Most people throw those away."],
+        ["Lucy", "Yes, I did too! That's fine. Let me give you my phone number, then."],
+        ["Paul", "Please do."],
+        ["Lucy", "It's oh seven seven double two, five one nine, three four six."],
+        ["Paul", "Great. I'll speak to the driver this afternoon, and I hope we'll have some good news for you soon."],
+        ["Lucy", "Thank you so much. You've been very kind."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "City Buses — Lost property form",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Lucy ____", "key": "Barrett", "ex": "Lucy mengeja nama belakangnya B-A-R-R-E-T-T, dengan dua huruf T.", "ev": "It's B, A, R, R, E, T, T" },
+            { "q": "Bus number: ____", "key": "74", "alt": ["seventy-four"], "ex": "Lucy mengoreksi diri: 47 adalah bus paginya, sedangkan saat pulang ia naik nomor 74.", "ev": "I was coming home, so it was the seventy-four" },
+            { "q": "Got off at: the ____", "key": "market", "ex": "Biasanya ia turun di rumah sakit, tetapi kemarin ia turun di pasar untuk membeli buah.", "ev": "so I stayed on and got off at the market" },
+            { "q": "Time when she got off: ____ pm", "key": "5.15", "alt": ["5:15", "five fifteen", "17.15", "17:15"], "ex": "Ia turun pukul 5.15. Setengah lima adalah jam selesai kerjanya.", "ev": "It was five fifteen when I got off" },
+            { "q": "Colour of the bag: ____, with black straps", "key": "green", "ex": "Tasnya hijau; hitam adalah warna talinya.", "ev": "It's green, and it has black straps" },
+            { "q": "Bag is made of: ____", "key": "cotton", "ex": "Paul menebak kulit (leather), tetapi Lucy mengatakan tasnya hanya dari katun.", "ev": "No, it's just cotton" },
+            { "q": "Things inside: a notebook, a library card and a pair of ____", "key": "gloves", "ex": "Di dalam tas ada sarung tangan buatan ibunya. Ponsel dan uang ada di mantel.", "ev": "There was a notebook, my library card and a pair of gloves" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Where was Lucy sitting on the bus?", "options": [["A", "upstairs"], ["B", "near the driver"], ["C", "at the back"]], "key": "C", "ex": "Lantai atas penuh dan kursi di belakang sopir ia berikan kepada seorang kakek, jadi ia duduk di bagian belakang.", "ev": "So I went right to the back, downstairs" },
+            { "q": "How long does the office keep lost bags?", "options": [["A", "two days"], ["B", "one month"], ["C", "three months"]], "key": "B", "ex": "Dulu tiga bulan, sekarang satu bulan. Dua hari hanya untuk makanan.", "ev": "so now it's one month" },
+            { "q": "What must Lucy bring when she collects the bag?", "options": [["A", "something that shows her address"], ["B", "her bus ticket"], ["C", "some money"]], "key": "A", "ex": "Ia harus membawa sesuatu yang memuat nama dan alamat. Pengambilan gratis dan tiket bus tidak diperlukan.", "ev": "you must bring something with your name and address on it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The New Sports Centre",
+      "topic": "cities-housing",
+      "voices": { "Manager": "m" },
+      "script": [
+        ["Manager", "Good evening, everybody, and thank you for coming. I'm Mark Dale, the manager of the new Parkway Sports Centre. We're nearly ready to open, and tonight I'd like to tell you what you'll find here."],
+        ["Manager", "First, the important date. We planned to open at the end of August, but the builders needed one more week. So the doors will open on Saturday, the sixth of September, at nine in the morning. I hope to see many of you there. Some older people in this room will remember this building very well. It was a shoe factory for almost sixty years, and then it was empty for a long time. We've kept the old brick walls and the big windows, but everything inside is new."],
+        ["Manager", "To say thank you to our neighbours, we have a present for you. During the first week, you can use the gym free of charge. Just bring a letter that shows you live in this area. For the pool and the classes, you'll have to pay the normal price."],
+        ["Manager", "So let me tell you about prices. For adults, one swim is four pounds fifty. For children and students it's three pounds. If you'd like to play tennis or badminton, you need to book a court. In our old centre people had to phone us, and the line was always busy. Now you can do it with our app. It's free, and you can see at once which times are available. And one rule about the pool. Children under ten must have an adult in the water with them. In the old centre the age was eight, but we want to be extra careful, because this pool is bigger."],
+        ["Manager", "I'm very proud of that pool. It isn't the longest one in the city, and it isn't the warmest either. But it has something you won't find anywhere else near here. The floor can move up and down. In the morning, when we have classes for small children, the water is less than one metre deep. In the evening, for good swimmers, we can make it two metres deep. It only takes a few minutes."],
+        ["Manager", "Next to the pool is our climbing wall. It's twelve metres high, and we have easy parts for beginners. People often ask me what they need to bring. Well, we give you a hat and special shoes when you arrive, so don't buy those. Just wear trousers that are long and comfortable. Short ones aren't a good idea, because you can easily hurt your knees on the wall."],
+        ["Manager", "I'm afraid not everything will be ready in September. The dance room is finished, and the café will be open from the first day, with hot food and good coffee. But outside, behind the building, we're making a running track, and that needs dry weather. We hope to open it in the spring."],
+        ["Manager", "Finally, how can you get here? Our car park is quite small. It has only forty spaces, and we'd like to keep those for people who can't walk far. There's no bus to the door yet, although we've asked for one. But if you drive, you can leave your car at the train station. It's free after five o'clock and at weekends, and it's only a five-minute walk along the river. Please don't park in the streets near the centre, because the people who live there need those places. And of course, there's plenty of room for bicycles."],
+        ["Manager", "Now, would anyone like to ask a question? After that, I'll take you round the building in two groups."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Parkway Sports Centre",
+          "limit": 2,
+          "items": [
+            { "q": "Opening date: Saturday ____ September", "key": "6", "alt": ["6th", "sixth", "the sixth", "the 6th"], "ex": "Rencana awal akhir Agustus mundur seminggu, sehingga dibuka Sabtu, 6 September.", "ev": "the doors will open on Saturday, the sixth of September" },
+            { "q": "In the past, the building was a shoe ____.", "key": "factory", "ex": "Gedung itu dahulu pabrik sepatu selama hampir enam puluh tahun.", "ev": "It was a shoe factory for almost sixty years" },
+            { "q": "Free for neighbours in the first week: the ____", "key": "gym", "ex": "Hanya gym yang gratis pada minggu pertama; kolam dan kelas tetap membayar.", "ev": "During the first week, you can use the gym free of charge" },
+            { "q": "Price of one swim for an adult: £____", "key": "4.50", "alt": ["4.5", "four fifty"], "ex": "Harga dewasa 4,50 pound; 3 pound untuk anak dan mahasiswa.", "ev": "For adults, one swim is four pounds fifty" },
+            { "q": "To book a tennis court, use the ____.", "key": "app", "ex": "Dulu lewat telepon, sekarang pemesanan dilakukan dengan aplikasi.", "ev": "Now you can do it with our app" },
+            { "q": "In the pool, children under ____ must be with an adult.", "key": "10", "alt": ["ten"], "ex": "Batas usianya sekarang sepuluh tahun; delapan adalah aturan di pusat olahraga lama.", "ev": "Children under ten must have an adult in the water with them" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What is special about the swimming pool?", "options": [["A", "The floor can move."], ["B", "The water is very warm."], ["C", "It is the longest pool in the city."]], "key": "A", "ex": "Lantai kolam dapat naik dan turun. Manajer mengatakan kolam itu bukan yang terpanjang maupun yang terhangat.", "ev": "The floor can move up and down" },
+            { "q": "What should people wear for the climbing wall?", "options": [["A", "a hat"], ["B", "special shoes"], ["C", "long trousers"]], "key": "C", "ex": "Topi dan sepatu khusus disediakan; pengunjung cukup memakai celana panjang yang nyaman.", "ev": "Just wear trousers that are long and comfortable" },
+            { "q": "Which part of the centre will open later?", "options": [["A", "the dance room"], ["B", "the running track"], ["C", "the café"]], "key": "B", "ex": "Lintasan lari baru dibuka pada musim semi. Ruang tari selesai dan kafe buka sejak hari pertama.", "ev": "we're making a running track, and that needs dry weather" },
+            { "q": "Where does the manager want most drivers to park?", "options": [["A", "at the sports centre"], ["B", "in the streets nearby"], ["C", "at the train station"]], "key": "C", "ex": "Tempat parkir pusat olahraga disimpan untuk orang yang sulit berjalan jauh, dan jalan sekitar dilarang, jadi pilihannya stasiun kereta.", "ev": "But if you drive, you can leave your car at the train station" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Survey about Breakfast",
+      "topic": "academic-discussion",
+      "voices": { "Dr Cole": "f", "Ben": "m", "Priya": "f" },
+      "script": [
+        ["Dr Cole", "Come in, Ben. Hello, Priya. Have a seat. So, you're doing a survey about what students have for breakfast. Did you bring your questions?"],
+        ["Priya", "Yes, here they are, Dr Cole. There are only five, because we think people will be in a hurry."],
+        ["Dr Cole", "That's sensible. Let's look at them one by one. The first is about age. You ask, 'How old are you?'"],
+        ["Ben", "Is that a problem? It's a very short question."],
+        ["Dr Cole", "Well, some people don't like to give their exact age. It's better to use groups, such as eighteen to twenty-one, and so on."],
+        ["Priya", "That's a good idea. We'll write it again in that way."],
+        ["Dr Cole", "The next one is about the time when people get up. Why do you want to know that?"],
+        ["Ben", "We thought it would be interesting."],
+        ["Dr Cole", "It may be interesting, but how will it help you? Your topic is food."],
+        ["Priya", "You're right. It doesn't tell us anything about breakfast. Let's take that one out, Ben."],
+        ["Ben", "Yes, fine. Then the third question is what people usually eat. We've given them a list, and they can tick more than one thing."],
+        ["Dr Cole", "I like this one very much. The list is clear, and there's a space for other answers. Don't do anything to it."],
+        ["Priya", "Great! And the fourth one is about money. We ask, 'Is your breakfast expensive?'"],
+        ["Dr Cole", "Mm. What's expensive for you may be cheap for another person."],
+        ["Ben", "Oh, I see. So we could ask how much they spend on breakfast in a week."],
+        ["Dr Cole", "Exactly. Then you'll get a number that you can use. And the last question?"],
+        ["Priya", "That's for people who don't have breakfast. We ask them why. I wasn't sure about it. I thought it was perhaps too personal."],
+        ["Dr Cole", "Not at all. You may learn more from that than from any other question. Leave it just as it is."],
+        ["Ben", "Good. I wanted to have that one."],
+        ["Dr Cole", "Now, where are you going to ask people? I hope you're not planning to do it in the student café."],
+        ["Ben", "That was our plan, actually. There are always lots of people there."],
+        ["Dr Cole", "Yes, but most of them are there because they want to eat. You'll miss the ones who never have breakfast."],
+        ["Priya", "Then what about the library? All kinds of students go there. We could send emails, too, but people don't often answer them."],
+        ["Ben", "The library's fine. When shall we go? I'm free on Monday and Tuesday."],
+        ["Priya", "I've got classes all day on Monday, and on Tuesday I work in the shop. Could you do Wednesday, after lunch?"],
+        ["Ben", "I've got football at five, but before that I'm free. OK, Wednesday."],
+        ["Dr Cole", "And how many people do you need?"],
+        ["Ben", "Last year's group asked a hundred, but there were four of them."],
+        ["Dr Cole", "You don't need so many. If each of you asks thirty people, that's sixty answers. That's enough for a small project."],
+        ["Priya", "That sounds possible. How do you feel about it, Ben?"],
+        ["Ben", "To be honest, I'm a bit nervous. I'm happy to make the charts, and I quite enjoy writing reports. But I find it hard to speak to people I don't know."],
+        ["Priya", "Don't worry. We'll stand together at the beginning, and I'll start."],
+        ["Dr Cole", "It gets easier after the first two or three. Now, I'd like to see you again next Monday. By then you won't have any results, of course, and you don't need to start the report. But please try the new questions on a few friends. If they don't understand something, you can still change it."],
+        ["Ben", "OK, I'll ask the people in my flat this evening."],
+        ["Priya", "And I'll ask my sister. Thank you, Dr Cole. That was really helpful."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students decide to do with each of the following survey questions? Write the correct letter, A, B or C. You may use any letter more than once.",
+          "options": [
+            ["A", "They will keep it without any changes."],
+            ["B", "They will ask it in a different way."],
+            ["C", "They will remove it from the survey."]
+          ],
+          "items": [
+            { "q": "the question about age", "key": "B", "ex": "Usia akan ditanyakan dalam bentuk kelompok, bukan umur pasti, jadi pertanyaannya ditulis ulang.", "ev": "We'll write it again in that way" },
+            { "q": "the question about the time when people get up", "key": "C", "ex": "Pertanyaan ini tidak berhubungan dengan sarapan sehingga dihapus.", "ev": "Let's take that one out, Ben" },
+            { "q": "the question about types of food", "key": "A", "ex": "Dr Cole sangat menyukai pertanyaan ini dan meminta mereka tidak mengubahnya.", "ev": "Don't do anything to it" },
+            { "q": "the question about money", "key": "B", "ex": "Kata 'expensive' berbeda bagi tiap orang, jadi pertanyaannya diganti menjadi berapa pengeluaran per minggu.", "ev": "So we could ask how much they spend on breakfast in a week" },
+            { "q": "the question about not eating breakfast", "key": "A", "ex": "Priya sempat ragu, tetapi Dr Cole meminta pertanyaan itu dibiarkan apa adanya.", "ev": "Leave it just as it is" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Where will Ben and Priya ask people their questions?", "options": [["A", "in the student café"], ["B", "in the library"], ["C", "by email"]], "key": "B", "ex": "Kafe ditolak karena pengunjungnya memang ingin makan, dan email jarang dibalas; mereka memilih perpustakaan.", "ev": "The library's fine" },
+            { "q": "On which day will they do the survey?", "options": [["A", "Monday"], ["B", "Tuesday"], ["C", "Wednesday"]], "key": "C", "ex": "Priya tidak bisa pada Senin dan Selasa, jadi mereka sepakat hari Rabu setelah makan siang.", "ev": "I'm free. OK, Wednesday" },
+            { "q": "How many people will they ask in total?", "options": [["A", "30"], ["B", "60"], ["C", "100"]], "key": "B", "ex": "Masing-masing bertanya kepada 30 orang, sehingga totalnya 60. Seratus adalah jumlah kelompok tahun lalu.", "ev": "If each of you asks thirty people, that's sixty answers" },
+            { "q": "What does Ben find difficult?", "options": [["A", "talking to strangers"], ["B", "making charts"], ["C", "writing reports"]], "key": "A", "ex": "Ben sulit berbicara dengan orang yang tidak dikenal; ia justru senang membuat grafik dan menulis laporan.", "ev": "But I find it hard to speak to people I don't know" },
+            { "q": "What must the students do before the next meeting?", "options": [["A", "start writing the report"], ["B", "collect their results"], ["C", "test the questions on people they know"]], "key": "C", "ex": "Dr Cole meminta mereka mencoba pertanyaan baru kepada beberapa teman; hasil dan laporan belum diperlukan.", "ev": "But please try the new questions on a few friends" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Honey Bees Talk to Each Other",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. Today I'm going to talk about honey bees, and about one question. How does a bee tell the other bees where to find food? Bees can't speak, of course, but they do have several ways to send a message."],
+        ["Lecturer", "Let's start with the most famous one, which is dancing. For a long time, people who kept bees had seen them moving in a strange way inside the hive, but nobody understood it. Then, in the first half of the twentieth century, an Austrian scientist called Karl von Frisch began to study it. He needed to know which bee was which, so he put small spots of paint on their backs, in different colours. Then he placed dishes of sugar water outside and watched which bees went to them. In the end he won a Nobel Prize for this work."],
+        ["Lecturer", "So what did he see? When a bee finds good food a long way from home, it flies back and does a dance on the wall of the hive. First it runs forward in a straight line and shakes its body from side to side. Then it turns right and goes back to the start. It runs forward again, and this time it turns left. So the whole dance looks like the number eight."],
+        ["Lecturer", "The straight part in the middle is the part that carries the message, and it gives two pieces of information. The first is the direction. If the bee runs straight up the wall, it means, 'Fly towards the sun.' If it runs a little to the right, it means, 'Fly a little to the right of the sun.' The second piece of information is the distance. When the food is near, the straight run is very short. When it is far away, the run takes longer. One second means about one kilometre."],
+        ["Lecturer", "Now, there's a problem here. All of this happens inside the hive, and it is completely dark in there. So the other bees can't really watch the dance as we would. Instead, they stand very close to the dancer. They touch it and they feel its movements. From time to time, the dancer also stops and gives them a little of the food that it has brought back. In this way, the others learn how the flower tastes and smells, and they know what to look for when they arrive."],
+        ["Lecturer", "Smell is the second important way to send a message. If a bee is in danger, it produces a special smell that calls other bees to help it. For people, this smell is quite pleasant. It's similar to bananas. That's why some beekeepers never eat a banana before they open a hive! The queen bee has her own smell too. The bees pass it to each other all day, and it tells them that she is alive. If she dies, the smell disappears, and within a few hours the whole hive knows about it."],
+        ["Lecturer", "Bees also use sound and touch. Let me give you one example. Sometimes a bee comes home from a flower where it met something dangerous, perhaps a spider. Then it sees another bee that is dancing for the same flower. What does it do? It goes up to the dancer, makes a short sound and hits it with its head. That means, 'Stop! Don't send anyone there.' And the dancer often stops."],
+        ["Lecturer", "Finally, bees don't dance only for food. In spring, when a hive becomes too full, thousands of bees leave together. They wait on a tree while a few hundred of them look for a new home. Each one comes back and dances for the place that it has found. At first there are many different dances, but slowly the bees agree, and then they all fly off together. So you could say that bees were having meetings long before we did. Next week we'll look at ants, and at how they find their way."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "The dance of the honey bee",
+          "limit": 1,
+          "items": [
+            { "q": "Von Frisch marked the bees with spots of ____.", "key": "paint", "ex": "Von Frisch memberi titik cat berwarna di punggung lebah agar bisa membedakannya.", "ev": "so he put small spots of paint on their backs" },
+            { "q": "The bee's dance has the shape of the number ____.", "key": "eight", "alt": ["8"], "ex": "Lebah berbelok kanan lalu kiri bergantian, sehingga bentuk tariannya seperti angka delapan.", "ev": "So the whole dance looks like the number eight" },
+            { "q": "The straight run shows the direction of the food from the position of the ____.", "key": "sun", "ex": "Arah lari di dinding sarang menunjukkan arah terbang terhadap matahari.", "ev": "it means, 'Fly towards the sun.'" },
+            { "q": "The length of the run shows the ____ to the food.", "key": "distance", "ex": "Informasi kedua adalah jarak: semakin jauh makanan, semakin lama larinya.", "ev": "The second piece of information is the distance" },
+            { "q": "The other bees feel the dance because the hive is ____.", "key": "dark", "ex": "Di dalam sarang gelap total, jadi lebah lain meraba gerakan penari, bukan melihatnya.", "ev": "it is completely dark in there" },
+            { "q": "Sometimes the dancer gives the others some ____.", "key": "food", "ex": "Penari sesekali berhenti dan memberikan sedikit makanan yang dibawanya.", "ev": "gives them a little of the food that it has brought back" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+          "heading": "Other ways to send a message",
+          "limit": 1,
+          "items": [
+            { "q": "When a bee is in danger, it makes a smell that is like the smell of ____.", "key": "bananas", "alt": ["banana"], "ex": "Bau tanda bahaya lebah mirip bau pisang.", "ev": "It's similar to bananas" },
+            { "q": "The smell of the queen lets the other bees know that she is ____.", "key": "alive", "ex": "Bau ratu memberi tahu lebah lain bahwa ia masih hidup; bila mati, baunya hilang.", "ev": "it tells them that she is alive" },
+            { "q": "To stop a dance, a bee makes a sound and hits the dancer with its ____.", "key": "head", "ex": "Lebah yang memberi peringatan mengeluarkan bunyi pendek dan membentur penari dengan kepalanya.", "ev": "makes a short sound and hits it with its head" },
+            { "q": "In spring, bees may also dance to help the group choose a new ____.", "key": "home", "ex": "Saat sarang terlalu penuh, lebah menari untuk menunjukkan calon tempat tinggal baru.", "ev": "a few hundred of them look for a new home" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Story of Tea",
+      "topic": "society-culture",
+      "paragraphs": [
+        "After water, tea is the most popular drink in the world. Its story begins in China. According to an old Chinese tale, an emperor was sitting under a tree almost five thousand years ago while his servant boiled some water. The wind blew a few leaves into the pot, the emperor tasted the drink, and he liked it. It is a charming story, but historians do not think that it really happened. They do agree, however, that people in the south-west of China were the first to use the tea plant.",
+        "In the beginning, tea was a medicine. People boiled the fresh leaves and drank the bitter liquid when they felt ill or tired. Slowly they began to enjoy the taste, and by the eighth century tea was a normal part of life in China. A writer called Lu Yu even wrote a whole book about it. In the book, he explained how to grow tea, which water to use and how to serve it. At that time, the leaves were often pressed into hard blocks, because these were easy to carry on long journeys. The blocks were so valuable that in some areas people used them as money.",
+        "Tea soon travelled to Japan. Buddhist monks who had studied in China took it home with them. The monks had to sit quietly for many hours, and they found that tea helped them to stay awake. In Japan, the leaves were made into a fine green powder and mixed with hot water in a bowl. Later, making and serving this tea became an art with many careful rules. Visitors to Japan can still see it today, and students of the art may practise for years.",
+        "Europe did not know tea until much later. Dutch ships brought the first boxes at the beginning of the seventeenth century, and it cost so much that only the richest people could buy it. In Britain, it became fashionable because of a royal wedding. In 1662, King Charles the Second married Catherine, a princess from Portugal, where tea was already popular at court. She continued to drink it in her new home, and other ladies wanted to do the same. Wealthy families kept their tea in locked boxes, and the lady of the house carried the key, so that the servants could not take any.",
+        "The British government saw a chance to make money and put a high tax on tea. The result was not what it had wanted. Many people began to buy tea that was brought into the country in secret. Small boats arrived on quiet beaches at night, and whole villages helped to hide the boxes. Some sellers also mixed the tea with the leaves of other plants so that they could earn more. In 1784, the government finally cut the tax. Legal tea became cheap, and the secret trade ended almost at once.",
+        "In the nineteenth century, nearly all of Britain's tea still came from China, and the British did not like to depend on one country. They looked for another place to grow it. In the north-east of India they learned that tea plants were already growing wild in the forests of Assam, and local people had used them for a long time. Large tea farms were started there and, later, in Sri Lanka. Meanwhile, the journey from Asia became faster. Special ships with many sails raced each other to London every year, because the first tea of the season was sold at the best price. As tea became cheaper, workers drank it too, usually with milk and sugar.",
+        "The tea bag is much younger. It is said that an American tea seller invented it without meaning to. Around 1908, he sent small amounts of tea to his customers in little bags made of silk. He expected them to open the bags, but some people put the whole thing into the pot by mistake. They found it very easy to use, and they asked for more. Today most tea bags are made of paper, and in many countries people use them every day. Lovers of fine tea may not approve, but the tea bag shows that this very old drink can still change with the times."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Historians believe that the story about the emperor is true.", "key": "FALSE", "ex": "Para sejarawan tidak menganggap kisah itu benar-benar terjadi.", "ev": "historians do not think that it really happened" },
+            { "q": "Lu Yu wrote several books about food and drink.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut satu buku Lu Yu tentang teh; karya lain tidak dibahas.", "ev": "A writer called Lu Yu even wrote a whole book about it" },
+            { "q": "In some places, people could pay for things with blocks of tea.", "key": "TRUE", "ex": "Balok teh begitu berharga sehingga di beberapa daerah dipakai sebagai uang.", "ev": "in some areas people used them as money" },
+            { "q": "Tea helped Japanese monks not to fall asleep.", "key": "TRUE", "ex": "Biksu harus duduk tenang berjam-jam dan teh membantu mereka tetap terjaga.", "ev": "they found that tea helped them to stay awake" },
+            { "q": "When tea first arrived in Europe, most people could buy it.", "key": "FALSE", "ex": "Harganya sangat mahal sehingga hanya orang terkaya yang mampu membelinya.", "ev": "it cost so much that only the richest people could buy it" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+          "limit": 3,
+          "items": [
+            { "q": "Which country did the wife of Charles the Second come from?", "key": "Portugal", "ex": "Catherine adalah putri dari Portugal, tempat teh sudah populer di istana.", "ev": "King Charles the Second married Catherine, a princess from Portugal" },
+            { "q": "What did rich families keep their tea in?", "key": "locked boxes", "alt": ["boxes", "in locked boxes", "a locked box"], "ex": "Keluarga kaya menyimpan teh dalam kotak terkunci agar tidak diambil pelayan.", "ev": "Wealthy families kept their tea in locked boxes" },
+            { "q": "When did boats with secret tea arrive on the beaches?", "key": "at night", "alt": ["night"], "ex": "Perahu kecil datang ke pantai yang sepi pada malam hari.", "ev": "Small boats arrived on quiet beaches at night" },
+            { "q": "In which year did tea become cheaper because of a lower tax?", "key": "1784", "alt": ["in 1784"], "ex": "Pemerintah menurunkan pajak teh pada 1784 sehingga teh legal menjadi murah.", "ev": "In 1784, the government finally cut the tax" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+          "limit": 1,
+          "items": [
+            { "q": "In Assam, tea was already growing wild in the ____.", "key": "forests", "ex": "Tanaman teh sudah tumbuh liar di hutan Assam sebelum perkebunan dibuka.", "ev": "tea plants were already growing wild in the forests of Assam" },
+            { "q": "Fast ships raced to reach ____ with the first tea of the season.", "key": "London", "ex": "Kapal-kapal layar berlomba ke London karena teh pertama musim itu dijual paling mahal.", "ev": "Special ships with many sails raced each other to London every year" },
+            { "q": "The first tea bags were made of ____.", "key": "silk", "ex": "Kantong teh pertama terbuat dari sutra; kertas adalah bahan masa kini.", "ev": "in little bags made of silk" },
+            { "q": "Some customers put the whole bag in the pot by ____.", "key": "mistake", "ex": "Penjual berharap kantongnya dibuka, tetapi sebagian pelanggan keliru memasukkan seluruh kantong.", "ev": "some people put the whole thing into the pot by mistake" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lights at the Edge of the Sea",
+      "topic": "travel-tourism",
+      "paragraphs": [
+        "The most famous lighthouse of the ancient world stood at Alexandria, on the coast of Egypt. It was finished in about 280 BC, and it was probably more than a hundred metres high. A large fire burned at the top to guide ships into the harbour. Travellers wrote about it with great admiration for more than a thousand years, until several earthquakes destroyed it. It stood on a small island called Pharos, and this name has lived much longer than the building. In French, Spanish and Italian, the word for 'lighthouse' still comes from it.",
+        "For many centuries after that, most sailors had nothing so grand to help them. On some coasts, people simply lit a fire of wood or coal on a hill or on top of a tower. These fires were better than nothing, but they had serious problems. They needed a huge amount of fuel, and somebody had to look after them all night. Strong wind made them burn too fast, and heavy rain could put them out. As a result, the light was often missing in bad weather, which was exactly when ships needed it most.",
+        "Some of the greatest dangers were not on the coast at all, but far out at sea. The Eddystone Rocks, about twenty kilometres from the English port of Plymouth, had destroyed many ships. Few people believed that a lighthouse could be built there, because the waves covered the rocks almost every day. Henry Winstanley, a businessman who had lost two ships of his own, decided to try. His lighthouse, which was made mostly of wood, was first lit in 1698. Winstanley was so sure of his work that he hoped to be inside it during the worst storm in history. In November 1703, he got his wish. The storm took away the lighthouse and everyone in it.",
+        "About fifty years later, after a second lighthouse had burned down, an engineer called John Smeaton was asked to build a new one in the same place. He thought about the shape of an oak tree, which is wide at the bottom and becomes narrower as it goes up, and which can stand for hundreds of years in the wind. He gave his lighthouse the same shape. The heavy stones were cut so that they fitted together like the pieces of a puzzle, and Smeaton used a special material between them that became hard even under water. His lighthouse was finished in 1759 and stood for more than a hundred and twenty years. In the end, it was not the building that failed. The rock below it was slowly being worn away by the sea, so a new lighthouse was built beside it.",
+        "A strong tower is of little use if its light is weak. For a long time, lamps were not bright enough to be seen from far away, because most of their light was lost in the sky. In the 1820s, a French scientist, Augustin Fresnel, solved this problem. He designed a special glass lens, made of many rings, which collected the light and sent it out in one strong line. The same small lamp could now be seen more than thirty kilometres away. The lens could also turn, so the light seemed to go on and off. Each lighthouse was given its own pattern of flashes. A captain could count the seconds between them, look in a book, and know exactly where he was.",
+        "Somebody still had to keep the lamp burning, and this was the job of the lighthouse keeper. On a rock far from land, three men usually lived together for weeks at a time. They cleaned the glass, carried oil up the stairs, wrote down the weather and took turns to stay awake at night. In winter, the sea could be too rough for any boat to bring them food or take them home. Sometimes keepers and their families saved lives in other ways. In 1838, Grace Darling, a keeper's daughter, went out with her father in a small boat during a terrible storm, and together they rescued people from a broken ship. Newspapers told her story all over the country.",
+        "Today the keepers have gone. Electric lamps and computers can do the work without them, and in Britain the last keeper went home in 1998. Most ships now find their way with the help of satellites, so some people ask if we still need lighthouses. Many sailors say yes, because machines on a ship can fail, and a light on the coast never needs a password. Other lighthouses have found a new life on land. Some have become museums or small hotels, where visitors can sleep in a round room and listen to the waves. The buildings were made to keep people away from the rocks, but now they bring them closer."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information?",
+          "options": [
+            ["A", "Paragraph A"],
+            ["B", "Paragraph B"],
+            ["C", "Paragraph C"],
+            ["D", "Paragraph D"],
+            ["E", "Paragraph E"],
+            ["F", "Paragraph F"],
+            ["G", "Paragraph G"]
+          ],
+          "items": [
+            { "q": "a list of the jobs that people did inside a lighthouse", "key": "F", "ex": "Paragraf F menyebut tugas penjaga: membersihkan kaca, membawa minyak, mencatat cuaca, dan berjaga malam.", "ev": "They cleaned the glass, carried oil up the stairs, wrote down the weather" },
+            { "q": "how a ship's captain could recognise a lighthouse", "key": "E", "ex": "Setiap mercusuar punya pola kedipan sendiri sehingga kapten tahu posisinya.", "ev": "Each lighthouse was given its own pattern of flashes" },
+            { "q": "examples of how old lighthouses are used now", "key": "G", "ex": "Paragraf G menyebut mercusuar yang menjadi museum atau hotel kecil.", "ev": "Some have become museums or small hotels" },
+            { "q": "why early lights often did not work when they were most needed", "key": "B", "ex": "Api terbuka bisa padam karena hujan dan angin, padahal saat itulah kapal paling membutuhkannya.", "ev": "the light was often missing in bad weather" },
+            { "q": "where the word for 'lighthouse' in some languages comes from", "key": "A", "ex": "Kata mercusuar dalam bahasa Prancis, Spanyol, dan Italia berasal dari nama pulau Pharos.", "ev": "In French, Spanish and Italian, the word for 'lighthouse' still comes from it" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of people below. Match each statement with the correct person, A, B, C or D.",
+          "options": [
+            ["A", "Henry Winstanley"],
+            ["B", "John Smeaton"],
+            ["C", "Augustin Fresnel"],
+            ["D", "Grace Darling"]
+          ],
+          "items": [
+            { "q": "This person got an idea from something in nature.", "key": "B", "ex": "Smeaton meniru bentuk pohon ek untuk mercusuarnya.", "ev": "He thought about the shape of an oak tree" },
+            { "q": "This person died when a lighthouse was destroyed.", "key": "A", "ex": "Winstanley berada di dalam mercusuarnya ketika badai 1703 menghancurkannya.", "ev": "The storm took away the lighthouse and everyone in it" },
+            { "q": "This person helped to save people from a ship.", "key": "D", "ex": "Grace Darling dan ayahnya menyelamatkan orang dari kapal yang pecah.", "ev": "together they rescued people from a broken ship" },
+            { "q": "This person found a way to make a light travel further.", "key": "C", "ex": "Lensa Fresnel mengumpulkan cahaya sehingga lampu yang sama terlihat lebih dari 30 km.", "ev": "The same small lamp could now be seen more than thirty kilometres away" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Two lighthouses on the Eddystone Rocks",
+          "limit": 1,
+          "items": [
+            { "q": "The lighthouse of 1698 was built mainly from ____, and a storm destroyed it five years later.", "key": "wood", "ex": "Mercusuar Winstanley sebagian besar terbuat dari kayu.", "ev": "His lighthouse, which was made mostly of wood" },
+            { "q": "Smeaton's lighthouse was wide at the ____, like an oak tree.", "key": "bottom", "ex": "Seperti pohon ek, mercusuar Smeaton lebar di bagian bawah dan menyempit ke atas.", "ev": "which is wide at the bottom and becomes narrower as it goes up" },
+            { "q": "It was made of heavy ____ that fitted together very well.", "key": "stones", "ex": "Batu-batu berat dipotong agar saling mengunci seperti kepingan puzzle.", "ev": "The heavy stones were cut so that they fitted together" },
+            { "q": "Later it had to be replaced, because the sea was damaging the ____ under it.", "key": "rock", "ex": "Bangunannya tetap kuat, tetapi batu karang di bawahnya terkikis laut.", "ev": "The rock below it was slowly being worn away by the sea" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Is Learning Music Good for You?",
+      "topic": "education",
+      "paragraphs": [
+        "Every week, thousands of children carry a violin or a guitar to a lesson after school. Some of them love it, and some would prefer to be at home. Their parents often pay a lot of money for these lessons, and many of them hope for more than a few nice songs. They have read somewhere that music makes children cleverer. Is this true? The answer is not simple, but I think that it is worth knowing.",
+        "The idea became popular in the 1990s. In one study, a small group of university students listened to ten minutes of Mozart and then did a test with paper shapes. They did a little better than students who had sat in silence. The effect disappeared after about a quarter of an hour, and nobody had tested any children. But newspapers loved the story, and soon shops were selling Mozart recordings for babies. Later studies found that other pleasant things, such as a good story, could have the same effect. People do slightly better in a test when they feel awake and happy. That is all.",
+        "Learning to play an instrument is quite different from sitting and listening to one. It takes years, and it seems to change the way we hear. Musicians notice very small differences between sounds. In a noisy room, many of them can follow a conversation better than other people of the same age. This may also be useful for young children who are learning to read, because reading begins with the sounds of the language. A child who can hear the difference between 'ship' and 'sheep' will find it easier to write them.",
+        "What about results at school? Children who have music lessons often get better marks than children who do not. At first, this looks like a wonderful advertisement for music teachers. But we should be careful. Families who can pay for lessons usually have more money, more books and more time to help with homework. Perhaps these things explain the good marks. To find out, some researchers have chosen children by chance, given lessons to half of them, and compared the two groups. The difference was then very small, and sometimes there was no difference at all.",
+        "Does this mean that music lessons are a waste of time? Not in my opinion. Think about what really happens when a child learns a new piece. On Monday it sounds terrible. The child plays the difficult part slowly, makes mistakes, and tries again the next day. Two weeks later, the family is listening with a smile. Few other activities show so clearly that something hard becomes easy if you work at it a little every day. For me, this lesson is worth more than any other result of learning music, and it lasts for life.",
+        "Music is also something that we do together. In a school orchestra, thirty children must listen to each other, wait for the right moment and play at the same speed. Nobody can win, and nobody can do it alone. This has an effect even on very small children. In one experiment, an adult moved up and down in time to music with some babies, and out of time with others. Afterwards, the adult dropped something on the floor. The babies who had moved in time with the adult were more likely to pick it up and give it back. I have also seen shy children make their first real friends in a band.",
+        "Many adults tell me that they would love to play, but that it is too late for them. I do not agree. It is true that children learn some things faster, and their fingers move more easily. But adults know why they are learning, and nobody has to tell them to practise. My neighbour bought her first piano when she was sixty-eight. She will never play in a concert hall, and progress was slow in the first year. Now she plays for half an hour every evening, and she says that it is the best part of her day.",
+        "So, should children learn music because it makes them better at mathematics? I think that this is the wrong question. Nobody asks if football improves your spelling. We let children play football because it is fun and because it is part of our culture. The same is true of music. When schools need to save money, music is often the first subject to go, and I believe that this is a serious mistake. Every child should have the chance to try it, not only those whose parents can pay. And if your son wants to play the drums when you were hoping for the piano, let him. He will practise more, even if you enjoy it less."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Choose the correct heading for paragraphs B–G from the list of headings below.",
+          "options": [
+            ["i", "It is never too late to start"],
+            ["ii", "A small study that became big news"],
+            ["iii", "The best age for a first concert"],
+            ["iv", "Learning to work step by step"],
+            ["v", "Music and the skill of listening"],
+            ["vi", "Doing something as a group"],
+            ["vii", "Is music really the reason for good marks?"],
+            ["viii", "How to choose a good music teacher"]
+          ],
+          "items": [
+            { "q": "Paragraph B", "key": "ii", "ex": "Sebuah penelitian kecil tentang Mozart dibesar-besarkan oleh koran dan toko.", "ev": "But newspapers loved the story, and soon shops were selling Mozart recordings for babies" },
+            { "q": "Paragraph C", "key": "v", "ex": "Paragraf C membahas bagaimana belajar alat musik mengubah kemampuan mendengar.", "ev": "it seems to change the way we hear" },
+            { "q": "Paragraph D", "key": "vii", "ex": "Paragraf D mempertanyakan apakah nilai bagus disebabkan musik atau keadaan keluarga.", "ev": "Perhaps these things explain the good marks" },
+            { "q": "Paragraph E", "key": "iv", "ex": "Inti paragraf E: hal sulit menjadi mudah bila dikerjakan sedikit demi sedikit setiap hari.", "ev": "something hard becomes easy if you work at it a little every day" },
+            { "q": "Paragraph F", "key": "vi", "ex": "Paragraf F membahas bermain musik bersama-sama dalam orkestra atau band.", "ev": "Music is also something that we do together" },
+            { "q": "Paragraph G", "key": "i", "ex": "Penulis menolak anggapan bahwa orang dewasa sudah terlambat belajar dan memberi contoh tetangganya.", "ev": "it is too late for them. I do not agree" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the writer say about the Mozart study in the 1990s?", "options": [["A", "It was done with babies."], ["B", "It was never reported in newspapers."], ["C", "The effect lasted for only a short time."], ["D", "The students in it knew a lot about music."]], "key": "C", "ex": "Efeknya hilang setelah sekitar 15 menit. Pesertanya mahasiswa, bukan bayi, dan koran justru menyukai ceritanya.", "ev": "The effect disappeared after about a quarter of an hour" },
+            { "q": "Why does the writer mention money, books and help with homework?", "options": [["A", "to give another possible reason for some children's good marks"], ["B", "to show that music lessons are too expensive"], ["C", "to explain why some children do not like music"], ["D", "to describe what music teachers need"]], "key": "A", "ex": "Hal-hal itu mungkin merupakan penyebab sebenarnya dari nilai yang baik, bukan les musik.", "ev": "Perhaps these things explain the good marks" },
+            { "q": "In the experiment with babies, what did some of the babies do?", "options": [["A", "They moved better when there was no music."], ["B", "They helped an adult who had dropped something."], ["C", "They dropped things on the floor to get attention."], ["D", "They became friends with the other babies."]], "key": "B", "ex": "Bayi yang bergerak seirama lebih sering mengambilkan benda yang dijatuhkan orang dewasa.", "ev": "were more likely to pick it up and give it back" },
+            { "q": "What do we learn about the writer's neighbour?", "options": [["A", "She learned very quickly at first."], ["B", "She started to play when she was a child."], ["C", "She hopes to play in a concert hall."], ["D", "She enjoys playing the piano every day."]], "key": "D", "ex": "Ia bermain setengah jam setiap malam dan menganggapnya bagian terbaik harinya. Kemajuannya di tahun pertama justru lambat.", "ev": "she plays for half an hour every evening, and she says that it is the best part of her day" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "The most valuable thing that children get from music is learning to work regularly.", "key": "YES", "ex": "Menurut penulis, pelajaran tentang bekerja sedikit setiap hari lebih berharga daripada hasil lain dari musik.", "ev": "For me, this lesson is worth more than any other result of learning music" },
+            { "q": "Children should play in a band before they join an orchestra.", "key": "NOT GIVEN", "ex": "Penulis menyebut orkestra dan band, tetapi tidak mengatakan mana yang harus lebih dulu.", "ev": "I have also seen shy children make their first real friends in a band" },
+            { "q": "Schools are right to cut music lessons when they have little money.", "key": "NO", "ex": "Penulis menyebut pemotongan pelajaran musik sebagai kesalahan serius.", "ev": "music is often the first subject to go, and I believe that this is a serious mistake" },
+            { "q": "Parents should let children choose their own instrument.", "key": "YES", "ex": "Jika anak ingin drum padahal orang tua berharap piano, penulis menyarankan membiarkannya.", "ev": "if your son wants to play the drums when you were hoping for the piano, let him" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Museum visitors in four cities",
+      "prompt": "The table below shows the number of people (in thousands) who visited museums in four cities in 2005, 2015 and 2025.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "table",
+        "title": "Museum visitors in four cities (thousands)",
+        "headers": ["City", "2005", "2015", "2025"],
+        "rows": [
+          ["Northport", "820", "950", "1,240"],
+          ["Easton", "610", "590", "560"],
+          ["Westbridge", "300", "480", "900"],
+          ["Southam", "450", "455", "460"]
+        ]
+      },
+      "sampleAnswer": "The table gives information about how many people went to museums in four cities in three different years: 2005, 2015 and 2025.\n\nOverall, Northport had the most museum visitors in every year, but Westbridge grew much faster than the other cities. Easton was the only city where the number fell, while the figure for Southam hardly changed.\n\nIn 2005, 820,000 people visited museums in Northport. This number increased to 950,000 in 2015 and then reached 1.24 million in 2025. Westbridge started with the lowest figure, at only 300,000. However, its total rose to 480,000 ten years later and almost doubled to 900,000 by 2025. As a result, it moved from fourth place to second.\n\nThe other two cities did not show this kind of growth. Easton was in second place in 2005, with 610,000 visitors, but the figure dropped slowly to 590,000 and then to 560,000. In Southam, the number of visitors went up by only 5,000 in each period, from 450,000 to 460,000, so the city had the lowest total in 2025.",
+      "sampleNotes": "Task Achievement: overview menyoroti yang tertinggi, yang tumbuh tercepat, satu-satunya yang turun, dan yang stabil; satuan ribuan diubah dengan benar. Coherence & Cohesion: kota dikelompokkan menurut tren. Lexical Resource: almost doubled, hardly changed, moved from fourth place to second. Grammatical Range & Accuracy: past simple akurat, klausa relatif, dan preposisi angka (from, to, by, at) tepat."
+    },
+    "task2": {
+      "title": "Living in a big city",
+      "essayType": "Advantages and disadvantages",
+      "prompt": "More and more people are moving to big cities to live and work.\n\nWhat are the advantages and disadvantages of living in a big city?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Every year, many people leave small towns and villages and move to large cities. City life offers better jobs and services, but it can also be expensive and stressful. This essay will look at both sides.\n\nThe biggest advantage is work. Large companies, hospitals and universities are usually in cities, so there are more jobs and people can choose from many different careers. My cousin, for example, studied computer science, but there was no work for him in our home town. After he moved to the capital, he found a job in less than a month. Cities also have better public services. People can reach a good hospital quickly, travel by bus or train, and enjoy cinemas, museums and restaurants after work.\n\nHowever, there are some serious disadvantages. First of all, housing costs a lot of money. Many young workers spend a large part of their salary on a small flat, or they live far from the centre and travel for two hours a day. In addition, big cities are often noisy and polluted. Heavy traffic makes the air dirty, and this is bad for people's health, especially for children and the elderly. Finally, some people feel lonely in a city, although there are millions of others around them. In a village, neighbours usually know and help each other, but in a tall apartment building they may never speak.\n\nIn conclusion, living in a big city gives people more chances to work, study and enjoy themselves, but they pay for this with higher prices, pollution and sometimes loneliness. For young people who are starting a career, the advantages may be more important, while families may prefer a quieter place.",
+      "sampleNotes": "Task Response: kelebihan dan kekurangan dibahas seimbang, masing-masing dengan alasan dan contoh. Coherence & Cohesion: struktur empat paragraf yang mudah diikuti; penghubung (however, in addition, finally) dipakai tepat. Lexical Resource: kosakata topik kota yang sesuai (public services, housing, heavy traffic, polluted). Grammatical Range & Accuracy: kalimat kompleks dengan so, although, while, dan who; hampir tanpa kesalahan."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Work or studies", "questions": ["Do you work or are you a student?", "Why did you choose that job or subject?", "What do you usually do in the morning before work or class?", "What would you like to do in the future?"] },
+        { "topic": "Music", "questions": ["What kind of music do you like?", "When do you usually listen to music?", "Have you ever learned to play an instrument?", "Do you like singing?"] },
+        { "topic": "Tea and coffee", "questions": ["Do you prefer tea or coffee?", "Where do you usually drink it?", "Is tea popular in your country?", "Do you ever meet friends in a café?"] }
+      ],
+      "modelAnswer": "Q: Do you work or are you a student?\nI'm working at the moment. I'm an assistant in a small travel company, and I've been there for about a year. I answer emails, book tickets, that sort of thing. It's busy, but I like the people.\n\nQ: Have you ever learned to play an instrument?\nYes, but not for very long! When I was about ten, I had guitar lessons for a few months. My fingers hurt a lot and I didn't practise enough, so I stopped. I'm a bit sorry about that now, and I'd like to try again one day.\n\nQ: Is tea popular in your country?\nOh yes, very. People drink it at breakfast, after meals, and whenever a visitor comes. Most people have it with sugar. In my family, if you say no to a cup of tea, my grandmother thinks that you're ill!"
+    },
+    "part2": {
+      "promptText": "Describe a teacher that you remember well. You should say:",
+      "points": ["who the teacher was", "what subject he or she taught", "what the lessons were like", "and explain why you remember this teacher so well."],
+      "modelAnswer": "The teacher I'd like to talk about is Mrs Hana. She was my science teacher when I was about thirteen, at my old school. She was quite small and she had grey hair, and she always wore very bright scarves, so you could see her from the other side of the playground.\n\nBefore I was in her class, I didn't like science at all. I thought it was just a lot of long words that you had to learn for a test. But her lessons were completely different. She almost never began by saying, 'Open your books.' She began with a question. For example, one day she put an egg in a glass of water, and it went down to the bottom. Then she put the same egg in another glass, and it stayed at the top. She said, 'Tell me why,' and then she just waited. We had about ten different ideas, and most of them were wrong, but she listened to all of them. In the end we found out that there was a lot of salt in the second glass.\n\nThe reason I remember her so well is that she wasn't angry when somebody made a mistake. I was a shy student, and I was always afraid of giving the wrong answer. She used to say that a wrong answer was only the first half of a right one. After a few months, I was putting my hand up in every lesson.\n\nI didn't become a scientist, but I still ask a lot of questions, and I think that comes from her. I met her again last year, at the market, and she still remembered my name. She was wearing a yellow scarf, of course!"
+    },
+    "part3": {
+      "topic": "Teachers and education",
+      "questions": [
+        "What makes a good teacher?",
+        "Is it better for a teacher to be strict or friendly?",
+        "Do people in your country respect teachers as much as they did in the past?",
+        "Which subjects should every child learn at school?",
+        "Can computers do the job of a teacher one day?",
+        "Is it possible to learn well without going to school?"
+      ],
+      "modelAnswer": "Q: Is it better for a teacher to be strict or friendly?\nI think you need a bit of both. If a teacher is only friendly, some students won't do any work, because they know nothing will happen. But if a teacher is too strict, children are afraid to ask questions. The best teachers I had were kind, but they also had clear rules, and those rules were the same for everybody.\n\nQ: Can computers do the job of a teacher one day?\nPartly, maybe. A computer can explain grammar a hundred times and never get tired, and it can check your answers in a second. But I don't think it can see that a child is sad, or that he's just pretending to understand. A good teacher notices those things. So I'd say computers will help teachers a lot, but I hope they won't take their place, especially with young children."
+    }
+  }
+}

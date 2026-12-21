@@ -1,0 +1,141 @@
+{
+  "pelajaran": 25,
+  "soalDiperiksa": 175,
+  "soalBaru": 75,
+  "klasifikasi": {
+    "benar": 158,
+    "salah": 0,
+    "ambigu": 11,
+    "tidakRelevan": 0,
+    "pembahasanKurang": 3,
+    "butuhReferensi": 3
+  },
+  "temuan": [
+    {
+      "kode": "C1-GRAM-001-Q3",
+      "jenis": "ambigu",
+      "masalah": "Urutan normal tanpa inversion juga perbaikan yang sah.",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "C1-GRAM-002-Q3",
+      "jenis": "pembahasanKurang",
+      "masalah": "Pembahasan menyebut \"kenaikan sewa\" sebagai subjek yang sama, padahal -ing merujuk ke seluruh klausa utama.",
+      "tindakan": "diperbaiki: pembahasan ditulis ulang"
+    },
+    {
+      "kode": "C1-GRAM-002-Q5",
+      "jenis": "ambigu",
+      "masalah": "Klausa dengan subjek (\"After they had analysed…\") juga perbaikan yang sah.",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "C1-READ-001-Q4",
+      "jenis": "pembahasanKurang",
+      "masalah": "Pembahasan menyebut opsi C bertentangan dengan teks, padahal contoh sukses hanya disinggung.",
+      "tindakan": "diperbaiki: alasan tiap pengecoh dipisah"
+    },
+    {
+      "kode": "C1-READ-002-Q1",
+      "jenis": "butuhReferensi",
+      "masalah": "Teks menyebut \"carbon dating\" hanya dipakai segelintir laboratorium sampai 1970-an; klaim sejarah nyata ini tanpa rujukan dan diragukan.",
+      "tindakan": "diperbaiki: nama teknik dihapus sehingga teks tidak lagi membuat klaim tentang teknik nyata; kunci tidak berubah"
+    },
+    {
+      "kode": "C1-READ-002-Q2",
+      "jenis": "butuhReferensi",
+      "masalah": "Teks menyebut \"carbon dating\" hanya dipakai segelintir laboratorium sampai 1970-an; klaim sejarah nyata ini tanpa rujukan dan diragukan.",
+      "tindakan": "diperbaiki: nama teknik dihapus sehingga teks tidak lagi membuat klaim tentang teknik nyata; kunci tidak berubah"
+    },
+    {
+      "kode": "C1-SPEAK-001-Q5",
+      "jenis": "ambigu",
+      "masalah": "'That aside' juga mungkin karena petunjuk terlalu umum.",
+      "tindakan": "diperbaiki: petunjuk dipersempit"
+    },
+    {
+      "kode": "C1-SPEAK-002-Q5",
+      "jenis": "ambigu",
+      "masalah": "'or actually' juga wajar di celah ini.",
+      "tindakan": "diperbaiki: petunjuk makna dan huruf pertama ditambah"
+    },
+    {
+      "kode": "C1-VOCAB-001-Q3",
+      "jenis": "ambigu",
+      "masalah": "Verba lain seperti 'accepted' atau 'supported the conclusion' juga gramatikal.",
+      "tindakan": "diperbaiki: petunjuk makna ditambah"
+    },
+    {
+      "kode": "C1-VOCAB-001-Q4",
+      "jenis": "ambigu",
+      "masalah": "Beberapa perbaikan alami belum diterima (carried out a study, did research, study into).",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "C1-VOCAB-001-Q6",
+      "jenis": "ambigu",
+      "masalah": "Opsi D 'a considerable contrast' cukup wajar sehingga bisa dibela.",
+      "tindakan": "diperbaiki: opsi D dan pembahasan diganti"
+    },
+    {
+      "kode": "C1-GRAM-002",
+      "jenis": "teksPelajaran",
+      "masalah": "Aturan subjek participle tidak menyebut -ing penanda akibat, padahal contoh pelajaran memakainya.",
+      "tindakan": "diperbaiki: pengecualian ditambahkan"
+    },
+    {
+      "kode": "C1-READ-002",
+      "jenis": "teksPelajaran",
+      "masalah": "Contoh generalisasi di tabel parafrase terbalik arahnya.",
+      "tindakan": "diperbaiki: kolom ditukar"
+    },
+    {
+      "kode": "ENR-GRAM-001-Q1",
+      "jenis": "pembahasanKurang",
+      "masalah": "Pembahasan menyatakan 'coral reefs' tanpa 'the' salah, padahal boleh.",
+      "tindakan": "diperbaiki: pembahasan dikoreksi"
+    },
+    {
+      "kode": "ENR-LIST-002-Q2",
+      "jenis": "butuhReferensi",
+      "masalah": "Klaim Vauban termasuk proporsi anak tertinggi se-Jerman tanpa rujukan.",
+      "tindakan": "diperbaiki: klaim dilunakkan; kunci tidak berubah"
+    },
+    {
+      "kode": "ENR-LIST-002-Q6",
+      "jenis": "ambigu",
+      "masalah": "Sinonim lain untuk memperpendek belum diterima.",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "ENR-VOCAB-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "'Remains a serious threat' juga benar dan alami.",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "ENR-VOCAB-002-Q7",
+      "jenis": "ambigu",
+      "masalah": "'Pass' atau 'give' juga cocok, dan 'loan' (Amerika) belum diterima.",
+      "tindakan": "diperbaiki: petunjuk makna dan acceptedAnswers ditambah"
+    },
+    {
+      "kode": "ENR-WRIT-002-Q4",
+      "jenis": "ambigu",
+      "masalah": "Noun lain yang cocok belum diterima.",
+      "tindakan": "diperbaiki: acceptedAnswers ditambah"
+    },
+    {
+      "kode": "ENR-VOCAB-001",
+      "jenis": "teksPelajaran",
+      "masalah": "'Make a threat' disebut salah, padahal ada (= mengucapkan ancaman).",
+      "tindakan": "diperbaiki: contoh diganti"
+    },
+    {
+      "kode": "ENR-VOCAB-002",
+      "jenis": "teksPelajaran",
+      "masalah": "Salah ketik: spasi hilang dan 'frustasi' (baku: frustrasi).",
+      "tindakan": "diperbaiki: ejaan"
+    }
+  ]
+}

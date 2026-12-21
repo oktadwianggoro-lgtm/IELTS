@@ -172,7 +172,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "The museum was closed, so we visited the park instead.",
-      "acceptedAnswers": ["The museum was closed, so we visited the park instead", "Because the museum was closed, we visited the park instead.", "The museum was closed so we visited the park instead.", "As the museum was closed, we visited the park instead.", "Since the museum was closed, we visited the park instead.", "We visited the park instead because the museum was closed."],
+      "acceptedAnswers": ["The museum was closed, so we visited the park instead", "Because the museum was closed, we visited the park instead.", "The museum was closed so we visited the park instead.", "As the museum was closed, we visited the park instead.", "Since the museum was closed, we visited the park instead.", "We visited the park instead because the museum was closed.", "The museum was closed, and we visited the park instead.", "The museum was closed, and so we visited the park instead.", "We visited the park instead as the museum was closed.", "We visited the park instead since the museum was closed."],
       "explanation": "Tambahkan 'so' setelah koma atau ubah klausa pertama menjadi 'Because ...'.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40
@@ -192,15 +192,17 @@
     },
     {
       "code": "GLAB-005-Q5",
-      "type": "ERROR_CORRECTION",
+      "type": "MULTIPLE_CHOICE",
       "difficulty": 2,
-      "prompt": {
-        "text": "Fix the capital letters: \"my cousin speaks japanese and lives in osaka.\"",
-        "instructions": "Tulis kalimat yang sudah diperbaiki."
-      },
-      "answerKey": "My cousin speaks Japanese and lives in Osaka.",
-      "acceptedAnswers": ["My cousin speaks Japanese and lives in Osaka"],
-      "explanation": "Awal kalimat, nama bahasa (Japanese), dan nama kota (Osaka) ditulis dengan huruf kapital.",
+      "prompt": { "text": "Which version has the correct capital letters? \"my cousin speaks japanese and lives in osaka.\"" },
+      "options": [
+        { "id": "A", "text": "My cousin speaks Japanese and lives in Osaka." },
+        { "id": "B", "text": "My cousin speaks japanese and lives in Osaka." },
+        { "id": "C", "text": "My Cousin speaks Japanese and lives in Osaka." },
+        { "id": "D", "text": "My cousin speaks Japanese and lives in osaka." }
+      ],
+      "answerKey": "A",
+      "explanation": "Awal kalimat (My), nama bahasa (Japanese), dan nama kota (Osaka) ditulis dengan huruf kapital. B lupa kapital pada nama bahasa, C memberi kapital pada kata benda biasa 'cousin', dan D lupa kapital pada nama kota.",
       "topics": ["society-culture"],
       "estimatedSeconds": 30
     },
@@ -232,6 +234,51 @@
       "acceptedAnswers": ["Although living in the city is expensive, many young people move there"],
       "explanation": "Klausa 'Although ...' di awal kalimat diikuti koma sebelum klausa utama.",
       "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "GLAB-005-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "The books belong to several students. Which phrase is correct?" },
+      "options": [
+        { "id": "A", "text": "the student's books" },
+        { "id": "B", "text": "the students books" },
+        { "id": "C", "text": "the students' books" },
+        { "id": "D", "text": "the students's books" }
+      ],
+      "answerKey": "C",
+      "explanation": "Pemiliknya jamak (students), jadi apostrof diletakkan setelah -s: 'the students' books'. A berarti buku milik satu siswa, B tidak menunjukkan kepemilikan, dan D menambahkan -s yang tidak diperlukan.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "GLAB-005-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Fix the punctuation using a semicolon: \"The train is fast, however it is expensive.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The train is fast; however, it is expensive.",
+      "explanation": "'However' bukan konjungsi FANBOYS, jadi tidak cukup didahului koma. Pakai titik koma sebelum 'however' dan koma sesudahnya. Kalimat aslinya adalah comma splice.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "GLAB-005-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which option does NOT correct this run-on sentence? \"Many people work online they save time.\"" },
+      "options": [
+        { "id": "A", "text": "Many people work online. They save time." },
+        { "id": "B", "text": "Many people work online, so they save time." },
+        { "id": "C", "text": "Because many people work online, they save time." },
+        { "id": "D", "text": "Many people work online, they save time." }
+      ],
+      "answerKey": "D",
+      "explanation": "D hanya menambahkan koma di antara dua kalimat lengkap, sehingga run-on berubah menjadi comma splice dan tetap salah. A memakai titik, B memakai koma + 'so', dan C memakai subordinate clause dengan 'because'; ketiganya benar.",
+      "topics": ["technology"],
       "estimatedSeconds": 40
     }
   ]

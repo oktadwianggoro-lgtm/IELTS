@@ -253,6 +253,61 @@
       "explanation": "Kata-kata berkonotasi negatif ('bulldoze', 'yet another', 'soulless') menunjukkan penulis TIDAK setuju. Pernyataan bertentangan dengan pendapat penulis → NO (soal tentang opini penulis memakai YES/NO/NOT GIVEN).",
       "topics": ["cities-housing"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-VOCAB-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which version reports the same event in the most neutral way?",
+        "context": "Original: The mayor's cronies forced through a scheme to gut the old theatre."
+      },
+      "options": [
+        { "id": "A", "text": "The mayor's allies secured approval for a scheme to remove the old theatre's interior." },
+        { "id": "B", "text": "The mayor's henchmen rammed through a plan to wreck the old theatre." },
+        { "id": "C", "text": "The mayor's friends sneaked through a scheme to strip the old theatre." },
+        { "id": "D", "text": "The mayor's visionary team won permission to rescue the old theatre." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Allies', 'secured approval', dan 'remove the interior' menyampaikan fakta yang sama tanpa menilai. B dan C tetap bernada negatif ('henchmen', 'rammed', 'sneaked'). D berbalik menjadi pujian ('visionary', 'rescue'), jadi juga tidak netral.",
+      "topics": ["government-law", "media"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "C1-VOCAB-002-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in formal register, replacing the phrasal verb with ONE verb: \"The company has decided to put off the launch until spring.\"",
+        "instructions": "Tulis kalimat lengkap; jangan ubah bagian lain."
+      },
+      "answerKey": "The company has decided to postpone the launch until spring.",
+      "acceptedAnswers": [
+        "The company has decided to delay the launch until spring.",
+        "The company has decided to defer the launch until spring."
+      ],
+      "explanation": "'Put off' di sini berarti menunda, jadi padanan formalnya 'postpone' (atau 'delay/defer'). 'Cancel' salah karena berarti membatalkan, padahal peluncuran tetap dilakukan pada musim semi.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-VOCAB-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which paraphrase keeps the original cause-and-effect relationship?",
+        "context": "Original: The decline in bee numbers has led to poorer harvests."
+      },
+      "options": [
+        { "id": "A", "text": "Poorer harvests have brought about a decline in bee numbers." },
+        { "id": "B", "text": "Bee numbers have declined despite poorer harvests." },
+        { "id": "C", "text": "Harvests have suffered as a result of falling bee numbers." },
+        { "id": "D", "text": "Bee numbers and harvests have both fallen for the same reason." }
+      ],
+      "answerKey": "C",
+      "explanation": "C mengubah urutan dan struktur, tetapi sebabnya tetap penurunan lebah ('as a result of'). A menukar sebab dan akibat, B mengubahnya menjadi kontras, dan D menambahkan penyebab ketiga yang tidak ada di kalimat asli.",
+      "topics": ["environment"],
+      "estimatedSeconds": 50
     }
   ]
 }

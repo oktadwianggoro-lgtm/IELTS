@@ -1,0 +1,570 @@
+{
+  "code": "PAKET-12",
+  "order": 12,
+  "title": "Paket 12 — Jalur, Ketinggian, dan Tidur",
+  "description": "Tes lengkap tingkat menengah: pendaftaran konferensi, kereta uap, merancang kuesioner, lumut, tanaman pangan Jalur Sutra, lift dan gedung tinggi, serta hubungan tidur dengan belajar.",
+  "tier": "INTERMEDIATE",
+  "targetBand": "5.5–6.0",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "Registering for a conference",
+      "topic": "personal-information",
+      "voices": { "Owen": "m", "Rosalind": "f" },
+      "script": [
+        ["Owen", "Small Museums Conference, Owen speaking. Can I help you?"],
+        ["Rosalind", "Yes, I hope so. I tried to register for this year's conference on your website, but the page kept freezing. Could I do it over the phone instead?"],
+        ["Owen", "I'm sorry about that. Yes, it'll only take a few minutes. What's your name, please?"],
+        ["Rosalind", "It's Rosalind Thackeray."],
+        ["Owen", "Rosalind I can manage, but could you spell your surname for me?"],
+        ["Rosalind", "Of course. It's T, H, A, C, K, E, R, A, Y."],
+        ["Owen", "Thank you. And which museum are you from? Somebody from the Castle Museum in your town registered yesterday."],
+        ["Rosalind", "That'll be my friend Janet. We're just across the road from them, but we're much smaller. I'm at the Clock Museum."],
+        ["Owen", "Oh, the Clock Museum! I've been there with my children. They loved it when everything rang at twelve. And what's your position? Last year's list has you down as a volunteer."],
+        ["Rosalind", "I was then, but they offered me a proper job in January. I'm the manager now."],
+        ["Owen", "Congratulations! I'll put that on your badge. Are you a member of our association?"],
+        ["Rosalind", "Yes, the museum is. I've got the card here. The membership number is five, zero, six, two."],
+        ["Owen", "Five, zero, six, two. Lovely. Now, the conference runs from Wednesday to Friday. Will you be with us for all three days?"],
+        ["Rosalind", "I'd like to, but we've got a school visit on Wednesday, so I'll have to miss the first day. I'll come on Thursday morning and stay until the end."],
+        ["Owen", "So, arriving on Thursday. Fine. Lunch is provided on both days. Is there anything you can't eat?"],
+        ["Rosalind", "I eat meat and fish and so on, but I have to be careful with nuts. Even a small amount makes me ill."],
+        ["Owen", "I'll tell the kitchen. No nuts. Right, now let's talk about the programme. On Thursday afternoon there's a choice of workshops. Have you had a chance to look at them?"],
+        ["Rosalind", "Yes. My first choice would be the one on photography."],
+        ["Owen", "Ah, I'm afraid that one filled up in the first week. There are still places in the one on lighting, and in the one on writing labels."],
+        ["Rosalind", "We did our labels last year. But our lighting is terrible, so I'll go to that one, please."],
+        ["Owen", "Good choice. The speaker's excellent. So, the price. For two days it's a hundred and eighty pounds normally, but because you're a member, you pay a hundred and forty-five."],
+        ["Rosalind", "A hundred and forty-five. That's not bad. Does that include the dinner on Thursday evening?"],
+        ["Owen", "It does, yes. Usually we have it at a hotel, but this year we're doing something different. We've hired a boat, and we'll eat while we travel along the river. It leaves at seven, so please don't be late!"],
+        ["Rosalind", "That sounds wonderful. I'll make sure I'm there. How do I pay?"],
+        ["Owen", "I'll send an invoice to the museum, and you can pay by bank transfer. And there's one thing I need from you. Everybody has to wear a badge, for security, so could you email me a photo of yourself before the end of the month?"],
+        ["Rosalind", "Yes, no problem. I'll have to find one where I'm not standing in front of a clock! Do I need to bring anything with me, like my passport?"],
+        ["Owen", "No, no, nothing like that. Just say your name at the welcome desk, and they'll give you a bag with everything in it."],
+        ["Rosalind", "Great. And is it far from the station to the conference centre?"],
+        ["Owen", "It's about ten minutes on foot. There's a map in the email that I'm sending you now."],
+        ["Rosalind", "Perfect. Thanks for all your help, Owen. See you on Thursday."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Small Museums Conference: registration form",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Rosalind ____", "key": "Thackeray", "ex": "Nama belakang dieja huruf demi huruf oleh Rosalind.", "ev": "T, H, A, C, K, E, R, A, Y" },
+            { "q": "Place of work: the ____ Museum", "key": "Clock", "ex": "Castle Museum adalah tempat kerja temannya, Janet. Rosalind bekerja di Clock Museum.", "ev": "I'm at the Clock Museum" },
+            { "q": "Position: ____", "key": "manager", "ex": "Tahun lalu ia sukarelawan (volunteer), tetapi sejak Januari ia menjadi manajer.", "ev": "I'm the manager now" },
+            { "q": "Membership number: ____", "key": "5062", "ex": "Nomor anggota dibacakan satu per satu: lima, nol, enam, dua.", "ev": "The membership number is five, zero, six, two" },
+            { "q": "Day of arrival: ____", "key": "Thursday", "ex": "Konferensi mulai Rabu, tetapi Rosalind ada kunjungan sekolah sehingga baru datang hari Kamis.", "ev": "I'll come on Thursday morning and stay until the end" },
+            { "q": "Food: she cannot eat ____", "key": "nuts", "ex": "Ia makan daging dan ikan, tetapi kacang membuatnya sakit.", "ev": "I have to be careful with nuts" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Booking details",
+          "limit": 2,
+          "items": [
+            { "q": "Subject of workshop: ____", "key": "lighting", "ex": "Workshop fotografi sudah penuh dan label sudah dikerjakan tahun lalu, jadi ia memilih pencahayaan.", "ev": "our lighting is terrible, so I'll go to that one, please" },
+            { "q": "Price to pay: £____", "key": "145", "alt": ["£145"], "ex": "Harga normal 180 pound, tetapi anggota membayar 145 pound.", "ev": "because you're a member, you pay a hundred and forty-five" },
+            { "q": "The conference dinner will be on a ____", "key": "boat", "ex": "Biasanya makan malam di hotel, tetapi tahun ini panitia menyewa perahu.", "ev": "We've hired a boat, and we'll eat while we travel along the river" },
+            { "q": "For her badge, Rosalind must send a ____", "key": "photo", "alt": ["photograph"], "ex": "Foto dikirim lewat email untuk badge keamanan. Paspor tidak diperlukan.", "ev": "could you email me a photo of yourself before the end of the month" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "All aboard the steam railway",
+      "topic": "travel-tourism",
+      "voices": { "Gwen": "f" },
+      "script": [
+        ["Gwen", "Good morning, ladies and gentlemen, and welcome to the Dunmere Valley Railway. My name's Gwen, and I'll be your guide today. We'll be leaving in about ten minutes, so while they're filling the engine with water, let me tell you something about the line."],
+        ["Gwen", "When you look at the hills and the lake, you might imagine that the railway was built for tourists. Well, tourists did come later, and for many years local farmers sent their wool to market on it. But the railway company had only one thing in mind when it opened in 1868, and that was stone. There was a large quarry at the top of the valley, and the stone was needed to build houses in the new industrial towns."],
+        ["Gwen", "The line closed in 1961. Now, there was still plenty of stone in the hill, and in fact the quarry stayed open for another fifteen years. And the famous flood of 1958 did damage the track, but it was repaired in a few weeks. The real trouble was the new road. Once lorries could get up the valley, it was cheaper to move the stone that way, and the trains were soon empty."],
+        ["Gwen", "Then, in the 1970s, a group of local people decided to bring the railway back. They found a steam engine quite easily, because a farmer was keeping one in his barn. Getting permission was just a matter of filling in forms. What nearly stopped them was the bridge over the river. The old wooden one had fallen down, and it took them four years to collect the money for a new one. But they did it, and the first train ran in 1979."],
+        ["Gwen", "Now, a word about today. Some of you may have seen our big green engine, Duchess, on the posters. I'm sorry to say she's having some work done this month, so you won't see her. Instead we've got little Robin, who's nearly a hundred years old. Robin isn't as strong, so he goes up the hill more slowly, and the trip will take about fifteen minutes longer than it says on your ticket. We'll still stop at all the usual stations, though, and the price is the same."],
+        ["Gwen", "People always ask me where the best seats are. Children love being at the front, near the engine, but it's noisy there and you can't see much. For the best view of the lake, take a seat on the left-hand side. Those of you on the right will be looking at a wall of rock for most of the way, I'm afraid, but you can always change places when we come back."],
+        ["Gwen", "So, what will we see? Our first stop is Alder Bridge. We'll be there for twenty minutes. There isn't a café or a shop, but if you follow the path behind the station for a hundred metres, you'll come to a beautiful waterfall. After all the rain we've had, it should be looking its best."],
+        ["Gwen", "The next stop is Coldwell. The station building there has been turned into a small museum. You might expect it to be full of photographs, and there are one or two, but what it's really known for is its collection of railway lamps. There are more than two hundred, from tiny ones that guards carried in their hands to huge ones from the front of trains."],
+        ["Gwen", "Then we go up to the last station, High Dunmere, where we stop for lunch. You can bring your own sandwiches, but let me recommend the station café. People drive for miles just to have the soup there. It's made fresh every morning, with vegetables from the garden behind the platform."],
+        ["Gwen", "After lunch you're free to walk around the old quarry. You can come back on any train you like, but please remember that the last one leaves at four forty. There's another at three fifteen, if you'd like to get home earlier. If you miss the last one, it's an eleven-kilometre walk!"],
+        ["Gwen", "Finally, a bit about safety. Please don't open the doors until the train has stopped completely. And just after Coldwell, we go through a long tunnel. It's fun, but the smoke from the engine has nowhere to go, so please keep all the windows shut until we're out the other side. Otherwise you'll have black faces in your holiday photos! Right, I can see that Robin is ready, so let's get on."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "The railway was built in order to carry",
+              "options": [["A", "tourists."], ["B", "stone."], ["C", "wool."]],
+              "key": "B",
+              "ex": "Perusahaan kereta hanya memikirkan batu dari tambang. Wol dan turis memang diangkut, tetapi bukan alasan pembangunannya.",
+              "ev": "the railway company had only one thing in mind when it opened in 1868, and that was stone"
+            },
+            {
+              "q": "Why did the railway close in 1961?",
+              "options": [["A", "Road transport was cheaper."], ["B", "The quarry had no more stone."], ["C", "A flood destroyed the track."]],
+              "key": "A",
+              "ex": "Setelah ada jalan baru, truk lebih murah. Tambang masih buka lima belas tahun lagi, dan rel yang rusak karena banjir sudah diperbaiki.",
+              "ev": "Once lorries could get up the valley, it was cheaper to move the stone that way"
+            },
+            {
+              "q": "What was the biggest problem for the people who reopened the railway?",
+              "options": [["A", "finding an engine"], ["B", "getting official permission"], ["C", "paying for a bridge"]],
+              "key": "C",
+              "ex": "Mengumpulkan uang untuk jembatan baru butuh empat tahun dan hampir menggagalkan rencana. Lokomotif mudah ditemukan dan izin hanya soal formulir.",
+              "ev": "it took them four years to collect the money for a new one"
+            },
+            {
+              "q": "How will today's journey be different from normal?",
+              "options": [["A", "It will be slower."], ["B", "It will cost less."], ["C", "It will have fewer stops."]],
+              "key": "A",
+              "ex": "Lokomotif kecil Robin naik lebih lambat sehingga perjalanan lima belas menit lebih lama. Harga dan jumlah perhentian tetap sama.",
+              "ev": "the trip will take about fifteen minutes longer than it says on your ticket"
+            },
+            {
+              "q": "On the way up, passengers will see the lake best if they sit",
+              "options": [["A", "at the front of the train."], ["B", "on the right of the train."], ["C", "on the left of the train."]],
+              "key": "C",
+              "ex": "Sisi kiri memberi pemandangan danau terbaik. Sisi kanan menghadap dinding batu, dan bagian depan bising.",
+              "ev": "For the best view of the lake, take a seat on the left-hand side"
+            }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Information for passengers",
+          "limit": 2,
+          "items": [
+            { "q": "Alder Bridge: walk along the path to see the ____", "key": "waterfall", "ex": "Jalan setapak di belakang stasiun menuju air terjun; kafe dan toko tidak ada.", "ev": "you'll come to a beautiful waterfall" },
+            { "q": "Coldwell: the museum is famous for its ____", "key": "lamps", "alt": ["railway lamps"], "ex": "Foto hanya satu dua; museum dikenal karena koleksi lebih dari dua ratus lampu kereta.", "ev": "what it's really known for is its collection of railway lamps" },
+            { "q": "High Dunmere: the café's ____ is recommended", "key": "soup", "ex": "Orang rela berkendara jauh demi sup di kafe itu; roti lapis adalah bekal sendiri.", "ev": "People drive for miles just to have the soup there" },
+            { "q": "The last train back leaves at ____ p.m.", "key": "4.40", "alt": ["4:40", "four forty", "16.40", "16:40"], "ex": "Kereta pukul 3.15 adalah kereta yang lebih awal; yang terakhir berangkat pukul 4.40.", "ev": "the last one leaves at four forty" },
+            { "q": "Keep the ____ closed in the tunnel", "key": "windows", "ex": "Asap lokomotif terperangkap di terowongan, jadi jendela harus tertutup.", "ev": "please keep all the windows shut until we're out the other side" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Improving a questionnaire",
+      "topic": "academic-discussion",
+      "voices": { "Marcus": "m", "Elif": "f" },
+      "script": [
+        ["Marcus", "Hi, Elif. Thanks for sending me the first version of our questionnaire. I've printed it out so that we can go through it together."],
+        ["Elif", "Great. I wrote it quite quickly, so please be honest. Just to remind ourselves, we want to find out how students use the university sports centre, and why some of them never go."],
+        ["Marcus", "Right. I think most of it is good, but there are problems with a few of the questions. Shall we start with question one, the one about age?"],
+        ["Elif", "What's wrong with that? It's only asking them to tick a box."],
+        ["Marcus", "It's the boxes themselves. You've got eighteen to twenty, then twenty to twenty-two, then twenty-two and over. So if I'm twenty, which box do I tick?"],
+        ["Elif", "Oh no, you could choose two of them. How silly of me! I'll change the numbers. What's next?"],
+        ["Marcus", "Question three. 'How many times did you exercise last year?' I tried to answer it myself, and I had no idea. I can tell you about last week, but not a whole year."],
+        ["Elif", "Fair enough. Nobody keeps a record of that. If we ask about the last seven days, people will be able to give us a real number."],
+        ["Marcus", "Exactly. Then there's question four: 'Are the staff friendly and the opening hours convenient?' Suppose I think the staff are lovely, but the place closes too early. Do I say yes or no?"],
+        ["Elif", "I see what you mean. There are really two questions there. I'll separate them."],
+        ["Marcus", "Good. Now, question six. 'Do you agree that our excellent sports centre should get more money?'"],
+        ["Elif", "Well, I think it should!"],
+        ["Marcus", "So do I, but you can hear what answer we want. If we call it excellent, and we start with 'do you agree', most people will just say yes to be polite."],
+        ["Elif", "OK, OK. I'll make it more neutral. Is that all?"],
+        ["Marcus", "Nearly. Question eight asks how much people weigh. I know it's got something to do with sport, but I wouldn't want to tell a stranger that. Some students might get upset and stop there."],
+        ["Elif", "Yes, I wasn't sure about that one myself. We don't really need it, so let's take it out."],
+        ["Marcus", "I think that's best. The rest is fine. So, what do we do next?"],
+        ["Elif", "Well, I'll correct those questions tonight. Then I don't think we should send it to everyone immediately. My tutor said that you should always try it out on a small group first."],
+        ["Marcus", "Good idea. We could ask our classmates."],
+        ["Elif", "I thought of them, but they know too much about the project already. What about the people in my choir? There are about ten of them, and they study all sorts of different subjects."],
+        ["Marcus", "Perfect. Ask your choir, then. And we should watch them while they do it, to see where they stop and think. And we need to check the time as well. How long should it take?"],
+        ["Elif", "I've read that people get bored after ten minutes. I'd say no more than five."],
+        ["Marcus", "Five minutes, then. If it's longer, we'll cut something. And how are we going to reach the students? By email?"],
+        ["Elif", "Everyone gets far too many emails. And if we stand outside the sports centre, we'll only meet the people who already use it. I think we should put up posters with a code that people can scan with their phones. The best place would be the library, because all kinds of students go there."],
+        ["Marcus", "I agree. The library it is. Should we give people something for taking part? I can't afford to pay them."],
+        ["Elif", "No, but a small prize would help. The university bookshop sometimes gives vouchers to student projects. If everyone who answers has a chance of winning a voucher, we'll get more replies."],
+        ["Marcus", "I'll go and ask them tomorrow. And then, when we've got the answers, we'll need to present the results. Are you going to write a lot of text?"],
+        ["Elif", "As little as possible! Professor Lindqvist told us that she wants to see the main results in charts, with just a sentence or two under each one."],
+        ["Marcus", "I'm quite good at making charts, so I can do that part. OK, I think we've got a plan."]
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "What problem do the students find with each of the following questions? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "heading": "The first version of the questionnaire",
+          "options": [
+            ["A", "It contains a word that is difficult to understand."],
+            ["B", "It asks about two things at the same time."],
+            ["C", "It is too personal."],
+            ["D", "Some people could choose more than one answer."],
+            ["E", "It repeats an earlier question."],
+            ["F", "People will not remember the information."],
+            ["G", "It encourages people to give a certain answer."]
+          ],
+          "items": [
+            { "q": "Question 1 (age)", "key": "D", "ex": "Kelompok umur tumpang tindih: orang berusia 20 bisa mencentang dua kotak.", "ev": "you could choose two of them" },
+            { "q": "Question 3 (exercise last year)", "key": "F", "ex": "Tidak ada orang yang mencatat atau ingat olahraga selama setahun penuh.", "ev": "I can tell you about last week, but not a whole year" },
+            { "q": "Question 4 (staff and opening hours)", "key": "B", "ex": "Keramahan staf dan jam buka adalah dua hal berbeda dalam satu pertanyaan.", "ev": "There are really two questions there" },
+            { "q": "Question 6 (money for the sports centre)", "key": "G", "ex": "Kata 'excellent' dan 'do you agree' mengarahkan orang untuk menjawab ya.", "ev": "you can hear what answer we want" },
+            { "q": "Question 8 (weight)", "key": "C", "ex": "Berat badan adalah informasi pribadi yang tidak nyaman diberikan kepada orang asing.", "ev": "I wouldn't want to tell a stranger that" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "What to do next",
+          "limit": 2,
+          "items": [
+            { "q": "Test the questionnaire on the members of Elif's ____", "key": "choir", "ex": "Teman sekelas sudah terlalu tahu tentang proyek ini, jadi mereka memilih anggota paduan suara Elif.", "ev": "What about the people in my choir" },
+            { "q": "Make sure that it takes no more than ____ minutes", "key": "5", "alt": ["five"], "ex": "Sepuluh menit adalah batas ketika orang mulai bosan; Elif menetapkan maksimal lima menit.", "ev": "I'd say no more than five" },
+            { "q": "Put up posters in the ____", "key": "library", "ex": "Di depan pusat olahraga mereka hanya bertemu pengguna; perpustakaan didatangi semua jenis mahasiswa.", "ev": "The best place would be the library" },
+            { "q": "Offer people the chance to win a ____", "key": "voucher", "ex": "Hadiah kecil berupa voucher dari toko buku kampus akan menambah jumlah jawaban.", "ev": "If everyone who answers has a chance of winning a voucher" },
+            { "q": "Show the main results in the form of ____", "key": "charts", "ex": "Profesor ingin hasil utama ditampilkan dalam grafik dengan sedikit teks.", "ev": "she wants to see the main results in charts" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Small plants, big story: mosses",
+      "topic": "science",
+      "voices": { "Lecturer": "f" },
+      "script": [
+        ["Lecturer", "Good morning, everyone. Most of us walk past mosses every day without looking at them. They're those soft green cushions that you see on walls, stones and the roots of old trees. But there are around twelve thousand species of moss, and plants like them were among the first to live on dry land, more than four hundred million years ago. So they deserve an hour of our time."],
+        ["Lecturer", "Let me start with what makes a moss different from, say, a rose or an apple tree. It has small green leaves, and like other plants it uses sunlight to make its food. But it doesn't have real roots. The little threads underneath just hold it in place. A tree drinks from the soil, but a moss takes in rain directly through its leaves. That's why it stays so small. It has no system of pipes to carry water up to the top."],
+        ["Lecturer", "So what happens when there's no rain? Most plants would lose their leaves or die. A moss simply dries out and stops. It turns brown, it doesn't grow, and it seems to be dead. But it isn't. It can wait in this condition for months, and some species can wait for years. Give it a little water, and within minutes it's green and working again. You can try this at home with a piece from an old wall."],
+        ["Lecturer", "People often ask me if they should remove the moss from their trees. They're afraid that it's stealing food from the tree or letting insects in. My answer is always the same: leave it alone. Moss uses the tree as a place to sit, nothing more. If a tree with a lot of moss is unhealthy, then the moss isn't the cause. You may also have heard that moss grows only on the north side of trees, so you can use it to find your way in a forest. Well, in our part of the world the north side is often darker and wetter, which mosses like. But in a thick forest it's dark and wet everywhere, and you'll find moss on every side. So don't throw away your compass."],
+        ["Lecturer", "How do mosses spread? They have no flowers and no seeds. Instead, they send up thin stems, each with a tiny box on top. When the box opens, thousands of spores come out. They're as fine as dust, and the wind can carry them from one country to another."],
+        ["Lecturer", "Now, mosses have been surprisingly useful to people. One group, called sphagnum, grows in wet places and can hold about twenty times its own weight in water. In the First World War, there was a shortage of cotton for hospitals, so volunteers in Britain and Canada collected tons of this moss, dried it, and used it to cover soldiers' wounds. And it worked better than cotton, not only because it took in more liquid. Sphagnum makes everything around it slightly acid, and most bacteria can't grow in conditions like that. So the wounds stayed cleaner."],
+        ["Lecturer", "Mosses are also helping modern science. A few years ago, researchers in Antarctica drilled down into a bank of moss that had been frozen for about fifteen hundred years. They took some of it back to their laboratory, kept it warm and gave it light, and after a few weeks it began to grow. Everybody was amazed, because they had expected it to be dead."],
+        ["Lecturer", "And because mosses take in everything through their leaves, they also collect whatever is in the air. In the American city of Portland, scientists collected moss from hundreds of trees and tested it for metals. The results led them to two factories that were making coloured glass, and that nobody had suspected before. Collecting moss is far cheaper than putting up hundreds of machines."],
+        ["Lecturer", "Finally, let's not forget beauty. In Japan, moss has been part of garden design for centuries. At one famous temple in Kyoto, there are more than a hundred kinds. Moss doesn't need cutting like grass, but it does need care. If autumn leaves stay on top of it, it gets no light, so gardeners sweep them away gently, by hand, almost every day. Next time you pass a mossy wall, stop for a minute and look closely. Any questions?"]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            {
+              "q": "How are mosses different from most other plants?",
+              "options": [["A", "They do not need light."], ["B", "They have no leaves."], ["C", "They do not take water from the soil."]],
+              "key": "C",
+              "ex": "Lumut menyerap air hujan langsung lewat daunnya karena tidak punya akar sejati. Lumut tetap punya daun dan memakai cahaya matahari.",
+              "ev": "A tree drinks from the soil, but a moss takes in rain directly through its leaves"
+            },
+            {
+              "q": "What does a moss do in very dry weather?",
+              "options": [["A", "It stops growing until it gets water."], ["B", "It loses its leaves."], ["C", "It uses water that it has stored."]],
+              "key": "A",
+              "ex": "Lumut mengering dan berhenti, lalu aktif lagi begitu mendapat air. Menggugurkan daun dilakukan tumbuhan lain.",
+              "ev": "A moss simply dries out and stops"
+            },
+            {
+              "q": "What does the lecturer say about moss on trees?",
+              "options": [["A", "It can bring harmful insects."], ["B", "It does not damage the tree."], ["C", "It is a sign that the tree is healthy."]],
+              "key": "B",
+              "ex": "Lumut hanya memakai pohon sebagai tempat menempel. Serangga hanyalah kekhawatiran orang, dan lumut tidak dikaitkan dengan sehatnya pohon.",
+              "ev": "Moss uses the tree as a place to sit, nothing more"
+            },
+            {
+              "q": "The lecturer says that using moss to find north",
+              "options": [["A", "works best in thick forests."], ["B", "is not always possible."], ["C", "is easier than using a compass."]],
+              "key": "B",
+              "ex": "Di hutan lebat lumut tumbuh di semua sisi, jadi cara ini tidak selalu bisa dipakai dan kompas tetap diperlukan.",
+              "ev": "in a thick forest it's dark and wet everywhere, and you'll find moss on every side"
+            }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "More facts about mosses",
+          "limit": 1,
+          "items": [
+            { "q": "Spores are very light and are carried by the ____", "key": "wind", "ex": "Spora sehalus debu dan dibawa angin sampai ke negara lain.", "ev": "the wind can carry them from one country to another" },
+            { "q": "In the First World War, moss was used in hospitals because there was not enough ____", "key": "cotton", "ex": "Rumah sakit kekurangan kapas sehingga lumut sphagnum dipakai untuk menutup luka.", "ev": "there was a shortage of cotton for hospitals" },
+            { "q": "Sphagnum moss creates conditions in which ____ cannot easily grow", "key": "bacteria", "ex": "Sphagnum membuat lingkungan sedikit asam sehingga sebagian besar bakteri tidak bisa tumbuh.", "ev": "most bacteria can't grow in conditions like that" },
+            { "q": "Very old frozen moss started to grow again in a ____", "key": "laboratory", "alt": ["lab"], "ex": "Lumut beku berusia sekitar 1.500 tahun dari Antarktika tumbuh kembali di laboratorium.", "ev": "They took some of it back to their laboratory, kept it warm and gave it light, and after a few weeks it began to grow" },
+            { "q": "In Portland, moss showed that metals were coming from factories that made ____", "key": "glass", "ex": "Hasil uji lumut mengarah ke dua pabrik kaca berwarna.", "ev": "two factories that were making coloured glass" },
+            { "q": "In a Kyoto garden, ____ must be removed so that the moss gets light", "key": "leaves", "ex": "Daun musim gugur yang menutupi lumut menghalangi cahaya, jadi disapu hampir setiap hari.", "ev": "If autumn leaves stay on top of it, it gets no light" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Food That Travelled the Silk Roads",
+      "topic": "economy-business",
+      "paragraphs": [
+        "The name 'Silk Road' suggests a single highway along which camels carried shining cloth from China to Rome. The truth is less simple. The name itself was made popular by a German geographer in the nineteenth century, and the merchants who used the routes would not have recognised it. There was not one road but a changing network of paths across the deserts and mountains of Central Asia, and very few traders ever travelled from one end to the other. Goods passed from market to market and from hand to hand. Silk was only one of them. If we ask which goods made the greatest difference to ordinary people, the answer is probably not silk at all, but food.",
+        "The movement of crops began long before there was any trade in silk. More than four thousand years ago, wheat and barley, which were first grown in the Middle East, were spreading slowly eastwards through the mountain valleys of Central Asia. At about the same time, millet, a small grain from northern China, was moving in the opposite direction. Millet grows quickly and needs little water, so it was useful to herders, who could plant it, move on with their animals and come back a few months later for the harvest. Wheat did not immediately become popular in China, where people were used to boiling whole grains. It was only when it was ground into flour and made into noodles and dumplings that it became one of the country's favourite foods.",
+        "Perhaps the most successful traveller of all was the apple. Its main ancestor still grows wild in the Tian Shan mountains, on the border between Kazakhstan and China. In these forests, the trees produce fruit of many sizes, colours and flavours, some of it as large and sweet as the apples in a modern shop. Long before people arrived, large animals such as bears and horses had eaten the biggest fruit and spread the seeds. Later, travellers picked apples to eat on their way and threw away the cores. Trees grew beside the paths, and as they moved west they mixed with other wild species, including the small, sour crab apple of Europe. The apples that we eat today are the result of these accidental meetings.",
+        "Other fruits went west from China. The peach was grown there thousands of years before it reached the Mediterranean. The Romans, who received it from Persia, called it the 'Persian apple', and this mistake about its origin survives in the scientific name of the peach even now. China received new plants in return. Grapes and a type of grass called alfalfa, which was an excellent food for horses, arrived from Central Asia about two thousand years ago. Spinach came later, in the seventh century, as a gift from the king of Nepal to the Chinese emperor. Its modern Chinese name comes from an older one that meant 'Persian vegetable'.",
+        "How do we know all this? Written records are helpful, but they mostly describe the lives of the rich. For everyday food, researchers have to look in less attractive places, such as old fireplaces, rubbish pits and toilets. Seeds that were burned by accident do not decay, and they can be identified under a microscope after thousands of years. The dry air of the desert also helps. In western China, archaeologists have opened graves and found complete dumplings, looking almost as they did when they were made more than a thousand years ago. In the mountains, animal dung that was burned as fuel contains the seeds of whatever the animals had been eating.",
+        "Plants alone were not enough, however. A new crop is of little use to people who do not know when to plant it, how to give it water or how to cook it. Knowledge therefore had to travel too, and much of it was carried by people who are rarely mentioned in history books: farmers who moved to a new valley, wives who married into another community, and prisoners of war. The Sogdians, a people from the area around Samarkand, were especially important. Their families settled in towns all along the routes, and as well as trading they opened inns and restaurants, where Chinese customers developed a taste for flat bread covered in sesame seeds.",
+        "The story is not only about the past. Most of the apples sold in the world today belong to a small number of varieties, and because they are so similar, a single disease could harm them all. The wild forests of the Tian Shan contain far more variety, including trees that can survive cold, dry weather and serious illnesses. Unfortunately, much of this forest was cut down during the twentieth century to make room for farms and houses. Scientists are now collecting seeds from the trees that remain. The next great apple may well come from the same mountains as the first."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "The merchants of the time called their route the Silk Road.", "key": "FALSE", "ex": "Nama itu baru populer pada abad ke-19, dan para pedagang dahulu tidak akan mengenalinya.", "ev": "the merchants who used the routes would not have recognised it" },
+            { "q": "Most traders covered only a part of the whole distance.", "key": "TRUE", "ex": "Sangat sedikit pedagang yang menempuh jalur dari ujung ke ujung; barang berpindah dari pasar ke pasar.", "ev": "very few traders ever travelled from one end to the other" },
+            { "q": "Silk was more expensive than any kind of food.", "key": "NOT GIVEN", "ex": "Teks membandingkan pengaruh sutra dan makanan bagi orang biasa, bukan harganya.", "ev": "the answer is probably not silk at all, but food" },
+            { "q": "Millet was a good crop for people who did not stay in one place.", "key": "TRUE", "ex": "Penggembala bisa menanam jewawut, pergi bersama ternak, lalu kembali untuk panen.", "ev": "it was useful to herders, who could plant it, move on with their animals and come back a few months later for the harvest" },
+            { "q": "The Chinese liked wheat as soon as it arrived.", "key": "FALSE", "ex": "Gandum tidak langsung populer; baru disukai setelah digiling menjadi tepung untuk mi dan pangsit.", "ev": "Wheat did not immediately become popular in China" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of plants below. Match each statement with the correct plant, A–F.",
+          "heading": "List of plants",
+          "options": [["A", "apple"], ["B", "peach"], ["C", "grape"], ["D", "alfalfa"], ["E", "spinach"], ["F", "barley"]],
+          "items": [
+            { "q": "It was given to a ruler as a present.", "key": "E", "ex": "Bayam adalah hadiah raja Nepal kepada kaisar Tiongkok pada abad ketujuh.", "ev": "as a gift from the king of Nepal to the Chinese emperor" },
+            { "q": "Its scientific name gives a wrong idea of where it came from.", "key": "B", "ex": "Persik berasal dari Tiongkok, tetapi orang Romawi menyebutnya 'apel Persia' dan kekeliruan itu bertahan dalam nama ilmiahnya.", "ev": "this mistake about its origin survives in the scientific name of the peach even now" },
+            { "q": "It changed because it mixed with other species along the way.", "key": "A", "ex": "Pohon apel di sepanjang jalur bercampur dengan spesies liar lain, termasuk apel kecil Eropa.", "ev": "as they moved west they mixed with other wild species" },
+            { "q": "It was valuable because animals could eat it.", "key": "D", "ex": "Alfalfa adalah rumput yang menjadi pakan kuda yang sangat baik.", "ev": "a type of grass called alfalfa, which was an excellent food for horses" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What complete food have archaeologists found in graves in western China?", "key": "dumplings", "alt": ["complete dumplings"], "ex": "Udara gurun yang kering mengawetkan pangsit utuh di dalam makam.", "ev": "archaeologists have opened graves and found complete dumplings" },
+            { "q": "What material, once used as fuel, contains seeds that animals had eaten?", "key": "animal dung", "alt": ["dung"], "ex": "Kotoran hewan yang dibakar sebagai bahan bakar menyimpan biji makanan hewan itu.", "ev": "animal dung that was burned as fuel contains the seeds of whatever the animals had been eating" },
+            { "q": "Which people opened places to eat in towns along the routes?", "key": "Sogdians", "alt": ["the Sogdians"], "ex": "Keluarga Sogdia menetap di kota-kota sepanjang jalur dan membuka penginapan serta rumah makan.", "ev": "as well as trading they opened inns and restaurants" },
+            { "q": "What are scientists now collecting from wild apple trees?", "key": "seeds", "ex": "Ilmuwan mengumpulkan biji dari pohon yang tersisa di hutan Tian Shan.", "ev": "Scientists are now collecting seeds from the trees that remain" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Going Up: How the Lift Changed the City",
+      "topic": "cities-housing",
+      "paragraphs": [
+        "Of all the machines that made the modern city possible, the lift is perhaps the one we think about least. We press a button, look at the floor and wait. Yet without it, cities would have a very different shape. Few people are willing to climb more than five or six flights of stairs every day, and so, for thousands of years, five or six floors was the normal limit for a building in which people lived or worked. The towers that rose above this height, such as those of churches and castles, were places to visit and not places to stay.",
+        "Machines for lifting heavy loads are very old. The ancient Greeks used ropes and wheels to raise building stone, and in Rome, wild animals were brought up to the floor of the Colosseum in wooden cages raised by teams of slaves. By the early nineteenth century, steam-powered hoists were common in mines and factories. But they were used mainly for goods, for a good reason: ropes broke. When a rope broke, the platform fell, and anyone standing on it was likely to be killed. The problem, then, was not how to lift people but how to persuade them that it was safe.",
+        "The person who solved it was Elisha Otis, a mechanic from New York State. He designed a platform with a strong spring and metal teeth on each side. As long as the rope was tight, the teeth were held back. If the rope broke, the spring pushed them out, they caught in the rails, and the platform stopped at once. At first, hardly anyone was interested. So in 1854, at a great exhibition in New York, Otis stood on a platform high above the crowd and ordered an assistant to cut the rope. The platform dropped a few centimetres and stopped. 'All safe,' he is said to have told the audience. Three years later, his company put its first passenger lift into a five-storey shop on Broadway.",
+        "The lift turned the social order of buildings upside down. In the old houses of Paris, the best rooms were one floor above the street, and the higher you climbed, the poorer the people you met. Servants and students lived under the roof, where it was cold in winter and hot in summer. Once a lift had been fitted, the top of the building offered quiet, clean air and a fine view without any effort. Hotels began to ask more for their upper rooms, which had once been the cheapest. Today, the flat at the very top of a tower is usually the most expensive one in it.",
+        "Lifts alone did not create the skyscraper. Traditional buildings were held up by their walls, and the taller the building was, the thicker the walls had to be at the bottom. In the 1880s, engineers in Chicago began to use a metal frame, like a skeleton, to carry the weight. Walls could now be thin, and windows could be large. The frame made tall buildings possible, and the lift made them useful. Electric motors, which replaced steam and water power at about the same time, made lifts faster and easier to control. Within fifty years, there was a building in New York with more than a hundred floors.",
+        "Very tall buildings bring problems of their own. The more people there are in a tower, the more lifts it needs, and each lift shaft takes space away from every floor it passes through. One solution is to divide the building into parts. Passengers take a large, fast lift to a 'sky lobby', perhaps forty floors up, and change there to a slower local one, as if they were changing trains. Another problem is the rope. A steel rope that is more than about five hundred metres long becomes so heavy that it can hardly carry its own weight, and engineers have therefore developed lighter materials, such as carbon fibre.",
+        "Some problems have less to do with engineering than with people. There is a well-known story about an office building whose tenants kept complaining that the lifts were too slow. Faster lifts would have cost a fortune. Instead, somebody suggested putting large mirrors next to the lift doors. The complaints stopped, because people were busy looking at themselves and no longer noticed the time. Whether or not the story is true, the lesson has been learned, and mirrors can be found beside lifts all over the world. Many modern systems also ask passengers to choose their floor before they get in, so that people who are going to the same place can travel together. It saves time and electricity, although some visitors are alarmed to find themselves in a lift without any buttons."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Which paragraph contains the following information? Write the correct letter, A–G.",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"]],
+          "items": [
+            { "q": "a public demonstration of a safety device", "key": "C", "ex": "Otis berdiri di atas platform dan menyuruh tali dipotong di depan penonton pameran.", "ev": "Otis stood on a platform high above the crowd and ordered an assistant to cut the rope" },
+            { "q": "a cheap way of making waiting time seem shorter", "key": "G", "ex": "Cermin di dekat pintu lift membuat orang tidak lagi memperhatikan waktu tunggu.", "ev": "somebody suggested putting large mirrors next to the lift doors" },
+            { "q": "why buildings used to have a limited number of floors", "key": "A", "ex": "Orang enggan naik lebih dari lima atau enam lantai setiap hari, sehingga itulah batas normal bangunan.", "ev": "Few people are willing to climb more than five or six flights of stairs every day" },
+            { "q": "a change in the value of rooms on different floors", "key": "D", "ex": "Kamar atas yang dulu termurah menjadi lebih mahal setelah ada lift.", "ev": "Hotels began to ask more for their upper rooms, which had once been the cheapest" },
+            { "q": "a comparison between moving around a building and travelling by rail", "key": "F", "ex": "Berganti lift di 'sky lobby' disamakan dengan berganti kereta.", "ev": "as if they were changing trains" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "q": "Why were early hoists not generally used for people?",
+              "options": [["A", "They were too slow."], ["B", "They were too expensive."], ["C", "They were too dangerous."], ["D", "They were too small."]],
+              "key": "C",
+              "ex": "Tali sering putus dan orang di atas platform bisa tewas. Kecepatan, biaya, dan ukuran tidak disebut sebagai alasan.",
+              "ev": "When a rope broke, the platform fell, and anyone standing on it was likely to be killed"
+            },
+            {
+              "q": "What are we told about Otis's invention?",
+              "options": [["A", "It was copied by other companies."], ["B", "People did not take much notice of it in the beginning."], ["C", "It was first used in a factory."], ["D", "It prevented ropes from breaking."]],
+              "key": "B",
+              "ex": "Pada awalnya hampir tak ada yang tertarik. Alat itu menghentikan platform setelah tali putus, bukan mencegah tali putus.",
+              "ev": "At first, hardly anyone was interested"
+            },
+            {
+              "q": "In old houses in Paris, rich people usually lived",
+              "options": [["A", "just above street level."], ["B", "at the top of the building."], ["C", "on the same floor as their servants."], ["D", "in the rooms with the best view."]],
+              "key": "A",
+              "ex": "Kamar terbaik berada satu lantai di atas jalan; makin tinggi, makin miskin penghuninya.",
+              "ev": "the best rooms were one floor above the street"
+            }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Building higher",
+          "limit": 1,
+          "items": [
+            { "q": "In older buildings, the weight was carried by the ____, which had to be very thick at the bottom.", "key": "walls", "ex": "Bangunan tradisional ditopang dindingnya, yang harus makin tebal di bagian bawah.", "ev": "Traditional buildings were held up by their walls" },
+            { "q": "In the 1880s, engineers in Chicago solved this problem by using a metal ____.", "key": "frame", "alt": ["skeleton"], "ex": "Rangka logam menggantikan dinding sebagai penopang beban, ibarat kerangka tubuh.", "ev": "engineers in Chicago began to use a metal frame, like a skeleton, to carry the weight" },
+            { "q": "This made it possible to have larger ____.", "key": "windows", "ex": "Karena dinding boleh tipis, jendela bisa dibuat besar.", "ev": "Walls could now be thin, and windows could be large" },
+            { "q": "At the same period, steam and water power gave way to electric ____, and lifts became quicker.", "key": "motors", "ex": "Motor listrik menggantikan tenaga uap dan air sehingga lift lebih cepat dan mudah dikendalikan.", "ev": "Electric motors, which replaced steam and water power at about the same time, made lifts faster" },
+            { "q": "In the tallest towers, a ____ made of steel may be too heavy, so lighter materials have been developed.", "key": "rope", "ex": "Tali baja yang lebih panjang dari sekitar lima ratus meter hampir tak mampu menahan beratnya sendiri.", "ev": "A steel rope that is more than about five hundred metres long becomes so heavy that it can hardly carry its own weight" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Learning While We Sleep",
+      "topic": "education",
+      "paragraphs": [
+        "In the week before an examination, the lights in student houses stay on until the early hours. Many students believe that sleep is time taken away from study, and some even seem proud of how little of it they need. I used to think in the same way. The evidence collected over the last hundred years, however, points clearly in the other direction. Sleep is not a break from learning. It is one of the stages of learning, and a student who gives it up in order to read one more chapter is making a very bad bargain.",
+        "One of the first experiments was carried out in the 1920s by two American researchers. They asked two students to learn lists of meaningless syllables, and then tested them after different periods of time. Sometimes the students slept between learning and the test, and sometimes they stayed awake. After sleep, they remembered far more. The researchers explained this in a simple way: a sleeping person sees and hears nothing new, so there is nothing to push the old information out. In their view, sleep protected memories only by keeping other things away, as a closed door protects a quiet room.",
+        "We now know that much more is going on behind that door. In the 1990s, scientists recorded the activity of single brain cells in rats that were learning to find their way around a space. When the rats fell asleep, the same cells became active again, in patterns like those seen during the task, as if the animals were running through the day once more. Something similar seems to happen in people. During deep sleep, the part of the brain that quickly stores new events appears to 'replay' them, so that they can be fixed in the areas that keep knowledge for the long term. This would explain why we sometimes understand in the morning what made no sense the night before.",
+        "Sleep before learning matters as well, a fact that is less widely known. In one study, a group of young adults who had missed a night's sleep were shown a series of pictures. Two days later, after they had been able to rest, they recognised noticeably fewer of them than people who had slept normally. Their brains, it seems, had never stored the pictures properly in the first place. This is the real problem with studying all night. The student not only loses the chance to strengthen what was learned during the day, but arrives at the next morning's class unable to take in anything new. Worse still, tired people are poor judges of their own condition. After several short nights, they say that they have got used to it, while tests show that their performance is still falling.",
+        "Facts like these have encouraged some people to go too far. For almost a century, companies have been selling recordings that promise to teach you a language while you sleep. It is a lovely idea, but there is little reason to believe it. A sleeping brain may form very simple connections, for example between a sound and a smell, but nobody has woken up speaking Spanish without studying it first. What does seem possible is to strengthen something that has already been learned. In several experiments, people learned a task while a particular smell or sound was present, and the same smell or sound was used again while they were in deep sleep. The next day, they remembered the material a little better. The effect is real, but it is small, and it works best in a laboratory. I would not advise anyone to spend money on it.",
+        "If sleep is part of learning, then schools ought to take it seriously, and most do not. During the teenage years, the body's internal clock moves later, so a sixteen-year-old who cannot fall asleep before eleven is not necessarily lazy or playing with a phone. When lessons begin at half past seven, many pupils are being taught at a time when their brains are still half asleep. In 2016, the American city of Seattle moved the start of the school day for its older pupils from 7.50 to 8.45. The pupils did not simply go to bed later, as some parents had predicted. They slept for about half an hour longer each night, and fewer of them were late for school.",
+        "Not everyone can change the school timetable, but there are things that every student can do. Study a little each day, so that each night has something to work on. Go over difficult material in the evening, and leave the phone outside the bedroom. A short sleep in the afternoon can also help, provided that it does not keep you awake at night. And when it is midnight and there is still one chapter left, close the book. You will probably gain more from the sleep than from the chapter."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            {
+              "q": "What does the writer do in the first paragraph?",
+              "options": [["A", "describes how his or her own study habits failed"], ["B", "explains why examinations cause stress"], ["C", "argues against a common belief among students"], ["D", "compares students who sleep a lot with those who do not"]],
+              "key": "C",
+              "ex": "Penulis menolak keyakinan mahasiswa bahwa tidur mengurangi waktu belajar. Ia hanya mengaku pernah berpikir sama, tanpa menceritakan kegagalan.",
+              "ev": "Many students believe that sleep is time taken away from study ... points clearly in the other direction"
+            },
+            {
+              "q": "How did the researchers in the 1920s explain their results?",
+              "options": [["A", "Sleep kept new information from replacing the old."], ["B", "The students worked harder when they were rested."], ["C", "The brain repeats information during sleep."], ["D", "Meaningless material is easy to forget."]],
+              "key": "A",
+              "ex": "Menurut mereka, orang tidur tidak menerima hal baru sehingga informasi lama tidak terdorong keluar. Pengulangan oleh otak baru ditemukan pada 1990-an.",
+              "ev": "a sleeping person sees and hears nothing new, so there is nothing to push the old information out"
+            },
+            {
+              "q": "What was discovered in the experiment with rats?",
+              "options": [["A", "Rats need more sleep when they are learning."], ["B", "Rats moved around while they were asleep."], ["C", "Different brain cells were used during the day and at night."], ["D", "Brain cells repeated their earlier activity during sleep."]],
+              "key": "D",
+              "ex": "Sel otak yang sama aktif kembali saat tikus tidur dengan pola seperti ketika mengerjakan tugas. 'Running' hanya kiasan.",
+              "ev": "the same cells became active again, in patterns like those seen during the task"
+            },
+            {
+              "q": "What point does the writer make about people who sleep badly for several nights?",
+              "options": [["A", "They usually recover quickly."], ["B", "They do not realise how tired they are."], ["C", "They complain more than is necessary."], ["D", "They learn to work with less sleep."]],
+              "key": "B",
+              "ex": "Mereka merasa sudah terbiasa, padahal hasil tes menunjukkan kemampuannya terus turun. Opsi D adalah anggapan mereka yang keliru.",
+              "ev": "tired people are poor judges of their own condition"
+            }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Complete each sentence with the correct ending, A–G, below.",
+          "options": [
+            ["A", "had more sleep each night."],
+            ["B", "remembered less of what they saw."],
+            ["C", "could learn a completely new language."],
+            ["D", "got slightly better results the next day."],
+            ["E", "went to bed later than before."],
+            ["F", "find it naturally hard to fall asleep early."],
+            ["G", "need less sleep than adults do."]
+          ],
+          "items": [
+            { "q": "People who looked at pictures after a night without sleep", "key": "B", "ex": "Dua hari kemudian mereka mengenali lebih sedikit gambar daripada orang yang tidur normal.", "ev": "they recognised noticeably fewer of them than people who had slept normally" },
+            { "q": "People who experienced the same smell during learning and during sleep", "key": "D", "ex": "Keesokan harinya mereka mengingat materi sedikit lebih baik. Mempelajari bahasa baru saat tidur justru dibantah.", "ev": "The next day, they remembered the material a little better" },
+            { "q": "Teenagers whose body clocks are changing", "key": "F", "ex": "Jam tubuh remaja bergeser lebih malam sehingga sulit tidur sebelum pukul sebelas, dan itu bukan kemalasan.", "ev": "the body's internal clock moves later, so a sixteen-year-old who cannot fall asleep before eleven is not necessarily lazy" },
+            { "q": "Pupils in Seattle whose lessons started later", "key": "A", "ex": "Mereka tidur sekitar setengah jam lebih lama. Tidur lebih larut adalah ramalan orang tua yang tidak terbukti.", "ev": "They slept for about half an hour longer each night" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer in the passage? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Studying instead of sleeping is a poor use of a student's time.", "key": "YES", "ex": "Penulis menyebut mengorbankan tidur demi satu bab lagi sebagai tawar-menawar yang sangat merugikan.", "ev": "a student who gives it up in order to read one more chapter is making a very bad bargain" },
+            { "q": "The importance of sleep before learning is already well known to most people.", "key": "NO", "ex": "Penulis berkata fakta ini justru kurang dikenal secara luas.", "ev": "Sleep before learning matters as well, a fact that is less widely known" },
+            { "q": "It is worth buying products that use sounds or smells to improve memory during sleep.", "key": "NO", "ex": "Efeknya nyata tetapi kecil, dan penulis tidak menyarankan siapa pun mengeluarkan uang untuk itu.", "ev": "I would not advise anyone to spend money on it" },
+            { "q": "Schools should pay more attention to pupils' need for sleep.", "key": "YES", "ex": "Penulis menyatakan sekolah seharusnya menganggap tidur serius, dan kebanyakan belum melakukannya.", "ev": "schools ought to take it seriously, and most do not" },
+            { "q": "Teachers sleep better when the school day begins later.", "key": "NOT GIVEN", "ex": "Contoh Seattle hanya membahas murid; tidur para guru tidak disebut.", "ev": "They slept for about half an hour longer each night, and fewer of them were late for school" },
+            { "q": "Students should study the most difficult material early in the day.", "key": "NO", "ex": "Penulis justru menyarankan materi sulit diulang pada malam hari, sebelum tidur, agar diperkuat oleh tidur malam itu.", "ev": "Go over difficult material in the evening" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Plans for a university campus",
+      "prompt": "The maps below show a university campus today and the plans for its development.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "map",
+        "title": "Westmoor University campus: today and planned",
+        "maps": [
+          {
+            "title": "Today",
+            "features": [
+              { "label": "Library", "kind": "building", "x": 5, "y": 6, "w": 20, "h": 12 },
+              { "label": "Lecture halls", "kind": "building", "x": 32, "y": 6, "w": 22, "h": 14 },
+              { "label": "Car park", "kind": "parking", "x": 61, "y": 6, "w": 35, "h": 20 },
+              { "label": "Main road", "kind": "road", "x": 0, "y": 32, "w": 100, "h": 5 },
+              { "label": "Sports field", "kind": "green", "x": 5, "y": 43, "w": 38, "h": 22 },
+              { "label": "Canteen", "kind": "building", "x": 49, "y": 43, "w": 17, "h": 11 },
+              { "label": "Woodland", "kind": "green", "x": 72, "y": 43, "w": 24, "h": 22 }
+            ]
+          },
+          {
+            "title": "Planned",
+            "features": [
+              { "label": "Library (extended)", "kind": "building", "x": 5, "y": 6, "w": 20, "h": 22 },
+              { "label": "Lecture halls", "kind": "building", "x": 32, "y": 6, "w": 22, "h": 14 },
+              { "label": "Science centre", "kind": "building", "x": 61, "y": 6, "w": 20, "h": 20 },
+              { "label": "Garden", "kind": "green", "x": 84, "y": 6, "w": 13, "h": 20 },
+              { "label": "Footpath and cycle path", "kind": "path", "x": 0, "y": 32, "w": 100, "h": 5 },
+              { "label": "Sports field", "kind": "green", "x": 5, "y": 43, "w": 18, "h": 22 },
+              { "label": "Student flats", "kind": "building", "x": 26, "y": 43, "w": 17, "h": 22 },
+              { "label": "Canteen", "kind": "building", "x": 49, "y": 43, "w": 17, "h": 11 },
+              { "label": "Car park", "kind": "parking", "x": 72, "y": 43, "w": 24, "h": 9 },
+              { "label": "Woodland", "kind": "green", "x": 72, "y": 54, "w": 24, "h": 11 }
+            ]
+          }
+        ]
+      },
+      "sampleAnswer": "The two maps compare the present layout of Westmoor University with the way it will look after development.\n\nOverall, the campus will have more buildings and fewer cars. The most important changes are the removal of the main road and the construction of a science centre and student flats, while the lecture halls and the canteen will stay as they are.\n\nIn the northern part of the campus, the library in the west will be extended to the south, and it will be almost twice as large as it is now. The large car park in the north-east will disappear. A science centre will be built in its place, with a small garden to the east of it.\n\nThe main road, which currently divides the campus from west to east, will be replaced by a path for pedestrians and cyclists.\n\nSouth of this path, the sports field will lose about half of its area, because student flats are going to be built on its eastern side. Similarly, the woodland in the south-east will be reduced in order to make room for a new car park, which will be much smaller than the present one.",
+      "sampleNotes": "Task Achievement: overview menyebut arah perubahan utama dan hal yang tetap; semua perubahan pada peta dilaporkan dengan lokasi yang benar. Coherence: disusun menurut wilayah (utara, jalan di tengah, selatan). Lexical Resource: extended, replaced by, make room for, layout. Grammar: bentuk masa depan pasif (will be built, are going to be built) tepat untuk rencana."
+    },
+    "task2": {
+      "title": "Reducing plastic waste",
+      "essayType": "Problem and solution",
+      "prompt": "In many countries, the amount of plastic waste is increasing every year.\n\nWhat problems does this cause? What can be done to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Plastic is cheap, light and strong, so it is used for almost everything that we buy. Unfortunately, most of it is thrown away after a short time, and the amount of waste keeps growing. This essay will describe the main problems that this causes and suggest some ways of dealing with them.\n\nThe most obvious problem is damage to nature. Plastic does not disappear for hundreds of years, and a large part of it is carried by rivers to the sea. Turtles and seabirds often mistake it for food and die. There are also problems for people. In my home town, plastic bags regularly block the drains, so the streets are flooded after heavy rain. In places where there is no waste collection, families burn plastic behind their houses, and the smoke is harmful to their health.\n\nSeveral measures could improve the situation. First of all, governments should make companies responsible for the packaging they produce. If a company had to pay for collecting its empty bottles, it would soon design something better. Secondly, products that are used only once should become more expensive or be banned. When shops in my city began to charge for bags, most customers started to bring their own within a few weeks. Finally, recycling must be made easier. People are usually willing to separate their waste, but only if there are bins close to their homes and if they can trust that the material will really be used again.\n\nIn conclusion, plastic waste harms wildlife, causes floods and pollutes the air that we breathe. I believe that the best solution is to produce less of it in the first place, through laws and higher prices, while also giving ordinary people a simple way to recycle the rest.",
+      "sampleNotes": "Task Response: kedua pertanyaan (masalah dan solusi) dijawab lengkap dengan contoh lokal yang meyakinkan. Coherence: satu paragraf masalah, satu paragraf solusi, ditandai First of all, Secondly, Finally. Lexical Resource: waste collection, separate their waste, single-use dinyatakan dengan parafrase. Grammar: conditional tipe 2, relative clause, dan pasif dipakai akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        {
+          "topic": "Shopping",
+          "questions": ["Do you enjoy shopping?", "Do you usually buy things online or in shops?", "What was the last thing you bought?", "Do you always make a list before you go shopping?"]
+        },
+        {
+          "topic": "Sleep",
+          "questions": ["How many hours do you usually sleep?", "Do you ever sleep during the day?", "What do you do if you can't fall asleep?", "Did you go to bed early when you were a child?"]
+        },
+        {
+          "topic": "Trains",
+          "questions": ["How often do you travel by train?", "What do you like to do on a train journey?", "Are trains popular in your country?", "Would you like to work on a train?"]
+        }
+      ],
+      "modelAnswer": "Do you usually buy things online or in shops? – It depends on what it is. I buy books and phone accessories online because it's cheaper, but I never buy shoes that way. I've got quite wide feet, so I really have to try them on first.\n\nHow many hours do you usually sleep? – During the week, about six and a half, which isn't really enough. At the weekend I try to catch up, and I sometimes sleep until nine.\n\nWhat do you like to do on a train journey? – Mostly I just look out of the window and listen to music. I always take a book with me as well, but, to be honest, I hardly ever open it."
+    },
+    "part2": {
+      "promptText": "Describe an advertisement that you remember well.",
+      "points": ["where you saw or heard it", "what it was advertising", "what happened in it", "and explain why you remember it so well"],
+      "modelAnswer": "I'd like to tell you about an advert for a local brand of instant noodles. I must have been about twelve when I first saw it, and it was on television every evening, just before the news, so the whole family used to see it together.\n\nIn the advert, there's a young man who's working in a big city, far away from his home. It's raining, he comes back late to his little room, and he looks really tired. Then he makes himself a bowl of these noodles. When he smells it, you suddenly see his mother's kitchen, with his brothers and sisters all laughing around the table. After that he picks up the phone, and all he says is, 'Mum, have you eaten yet?' And that's the end. They only show the name of the product for the last two or three seconds.\n\nI think I remember it for several reasons. First, there was a song in it, a very simple one, and everybody at my school used to sing it. I can still remember every word, which is a bit embarrassing! Second, it was different from other adverts at that time. Most of them just shouted at you about low prices, but this one told a little story, and it didn't say that the noodles were delicious or healthy or anything like that.\n\nBut the main reason is that, a few years later, I moved away to study myself, and one rainy night I was doing exactly the same thing, eating noodles alone in my room. I laughed, and then I rang my mother. So I suppose the advert worked, because I was eating that brand!"
+    },
+    "part3": {
+      "topic": "Advertising and marketing",
+      "questions": [
+        "What kinds of advertising are most common in your country?",
+        "Why do companies use famous people in their adverts?",
+        "Do you think advertising makes people buy things they don't need?",
+        "Should there be rules about advertising to children?",
+        "How has the internet changed the way companies sell their products?",
+        "Can advertising ever be good for society?"
+      ],
+      "modelAnswer": "Why do companies use famous people in their adverts? – Mainly because we already know them and like them, so we pay attention. If I see a footballer drinking something, I might think, 'Well, if it's good enough for him, it's good enough for me', even though he probably never drinks it at home. It can go wrong, though. If the famous person does something bad, people connect it with the product.\n\nShould there be rules about advertising to children? – Yes, I think so. Small children often can't tell the difference between a cartoon and an advert, so they believe everything they see. My nephew, who's five, asks for a new toy after every video he watches. I wouldn't ban all adverts, but I'd stop companies from advertising sweets and fast food during children's programmes, because parents already have a hard enough job."
+    }
+  }
+}

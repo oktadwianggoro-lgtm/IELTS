@@ -241,6 +241,53 @@
       "explanation": "Second conditional passive: If + were + V3 (were banned), klausa utama would + V1 (would be cleaner).",
       "topics": ["environment"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-GRAM-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Rewrite as a second conditional: \"Public transport is not cheap, so most residents drive to work.\"",
+        "instructions": "Mulai dengan 'If public transport were cheap, most residents…'. Pertahankan 'drive to work'."
+      },
+      "answerKey": "If public transport were cheap, most residents would not drive to work.",
+      "acceptedAnswers": ["If public transport were cheap, most residents wouldn't drive to work.", "If public transport were cheap most residents would not drive to work.", "If public transport were cheap most residents wouldn't drive to work."],
+      "explanation": "Fakta sekarang dibalik menjadi pengandaian: 'is not cheap' → 'were cheap', dan 'drive' → 'would not drive'. Klausa hasil memakai would + V1; 'will not drive' salah karena tidak cocok dengan 'were'.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B1-GRAM-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "One word is missing from this process description: \"After the leaves are picked, they are dried on trays, and then they packed into boxes.\"",
+        "instructions": "Tambahkan SATU kata yang hilang dan tulis ulang seluruh kalimat."
+      },
+      "answerKey": "After the leaves are picked, they are dried on trays, and then they are packed into boxes.",
+      "acceptedAnswers": ["After the leaves are picked, they are dried on trays and then they are packed into boxes."],
+      "explanation": "Daun tidak mengemas dirinya sendiri, jadi dibutuhkan passive: they are packed. 'Be'-nya 'are' karena langkah lain dalam proses ini juga memakai present simple passive (are picked, are dried).",
+      "topics": ["science"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B1-GRAM-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the note. Which sentence correctly talks about Plan B as an unreal, imagined situation?",
+        "context": "Council note: Plan A has been approved and starts in May. Plan B, which included 200 more homes, was rejected and will not be used."
+      },
+      "options": [
+        { "id": "A", "text": "If Plan B were used, more homes would be built." },
+        { "id": "B", "text": "If Plan B is used, more homes will be built." },
+        { "id": "C", "text": "If Plan B would be used, more homes were built." },
+        { "id": "D", "text": "If Plan B were used, more homes will be built." }
+      ],
+      "answerKey": "A",
+      "explanation": "Plan B sudah ditolak, jadi situasinya hanya khayalan → second conditional: If + were + V3, would be + V3. B benar bentuknya, tetapi first conditional menyatakan Plan B masih mungkin dipakai. C menaruh 'would' di klausa if, dan D mencampur 'were' dengan 'will'.",
+      "topics": ["government-law", "cities-housing"],
+      "estimatedSeconds": 60
     }
   ]
 }

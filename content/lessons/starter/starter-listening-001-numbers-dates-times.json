@@ -264,6 +264,55 @@
       "explanation": "'Two thousand and fifteen' = 2015. Bukan 2050 (two thousand and fifty): 'fifteen' punya tekanan di akhir (fif-TEEN).",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "STARTER-LISTENING-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What time does the bus leave?",
+        "context": "Transcript: 'The bus leaves at twenty to seven.'",
+        "instructions": "Tulis jam dalam angka (digit)."
+      },
+      "answerKey": "6:40",
+      "acceptedAnswers": ["6.40", "06:40", "06.40"],
+      "explanation": "'Twenty to seven' = 20 menit SEBELUM jam 7, jadi 6:40. 7:20 salah, karena itu 'twenty past seven'. Kata 'to' berarti menuju jam berikutnya.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-LISTENING-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What is the NEW date of the appointment?",
+        "context": "Transcript: 'Your appointment was on the thirteenth of May, but the doctor is away, so we've moved it to the thirtieth.'"
+      },
+      "options": [
+        { "id": "A", "text": "30 May" },
+        { "id": "B", "text": "13 May" },
+        { "id": "C", "text": "3 May" },
+        { "id": "D", "text": "31 May" }
+      ],
+      "answerKey": "A",
+      "explanation": "Tanggal baru adalah 'the thirtieth' = 30 May. Tanggal 13 ('thirteenth') adalah jadwal lama; kata 'was' dan 'moved it to' menunjukkan perubahan. Perhatikan bunyinya: thir-TEENTH vs THIR-ti-eth.",
+      "topics": ["health"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-LISTENING-001-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Number of students this year: ____",
+        "context": "Transcript: 'Last year we had only seventeen students, but this year there are seventy.'",
+        "instructions": "Tulis angka (digit)."
+      },
+      "answerKey": "70",
+      "acceptedAnswers": ["seventy"],
+      "explanation": "Soal menanyakan tahun ini: 'seventy' = 70. 'Seventeen' (17) adalah jumlah tahun lalu. Bedakan tekanannya: seven-TEEN vs SEVEN-ty.",
+      "topics": ["education"],
+      "estimatedSeconds": 30
     }
   ]
 }

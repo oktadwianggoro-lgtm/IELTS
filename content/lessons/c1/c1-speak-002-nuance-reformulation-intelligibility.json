@@ -212,7 +212,7 @@
       "difficulty": 3,
       "prompt": {
         "text": "It's the most popular sport in my country — or ____, it's the most watched one; not many people actually play it.",
-        "instructions": "Isi dengan satu kata untuk reformulasi."
+        "instructions": "Isi dengan satu kata untuk reformulasi. 'Or ____' di sini berarti 'atau lebih tepatnya' (huruf pertama: r)."
       },
       "answerKey": "rather",
       "explanation": "'Or rather' dipakai untuk memperbaiki atau mempersempit pernyataan sebelumnya secara alami.",
@@ -250,6 +250,55 @@
       "explanation": "Koreksi diri yang efektif singkat dan langsung, tanpa permintaan maaf berulang atau memulai ulang. Ini menunjukkan kesadaran gramatikal tanpa merusak fluency.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "C1-SPEAK-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "In which sentence is the word 'record' stressed on the SECOND syllable?" },
+      "options": [
+        { "id": "A", "text": "She broke the national record last year." },
+        { "id": "B", "text": "There is no record of the phone call." },
+        { "id": "C", "text": "They plan to record the interview." },
+        { "id": "D", "text": "He has an impressive safety record." }
+      ],
+      "answerKey": "C",
+      "explanation": "Banyak pasangan noun-verb berbeda tekanan: noun REC-ord, verb re-CORD. Hanya di C kata ini berfungsi sebagai verb ('to record'). Di kalimat lain kata ini noun, sehingga tekanannya di suku kata pertama.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "C1-SPEAK-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "A speaker says: 'I didn't say the BUS was late', with strong stress on BUS. What does the speaker most likely mean?" },
+      "options": [
+        { "id": "A", "text": "I said that something else was late." },
+        { "id": "B", "text": "Another person said the bus was late." },
+        { "id": "C", "text": "I wrote it down instead of saying it." },
+        { "id": "D", "text": "I said the bus was early." }
+      ],
+      "answerKey": "A",
+      "explanation": "Tekanan kontras menunjuk pada kata yang dikoreksi. Karena 'BUS' yang ditekan, yang terlambat adalah hal lain. Untuk makna B yang ditekan adalah 'I', untuk C adalah 'SAY', dan untuk D adalah 'LATE'.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "C1-SPEAK-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Expensive phones aren't ____ better; it depends on what you use them for.",
+        "instructions": "Isi dengan satu adverbia sehingga 'aren't ____ better' berarti 'belum tentu lebih baik'."
+      },
+      "answerKey": "necessarily",
+      "acceptedAnswers": [
+        "always",
+        "automatically"
+      ],
+      "explanation": "'Not necessarily' menolak generalisasi tanpa menyatakan kebalikannya: ponsel mahal bisa lebih baik, bisa juga tidak. 'Always' dan 'automatically' juga diterima, tetapi 'necessarily' paling tepat untuk 'belum tentu'.",
+      "topics": ["technology"],
+      "estimatedSeconds": 35
     }
   ]
 }

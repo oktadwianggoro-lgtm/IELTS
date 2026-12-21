@@ -1,0 +1,207 @@
+{
+  "pelajaran": 29,
+  "soalDiperiksa": 208,
+  "soalBaru": 87,
+  "klasifikasi": {
+    "benar": 183,
+    "salah": 0,
+    "ambigu": 24,
+    "tidakRelevan": 0,
+    "pembahasanKurang": 1,
+    "butuhReferensi": 0
+  },
+  "temuan": [
+    {
+      "kode": "GLAB-001",
+      "jenis": "perbaikan-materi",
+      "masalah": "guidedPractice menyebut kata 'yang digarisbawahi', padahal tidak ada garis bawah.",
+      "tindakan": "diperbaiki: kata yang ditanya disebut langsung"
+    },
+    {
+      "kode": "GLAB-003-Q3",
+      "jenis": "ambigu",
+      "masalah": "Kalimat benar lain (useful pieces of information; useful information) ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "GLAB-004",
+      "jenis": "perbaikan-materi",
+      "masalah": "Penjelasan mengharuskan gerund/infinitive untuk semua kata kerja kedua, tanpa pengecualian modal.",
+      "tindakan": "diperbaiki: ditambah pengecualian modal"
+    },
+    {
+      "kode": "GLAB-004-Q4",
+      "jenis": "ambigu",
+      "masalah": "Bentuk 'to + verb' juga bisa dibenarkan.",
+      "tindakan": "diperbaiki: instruksi meminta SATU kata"
+    },
+    {
+      "kode": "GLAB-004-Q5",
+      "jenis": "ambigu",
+      "masalah": "Versi 'in order to' ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "GLAB-005-Q3",
+      "jenis": "ambigu",
+      "masalah": "Versi dengan 'and', 'as', dan 'since' ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "GLAB-005-Q5",
+      "jenis": "ambigu",
+      "masalah": "Soal huruf kapital tidak bisa dinilai: grader mengabaikan huruf besar/kecil, jadi kalimat yang belum diperbaiki dianggap benar.",
+      "tindakan": "diperbaiki: diubah menjadi MULTIPLE_CHOICE"
+    },
+    {
+      "kode": "PRON-001-Q4",
+      "jenis": "pembahasan-kurang",
+      "masalah": "Pembahasan menyebut sit/seat hanya berbeda panjang vokal, padahal kualitas vokalnya juga berbeda; pengecoh tidak dibahas.",
+      "tindakan": "diperbaiki: pembahasan ditulis ulang"
+    },
+    {
+      "kode": "PRON-002-Q2",
+      "jenis": "ambigu",
+      "masalah": "Opsi D 'increASE' juga menunjukkan tekanan di suku kata kedua.",
+      "tindakan": "diperbaiki: opsi D diganti"
+    },
+    {
+      "kode": "PRON-004-Q7",
+      "jenis": "ambigu",
+      "masalah": "Pertanyaan terbuka; aspek lain (tone, fluency, clarity) juga masuk akal.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "Koma desimal Indonesia (6,0) ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-001-Q3",
+      "jenis": "ambigu",
+      "masalah": "Koma desimal Indonesia (7,0) ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-001-Q7",
+      "jenis": "ambigu",
+      "masalah": "Koma desimal Indonesia (5,5) ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-001",
+      "jenis": "butuh-referensi",
+      "masalah": "Ketersediaan IELTS paper-based dapat berubah menurut waktu dan lokasi.",
+      "tindakan": "dibiarkan: perlu dicek ke ielts.org"
+    },
+    {
+      "kode": "STRAT-002",
+      "jenis": "perbaikan-materi",
+      "masalah": "Contoh jawaban siswa kurang kata 'about', tidak cocok dengan hitungan kata di penjelasan.",
+      "tindakan": "diperbaiki: contoh disesuaikan"
+    },
+    {
+      "kode": "STRAT-002-Q6",
+      "jenis": "ambigu",
+      "masalah": "'About 35 minutes' sebenarnya masih dalam batas kata, tetapi dianggap salah.",
+      "tindakan": "diperbaiki: soal, varian jawaban, dan pembahasan"
+    },
+    {
+      "kode": "STRAT-003-Q5",
+      "jenis": "ambigu",
+      "masalah": "Cara tulis jam lain ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-003-Q7",
+      "jenis": "ambigu",
+      "masalah": "Prediksi lain yang masuk akal ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STRAT-004-Q5",
+      "jenis": "ambigu",
+      "masalah": "Rephrase/explain/clarify juga cocok.",
+      "tindakan": "diperbaiki: varian jawaban dan pembahasan"
+    },
+    {
+      "kode": "STRAT-004",
+      "jenis": "butuh-referensi",
+      "masalah": "Perkiraan band per level CEFR bersifat kasar.",
+      "tindakan": "dibiarkan: perlu dicocokkan dengan tabel resmi IELTS"
+    },
+    {
+      "kode": "VBLD-001-Q2",
+      "jenis": "ambigu",
+      "masalah": "'Torrential rain' juga collocation yang benar.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "VBLD-002",
+      "jenis": "perbaikan-materi",
+      "masalah": "guidedPractice menyebut kata 'yang digarisbawahi', padahal tidak ada.",
+      "tindakan": "diperbaiki: kata disebut langsung"
+    },
+    {
+      "kode": "VBLD-002-Q6",
+      "jenis": "ambigu",
+      "masalah": "Parafrase formal lain yang benar ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "VBLD-003-Q2",
+      "jenis": "ambigu",
+      "masalah": "'Carbon dioxide' juga jawaban yang benar.",
+      "tindakan": "diperbaiki: kalimat, instruksi, dan pembahasan diubah agar hanya emissions"
+    },
+    {
+      "kode": "VBLD-003-Q5",
+      "jenis": "ambigu",
+      "masalah": "Rumpang terbuka untuk beberapa kata.",
+      "tindakan": "diperbaiki: arti kata ditambahkan di instruksi"
+    },
+    {
+      "kode": "VBLD-003-Q8",
+      "jenis": "ambigu",
+      "masalah": "'Green areas' ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "VBLD-004",
+      "jenis": "perbaikan-materi",
+      "masalah": "guidedPractice menyebut kata 'yang digarisbawahi', padahal tidak ada.",
+      "tindakan": "diperbaiki: kata disebut langsung"
+    },
+    {
+      "kode": "VBLD-004-Q2",
+      "jenis": "ambigu",
+      "masalah": "Posisi 'turn the music down' ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "VBLD-004-Q6",
+      "jenis": "ambigu",
+      "masalah": "Versi 'reduce sugar' lain ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STARTER-GRAM-002-Q6",
+      "jenis": "ambigu",
+      "masalah": "'My city has a big market' ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STARTER-LISTENING-002-Q2",
+      "jenis": "ambigu",
+      "masalah": "Pengelompokan digit lain ditolak.",
+      "tindakan": "diperbaiki: varian jawaban ditambahkan ke acceptedAnswers"
+    },
+    {
+      "kode": "STARTER-VOCAB-002-Q2",
+      "jenis": "ambigu",
+      "masalah": "Beberapa kata kerja cocok (misalnya make, skip).",
+      "tindakan": "diperbaiki: arti kalimat ditambahkan di instruksi"
+    }
+  ]
+}

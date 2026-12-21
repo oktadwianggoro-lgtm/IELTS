@@ -111,7 +111,7 @@
     "strategy": "1. Pelajari phrasal verbs per topik (hobi, keluarga, pekerjaan, kesehatan), bukan per partikel.\n2. Untuk setiap phrasal verb, catat: arti, apakah bisa dipisah, satu contoh kalimat tentang hidup Anda.\n3. Pilih 3-5 idiom yang benar-benar Anda sukai dan pahami; latih sampai terasa alami.\n4. Pakai idiom hanya ketika maknanya pas dengan jawaban Anda.\n5. Di Speaking, gunakan phrasal verbs; di Writing, ganti dengan padanan formal.\n6. Rekam jawaban Part 1 dan cek apakah phrasal verbs dan idiom terdengar alami atau dipaksakan.",
     "guidedPractice": [
       {
-        "prompt": "Ganti kata yang digarisbawahi dengan phrasal verb: 'I started playing badminton last year.'",
+        "prompt": "Ganti 'started playing' dengan phrasal verb: 'I started playing badminton last year.'",
         "hint": "I took up badminton last year."
       },
       {
@@ -177,7 +177,7 @@
         "instructions": "Tulis kalimat kedua yang sudah diperbaiki."
       },
       "answerKey": "Please turn it down.",
-      "acceptedAnswers": ["Please turn it down", "The music is too loud. Please turn it down."],
+      "acceptedAnswers": ["Please turn it down", "The music is too loud. Please turn it down.", "Please turn the music down."],
       "explanation": "Pronoun 'it' harus diletakkan di antara verb dan partikel: 'turn it down'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 30
@@ -236,7 +236,7 @@
         "instructions": "Tulis kalimat lengkap."
       },
       "answerKey": "People should reduce their sugar intake.",
-      "acceptedAnswers": ["People should reduce their sugar intake", "People should reduce their consumption of sugar.", "People should reduce sugar consumption.", "People should reduce their intake of sugar.", "People should reduce the amount of sugar they eat.", "People should reduce the amount of sugar they consume.", "People should reduce their sugar consumption.", "People should reduce their sugar intake."],
+      "acceptedAnswers": ["People should reduce their sugar intake", "People should reduce their consumption of sugar.", "People should reduce sugar consumption.", "People should reduce their intake of sugar.", "People should reduce the amount of sugar they eat.", "People should reduce the amount of sugar they consume.", "People should reduce their sugar consumption.", "People should reduce their sugar intake.", "People should reduce sugar.", "People should reduce sugar intake.", "People should reduce the amount of sugar in their diet."],
       "explanation": "'Cut down on' diganti dengan 'reduce' yang lebih formal untuk Writing.",
       "topics": ["health"],
       "estimatedSeconds": 40
@@ -256,6 +256,50 @@
       "explanation": "B memakai phrasal verbs (get on with, catch up) secara alami. A menumpuk idiom secara dipaksakan, C terlalu formal untuk Part 1, D tidak gramatikal.",
       "topics": ["society-culture"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-004-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"My grandmother is ill, so I look her after.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "My grandmother is ill, so I look after her.",
+      "acceptedAnswers": ["My grandmother is ill, so I'm looking after her.", "My grandmother is ill, so I am looking after her."],
+      "explanation": "'Look after' tidak bisa dipisah, jadi pronoun 'her' tetap di belakang: 'look after her'. Ini berbeda dengan 'turn off' yang bisa dipisah dan wajib menaruh pronoun di tengah: 'turn it off'.",
+      "topics": ["health"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "VBLD-004-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "I put ____ the report until Wednesday.",
+        "context": "I planned to write the report on Monday. On Monday I was too tired, so I decided to do it on Wednesday.",
+        "instructions": "Tulis satu partikel untuk melengkapi phrasal verb."
+      },
+      "answerKey": "off",
+      "explanation": "Laporan itu ditunda, jadi 'put off' (= postpone). 'Put on' berarti memakai (pakaian) dan 'put away' berarti menyimpan, jadi keduanya tidak cocok dengan cerita.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "VBLD-004-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which is the best formal version? \"The meeting was put off because nobody had found out the cause of the problem.\"" },
+      "options": [
+        { "id": "A", "text": "The meeting was postponed because nobody had discovered the cause of the problem." },
+        { "id": "B", "text": "The meeting was reduced because nobody had discovered the cause of the problem." },
+        { "id": "C", "text": "The meeting was postponed because nobody had looked for the cause of the problem." },
+        { "id": "D", "text": "The meeting was called off because nobody had figured out the cause of the problem." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Put off' = 'postpone' dan 'find out' = 'discover', jadi A menjaga makna dan bergaya formal. B salah karena 'reduce' = mengurangi. C mengubah makna: 'looked for' = mencari, bukan menemukan. D masih memakai phrasal verbs, dan 'called off' berarti dibatalkan.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 45
     }
   ]
 }

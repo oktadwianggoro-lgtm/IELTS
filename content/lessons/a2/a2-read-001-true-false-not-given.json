@@ -242,6 +242,51 @@
       "explanation": "Jika ada kata di teks yang membantah pernyataan → FALSE; jika tidak ada informasi → NOT GIVEN. Pengetahuan umum (A) dan kesamaan kata (C) tidak boleh dipakai sebagai dasar.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A2-READ-001-Q8",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The ferry operates in all types of weather.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "Since 2021, the small town of Tern Bay has had an electric ferry. It makes six trips a day across the bay, but it does not run when the wind is strong. A single ticket costs four dollars, and students pay half price. The ferry is quieter than the old diesel boat, and most local people say they like it. The town now plans to buy a second one."
+      },
+      "answerKey": "FALSE",
+      "explanation": "Teks berkata ferry 'does not run when the wind is strong', jadi ada cuaca yang membuatnya berhenti. 'All types of weather' bertentangan langsung → FALSE. Kata 'all' adalah kata penentu yang harus dicek; 'operates' = 'run'.",
+      "evidence": "Kalimat 2: '…it does not run when the wind is strong.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-READ-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "A student pays two dollars for a one-way trip.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "Since 2021, the small town of Tern Bay has had an electric ferry. It makes six trips a day across the bay, but it does not run when the wind is strong. A single ticket costs four dollars, and students pay half price. The ferry is quieter than the old diesel boat, and most local people say they like it. The town now plans to buy a second one."
+      },
+      "answerKey": "TRUE",
+      "explanation": "Tiket sekali jalan ('single' = 'one-way') empat dolar, dan pelajar membayar setengahnya ('half price'), yaitu dua dolar → TRUE. Angka 'two' tidak tertulis, tetapi bisa dihitung langsung dari teks, jadi bukan NOT GIVEN.",
+      "evidence": "Kalimat 3: 'A single ticket costs four dollars, and students pay half price.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "A2-READ-001-Q10",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The second ferry will be larger than the first one.",
+        "instructions": "Write TRUE, FALSE, or NOT GIVEN.",
+        "context": "Since 2021, the small town of Tern Bay has had an electric ferry. It makes six trips a day across the bay, but it does not run when the wind is strong. A single ticket costs four dollars, and students pay half price. The ferry is quieter than the old diesel boat, and most local people say they like it. The town now plans to buy a second one."
+      },
+      "answerKey": "NOT GIVEN",
+      "explanation": "Teks hanya berkata kota itu berencana membeli ferry kedua, tanpa menyebut ukurannya. Tidak ada kata yang membenarkan atau membantah 'larger' → NOT GIVEN. FALSE hanya tepat jika teks menulis ukurannya sama atau lebih kecil.",
+      "evidence": "Kalimat terakhir: 'The town now plans to buy a second one.' — ukurannya tidak disebut.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 55
     }
   ]
 }

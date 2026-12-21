@@ -253,7 +253,7 @@
         "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
       },
       "answerKey": "30 minutes",
-      "acceptedAnswers": ["thirty minutes", "first 30 minutes", "the first 30 minutes", "30 min", "30 mins"],
+      "acceptedAnswers": ["thirty minutes", "first 30 minutes", "30 min", "30 mins"],
       "explanation": "Paragraf B: 'The first 30 minutes cost nothing' — 'cost nothing' adalah paraphrase dari 'without paying'.",
       "evidence": "Paragraf B: 'The first 30 minutes cost nothing…'",
       "wordLimit": 2,
@@ -291,6 +291,66 @@
       "wordLimit": 2,
       "topics": ["government-law"],
       "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-READ-002-Q9",
+      "type": "MATCHING",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which paragraph contains examples of different reasons why people use the bicycles?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "D",
+      "explanation": "Paragraf D menyebut beberapa tujuan: 'ride to work or college' serta 'shopping or exercise'. Paragraf B menjelaskan CARA memakai layanan, bukan alasan orang memakainya, jadi B adalah jebakan.",
+      "evidence": "Paragraf D: '…ride to work or college, while others use the bicycles for shopping or exercise.'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "A2-READ-002-Q10",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which paragraph contains a positive opinion from a person who works for the city?",
+        "instructions": "Choose the correct paragraph, A-E. You may use any letter more than once.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "options": [
+        { "id": "A", "text": "Paragraph A" },
+        { "id": "B", "text": "Paragraph B" },
+        { "id": "C", "text": "Paragraph C" },
+        { "id": "D", "text": "Paragraph D" },
+        { "id": "E", "text": "Paragraph E" }
+      ],
+      "answerKey": "E",
+      "explanation": "Di paragraf E, Maria Lopez ('head of the transport department') percaya skema ini telah mengubah kota: pendapat positif dari pejabat. Paragraf A juga berisi pendapat, tetapi dari masyarakat umum dan negatif. Jangan mencoret E hanya karena paragraf itu dibuka dengan keluhan; satu paragraf bisa dipakai lebih dari sekali.",
+      "evidence": "Paragraf E: '…Maria Lopez, believes the scheme has changed the city…'",
+      "topics": ["government-law"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "A2-READ-002-Q11",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What did the council put on the bicycles so that it could find them?",
+        "instructions": "Answer with NO MORE THAN TWO WORDS from the text.",
+        "context": "A. In 2016, the city of Riverton had a problem. Its roads were full of cars every morning, and the air in the city centre was often grey with pollution. The local council decided to try something new: a public bicycle-sharing scheme. At first, many people laughed at the idea. They said the weather was too hot and the hills were too steep for cycling.\n\nB. The scheme opened with 300 bicycles and 25 stations, most of them near train stations and universities. Users download a free app, scan a code on the bicycle and ride away. The first 30 minutes cost nothing; after that, riders pay a small fee for each extra quarter of an hour. Bicycles must be returned to a station and cannot be left in the street.\n\nC. The early months were difficult. Several bicycles were stolen, and some were even found in the river that gives the city its name. The council responded by fitting GPS trackers to every bicycle and by introducing a deposit of 20 dollars for new users. Within a year, the number of missing bicycles fell by almost 80 percent.\n\nD. Today the scheme has grown to 1,200 bicycles and more than 90 stations. According to a council survey, about 40 percent of users ride to work or college, while others use the bicycles for shopping or exercise. Electric bicycles were added in 2021, and these have become especially popular with older residents, who find them easier on the hills.\n\nE. Not everyone is happy, however. Some shop owners complain that the stations take up parking spaces outside their businesses. Car drivers say the new cycle lanes have made traffic slower on some main roads. The council plans to hold public meetings next year to discuss where future stations should go. Despite these problems, the head of the transport department, Maria Lopez, believes the scheme has changed the city: 'People now see the bicycle as real transport, not just a toy for children.'"
+      },
+      "answerKey": "GPS trackers",
+      "explanation": "Paragraf C: 'fitting GPS trackers to every bicycle' — 'put on' adalah paraphrase dari 'fitting … to'. 'Deposit' juga tindakan melawan pencurian, tetapi itu uang yang dibayar pengguna, bukan sesuatu yang dipasang di sepeda. Salin bentuk jamaknya: 'trackers'.",
+      "evidence": "Paragraf C: 'The council responded by fitting GPS trackers to every bicycle…'",
+      "wordLimit": 2,
+      "topics": ["technology"],
+      "estimatedSeconds": 55
     }
   ]
 }

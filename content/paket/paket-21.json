@@ -1,0 +1,409 @@
+{
+  "code": "PAKET-21",
+  "order": 21,
+  "title": "Paket 21 — Bunyi, Batu, dan Pilihan",
+  "description": "Tes lengkap tingkat lanjut: asuransi alat musik, malam terbuka observatorium, etika penelitian, akustik gedung konser, lumut kerak, peti kemas, dan keengganan merugi. Menuntut pemahaman sikap, argumen berlapis, dan parafrase yang jauh.",
+  "tier": "ADVANCED",
+  "targetBand": "7.0–8.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Insuring a musical instrument",
+      "topic": "everyday-services",
+      "voices": { "Gareth": "m", "Ines": "f" },
+      "script": [
+        ["Gareth", "Good afternoon, Cadenza Insurance, Gareth speaking. How can I help?"],
+        ["Ines", "Hello. I've been relying on my ordinary home insurance to cover an instrument, and a colleague's just told me that's a terrible idea. So I'd like a quotation for a proper policy."],
+        ["Gareth", "Your colleague's quite right, I'm afraid. Household policies tend to be full of exceptions. Let me take some details. What's your name, please?"],
+        ["Ines", "Ines Lindqvist. That's L, I, N, D, Q, V, I, S, T. There's no U after the Q, which everybody puts in."],
+        ["Gareth", "Glad you warned me. And what's the instrument?"],
+        ["Ines", "It's a cello. It was made in France, in a workshop in Mirecourt."],
+        ["Gareth", "Very nice. Do you know the year?"],
+        ["Ines", "Well, the dealer who sold it to me thought eighteen seventy-four, because the third figure on the label is rather faint. But I've since had it examined properly, and it's definitely eighteen ninety-four."],
+        ["Gareth", "And its value? I should say that we go by what it would cost to replace now, not by what you paid."],
+        ["Ines", "Then that's quite different. I bought it for eleven thousand, but the expert who looked at it last spring put it at fourteen thousand five hundred pounds."],
+        ["Gareth", "That's the figure I'll use, then. Is there anything else you'd like on the policy? The case, for example?"],
+        ["Ines", "The case is just a standard one, so I'm not bothered about that. But I've got two bows, and one of them's worth more than my car. I'd certainly want those included."],
+        ["Gareth", "We can list them separately. Now, what do you mainly use the cello for? It affects the category you're in."],
+        ["Ines", "I play in a quartet, and we give perhaps ten concerts a year. But that's more of a passion than a living. What takes up most of my week is teaching, at a couple of secondary schools and privately."],
+        ["Gareth", "That's helpful, because it puts you in a cheaper band than a full-time performer. And when you're not using it, where's it kept?"],
+        ["Ines", "In my music room at home. It's on the first floor, and the windows lock. There's no safe or anything of that sort, but the whole house has an alarm, which we had put in two years ago."],
+        ["Gareth", "That'll do very well. Do you ever take it abroad?"],
+        ["Ines", "Occasionally. Is there a limit?"],
+        ["Gareth", "The basic policy gives you thirty days a year outside the country. You can extend that to sixty, or have no limit at all, but the price goes up in steps."],
+        ["Ines", "Let me think. There's a fortnight in Portugal at Easter, and we're touring Canada for a month in the summer. So thirty wouldn't be enough. It comes to forty-five days altogether."],
+        ["Gareth", "Sixty would cover you, then. I'll note down the forty-five so that my colleague can see why. Now, there are some conditions that I'm obliged to mention. You're covered on trains and planes, and backstage, provided that somebody you know is with it. What we never pay for is theft from an unattended vehicle. Not even if it's locked, and not even for five minutes."],
+        ["Ines", "I wouldn't dream of it. I even take it into motorway cafés with me."],
+        ["Gareth", "I wish all our customers did. The other thing is the excess, that is, the part of any claim that you pay yourself. It's normally two hundred and fifty pounds, but for teachers we bring that down to a hundred and fifty."],
+        ["Ines", "That's reasonable. What do you need from me to go ahead?"],
+        ["Gareth", "A copy of the written valuation, and some photographs. The front and back, obviously, and any damage or repairs. And because yours is an old instrument, we'd like a close-up of the label inside. It helps the police enormously if it ever turns up in a sale."],
+        ["Ines", "That might be tricky, but I'll try with a small torch. If I email everything tonight, when would I hear?"],
+        ["Gareth", "You'd have a quotation by tomorrow lunchtime, and if you accept it, the cover starts immediately."],
+        ["Ines", "Marvellous. Thank you, Gareth."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Cadenza Insurance: request for a quotation",
+          "limit": 2,
+          "items": [
+            { "q": "Customer: Ines ____", "key": "Lindqvist", "ex": "Dieja L-I-N-D-Q-V-I-S-T, tanpa huruf U setelah Q.", "ev": "That's L, I, N, D, Q, V, I, S, T." },
+            { "q": "Instrument: French cello. Year it was made: ____", "key": "1894", "ex": "Pedagang mengira 1874 karena label pudar, tetapi pemeriksaan memastikan 1894.", "ev": "it's definitely eighteen ninety-four" },
+            { "q": "Present value: £____", "key": "14,500", "alt": ["14500"], "ex": "£11,000 adalah harga beli; yang dipakai adalah nilai penggantian saat ini, £14,500.", "ev": "put it at fourteen thousand five hundred pounds" },
+            { "q": "Other items to be covered: two ____", "key": "bows", "ex": "Ines ingin dua penggeseknya diasuransikan; kotaknya tidak perlu.", "ev": "But I've got two bows" },
+            { "q": "Main use of instrument: ____", "key": "teaching", "ex": "Konser hanya sekitar sepuluh kali setahun; sebagian besar minggunya dipakai mengajar.", "ev": "What takes up most of my week is teaching" },
+            { "q": "Security at home: locking windows and an ____", "key": "alarm", "ex": "Tidak ada brankas, tetapi seluruh rumah dipasangi alarm.", "ev": "the whole house has an alarm" },
+            { "q": "Time spent abroad this year: ____ days", "key": "45", "alt": ["forty-five"], "ex": "Dua minggu di Portugal ditambah sebulan di Kanada menjadi 45 hari; 30 dan 60 adalah batas polis.", "ev": "It comes to forty-five days altogether." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Conditions and next steps",
+          "limit": 2,
+          "items": [
+            { "q": "No payment for theft from an unattended ____", "key": "vehicle", "ex": "Pencurian dari kendaraan tanpa penjaga tidak pernah diganti, sekalipun terkunci.", "ev": "What we never pay for is theft from an unattended vehicle." },
+            { "q": "Customer pays the first £____ of a claim", "key": "150", "ex": "Biasanya £250, tetapi untuk guru diturunkan menjadi £150.", "ev": "for teachers we bring that down to a hundred and fifty" },
+            { "q": "Send valuation and photographs, including one of the ____ inside the cello", "key": "label", "ex": "Karena alatnya tua, diperlukan foto jarak dekat label di bagian dalam.", "ev": "we'd like a close-up of the label inside" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open night at an observatory",
+      "topic": "science",
+      "voices": { "Fiona": "f" },
+      "script": [
+        ["Fiona", "Good evening, and welcome to Harrow Edge Observatory. I'm Fiona, one of the volunteers here, and it's lovely to see so many of you on such a cold night. Before we let you loose, I'd like to give you some background and a few practical points."],
+        ["Fiona", "The observatory opened in eighteen ninety-one. Visitors tend to assume that this hill was chosen because it's so dark. Well, it's fairly dark now, but in those days practically everywhere was. Nor is it particularly high; there are better peaks just to the north. What decided the matter was the railway. There was a small line serving the slate mine next door, and that meant a telescope weighing nine tonnes could be brought almost to the front door."],
+        ["Fiona", "That telescope is still in the main dome, and it works beautifully. Until the nineteen seventies it was used for measuring the positions of stars. Professional astronomers have moved on to mountain tops in Chile and the Canary Islands, of course, and the university students who come here do their project work on a much newer instrument behind the car park. So these days the old lady is kept almost entirely for evenings like this one, which I think is a rather good retirement."],
+        ["Fiona", "Now, light. Your eyes need about twenty minutes to adapt to the dark, and one bright screen can undo that for everybody around you. I'm not going to confiscate your phones, and you're welcome to take pictures outside, without a flash. But if you need to see where you're going, please use one of the red lamps from the basket by the door, not your phone. Red light hardly affects night vision."],
+        ["Fiona", "You'll have noticed a few clouds. The forecast is hopeful, but this is Britain. If the sky does close over, the indoor programme will go ahead just as it is. We can't offer refunds, I'm afraid, because the money's already gone on the roof. What we will do is stamp your ticket, so that you can use it again on any other open night this winter."],
+        ["Fiona", "And one word of warning about what you'll see. We should have an excellent view of Saturn, and in the small telescopes on the lawn, the Orion Nebula. The planet really does look like the drawings, and people often gasp. The nebula's another matter. You've all seen those magnificent pink and purple photographs, which are made by collecting light for hours. Your eye can't do that. What you'll get is a pale grey smudge. I'd ask you to remember that the light in that smudge set off well over a thousand years ago, and then I think you'll find it's quite enough."],
+        ["Fiona", "Right, the programme. At half past seven, in the library, Doctor Amin will be giving a talk about meteorites. He'll be passing some round, so you'll be able to hold something that's older than the earth's surface. Children are welcome, but the workshop next door may suit the younger ones better. It runs all evening, and they'll be making a sundial out of card, which they can take home and try out, assuming that the sun ever appears."],
+        ["Fiona", "On the flat roof, our local astronomy society will be pointing out the constellations. You don't need a telescope for that, but if you've brought binoculars, do take them up with you, because they'll show you a surprising number of extra stars. The tours of the main dome leave from the entrance hall every fifteen minutes. There are seventy-two steps and no lift, so we've put a camera on the telescope, and anybody who can't manage the climb can watch the same picture on a screen in the café."],
+        ["Fiona", "Finally, the shop's open until ten. It's all run by volunteers, and everything we make tonight will go towards repairing the shutters on the dome, which have a habit of sticking in frost. Do try the soup, too. Thank you, and enjoy the sky."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why was the observatory built on this particular hill?", "options": [["A", "It was the highest point in the area."], ["B", "Heavy equipment could be transported there."], ["C", "The sky was darker there than elsewhere."]], "key": "B", "ex": "Jalur kereta tambang memungkinkan teleskop sembilan ton dibawa ke sana. Dulu hampir semua tempat gelap, dan ada puncak yang lebih tinggi.", "ev": "What decided the matter was the railway." },
+            { "q": "What is the original telescope mainly used for today?", "options": [["A", "showing the sky to the public"], ["B", "training university students"], ["C", "recording the positions of stars"]], "key": "A", "ex": "Teleskop tua kini hampir hanya dipakai pada malam terbuka. Mahasiswa memakai alat baru, dan pengukuran bintang berhenti pada 1970-an.", "ev": "these days the old lady is kept almost entirely for evenings like this one" },
+            { "q": "What does Fiona ask visitors to do?", "options": [["A", "leave their phones at the entrance"], ["B", "avoid taking any photographs"], ["C", "borrow a special lamp if they need light"]], "key": "C", "ex": "Pengunjung diminta memakai lampu merah dari keranjang. Ponsel tidak disita dan memotret di luar boleh tanpa lampu kilat.", "ev": "please use one of the red lamps from the basket by the door, not your phone" },
+            { "q": "What will happen if the weather is cloudy?", "options": [["A", "Visitors will be allowed to come back another time."], ["B", "Visitors will receive some of their money back."], ["C", "The talks and activities will start later."]], "key": "A", "ex": "Tiket dicap agar bisa dipakai lagi. Uang tidak dikembalikan dan acara dalam ruangan tetap sesuai jadwal.", "ev": "stamp your ticket, so that you can use it again on any other open night this winter" },
+            { "q": "What does Fiona say about the Orion Nebula?", "options": [["A", "It is easier to see than Saturn."], ["B", "It will look less colourful than people may expect."], ["C", "It can only be photographed from the main dome."]], "key": "B", "ex": "Foto berwarna dibuat dengan mengumpulkan cahaya berjam-jam; mata hanya melihat noda abu-abu pucat.", "ev": "What you'll get is a pale grey smudge." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
+          "heading": "Tonight's programme",
+          "limit": 1,
+          "items": [
+            { "q": "Library, 7.30: talk on ____ with objects to handle", "key": "meteorites", "alt": ["meteorite"], "ex": "Dr Amin berbicara tentang meteorit dan mengedarkan contohnya.", "ev": "Doctor Amin will be giving a talk about meteorites" },
+            { "q": "Workshop, all evening: children can make a ____", "key": "sundial", "ex": "Anak-anak membuat jam matahari dari karton untuk dibawa pulang.", "ev": "they'll be making a sundial out of card" },
+            { "q": "Roof: guide to the constellations; visitors should take ____ if they have them", "key": "binoculars", "ex": "Teleskop tidak perlu, tetapi teropong membantu melihat lebih banyak bintang.", "ev": "if you've brought binoculars, do take them up with you" },
+            { "q": "Main dome: tours every 15 minutes; the view can also be seen on a screen in the ____", "key": "café", "alt": ["cafe"], "ex": "Yang tidak kuat menaiki 72 anak tangga bisa menonton gambar yang sama di kafe.", "ev": "can watch the same picture on a screen in the café" },
+            { "q": "Shop, until 10.00: profits will pay for work on the dome's ____", "key": "shutters", "ex": "Pendapatan malam ini dipakai memperbaiki penutup kubah yang sering macet saat beku.", "ev": "everything we make tonight will go towards repairing the shutters on the dome" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Revising an ethics proposal",
+      "topic": "academic-discussion",
+      "voices": { "Dr Moran": "f", "Kofi": "m" },
+      "script": [
+        ["Dr Moran", "Kofi, come and sit down. I gather that the ethics committee has sent your proposal back."],
+        ["Kofi", "Yes, and I must admit I was rather deflated. I thought that interviewing delivery riders about road safety was about as harmless as research gets."],
+        ["Dr Moran", "It isn't a rejection, you know. Most proposals come back once. What did they actually say?"],
+        ["Kofi", "They were quite complimentary about the method, and they said that thirty interviews was a sensible number. What bothered them was the section on possible harm. I'd written two lines, basically saying that there wasn't any."],
+        ["Dr Moran", "And can you see why that worried them?"],
+        ["Kofi", "I can now. If a rider tells me that he jumps red lights because his company sets impossible targets, he could get into trouble with the police, or lose his job."],
+        ["Dr Moran", "Precisely. Now, that brings us to recruitment. You were planning to ask the managers to pass on your invitation."],
+        ["Kofi", "It seemed the most efficient way. They've got everybody's contact details, and they've been very cooperative."],
+        ["Dr Moran", "I'm sure they have. But put yourself in the rider's position. Your boss hands you a leaflet and says that a researcher would like to talk to you. How free do you feel to say no?"],
+        ["Kofi", "Ah. Not very. And the boss would know who'd taken part, as well. I could put up notices at the cafés where they wait for orders instead."],
+        ["Dr Moran", "Much better. Then there's the question of payment. You're offering a twenty-pound voucher."],
+        ["Kofi", "One member of the committee thought that was excessive, but the others were happy with it, since it's roughly what they'd earn in the time. The real problem was my wording. I'd said that people would receive it 'on completion of the interview'."],
+        ["Dr Moran", "Which means that somebody who's upset and wants to stop halfway would lose the money."],
+        ["Kofi", "Yes, so I'll hand it over at the beginning. Then it isn't hanging over them."],
+        ["Dr Moran", "Good. What about anonymity? You've changed the names, I see."],
+        ["Kofi", "I thought that would be sufficient. But one of the companies has only nine riders, and just one of them's a woman. If I write 'a female rider in her fifties', everyone there will know exactly who it is, whatever I call her."],
+        ["Dr Moran", "That's a point that a lot of experienced researchers miss, so well spotted. You may need to leave out some of those details, even if they're interesting. And the recordings?"],
+        ["Kofi", "I'd intended to keep them until I graduate, in case I need to check something. The university's got a secure server, so it isn't a matter of someone stealing them. But a voice is a voice. You can't disguise it. So I'll type up each interview within a fortnight, and then delete the file."],
+        ["Dr Moran", "I think that's wise. One more thing: you'd also proposed to follow some of the riders on a bike and observe them. How attached are you to that?"],
+        ["Kofi", "I'm quite fond of the idea. The committee didn't object to it, actually, as long as the riders agreed."],
+        ["Dr Moran", "No, but I do, slightly. I don't doubt that it would be fun. But they'd ride perfectly with you behind them, so what would you learn? You've got plenty of material without it."],
+        ["Kofi", "Hmm. That's hard to argue with. All right, it goes."],
+        ["Dr Moran", "So let's settle what you need to do with the documents. The information sheet for participants?"],
+        ["Kofi", "It's four pages. Nobody's going to read that while they're waiting for a pizza. I ought to get it down to one."],
+        ["Dr Moran", "Yes, one side at most. The consent form, on the other hand, is a model of clarity. I wouldn't alter a word."],
+        ["Kofi", "Although a good third of the riders speak Portuguese as their first language, so I thought I'd have a version done for them. The department's got a small budget for that."],
+        ["Dr Moran", "Excellent, do. And the interview questions? They look sensible to me, but then I've never delivered a pizza in my life."],
+        ["Kofi", "Neither have I! My flatmate used to be a rider, though. I could try them out on him, and see if anything sounds odd."],
+        ["Dr Moran", "That's just the person you need. Which leaves the risk assessment."],
+        ["Kofi", "The famous two lines. I don't think there's anything there worth saving, is there?"],
+        ["Dr Moran", "Not a syllable. Put it to one side, open a blank page, and use the committee's checklist as your guide."],
+        ["Kofi", "Right. I'll send you everything by the end of the month."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the committee return Kofi's proposal?", "options": [["A", "The number of participants was too small."], ["B", "The dangers to participants were not dealt with adequately."], ["C", "The research method was not suitable for the topic."]], "key": "B", "ex": "Bagian tentang kemungkinan dampak buruk hanya dua baris. Metode dan jumlah wawancara justru dipuji.", "ev": "What bothered them was the section on possible harm. I'd written two lines" },
+            { "q": "What is wrong with recruiting riders through their managers?", "options": [["A", "Riders may feel that they have to take part."], ["B", "Managers may refuse to provide contact details."], ["C", "Managers may select only their best riders."]], "key": "A", "ex": "Rider akan sulit menolak permintaan atasannya. Para manajer sendiri sangat kooperatif.", "ev": "How free do you feel to say no?" },
+            { "q": "What does Kofi decide to do about the voucher?", "options": [["A", "reduce its value"], ["B", "offer it only to those who finish the interview"], ["C", "give it to participants before the interview"]], "key": "C", "ex": "Voucher diserahkan di awal agar peserta bebas berhenti. Nilainya tetap karena mayoritas komite setuju.", "ev": "so I'll hand it over at the beginning" },
+            { "q": "Kofi is concerned that participants could be identified by", "options": [["A", "other people who work for the same company."], ["B", "members of the ethics committee."], ["C", "readers who recognise the names he has chosen."]], "key": "A", "ex": "Di perusahaan dengan sembilan rider, rekan kerja langsung tahu siapa 'rider perempuan berusia lima puluhan', apa pun nama samarannya.", "ev": "everyone there will know exactly who it is, whatever I call her" },
+            { "q": "Why will Kofi delete the recordings soon after the interviews?", "options": [["A", "The university's server is not secure."], ["B", "Speakers can be recognised by their voices."], ["C", "He will not need to check them again."]], "key": "B", "ex": "Suara tidak bisa disamarkan. Server kampus aman, dan semula ia justru ingin menyimpannya untuk pengecekan.", "ev": "But a voice is a voice. You can't disguise it." },
+            { "q": "What does Dr Moran think about the plan to observe riders at work?", "options": [["A", "It would be too dangerous."], ["B", "The committee is unlikely to approve it."], ["C", "It would not produce reliable information."]], "key": "C", "ex": "Rider akan berkendara sempurna bila diikuti sehingga tidak ada yang bisa dipelajari. Komite sendiri tidak keberatan.", "ev": "But they'd ride perfectly with you behind them, so what would you learn?" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What will Kofi do with each of the following documents? Choose FOUR answers from the box and write the correct letter, A–G, next to Questions 27–30.",
+          "options": [["A", "have it translated"], ["B", "make it shorter"], ["C", "ask Dr Moran to rewrite it"], ["D", "test it on somebody with relevant experience"], ["E", "leave it out of the proposal"], ["F", "write it again from the beginning"], ["G", "add some illustrations"]],
+          "items": [
+            { "q": "information sheet", "key": "B", "ex": "Empat halaman dipangkas menjadi satu halaman.", "ev": "It's four pages. ... I ought to get it down to one." },
+            { "q": "consent form", "key": "A", "ex": "Isinya tidak diubah, tetapi dibuat versi bahasa Portugis untuk sepertiga rider.", "ev": "speak Portuguese as their first language, so I thought I'd have a version done for them" },
+            { "q": "interview questions", "key": "D", "ex": "Pertanyaan diujicobakan pada teman serumah yang pernah menjadi rider.", "ev": "My flatmate used to be a rider, though. I could try them out on him" },
+            { "q": "risk assessment", "key": "F", "ex": "Tidak ada yang layak dipertahankan; Kofi memulai dari halaman kosong.", "ev": "Put it to one side, open a blank page" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The acoustics of concert halls",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Morning, everyone. Last week we dealt with keeping sound out of buildings. Today we turn to a more delicate matter, which is what happens to sound inside them, and in particular in rooms designed for music. Until about a hundred and thirty years ago, nobody could tell you in advance whether a new hall would sound glorious or dreadful. Architects copied buildings that had turned out well, and hoped. One of the most respected of them, Charles Garnier, who designed the Paris Opera, cheerfully admitted that he'd found no reliable principles at all, and had simply trusted to luck."],
+        ["Lecturer", "The person who changed that was a young physicist at Harvard, Wallace Sabine. In eighteen ninety-five he was asked to do something about a new lecture room in which nobody could understand a word. The trouble was that every syllable hung in the air for more than five seconds and ran into the ones that followed. Sabine's equipment was wonderfully simple. He used an organ pipe to produce a steady note, stopped it, and timed how long it took to become inaudible. To change the conditions, he borrowed hundreds of cushions from a theatre nearby, and laid them along the seats. He had to work in the middle of the night, when the streets were quiet, and the cushions had to be back by morning."],
+        ["Lecturer", "What came out of these labours was a remarkably neat relationship. The time that sound takes to die away, which we call the reverberation time, depends on just two things: the volume of the room, and the total amount of absorption in it. A large room full of hard surfaces will ring on; a small one full of curtains and people will not. Sabine was able to use this when he advised on the design of Boston's Symphony Hall, which opened in nineteen hundred, and is still regarded as one of the finest anywhere."],
+        ["Lecturer", "So what is the right figure? It depends entirely on what you're listening to. For speech, about one second is comfortable. For a large orchestra playing nineteenth-century music, most listeners prefer something close to two. Opera falls somewhere in between, because the audience wants warmth from the orchestra, but would also like to follow the words. And there's a practical complication. The most absorbent thing in any hall is the audience. An orchestra that rehearses in an empty room may find it quite transformed by the evening. That's why the seats in a good modern hall are upholstered so that each one, when it's empty, soaks up about as much sound as a person would."],
+        ["Lecturer", "For some decades it was thought that if you got the reverberation right, the rest would follow. It didn't. In nineteen sixty-two a hall opened in New York amid great publicity, designed with the best scientific advice available. The critics hated it. Musicians complained that they couldn't hear one another. It was altered again and again, and eventually the whole interior was torn out. Part of the explanation was that the plans had been changed at a late stage to fit in more seats, which altered the shape of the room."],
+        ["Lecturer", "And shape turned out to matter a great deal. Research in the late sixties and seventies showed that we don't only care how long sound lasts, but where it comes from. When strong reflections reach us from the side, a fraction of a second after the direct sound, we have the impression of being surrounded by the music. Reflections from the ceiling arrive at both ears at once, and don't have that effect. This explains the success of the old halls that are shaped like a shoebox: tall, long and above all narrow, so that no seat is far from a wall. Nobody had planned it. Their builders were limited by the length of the timber beams that held up the roof."],
+        ["Lecturer", "A shoebox isn't the only solution, though. In Berlin in nineteen sixty-three, the orchestra was placed near the middle, with the audience rising around it in blocks, like terraces in a vineyard. The low walls between the blocks do the job that side walls would do elsewhere. It brings people closer to the players, although if you sit behind a singer, you'll have a rather different evening from the person in front."],
+        ["Lecturer", "These days we can build a hall inside a computer and listen to it before a single brick is laid. Does that mean the problem's been solved? I'm doubtful. The software is superb at telling us what will reach the ear. It's far less good at telling us whether we'll like it. In listening tests, people with equally good hearing consistently divide into those who want clarity and those who want richness. No calculation can satisfy both. Next week we'll go on to look at outdoor stages."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Wallace Sabine and after",
+          "limit": 1,
+          "items": [
+            { "q": "Before Sabine, architects imitated successful halls and depended on ____", "key": "luck", "ex": "Garnier mengaku tidak menemukan prinsip apa pun dan hanya mengandalkan keberuntungan.", "ev": "had simply trusted to luck" },
+            { "q": "In 1895, Sabine measured how long the sound of an organ ____ lasted in a lecture room", "key": "pipe", "ex": "Ia membunyikan pipa organ, menghentikannya, lalu mengukur waktu sampai tak terdengar.", "ev": "He used an organ pipe to produce a steady note" },
+            { "q": "He altered the room by using ____ that belonged to a theatre", "key": "cushions", "ex": "Ratusan bantal kursi dipinjam dari teater terdekat dan dikembalikan sebelum pagi.", "ev": "he borrowed hundreds of cushions from a theatre nearby" },
+            { "q": "He showed that reverberation time depends on the room's ____ and the absorption in it", "key": "volume", "ex": "Dua faktor penentu: volume ruangan dan jumlah penyerapan bunyi.", "ev": "depends on just two things: the volume of the room, and the total amount of absorption in it" },
+            { "q": "A reverberation time of around one second is suitable for ____", "key": "speech", "ex": "Sekitar satu detik cocok untuk ucapan; orkestra besar memerlukan hampir dua detik dan opera di antaranya.", "ev": "For speech, about one second is comfortable." },
+            { "q": "In modern halls, an empty ____ absorbs roughly as much sound as a person", "key": "seat", "alt": ["chair"], "ex": "Kursi dilapisi sedemikian rupa sehingga saat kosong menyerap bunyi sebanyak satu orang.", "ev": "the seats in a good modern hall are upholstered so that each one, when it's empty, soaks up about as much sound as a person would" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "The lecturer mentions the New York hall in order to show that", "options": [["A", "scientific advice was ignored by its architects from the start."], ["B", "a good reverberation time does not guarantee success."], ["C", "musicians and critics rarely agree about acoustics."]], "key": "B", "ex": "Contoh ini menyusul pernyataan bahwa mengatur reverberasi saja ternyata tidak cukup. Gedung itu dirancang dengan saran ilmiah terbaik, dan kritikus maupun musisi sama-sama kecewa.", "ev": "it was thought that if you got the reverberation right, the rest would follow. It didn't." },
+            { "q": "Why do traditional 'shoebox' halls sound so good?", "options": [["A", "Listeners receive strong reflections from the side walls."], ["B", "The high ceiling sends sound to both ears at once."], ["C", "The wooden beams in the roof absorb unwanted noise."]], "key": "A", "ex": "Ruangan yang sempit membuat setiap kursi dekat dengan dinding samping, sehingga pendengar merasa dikelilingi musik. Pantulan langit-langit tidak memberi efek itu.", "ev": "above all narrow, so that no seat is far from a wall" },
+            { "q": "What disadvantage of the Berlin design does the lecturer mention?", "options": [["A", "The audience is further from the stage."], ["B", "The low walls block the view for some people."], ["C", "The quality of the sound varies with where one sits."]], "key": "C", "ex": "Duduk di belakang penyanyi memberi pengalaman yang berbeda dari duduk di depan. Penonton justru lebih dekat dengan pemain.", "ev": "if you sit behind a singer, you'll have a rather different evening from the person in front" },
+            { "q": "What is the lecturer's opinion of computer models of concert halls?", "options": [["A", "They cannot settle differences of personal taste."], ["B", "They are not yet accurate enough to be useful."], ["C", "They have solved the main problems of hall design."]], "key": "A", "ex": "Perangkat lunak hebat memprediksi bunyi, tetapi pendengar terbagi antara kejernihan dan kekayaan bunyi; hitungan tidak bisa memuaskan keduanya.", "ev": "It's far less good at telling us whether we'll like it." }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Lichens: Two Lives in One",
+      "topic": "science",
+      "paragraphs": [
+        "Most people have walked past lichens every day of their lives without giving them a second glance. They form the grey and orange patches on old gravestones, the green crust on the shaded side of a trunk, and the pale tangles that hang from branches in damp forests. By some estimates they are the dominant vegetation on around seven per cent of the earth's land surface, much of it too cold, too dry or too bare for anything else. They have no roots, leaves or flowers. What is stranger still, a lichen is not, in the usual sense, a single organism at all.",
+        "This was first proposed in the late 1860s by the Swiss botanist Simon Schwendener. Looking through his microscope, he concluded that every lichen was a partnership between a fungus and countless cells of an alga. He described the arrangement in rather dramatic terms, with the fungus as a master and the algae as its captured slaves. Leading lichen specialists were outraged, partly because the idea threatened their status as experts on an independent group of plants, and for several decades some of them refused to accept it. Schwendener was nevertheless right about the essentials. The alga, or in some species a type of bacterium, uses sunlight to manufacture sugars. The fungus, which cannot feed itself in this way, absorbs a share of them and in return provides a structure that holds moisture and gives shelter from fierce light.",
+        "Whether the bargain is a fair one remains open to debate, since many of the algae can live perfectly well on their own while the fungus generally cannot. The number of partners is also uncertain. In 2016 a team of researchers reported that numerous lichens contained a second fungus, a yeast embedded in the outer layer, which had been overlooked for a century and a half. Later studies found the yeast in some specimens but not in others, and its role, if it has one, is still disputed. Some biologists now prefer to describe a lichen not as a pair but as a miniature ecosystem.",
+        "Lichens live slowly. Many of the crusty species that grow on rock spread by less than a millimetre a year, and certain Arctic specimens are believed to be several thousand years old. In the 1950s the Austrian botanist Roland Beschel realised that this could be put to use. If the rate of growth is known for a particular district, the diameter of the largest lichen on a boulder gives a minimum age for the moment when its surface was first exposed. The technique has been used to date the debris left behind by retreating glaciers, as well as rockfalls set off by earthquakes. It has to be calibrated locally, for instance against gravestones, on which the date is conveniently provided.",
+        "Without roots, lichens take what they need directly from rain and air, and they have little means of getting rid of anything harmful. That makes them sensitive witnesses. In 1866 the Finnish naturalist William Nylander noted that species which were common outside Paris were missing from most of the city's parks, and suggested that the quality of the air was responsible. A century later, surveys across Britain matched the presence or absence of certain lichens to levels of sulphur dioxide from burning coal. As that form of pollution has declined, many species have returned to towns. They have not always been the same ones, however. Ammonia from intensive farming and nitrogen compounds from traffic favour a small number of tolerant kinds, among them a bright orange one which now covers roofs and branches in many rural areas.",
+        "The same habit of soaking up whatever falls from the sky has had more troubling results. In northern Scandinavia, reindeer survive the winter largely by digging through the snow for lichens. After the accident at the Chernobyl nuclear power station in 1986, radioactive caesium drifted north and was deposited by rain. The lichens absorbed it, the reindeer ate the lichens, and tens of thousands of animals had to be declared unfit for human consumption. For the Sami people, whose economy and culture are bound up with herding, the consequences lasted for years.",
+        "Yet it is toughness, rather than vulnerability, for which lichens are now attracting attention. When conditions become unbearable they simply dry out and shut down, sometimes for months, and begin to function again within minutes of being wetted. In 2005 two species were carried into orbit on an unmanned spacecraft and exposed for about two weeks to vacuum, extreme temperatures and unfiltered sunlight. Back on earth they recovered fully. No one claims that this proves life could travel between planets. But it is a useful corrective to the assumption that an organism must be complicated, or even be one organism, in order to be resilient."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the reading passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "Some opponents of Schwendener's theory had a professional interest in rejecting it.", "key": "TRUE", "ex": "Para ahli lumut kerak marah antara lain karena status keahlian mereka terancam.", "ev": "partly because the idea threatened their status as experts on an independent group of plants" },
+            { "q": "The algae found in lichens are generally less able to survive alone than the fungi.", "key": "FALSE", "ex": "Kebalikannya: banyak alga bisa hidup sendiri, sedangkan jamurnya umumnya tidak.", "ev": "many of the algae can live perfectly well on their own while the fungus generally cannot" },
+            { "q": "Later research has confirmed that yeast is present in all lichens.", "key": "FALSE", "ex": "Studi lanjutan menemukan ragi hanya pada sebagian spesimen.", "ev": "Later studies found the yeast in some specimens but not in others" },
+            { "q": "Beschel's method is less accurate in the Arctic than in warmer regions.", "key": "NOT GIVEN", "ex": "Teks hanya menyatakan metode perlu dikalibrasi secara lokal, tanpa membandingkan ketepatannya antarwilayah.", "ev": "It has to be calibrated locally, for instance against gravestones" },
+            { "q": "The decline in sulphur dioxide has allowed lichens to grow again in urban areas.", "key": "TRUE", "ex": "Seiring turunnya pencemaran dari batu bara, banyak spesies kembali ke kota.", "ev": "As that form of pollution has declined, many species have returned to towns." },
+            { "q": "The two species sent into space had been chosen because they came from cold climates.", "key": "NOT GIVEN", "ex": "Teks menyebut dua spesies dikirim ke orbit, tetapi alasan pemilihannya tidak dijelaskan.", "ev": "In 2005 two species were carried into orbit on an unmanned spacecraft" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "heading": "Lichens: structure and uses",
+          "limit": 2,
+          "items": [
+            { "q": "In exchange for sugars, the fungus protects its partner from strong light and keeps in ____", "key": "moisture", "ex": "Jamur menyediakan struktur yang menahan kelembapan dan melindungi dari cahaya kuat.", "ev": "provides a structure that holds moisture and gives shelter from fierce light" },
+            { "q": "Because of the variety of life inside it, a lichen may be regarded as a miniature ____", "key": "ecosystem", "ex": "Sebagian ahli biologi menyebut lumut kerak sebagai ekosistem mini, bukan pasangan.", "ev": "not as a pair but as a miniature ecosystem" },
+            { "q": "Beschel's dating method relies on the ____ of the biggest lichen on a rock", "key": "diameter", "alt": ["the diameter"], "ex": "Garis tengah lumut kerak terbesar menunjukkan usia minimum permukaan batu.", "ev": "the diameter of the largest lichen on a boulder gives a minimum age" },
+            { "q": "Local growth rates can be checked by examining lichens on ____", "key": "gravestones", "alt": ["dated gravestones"], "ex": "Batu nisan memuat tanggal sehingga cocok untuk kalibrasi.", "ev": "for instance against gravestones, on which the date is conveniently provided" },
+            { "q": "An orange species has become common because of emissions from vehicles and ____", "key": "intensive farming", "alt": ["farming"], "ex": "Amonia dari pertanian intensif dan senyawa nitrogen dari lalu lintas menguntungkan spesies yang toleran.", "ev": "Ammonia from intensive farming and nitrogen compounds from traffic favour a small number of tolerant kinds" },
+            { "q": "In 1986, lichens absorbed ____, which then entered the bodies of reindeer", "key": "radioactive caesium", "alt": ["caesium"], "ex": "Sesium radioaktif dari Chernobyl diserap lumut kerak yang lalu dimakan rusa kutub.", "ev": "radioactive caesium drifted north and was deposited by rain" },
+            { "q": "In very harsh conditions, lichens dry out, but they become active again within ____ of getting wet", "key": "minutes", "ex": "Lumut kerak berfungsi kembali dalam hitungan menit setelah basah; 'months' adalah lamanya masa kering.", "ev": "begin to function again within minutes of being wetted" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Box That Emptied the Docks",
+      "topic": "economy-business",
+      "paragraphs": [
+        "In the middle of the twentieth century, a cargo ship could spend as long tied up in port as it did at sea. Its hold might contain sacks of coffee, bales of cotton, barrels, crates and machinery, some two hundred thousand separate items in one well-documented case, and every one of them had to be lifted, carried and stacked by gangs of men. The work was dangerous and irregular. It was also slow, and an owner whose vessel is standing still is losing money. Theft was so common that it was regarded almost as part of the wages. For many goods, the cost of getting them across a quay was greater than the cost of getting them across an ocean.",
+        "The man usually credited with changing this knew little about ships. Malcolm McLean had built up one of the largest trucking firms in the United States, and what interested him was avoiding traffic jams on the coastal highways. His first thought was to drive whole trailers on board. When he saw how much space the wheels would waste, he decided to leave them behind and carry only the body of the truck, a plain metal box that could be stacked. In April 1956 a converted oil tanker, the Ideal X, sailed from New Jersey to Texas with fifty-eight of these boxes on its deck. Loading it had cost a small fraction of what traditional methods would have required.",
+        "It would be a mistake to call the container an invention. Railways and shipping lines in several countries had experimented with large boxes for decades, and had generally given them up. A box that has to be packed at the dock, or that will not fit the next company's crane, saves nobody very much. McLean's real contribution was to see that the ship, the crane, the truck, the port and the box had to be redesigned together, as parts of one system. His insight was that the customer did not care about ships. The customer wanted goods moved from one door to another.",
+        "Such a system could not spread while each firm used boxes of a different length with different fittings. Throughout the 1960s committees of engineers argued over dimensions, a debate which was as tedious as it was important. One major obstacle was removed when McLean's company agreed to give up its patent rights on the corner fittings by which containers are lifted and locked together, so that they could become the basis of an international standard. By the end of the decade the principal sizes had been settled. A container filled in one country could now be handled by any suitably equipped port, railway or lorry in the world.",
+        "For the ports themselves, the results were brutal. Loading a ship had once taken hundreds of workers most of a week; now a few dozen could do it in a day. In some places the unions negotiated generous compensation, while in others there were long and bitter strikes, but nowhere did the old jobs survive in anything like their former numbers. Nor was the loss confined to individuals. Container terminals need deep water and huge areas of flat land for stacking, which the historic docks in the heart of London or Manhattan could not provide. Trade shifted to places few people had heard of, such as Felixstowe on the English coast, and entire waterside districts fell silent. Decades later many reappeared as expensive apartments.",
+        "Economists agree that the container encouraged world trade, but have found it surprisingly hard to say by how much. It arrived at the same time as lower import taxes, better telephones and larger ships of every kind, and separating one influence from another is not straightforward. Freight rates did not fall immediately either, partly because fuel prices soared in the 1970s. What is clearer is the effect on the way in which businesses are organised. Once deliveries became dependable, a manufacturer no longer needed a warehouse full of spare parts. Components could be made wherever it was cheapest and arrive on the day they were required. The label stating that a product was 'made in' a single country began to lose its meaning.",
+        "The system's great strength, its uniformity, also turns out to be a source of weakness. Ships have grown so large that only a limited number of harbours can receive them, and trouble at any of these is quickly felt elsewhere. When one giant vessel ran aground in the Suez Canal in 2021, factories thousands of kilometres away found themselves short of parts within weeks. Because containers are sealed and look alike, only a small proportion can be opened by customs officers, a fact well known to smugglers. And since some countries export far more than they import, millions of boxes make their return journey containing nothing but air. The container solved the problem of the dock. In doing so, it moved the difficulty to places where it is harder to see."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The reading passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i–x.",
+          "options": [["i", "Agreement on a common design"], ["ii", "Social and geographical costs"], ["iii", "The hidden drawbacks of a successful system"], ["iv", "Why shipowners opposed the container"], ["v", "An old idea applied in a new way"], ["vi", "An outsider's solution to a transport problem"], ["vii", "An influence that is difficult to measure"], ["viii", "The rising cost of building ships"], ["ix", "The expense and delay of handling goods by hand"], ["x", "How dock workers' lives were improved"]],
+          "items": [
+            { "q": "Paragraph A", "key": "ix", "ex": "Bongkar muat satu per satu oleh tenaga manusia lambat dan mahal, bahkan melebihi biaya menyeberangi samudra.", "ev": "every one of them had to be lifted, carried and stacked by gangs of men" },
+            { "q": "Paragraph B", "key": "vi", "ex": "McLean pengusaha truk yang tidak paham kapal (outsider) dan ingin menghindari kemacetan.", "ev": "The man usually credited with changing this knew little about ships." },
+            { "q": "Paragraph C", "key": "v", "ex": "Kotak besar sudah lama dicoba; yang baru adalah merancang semuanya sebagai satu sistem.", "ev": "It would be a mistake to call the container an invention." },
+            { "q": "Paragraph D", "key": "i", "ex": "Para insinyur akhirnya menyepakati ukuran dan pengunci standar internasional.", "ev": "By the end of the decade the principal sizes had been settled." },
+            { "q": "Paragraph E", "key": "ii", "ex": "Pekerjaan hilang (sosial) dan perdagangan pindah dari pelabuhan lama (geografis). Judul x bertentangan dengan isi paragraf.", "ev": "Nor was the loss confined to individuals. ... Trade shifted to places few people had heard of" },
+            { "q": "Paragraph F", "key": "vii", "ex": "Ekonom sulit memisahkan pengaruh peti kemas dari faktor lain.", "ev": "have found it surprisingly hard to say by how much" },
+            { "q": "Paragraph G", "key": "iii", "ex": "Keseragaman sistem menimbulkan kelemahan yang tidak langsung terlihat.", "ev": "it moved the difficulty to places where it is harder to see" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What made McLean reject his original plan?", "options": [["A", "Trailers were too heavy for the cranes."], ["B", "The wheels of the trailers would take up too much room."], ["C", "Port authorities refused to allow trucks on board."], ["D", "Traffic on the coastal highways had improved."]], "key": "B", "ex": "Rencana awal adalah menaikkan trailer utuh, tetapi rodanya membuang terlalu banyak ruang.", "ev": "When he saw how much space the wheels would waste, he decided to leave them behind" },
+            { "q": "What does the writer say about the historic docks of London and Manhattan?", "options": [["A", "They closed because of long strikes."], ["B", "They were rebuilt in order to receive larger ships."], ["C", "They paid less compensation than other ports."], ["D", "They were physically unsuitable for container traffic."]], "key": "D", "ex": "Dermaga lama tidak punya perairan dalam dan lahan datar yang luas. Pemogokan disebut, tetapi bukan sebagai penyebab penutupan dermaga itu.", "ev": "need deep water and huge areas of flat land for stacking, which the historic docks in the heart of London or Manhattan could not provide" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Effects on business and trade",
+          "limit": 1,
+          "items": [
+            { "q": "The effect of containers on shipping charges was at first disguised, in part by an increase in the price of ____.", "key": "fuel", "ex": "Tarif angkutan tidak langsung turun, antara lain karena harga bahan bakar melonjak pada 1970-an.", "ev": "partly because fuel prices soared in the 1970s" },
+            { "q": "Since goods now arrived reliably, a manufacturer could operate without a large ____ for storing parts.", "key": "warehouse", "ex": "Pengiriman yang bisa diandalkan membuat gudang penuh suku cadang tidak lagi diperlukan.", "ev": "a manufacturer no longer needed a warehouse full of spare parts" },
+            { "q": "The fact that containers look the same is helpful to ____, because few are inspected.", "key": "smugglers", "ex": "Hanya sedikit peti yang bisa dibuka petugas bea cukai, dan penyelundup mengetahuinya.", "ev": "only a small proportion can be opened by customs officers, a fact well known to smugglers" },
+            { "q": "Differences between exports and imports mean that many containers carry only ____ on the way back.", "key": "air", "ex": "Jutaan peti pulang dalam keadaan kosong, hanya berisi udara.", "ev": "millions of boxes make their return journey containing nothing but air" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Are We Really So Afraid of Losing?",
+      "topic": "economy-business",
+      "paragraphs": [
+        "Offer someone a bet on the toss of a coin: heads, you win a hundred and ten pounds; tails, you lose a hundred. On paper it is a good offer, and a person who accepted it every day would very probably end the year richer. Yet most people decline. When the psychologists Daniel Kahneman and Amos Tversky set out their theory of decision-making in 1979, observations of this kind led them to a striking claim, namely that losses loom larger than gains. Subsequent work put a rough figure on it: losing a sum of money feels about twice as bad as winning the same sum feels good. Under the name of loss aversion, the principle has since escaped from the laboratory and established itself in business schools, government departments and airport bookshops.",
+        "It is easy to see why. A great deal of apparently foolish behaviour falls into place once the principle is accepted. In a famous series of experiments, the economist Richard Thaler and his colleagues gave coffee mugs to half of the participants in a room and invited them to trade with the rest. Since the mugs had been handed out at random, about half ought to have changed hands. Far fewer did, because the owners demanded roughly twice as much as the others were willing to pay. Merely possessing an object for a few minutes, it seemed, had turned the prospect of giving it up into a loss. The same reasoning has been used to explain why investors cling to falling shares, and why householders refuse to sell for less than they paid.",
+        "Nor is the evidence limited to students and crockery. Devin Pope and Maurice Schweitzer analysed more than two million putts by professional golfers, comparing attempts of the same length. In golf each hole has a target score, known as par, and what counts in the end is only the total number of strokes, so a player should try equally hard whatever the putt is for. In fact the professionals were a little more accurate when they were trying to avoid falling behind par than when they had the chance to beat it. These were people at the top of their profession, with large sums at stake. If anyone might be expected to have trained the bias out of themselves, it is they.",
+        "And yet the principle has begun to look less like a law and more like a tendency. In 2018 David Gal and Derek Rucker published a paper with the mischievous title 'The Loss of Loss Aversion', in which they argued that many of the classic findings could be explained in other ways. A person who does not swap a mug may not be dreading its loss; he may simply see no good reason to act. Doing nothing is, after all, what most of us do about most things. They also noted that when the sums involved are small, the difference between gains and losses often shrinks or disappears. Their critics replied that they had underestimated the evidence from larger stakes, and a big international study published two years later did indeed reproduce the main patterns that Kahneman and Tversky had described, though often in a weaker form.",
+        "Experience complicates the picture further. The economist John List took the exchange experiment out of the classroom and into the market halls where enthusiasts buy and sell sports cards. Novices behaved exactly as the textbooks predict, hanging on to whatever they had been given. Seasoned dealers, on the other hand, swapped freely. They had presumably learned to regard goods as things that pass through one's hands. This need not contradict the golfers. A dealer who trades hundreds of times a week receives rapid and unmistakable lessons in the price of sentiment, whereas a golfer who misses a putt can blame the wind.",
+        "Why should this quarrel matter to anyone outside a university? Because policy has been built on it. Officials have been advised that a letter warning households of what they will lose by failing to insulate their homes will work better than one describing what they will save. Sometimes it does. But where the effect depends on the size of the sum, the experience of the reader and the ease of doing nothing, an adviser who promises a result on the strength of a general principle is offering more than he can deliver. I have no quarrel with those who test their letters before posting them. My objection is to those who think that the test has already been done.",
+        "None of this makes Kahneman and Tversky wrong. They themselves were careful to describe patterns, not commandments, and it was largely their readers who turned a subtle account of human choice into a slogan. The more interesting lesson concerns the slogan's own success. An idea that explains everything from golf to gas bills is a pleasant thing to own, and those of us who have taught it for years do not give it up lightly. If you are looking for somebody who overvalues what he already possesses, you need look no further than the average expert defending his favourite theory."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What does the bet described in the first paragraph demonstrate?", "options": [["A", "Most people miscalculate their chances of winning."], ["B", "People gamble more readily when small sums are involved."], ["C", "People may turn down an offer that is to their advantage."], ["D", "Regular gamblers make better decisions than others."]], "key": "C", "ex": "Taruhan itu menguntungkan di atas kertas, tetapi kebanyakan orang menolaknya. Kesalahan menghitung peluang tidak disebut.", "ev": "On paper it is a good offer ... Yet most people decline." },
+            { "q": "The writer regards the study of golfers as significant because", "options": [["A", "it included amateurs as well as professionals."], ["B", "the players had every reason to overcome the bias."], ["C", "the results contradicted earlier laboratory findings."], ["D", "the players were not aware of the target score."]], "key": "B", "ex": "Pemain profesional dengan taruhan besar seharusnya sudah menghilangkan bias itu, tetapi tetap menunjukkannya.", "ev": "If anyone might be expected to have trained the bias out of themselves, it is they." },
+            { "q": "In the fifth paragraph, the writer suggests that dealers and golfers differ in", "options": [["A", "how clearly they are shown the cost of their mistakes."], ["B", "how much money they stand to lose."], ["C", "how emotional they are about their work."], ["D", "how long they have practised their skills."]], "key": "A", "ex": "Pedagang mendapat pelajaran yang cepat dan jelas, sedangkan pegolf bisa menyalahkan angin.", "ev": "receives rapid and unmistakable lessons in the price of sentiment, whereas a golfer who misses a putt can blame the wind" },
+            { "q": "What point does the writer make in the final paragraph?", "options": [["A", "Kahneman and Tversky exaggerated their results."], ["B", "Loss aversion should no longer be taught."], ["C", "Simple slogans are the best way to spread ideas."], ["D", "Academics can be unwilling to part with ideas they hold."]], "key": "D", "ex": "Penulis menyindir para ahli yang menilai terlalu tinggi teori kesayangannya, mirip pemilik cangkir. Kahneman dan Tversky justru dibela.", "ev": "you need look no further than the average expert defending his favourite theory" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following findings or claims and the list of researchers below. Match each finding or claim with the correct researcher or researchers, A–E. You may use any letter more than once.",
+          "options": [["A", "Daniel Kahneman and Amos Tversky"], ["B", "Richard Thaler and colleagues"], ["C", "Devin Pope and Maurice Schweitzer"], ["D", "David Gal and Derek Rucker"], ["E", "John List"]],
+          "items": [
+            { "q": "Failure to make an exchange may be the result of a lack of motivation rather than of fear.", "key": "D", "ex": "Gal dan Rucker berpendapat orang tidak menukar cangkir mungkin karena tidak melihat alasan untuk bertindak.", "ev": "he may simply see no good reason to act" },
+            { "q": "People who are used to trading are less affected by ownership than beginners.", "key": "E", "ex": "List menemukan pedagang kartu berpengalaman bertukar dengan bebas, sedangkan pemula bertahan.", "ev": "Seasoned dealers, on the other hand, swapped freely." },
+            { "q": "People set a much higher price on something that has just been given to them than others do.", "key": "B", "ex": "Pemilik cangkir meminta sekitar dua kali lipat dari harga yang mau dibayar orang lain.", "ev": "the owners demanded roughly twice as much as the others were willing to pay" },
+            { "q": "Performance improves slightly when the aim is to avoid a bad result.", "key": "C", "ex": "Pegolf sedikit lebih akurat saat berusaha tidak tertinggal dari par.", "ev": "the professionals were a little more accurate when they were trying to avoid falling behind par" },
+            { "q": "The contrast between gains and losses may vanish if little money is at risk.", "key": "D", "ex": "Gal dan Rucker mencatat perbedaan itu sering mengecil atau hilang bila jumlahnya kecil.", "ev": "when the sums involved are small, the difference between gains and losses often shrinks or disappears" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "The international study proved that the original effects were stronger than had been thought.", "key": "NO", "ex": "Studi itu mereproduksi pola utama, tetapi sering dalam bentuk yang lebih lemah.", "ev": "did indeed reproduce the main patterns that Kahneman and Tversky had described, though often in a weaker form" },
+            { "q": "The findings about sports card dealers can be reconciled with those about golfers.", "key": "YES", "ex": "Penulis menyatakan temuan List tidak harus bertentangan dengan temuan tentang pegolf.", "ev": "This need not contradict the golfers." },
+            { "q": "Governments spend too much money on sending letters to households.", "key": "NOT GIVEN", "ex": "Penulis membahas isi dan pengujian surat, bukan besarnya biaya pengiriman.", "ev": "Officials have been advised that a letter warning households of what they will lose" },
+            { "q": "Official letters that mention losses should be tested before they are used.", "key": "YES", "ex": "Penulis tidak keberatan dengan mereka yang menguji surat; ia mengkritik yang menganggap pengujian tidak diperlukan lagi.", "ev": "My objection is to those who think that the test has already been done." },
+            { "q": "Kahneman and Tversky were responsible for turning their theory into a slogan.", "key": "NO", "ex": "Yang mengubahnya menjadi slogan terutama para pembaca mereka, bukan keduanya.", "ev": "it was largely their readers who turned a subtle account of human choice into a slogan" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Carbon dioxide emissions per person",
+      "prompt": "The line graph below shows average carbon dioxide emissions per person in four countries between 1980 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "line",
+        "title": "Average carbon dioxide emissions per person, 1980–2020",
+        "unit": "tonnes per person",
+        "categories": ["1980", "1990", "2000", "2010", "2020"],
+        "series": [
+          { "name": "Country A", "values": [19, 19, 20, 17, 14] },
+          { "name": "Country B", "values": [10, 10, 9, 8, 5] },
+          { "name": "Country C", "values": [2, 3, 5, 9, 10] },
+          { "name": "Country D", "values": [1, 1, 1, 2, 2] }
+        ]
+      },
+      "sampleAnswer": "The line graph compares the amount of carbon dioxide produced by the average person in four countries over a forty-year period from 1980.\n\nOverall, emissions per head declined in the two countries where they had initially been highest, while they increased in the other two. As a result, the gap between the countries narrowed considerably, although Country A remained the largest producer throughout.\n\nIn 1980, the figure for Country A stood at 19 tonnes, almost double that of Country B. It edged up to a peak of 20 tonnes in 2000 before falling steadily to 14 tonnes by the end of the period. Country B followed a similar path at a lower level, remaining at 10 tonnes for the first decade and then dropping, most sharply after 2010, to finish at half its original level.\n\nThe most striking change occurred in Country C, where emissions rose fivefold, from only 2 tonnes to 10. Growth was especially rapid between 2000 and 2010, when the country overtook Country B. By 2020 its average citizen was responsible for twice as much carbon dioxide as someone in Country B. Country D, by contrast, saw only a marginal rise, from 1 tonne to 2, and its figures were the lowest in every year shown.",
+      "sampleNotes": "Task Achievement: ikhtisar merangkum dua arah tren dan menyempitnya kesenjangan; angka kunci dan titik persilangan dilaporkan tepat. Coherence & Cohesion: negara dikelompokkan menurut tren naik atau turun. Lexical Resource: 'edged up to a peak', 'rose fivefold', 'a marginal rise' menunjukkan ketepatan derajat perubahan. Grammar: klausa partisip dan relatif digunakan luwes dengan kontrol waktu yang konsisten."
+    },
+    "task2": {
+      "title": "Economic growth and the environment",
+      "essayType": "Opinion (agree or disagree)",
+      "prompt": "Some people argue that governments should give priority to economic growth, even if this causes damage to the environment.\n\nTo what extent do you agree or disagree with this opinion?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "The claim that prosperity must come first, whatever the cost to nature, has an obvious appeal to anyone who has experienced poverty. I accept that growth matters enormously, particularly in poorer countries, but I largely disagree with the idea that environmental damage is a price worth paying for it.\n\nThe argument in favour of growth deserves to be taken seriously. It is economic expansion that pays for hospitals, schools and clean water, and a government which cannot offer its young people work will soon face problems more immediate than the loss of a forest. It is also true that wealthy nations polluted freely during their own development, so it can seem hypocritical when they urge restraint on others.\n\nNevertheless, the argument rests on the assumption that the economy and the environment are separate, and this is rarely the case. When a river is poisoned by a factory, the profits appear in the national accounts, whereas the ruined fisheries and the medical bills are simply paid by somebody else. Growth of this kind is partly an illusion. Moreover, some losses are permanent. A recession can be reversed within a few years, but soil that has been washed away, or a species that has died out, cannot be brought back by any subsequent budget surplus.\n\nIt should also be remembered that the choice is less stark than it is often presented. Solar power, efficient public transport and the restoration of damaged land all create employment, and countries that invest in them early are likely to sell their expertise to those that do not. What governments ought to prioritise, therefore, is not growth at any price but growth that can continue.\n\nIn conclusion, while I would not ask a poor country to remain poor, I believe that treating the environment as expendable is a poor strategy even in purely economic terms.",
+      "sampleNotes": "Task Response: posisi bernuansa dan konsisten; pandangan lawan diakui lalu dijawab dengan alasan, bukan sekadar ditolak. Coherence & Cohesion: argumen berkembang dari konsesi, ke bantahan, lalu ke alternatif, dengan penghubung yang tidak mekanis. Lexical Resource: pilihan kata presisi seperti 'hypocritical', 'less stark', 'expendable'. Grammar: ragam struktur kompleks, termasuk kalimat cleft ('It is economic expansion that…'), hampir tanpa kesalahan."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Music", "questions": ["What kind of music do you listen to most?", "Have you ever learned to play an instrument?", "Do you prefer live music or recordings?", "Is there any type of music that you can't stand?"] },
+        { "topic": "The night sky", "questions": ["Do you ever look at the stars?", "Can you see many stars from where you live?", "Did you learn about space at school?", "Would you be interested in visiting an observatory?"] },
+        { "topic": "Making decisions about small things", "questions": ["Do you take a long time to choose what to order in a restaurant?", "Who usually decides what you do at the weekend?", "Do you ever change your mind after buying something?", "Do you like it when other people choose for you?"] }
+      ],
+      "modelAnswer": "Do you prefer live music or recordings?\nIt depends on my mood, but if I had to choose, I'd say live. A recording's perfect every time, which is precisely what's wrong with it. At a concert there's always the chance that something might go slightly wrong, and that keeps you on the edge of your seat.\n\nCan you see many stars from where you live?\nHardly any, sadly. I'm in the middle of a fairly large city, so on a good night you might count a dozen. Whenever I go back to my grandparents' village, I'm always taken aback by how crowded the sky is."
+    },
+    "part2": {
+      "promptText": "Describe a disagreement that you had with someone.",
+      "points": ["who you disagreed with", "what you disagreed about", "how the disagreement ended", "and explain what you learned from it"],
+      "modelAnswer": "I'm going to talk about a disagreement I had with my older sister a couple of years ago. We're normally very close, so it stands out in my memory.\n\nIt was about our parents' house. They'd decided it was getting too big for them, and they'd asked us what we thought they should do. My sister was adamant that they ought to sell it and move into a flat near her, because she was worried about the stairs and the garden and so on. I thought that was far too hasty. They've lived in that street for thirty-five years, and I felt she was organising their lives for them. So what started as a perfectly civilised phone call turned into quite a heated argument, and we said a few things that we probably shouldn't have. We didn't speak for about ten days, which for us is an eternity.\n\nIn the end, it was my mother who sorted it out. She rang us both and said, rather drily, that it was very kind of us to fight over her future, but that nobody had actually asked her what she wanted. And it turned out that they'd already come up with a plan of their own, which was to stay in the house and let the top floor to a student. It's worked brilliantly.\n\nWhat I took away from it was that both of us had been arguing about our own fears, not about our parents. She was afraid of an accident, and I was afraid of losing my childhood home. If we'd admitted that at the beginning, there wouldn't have been much left to argue about. So nowadays, when I feel myself getting cross, I try to work out what it is that I'm really worried about."
+    },
+    "part3": {
+      "topic": "Disagreement and conflict",
+      "questions": ["What do families most often disagree about?", "Do you think that people are more likely to argue online than face to face?", "Can disagreement at work ever be a good thing?", "Should children be taught how to deal with conflict at school?", "What qualities does a person need in order to settle an argument between others?", "Why do some conflicts between countries continue for so many years?"],
+      "modelAnswer": "Can disagreement at work ever be a good thing?\nDefinitely, as long as it's about the work and not about personalities. If everyone nods in a meeting, it usually means one of two things: either the plan's perfect, which is unlikely, or people are too nervous to point out what's wrong with it. I've been in teams where somebody asked an awkward question early on, and it saved us months. The difficulty is creating an atmosphere in which that person isn't punished for it, and that really comes down to how the boss reacts the first time it happens.\n\nDo you think that people are more likely to argue online than face to face?\nI suspect they are, yes. When you can't see the other person's face, you miss all those little signals that tell you to back off. There's also an audience, so people are performing to some extent, rather than trying to reach an agreement. Having said that, I wouldn't blame the technology entirely. Plenty of families manage to have dreadful arguments over dinner without any help from the internet."
+    }
+  }
+}

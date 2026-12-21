@@ -220,6 +220,58 @@
       "explanation": "Pemeriksa menghargai ide yang dikembangkan penuh (PEEL). A hanya mendaftar; C tidak relevan; D tidak dijelaskan.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "B2-WRIT-001-Q7",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the thesis. Which conclusion is consistent with it and adds no new argument?",
+        "context": "Thesis: While I accept that museums need funding, I largely agree that entry should be free, since this gives everyone access to culture."
+      },
+      "options": [
+        { "id": "A", "text": "In conclusion, there are good points on both sides, so each person must decide." },
+        { "id": "B", "text": "In conclusion, museums should be free, and they should also stay open at night to attract tourists." },
+        { "id": "C", "text": "In conclusion, funding matters more, so visitors should pay for entry." },
+        { "id": "D", "text": "In conclusion, although funding remains a concern, I believe free entry is justified because it opens culture to all." }
+      ],
+      "answerKey": "D",
+      "explanation": "D mempertahankan posisi thesis (setuju, dengan pengakuan soal dana) dan alasannya. A tidak lagi punya posisi, C berbalik arah, dan B menambahkan ide baru tentang jam buka malam yang belum pernah dibahas.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "B2-WRIT-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which sentence is the best EXAMPLE to fill the gap in this PEEL paragraph?",
+        "context": "The strongest argument for a later school start is that teenagers would learn more effectively. Adolescents naturally fall asleep late, so early lessons find them tired. [ ____ ] For this reason, starting at nine would improve results."
+      },
+      "options": [
+        { "id": "A", "text": "For instance, a student who sleeps until eight is far more likely to follow a demanding mathematics lesson than one who got up at five." },
+        { "id": "B", "text": "For instance, buses are much less crowded after nine in the morning." },
+        { "id": "C", "text": "For instance, many teachers have young children of their own to take to school." },
+        { "id": "D", "text": "For instance, sleep is important for every living thing in the world." }
+      ],
+      "answerKey": "A",
+      "explanation": "A memberi situasi konkret yang membuktikan Point (belajar lebih efektif) dan terhubung dengan Explanation (kelelahan). B dan C membahas hal di luar topik paragraf, sedangkan D terlalu umum untuk menjadi contoh.",
+      "topics": ["education"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "B2-WRIT-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the counterargument: \"____, online shopping saves time. However, it encourages people to buy things they do not need.\"",
+        "instructions": "Isi dengan SATU adverb berawalan huruf A yang berarti 'harus diakui'."
+      },
+      "answerKey": "Admittedly",
+      "wordLimit": 1,
+      "explanation": "'Admittedly' mengakui poin lawan sebelum rebuttal yang dimulai dengan 'However'. 'Additionally' dan 'Accordingly' juga berawalan A, tetapi artinya 'selain itu' dan 'oleh karena itu', sehingga tidak menandai pengakuan.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 40
     }
   ]
 }

@@ -1,0 +1,397 @@
+{
+  "code": "PAKET-04",
+  "order": 4,
+  "title": "Paket 04 — Kota, Tanah, dan Taman",
+  "description": "Tes lengkap tingkat dasar dengan kosakata umum: membuat janji dokter gigi, rute jalan kaki, tanah vulkanik, kentang, taman kota, dan tulisan tangan.",
+  "tier": "FOUNDATION",
+  "targetBand": "4.0–5.0",
+  "level": "A2",
+  "listening": [
+    {
+      "title": "Booking a dentist appointment",
+      "topic": "health",
+      "voices": { "Receptionist": "f", "Daniel": "m" },
+      "script": [
+        ["Receptionist", "Good morning, Riverside Dental Practice, Janet speaking. How can I help you?"],
+        ["Daniel", "Oh, hello. I'd like to make an appointment with a dentist, please. I've just moved to this area, so I'm not one of your patients yet."],
+        ["Receptionist", "That's no problem. We're taking new patients at the moment. I just need to fill in a short form for you. Could I have your full name, please?"],
+        ["Daniel", "Yes, it's Daniel Merrow."],
+        ["Receptionist", "Is that spelled M, A, R, R, O, W?"],
+        ["Daniel", "No, people often write that. It's with an E. M, E, R, R, O, W."],
+        ["Receptionist", "Thank you. I've changed that. And what's your address, Daniel?"],
+        ["Daniel", "It's twenty-seven Canal Street. Oh, sorry, that's wrong. Twenty-seven was the number of my old house. The new one is fifty-two. Fifty-two Canal Street."],
+        ["Receptionist", "Fifty-two. Lovely. That's only ten minutes from here on foot. And can I ask what your job is? We like to know, in case you work at night or can't come at certain times."],
+        ["Daniel", "I'm a chef. I used to be a waiter, but I changed jobs last year. I usually start work at three in the afternoon, so mornings are best for me."],
+        ["Receptionist", "I'll make a note of that. Now, is this just for a normal check-up, or do you have a problem?"],
+        ["Daniel", "I do have a small problem, actually. One of my back teeth hurts. It's fine when I have hot tea or coffee, but it really hurts when I drink something cold."],
+        ["Receptionist", "Oh dear. How long has that been happening?"],
+        ["Daniel", "About two weeks now. It isn't terrible, but I'd like someone to look at it."],
+        ["Receptionist", "Of course. And do you have any health problems the dentist should know about? Any allergies, or problems with your heart?"],
+        ["Daniel", "No, my heart's fine and I'm not allergic to anything. I do have asthma, though. I've had it since I was a child."],
+        ["Receptionist", "Right, asthma. Please bring your medicine for that with you, just in case. Now, let me look at the diary. Could you come this Tuesday at nine thirty?"],
+        ["Daniel", "This Tuesday? Let me see. No, I'm afraid I'm at a training course all day. Is there anything later in the week?"],
+        ["Receptionist", "Well, Wednesday is full. I've got a space on Thursday morning. Would that be all right?"],
+        ["Daniel", "Yes, Thursday's great. What time?"],
+        ["Receptionist", "I can offer you ten forty or eleven twenty."],
+        ["Daniel", "The earlier one, please. Ten forty."],
+        ["Receptionist", "Good. That's booked for you. You'll be seeing Doctor Patel. She's very friendly."],
+        ["Daniel", "Thank you. Can I ask how much it will cost?"],
+        ["Receptionist", "Yes. A check-up is normally twenty-five pounds, but for new patients the first visit is thirty-eight pounds, because we also take X-rays. If you need a filling after that, it's sixty pounds."],
+        ["Daniel", "OK, so I'll pay thirty-eight on the day. And where are you exactly? I looked for you on Market Road, but I only saw a bank and a chemist's."],
+        ["Receptionist", "You were very close! A lot of people walk past us. We're on the first floor, above the chemist's. There's a blue door on the left, and you'll see our name there. The bank is across the road from us."],
+        ["Daniel", "Ah, I see. Upstairs. And is there anything I should do before I come? Should I come early to fill in more forms?"],
+        ["Receptionist", "No, you don't need to come early. I've got everything I need for the form. But we'd like to know about your teeth in the past. Could you call your old dentist and ask them to send us your records?"],
+        ["Daniel", "Yes, I can do that today. I've still got their number."],
+        ["Receptionist", "Wonderful. And you can eat breakfast as usual. Just brush your teeth afterwards!"],
+        ["Daniel", "I will. Thanks very much for your help."],
+        ["Receptionist", "You're welcome, Daniel. See you on Thursday. Goodbye."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Riverside Dental Practice: new patient form",
+          "limit": 2,
+          "items": [
+            { "q": "Name: Daniel ____", "key": "Merrow", "ex": "Daniel mengoreksi ejaan resepsionis: hurufnya E, bukan A, jadi M-E-R-R-O-W. 'Marrow' adalah ejaan yang salah.", "ev": "It's with an E. M, E, R, R, O, W." },
+            { "q": "Address: ____ Canal Street", "key": "52", "alt": ["fifty-two", "fifty two"], "ex": "Daniel sempat menyebut 27, tetapi itu nomor rumah lamanya. Nomor rumah barunya 52.", "ev": "The new one is fifty-two. Fifty-two Canal Street." },
+            { "q": "Job: ____", "key": "chef", "ex": "Pekerjaannya sekarang adalah chef. 'Waiter' adalah pekerjaan lamanya.", "ev": "I'm a chef. I used to be a waiter" },
+            { "q": "Problem: tooth hurts when he has a ____ drink", "key": "cold", "ex": "Giginya sakit saat minum sesuatu yang dingin, sedangkan minuman panas tidak menimbulkan masalah.", "ev": "it really hurts when I drink something cold" },
+            { "q": "Health: patient has ____", "key": "asthma", "ex": "Ia tidak punya alergi atau masalah jantung, tetapi menderita asma sejak kecil.", "ev": "I do have asthma, though." },
+            { "q": "Day of appointment: ____", "key": "Thursday", "ex": "Selasa ditolak karena ada pelatihan dan Rabu sudah penuh, sehingga dipilih Kamis.", "ev": "Yes, Thursday's great." },
+            { "q": "Time of appointment: ____ a.m.", "key": "10.40", "alt": ["10:40", "ten forty", "10 40", "1040"], "ex": "Ada dua pilihan, 10.40 dan 11.20. Daniel memilih yang lebih awal, yaitu 10.40.", "ev": "The earlier one, please. Ten forty." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "How much will Daniel pay for his first visit?", "options": [["A", "£25"], ["B", "£38"], ["C", "£60"]], "key": "B", "ex": "Kunjungan pertama pasien baru berharga £38 karena termasuk rontgen. £25 adalah harga pemeriksaan biasa dan £60 harga tambal gigi.", "ev": "for new patients the first visit is thirty-eight pounds" },
+            { "q": "Where is the dental practice?", "options": [["A", "above a chemist's"], ["B", "beside a bank"], ["C", "behind a blue building"]], "key": "A", "ex": "Klinik ada di lantai satu di atas apotek. Bank berada di seberang jalan, dan yang berwarna biru adalah pintunya.", "ev": "We're on the first floor, above the chemist's." },
+            { "q": "What does the receptionist ask Daniel to do before his appointment?", "options": [["A", "come early to fill in a form"], ["B", "avoid eating in the morning"], ["C", "contact his old dentist"]], "key": "C", "ex": "Resepsionis meminta Daniel menelepon dokter gigi lamanya agar mengirim catatan. Ia tidak perlu datang lebih awal dan boleh sarapan.", "ev": "Could you call your old dentist and ask them to send us your records?" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A walk around Marlbridge",
+      "topic": "travel-tourism",
+      "voices": { "Guide": "f" },
+      "script": [
+        ["Guide", "Good morning, everybody, and welcome to Marlbridge. My name's Helen, and I work at the visitor centre. Before you go off on our town walk, I'd like to give you some useful information. You're going to do the walk on your own today, without a guide, so please listen carefully."],
+        ["Guide", "First, some facts about the walk. It isn't very long. It used to be five kilometres, but we made it shorter last year, and now it's only three kilometres. Most people finish it in about two hours, because they stop to look at things. The walk begins at the fountain in the main square. You can see it from this window. Look for a green sign on the ground. There's a green sign at every corner, so you shouldn't get lost."],
+        ["Guide", "Now, what do you need? It's a warm day, so you won't need a coat. But please wear good shoes, because some of the streets are very old and the stones aren't flat. Also, part of the walk goes along the river. It rained last night, so the path there will be a bit muddy. Just walk slowly and you'll be fine. The walk finishes at the museum. If you show your map there, you can go in for half price. So don't throw the map away!"],
+        ["Guide", "Right, let me tell you about some of the places on the walk. The first big stop is the clock tower. It's nearly three hundred years old. You can't go inside any more, I'm afraid, because the stairs aren't safe. But it's the most famous building in town, and everybody wants a photograph of it. The best place to take one is from the steps of the bank, on the other side of the street."],
+        ["Guide", "After that, you'll come to the Old Bakery. Now, the name is a little confusing, because nobody has made bread there for about forty years. Today it's a small gallery, and local artists show their paintings on the walls. You can go in and look at them for free. The pictures change every month."],
+        ["Guide", "Next is the market hall. It's open every day except Sunday. In the past, farmers sold animals there, but now it's full of food stalls. By that time you'll probably be hungry, so it's a good place to buy a snack. I like the little cheese pies from the stall by the door. They only cost two pounds."],
+        ["Guide", "Then you'll go down the hill to Saint Anne's Church. It's a quiet, simple building, and there isn't much to see on the walls. But if you get there at twelve o'clock, you're lucky. Every day at twelve, music students from the college play there for half an hour. Anyone can go in, sit down and listen, and you don't need a ticket."],
+        ["Guide", "The last place before the museum is Mill Bridge. It's a low stone bridge over the river. Please don't try to swim there, because the water moves very fast. But stand on the bridge for a few minutes and look down at the water. There are lots of ducks, and if you're quiet you may see a kingfisher. That's a small blue bird, and it's really beautiful. We have a list of birds on the back of your map, so you can see which ones you find."],
+        ["Guide", "OK, I think that's everything. If you have a problem, our phone number is at the bottom of the map. The visitor centre closes at five o'clock today. Have a lovely walk, and please come back and tell us what you liked best."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Marlbridge town walk",
+          "limit": 2,
+          "items": [
+            { "q": "Length of walk: ____ kilometres", "key": "3", "alt": ["three"], "ex": "Dulu rutenya lima kilometer, tetapi tahun lalu dipendekkan menjadi tiga kilometer.", "ev": "now it's only three kilometres" },
+            { "q": "The walk starts at the ____ in the main square.", "key": "fountain", "ex": "Rute dimulai dari air mancur di alun-alun utama. Museum adalah tempat berakhirnya.", "ev": "The walk begins at the fountain in the main square." },
+            { "q": "Visitors should wear good ____.", "key": "shoes", "ex": "Pemandu menyarankan sepatu yang baik karena batu jalannya tidak rata. Mantel justru tidak diperlukan.", "ev": "please wear good shoes" },
+            { "q": "The path by the river may be ____ today.", "key": "muddy", "ex": "Karena semalam hujan, jalan setapak di tepi sungai akan agak berlumpur.", "ev": "the path there will be a bit muddy" },
+            { "q": "To enter the museum for half price, visitors must show their ____.", "key": "map", "ex": "Potongan setengah harga diberikan bila pengunjung menunjukkan peta, sehingga peta tidak boleh dibuang.", "ev": "If you show your map there, you can go in for half price." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does the guide suggest visitors do at each of the following places? Choose the correct letter, A–G.",
+          "options": [["A", "climb to the top"], ["B", "look for birds"], ["C", "buy something to eat"], ["D", "take a picture"], ["E", "go for a swim"], ["F", "look at some art"], ["G", "listen to music"]],
+          "items": [
+            { "q": "The clock tower", "key": "D", "ex": "Pemandu menjelaskan tempat terbaik untuk memotret menara. Naik ke atas tidak mungkin karena tangganya tidak aman.", "ev": "The best place to take one is from the steps of the bank" },
+            { "q": "The Old Bakery", "key": "F", "ex": "Bangunan ini kini menjadi galeri lukisan. Meski namanya 'Bakery', tidak ada lagi roti di sana.", "ev": "local artists show their paintings on the walls" },
+            { "q": "The market hall", "key": "C", "ex": "Balai pasar kini penuh kios makanan dan disarankan sebagai tempat membeli camilan.", "ev": "it's a good place to buy a snack" },
+            { "q": "Saint Anne's Church", "key": "G", "ex": "Setiap pukul dua belas mahasiswa musik bermain di gereja. Di dindingnya tidak banyak yang bisa dilihat, jadi bukan seni rupa.", "ev": "Anyone can go in, sit down and listen" },
+            { "q": "Mill Bridge", "key": "B", "ex": "Dari jembatan pengunjung dapat melihat bebek dan burung raja udang. Berenang justru dilarang karena arusnya deras.", "ev": "There are lots of ducks, and if you're quiet you may see a kingfisher." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A student project about bridges",
+      "topic": "academic-discussion",
+      "voices": { "Nadia": "f", "Tom": "m" },
+      "script": [
+        ["Nadia", "Hi, Tom. Have you got time to talk about our bridge project? We have to give it to Doctor Ellis in three weeks."],
+        ["Tom", "Sure. I've been thinking about it. First, why did we choose bridges? She'll ask us that. I know you like old buildings."],
+        ["Nadia", "I do, but that isn't the reason. And it wasn't because it looked easy! I think it was that programme we watched in class, the one about the men who build bridges in the mountains. We both loved it."],
+        ["Tom", "That's right. I'll write that down. So, where are we going to find our information? The internet, I suppose."],
+        ["Nadia", "Well, Doctor Ellis said that a lot of websites about bridges have mistakes in them. She told us to start with the books in the college library. She put five of them on a special shelf for us."],
+        ["Tom", "OK, books first. Maybe later we can talk to a real engineer. My uncle knows one."],
+        ["Nadia", "Nice idea. Now, the model. We have to build a small bridge and show it to the class. What shall we make it from? I thought about wood."],
+        ["Tom", "Wood's quite expensive, and we'd need special tools to cut it. Some students last year used paper, but it fell down in front of everyone!"],
+        ["Nadia", "Oh no! What about dry spaghetti? I saw a video about it. It's cheap, and it's stronger than you think if you stick lots of pieces together."],
+        ["Tom", "Spaghetti! Yes, let's do that. It'll be fun. And how long should the bridge be? The rules say it can't be more than a metre."],
+        ["Nadia", "A metre is too big to carry on the bus. Shall we say fifty centimetres?"],
+        ["Tom", "Hmm, I'd like it a bit longer than that, so people at the back can see it. What about seventy?"],
+        ["Nadia", "All right, seventy centimetres. I can still carry that. And then we have to test it. We'll put small bags of sand on it and see what happens."],
+        ["Tom", "Good. What worries me is the talk. We only have ten minutes, and there's so much to say. I'm not nervous about speaking, but I don't think we'll finish in time."],
+        ["Nadia", "Then let's practise with a clock. Now, we need to describe different kinds of bridge. Let's go through my list. First, the beam bridge. That's just a flat piece across the water, with something under each end."],
+        ["Tom", "Like a tree across a small river. People have used those since before history began. So we can say that it's the oldest kind."],
+        ["Nadia", "Yes, good. Next, the arch bridge. The stones push against each other, so when you put more weight on top, it doesn't break. I think that's the kind we should build. The shape isn't hard to make with spaghetti."],
+        ["Tom", "I agree. So the arch bridge is the one for our model. What's next?"],
+        ["Nadia", "The suspension bridge. The road hangs from big cables between two towers. When you need to cross a really wide river, or even part of the sea, that's the best kind. The others can't go so far."],
+        ["Tom", "Great. We should show a big photo of one. And rope bridges? I read about one in Peru. It's made of grass, and the people in the villages build it again every single year."],
+        ["Nadia", "Really? Every year? That's amazing. Let's put that in. People will remember it."],
+        ["Tom", "And the last one is the moving bridge. You know, it opens in the middle so that ships can go through."],
+        ["Nadia", "I've never seen one of those. Have you?"],
+        ["Tom", "Yes, I have, actually. I went to one with my family last summer. We watched it open twice. I took a video on my phone."],
+        ["Nadia", "Perfect! We can use your video in the talk. OK, let's go to the library and look at those books."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the students choose bridges as their topic?", "options": [["A", "Nadia likes old buildings."], ["B", "It looked like an easy subject."], ["C", "They enjoyed a programme about it."]], "key": "C", "ex": "Keduanya menyukai program yang ditonton di kelas. Nadia memang suka bangunan tua, tetapi ia berkata itu bukan alasannya.", "ev": "I think it was that programme we watched in class ... We both loved it." },
+            { "q": "What will the students use first to find information?", "options": [["A", "library books"], ["B", "websites"], ["C", "a talk with an engineer"]], "key": "A", "ex": "Dosen meminta mereka mulai dari buku perpustakaan. Situs web banyak salahnya, dan insinyur baru mungkin ditemui nanti.", "ev": "She told us to start with the books in the college library." },
+            { "q": "What will the students make their model from?", "options": [["A", "wood"], ["B", "spaghetti"], ["C", "paper"]], "key": "B", "ex": "Mereka setuju memakai spageti kering yang murah dan kuat. Kayu mahal dan jembatan kertas tahun lalu ambruk.", "ev": "Spaghetti! Yes, let's do that." },
+            { "q": "How long will the model bridge be?", "options": [["A", "50 centimetres"], ["B", "70 centimetres"], ["C", "one metre"]], "key": "B", "ex": "Usul 50 cm dianggap terlalu pendek dan satu meter sulit dibawa, sehingga mereka sepakat 70 cm.", "ev": "All right, seventy centimetres." },
+            { "q": "What is Tom worried about?", "options": [["A", "having too little time for the talk"], ["B", "speaking in front of the class"], ["C", "the test of the model"]], "key": "A", "ex": "Tom cemas sepuluh menit tidak cukup. Ia menyatakan tidak gugup berbicara, dan tidak mencemaskan uji model.", "ev": "I'm not nervous about speaking, but I don't think we'll finish in time." }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students say about each of the following kinds of bridge? Choose the correct letter, A–G.",
+          "options": [["A", "It is the best kind for long distances."], ["B", "It is the most expensive kind."], ["C", "It is the kind they will build themselves."], ["D", "It is the oldest kind."], ["E", "One of them is made again every year."], ["F", "It is the most dangerous kind."], ["G", "One of the students has visited one."]],
+          "items": [
+            { "q": "beam bridge", "key": "D", "ex": "Tom menyebut jembatan balok sebagai jenis tertua karena sudah dipakai sejak sebelum zaman sejarah.", "ev": "So we can say that it's the oldest kind." },
+            { "q": "arch bridge", "key": "C", "ex": "Mereka sepakat model yang dibuat adalah jembatan lengkung karena bentuknya tidak sulit dibuat.", "ev": "So the arch bridge is the one for our model." },
+            { "q": "suspension bridge", "key": "A", "ex": "Jembatan gantung paling cocok untuk sungai sangat lebar atau bagian laut; jenis lain tidak bisa sejauh itu.", "ev": "When you need to cross a really wide river, or even part of the sea, that's the best kind." },
+            { "q": "rope bridge", "key": "E", "ex": "Jembatan tali dari rumput di Peru dibangun kembali oleh warga desa setiap tahun.", "ev": "the people in the villages build it again every single year" },
+            { "q": "moving bridge", "key": "G", "ex": "Tom pernah mendatangi jembatan yang bisa terbuka bersama keluarganya dan merekam videonya.", "ev": "I went to one with my family last summer." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Volcanic soil and farming",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon, everyone. Last week we looked at how volcanoes are made. Today I want to answer a simple question. Volcanoes are dangerous, so why do so many people live and farm next to them? The short answer is the soil. The soil near many volcanoes is some of the best in the world."],
+        ["Lecturer", "Let's start with how this soil is made. When a volcano erupts, two main things come out. The first is lava, which is hot liquid rock. The second is ash. People often think that ash from a volcano is like the ash from a wood fire, but it isn't. It's really millions of very small pieces of rock and glass. Lava becomes hard when it cools, and it can stay hard for hundreds of years. Ash is different. Because the pieces are so small, it breaks down into soil much more quickly."],
+        ["Lecturer", "The weather is important too. Rain slowly breaks the rock and the ash into smaller pieces. This happens fastest in places that are warm and wet. So on the island of Java in Indonesia, new soil forms quite quickly. In cold, dry places, the same thing can take a very long time."],
+        ["Lecturer", "Next, why is this soil so good for plants? There are three reasons. First, it's full of minerals. Plants need minerals, such as iron and potassium, in the same way that we need vitamins. In many places, rain washes the minerals out of old soil, but volcanic soil is young, so they're still there. Second, volcanic soil is good at holding water. The small pieces have tiny holes inside them, a bit like a sponge. So when there's no rain for a few weeks, the plants can still drink. And third, this kind of soil is light. That means that roots can grow down easily, and farmers can dig it without heavy machines."],
+        ["Lecturer", "Now let me give you some examples. In Java, farmers near the volcanoes grow rice, and in good areas they can cut it two or even three times a year. In Italy, the land around Mount Etna is famous for its fruit. Oranges and lemons grow on the low ground, and grapes grow higher up on the sides of the mountain."],
+        ["Lecturer", "My favourite example is Lanzarote, one of the Canary Islands. It's a very dry island, with almost no rain. In the seventeen thirties, big eruptions covered a large part of it with black ash. At first, the farmers thought that their land was lost. But then they saw something strange. Plants grew better under a thin cover of ash. At night, the ash takes water from the air, and in the day it stops the sun from drying the soil. Today, farmers there grow each plant in its own round hole, and they build a low wall of stones on one side to protect it from the wind."],
+        ["Lecturer", "Of course, there are problems as well. An eruption can kill animals and destroy houses in a few hours. Even a small one can hurt the farms. If the ash falls in a thick layer, light can't reach the plants and they die. Heavy ash can also break the roof of a building, especially when it's wet. And farmers may have to wait many years before thick ash becomes good soil. So the good things come slowly, but the bad things come fast."],
+        ["Lecturer", "For this reason, scientists now watch many volcanoes day and night. They measure small movements in the ground, and they also study the gas that comes out of the top. When something changes, they can tell people to leave. It isn't perfect, but it saves lives, and it allows farmers to go on using this wonderful soil. Next week, we'll look at another kind of soil, the kind that rivers leave behind."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Volcanic soil",
+          "limit": 1,
+          "items": [
+            { "q": "Volcanic ash is made of very small pieces of rock and ____.", "key": "glass", "ex": "Abu vulkanik terdiri atas jutaan potongan kecil batu dan kaca, bukan seperti abu kayu bakar.", "ev": "It's really millions of very small pieces of rock and glass." },
+            { "q": "New soil forms fastest where the weather is warm and ____.", "key": "wet", "ex": "Proses tercepat terjadi di tempat yang hangat dan basah. Tempat dingin dan kering justru lambat.", "ev": "This happens fastest in places that are warm and wet." },
+            { "q": "Volcanic soil contains many ____ that plants need, such as iron.", "key": "minerals", "ex": "Alasan pertama tanah ini baik adalah kaya mineral seperti besi dan kalium. 'Vitamins' hanya perbandingan untuk manusia.", "ev": "First, it's full of minerals." },
+            { "q": "The soil can hold ____, so plants can live through dry weeks.", "key": "water", "ex": "Alasan kedua, tanah ini menyimpan air dalam lubang-lubang kecil seperti spons.", "ev": "Second, volcanic soil is good at holding water." },
+            { "q": "The soil is light, so ____ can go down into it without difficulty.", "key": "roots", "ex": "Karena tanahnya ringan, akar mudah tumbuh ke bawah.", "ev": "roots can grow down easily" },
+            { "q": "In Java, farmers can cut their ____ two or three times a year.", "key": "rice", "ex": "Di Jawa petani menanam padi yang bisa dipanen dua sampai tiga kali setahun.", "ev": "farmers near the volcanoes grow rice, and in good areas they can cut it two or even three times a year" },
+            { "q": "On Mount Etna, ____ are grown higher up than oranges and lemons.", "key": "grapes", "ex": "Jeruk dan lemon tumbuh di tanah rendah, sedangkan anggur lebih tinggi di lereng gunung.", "ev": "grapes grow higher up on the sides of the mountain" },
+            { "q": "In Lanzarote, stone walls protect the plants from the ____.", "key": "wind", "ex": "Dinding batu rendah dibangun untuk melindungi tanaman dari angin. Matahari ditahan oleh lapisan abu, bukan dinding.", "ev": "they build a low wall of stones on one side to protect it from the wind" },
+            { "q": "Plants die under thick ash because they do not get any ____.", "key": "light", "ex": "Lapisan abu tebal menghalangi cahaya sehingga tanaman mati.", "ev": "If the ash falls in a thick layer, light can't reach the plants and they die." },
+            { "q": "Scientists measure movements in the ground and study the ____ from volcanoes.", "key": "gas", "ex": "Selain mengukur gerakan tanah, ilmuwan mempelajari gas yang keluar dari puncak.", "ev": "they also study the gas that comes out of the top" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Potato's Journey",
+      "topic": "society-culture",
+      "paragraphs": [
+        "The potato is one of the most important foods in the world. People eat it on every continent except Antarctica, and only a few other plants, such as rice and wheat, feed more people. It is easy to think of it as a European food, because it is so common in countries like Ireland, Germany and Poland. In fact, for most of its history the potato was unknown in Europe. Its story begins high in the mountains of South America.",
+        "The first potato farmers lived in the Andes, in the area that is now Peru and Bolivia. They began to grow potatoes about 8,000 years ago. Life there was not easy. The days could be hot, but the nights were often very cold, and many plants could not live so high up. Potatoes could, because the part that we eat grows under the ground, where it is safe from the weather. Over time, the farmers produced hundreds of different kinds. Some were yellow or white, and others were red, purple or almost black.",
+        "The people of the Andes also found a clever way to keep potatoes for a long time. They left them outside on cold nights so that they froze. The next day, when the sun made them soft, people walked on them to push the water out. After several days the potatoes were dry and very light. This food was called chuño, and it could be kept for years. It was useful when the harvest was bad, and it also fed the soldiers of the Inca empire on long journeys.",
+        "Spanish travellers came to South America in the sixteenth century. They were looking for gold and silver, but they also took plants home with them. The potato arrived in Europe in the second half of that century. At first, very few people wanted to eat it. It did not look attractive, and it was not mentioned in the Bible, so some people did not trust it. Others noticed that its leaves were similar to those of some poisonous plants. For many years, potatoes were mostly given to animals or grown in gardens for their pretty flowers.",
+        "Slowly, ideas changed. One reason was war. When soldiers came to a village, they often took the wheat from the fields and the buildings where it was kept. Potatoes were harder to steal, because they stayed in the ground until they were needed. In 1756 Frederick the Great, the king of Prussia, ordered farmers in his country to plant them. In France, a scientist called Antoine-Augustin Parmentier had eaten potatoes as a prisoner of war and knew that they were good for people. There is a famous story that he planted a whole field of potatoes near Paris and put guards around it in the daytime. At night the guards went home, and local people came to steal the plants, because they believed that anything with a guard must be valuable.",
+        "By 1800, the potato was a normal food for millions of people. A small piece of land with potatoes could feed a large family, and this helped the population of Europe to grow. However, there was a danger. In Ireland, many poor families ate almost nothing else, and most of them grew the same kind of potato. In 1845 a disease destroyed a large part of the harvest, and it came back in the following years. About one million people died, and at least a million more left the country, many of them for North America. It was a terrible lesson about depending on one plant.",
+        "Today the potato is still travelling. China now grows more potatoes than any other country, and India is second. Farmers like the plant because it gives a lot of food and needs less water than rice. Meanwhile, scientists in Lima, the capital of Peru, work at a centre where thousands of kinds of potato are kept safe. They hope that some of these old kinds will help farmers in the future, for example by growing well in hotter weather or by fighting disease. The potato has travelled around the world, but some of the answers to its problems may still be in its first home."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "Potatoes feed more people than rice does.", "key": "FALSE", "ex": "Teks menyebut padi termasuk sedikit tanaman yang memberi makan lebih banyak orang daripada kentang, jadi pernyataan ini terbalik.", "ev": "only a few other plants, such as rice and wheat, feed more people" },
+            { "q": "The part of the potato that people eat is protected from bad weather.", "key": "TRUE", "ex": "Bagian yang dimakan tumbuh di dalam tanah sehingga aman dari cuaca.", "ev": "the part that we eat grows under the ground, where it is safe from the weather" },
+            { "q": "Potatoes in the Andes were all the same colour.", "key": "FALSE", "ex": "Petani Andes menghasilkan ratusan jenis dengan warna kuning, putih, merah, ungu, bahkan hampir hitam.", "ev": "Some were yellow or white, and others were red, purple or almost black." },
+            { "q": "Chuño tasted better than fresh potatoes.", "key": "NOT GIVEN", "ex": "Teks hanya menjelaskan cara membuat chuño dan keawetannya. Rasanya tidak pernah dibahas.", "ev": "This food was called chuño, and it could be kept for years." },
+            { "q": "Spanish travellers went to South America in order to find new plants.", "key": "FALSE", "ex": "Tujuan mereka mencari emas dan perak. Tanaman hanya ikut dibawa pulang.", "ev": "They were looking for gold and silver, but they also took plants home with them." },
+            { "q": "Some Europeans grew potatoes because they liked the flowers.", "key": "TRUE", "ex": "Selama bertahun-tahun kentang ditanam di kebun karena bunganya yang indah.", "ev": "grown in gardens for their pretty flowers" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "How the potato became popular, and its later history",
+          "limit": 1,
+          "items": [
+            { "q": "In times of war, ____ was easier for soldiers to steal than potatoes.", "key": "wheat", "ex": "Tentara mengambil gandum dari ladang dan gudang, sedangkan kentang di dalam tanah lebih sulit dicuri.", "ev": "they often took the wheat from the fields" },
+            { "q": "Parmentier ate potatoes during a war, when he was a ____.", "key": "prisoner", "ex": "Parmentier makan kentang saat menjadi tawanan perang, dan dari situ ia tahu manfaatnya.", "ev": "had eaten potatoes as a prisoner of war" },
+            { "q": "In the story, the potato field near Paris had ____ only during the day.", "key": "guards", "ex": "Menurut cerita, penjaga ada di siang hari lalu pulang pada malam hari.", "ev": "put guards around it in the daytime. At night the guards went home" },
+            { "q": "The potato helped the ____ of Europe to become larger.", "key": "population", "ex": "Sebidang kecil kentang bisa memberi makan keluarga besar sehingga penduduk Eropa bertambah.", "ev": "this helped the population of Europe to grow" },
+            { "q": "In 1845 a ____ destroyed much of Ireland's potato harvest.", "key": "disease", "ex": "Panen kentang Irlandia rusak oleh penyakit tanaman, bukan oleh cuaca atau perang.", "ev": "In 1845 a disease destroyed a large part of the harvest" },
+            { "q": "The country that now grows the most potatoes is ____.", "key": "China", "ex": "Tiongkok berada di urutan pertama, sedangkan India di urutan kedua.", "ev": "China now grows more potatoes than any other country" },
+            { "q": "Many kinds of potato are kept safe at a centre in ____.", "key": "Lima", "alt": ["Peru"], "ex": "Pusat penyimpanan ribuan jenis kentang berada di Lima, ibu kota Peru.", "ev": "scientists in Lima, the capital of Peru, work at a centre where thousands of kinds of potato are kept safe" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A Green Space for Everyone",
+      "topic": "cities-housing",
+      "paragraphs": [
+        "On a sunny Sunday, the parks of any big city are full. Children play football, friends sit on the grass and old people talk on benches. Nobody asks them to pay, and nobody asks who they are. It feels like something that has always been there. But the public park, a green place that is made for everybody and paid for by the city, is quite a new idea. It is less than two hundred years old.",
+        "Before that time, there were beautiful parks, but most people could not use them. They belonged to kings and to other rich families, who walked, rode horses and hunted animals there. In London, some of the royal parks were opened to visitors as early as the seventeenth century. However, they were in the rich part of the city, a long way from the homes of workers, and the guards did not always let in people whose clothes looked poor. A visit to a park was a special treat, and not a normal part of a working person's week.",
+        "In the first half of the nineteenth century, life in British cities changed quickly. Thousands of families left their villages to work in the new factories. They lived in small, dark houses in crowded streets, and the air was full of smoke. Diseases moved easily from one home to the next. Doctors began to say that people needed clean air and somewhere to exercise. Some factory owners agreed, because healthy workers did a better job. Others hoped that, with a park to go to, men would spend less time and money on alcohol.",
+        "The answer came from the north-west of England. In 1847 a park was opened in the town of Birkenhead, near Liverpool. It is often called the first park in the world that was paid for with public money. The land was wet and not good for farming, but the designer, Joseph Paxton, changed it completely. Workers dug two lakes and used the earth from them to make small hills. There were winding paths, open fields and a bridge with a roof. The town also sold pieces of land around the edge for large houses, and this helped to pay for the work.",
+        "Three years later, a young American visited Birkenhead. His name was Frederick Law Olmsted, and at that time he was a farmer and a writer. He was surprised to see that poor people were enjoying the park just as much as rich people. He wrote that America had nothing like it. A few years afterwards, New York held a competition for the design of a large new park in the middle of the city. Olmsted and his partner, Calvert Vaux, won it. Central Park became famous everywhere, and other American cities soon wanted parks of their own.",
+        "The twentieth century was more difficult. During the Second World War, many British parks lost their metal fences, because the country needed iron. In some places the flowers were taken out and vegetables were planted instead. After the war, things improved for a time. But in the 1970s and 1980s, many cities had less money, and parks were an easy place to make cuts. Gardeners lost their jobs, and cafés and toilets were closed, even in some of the most famous old parks. Grass grew long, walls were broken, and many families stopped going because they did not feel safe. In some towns, people even asked if parks were worth the money at all.",
+        "Since then, people have started to care about parks again. Local groups plant flowers, pick up rubbish and ask the city for help. Designers have also found new places for parks. In New York, an old railway line above the streets was turned into a long garden called the High Line, and millions of people now visit it every year. We also know more about what parks can do. Trees make the streets around them cooler in summer, and grass takes in heavy rain that might come into people's homes. The men who opened the first parks were thinking about clean air and health. They were right, but parks have turned out to be even more useful than they imagined."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "Hard times for city parks"], ["ii", "Parks that were not for ordinary people"], ["iii", "A visitor takes an idea home"], ["iv", "How to design a park for children"], ["v", "New life and new uses for parks"], ["vi", "A common place with a short history"], ["vii", "Why working people needed parks"], ["viii", "The problem of parks that are too full"], ["ix", "A town builds a park with public money"]],
+          "items": [
+            { "q": "Paragraph A", "key": "vi", "ex": "Paragraf A menggambarkan taman yang terasa biasa, lalu menyatakan gagasan taman umum belum berusia dua ratus tahun. Taman yang ramai hanya gambaran pembuka, bukan masalah.", "ev": "is quite a new idea. It is less than two hundred years old" },
+            { "q": "Paragraph B", "key": "ii", "ex": "Paragraf B menjelaskan taman milik raja dan keluarga kaya yang tidak bisa dipakai kebanyakan orang.", "ev": "there were beautiful parks, but most people could not use them" },
+            { "q": "Paragraph C", "key": "vii", "ex": "Paragraf C membahas kehidupan buruh pabrik yang sesak dan mengapa mereka butuh udara bersih serta tempat bergerak.", "ev": "Doctors began to say that people needed clean air and somewhere to exercise." },
+            { "q": "Paragraph D", "key": "ix", "ex": "Paragraf D menceritakan taman di kota Birkenhead yang dibiayai uang publik.", "ev": "the first park in the world that was paid for with public money" },
+            { "q": "Paragraph E", "key": "iii", "ex": "Paragraf E tentang Olmsted yang mengunjungi Birkenhead lalu merancang Central Park di negaranya.", "ev": "Three years later, a young American visited Birkenhead." },
+            { "q": "Paragraph F", "key": "i", "ex": "Paragraf F membahas masa sulit: perang, pemotongan dana, dan taman yang rusak.", "ev": "The twentieth century was more difficult." },
+            { "q": "Paragraph G", "key": "v", "ex": "Paragraf G membahas kepedulian baru, lokasi baru seperti High Line, dan manfaat taman yang baru dipahami.", "ev": "Since then, people have started to care about parks again." }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did some factory owners like the idea of public parks?", "options": [["A", "They wanted to build factories near them."], ["B", "They enjoyed riding horses there."], ["C", "They thought that workers in good health worked better."], ["D", "They needed somewhere to hold meetings."]], "key": "C", "ex": "Pemilik pabrik setuju karena buruh yang sehat bekerja lebih baik. Berkuda dikaitkan dengan keluarga kaya di paragraf B, bukan alasan pemilik pabrik.", "ev": "Some factory owners agreed, because healthy workers did a better job." },
+            { "q": "The small hills in Birkenhead's park were made from", "options": [["A", "earth from the lakes."], ["B", "stones from a bridge."], ["C", "soil from nearby farms."], ["D", "parts of old houses."]], "key": "A", "ex": "Tanah hasil galian dua danau dipakai membuat bukit kecil.", "ev": "Workers dug two lakes and used the earth from them to make small hills." },
+            { "q": "What surprised Olmsted when he visited Birkenhead?", "options": [["A", "the size of the park"], ["B", "the number of farmers there"], ["C", "the cost of the work"], ["D", "the mix of people using the park"]], "key": "D", "ex": "Ia heran melihat orang miskin menikmati taman sama seperti orang kaya. Ukuran dan biaya tidak disebut sebagai hal yang mengejutkannya.", "ev": "He was surprised to see that poor people were enjoying the park just as much as rich people." }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What material did Britain take from its parks during the Second World War?", "key": "iron", "alt": ["metal"], "ex": "Pagar logam taman diambil karena negara membutuhkan besi.", "ev": "many British parks lost their metal fences, because the country needed iron" },
+            { "q": "What was planted in some parks in place of flowers during the war?", "key": "vegetables", "ex": "Bunga dicabut dan diganti sayuran.", "ev": "the flowers were taken out and vegetables were planted instead" },
+            { "q": "What was the High Line before it became a garden?", "key": "railway line", "alt": ["old railway", "a railway", "railway"], "ex": "High Line dulunya jalur kereta api tua di atas jalan.", "ev": "an old railway line above the streets was turned into a long garden called the High Line" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Do We Still Need Handwriting?",
+      "topic": "education",
+      "paragraphs": [
+        "Think about the last thing you wrote by hand. For many adults, it was probably a shopping list or a name on a birthday card. We send messages on our phones, write reports on computers and even sign for packages with a finger on a screen. Some people say that handwriting is finished, and that schools should stop spending so many hours on it. I understand why they say this, but I believe that they are wrong.",
+        "Let us begin with the strongest points on the other side. Typing is fast, and everybody can read the result. A mistake can be corrected in a second. For children who find it hard to hold a pen, a keyboard can open a door that was closed before. Some school systems have already changed. Since 2016, for example, schools in Finland have not had to teach joined-up writing, the style in which the letters touch each other. Children there still learn to print separate letters, but they also learn to type from an early age. Nobody can say that Finnish schools are bad, so this is not a foolish idea.",
+        "However, writing by hand does something that typing does not. When a child writes the letter B, the hand has to make its shape. When the same child types it, the finger only presses a key, and the movement is the same for every letter. Studies with young children have found that those who practise letters by hand often learn to recognise them better than those who only type them. This is important, because knowing letters well is the first step in learning to read. In my opinion, this alone is a good reason to keep pens in the classroom.",
+        "Handwriting may help older students too. In a lecture, a student with a laptop can type nearly every word that the teacher says. That sounds useful, but it is possible to do it without thinking at all. A student with a pen is too slow for this. He or she has to choose the main ideas and put them into fewer words, and choosing is a kind of learning. Researchers do not all agree here. Some studies have found that students with pens remember more, while others have found little difference. I would not tell a student to throw away a laptop, but I would tell every student to try both ways and see which one works better.",
+        "There is another reason, and it is not about school results. Handwriting is personal. My grandmother died ten years ago, and I have a small box of her letters. The words are not very interesting. They are mostly about the garden and the weather. But when I see the round letters and the places where her pen stopped, I feel that she is in the room. I have hundreds of emails from other people, and not one of them has ever made me feel like that.",
+        "This does not mean that we should go back to the past. When I was at school, we spent a whole hour every day copying the same lines, and the teacher was angry if one letter was too tall. Some of my friends began to hate writing because of it. Beautiful handwriting is a pleasant skill, like drawing, but children do not need it. What they need is writing that is clear and quick enough to use. Fifteen minutes a day in the first years of school is enough for that, in my view, and the rest of the time can be used for other things, including typing.",
+        "People often talk as if we must choose between the pen and the keyboard. I think this is the real mistake. We did not stop walking when the car was invented. We use the car for long journeys, and we walk because it is simple, cheap and good for us. The pen is the same. It needs no electricity, it never has to be updated, and it makes us slow down and think. A child who can do both things well is ready for anything. A child who can only type has lost something, even if he or she never notices it."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "What is the writer doing in the first paragraph?", "options": [["A", "explaining how phones have improved"], ["B", "giving an opinion that he or she does not agree with"], ["C", "describing a problem with birthday cards"], ["D", "asking schools to buy more computers"]], "key": "B", "ex": "Penulis menyampaikan pandangan bahwa tulisan tangan sudah tamat, lalu menyatakan pandangan itu salah.", "ev": "I understand why they say this, but I believe that they are wrong." },
+            { "q": "What does the writer say about schools in Finland?", "options": [["A", "Children there no longer learn to use a pen."], ["B", "Their results have become worse since 2016."], ["C", "They have asked other countries to copy them."], ["D", "They do not have to teach one style of writing."]], "key": "D", "ex": "Sekolah Finlandia tidak lagi wajib mengajarkan huruf sambung, tetapi anak-anak tetap belajar menulis huruf terpisah, jadi A salah.", "ev": "schools in Finland have not had to teach joined-up writing" },
+            { "q": "According to the writer, why can a pen be useful in a lecture?", "options": [["A", "The student must decide what is important."], ["B", "The student can write down every word."], ["C", "The notes are easier to read later."], ["D", "The teacher speaks more slowly."]], "key": "A", "ex": "Karena menulis dengan pena lebih lambat, mahasiswa harus memilih gagasan utama. Mencatat setiap kata justru ciri laptop.", "ev": "He or she has to choose the main ideas and put them into fewer words" },
+            { "q": "Why does the writer mention his or her grandmother's letters?", "options": [["A", "to show that people wrote better in the past"], ["B", "to give an example of an interesting life"], ["C", "to show that handwriting can carry feelings"], ["D", "to explain why emails are easy to lose"]], "key": "C", "ex": "Isi suratnya biasa saja, tetapi bentuk tulisannya membuat penulis merasa neneknya hadir. Email tidak pernah memberi perasaan itu.", "ev": "I feel that she is in the room" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "The change made in Finnish schools is a silly idea.", "key": "NO", "ex": "Penulis justru menyatakan bahwa itu bukan gagasan bodoh.", "ev": "Nobody can say that Finnish schools are bad, so this is not a foolish idea." },
+            { "q": "Students should stop taking laptops to lectures.", "key": "NO", "ex": "Penulis tidak akan menyuruh mahasiswa membuang laptop; ia menyarankan mencoba kedua cara.", "ev": "I would not tell a student to throw away a laptop" },
+            { "q": "Emails should be kept for as long as letters.", "key": "NOT GIVEN", "ex": "Penulis membandingkan perasaan yang ditimbulkan email dan surat, tetapi tidak membahas berapa lama email sebaiknya disimpan.", "ev": "I have hundreds of emails from other people" },
+            { "q": "Children need to learn to write beautifully.", "key": "NO", "ex": "Tulisan indah disebut keterampilan yang menyenangkan, tetapi tidak dibutuhkan anak. Yang perlu adalah tulisan yang jelas dan cukup cepat.", "ev": "Beautiful handwriting is a pleasant skill, like drawing, but children do not need it." },
+            { "q": "A short time spent on handwriting each day is enough for young children.", "key": "YES", "ex": "Penulis berpendapat lima belas menit sehari pada tahun-tahun awal sekolah sudah cukup.", "ev": "Fifteen minutes a day in the first years of school is enough for that, in my view" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "The pen and the keyboard",
+          "limit": 1,
+          "items": [
+            { "q": "When children write a letter by hand, they have to make its ____.", "key": "shape", "ex": "Tangan harus membentuk huruf, sedangkan jari hanya menekan tombol yang gerakannya selalu sama.", "ev": "When a child writes the letter B, the hand has to make its shape." },
+            { "q": "This practice helps children to know their letters, which they need before they can ____.", "key": "read", "ex": "Mengenal huruf dengan baik adalah langkah pertama belajar membaca.", "ev": "knowing letters well is the first step in learning to read" },
+            { "q": "The writer compares using a pen with ____, which people still do although there are cars.", "key": "walking", "ex": "Pena dibandingkan dengan berjalan kaki: orang tidak berhenti berjalan setelah mobil ditemukan.", "ev": "We did not stop walking when the car was invented." },
+            { "q": "One good thing about a pen is that it works without ____.", "key": "electricity", "ex": "Pena tidak membutuhkan listrik.", "ev": "It needs no electricity" },
+            { "q": "The writer believes that a child who can only ____ has lost something.", "key": "type", "ex": "Menurut penulis, anak yang hanya bisa mengetik kehilangan sesuatu meskipun tidak menyadarinya.", "ev": "A child who can only type has lost something" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "How households used water in 2000 and 2020",
+      "prompt": "The pie charts below show how water was used in homes in one country in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "pie",
+        "title": "Household water use in 2000 and 2020",
+        "unit": "%",
+        "charts": [
+          { "title": "2000", "slices": [["Toilets", 34], ["Showers and baths", 26], ["Washing clothes", 18], ["Kitchen", 14], ["Garden", 8]] },
+          { "title": "2020", "slices": [["Toilets", 22], ["Showers and baths", 38], ["Washing clothes", 13], ["Kitchen", 15], ["Garden", 12]] }
+        ]
+      },
+      "sampleAnswer": "The two pie charts compare how water was used in homes in one country in 2000 and 2020. Five different uses are shown.\n\nOverall, toilets used the largest share of water in 2000, but showers and baths took first place twenty years later. In both years, these two uses together made up 60% of all the water used at home.\n\nIn 2000, toilets used 34% of household water, while showers and baths used 26%. By 2020 the situation had changed. The figure for showers and baths had risen by 12 percentage points to 38%, and the figure for toilets had fallen by the same amount to 22%.\n\nThere were smaller changes in the other three areas. The share used for washing clothes dropped from 18% to 13%. In contrast, garden use grew from 8% to 12%, although it was still the smallest part of the total. The kitchen changed the least, with 14% in 2000 and 15% in 2020. As a result, the kitchen used a larger share than washing clothes in 2020, which was not true in 2000.",
+      "sampleNotes": "Task Achievement: ada gambaran umum yang jelas (posisi teratas berpindah dari toilet ke mandi) dan semua angka cocok dengan data. Coherence: perubahan besar dibahas dulu, lalu perubahan kecil dalam paragraf terpisah. Lexical Resource: variasi sederhana dan tepat seperti 'share', 'figure', 'dropped', 'grew'. Grammar: memakai past simple dan past perfect dengan benar serta kalimat pembanding yang rapi."
+    },
+    "task2": {
+      "title": "Too much traffic in cities",
+      "essayType": "Problem and solution",
+      "prompt": "In many cities, there are too many cars on the roads, and people spend a lot of time in traffic.\n\nWhat problems does this cause? What can be done to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "Heavy traffic is part of daily life in many cities. In this essay, I will describe the main problems that it causes and then suggest some ways to improve the situation.\n\nThe first problem is that people lose time. In my city, a journey of eight kilometres can take more than an hour in the morning. Workers arrive late and tired, and in the evening parents have less time with their children. Traffic is also bad for business, because lorries cannot deliver goods on time. The second problem is pollution. When cars stand still with their engines on, they put dirty gases into the air. People who live near busy roads breathe this air every day, and some of them, especially children and old people, develop breathing problems.\n\nThere are several things that can be done. The most important step is to give people a good alternative to the car. If buses and trains are cheap, clean and frequent, many drivers will choose to leave their cars at home. Buses should also have their own lanes, so that they do not get stuck behind private cars. In addition, cities can make short journeys safer for people on bicycles and on foot. A person who lives two kilometres from the office does not need a car if there is a safe path.\n\nEmployers can help as well. Not everybody has to start work at the same time. If some companies begin at eight and others at ten, there will be fewer cars on the road at the busiest hours. Some people can also work from home for one or two days a week.\n\nIn conclusion, too much traffic wastes time and damages people's health. I believe that better public transport is the best answer, but safer streets and more flexible working hours would also make a real difference.",
+      "sampleNotes": "Task Response: kedua pertanyaan (masalah dan solusi) dijawab seimbang dengan contoh konkret. Coherence: satu fungsi per paragraf dan penghubung alami ('The second problem', 'In addition', 'as well'). Lexical Resource: kosakata topik yang tepat seperti 'pollution', 'lanes', 'flexible working hours'. Grammar: kalimat kondisional dan klausa relatif dipakai dengan akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your home town", "questions": ["Where is your home town?", "What do you like about it?", "Is there anything you would like to change about it?", "Is it a good place for young people?"] },
+        { "topic": "Weather", "questions": ["What is the weather usually like where you live?", "What kind of weather do you like best?", "What do you do when it rains?", "Does the weather change how you feel?"] },
+        { "topic": "Walking", "questions": ["Do you walk a lot?", "Where do you like to walk?", "Did you walk to school when you were a child?", "Would you like to walk more in the future?"] }
+      ],
+      "modelAnswer": "Q: What do you like about your home town?\nWell, I like it because it's small and friendly. I know most of the people on my street, and there's a really good market near my house where I buy fruit every weekend.\n\nQ: What do you do when it rains?\nI usually stay at home and cook something hot, like noodle soup. But if I have to go out, I just take an umbrella. It rains a lot where I live, so I'm used to it.\n\nQ: Do you walk a lot?\nNot as much as I should, to be honest. I go to work by motorbike because it's quicker. But on Sunday mornings I walk around the lake with my sister, and I always feel better afterwards."
+    },
+    "part2": {
+      "promptText": "Describe a park or public space that you like to visit.",
+      "points": ["where it is", "what it looks like", "what people do there", "and explain why you like it"],
+      "modelAnswer": "I'd like to talk about a park near my house. It's called Lake Park, and it's in the middle of my town, just behind the main post office. It takes me about ten minutes to get there on foot.\n\nIt isn't a very big park, but it's really pretty. There's a small lake in the centre with a path all around it, and there are lots of tall, old trees, so it's always cool, even in the middle of the day. On one side there's a playground for children, and on the other side there are some stone tables where you can sit and eat.\n\nPeople do all kinds of things there. Early in the morning you see older people doing exercise together with music. In the afternoon, students come after school and sit on the grass, and at the weekend it's full of families. There's also a man who sells grilled corn near the gate. He's been there since I was a child, and he still remembers my name!\n\nI usually go there on Sunday mornings with my sister. We walk around the lake two or three times and talk about our week, and then we have breakfast at one of the little food stalls.\n\nI like this place for a few reasons. First, it's quiet. My street is very noisy because of the traffic, but in the park you can hear birds. Second, it's free, so anybody can go there, rich or poor. But I think the most important reason is that I have so many memories there. I learned to ride a bicycle on that path, and I fell into the lake once when I was seven! So every time I go there, I feel relaxed and happy."
+    },
+    "part3": {
+      "topic": "Parks and public spaces in cities",
+      "questions": ["What kinds of public spaces are popular in your country?", "Why is it important for cities to have parks?", "Do young people and older people use public spaces in different ways?", "Should people have to pay to enter a park? Why or why not?", "Who should keep public spaces clean, the government or the people who use them?", "Do you think cities will have more green spaces in the future, or fewer?"],
+      "modelAnswer": "Q: Why is it important for cities to have parks?\nI think there are two main reasons. The first one is health. Many people in cities live in small flats and work at a desk all day, so they need somewhere to walk or play sport. The second reason is that parks bring people together. In a shopping centre you have to spend money, but in a park you can just sit and talk to your neighbours. My grandfather, for example, has made most of his friends in the park near his house.\n\nQ: Should people have to pay to enter a park? Why or why not?\nIn general, no, I don't think so. If you have to buy a ticket, poor families will stop going, and they're often the people who need a park most because they don't have a garden. Maybe it's OK to pay a little for something special, like a boat or a flower show. But the park itself should be free, because everybody already pays for it with their taxes."
+    }
+  }
+}

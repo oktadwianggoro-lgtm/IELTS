@@ -16,7 +16,7 @@
     "Membuat dan memelihara personal error log yang benar-benar mengurangi kesalahan berulang"
   ],
   "content": {
-    "explanationId": "Pada tingkat lanjut, sebagian besar kesalahan kosakata bukan lagi karena tidak tahu kata, tetapi karena **interferensi**: otak secara otomatis memakai pola Bahasa Indonesia. Kesalahan ini sulit dilihat karena terasa 'benar' bagi penutur Indonesia. Contohnya 'I am agree', 'discuss about', 'make a decision for', atau 'actual' dalam arti 'terkini'. Satu kesalahan seperti ini tidak fatal, tetapi jika muncul berulang, penguji akan melihatnya sebagai pola dan itu menahan skor Lexical Resource di sekitar band 7.\n\nAda tiga kelompok utama:\n- **False friends** — kata yang mirip bentuknya tetapi maknanya berbeda: 'actual' (sebenarnya, bukan 'aktual/terkini'), 'sympathetic' (berempati, bukan 'simpatik/menyenangkan'), 'frustrated' (kesal karena terhalang mencapai sesuatu, bukan 'frustasi' dalam arti sehari-hari 'stres berat/putus asa'),'until now' (menyiratkan keadaan sudah berubah, bukan 'masih').\n- **Word choice karena terjemahan** — 'open/close the light' (buka/tutup lampu), 'borrow' vs 'lend' (keduanya 'pinjam'), 'say' vs 'tell', 'see' vs 'watch' vs 'look at', 'rise' vs 'raise'.\n- **Preposition** — Bahasa Indonesia memakai 'tentang', 'di', 'pada', 'untuk' dengan pola berbeda: 'discuss about' (salah, cukup 'discuss'), 'depend of', 'married with', 'interested on', 'the reason of'.\n\nCara paling ampuh untuk menghilangkan pola ini adalah **personal error log**. Ini bukan sekadar daftar kesalahan; ini alat diagnosis. Setiap kali guru, teman, atau Anda sendiri menemukan kesalahan, catat kalimat aslinya, perbaikannya, kategorinya, dan — yang paling penting — **mengapa** kesalahan itu terjadi (misalnya 'terjemahan langsung dari \"membahas tentang\"'). Setelah 20-30 entri, polanya akan terlihat jelas.\n\nError log hanya bekerja jika ditinjau secara rutin. Cara yang efektif: setiap minggu, pilih tiga entri yang paling sering muncul, tulis lima kalimat baru yang memakai bentuk yang benar, dan ucapkan kalimat itu dengan suara keras. Sebelum ujian, baca ulang log Anda — itu adalah daftar periksa paling relevan yang bisa Anda miliki, jauh lebih berguna daripada daftar umum dari internet.",
+    "explanationId": "Pada tingkat lanjut, sebagian besar kesalahan kosakata bukan lagi karena tidak tahu kata, tetapi karena **interferensi**: otak secara otomatis memakai pola Bahasa Indonesia. Kesalahan ini sulit dilihat karena terasa 'benar' bagi penutur Indonesia. Contohnya 'I am agree', 'discuss about', 'make a decision for', atau 'actual' dalam arti 'terkini'. Satu kesalahan seperti ini tidak fatal, tetapi jika muncul berulang, penguji akan melihatnya sebagai pola dan itu menahan skor Lexical Resource di sekitar band 7.\n\nAda tiga kelompok utama:\n- **False friends** — kata yang mirip bentuknya tetapi maknanya berbeda: 'actual' (sebenarnya, bukan 'aktual/terkini'), 'sympathetic' (berempati, bukan 'simpatik/menyenangkan'), 'frustrated' (kesal karena terhalang mencapai sesuatu, bukan 'frustrasi' dalam arti sehari-hari 'stres berat/putus asa'), 'until now' (menyiratkan keadaan sudah berubah, bukan 'masih').\n- **Word choice karena terjemahan** — 'open/close the light' (buka/tutup lampu), 'borrow' vs 'lend' (keduanya 'pinjam'), 'say' vs 'tell', 'see' vs 'watch' vs 'look at', 'rise' vs 'raise'.\n- **Preposition** — Bahasa Indonesia memakai 'tentang', 'di', 'pada', 'untuk' dengan pola berbeda: 'discuss about' (salah, cukup 'discuss'), 'depend of', 'married with', 'interested on', 'the reason of'.\n\nCara paling ampuh untuk menghilangkan pola ini adalah **personal error log**. Ini bukan sekadar daftar kesalahan; ini alat diagnosis. Setiap kali guru, teman, atau Anda sendiri menemukan kesalahan, catat kalimat aslinya, perbaikannya, kategorinya, dan — yang paling penting — **mengapa** kesalahan itu terjadi (misalnya 'terjemahan langsung dari \"membahas tentang\"'). Setelah 20-30 entri, polanya akan terlihat jelas.\n\nError log hanya bekerja jika ditinjau secara rutin. Cara yang efektif: setiap minggu, pilih tiga entri yang paling sering muncul, tulis lima kalimat baru yang memakai bentuk yang benar, dan ucapkan kalimat itu dengan suara keras. Sebelum ujian, baca ulang log Anda — itu adalah daftar periksa paling relevan yang bisa Anda miliki, jauh lebih berguna daripada daftar umum dari internet.",
     "coreConcept": "Personal error log entry = original sentence + correction + category + cause + new example.\n- Categories: FALSE FRIEND, WORD CHOICE, PREPOSITION, COLLOCATION, WORD FORM.\n- Common Indonesian-influenced errors: 'discuss about' → discuss; 'I am agree' → I agree; 'actual' (= current) → current/topical; 'depend of' → depend on; 'married with' → married to; 'borrow me' → lend me.\n- Review weekly: pick the top 3 recurring entries and produce 5 new correct sentences for each.",
     "examples": [
       {
@@ -249,13 +249,64 @@
       "difficulty": 2,
       "prompt": {
         "text": "Complete with the correct verb: \"Could you ____ me your dictionary? I left mine at home.\"",
-        "instructions": "Tulis satu kata."
+        "instructions": "Tulis satu kata yang berarti 'meminjamkan'."
       },
       "answerKey": "lend",
+      "acceptedAnswers": ["loan"],
       "explanation": "'Lend' = meminjamkan (memberi untuk sementara). 'Borrow' = meminjam dari seseorang. Keduanya 'pinjam' dalam Bahasa Indonesia.",
       "wordLimit": 1,
       "topics": ["education"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-VOCAB-002-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"The government should rise the minimum wage to help low-income families.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The government should raise the minimum wage to help low-income families.",
+      "acceptedAnswers": [
+        "The government should increase the minimum wage to help low-income families."
+      ],
+      "explanation": "'Raise' transitif (menaikkan sesuatu), sedangkan 'rise' intransitif (naik sendiri): 'Wages rise' tetapi 'The government raises wages'. Bahasa Indonesia membedakannya dengan imbuhan (naik/menaikkan), sehingga pasangan ini sering tertukar.",
+      "topics": ["economy-business", "government-law"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "ENR-VOCAB-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": { "text": "Which sentence correctly expresses 'Sampai sekarang dia masih tinggal di Medan'?" },
+      "options": [
+        { "id": "A", "text": "She still lives in Medan to this day." },
+        { "id": "B", "text": "Until now, she lived in Medan." },
+        { "id": "C", "text": "By now, she is staying in Medan." },
+        { "id": "D", "text": "She lived in Medan until this day." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Still … to this day' menyatakan keadaan yang masih berlanjut. 'Until now, she lived…' menyiratkan keadaannya baru saja berubah, jadi maknanya terbalik. C berarti 'saat ini tentu ia sudah berada di Medan', dan D memakai past simple sehingga keadaannya terdengar sudah berakhir.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "ENR-VOCAB-002-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix TWO errors: \"The minister emphasised on the need for change and mentioned about the cost.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The minister emphasised the need for change and mentioned the cost.",
+      "acceptedAnswers": [
+        "The minister emphasized the need for change and mentioned the cost.",
+        "The minister placed emphasis on the need for change and mentioned the cost.",
+        "The minister put emphasis on the need for change and mentioned the cost."
+      ],
+      "explanation": "'Emphasise' dan 'mention' sama-sama transitif, jadi langsung diikuti objek. 'On' hanya dipakai dengan noun ('emphasis on'), dan 'mention about' berasal dari 'menyebutkan tentang'. Penyebabnya satu pola yang sama dengan 'discuss about'.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 50
     }
   ]
 }

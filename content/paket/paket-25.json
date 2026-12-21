@@ -1,0 +1,387 @@
+{
+  "code": "PAKET-25",
+  "order": 25,
+  "title": "Paket 25 — Arsip, Rawa Gambut, dan Ingatan Bersama",
+  "description": "Tes lengkap tingkat mahir: permintaan akses arsip, tim penyelamat gunung, label museum, pengelolaan badai di kota, lahan gambut, braille, dan ingatan kolektif.",
+  "tier": "ADVANCED",
+  "targetBand": "7.0–8.0",
+  "level": "C1_ENRICHMENT",
+  "listening": [
+    {
+      "title": "Requesting access to an archive",
+      "topic": "everyday-services",
+      "voices": { "Miriam": "f", "Daniel": "m" },
+      "script": [
+        ["Miriam", "Good morning, Calder Valley Archives. Miriam speaking."],
+        ["Daniel", "Hello. I'd like to come in and look at some old business records, but I've never used an archive before, so I'm not sure how to go about it."],
+        ["Miriam", "That's not a problem. I'll open an access request and we can fill it in together. What's your surname?"],
+        ["Daniel", "It's Whitlock. That's W, H, I, T, L, O, C, K."],
+        ["Miriam", "Thank you. No E on the end, then. And is this for a university project? We have a separate form for students."],
+        ["Daniel", "No, I finished lecturing two years ago. My sister keeps telling me to write up our family history, but this is actually for a novel. It's set in the valley in the eighteen nineties, and I want the working lives to feel right."],
+        ["Miriam", "How interesting. So which records are you after?"],
+        ["Daniel", "The ones from Ferrand and Sons. I'd always assumed they were a cotton firm, like everyone else round here, but apparently they made carpets."],
+        ["Miriam", "They did, and very grand ones too. They bought an old cotton mill and converted it. We hold about sixty boxes of their papers. Have you got a reference number?"],
+        ["Daniel", "The website says M S, four, seven, one."],
+        ["Miriam", "Ah, that's out of date, I'm afraid. The whole collection was recatalogued in the spring. It's now M S, four, nine, six. If you order by the old number, you'll be sent somebody's farm maps."],
+        ["Daniel", "Four, nine, six. That's good to know."],
+        ["Miriam", "And when were you hoping to visit?"],
+        ["Daniel", "I'm free on the twelfth of November, if that suits you."],
+        ["Miriam", "Let me see. No, we're closed all that week for stocktaking. I can offer you the nineteenth or the twenty-sixth."],
+        ["Daniel", "I'm away from the twentieth onwards, so the earlier one, please."],
+        ["Miriam", "Fine, that's booked. Now, as you're a new reader, we'll need to see two documents. A passport will do for your identity. For your address we can't take a driving licence, oddly enough, or a mobile phone bill. The simplest thing is a bank statement, provided it's less than three months old."],
+        ["Daniel", "I can manage that. And am I allowed to take photographs?"],
+        ["Miriam", "Yes, without flash. You buy a permit at the desk. It used to be five pounds for each visit, but now it's eight pounds a day, however many pictures you take."],
+        ["Daniel", "That's reasonable. What I'd most like to see are the wage books, to find out what people actually earned."],
+        ["Miriam", "Now, those are a special case. People often think they're restricted because they have names in them, but they're far too old for that. The trouble is that the bindings have given way, so we no longer bring them out. They've all been scanned, though, and you can go through them on a screen here."],
+        ["Daniel", "That'll do nicely. And what are the rules in the reading room itself?"],
+        ["Miriam", "Pencil only, please. We've had one or two accidents with ink. Laptops are welcome, as long as the case goes in a locker with your coat and your bag. The room can be chilly, so wear a jumper."],
+        ["Daniel", "Right. So is there anything I should do before the nineteenth?"],
+        ["Miriam", "There is one thing. I've reserved your seat, and you just show your documents on the day. But the boxes are kept at a store outside town, so please email me a list of the ones you want, at least three working days ahead. The contents are all described in the online catalogue."],
+        ["Daniel", "I'll do that this week. Will ten boxes be too many?"],
+        ["Miriam", "It's more than most people get through, to be honest. Six is a sensible number for a first visit, and you can always come back."],
+        ["Daniel", "Six it is. Thank you, you've been very helpful."],
+        ["Miriam", "You're welcome, Mr Whitlock. We'll see you in November."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Calder Valley Archives: access request",
+          "limit": 2,
+          "items": [
+            { "q": "Surname: ____", "key": "Whitlock", "ex": "Daniel mengeja namanya W-H-I-T-L-O-C-K, dan Miriam menegaskan tidak ada huruf E di akhir.", "ev": "It's Whitlock. That's W, H, I, T, L, O, C, K." },
+            { "q": "Purpose of visit: collecting material for a ____", "key": "novel", "ex": "Ia sudah tidak mengajar dan tidak sedang menulis sejarah keluarga; penelitian ini untuk sebuah novel.", "ev": "this is actually for a novel" },
+            { "q": "Records required: papers of Ferrand and Sons, a company that made ____", "key": "carpets", "ex": "Daniel semula mengira perusahaan itu bergerak di bidang katun (cotton), tetapi ternyata membuat karpet.", "ev": "apparently they made carpets" },
+            { "q": "Current reference number: MS ____", "key": "496", "alt": ["MS 496", "MS496"], "ex": "Nomor 471 di situs web sudah usang; setelah dikatalog ulang nomornya menjadi 496.", "ev": "It's now M S, four, nine, six." },
+            { "q": "Date of visit: ____ November", "key": "19", "alt": ["19th", "nineteenth", "the nineteenth"], "ex": "Tanggal 12 tidak bisa karena arsip tutup. Dari dua pilihan, 19 dan 26, Daniel mengambil yang lebih awal.", "ev": "I can offer you the nineteenth or the twenty-sixth. ... so the earlier one, please" },
+            { "q": "Proof of address: a recent ____ statement", "key": "bank", "ex": "SIM dan tagihan telepon tidak diterima; yang paling mudah adalah rekening koran bank yang belum tiga bulan.", "ev": "The simplest thing is a bank statement" },
+            { "q": "Cost of photography permit: £____ per day", "key": "8", "alt": ["eight", "£8", "8.00", "eight pounds"], "ex": "Harga lama lima pound per kunjungan; sekarang delapan pound per hari.", "ev": "now it's eight pounds a day" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why can Daniel not handle the original wage books?", "options": [["A", "They contain personal information."], ["B", "They are being copied at the moment."], ["C", "They are in poor physical condition."]], "key": "C", "ex": "Jilidnya sudah rusak sehingga tidak lagi dikeluarkan. Alasan data pribadi justru dibantah Miriam, dan pemindaian sudah selesai.", "ev": "The trouble is that the bindings have given way, so we no longer bring them out." },
+            { "q": "Which item may be taken into the reading room?", "options": [["A", "a pen"], ["B", "a computer"], ["C", "a coat"]], "key": "B", "ex": "Laptop diperbolehkan, sedangkan alat tulis hanya pensil dan mantel harus disimpan di loker.", "ev": "Laptops are welcome, as long as the case goes in a locker with your coat and your bag." },
+            { "q": "What does Daniel need to do before his visit?", "options": [["A", "say which boxes he wishes to see"], ["B", "send copies of his documents"], ["C", "reserve a place to sit"]], "key": "A", "ex": "Ia harus mengirim daftar kotak lewat surel. Kursi sudah dipesankan dan dokumen cukup ditunjukkan pada hari kunjungan.", "ev": "please email me a list of the ones you want" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A talk by a mountain rescue volunteer",
+      "topic": "society-culture",
+      "voices": { "Helen": "f" },
+      "script": [
+        ["Helen", "Good evening, everyone, and thank you for inviting me to your walking club. My name's Helen Strand, and I've been a member of Fellmoor Mountain Rescue for fourteen years. The team was set up in nineteen fifty-eight, after a long search for two missing students. People often ask me which government department we belong to, and they're astonished to hear that we don't belong to any. The police call us out, and the ambulance service is glad of us, but nobody on the team is paid, and the money for our base, our vehicles and our ropes is given by the public. We're a charity, in other words, and always have been."],
+        ["Helen", "Last year we were called out a hundred and twelve times. You probably imagine climbers hanging off cliffs, and we do get a few of those. Bad weather plays its part as well, though most sensible people stay at home when it snows. But by far the commonest call is to a walker who has slipped on a perfectly ordinary path, usually on the way down, and hurt an ankle or a lower leg. It's late in the day, the legs are tired, the car park's in sight, and concentration goes."],
+        ["Helen", "The biggest change in my time has been the mobile phone. On the whole it's been a blessing. We can text you a link, and when you tap it, your position comes up on our screen, usually to within a few metres. Yes, we now get calls from people who are merely late or fed up, but I never mind that. I'd far rather come out for nothing. What does trouble me is the number of walkers who have no other means of finding their way. By the time they realise they're lost, the battery's flat, and then they can't tell us anything at all. Now, if you do need us, dial the emergency number, ask for the police, and then ask for mountain rescue. After that, please stay put. I know how tempting it is to climb a little higher for a better signal, or to send two of the party down to meet us. But we plan everything around the position you gave us, and if you've wandered off, we're back at the beginning."],
+        ["Helen", "Several of you asked beforehand about joining. You don't have to be an athlete, and you don't have to be a climber, because we can teach you rope work, and first aid too. What we can't teach in a few weekends is how to get around these particular hills in the dark, in thick cloud, so we only take people who already know them well. After that there's about a year of training, mostly on Wednesday evenings and one Sunday a month."],
+        ["Helen", "Now, I've brought a few things from my own rucksack. Let's begin with the head torch. Everybody packs one in December. But I've helped people off the hill in June who set out at noon for a two-hour stroll and were still up there at eleven at night. So it goes in the bag whatever the season and however short the route. Next, this little whistle. The signal is six blasts, then a minute's silence, then six more. In a wind your voice will carry a couple of hundred metres at best, and you'll soon be hoarse. This carries much further, and you can keep it up for hours."],
+        ["Helen", "This orange thing is a survival bag. It's just a large plastic sack that you climb inside to get out of the wind. There are clever ones in the shops at ten times the price, but in my experience this one, which cost me less than a sandwich, does the job perfectly well. Then, gloves. You take them off to tie a lace or read the map, the wind gets hold of one, and it's in the next valley. I must have watched it happen fifty times. So always put a second pair in, and a third in winter. And finally, the ice axe. It looks splendid strapped to a rucksack, and I see plenty of brand new ones every January. But if nobody has ever shown you how to stop a slide with it, it's only extra weight, so please go on a winter skills course before you spend the money. Right, I'll pass these round, and then I'll be happy to take any questions."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What surprises people about the rescue team?", "options": [["A", "It is not run by the state."], ["B", "It was founded by students."], ["C", "It has no link with the police."]], "key": "A", "ex": "Orang heran karena tim ini bukan bagian dari departemen pemerintah mana pun. Mahasiswa adalah orang yang dicari, dan polisi justru yang memanggil tim.", "ev": "they're astonished to hear that we don't belong to any" },
+            { "q": "What kind of incident does the team deal with most often?", "options": [["A", "climbers trapped on steep rock"], ["B", "walkers caught out by snow"], ["C", "injuries to people going downhill"]], "key": "C", "ex": "Panggilan paling umum adalah pejalan kaki yang terpeleset saat turun. Pemanjat hanya sedikit, dan kebanyakan orang tinggal di rumah saat salju.", "ev": "usually on the way down, and hurt an ankle or a lower leg" },
+            { "q": "What worries Helen about mobile phones?", "options": [["A", "They encourage unnecessary calls."], ["B", "Some walkers rely on them entirely for navigation."], ["C", "The positions they give are often wrong."]], "key": "B", "ex": "Yang mengganggunya adalah orang tanpa alat navigasi lain. Panggilan yang tidak perlu tidak ia permasalahkan, dan posisi biasanya akurat beberapa meter.", "ev": "What does trouble me is the number of walkers who have no other means of finding their way." },
+            { "q": "What should a group do after calling for help?", "options": [["A", "move to higher ground"], ["B", "remain where they are"], ["C", "send someone to meet the team"]], "key": "B", "ex": "Helen meminta mereka tetap di tempat (stay put); naik mencari sinyal atau mengirim dua orang turun disebut sebagai godaan yang keliru.", "ev": "After that, please stay put." },
+            { "q": "What must people have before they can join the team?", "options": [["A", "familiarity with the local area"], ["B", "a first aid qualification"], ["C", "experience of climbing"]], "key": "A", "ex": "Tim hanya menerima orang yang sudah mengenal bukit setempat. Pertolongan pertama dan teknik tali bisa diajarkan.", "ev": "so we only take people who already know them well" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does Helen say about each of the following pieces of equipment? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [["A", "It is more effective than shouting."], ["B", "It is useless without training."], ["C", "It should be checked before every walk."], ["D", "It is worth taking at any time of year."], ["E", "An inexpensive type is good enough."], ["F", "It can be shared by a whole group."], ["G", "It is wise to carry a spare."]],
+          "items": [
+            { "q": "head torch", "key": "D", "ex": "Senter kepala harus dibawa pada musim apa pun, bahkan untuk rute pendek di bulan Juni.", "ev": "So it goes in the bag whatever the season and however short the route." },
+            { "q": "whistle", "key": "A", "ex": "Peluit terdengar jauh lebih jauh daripada suara manusia yang cepat serak.", "ev": "In a wind your voice will carry a couple of hundred metres at best ... This carries much further" },
+            { "q": "survival bag", "key": "E", "ex": "Kantong yang harganya kurang dari sepotong roti lapis sudah berfungsi dengan baik; yang sepuluh kali lebih mahal tidak perlu.", "ev": "this one, which cost me less than a sandwich, does the job perfectly well" },
+            { "q": "gloves", "key": "G", "ex": "Sarung tangan mudah terbawa angin, jadi harus selalu membawa pasangan cadangan.", "ev": "So always put a second pair in, and a third in winter." },
+            { "q": "ice axe", "key": "B", "ex": "Tanpa pernah diajari cara menghentikan luncuran, kapak es hanya menambah beban.", "ev": "if nobody has ever shown you how to stop a slide with it, it's only extra weight" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Two students plan new museum labels",
+      "topic": "academic-discussion",
+      "voices": { "Tom": "m", "Priya": "f" },
+      "script": [
+        ["Tom", "Hi, Priya. I thought we could settle the labels project this afternoon, because the draft's due on Monday. Five objects from the fishing gallery, all with new labels."],
+        ["Priya", "Yes. Did you go and watch the visitors, as Doctor Hale suggested?"],
+        ["Tom", "I did, for two hours on Saturday. I'd expected people to walk straight past the labels, but in fact nearly everyone glanced at them. What struck me was how they did it. They read the opening line, looked up at the object, and hardly anyone went back to the rest."],
+        ["Priya", "That fits with what we've been reading. So the first sentence has to do most of the work. And at the moment every label opens with a catalogue number and the name of whoever gave the thing to the museum."],
+        ["Tom", "Which nobody cares about except the donor's grandchildren. I'd cut it."],
+        ["Priya", "I wouldn't go that far. Researchers do use it, and some of those families were promised that their name would be displayed. I'd just put it at the bottom, in smaller type."],
+        ["Tom", "OK, I can live with that. Now, length. The handbook we were given says fifty words at the very most."],
+        ["Priya", "I know, and I started out treating that as a law. But when I cut the text for the net down to fifty words, it turned into a list of facts. I think the number matters less than whether each sentence gives you a reason to look up at the object again."],
+        ["Tom", "I'm with you there. Some of the shortest labels in that gallery are the dullest. What about asking questions? You know, what do you think this was used for? They do it everywhere at the science centre."],
+        ["Priya", "I used to like them. The trouble is that the solution's usually printed just underneath, so nobody's really being asked anything. It's only pretending to be a conversation."],
+        ["Tom", "Fair enough. We could save it for cases where even the experts don't know. And how do we test the labels before we hand them in? I was going to ask Doctor Hale to read them through."],
+        ["Priya", "He'll be reading them for the mark anyway, and he knows far too much about fishing to notice what's confusing. Why don't we print them, stick them up beside the cases, and then get a few strangers to tell us, in their own words, what each object was?"],
+        ["Tom", "Oh, that's much better than a questionnaire. People always just tick the box that says very clear."],
+        ["Priya", "Exactly. Right, let's go through the objects and choose an approach for each. The herring net first. It's eleven metres long, but only a folded corner is on show, so people have no idea of the scale."],
+        ["Tom", "We could say it would stretch the whole length of a bus. Everyone can picture that."],
+        ["Priya", "Perfect. Then the wooden float. To be honest, it looks like a lump of firewood."],
+        ["Tom", "It does, until you notice the owner's initials, cut with a knife on the left-hand side. They're tiny. Let's tell people exactly where to find them."],
+        ["Priya", "Good. That gets them looking. What about the oilskin coat? I read that the man who wore it kept a diary."],
+        ["Tom", "He did, and there's a wonderful line about being wet through for nine days and dreaming of dry socks. I'd print that and add nothing of our own."],
+        ["Priya", "Yes, let him do the talking. The harpoon's more awkward. The present label calls it a fine piece of local craftsmanship and never mentions whales at all."],
+        ["Tom", "We can't go on pretending. I'd say openly that some visitors find it upsetting, and that the staff themselves have argued about whether it ought to be on show."],
+        ["Priya", "I agree. It's more honest. And that leaves the brass instrument with the dial. I've asked two curators about it. One says it measured depth, and the other doesn't think it came from a boat at all."],
+        ["Tom", "Then that's our one real question. We admit that nobody's sure what it is, and ask people to send in their suggestions."],
+        ["Priya", "Lovely. I'll draft the net and the float tonight, if you take the other three."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What did Tom notice about visitors to the gallery?", "options": [["A", "Most of them ignored the labels."], ["B", "Few of them read beyond the start of a label."], ["C", "They spent longer on labels than on objects."]], "key": "B", "ex": "Pengunjung membaca baris pembuka lalu hampir tidak ada yang kembali ke sisanya. Dugaan bahwa label diabaikan ternyata salah.", "ev": "They read the opening line, looked up at the object, and hardly anyone went back to the rest." },
+            { "q": "Priya thinks that information about donors should be", "options": [["A", "made less prominent."], ["B", "left out completely."], ["C", "given only to researchers."]], "key": "A", "ex": "Priya ingin memindahkannya ke bawah dengan huruf lebih kecil. Menghapusnya adalah usul Tom.", "ev": "I'd just put it at the bottom, in smaller type." },
+            { "q": "What do the students agree about the fifty-word limit?", "options": [["A", "It should be applied strictly."], ["B", "It is too generous for most objects."], ["C", "It is not the most important consideration."]], "key": "C", "ex": "Jumlah kata dianggap kurang penting dibanding apakah kalimatnya mendorong orang melihat benda lagi, dan Tom setuju.", "ev": "I think the number matters less than whether each sentence gives you a reason to look up at the object again. ... I'm with you there." },
+            { "q": "What is Priya's criticism of putting questions on labels?", "options": [["A", "They make adults feel uncomfortable."], ["B", "The answers are normally supplied."], ["C", "They take up too much space."]], "key": "B", "ex": "Jawabannya biasanya tercetak tepat di bawah sehingga bukan pertanyaan sungguhan. Rasa tidak nyaman dan ruang tidak disebut.", "ev": "The trouble is that the solution's usually printed just underneath" },
+            { "q": "How will the students test their labels?", "options": [["A", "by asking people to describe the objects"], ["B", "by giving visitors a questionnaire"], ["C", "by showing them to an expert"]], "key": "A", "ex": "Mereka akan meminta orang asing menjelaskan benda dengan kata-kata sendiri. Kuesioner dan membaca oleh Doctor Hale ditolak.", "ev": "get a few strangers to tell us, in their own words, what each object was" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What approach will the students take in the label for each object? Choose FIVE answers from the box and write the correct letter, A–G.",
+          "options": [["A", "quoting the words of its owner"], ["B", "explaining how it was made"], ["C", "comparing it with something familiar"], ["D", "admitting that its purpose is uncertain"], ["E", "pointing out a small detail"], ["F", "describing how it reached the museum"], ["G", "acknowledging that it is controversial"]],
+          "items": [
+            { "q": "herring net", "key": "C", "ex": "Panjang jaring dibandingkan dengan sebuah bus yang mudah dibayangkan semua orang.", "ev": "We could say it would stretch the whole length of a bus." },
+            { "q": "wooden float", "key": "E", "ex": "Label menunjukkan letak inisial pemilik yang sangat kecil.", "ev": "They're tiny. Let's tell people exactly where to find them." },
+            { "q": "oilskin coat", "key": "A", "ex": "Label hanya memuat kalimat dari buku harian pemakainya, tanpa tambahan.", "ev": "I'd print that and add nothing of our own. ... let him do the talking" },
+            { "q": "harpoon", "key": "G", "ex": "Label akan mengakui bahwa benda ini mengganggu sebagian orang dan diperdebatkan staf. Pujian atas kerajinan (cara dibuat) hanya ada di label lama.", "ev": "the staff themselves have argued about whether it ought to be on show" },
+            { "q": "brass instrument", "key": "D", "ex": "Kedua kurator berbeda pendapat, sehingga label mengakui tidak ada yang yakin benda itu apa.", "ev": "We admit that nobody's sure what it is" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How cities manage storms",
+      "topic": "cities-housing",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good afternoon. Today I'd like to look at how cities cope with very heavy rain. When rain falls on a field or a forest, a good deal of it soaks into the soil or is taken up by plants. In a city, most of the ground has been sealed by roofs, roads and car parks, so the water has nowhere to go but sideways, and it reaches the drains almost at once. For that reason, engineers worry less about how much rain falls in a day than about its intensity, in other words, how much comes down in, say, half an hour. A gentle wet weekend is harmless. The same quantity in one afternoon is not."],
+        ["Lecturer", "The traditional answer was the underground pipe. In the nineteenth century many large cities built what are known as combined sewers, in which rainwater and household waste travel together. Nobody thought this was ideal, even then, but one network was cheap to build, and two were not. On a dry day, a combined sewer works perfectly well. In a storm, however, it fills up, and to prevent sewage from rising into people's homes, the system is designed to spill the excess into the nearest river. So a decision that was taken to save money a century and a half ago is still causing pollution today. Newer districts usually do have two separate networks, but digging up an old city centre in order to divide the pipes is enormously disruptive."],
+        ["Lecturer", "So what can be done? One response is simply to build something bigger. Just outside Tokyo there's a remarkable example, finished in two thousand and six. When several small rivers are close to flooding, the water drops into enormous concrete shafts and flows through a tunnel more than six kilometres long. It ends up in a vast underground tank, whose roof rests on rows of gigantic columns. Visitors nearly always say that it reminds them of a temple. From the tank, powerful pumps lift the water into a much larger river, which carries it out to sea. Schemes like this certainly work. Their weakness is that they stand idle for most of the year, although they have to be maintained all the time, and once built, they can't easily be enlarged if storms become more severe."],
+        ["Lecturer", "A second response is to slow the water down at the place where it falls. Take green roofs, for example, which have a thin layer of soil planted with low, tough species. They're good at holding back the first part of a storm. But once the soil is saturated, they behave exactly like any other roof, so they won't save you from the very worst events. Then there's permeable paving. Here the water passes down through gaps between the blocks and is stored for a while in a bed of gravel underneath. It suits car parks and quiet streets. The catch is that fine dirt gradually blocks the gaps, so a city that installs it and then forgets to clean it will have ordinary paving again within a few years. And thirdly, rain gardens. These are shallow hollows beside the road, filled with plants. Choosing the species is harder than you'd think. Everyone remembers that they'll have to survive being flooded. But for most of the year the hollow is bone dry, so they also have to put up with drought."],
+        ["Lecturer", "The third response is, I think, the most interesting, because it begins by admitting defeat. It accepts that in an extreme storm some water is going to be on the surface, and it asks where we would like that water to be. In July two thousand and eleven, Copenhagen was hit by a cloudburst that flooded cellars, shops and even hospitals' basements in about two hours. Afterwards, the city drew up a plan in which certain streets are reshaped so that they carry water towards the harbour, and certain parks are lowered so that they can turn into lakes for a day or so. In Rotterdam, you can visit a public square with sunken areas in the middle. For most of the year they're used for sport, and there are steps where people sit and watch. In heavy rain, those same areas fill up and hold the water until the drains can cope."],
+        ["Lecturer", "Now, what these examples show, I think, is that there's no single best solution. Pipes and tunnels deal with ordinary storms, planted areas take the pressure off them, and the reshaped streets are there for the event that comes once in a century. The cities that do best are the ones that combine all three, and that explain to residents why their park is occasionally under water. Next week we'll look at who pays for all this."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "How cities manage storms",
+          "limit": 1,
+          "items": [
+            { "q": "Flood risk in cities depends less on the daily total of rain than on its ____", "key": "intensity", "ex": "Insinyur lebih khawatir pada intensitas hujan, yaitu jumlah yang turun dalam waktu singkat, daripada total harian.", "ev": "engineers worry less about how much rain falls in a day than about its intensity" },
+            { "q": "Combined sewers were chosen in the nineteenth century because one network was ____", "key": "cheap", "alt": ["cheaper"], "ex": "Satu jaringan murah dibangun, sedangkan dua jaringan tidak.", "ev": "one network was cheap to build, and two were not" },
+            { "q": "In a storm, combined sewers release extra water into the closest ____", "key": "river", "ex": "Kelebihan air dibuang ke sungai terdekat agar limbah tidak naik ke rumah warga.", "ev": "the system is designed to spill the excess into the nearest river" },
+            { "q": "Tokyo scheme: the underground tank is often compared to a ____", "key": "temple", "ex": "Deretan tiang raksasa membuat pengunjung teringat pada kuil.", "ev": "Visitors nearly always say that it reminds them of a temple." },
+            { "q": "Large tunnel schemes cannot readily be ____ if storms get worse", "key": "enlarged", "ex": "Setelah dibangun, proyek terowongan raksasa tidak mudah diperbesar meskipun badai makin parah.", "ev": "they can't easily be enlarged if storms become more severe" },
+            { "q": "Green roofs stop being effective when the soil is ____", "key": "saturated", "ex": "Ketika tanahnya jenuh air, atap hijau berperilaku seperti atap biasa.", "ev": "once the soil is saturated, they behave exactly like any other roof" },
+            { "q": "Permeable paving: water is held temporarily in a layer of ____", "key": "gravel", "ex": "Air lewat celah antarblok lalu tersimpan sementara di lapisan kerikil di bawahnya.", "ev": "is stored for a while in a bed of gravel underneath" },
+            { "q": "Rain gardens: plants must tolerate both flooding and ____", "key": "drought", "ex": "Sepanjang sebagian besar tahun cekungan itu kering, sehingga tanaman juga harus tahan kekeringan.", "ev": "so they also have to put up with drought" },
+            { "q": "Copenhagen: some streets now direct water towards the ____", "key": "harbour", "alt": ["harbor"], "ex": "Jalan tertentu dibentuk ulang supaya mengalirkan air ke pelabuhan; taman diturunkan menjadi danau sementara.", "ev": "certain streets are reshaped so that they carry water towards the harbour" },
+            { "q": "Rotterdam: sunken parts of a square are normally used for ____", "key": "sport", "alt": ["sports"], "ex": "Pada sebagian besar tahun area cekung itu dipakai untuk olahraga dan baru terisi air saat hujan lebat.", "ev": "For most of the year they're used for sport" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "Peatlands: Ground That Never Finished Rotting",
+      "topic": "environment",
+      "paragraphs": [
+        "Walk across a bog and the ground trembles slightly underfoot. What looks like solid land is mostly water, held in place by the remains of plants that died centuries, sometimes millennia, ago. In an ordinary soil, dead leaves and roots are broken down within a few years by fungi, bacteria and small animals, all of which need oxygen for their work. Where the ground is permanently waterlogged, very little oxygen is available and decay slows almost to a halt. Each year slightly more plant matter is added than is lost, and the half-rotted surplus accumulates as peat. The process is remarkably slow. A typical bog thickens by only about a millimetre a year, so a layer as deep as a person is tall may have begun to form almost two thousand years ago.",
+        "In cooler regions the chief architects of peat are the Sphagnum mosses. Their leaves contain large empty cells that fill with water, allowing the plant to hold many times its own dry weight. The mosses also release acid into their surroundings, which discourages both competing plants and the microbes that would otherwise consume them. A moss bog, in short, creates the very conditions it requires. The same qualities once made it useful to people. Dried moss is more absorbent than cotton, and during the First World War it was gathered by volunteers across Britain and made into dressings for wounded soldiers. Not all peat, however, is the work of moss. In the tropics it is formed chiefly from the roots, leaves and fallen trunks of swamp forest trees.",
+        "Because such places are hard to cross and were long thought to be of little value, many were poorly mapped until recently. Only in 2017 did scientists publish the first detailed map of a peat-covered swamp in the central Congo Basin, an area larger than England. They had combined satellite images with samples taken by teams who spent weeks wading through the forest. Peatlands are now believed to cover roughly three per cent of the world's land surface. Yet this small fraction contains more carbon than the vegetation of all the world's forests put together. The comparison surprises many people, since a forest looks so much more substantial than a bog; but the carbon of a forest stands in plain view, whereas that of a bog lies hidden beneath the walker's boots.",
+        "Peat preserves more than carbon. Every summer, pollen settles on the surface and is sealed in, so that a core drilled from a bog can be read as a diary of the surrounding landscape, showing when woods were cleared and cereals first sown. Larger objects survive too: wooden trackways, tubs of butter and, most famously, human bodies. When two brothers cutting peat in Denmark in 1950 uncovered a man with a rope around his neck, his face was so well preserved that the police were informed. He had in fact died more than two thousand years earlier. Cold, acid and the lack of oxygen had tanned his skin like leather, although in many other bodies the same acid has dissolved the bone.",
+        "For most of history, people have wanted to be rid of the water. Drained peat can be cut into blocks and burned as fuel, planted with conifers, or turned into highly productive farmland. The consequences appear gradually. Once ditches have lowered the water level, air enters and decay, postponed for millennia, resumes. The carbon escapes as carbon dioxide and the surface sinks. In eastern England an iron post was driven through the peat into the clay beneath in the middle of the nineteenth century, its top level with the ground; today it stands around four metres clear of it. Land that has sunk must be pumped ever harder to keep it dry, which makes it sink still further. In the tropics, drained peat also catches fire. Blazes can creep below the surface for weeks, beyond the reach of hoses, and smoke from Indonesia has repeatedly closed schools and airports in neighbouring countries.",
+        "The remedy is simple in principle: put the water back. Across northern Europe, contractors who once dug drains are now paid to block them, using dams of peat, wood, stone or plastic. On bare, eroded sites, where nothing is left to hold the surface together, fragments of living moss are scattered over the ground and are commonly protected with a covering of straw until they take root. Results are not immediate. For some years a rewetted site may give off more methane, itself a powerful greenhouse gas, as newly flooded vegetation rots. Most researchers nonetheless conclude that, over the longer term, the benefit of halting the loss of carbon dioxide outweighs this effect.",
+        "Harder than the engineering is the question of livelihoods. A farmer whose family has grown vegetables on drained peat for generations cannot be expected to welcome a flood. One possibility, under trial in Germany and the Netherlands, is to farm the land wet, raising plants that tolerate soaked ground, such as reeds for roofing, or bulrush, whose spongy leaves can be turned into insulation for buildings. Markets for these products are still small, and whether they could replace the income from conventional farming without public support remains uncertain. What is no longer in doubt is that peat, so long dismissed as wasteland, is worth a great deal more in the ground than out of it."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+          "items": [
+            { "q": "The organisms that break down dead plants depend on oxygen.", "key": "TRUE", "ex": "Paragraf A menyatakan jamur, bakteri, dan hewan kecil semuanya membutuhkan oksigen untuk menguraikan tumbuhan.", "ev": "fungi, bacteria and small animals, all of which need oxygen for their work" },
+            { "q": "Sphagnum mosses make their environment less suitable for other plants.", "key": "TRUE", "ex": "Lumut ini mengeluarkan asam yang menghambat tumbuhan pesaing.", "ev": "The mosses also release acid into their surroundings, which discourages both competing plants and the microbes" },
+            { "q": "During the First World War, moss dressings cost less than cotton ones.", "key": "NOT GIVEN", "ex": "Teks hanya membandingkan daya serap lumut dan kapas, bukan harganya.", "ev": "Dried moss is more absorbent than cotton, and during the First World War it was gathered by volunteers across Britain" },
+            { "q": "Peat in tropical regions is made up mainly of moss.", "key": "FALSE", "ex": "Di daerah tropis gambut terutama terbentuk dari akar, daun, dan batang pohon hutan rawa.", "ev": "In the tropics it is formed chiefly from the roots, leaves and fallen trunks of swamp forest trees." },
+            { "q": "The peat swamp in the Congo Basin has become smaller since it was mapped.", "key": "NOT GIVEN", "ex": "Teks menyebut kapan peta terbit dan luasnya, tetapi tidak menyinggung perubahan luas sesudahnya.", "ev": "Only in 2017 did scientists publish the first detailed map of a peat-covered swamp in the central Congo Basin" },
+            { "q": "The plants of the world's forests hold more carbon than peatlands do.", "key": "FALSE", "ex": "Justru sebaliknya: lahan gambut yang hanya tiga persen daratan menyimpan lebih banyak karbon.", "ev": "Yet this small fraction contains more carbon than the vegetation of all the world's forests put together." }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Peat: past, damage and repair",
+          "limit": 1,
+          "items": [
+            { "q": "Evidence of early farming is provided by ____ trapped in the peat", "key": "pollen", "ex": "Serbuk sari yang terkubur menunjukkan kapan hutan dibuka dan serealia mulai ditanam.", "ev": "pollen settles on the surface and is sealed in, so that a core drilled from a bog can be read as a diary" },
+            { "q": "In some human remains, the skin has survived but the ____ has disappeared", "key": "bone", "ex": "Asam menyamak kulit, tetapi pada banyak jasad lain asam yang sama melarutkan tulang.", "ev": "in many other bodies the same acid has dissolved the bone" },
+            { "q": "In eastern England, a metal ____ shows how far the land has sunk", "key": "post", "ex": "Tiang besi yang semula rata dengan tanah kini menjulang sekitar empat meter.", "ev": "an iron post was driven through the peat into the clay beneath" },
+            { "q": "Burning peat in Indonesia produces ____ that affects nearby countries", "key": "smoke", "ex": "Asap dari Indonesia berkali-kali menutup sekolah dan bandara di negara tetangga.", "ev": "smoke from Indonesia has repeatedly closed schools and airports in neighbouring countries" },
+            { "q": "Pieces of moss are spread on damaged ground and usually covered with ____", "key": "straw", "ex": "Potongan lumut hidup biasanya dilindungi lapisan jerami sampai berakar.", "ev": "commonly protected with a covering of straw until they take root" },
+            { "q": "For a time, rewetted land may release larger quantities of ____", "key": "methane", "ex": "Selama beberapa tahun lahan yang dibasahi kembali bisa melepas lebih banyak metana; pelepasan karbon dioksida justru berhenti.", "ev": "For some years a rewetted site may give off more methane" },
+            { "q": "Bulrush grown on wet land can be used to make ____", "key": "insulation", "ex": "Daun bulrush yang berongga dapat diolah menjadi bahan insulasi. Atap (roofing) memakai reeds, bukan bulrush.", "ev": "bulrush, whose spongy leaves can be turned into insulation for buildings" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Six Dots",
+      "topic": "education",
+      "paragraphs": [
+        "For most of recorded history, a person who could not see could not read. There were blind scholars, but they depended on others to read aloud to them, and a few ingenious individuals cut letters into wood or tied knots in string for their private use. The first sustained attempt to teach blind children to read began in Paris in the 1780s, when Valentin Haüy opened a school and had books printed with large raised versions of the ordinary alphabet. His pupils could indeed follow the letters with their fingertips, and their public performances won many admirers. But the books were enormous and expensive, the letters had to be traced one at a time, and the pupils had no practical means of writing anything themselves.",
+        "Louis Braille entered that school in 1819, at the age of ten. The son of a village harness maker, he had injured an eye with a sharp tool in his father's workshop when he was three; infection spread to the other eye, and by five he was completely blind. The local priest and schoolmaster had taken an interest in him, and he had sat in class among sighted children, learning by listening, so successfully that a scholarship was found for him. In Paris he proved a gifted pupil, and a fine musician who was later employed as an organist in the city's churches. He also discovered how little the school's few huge volumes had to offer a curious mind.",
+        "The breakthrough came from outside. In 1821 Charles Barbier, a former artillery officer, offered the school a system of his own in which raised dots stood for sounds. It is often said that he had invented it so that soldiers could exchange messages at night without lighting a lamp, although historians have found little firm evidence for this; his own writings are more concerned with providing a quick, simple script for people who had received no schooling. Whatever its beginnings, the pupils took to it at once. Dots, they found, were far easier to feel than smooth lines and, with a pointed stylus and a ruled frame, they could write as well as read.",
+        "Braille, then twelve, grasped both its promise and its faults. Barbier's symbols used up to twelve dots, arranged in two columns of six, and were too tall to be taken in by a fingertip without moving it up and down. Because they recorded pronunciation, they taught nothing about spelling, and there was no provision for punctuation or numbers. Over three years, working in the evenings and during the holidays, the boy reduced the symbol to a cell of six dots, three high and two wide, small enough to be recognised at a single touch. Six positions allow sixty-three patterns, enough for the alphabet, accents, punctuation and, eventually, music. He was fifteen when the essentials were in place, and he published a description in 1829.",
+        "Acceptance was another matter. The teachers at the school, nearly all of them sighted, objected that a private code would cut blind people off from everybody else. In 1840 a new director went so far as to forbid it, introducing books in a different raised typeface instead. The pupils went on using the dots in secret, passing notes and keeping diaries, and within a few years the director's own assistant had persuaded him that they could not be suppressed. In 1844, at the opening of a new building, there was a public demonstration. One child took down verses dictated by a member of the audience, and another, who had been kept out of the room, was brought in and read them back without a mistake. Braille, who died of tuberculosis in 1852, did not live to see France officially adopt his system two years later.",
+        "Elsewhere, progress was slowed by rivalry rather than hostility. In the United States, incompatible dot systems competed for half a century in a quarrel remembered as the War of the Dots. Blind readers who wanted access to everything in print had to master several codes, and publishers with very limited funds issued the same title in more than one version. Helen Keller was among those who complained publicly of the waste. A common standard for English-speaking countries was agreed only in 1932. Speakers of other languages, meanwhile, had been adapting the six dots to their own needs. Arabic is an interesting case: though it is printed from right to left, its braille is read from left to right.",
+        "Today the system faces a different kind of challenge. Software can read a web page aloud in seconds, audio books are cheaper than braille volumes, and in several countries the proportion of blind children who learn braille has fallen. Its defenders reply that listening is not the same as reading. A person who only hears words cannot easily discover how they are spelt, how a sentence is punctuated or how a table is arranged. Studies from the United States have also linked early braille learning with higher rates of employment in adult life, although the children who were taught it may have differed in other respects to begin with. Nor is technology all on one side. Electronic displays, on which tiny pins rise and fall to form a line of characters, allow a reader to carry a whole library in a device the size of a keyboard."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "A useful idea of uncertain origin"], ["ii", "Doubts about whether the system is still needed"], ["iii", "Rejection from above, loyalty from below"], ["iv", "The high price of modern equipment"], ["v", "An early method and its limitations"], ["vi", "Competition that harmed the users"], ["vii", "A talented child comes to the capital"], ["viii", "How sighted people learned the code"], ["ix", "Improving on another person's design"]],
+          "items": [
+            { "q": "Paragraph A", "key": "v", "ex": "Paragraf A menjelaskan buku huruf timbul Haüy dan kelemahannya: besar, mahal, lambat, dan tidak bisa dipakai menulis.", "ev": "But the books were enormous and expensive, the letters had to be traced one at a time" },
+            { "q": "Paragraph B", "key": "vii", "ex": "Paragraf B menceritakan anak desa berbakat yang mendapat beasiswa ke Paris.", "ev": "so successfully that a scholarship was found for him. In Paris he proved a gifted pupil" },
+            { "q": "Paragraph C", "key": "i", "ex": "Sistem titik Barbier berguna, tetapi kisah asal-usul militernya diragukan sejarawan.", "ev": "although historians have found little firm evidence for this" },
+            { "q": "Paragraph D", "key": "ix", "ex": "Braille memperbaiki rancangan Barbier dari dua belas titik menjadi enam.", "ev": "the boy reduced the symbol to a cell of six dots" },
+            { "q": "Paragraph E", "key": "iii", "ex": "Direktur melarang sistem ini, sedangkan murid tetap memakainya diam-diam.", "ev": "a new director went so far as to forbid it ... The pupils went on using the dots in secret" },
+            { "q": "Paragraph F", "key": "vi", "ex": "Persaingan beberapa sistem memaksa pembaca tunanetra mempelajari banyak kode dan membuang dana.", "ev": "Blind readers who wanted access to everything in print had to master several codes" },
+            { "q": "Paragraph G", "key": "ii", "ex": "Perangkat suara membuat braille makin jarang diajarkan, dan paragraf membahas apakah ia masih diperlukan. Harga peralatan modern tidak dibahas.", "ev": "in several countries the proportion of blind children who learn braille has fallen" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What position did Louis Braille hold in Paris churches?", "key": "organist", "alt": ["an organist"], "ex": "Paragraf B menyebut ia bekerja sebagai pemain organ di gereja-gereja kota.", "ev": "later employed as an organist in the city's churches" },
+            { "q": "What did the dots in Barbier's system represent?", "key": "sounds", "alt": ["pronunciation"], "ex": "Titik-titik Barbier mewakili bunyi, bukan huruf; paragraf D menyebutnya sebagai pengucapan.", "ev": "raised dots stood for sounds" },
+            { "q": "Which sharp instrument did the pupils use for writing with dots?", "key": "stylus", "alt": ["pointed stylus", "a stylus"], "ex": "Mereka menulis dengan stylus runcing dan bingkai bergaris; bingkai bukan alat tajam.", "ev": "with a pointed stylus and a ruled frame, they could write as well as read" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "Why did teachers at the school oppose Braille's system?", "options": [["A", "They considered it harder to learn than raised letters."], ["B", "They thought its inventor was too young."], ["C", "They believed it would isolate blind people."], ["D", "They could not afford to replace existing books."]], "key": "C", "ex": "Guru berkeberatan karena kode pribadi akan memisahkan tunanetra dari orang lain. Kesulitan, usia, dan biaya tidak disebut sebagai alasan.", "ev": "objected that a private code would cut blind people off from everybody else" },
+            { "q": "What was shown by the demonstration in 1844?", "options": [["A", "Pupils could read faster with dots than with letters."], ["B", "One pupil could read exactly what another had written."], ["C", "Children could remember long passages of verse."], ["D", "Members of the public could learn the system quickly."]], "key": "B", "ex": "Seorang anak menulis dikte dan anak lain yang tadinya di luar ruangan membacanya tanpa kesalahan. Kecepatan dan hafalan tidak diuji.", "ev": "another, who had been kept out of the room, was brought in and read them back without a mistake" },
+            { "q": "What does the writer suggest about the American studies of employment?", "options": [["A", "They may not prove that braille itself makes the difference."], ["B", "They have been disproved by more recent work."], ["C", "They ignore people who lost their sight as adults."], ["D", "They were carried out by supporters of braille."]], "key": "A", "ex": "Penulis mengingatkan bahwa anak yang diajari braille mungkin sudah berbeda sejak awal, sehingga hubungan sebab-akibat belum pasti.", "ev": "although the children who were taught it may have differed in other respects to begin with" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Do We Remember Together?",
+      "topic": "society-culture",
+      "paragraphs": [
+        "Nations, we are told, remember. They remember battles and betrayals, liberations and famines, and politicians routinely appeal to what “the country” has not forgotten. Taken literally, the claim is absurd. A country has no brain; only individuals have memories, and most of those who invoke the events in question were not alive when they happened. It would be tempting to conclude that collective memory is a loose metaphor and to leave the phrase to speech-writers. That would be a mistake. The expression points to something real, though not, I shall argue, to the thing that its most enthusiastic users suppose.",
+        "The idea owes its modern currency to the French sociologist Maurice Halbwachs, who insisted in the 1920s that even our most private recollections are formed within social frameworks. We remember childhood through family stories, dates through a shared calendar, and our working lives through the categories of a profession. Strip away the communities to which a person belongs, he maintained, and little ordered recollection would remain. Halbwachs overstated his case, leaving the individual almost no part to play, but the central insight survives the exaggeration: remembering is something that people do with the help of others.",
+        "Experimental support of a kind came from Cambridge. In 1932 the psychologist Frederic Bartlett described how he had asked English volunteers to reproduce an unfamiliar Native American tale, sometimes after long intervals, sometimes by passing it from one person to the next like a rumour. With each retelling the story grew shorter and more conventional. Puzzling details dropped out or were replaced by ordinary ones, so that canoes, for instance, became boats. What Bartlett's volunteers did with a folk tale, communities do with their past. Memory does not store an event and hand it down intact. It rebuilds it, on each occasion, out of whatever materials the present finds intelligible.",
+        "More recently the American psychologist Henry Roediger and his colleagues have asked people of different ages to list the presidents of the United States. The pattern is strikingly regular. The first few are recalled well, the latest are recalled well, and between them lies a long trough, interrupted by Abraham Lincoln. Comparing results gathered over four decades, the researchers found that presidents slide into the trough at a fairly steady rate, so that one can estimate when a leader who is vivid today will be known to very few. This is a sobering result for anyone who supposes that high office guarantees remembrance. It also suggests that public forgetting is seldom the work of conspirators. There are simply more names than most people have any reason to retain.",
+        "Nor does a nation remember as one. When the sociologists Howard Schuman and Jacqueline Scott asked Americans in the 1980s to name the most important events of the previous half-century, people of every age tended to choose what had happened in their own teens and early twenties. The same war is thus one thing to those who were twenty when it was fought and another to those who were fifty. A country is less a single rememberer than a set of overlapping generations, each convinced that the decisive years were its own. This is why I distrust polls announcing that a people “remembers” this or that. An average struck between two generations may describe neither.",
+        "The Egyptologist Jan Assmann has offered a distinction that clears much of the fog. What he calls communicative memory lives in everyday conversation and lasts about as long as there are people who have spoken to witnesses, some eighty years or so. Beyond that horizon lies cultural memory, which depends on specialists and on durable forms: texts, monuments, festivals, school syllabuses. The passage from one to the other is perilous. As the last witnesses die, somebody must decide what will be written down, carved or taught, and such decisions are rarely innocent. It is at this point, and not before, that the past becomes a matter of policy.",
+        "The historian Pierre Nora observed that we establish official places of memory precisely because we no longer live inside memory; the archive and the anniversary make up for customs that have ceased to be practised. There is something in this, although it rests on a rosy picture of village life in which everyone once remembered naturally. I would press the point in another direction. A monument can relieve us of the effort of remembering. The statue in the square is passed daily by thousands who could not say whom it represents; having handed the task to bronze, they consider it done. Only when someone proposes to take the statue away does memory stir, and the ensuing quarrel often teaches the public more than a century of standing still.",
+        "What follows for the way we talk? First, that “we remember” is usually a statement about present loyalties rather than about the past. Secondly, that this need not make it worthless. A family that retells its stories inaccurately is still a family, and is held together partly by the retelling. But history, which asks whether a story is true, must not be made the servant of memory, which asks whether it is ours. A society needs both, and is in trouble when it mistakes one for the other. The proper response to a cherished version of the past is neither to sneer at it nor to shield it by law from enquiry, but to keep open the places, classrooms and archives above all, in which it can be corrected."
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "In the first paragraph, what is the writer's view of the term “collective memory”?", "options": [["A", "It is a poetic phrase without real meaning."], ["B", "It should be used only by politicians."], ["C", "It describes something genuine that is often misunderstood."], ["D", "It is accurate only for events within living memory."]], "key": "C", "ex": "Penulis menyebut istilah ini menunjuk pada sesuatu yang nyata, tetapi bukan yang dikira pemakainya. Pilihan A justru kesimpulan yang ia tolak.", "ev": "The expression points to something real, though not, I shall argue, to the thing that its most enthusiastic users suppose." },
+            { "q": "The writer refers to Bartlett's work in order to show that", "options": [["A", "stories are altered to fit what people already understand."], ["B", "folk tales are remembered better than real events."], ["C", "memory is more reliable when information is passed on quickly."], ["D", "people deliberately change stories to make them entertaining."]], "key": "A", "ex": "Detail asing diganti dengan yang lazim, dan ingatan dibangun ulang dari hal yang dipahami saat ini. Tidak ada kesan pengubahan yang disengaja.", "ev": "It rebuilds it, on each occasion, out of whatever materials the present finds intelligible." },
+            { "q": "According to the writer, most presidents are forgotten because", "options": [["A", "their achievements were unimportant."], ["B", "later governments wished to hide them."], ["C", "schools teach only the most famous ones."], ["D", "people have no need to keep so many in mind."]], "key": "D", "ex": "Jumlah nama melebihi yang perlu diingat orang. Teori persekongkolan ditolak, dan sekolah tidak dibahas di bagian ini.", "ev": "There are simply more names than most people have any reason to retain." },
+            { "q": "What does the writer say in the final paragraph about history and memory?", "options": [["A", "Memory is of little use when it is inaccurate."], ["B", "They have different purposes and should be kept distinct."], ["C", "History ought to strengthen people's sense of loyalty."], ["D", "A modern society can manage without one of them."]], "key": "B", "ex": "Sejarah bertanya apakah cerita itu benar, ingatan bertanya apakah itu milik kita; mencampuradukkannya berbahaya. Masyarakat membutuhkan keduanya, jadi D salah.", "ev": "A society needs both, and is in trouble when it mistakes one for the other." }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the claims of the writer in the passage? Write YES if the statement agrees with the claims of the writer, NO if the statement contradicts the claims of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+          "items": [
+            { "q": "Halbwachs gave too little weight to the role of the individual.", "key": "YES", "ex": "Penulis mengatakan Halbwachs berlebihan karena hampir tidak menyisakan peran bagi individu.", "ev": "Halbwachs overstated his case, leaving the individual almost no part to play" },
+            { "q": "Opinion polls are a dependable guide to what a nation remembers.", "key": "NO", "ex": "Penulis justru tidak memercayai jajak pendapat semacam itu karena rata-rata bisa tidak mewakili generasi mana pun.", "ev": "This is why I distrust polls announcing that a people “remembers” this or that." },
+            { "q": "Festivals preserve the past more effectively than written texts do.", "key": "NOT GIVEN", "ex": "Festival dan teks sama-sama disebut sebagai bentuk ingatan budaya, tetapi efektivitasnya tidak dibandingkan.", "ev": "depends on specialists and on durable forms: texts, monuments, festivals, school syllabuses" },
+            { "q": "Nora's argument is based on an idealised view of rural life.", "key": "YES", "ex": "Penulis menilai argumen Nora bertumpu pada gambaran desa yang terlalu indah (rosy picture).", "ev": "it rests on a rosy picture of village life in which everyone once remembered naturally" },
+            { "q": "The law should be used to protect a nation's accepted account of its past.", "key": "NO", "ex": "Penulis menolak melindungi versi masa lalu dengan hukum; ruang koreksi harus tetap terbuka.", "ev": "neither to sneer at it nor to shield it by law from enquiry" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher or researchers, A–F.",
+          "options": [["A", "Maurice Halbwachs"], ["B", "Frederic Bartlett"], ["C", "Henry Roediger and colleagues"], ["D", "Howard Schuman and Jacqueline Scott"], ["E", "Jan Assmann"], ["F", "Pierre Nora"]],
+          "items": [
+            { "q": "Formal commemoration develops when living traditions have disappeared.", "key": "F", "ex": "Menurut Nora, arsip dan hari peringatan menggantikan kebiasaan yang sudah tidak dijalankan.", "ev": "the archive and the anniversary make up for customs that have ceased to be practised" },
+            { "q": "It is possible to predict roughly when a public figure will fade from memory.", "key": "C", "ex": "Tim Roediger menemukan laju pelupaan yang cukup tetap sehingga waktunya bisa diperkirakan.", "ev": "one can estimate when a leader who is vivid today will be known to very few" },
+            { "q": "Without membership of groups, a person would remember very little in a coherent way.", "key": "A", "ex": "Halbwachs berpendapat bahwa tanpa komunitas hampir tidak tersisa ingatan yang teratur.", "ev": "Strip away the communities to which a person belongs, he maintained, and little ordered recollection would remain." },
+            { "q": "People attach particular importance to events that took place in their youth.", "key": "D", "ex": "Survei Schuman dan Scott menunjukkan orang cenderung memilih peristiwa dari masa remaja dan awal dua puluhan.", "ev": "people of every age tended to choose what had happened in their own teens and early twenties" },
+            { "q": "Knowledge of the past that is passed on through talk has a limited life.", "key": "E", "ex": "Assmann menyebut ingatan komunikatif hidup dalam percakapan dan bertahan sekitar delapan puluh tahun.", "ev": "lives in everyday conversation and lasts about as long as there are people who have spoken to witnesses, some eighty years or so" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "Water consumption by sector in four countries",
+      "prompt": "The table below shows the amount of water used by agriculture, industry and households in four countries in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "table",
+        "title": "Water consumption by sector, 2000 and 2020 (billion cubic metres)",
+        "headers": ["Country", "Agriculture 2000", "Agriculture 2020", "Industry 2000", "Industry 2020", "Households 2000", "Households 2020", "Total 2000", "Total 2020"],
+        "rows": [
+          ["Country A", "42", "35", "12", "10", "8", "11", "62", "56"],
+          ["Country B", "18", "27", "6", "14", "5", "9", "29", "50"],
+          ["Country C", "9", "8", "21", "13", "10", "9", "40", "30"],
+          ["Country D", "30", "30", "4", "5", "3", "6", "37", "41"]
+        ]
+      },
+      "sampleAnswer": "The table compares how much water was consumed by farming, industry and households in four countries in 2000 and 2020, measured in billions of cubic metres.\n\nOverall, Country A remained the largest consumer despite a slight fall, while Country B recorded by far the greatest increase. Agriculture was the dominant user everywhere except in Country C, where industry took the largest share in both years.\n\nIn Country B, total consumption climbed from 29 to 50 billion cubic metres. Agricultural use rose by half to 27 billion, and industrial demand more than doubled, from 6 to 14 billion. Country D saw a much smaller rise, from 37 to 41 billion; its farms used an unchanged 30 billion, but household consumption doubled to 6 billion.\n\nThe other two countries used less water at the end of the period. In Country A, the total fell from 62 to 56 billion, chiefly because agriculture required 7 billion less, although households consumed 3 billion more. The decline was sharper in Country C, from 40 to 30 billion, and was explained mainly by industry, whose consumption dropped from 21 to 13 billion.",
+      "sampleNotes": "Task Achievement: gambaran umum jelas (A terbesar, B naik paling tajam, C satu-satunya yang didominasi industri) dan setiap klaim didukung angka terpilih. Coherence: negara dikelompokkan menurut arah perubahan (naik lalu turun), bukan dibacakan baris demi baris. Lexical Resource: variasi seperti recorded, climbed, more than doubled, chiefly because. Grammar: klausa relatif, konsesif (although), dan perbandingan dipakai dengan akurat."
+    },
+    "task2": {
+      "title": "University for everyone",
+      "essayType": "opinion",
+      "prompt": "Some people believe that every young person should be encouraged to go to university.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "In many countries, a degree has come to be seen as the natural next step after school, and teachers are often judged by how many pupils take it. While I believe that nobody should be prevented from studying by poverty or low expectations, I disagree with the idea that every young person should be pushed in this direction.\n\nThe case for universal encouragement is easy to understand. Graduates tend to earn more over a lifetime, and higher education can widen a person's horizons in ways that have nothing to do with salary. Encouragement also matters most to those who receive it least. A talented teenager whose parents left school at sixteen may never consider applying unless somebody suggests it. For such students, a confident word from a teacher can be life-changing.\n\nHowever, encouraging the able is not the same as encouraging everybody. University suits people who enjoy sustained theoretical study, and those who do not may leave with debts, no qualification and a sense of failure. Meanwhile, societies are short of electricians, care workers and technicians, whose skills are learned largely on the job. In Germany and Switzerland, a large proportion of teenagers enter apprenticeships that combine paid work with classes, and these routes are widely respected. If schools present a degree as the only honourable choice, they imply that such work is second best, and they do harm to the very people on whom everyday life depends.\n\nThere is also a practical difficulty. When almost everyone holds a degree, employers simply begin to demand one for jobs that do not require it, so young people spend three or four years standing still.\n\nIn conclusion, schools should make sure that every pupil knows university is possible, but they should describe apprenticeships and technical courses with equal enthusiasm. Good advice begins with the individual, not with a single destination for all.",
+      "sampleNotes": "Task Response: posisi tegas dan bernuansa (setuju membuka akses, tidak setuju mendorong semua orang) serta konsisten sampai simpulan. Coherence: setiap paragraf punya satu gagasan; penghubung seperti However dan Meanwhile dipakai secukupnya. Lexical Resource: kolokasi tepat, misalnya widen a person's horizons, sustained theoretical study, second best. Grammar: struktur kompleks beragam (while, unless, whose, if) dengan kesalahan minimal."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Plans and goals", "questions": ["Do you usually write down your plans?", "What is something you would like to achieve this year?", "Did you set goals for yourself when you were a child?", "Do you tell other people about your goals?"] },
+        { "topic": "Rain and weather", "questions": ["What do you usually do on rainy days?", "Is the weather in your area easy to predict?", "Have you ever had to change a plan because of the weather?", "Do you prefer hot weather or cool weather?"] },
+        { "topic": "Museums", "questions": ["How often do you go to museums?", "Did your school ever take you to a museum?", "What kind of museum would you like to have in your town?", "Do you read the information next to the objects?"] }
+      ],
+      "modelAnswer": "Do you usually write down your plans? — Yes, but only the small ones. I keep a list on the fridge, things like phoning the bank or buying a birthday present, and I get a silly amount of pleasure from crossing them off. Bigger plans I tend to carry around in my head.\n\nDo you tell other people about your goals? — Not many people, no. I told everyone I was going to run a half marathon once, then I hurt my knee, and I spent about two months explaining it. These days I'd rather tell one good friend, who'll actually ask me how it's going.\n\nDo you read the information next to the objects? — I read the first line or two, and if it grabs me, I'll carry on. What puts me off is when it's all dates and measurements."
+    },
+    "part2": {
+      "promptText": "Describe something difficult that you succeeded in doing.",
+      "points": ["what you were trying to do", "why it was difficult", "how you managed to do it", "and explain how you felt when you succeeded"],
+      "modelAnswer": "I'd like to talk about learning to swim, which might not sound like much of an achievement, but I didn't do it until I was twenty-six.\n\nWhen I was about seven, I slipped into the deep end of a hotel pool, and although somebody pulled me out within seconds, I was terrified of water from then on. I became an expert at avoiding it. On beach holidays I was always the one who offered to look after the bags. What finally changed my mind was my niece. She was four, she wanted me to come in with her, and I heard myself making up some excuse about a cold. I felt rather ashamed, to be honest.\n\nSo I signed up for an adult beginners' class on Tuesday evenings. The hard part wasn't the technique, it was the fear. For the first three weeks I couldn't put my face in the water without panicking. My teacher, a very calm retired sailor, never once told me to relax, which was wise, because that never helps. Instead he set me tiny tasks: blow bubbles for five seconds, then ten, then float while holding the side. I practised on Saturdays as well, usually among children who were much better than me.\n\nIt took about five months. Then one evening I realised I'd swum a whole length and I was holding on to the wall at the other end. I didn't cheer or anything. I just stood there grinning. I was proud, obviously, but more than that I was relieved, as if I'd put down something heavy that I'd been carrying for years. And that summer I did finally go into the sea with my niece, who wasn't the least bit impressed."
+    },
+    "part3": {
+      "topic": "Success in society",
+      "questions": ["How do people in your country usually judge whether someone is successful?", "Do you think ideas about success have changed since your grandparents' time?", "Is failure necessary for success?", "How far does success depend on luck rather than effort?", "Should schools reward effort as well as good results?", "What problems can very early success cause for young people?"],
+      "modelAnswer": "How far does success depend on luck rather than effort? — More than successful people like to admit, I'd say. If you interview a rich entrepreneur, you'll hear a lot about early mornings and hard work, and I'm sure that's true. But there were probably a hundred others who worked just as hard and launched their product six months too late. And where you're born is pure luck, isn't it? So I'd put it like this: effort decides whether you can use an opportunity, but luck has a good deal to do with whether you ever get one.\n\nShould schools reward effort as well as good results? — I think they should, as long as they're honest about it. A child who's gone from failing to passing has arguably done something more impressive than one who gets top marks without trying. What I'd avoid is giving everyone a prize regardless, because children see through that straight away. Specific praise, like pointing out that someone rewrote an essay three times, is worth more than a certificate."
+    }
+  }
+}

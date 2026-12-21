@@ -238,6 +238,46 @@
       "explanation": "Pola personal: Subject (The population) + is + V3 (expected) + to-infinitive (to rise).",
       "topics": ["society-culture"],
       "estimatedSeconds": 40
+    },
+    {
+      "code": "B2-GRAM-002-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite: \"People expect that the new law will reduce traffic accidents.\"",
+        "instructions": "Mulai dengan 'The new law is…' (pola personal)."
+      },
+      "answerKey": "The new law is expected to reduce traffic accidents.",
+      "explanation": "Pola personal: subjek + is + V3 + to-infinitive. 'Will' hilang karena 'expected to' sudah menunjuk ke masa depan. 'The new law is expected that it will…' salah karena mencampur dua pola.",
+      "topics": ["government-law"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "B2-GRAM-002-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"The ancient road is believed to be used by traders in the 9th century.\"",
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA bentuk infinitive setelah 'believed'."
+      },
+      "answerKey": "The ancient road is believed to have been used by traders in the 9th century.",
+      "explanation": "Keyakinannya sekarang (is believed), tetapi pemakaian jalannya terjadi pada abad ke-9 → perfect infinitive, dan karena jalan itu dipakai (pasif): 'to have been used'. 'To have used' salah karena jalan bukan pelaku.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-GRAM-002-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the process description: \"Once the clay ____ (shape), it is left to dry for two days.\"",
+        "instructions": "Tulis bentuk passive (3 kata) yang menunjukkan tahap ini sudah selesai."
+      },
+      "answerKey": "has been shaped",
+      "wordLimit": 3,
+      "explanation": "'Once' + present perfect passive (has been + V3) menegaskan bahwa satu tahap selesai sebelum tahap berikutnya, dan memberi variasi dari present simple passive di Task 1 process. 'Has shaped' salah karena tanah liat tidak membentuk sesuatu, melainkan dibentuk.",
+      "topics": ["science"],
+      "estimatedSeconds": 45
     }
   ]
 }

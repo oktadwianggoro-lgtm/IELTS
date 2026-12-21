@@ -49,9 +49,9 @@
         "rows": [
           ["13 thir-TEEN", "30 THIR-ty", "-teen: /n/ jelas di akhir"],
           ["14 four-TEEN", "40 FOR-ty", "forty ditulis TANPA 'u'"],
-          ["15 fif-TEEN", "50 FIF-ty", "-ty pendek, sering terdengar 'fifdy'"],
+          ["15 fif-TEEN", "50 FIF-ty", "fifty diakhiri /ti/ pendek; fifteen diakhiri /n/"],
           ["16 six-TEEN", "60 SIX-ty", "dengarkan konteks (umur, harga)"],
-          ["17 seven-TEEN", "70 SEV-en-ty", "-ty punya 3 suku kata di sini"],
+          ["17 seven-TEEN", "70 SEV-en-ty", "keduanya 3 suku kata; dengarkan letak tekanannya"],
           ["18 eigh-TEEN", "80 EIGH-ty", "eighteen: satu 't' saja"],
           ["19 nine-TEEN", "90 NINE-ty", "ninety ditulis dengan 'e'"]
         ]
@@ -195,7 +195,7 @@
         "instructions": "Tulis tanggal dan bulan (mis. 5 May)."
       },
       "answerKey": "22 September",
-      "acceptedAnswers": ["22nd September", "September 22", "September 22nd", "22 Sept", "22/09", "the 22nd of September", "22 september"],
+      "acceptedAnswers": ["22nd September", "September 22", "September 22nd", "22 Sept", "22/09", "the 22nd of September", "22 september", "22nd of September", "22 Sep", "22/9"],
       "explanation": "'The twenty-second of September' = 22 September. Ordinal 'twenty-second' = 22nd.",
       "topics": ["education"],
       "estimatedSeconds": 25
@@ -247,6 +247,55 @@
       "explanation": "Harga lama (fifty pounds) adalah pengecoh. Harga sekarang 'thirty-four ninety-nine' = £34.99.",
       "topics": ["everyday-services"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "A1-LIST-001-Q8",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "What time does the speaker's bus leave today?",
+        "instructions": "Tulis waktu dalam angka (mis. 9:15).",
+        "context": "Transcript: \"The bus leaves at twenty past four... oh no, that's the weekend bus. On weekdays it leaves at ten to four, and today is Tuesday, so we need to hurry.\""
+      },
+      "answerKey": "3:50",
+      "acceptedAnswers": ["3.50", "15:50", "15.50", "3:50 pm", "3.50 pm", "3:50pm", "3.50pm", "3:50 p.m.", "3.50 p.m.", "ten to four"],
+      "explanation": "Hari ini Selasa (weekday), jadi berlaku 'ten to four' = 10 menit sebelum jam empat = 3:50. 4:20 ('twenty past four') adalah jadwal akhir pekan yang dikoreksi pembicara, dan 4:10 salah karena itu 'ten PAST four'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-LIST-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Students in the evening class now: ____",
+        "instructions": "Tulis angka saja.",
+        "context": "Transcript: \"There are thirty students in the morning class. The evening class is smaller: it had thirteen last week, but two more people joined yesterday.\""
+      },
+      "answerKey": "15",
+      "acceptedAnswers": ["fifteen", "15 students", "15 people"],
+      "explanation": "Kelas malam punya 13 siswa minggu lalu, lalu bertambah dua orang, jadi sekarang 13 + 2 = 15. 30 adalah jumlah kelas pagi, sedangkan 13 adalah jumlah minggu lalu, bukan sekarang.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-LIST-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "When is the exhibition open?",
+        "context": "Transcript: \"The exhibition opens on the second of March and closes on the thirtieth... sorry, I mean the thirteenth of March.\""
+      },
+      "options": [
+        { "id": "A", "text": "2–13 March" },
+        { "id": "B", "text": "2–30 March" },
+        { "id": "C", "text": "12–13 March" },
+        { "id": "D", "text": "3–13 March" }
+      ],
+      "answerKey": "A",
+      "explanation": "Tanggal mulai 'the second' = 2 Maret. Tanggal tutup dikoreksi dari 'thirtieth' (30) menjadi 'thirteenth' (13), jadi 2–13 March. B memakai angka sebelum koreksi. C dan D salah karena tanggal mulainya bukan 12 atau 3.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 40
     }
   ]
 }

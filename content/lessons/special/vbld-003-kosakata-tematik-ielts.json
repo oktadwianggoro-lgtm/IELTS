@@ -214,11 +214,11 @@
       "type": "GAP_FILL",
       "difficulty": 2,
       "prompt": {
-        "text": "Factories and cars produce large amounts of carbon ____.",
-        "instructions": "Tulis satu kata."
+        "text": "Many countries have promised to cut their carbon ____ from factories and cars.",
+        "instructions": "Tulis satu kata benda jamak (plural)."
       },
       "answerKey": "emissions",
-      "explanation": "Collocation yang tepat: 'carbon emissions'.",
+      "explanation": "Collocation yang tepat: 'carbon emissions' (emisi karbon), dan bentuknya jamak. 'Carbon dioxide' adalah nama gasnya dan tidak berbentuk jamak, jadi tidak cocok di sini.",
       "topics": ["environment"],
       "estimatedSeconds": 20
     },
@@ -260,7 +260,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "Sitting at a desk all day can lead to a ____ lifestyle.",
-        "instructions": "Tulis satu kata."
+        "instructions": "Tulis satu kata yang berarti 'kurang gerak'."
       },
       "answerKey": "sedentary",
       "explanation": "'Sedentary lifestyle' = gaya hidup kurang gerak.",
@@ -306,11 +306,57 @@
         "instructions": "Tulis dua kata."
       },
       "answerKey": "green spaces",
-      "acceptedAnswers": ["green space", "Green spaces", "Green space"],
+      "acceptedAnswers": ["green space", "Green spaces", "Green space", "green areas", "green area"],
       "explanation": "'Green spaces' = taman dan area hijau di kota.",
       "wordLimit": 2,
       "topics": ["cities-housing"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-003-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "This worker does not have much job ____.",
+        "context": "My contract is only for six months. I never know if the company will need me after that.",
+        "instructions": "Lengkapi collocation dengan satu kata."
+      },
+      "answerKey": "security",
+      "explanation": "Pekerja ini tidak yakin pekerjaannya berlanjut karena kontraknya pendek, jadi ia tidak punya banyak 'job security' (kepastian kerja). 'Job satisfaction' berarti kepuasan kerja, padahal teks tidak membahas apakah ia menyukai pekerjaannya.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "VBLD-003-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which phrase describes this situation?",
+        "context": "Every year the city grows further into the countryside. New houses are built far from the centre without a clear plan, and farmland disappears."
+      },
+      "options": [
+        { "id": "A", "text": "traffic congestion" },
+        { "id": "B", "text": "green spaces" },
+        { "id": "C", "text": "affordable housing" },
+        { "id": "D", "text": "urban sprawl" }
+      ],
+      "answerKey": "D",
+      "explanation": "Kota yang meluas tanpa rencana dan menghabiskan lahan pertanian disebut 'urban sprawl'. 'Affordable housing' (C) menjebak karena teks menyebut rumah, tetapi harganya tidak dibahas. 'Green spaces' (B) adalah ruang terbuka hijau di kota, dan kemacetan (A) tidak disebut.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-003-Q11",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Find and fix the error: \"Tourism can support economical growth in small towns.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "Tourism can support economic growth in small towns.",
+      "explanation": "Yang dimaksud adalah pertumbuhan ekonomi, jadi pakai 'economic growth'. 'Economical' berarti hemat, misalnya 'an economical car', dan tidak dipakai dengan 'growth'.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
     }
   ]
 }

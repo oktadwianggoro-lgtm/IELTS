@@ -96,7 +96,7 @@
         "hint": "Tidak ada kata kerja. Tambahkan 'is'."
       },
       {
-        "prompt": "Tentukan jenis kata yang digarisbawahi: 'She sings beautifully.' → beautifully = ?",
+        "prompt": "Tentukan jenis kata 'beautifully' dalam kalimat: 'She sings beautifully.'",
         "hint": "Kata ini menjelaskan cara 'sings' (verb) → adverb."
       },
       {
@@ -228,6 +228,50 @@
       "explanation": "Untuk menjelaskan verb 'drives', gunakan adverb 'carefully'.",
       "topics": ["personal-information"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "GLAB-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In which sentence is 'work' a noun?" },
+      "options": [
+        { "id": "A", "text": "They work in a small factory." },
+        { "id": "B", "text": "We often work at weekends." },
+        { "id": "C", "text": "Engineers work long hours." },
+        { "id": "D", "text": "My work starts at eight o'clock." }
+      ],
+      "answerKey": "D",
+      "explanation": "Di D, 'work' didahului determiner 'my' dan menjadi subjek dari kata kerja 'starts', jadi ia noun. Di A, B, dan C, 'work' muncul setelah subjek (they, we, engineers) dan menyatakan tindakan, jadi ia verb. Jenis kata ditentukan oleh posisinya dalam kalimat, bukan oleh bentuknya.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "GLAB-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The new hospital near my house very modern.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The new hospital near my house is very modern.",
+      "acceptedAnswers": ["The new hospital near my house was very modern."],
+      "explanation": "Subjeknya panjang ('The new hospital near my house'), tetapi kalimat ini belum punya kata kerja. Tambahkan 'is' sebelum 'very modern'. 'Near my house' hanya keterangan tempat, bukan kata kerja.",
+      "topics": ["health"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "GLAB-001-Q10",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The ____ was difficult for some parents, but it helped the students. (decide)",
+        "context": "Last year, the school changed its timetable.",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat."
+      },
+      "answerKey": "decision",
+      "explanation": "Setelah 'The' dan sebelum 'was' dibutuhkan noun sebagai subjek: 'decision'. 'Decide' adalah verb dan 'decisive' adalah adjective, jadi keduanya tidak bisa menjadi subjek di sini.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
     }
   ]
 }

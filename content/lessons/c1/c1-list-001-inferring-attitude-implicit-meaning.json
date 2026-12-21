@@ -253,6 +253,53 @@
       "explanation": "'So-called' menandakan jarak/skeptis, dan 'Whether it survives contact with the actual research is … another matter' menyiratkan dasar ilmiahnya lemah. 'Popular' (A) adalah jebakan karena popularitas bukan dukungan ilmiah.",
       "topics": ["science"],
       "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-LIST-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "What does Dr Shah think about the survey?",
+        "context": "Tom: I'd assumed we'd have to redo the whole survey.\nDr Shah: Redo it? Hardly. Get a handful of extra responses from the over-sixties and you'll be fine."
+      },
+      "options": [
+        { "id": "A", "text": "It needs only a small addition." },
+        { "id": "B", "text": "It must be repeated from the beginning." },
+        { "id": "C", "text": "It includes too many older people." },
+        { "id": "D", "text": "It is already complete." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Hardly' di sini berarti 'tentu saja tidak perlu', lalu 'a handful of extra responses' menunjukkan tambahan kecil. B adalah dugaan Tom yang ditolak. C terbalik karena responden lansia justru kurang, dan D salah karena masih ada yang harus ditambah.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-LIST-001-Q9",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: Elena thinks the museum visit was a waste of time.",
+        "context": "Interviewer: Was the museum visit any use?\nElena: I'd expected to come away with nothing, to be honest, given how rushed it was. As it turned out, the curator's ten-minute talk gave us our research question."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'I'd expected to come away with nothing' hanya dugaan awal. 'As it turned out' menandai kenyataan yang berbeda: kunjungan itu menghasilkan pertanyaan penelitian. Pernyataan bertentangan dengan pendapat akhirnya, jadi FALSE.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "C1-LIST-001-Q10",
+      "type": "SHORT_ANSWER",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which feature of the new software does the supervisor have doubts about?",
+        "context": "Supervisor: Nobody's questioning the speed of the new software, and the price is hard to beat. Whether its accuracy would satisfy an external examiner is something I'd want to see for myself.",
+        "instructions": "Jawab dengan SATU KATA dari transkrip."
+      },
+      "answerKey": "accuracy",
+      "wordLimit": 1,
+      "explanation": "'Whether … is something I'd want to see for myself' adalah cara halus untuk menyatakan belum yakin. 'Speed' dan 'price' adalah pengecoh: keduanya disebut lebih dulu, tetapi justru dipuji.",
+      "topics": ["technology"],
+      "estimatedSeconds": 45
     }
   ]
 }

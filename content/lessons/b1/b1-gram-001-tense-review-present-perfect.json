@@ -201,7 +201,7 @@
         "instructions": "Tulis bentuk kata kerja yang tepat (termasuk 'already')."
       },
       "answerKey": "had already left",
-      "acceptedAnswers": ["had already left the classroom"],
+      "acceptedAnswers": ["had already left the classroom", "had left already"],
       "explanation": "Kejadian 'leave' terjadi sebelum kejadian lampau lain (the teacher arrived) → past perfect 'had already left'.",
       "topics": ["education"],
       "estimatedSeconds": 35
@@ -249,6 +249,52 @@
       "explanation": "Aktivitas yang sedang berlangsung pada titik waktu tertentu di masa depan (at 9 p.m. tomorrow) → future continuous.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "B1-GRAM-001-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Complete the email with the correct form of 'revise'.",
+        "context": "Hi Leo, sorry I haven't replied sooner. I ____ for my finals for the past three weeks, and I still have two papers left.",
+        "instructions": "Tulis bentuk kata kerja (3 kata) yang menekankan durasi kegiatan yang masih berlangsung."
+      },
+      "answerKey": "have been revising",
+      "acceptedAnswers": ["'ve been revising", "I have been revising", "I've been revising"],
+      "explanation": "'For the past three weeks' memberi durasi, dan 'I still have two papers left' menunjukkan kegiatannya belum selesai → present perfect continuous 'have been revising'. 'Am revising' salah karena present continuous tidak dipakai dengan durasi sampai sekarang.",
+      "topics": ["education"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "B1-GRAM-001-Q9",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the error: \"The number of students using the library has risen sharply between 2015 and 2018.\"",
+        "instructions": "Tulis ulang seluruh kalimat; ubah HANYA bentuk kata kerja utamanya."
+      },
+      "answerKey": "The number of students using the library rose sharply between 2015 and 2018.",
+      "explanation": "'Between 2015 and 2018' adalah periode lampau yang sudah selesai → past simple 'rose'. Present perfect baru tepat jika periodenya sampai sekarang, misalnya 'since 2015'. Kesalahan ini sering muncul di Writing Task 1.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "B1-GRAM-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Your manager asks whether she can read the sales report now. Which reply tells her that the report is finished?"
+      },
+      "options": [
+        { "id": "A", "text": "I've been writing the report all morning." },
+        { "id": "B", "text": "I was writing the report when you called." },
+        { "id": "C", "text": "I'm writing the report this morning." },
+        { "id": "D", "text": "I've written the report, and it's in your inbox." }
+      ],
+      "answerKey": "D",
+      "explanation": "Present perfect simple ('I've written') menekankan hasil: laporannya sudah selesai. A menjebak karena sama-sama perfect, tetapi 'have been writing' hanya menekankan proses dan tidak memastikan laporan selesai. B dan C menggambarkan kegiatan yang sedang berlangsung.",
+      "topics": ["workplace"],
+      "estimatedSeconds": 40
     }
   ]
 }

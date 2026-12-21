@@ -244,6 +244,50 @@
       "explanation": "Jangan memakai 'am' bersama kata kerja 'work'. Yang benar: 'I work in a bank.' (Bentuk 'I'm working in a bank' juga benar secara grammar, tetapi untuk pekerjaan tetap, 'I work' paling umum.)",
       "topics": ["workplace"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-SPEAKING-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Examiner: 'Do you work or are you a student?' Which answer is best?" },
+      "options": [
+        { "id": "A", "text": "Yes, I do." },
+        { "id": "B", "text": "I work. My sister is a student." },
+        { "id": "C", "text": "I work as a driver. I usually start at six in the morning." },
+        { "id": "D", "text": "I am work as a driver." }
+      ],
+      "answerKey": "C",
+      "explanation": "C menjawab langsung dengan kalimat lengkap dan menambah satu detail tentang dirinya. A tidak menjawab karena pertanyaannya pilihan, bukan Yes/No. Detail di B tentang orang lain, jadi kurang relevan. D salah grammar ('am' + 'work').",
+      "topics": ["workplace"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "STARTER-SPEAKING-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 2,
+      "prompt": {
+        "text": "\"Sorry, ____ you repeat the question, please?\"",
+        "instructions": "Isi dengan satu kata untuk membuat permintaan yang sopan."
+      },
+      "answerKey": "could",
+      "acceptedAnswers": ["can", "would", "will"],
+      "explanation": "'Could you ..., please?' adalah pola sopan untuk meminta sesuatu. 'Can' dan 'would' juga benar. 'Do' tidak cocok, karena 'Do you repeat...?' menanyakan kebiasaan, bukan meminta.",
+      "topics": ["test-strategy"],
+      "estimatedSeconds": 25
+    },
+    {
+      "code": "STARTER-SPEAKING-001-Q10",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"I am live with my parents and my younger sister.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "I live with my parents and my younger sister.",
+      "acceptedAnswers": ["I am living with my parents and my younger sister.", "I'm living with my parents and my younger sister."],
+      "explanation": "Untuk fakta dan kebiasaan, cukup pakai 'I live' tanpa 'am'. 'Am' tidak boleh bertemu kata kerja bentuk dasar. 'I am living' juga benar secara grammar, biasanya untuk keadaan sementara.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 30
     }
   ]
 }

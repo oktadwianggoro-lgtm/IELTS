@@ -1,0 +1,401 @@
+{
+  "code": "PAKET-07",
+  "order": 7,
+  "title": "Paket 07 — Tempat, Warna, dan Ingatan",
+  "description": "Paket tryout tingkat pra-menengah: dari masalah pengiriman mebel dan tur di balik panggung sampai sejarah sutra, angka nol, dan hubungan bau dengan ingatan.",
+  "tier": "PRE_INTERMEDIATE",
+  "targetBand": "5.0–5.5",
+  "level": "B1",
+  "listening": [
+    {
+      "title": "A furniture delivery problem",
+      "topic": "everyday-services",
+      "voices": { "Agent": "f", "Customer": "m" },
+      "script": [
+        ["Agent", "Good morning, Larkfield Furniture, customer care. This is Priya speaking. How can I help you?"],
+        ["Customer", "Hello. I had a delivery from you yesterday, and I'm afraid there are a few problems with it."],
+        ["Agent", "Oh, I'm sorry to hear that. Let me take some details first, and then we'll see what we can do. Do you have your order number there?"],
+        ["Customer", "Yes, it's on my email. It's L, F, then seven, four, two, two, nine."],
+        ["Agent", "Seven, four, two, two, nine. Thank you. And what's your surname, please?"],
+        ["Customer", "It's Whitcombe. That's W, H, I, T, C, O, M, B, E."],
+        ["Agent", "Lovely. And the address was sixteen Orchard Street, is that right?"],
+        ["Customer", "Orchard Street is right, but it's number forty-six, not sixteen. The driver had the wrong number too. He rang me from the other end of the road."],
+        ["Agent", "Oh dear. I'll change that now, so it doesn't happen again. Forty-six. Right, I can see you ordered a dining table and some chairs. Was that the oak table?"],
+        ["Customer", "No. I looked at the oak one in the shop, but in the end I chose walnut, because it's darker and it matches our floor."],
+        ["Agent", "Yes, sorry, I've got it here. The walnut table, the large size. So, what seems to be the trouble?"],
+        ["Customer", "Well, the table itself is beautiful, but when we took the plastic off, we found a scratch on the top. It's quite long, about twenty centimetres, right in the middle where everybody will see it."],
+        ["Agent", "I see. There isn't a crack in the wood, is there?"],
+        ["Customer", "No, no, nothing's broken. But you can't miss it."],
+        ["Agent", "All right, I've made a note of that. And were the chairs all right?"],
+        ["Customer", "The ones that came are fine. The trouble is that I paid for six and the driver only had four on the van, so I'm still two short. He said the others might be in the warehouse."],
+        ["Agent", "That does happen when an order is packed in several boxes. I'll ask the warehouse to look for them today. Is there anything else missing?"],
+        ["Customer", "Yes, one small thing. There was supposed to be a bag of bolts for fixing the legs to the table. The tools were in the box, and so were the instructions, but there were no bolts, so we can't put it together at all. We're eating our dinner on the sofa at the moment."],
+        ["Agent", "Oh, that's no good. I'll make sure they're sent. Now, about the table top. There are a few things we can do. Some customers prefer to keep the table and have some money back. We could offer you fifteen per cent."],
+        ["Customer", "Hmm. That's kind of you, but it was expensive and I'd like it to be perfect."],
+        ["Agent", "Of course. Then we could send someone to your house to polish it. Or we can take it away and bring you a new one."],
+        ["Customer", "My wife wondered about a repair, but I'm worried it would still show. I think a new one would be best, please."],
+        ["Agent", "No problem at all. I'll arrange that. Now, let me look at the delivery times. We have a van in your area on Thursday morning."],
+        ["Customer", "Oh, Thursday's difficult. We're both at work all day. What about Saturday?"],
+        ["Agent", "I'm afraid we're completely full on Saturday. I could do Friday, though, either in the morning or after two o'clock."],
+        ["Customer", "Friday afternoon would be perfect. I finish work at one on Fridays."],
+        ["Agent", "Great, I've booked that for you. The driver will bring the table, the chairs and the bolts together, and he'll take the old table away. Please don't throw away the plastic cover, because he'll need it to protect the table in the van."],
+        ["Customer", "That's fine, it's still in the hall. Will somebody ring me before they come? Last time I waited at home all day."],
+        ["Agent", "I understand. We used to phone people, but lots of customers missed the calls. Now the driver sends a text message when he's about thirty minutes away. You'll also get an email from me today, but that's only to confirm the date."],
+        ["Customer", "That sounds much better. And I don't have to pay anything for the second delivery?"],
+        ["Agent", "No, of course not. It was our mistake. Is there anything else I can help you with?"],
+        ["Customer", "No, that's everything. Thank you very much, Priya."],
+        ["Agent", "You're welcome, Mr Whitcombe. Goodbye."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+          "heading": "Larkfield Furniture – Customer problem form",
+          "limit": 2,
+          "items": [
+            { "q": "Order number: LF ____", "key": "74229", "ex": "Pelanggan menyebut L, F, lalu tujuh, empat, dua, dua, sembilan, dan petugas mengulang angka yang sama.", "ev": "seven, four, two, two, nine" },
+            { "q": "Customer's surname: ____", "key": "Whitcombe", "ex": "Nama dieja huruf demi huruf: W-H-I-T-C-O-M-B-E. Perhatikan huruf B dan E di akhir.", "ev": "It's Whitcombe. That's W, H, I, T, C, O, M, B, E." },
+            { "q": "Correct address: ____ Orchard Street", "key": "46", "alt": ["forty-six", "forty six"], "ex": "Petugas menyebut 16, tetapi pelanggan mengoreksinya menjadi 46. Angka 16 adalah pengecoh.", "ev": "it's number forty-six, not sixteen" },
+            { "q": "Goods ordered: large dining table made of ____, plus chairs", "key": "walnut", "ex": "Pelanggan hanya melihat meja kayu oak di toko; yang akhirnya dipilih adalah walnut.", "ev": "in the end I chose walnut" },
+            { "q": "Problem with the table: there is a long ____ on the top", "key": "scratch", "ex": "Ada goresan (scratch) sepanjang kira-kira 20 cm. Petugas bertanya soal retakan (crack), tetapi pelanggan menjawab tidak ada.", "ev": "we found a scratch on the top" },
+            { "q": "Number of chairs not delivered: ____", "key": "2", "alt": ["two"], "ex": "Ia membayar enam kursi, tetapi hanya empat yang datang, jadi kurang dua.", "ev": "so I'm still two short" },
+            { "q": "Also missing: a bag of ____ for the table legs", "key": "bolts", "ex": "Alat dan petunjuk ada di kotak; yang tidak ada adalah baut (bolts).", "ev": "a bag of bolts for fixing the legs to the table" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What does the customer want the company to do about the table?", "options": [["A", "give him some money back"], ["B", "repair it at his home"], ["C", "exchange it for another one"]], "key": "C", "ex": "Ia menolak potongan 15 persen dan khawatir hasil perbaikan masih terlihat, lalu meminta meja baru.", "ev": "I think a new one would be best, please." },
+            { "q": "When will the next delivery take place?", "options": [["A", "on Thursday morning"], ["B", "on Friday afternoon"], ["C", "on Saturday"]], "key": "B", "ex": "Kamis ia bekerja dan Sabtu jadwal penuh, sehingga disepakati Jumat siang.", "ev": "Friday afternoon would be perfect." },
+            { "q": "How will the customer know that the driver is close to his house?", "options": [["A", "He will receive a text message."], ["B", "He will receive a phone call."], ["C", "He will receive an email."]], "key": "A", "ex": "Sopir mengirim pesan teks sekitar 30 menit sebelum tiba. Telepon sudah tidak dipakai, dan email hanya untuk memastikan tanggal.", "ev": "Now the driver sends a text message when he's about thirty minutes away." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Backstage at the Granby Theatre",
+      "topic": "society-culture",
+      "voices": { "Guide": "f" },
+      "script": [
+        ["Guide", "Good afternoon, everyone, and welcome to the Granby Theatre. My name's Helen, and I'm going to show you the parts of the building that the audience never sees. Before we go through that door, let me tell you a little about the theatre and about this afternoon's tour."],
+        ["Guide", "Many people think that this was always a theatre, but that isn't true. When it was built, about a hundred and forty years ago, it was a market hall, where farmers sold cheese and vegetables. It became a theatre thirty years later, and for a short time in the nineteen fifties it was used as a cinema as well. If you look up, you can still see the metal hooks where the market traders hung their lamps."],
+        ["Guide", "Now, our tours normally last ninety minutes and finish on the main stage. Today, though, we'll finish after about an hour, because the actors need the stage at four o'clock to practise for tonight's show. I know that's a pity, so the box office will give each of you a voucher for a free drink in the café, which you can use any day this month."],
+        ["Guide", "I also need to mention a few rules. You're welcome to take photographs, and lots of visitors do. All I ask is that you turn off the flash, because it can be dangerous for people who are working on ladders. Large bags are no problem, but please keep hold of them, as some of the corridors are narrow. And at the end of the tour, please don't leave by the front doors, because they'll be locked. Go out through the stage door, on the side of the building, which is the one the actors use. You'll find the bus stop just across the road from there."],
+        ["Guide", "Right, let me tell you what we're going to see. We'll start upstairs in the costume store. We have more than four thousand costumes, some of them sixty years old. In most museums you'd have to keep your hands in your pockets, but here we've put out a rail of coats and hats that you can touch and even try on. After that, we'll go down to the scenery workshop, where they build everything you see on stage, from castles to kitchens. It used to be on the third floor, and everything had to be carried down the stairs. Then last spring it was moved to the ground floor, so now the scenery goes straight onto the stage. When the machines are on, everyone in there has to wear special glasses, but nobody's cutting any wood today."],
+        ["Guide", "Next, we'll go down some steps to the room under the stage. When the theatre was made, the builders kept the old stone cellar of an inn that stood here long before the market, so you'll be standing in the oldest part of the whole building. Actors can disappear through a door in the stage floor and land down there on a thick mattress. Then we'll look at the green room, which, by the way, isn't green at all. That's just the name for the place where actors rest between scenes. It was designed for a company of about ten people, and these days we often have thirty, so you'll see actors sitting on the floor or even out in the corridor. They complain about it every year!"],
+        ["Guide", "People often ask me about the lighting gallery, high up at the back, where all the lights are controlled. Usually it's the favourite stop for younger visitors, but I'm afraid it's closed this week while engineers put in a new computer, so we'll have to miss that one. Finally, we'll visit the rehearsal studio on the top floor. It's a lovely bright room with a wooden floor. The actors only need it in the daytime, so in the evenings local people can rent it for dance classes, meetings or birthday parties. If you're interested, there's a price list by the door."],
+        ["Guide", "So, that's the plan. If you have any questions while we're walking around, please just ask. And if anyone finds the stairs difficult, tell me now, and I'll show you where the lift is. Are we all ready? Then please follow me."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "What was the building first used as?", "options": [["A", "a cinema"], ["B", "a market"], ["C", "a theatre"]], "key": "B", "ex": "Bangunan ini awalnya market hall. Teater baru ada 30 tahun kemudian, dan bioskop hanya sebentar pada 1950-an.", "ev": "it was a market hall, where farmers sold cheese and vegetables" },
+            { "q": "Why will today's tour be shorter than usual?", "options": [["A", "The actors need to use the stage."], ["B", "The café is closing early."], ["C", "The group is smaller than normal."]], "key": "A", "ex": "Para aktor memerlukan panggung pukul empat untuk berlatih. Kafe disebut hanya karena pengunjung mendapat voucher minuman.", "ev": "because the actors need the stage at four o'clock to practise" },
+            { "q": "What must visitors not do on the tour?", "options": [["A", "carry large bags"], ["B", "take photographs"], ["C", "use a camera flash"]], "key": "C", "ex": "Memotret boleh dan tas besar tidak masalah; yang harus dimatikan adalah lampu kilat.", "ev": "All I ask is that you turn off the flash" },
+            { "q": "How should visitors leave the building?", "options": [["A", "through the café"], ["B", "through the stage door"], ["C", "through the front doors"]], "key": "B", "ex": "Pintu depan akan dikunci, jadi pengunjung keluar lewat stage door di samping gedung.", "ev": "Go out through the stage door, on the side of the building" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What does the guide say about each part of the theatre? Choose the correct letter, A–H.",
+          "options": [["A", "It is the oldest part of the building."], ["B", "It is too small for the people who use it."], ["C", "Visitors can handle some of the things in it."], ["D", "Visitors must wear special glasses in it today."], ["E", "It has been moved to a different floor."], ["F", "It can be hired by members of the public."], ["G", "It is colder than the other rooms."], ["H", "It cannot be visited today."]],
+          "items": [
+            { "q": "costume store", "key": "C", "ex": "Pengunjung boleh menyentuh bahkan mencoba beberapa mantel dan topi.", "ev": "a rail of coats and hats that you can touch and even try on" },
+            { "q": "scenery workshop", "key": "E", "ex": "Bengkel dipindahkan dari lantai tiga ke lantai dasar musim semi lalu. Kacamata khusus (D) tidak perlu hari ini karena mesin mati.", "ev": "last spring it was moved to the ground floor" },
+            { "q": "room under the stage", "key": "A", "ex": "Ruang ini bekas gudang bawah tanah sebuah penginapan, bagian tertua dari seluruh bangunan.", "ev": "you'll be standing in the oldest part of the whole building" },
+            { "q": "green room", "key": "B", "ex": "Ruang dirancang untuk sekitar sepuluh orang, padahal sekarang sering ada tiga puluh, jadi terlalu sempit.", "ev": "It was designed for a company of about ten people, and these days we often have thirty" },
+            { "q": "lighting gallery", "key": "H", "ex": "Galeri lampu ditutup minggu ini karena pemasangan komputer baru.", "ev": "I'm afraid it's closed this week while engineers put in a new computer" },
+            { "q": "rehearsal studio", "key": "F", "ex": "Pada malam hari warga setempat dapat menyewa studio untuk kelas tari, rapat, atau pesta.", "ev": "in the evenings local people can rent it" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A tourism case study",
+      "topic": "travel-tourism",
+      "voices": { "Maya": "f", "Tom": "m" },
+      "script": [
+        ["Maya", "Hi, Tom. Shall we go through our case study on Calden Bay? We've only got a week before we have to hand it in."],
+        ["Tom", "Yes, good idea. I've read the first draft and I've made some notes. First, we need to say why we chose Calden Bay. In the draft you've written that it's a typical seaside town."],
+        ["Maya", "Well, it is. But that's not really why we picked it, is it? Lots of students choose places they've visited, but neither of us has ever been there."],
+        ["Tom", "No. And Doctor Harris actually suggested a mountain village. The real reason was that the town council puts all its visitor figures online, free of charge. We didn't have to collect the numbers ourselves."],
+        ["Maya", "Exactly. So let's say that honestly. Next, the growth in visitors. The number doubled in only four years. I thought it must be because of the new railway station."],
+        ["Tom", "That's what I thought at first. But the station opened after the numbers had already gone up. It was the television series, wasn't it? The detective one. They filmed it in the harbour, and suddenly everyone wanted to see the place."],
+        ["Maya", "That's right. The hotels put their prices up at the same time, but it didn't stop anybody from coming."],
+        ["Tom", "What did you think of the survey of local people? I expected most of them to be unhappy about the crowds."],
+        ["Maya", "Some of them were, of course. But I was surprised by the age groups. I thought older people would complain the most, but in fact they were quite positive. They liked having more shops and buses. It was the people in their twenties who were the least happy."],
+        ["Tom", "And that connects with the main problems. We've listed three: litter on the beach, traffic in the old streets, and the cost of housing. We should say which one matters most."],
+        ["Maya", "The newspapers always show pictures of the litter."],
+        ["Tom", "They do, but the council cleans the beach every morning now. And the traffic is only bad in July and August."],
+        ["Maya", "So it has to be housing. So many flats are rented to tourists that young families can't afford to live there. That's a problem all year round."],
+        ["Tom", "I agree. That's the most serious one. Then we look at what the council has done. They tried higher parking charges, but drivers just left their cars in the villages outside the town."],
+        ["Maya", "And the big advertising campaign for winter visits didn't change much either. It cost a lot, but the hotels were still empty in January."],
+        ["Tom", "So the thing that really made a difference was limiting the number of boat trips. There are only ten a day now, and the harbour is much calmer."],
+        ["Maya", "Yes, the figures show that clearly. Good. Now let's decide what to do with each part of the report. What about the introduction?"],
+        ["Tom", "It's well written, but it's two pages long, and we're over the word limit. I think we should cut it to one page."],
+        ["Maya", "Fine, I'll do that tonight. And the section on the history of the town?"],
+        ["Tom", "That's good. It's the right length, and it's interesting. I wouldn't touch it."],
+        ["Maya", "Great, one less job. Then there are the visitor numbers. At the moment it's just a long paragraph full of figures, and I got lost when I read it."],
+        ["Tom", "Me too. Why don't we put a graph in? Then people can see the change immediately."],
+        ["Maya", "Perfect. You're better at those than I am, so could you make it? Then the interviews with the shop owners. I'm not sure about those. We've used their real names. Are we allowed to do that?"],
+        ["Tom", "I don't know. It might be against the rules. Let's email Doctor Harris and see what he says before we change anything."],
+        ["Maya", "OK. And finally, the recommendations. They're at the very end, after the list of books."],
+        ["Tom", "That's a strange place for them. Nobody will find them there. They should come straight after the section on problems."],
+        ["Maya", "You're right. I'll put them there. So, shall we meet again on Thursday and check everything?"],
+        ["Tom", "Thursday's fine. I'll bring the graph with me."]
+      ],
+      "groups": [
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B or C.",
+          "items": [
+            { "q": "Why did the students choose to study Calden Bay?", "options": [["A", "One of them had visited it."], ["B", "Their tutor suggested it."], ["C", "Information about it was easy to get."]], "key": "C", "ex": "Data pengunjung tersedia gratis di internet. Keduanya belum pernah ke sana, dan dosen justru menyarankan desa pegunungan.", "ev": "the town council puts all its visitor figures online, free of charge" },
+            { "q": "What caused the rise in the number of visitors?", "options": [["A", "a television programme"], ["B", "a new railway station"], ["C", "lower hotel prices"]], "key": "A", "ex": "Penyebabnya serial televisi yang direkam di pelabuhan. Stasiun baru dibuka setelah jumlah pengunjung naik, dan harga hotel malah naik.", "ev": "It was the television series, wasn't it? ... suddenly everyone wanted to see the place" },
+            { "q": "What surprised Maya about the survey of local people?", "options": [["A", "Most people were unhappy about the crowds."], ["B", "Older people had a good opinion of tourism."], ["C", "Few people in their twenties answered it."]], "key": "B", "ex": "Maya mengira orang tua paling banyak mengeluh, ternyata mereka cukup positif. Yang berusia 20-an paling tidak puas, bukan tidak menjawab.", "ev": "I thought older people would complain the most, but in fact they were quite positive." },
+            { "q": "Which problem do the students think is the most serious?", "options": [["A", "litter on the beach"], ["B", "traffic in the old streets"], ["C", "the cost of housing"]], "key": "C", "ex": "Sampah dibersihkan tiap pagi dan lalu lintas hanya padat di musim panas; masalah perumahan terjadi sepanjang tahun.", "ev": "So it has to be housing. ... That's a problem all year round." },
+            { "q": "Which action by the council was the most successful?", "options": [["A", "raising the price of parking"], ["B", "reducing the number of boat trips"], ["C", "advertising winter holidays"]], "key": "B", "ex": "Pembatasan perjalanan perahu benar-benar berpengaruh. Tarif parkir dan iklan musim dingin tidak banyak membantu.", "ev": "the thing that really made a difference was limiting the number of boat trips" }
+          ]
+        },
+        {
+          "type": "MATCHING",
+          "instructions": "What do the students decide to do with each part of their report? Choose the correct letter, A–F.",
+          "options": [["A", "add a visual"], ["B", "ask for advice about it"], ["C", "leave it as it is"], ["D", "make it shorter"], ["E", "move it to another place"], ["F", "remove it completely"]],
+          "items": [
+            { "q": "introduction", "key": "D", "ex": "Pendahuluan dua halaman akan dipotong menjadi satu halaman.", "ev": "I think we should cut it to one page." },
+            { "q": "history of the town", "key": "C", "ex": "Tom menilai bagian ini sudah pas dan tidak perlu diubah.", "ev": "I wouldn't touch it." },
+            { "q": "visitor numbers", "key": "A", "ex": "Paragraf penuh angka itu akan dilengkapi grafik agar mudah dipahami.", "ev": "Why don't we put a graph in?" },
+            { "q": "interviews with shop owners", "key": "B", "ex": "Mereka ragu soal pemakaian nama asli, sehingga akan bertanya dulu kepada dosen.", "ev": "Let's email Doctor Harris and see what he says before we change anything." },
+            { "q": "recommendations", "key": "E", "ex": "Rekomendasi dipindahkan dari bagian paling akhir ke tepat setelah bagian masalah.", "ev": "They should come straight after the section on problems." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why leaves change colour",
+      "topic": "science",
+      "voices": { "Lecturer": "m" },
+      "script": [
+        ["Lecturer", "Good morning. Today I'd like to talk about something that millions of people enjoy every autumn, but that very few can explain: why the leaves of many trees turn yellow, orange and red before they fall. We'll look at what a leaf does, what happens to it when the seasons change, and why the tree finally drops it."],
+        ["Lecturer", "Let's begin with the green leaf. You can think of a leaf as a small kitchen. The tree brings in water from the ground and a gas, carbon dioxide, from the air. Then it uses the energy of the sun to turn these into sugar, which is the tree's food. The substance that catches the sunlight is called chlorophyll, and it's chlorophyll that makes leaves look green. Now, chlorophyll doesn't last very long. It breaks down in bright light, so in spring and summer the tree has to keep making more of it all the time."],
+        ["Lecturer", "In autumn, things change. How does the tree know that winter is coming? Many people would say that it feels the cold, and temperature does have some effect. But the most important signal is the length of the nights. As they get longer, the tree slowly stops making chlorophyll. It would be a waste to throw away everything in the leaf, so the tree first takes back useful materials, such as nitrogen. It moves them out of the leaves and keeps them in its branches and roots until the spring, when they're needed again."],
+        ["Lecturer", "So the green disappears. And what do we see then? First, let's take yellow and orange. These colours come from substances called carotenoids. You already know them from your own kitchen, because the same substances give carrots and corn their colour. The interesting thing is that they aren't new. They've been in the leaf all summer, but we couldn't see them, because there was so much green. When the green goes, it's a bit like taking a cover off a painting."],
+        ["Lecturer", "Red is a different story. The red colours, which we see in maples, for example, come from another group of substances, the anthocyanins. In most trees, these are not there in the summer. The leaf makes them in autumn, and it makes them from sugar that is trapped in the leaf when the paths back to the tree start to close. That's why the weather matters so much. The brightest reds appear when there are a lot of sunny days and cool nights. On the other hand, an early frost can ruin the show, because it kills the leaves before the red has time to develop."],
+        ["Lecturer", "You may be asking why a tree would spend energy on colouring a leaf that is going to die. That's a very good question, and scientists haven't completely agreed on the answer. One popular idea is that the red works as a kind of sunscreen. Without chlorophyll, the leaf can easily be damaged by strong light, and the red colour may protect it while the tree is still taking out the last useful materials. Another idea is that red is a warning to insects, but there's less evidence for that."],
+        ["Lecturer", "Finally, why does the leaf fall? This isn't simply the wind pulling it off. At the point where the leaf joins the branch, the tree builds a special layer of cells. This layer is similar to cork, the material we use for closing bottles. It shuts off the leaf and covers the wound, so that the tree doesn't lose water or become ill. After that, even a light wind is enough to bring the leaf down."],
+        ["Lecturer", "Losing its leaves helps the tree to survive. In winter the ground may be frozen, and a tree with thousands of thin leaves would lose more water than it could replace. Heavy snow on the leaves could also break its branches. And the fallen leaves aren't wasted. They provide food and shelter for worms and insects, and as they break down, their minerals return to the soil, where the tree can use them again. Next week, we'll look at trees that keep their leaves all year, and ask how they manage to do it."]
+      ],
+      "groups": [
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+          "heading": "Why leaves change colour",
+          "limit": 1,
+          "items": [
+            { "q": "The green leaf: works like a small ____, producing food for the tree", "key": "kitchen", "ex": "Dosen mengibaratkan daun sebagai dapur kecil tempat makanan pohon dibuat.", "ev": "You can think of a leaf as a small kitchen." },
+            { "q": "Autumn: the main signal for the tree is that the ____ become longer", "key": "nights", "ex": "Suhu ada pengaruhnya, tetapi tanda terpenting adalah malam yang makin panjang.", "ev": "the most important signal is the length of the nights" },
+            { "q": "Useful materials are stored in the branches and ____ until spring", "key": "roots", "ex": "Bahan seperti nitrogen dipindahkan dan disimpan di cabang dan akar.", "ev": "keeps them in its branches and roots until the spring" },
+            { "q": "Yellow and orange: caused by substances also found in carrots and ____", "key": "corn", "ex": "Karotenoid juga memberi warna pada wortel dan jagung.", "ev": "the same substances give carrots and corn their colour" },
+            { "q": "These substances are in the leaf all ____, but they cannot be seen", "key": "summer", "ex": "Karotenoid sudah ada sepanjang musim panas, hanya tertutup warna hijau.", "ev": "They've been in the leaf all summer, but we couldn't see them" },
+            { "q": "Red: produced in autumn from ____ which cannot leave the leaf", "key": "sugar", "ex": "Zat merah dibuat dari gula yang terperangkap di daun ketika saluran mulai menutup.", "ev": "it makes them from sugar that is trapped in the leaf" },
+            { "q": "Red colours will be less bright if there is an early ____", "key": "frost", "ex": "Embun beku yang datang lebih awal mematikan daun sebelum warna merah berkembang.", "ev": "an early frost can ruin the show" },
+            { "q": "Red may act as a type of ____ for the leaf", "key": "sunscreen", "ex": "Menurut satu gagasan populer, warna merah melindungi daun dari cahaya kuat seperti tabir surya.", "ev": "the red works as a kind of sunscreen" },
+            { "q": "Leaf fall: the tree makes a layer of cells which is like ____", "key": "cork", "ex": "Lapisan sel itu mirip gabus yang dipakai untuk menutup botol.", "ev": "This layer is similar to cork" },
+            { "q": "Fallen leaves: minerals go back into the ____", "key": "soil", "ex": "Ketika daun membusuk, mineralnya kembali ke tanah dan dipakai lagi oleh pohon.", "ev": "their minerals return to the soil" }
+          ]
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Story of Silk",
+      "topic": "society-culture",
+      "paragraphs": [
+        "According to an old Chinese story, silk was discovered by accident almost five thousand years ago. An empress called Leizu was drinking tea under a mulberry tree when the cocoon of an insect fell into her cup. The hot liquid loosened the cocoon, and she was able to pull out a long, shining thread. Nobody can prove that this really happened. However, very old pieces of silk cloth have been found in graves, and these show that people in China knew how to produce the material thousands of years ago.",
+        "Silk is made by the caterpillar of a white moth. This caterpillar, usually called a silkworm, eats almost nothing except the leaves of the mulberry tree, and it eats them day and night for about a month. When it has reached its full size, it stops eating and builds a cocoon around its body, which takes around three days. Each cocoon is made from one continuous thread that may be more than half a kilometre long. People have bred these insects for such a long time that the adult moth can no longer fly. Without human care, it would not be able to live in the wild.",
+        "Producing silk has always needed patience. Traditionally, farmers kept the caterpillars on flat trays in a warm, quiet room and gave them fresh leaves several times a day. If the adult moth is allowed to come out, it makes a hole in the cocoon and breaks the thread, so most cocoons are heated before this can happen. They are then placed in hot water, which softens the natural glue that holds them together. A worker finds the end of the thread and carefully unwinds it. As a single thread is too fine to use alone, several are twisted together to make one that is strong enough for weaving.",
+        "In ancient China, silk was much more than a material for beautiful clothes. For a long period, only the royal family and important officials were allowed to wear it. It was also used for fishing lines, for the strings of musical instruments and as a surface for writing before paper became common. At times, soldiers and government workers received rolls of silk instead of coins as their pay. Because the cloth was so valuable, the way of making it was kept secret, and anyone who tried to take silkworms out of the country could be severely punished.",
+        "The finished cloth, however, travelled a long way. Traders carried it across the deserts and mountains of Asia, and it became fashionable among rich families in ancient Rome. The Romans paid high prices for it, although they had little idea of where it came from. Many of them believed that it grew on trees. The secret finally reached the eastern Mediterranean in the sixth century. It is said that two monks who had lived in China brought silkworm eggs to the emperor in Constantinople, and that they carried them inside hollow sticks so that no one would notice.",
+        "From there, the industry slowly spread across Europe. Several Italian cities became famous for their silk, and later the French city of Lyon became the most important centre. In the early nineteenth century, a new weaving machine was developed there by Joseph-Marie Jacquard. It used a series of cards with holes in them to control the pattern, so that complicated designs could be made much more quickly. Many weavers hated the machine because they were afraid that it would take away their jobs. In the 1850s, the French industry faced a more serious problem when a disease began to kill silkworms all over the country. The scientist Louis Pasteur showed farmers how to use a microscope to choose healthy eggs, but by then much of the damage had already been done.",
+        "The twentieth century brought a new competitor: nylon. This artificial material was cheap and strong, and it became famous when it was sold in the form of women's stockings around the start of the Second World War. After the war, silk became a luxury again, and many European factories closed. Today, most of the world's silk comes from China and India. It is still used for ties, scarves and wedding dresses, but it also has a place in modern medicine. Doctors have used silk thread for a long time to close wounds, because it is strong and easy to tie. Researchers are now studying whether silk can help the body to repair damaged bones and skin."
+      ],
+      "groups": [
+        {
+          "type": "TRUE_FALSE_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+          "items": [
+            { "q": "There is proof that Leizu discovered silk while she was drinking tea.", "key": "FALSE", "ex": "Teks menyatakan tidak ada yang bisa membuktikan peristiwa itu. Temuan kain kuno hanya membuktikan bahwa sutra sudah lama dibuat.", "ev": "Nobody can prove that this really happened." },
+            { "q": "Silkworms will eat the leaves of many different kinds of tree.", "key": "FALSE", "ex": "Ulat sutra hampir hanya makan daun mulberry, jadi pernyataan ini bertentangan dengan teks.", "ev": "eats almost nothing except the leaves of the mulberry tree" },
+            { "q": "The adult silk moth depends on people in order to survive.", "key": "TRUE", "ex": "Karena lama dibiakkan manusia, ngengat ini tidak bisa terbang dan tidak dapat hidup di alam tanpa perawatan manusia.", "ev": "Without human care, it would not be able to live in the wild." },
+            { "q": "Silkworms produce better thread when they are kept in the dark.", "key": "NOT GIVEN", "ex": "Teks hanya menyebut ruangan hangat dan tenang; pengaruh gelap terhadap mutu benang tidak dibahas.", "ev": "farmers kept the caterpillars on flat trays in a warm, quiet room" },
+            { "q": "Several silk threads are joined together before they are woven.", "key": "TRUE", "ex": "Satu helai terlalu halus, sehingga beberapa helai dipilin menjadi satu sebelum ditenun.", "ev": "several are twisted together to make one that is strong enough for weaving" },
+            { "q": "Chinese soldiers preferred to be paid in silk rather than in coins.", "key": "NOT GIVEN", "ex": "Teks mengatakan tentara kadang dibayar dengan sutra, tetapi tidak menyebut mana yang lebih mereka sukai.", "ev": "soldiers and government workers received rolls of silk instead of coins as their pay" }
+          ]
+        },
+        {
+          "type": "GAP_FILL",
+          "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Silk outside China",
+          "limit": 1,
+          "items": [
+            { "q": "Ancient Rome: many people thought that silk came from ____", "key": "trees", "ex": "Banyak orang Romawi percaya sutra tumbuh di pohon.", "ev": "Many of them believed that it grew on trees." },
+            { "q": "Sixth century: monks are said to have hidden silkworm eggs in ____", "key": "sticks", "ex": "Telur ulat dibawa di dalam tongkat berongga agar tidak ketahuan.", "ev": "they carried them inside hollow sticks" },
+            { "q": "Early nineteenth century: Jacquard's machine made patterns with the help of ____ that had holes in them", "key": "cards", "ex": "Pola dikendalikan oleh serangkaian kartu berlubang.", "ev": "It used a series of cards with holes in them to control the pattern" },
+            { "q": "Weavers were worried about losing their ____", "key": "jobs", "ex": "Para penenun takut mesin itu merebut pekerjaan mereka.", "ev": "they were afraid that it would take away their jobs" },
+            { "q": "1850s: French silkworms were killed by a ____", "key": "disease", "ex": "Suatu penyakit mulai membunuh ulat sutra di seluruh Prancis.", "ev": "a disease began to kill silkworms all over the country" },
+            { "q": "Twentieth century: nylon became well known when it was used for ____", "key": "stockings", "ex": "Nilon terkenal ketika dijual sebagai stoking wanita.", "ev": "it was sold in the form of women's stockings" },
+            { "q": "Today: silk thread is used by doctors for closing ____", "key": "wounds", "ex": "Dokter memakai benang sutra untuk menutup luka. Tulang dan kulit masih dalam tahap penelitian.", "ev": "Doctors have used silk thread for a long time to close wounds" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Number That Means Nothing",
+      "topic": "science",
+      "paragraphs": [
+        "It is hard to imagine modern life without zero. We see it on price labels, phone screens and thermometers. Yet for most of human history, people managed very well without it. A farmer needed a way to write down seven sheep or twenty bags of corn, but there was no reason to write down that he had no sheep. The ancient Romans, who built roads and ran a huge empire, had no sign for zero at all. For calculations, they moved small stones on a counting board, and when there was nothing in a column, they simply left it empty.",
+        "The need for zero first appeared when people began to write numbers in a new way. The Babylonians, who lived in what is now Iraq, had a system in which the position of a sign changed its value, just as the 2 in 25 means something different from the 2 in 52. This was clever, but it caused a difficulty. How could you show that a position was empty? At first, writers left a gap, which was easy to miss. Later, more than two thousand years ago, they started to put two small marks in the empty place. However, they did not put these marks at the end of a number. As a result, the same signs could stand for a small number or a much bigger one, and readers had to decide from the rest of the text which was correct.",
+        "On the other side of the world, the Maya people of Central America had the same idea without any help from Asia. They used zero in their complicated calendars and wrote it with a sign that looked like a shell. It was a remarkable achievement. But the Maya were separated from Europe and Asia by great oceans, so their discovery remained in the Americas and had no effect on the numbers we use now.",
+        "The zero that we know today comes from India. There, for the first time, zero became more than a mark for an empty place. In the year 628, the mathematician Brahmagupta described it as a real number, the result of taking a number away from itself. He gave clear rules for adding, subtracting and multiplying with it. To explain numbers below zero, he used the language of money: positive numbers were fortunes, and negative numbers were debts. He was not right about everything. He wrote that zero divided by zero was zero, while modern mathematicians say that this calculation has no meaning. Even so, his work was a great step forward.",
+        "One of the oldest zeros that visitors can still see in India is in a small temple in the city of Gwalior. The writing on its wall dates from the ninth century and has nothing to do with mathematics. It records that the people of the town gave the temple a garden, which was 270 units long, so that it could receive fifty flower garlands every day. The zeros in these two numbers look like small circles, very similar to the ones we write now. Clearly, by that time zero had become an ordinary part of daily life.",
+        "Traders and scholars carried the Indian numbers to the west. In Baghdad, in the ninth century, al-Khwarizmi wrote a book that explained how to calculate with them, and it was read all over the Arab world. In Arabic, the new sign was called 'sifr', which means 'empty'. When the word entered European languages, it changed in different ways. It gave English two words: 'zero' and 'cipher', which can mean a secret code.",
+        "Europe was slow to accept the new system. One of its strongest supporters was an Italian known today as Fibonacci. As a boy, he joined his father, who worked with merchants in North Africa, and it was there that he learned to use the numbers. In 1202, he published a book that showed how useful they were for business. Not everyone was pleased. In 1299, the city of Florence told its bankers not to use the new numbers in their account books. One reason often given is that they were easy to change: with a single stroke of the pen, a dishonest person could turn a 0 into a 6 or a 9.",
+        "In the end, the advantages were too great to ignore, and by the sixteenth century the new numbers had largely replaced the Roman ones in business and science. Today, zero is more important than ever. Every photograph, song and message on a computer is stored as a long line of only two digits, 1 and 0. The number that means nothing is now part of almost everything we do."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has eight paragraphs, A–H. Which paragraph contains the following information?",
+          "options": [["A", "Paragraph A"], ["B", "Paragraph B"], ["C", "Paragraph C"], ["D", "Paragraph D"], ["E", "Paragraph E"], ["F", "Paragraph F"], ["G", "Paragraph G"], ["H", "Paragraph H"]],
+          "items": [
+            { "q": "a description of a mistake made by a mathematician", "key": "D", "ex": "Paragraf D menyebut Brahmagupta keliru ketika menulis bahwa nol dibagi nol sama dengan nol.", "ev": "He wrote that zero divided by zero was zero, while modern mathematicians say that this calculation has no meaning." },
+            { "q": "an explanation of where an English word comes from", "key": "F", "ex": "Paragraf F menjelaskan bahwa 'zero' dan 'cipher' berasal dari kata Arab 'sifr'.", "ev": "It gave English two words: 'zero' and 'cipher'" },
+            { "q": "a reason why the new numbers were considered unsafe", "key": "G", "ex": "Paragraf G menjelaskan bahwa angka 0 mudah diubah menjadi 6 atau 9 oleh orang yang tidak jujur.", "ev": "a dishonest person could turn a 0 into a 6 or a 9" },
+            { "q": "a reference to a religious building where an early zero can be seen", "key": "E", "ex": "Paragraf E membahas kuil kecil di Gwalior yang dindingnya memuat angka nol dari abad kesembilan.", "ev": "is in a small temple in the city of Gwalior" },
+            { "q": "an example of an invention that did not spread to other parts of the world", "key": "C", "ex": "Paragraf C menyatakan penemuan nol bangsa Maya tetap berada di Amerika.", "ev": "their discovery remained in the Americas" }
+          ]
+        },
+        {
+          "type": "MULTIPLE_CHOICE",
+          "instructions": "Choose the correct letter, A, B, C or D.",
+          "items": [
+            { "q": "The writer mentions a farmer in the first paragraph in order to show that", "options": [["A", "farmers were the first people to use numbers."], ["B", "people in the past were not good at counting."], ["C", "farmers used stones to count their animals."], ["D", "zero was not necessary for simple counting."]], "key": "D", "ex": "Petani tidak punya alasan menulis bahwa ia tidak memiliki domba, jadi nol tidak diperlukan. Batu dipakai orang Romawi, bukan petani dalam contoh ini.", "ev": "there was no reason to write down that he had no sheep" },
+            { "q": "What was the problem with the two marks used by the Babylonians?", "options": [["A", "They looked too much like other signs."], ["B", "They were not used at the end of numbers."], ["C", "They were easy to miss."], ["D", "They took a long time to write."]], "key": "B", "ex": "Karena tanda itu tidak dipakai di akhir bilangan, pembaca harus menebak besarnya angka. Yang mudah terlewat adalah celah kosong, bukan tanda.", "ev": "they did not put these marks at the end of a number" },
+            { "q": "What was new about the work of Brahmagupta?", "options": [["A", "He treated zero as a number."], ["B", "He was the first person to write a sign for zero."], ["C", "He showed how to divide by zero correctly."], ["D", "He invented a new kind of money."]], "key": "A", "ex": "Ia menggambarkan nol sebagai bilangan sungguhan beserta aturannya. Pembagian dengan nol justru bagian yang keliru.", "ev": "described it as a real number, the result of taking a number away from itself" },
+            { "q": "Where did Fibonacci learn about the new numbers?", "options": [["A", "in Florence"], ["B", "in Baghdad"], ["C", "in North Africa"], ["D", "in India"]], "key": "C", "ex": "Ia mempelajarinya di Afrika Utara, tempat ayahnya bekerja dengan para pedagang.", "ev": "who worked with merchants in North Africa, and it was there that he learned to use the numbers" }
+          ]
+        },
+        {
+          "type": "SHORT_ANSWER",
+          "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+          "limit": 2,
+          "items": [
+            { "q": "What did the first Babylonian writers leave when a position in a number was empty?", "key": "a gap", "alt": ["gap"], "ex": "Sebelum memakai dua tanda kecil, penulis Babilonia membiarkan sebuah celah.", "ev": "At first, writers left a gap, which was easy to miss." },
+            { "q": "What natural object did the Maya sign for zero look like?", "key": "a shell", "alt": ["shell"], "ex": "Tanda nol bangsa Maya mirip cangkang kerang.", "ev": "a sign that looked like a shell" },
+            { "q": "What word did Brahmagupta use for negative numbers?", "key": "debts", "alt": ["debt"], "ex": "Bilangan positif disebut 'fortunes' dan bilangan negatif disebut 'debts'.", "ev": "negative numbers were debts" },
+            { "q": "What did the temple in Gwalior receive every day?", "key": "flower garlands", "alt": ["garlands", "fifty garlands", "50 garlands"], "ex": "Kebun itu diberikan agar kuil menerima lima puluh kalung bunga setiap hari.", "ev": "it could receive fifty flower garlands every day" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Smells Bring Back the Past",
+      "topic": "science",
+      "paragraphs": [
+        "You open an old cupboard, and for a second you are six years old again, standing in your grandmother's kitchen. You did not try to remember it. The smell did the work for you. Most people have had an experience like this, and yet, when they are asked which of their senses they would be most willing to lose, smell is a very common answer. I think this is a mistake. Smell may not help us to read or to cross a road, but it is closely connected with something we value greatly: our own personal history.",
+        "Part of the explanation lies in the way the brain is organised. Information from our eyes and ears first goes to a kind of central station, the thalamus, which sends it on to other areas. Information about smell takes a more direct road. From the nose it goes to a small area at the front of the brain, and from there it quickly reaches two parts that are close neighbours. One of them, the amygdala, deals with emotions, and the other, the hippocampus, helps to form memories. No other sense has such an immediate connection with them.",
+        "This might suggest that smells help us to remember more, but experiments tell a different story. In a typical study, people are asked to remember an event from their lives after they see a picture of an object, hear its name or smell it. The smell does not usually produce more details, and the details are not more accurate. What changes is the feeling. People who have smelled the object say that the memory is more emotional and that they feel as if they have travelled back in time. This difference is important. A memory that feels powerful is not always a memory that is true, and we should not trust it more just because a smell brought it back.",
+        "Smell memories are also special because of their age. When older adults are given words or pictures, most of the memories that come to mind are from their teenage years and their early twenties. When they are given smells, the memories are often much older, from before the age of ten. One likely reason is that the first meeting with a smell has the strongest effect. A child meets the smell of the sea, of paint or of a school corridor for the first time and connects it with a place and a feeling. Later meetings with the same smell do not easily replace that first connection.",
+        "Strangely, this powerful sense is one that we find very hard to talk about. If you ask people to close their eyes and smell coffee or chocolate, many will say that they know it but cannot give its name. In English, we usually say that something smells 'like' something else. Some people explain this by saying that the human nose is weak. I do not find this convincing. The Jahai, a group of people who live in the forests of Malaysia, have a set of special words for different types of smell and can name them as easily as English speakers name colours. This suggests that the problem is not in our noses but in our habits.",
+        "Businesses understood the power of smell long ago. Some hotels use the same perfume in all their entrance halls, so that guests will recognise it and feel at home, and supermarkets like to place their bakery where customers can smell the bread. There is nothing terrible about this. After all, shops also use music and attractive lights. But we can see lights and hear music, while a light perfume in the air may influence us without our knowledge. For this reason, I believe that companies which use smell in this way should say so openly.",
+        "There are more generous uses as well. In some care homes, staff keep small boxes filled with everyday things that have a strong smell, such as soap, spices or cut grass. When these are passed around, residents who normally sit in silence sometimes begin to talk about their childhood. It is not a medicine and it does not cure memory loss, but it can give people a happy half hour and something to share. We can also learn from those who have lost their sense of smell after an illness. Many of them say that food has lost its flavour, as we might expect. But some also report something sadder: familiar places, and even their own homes, no longer feel real. Perhaps we only understand how much this quiet sense gives us when it is gone."
+      ],
+      "groups": [
+        {
+          "type": "MATCHING",
+          "instructions": "The passage has seven paragraphs, A–G. Choose the correct heading for each paragraph from the list of headings below.",
+          "options": [["i", "Strong feelings but not better facts"], ["ii", "A short road through the brain"], ["iii", "Why animals smell better than humans"], ["iv", "The importance of early experiences"], ["v", "Using smell to attract customers"], ["vi", "A sense that people do not value enough"], ["vii", "How smells can damage our health"], ["viii", "The difficulty of finding the right words"], ["ix", "Bringing pleasure, and what its loss means"]],
+          "items": [
+            { "q": "Paragraph A", "key": "vi", "ex": "Banyak orang rela kehilangan indra penciuman, dan penulis menganggap itu keliru; jadi indra ini kurang dihargai.", "ev": "smell is a very common answer. I think this is a mistake." },
+            { "q": "Paragraph B", "key": "ii", "ex": "Paragraf ini menjelaskan jalur langsung informasi bau menuju bagian otak untuk emosi dan ingatan.", "ev": "Information about smell takes a more direct road." },
+            { "q": "Paragraph C", "key": "i", "ex": "Bau membuat ingatan lebih emosional, tetapi tidak lebih rinci atau lebih tepat.", "ev": "the details are not more accurate. What changes is the feeling." },
+            { "q": "Paragraph D", "key": "iv", "ex": "Ingatan yang dipicu bau sering berasal dari masa kecil karena pertemuan pertama paling kuat pengaruhnya.", "ev": "the first meeting with a smell has the strongest effect" },
+            { "q": "Paragraph E", "key": "viii", "ex": "Topik paragraf ini adalah sulitnya menyebut nama bau. Hidung manusia dibahas, tetapi tidak dibandingkan dengan hewan (iii).", "ev": "this powerful sense is one that we find very hard to talk about" },
+            { "q": "Paragraph F", "key": "v", "ex": "Hotel dan supermarket memakai bau untuk menarik dan memengaruhi pelanggan.", "ev": "Businesses understood the power of smell long ago." },
+            { "q": "Paragraph G", "key": "ix", "ex": "Paragraf ini membahas bau yang menyenangkan penghuni panti dan perasaan orang yang kehilangan penciuman.", "ev": "it can give people a happy half hour ... those who have lost their sense of smell after an illness" }
+          ]
+        },
+        {
+          "type": "YES_NO_NOT_GIVEN",
+          "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+          "items": [
+            { "q": "Memories caused by smells should be trusted more than other memories.", "key": "NO", "ex": "Penulis menegaskan kita tidak boleh lebih memercayai ingatan hanya karena dipicu oleh bau.", "ev": "we should not trust it more just because a smell brought it back" },
+            { "q": "English speakers have trouble naming smells because the human nose is weak.", "key": "NO", "ex": "Penulis menolak penjelasan itu; menurutnya masalahnya ada pada kebiasaan, bukan hidung.", "ev": "I do not find this convincing. ... the problem is not in our noses but in our habits" },
+            { "q": "Children should be taught words for smells at school.", "key": "NOT GIVEN", "ex": "Penulis menyebut kebiasaan sebagai sumber masalah, tetapi tidak menyarankan apa pun tentang pelajaran di sekolah.", "ev": "This suggests that the problem is not in our noses but in our habits." },
+            { "q": "Companies ought to tell people when they use smells to influence them.", "key": "YES", "ex": "Penulis percaya perusahaan yang memakai bau harus mengatakannya secara terbuka.", "ev": "I believe that companies which use smell in this way should say so openly" }
+          ]
+        },
+        {
+          "type": "SUMMARY_COMPLETION",
+          "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+          "heading": "Smell in care homes and after illness",
+          "limit": 1,
+          "items": [
+            { "q": "Some care homes keep boxes of things with a strong smell, for example spices, cut grass and ____.", "key": "soap", "ex": "Tiga contoh isi kotak adalah sabun, rempah, dan rumput potong.", "ev": "such as soap, spices or cut grass" },
+            { "q": "These boxes can encourage quiet residents to speak about their ____.", "key": "childhood", "ex": "Penghuni yang biasanya diam mulai bercerita tentang masa kecil mereka.", "ev": "sometimes begin to talk about their childhood" },
+            { "q": "People who can no longer smell often complain that their food has no ____.", "key": "flavour", "alt": ["flavor"], "ex": "Banyak dari mereka mengatakan makanan kehilangan rasanya.", "ev": "Many of them say that food has lost its flavour" }
+          ]
+        }
+      ]
+    }
+  ],
+  "writing": {
+    "task1": {
+      "title": "How people travel to work in three cities",
+      "prompt": "The bar chart below shows the main forms of transport used by people travelling to work in three cities in 2024.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+      "visual": {
+        "type": "bar",
+        "title": "Main form of transport to work in three cities, 2024",
+        "unit": "% of workers",
+        "categories": ["Car", "Bus", "Train", "Bicycle", "Walking"],
+        "series": [
+          { "name": "Northam", "values": [58, 18, 10, 4, 10] },
+          { "name": "Eastvale", "values": [25, 20, 38, 7, 10] },
+          { "name": "Port Lindon", "values": [22, 15, 12, 34, 17] }
+        ]
+      },
+      "sampleAnswer": "The bar chart compares how workers in three cities, Northam, Eastvale and Port Lindon, travelled to their jobs in 2024.\n\nOverall, each city had a different favourite form of transport. The car was by far the most common choice in Northam, whereas the train came first in Eastvale and the bicycle was the most popular in Port Lindon.\n\nIn Northam, 58% of workers drove to work, which was more than double the figure for either of the other cities (25% in Eastvale and 22% in Port Lindon). By contrast, only 4% of people there cycled. In Port Lindon, however, just over a third of workers (34%) used a bicycle, compared with 7% in Eastvale.\n\nThe train was used by 38% of workers in Eastvale, but by only 10% in Northam and 12% in Port Lindon. The differences in bus travel were much smaller, with figures between 15% and 20% in all three cities. Finally, walking was equally common in Northam and Eastvale, at 10%, while the proportion in Port Lindon was somewhat higher, at 17%.",
+      "sampleNotes": "Task Achievement: ada overview yang jelas (pilihan utama tiap kota berbeda) dan angka penting dilaporkan dengan tepat. Coherence and Cohesion: paragraf disusun per kelompok moda dengan penghubung seperti 'By contrast' dan 'whereas'. Lexical Resource: variasi 'proportion', 'more than double', 'just over a third'. Grammatical Range and Accuracy: kalimat perbandingan dan klausa relatif dipakai dengan rapi dalam bentuk lampau."
+    },
+    "task2": {
+      "title": "The growth of tourism",
+      "essayType": "Positive or negative development",
+      "prompt": "In many parts of the world, the number of tourists has increased greatly in recent years.\n\nDo you think this is a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+      "sampleAnswer": "More people are travelling for pleasure than in the past, and some towns now receive more visitors than they have residents. Although this growth causes real problems, I believe that it is a positive development as long as it is managed with care.\n\nThe most obvious benefit is economic. Tourists spend money in hotels, restaurants, shops and taxis, and this creates jobs for people with many different levels of education. In my country, for example, some fishing villages were losing their young people because there was little work. After small guest houses opened there, many of them were able to stay near their families. The taxes that tourism brings can also pay for better roads and hospitals, which are useful to everybody.\n\nIn addition, tourism helps people to understand each other. Visitors who stay with a local family or join a cooking class often go home with fewer false ideas about the country. At the same time, local communities may become prouder of their traditions when they see that others are interested in them. Traditional dances and crafts have survived in some places partly because visitors want to see them.\n\nIt is true that too many tourists can harm a place. Beaches become dirty, streets are crowded, and rents may rise so much that local people have to move away. However, these problems are mostly the result of poor planning. Governments can limit the number of visitors to popular sites, limit holiday apartments and encourage people to travel outside the busiest months. Where this is done, residents can enjoy the advantages without losing their normal lives.\n\nIn conclusion, the growth of tourism brings jobs and better understanding between people. Its negative effects are serious, but they can be controlled, so I consider it to be a positive trend overall.",
+      "sampleNotes": "Task Response: posisi jelas sejak pembukaan (positif dengan syarat) dan konsisten sampai kesimpulan, termasuk tanggapan terhadap sisi negatif. Coherence and Cohesion: satu gagasan utama per paragraf dengan penanda 'In addition' dan 'It is true that'. Lexical Resource: kolokasi topik seperti 'create jobs', 'rents may rise', 'popular sites'. Grammatical Range and Accuracy: gabungan kalimat kompleks, klausa syarat, dan pasif yang akurat."
+    }
+  },
+  "speaking": {
+    "part1": {
+      "topics": [
+        { "topic": "Your home town", "questions": ["Where is your home town?", "What do you like most about it?", "Has it changed much since you were a child?", "Would you like to live there in the future?"] },
+        { "topic": "Colours", "questions": ["What is your favourite colour?", "What colours do you usually wear?", "Did you like the same colours when you were a child?", "What colour would you choose for the walls of your bedroom?"] },
+        { "topic": "Furniture", "questions": ["Do you have a favourite piece of furniture at home?", "Do you prefer modern or old furniture?", "Who usually chooses the furniture in your family?", "Have you ever built or repaired a piece of furniture?"] }
+      ],
+      "modelAnswer": "What do you like most about your home town? — I'd say the river. There's a path along it, and in the evening everybody goes there to walk or eat snacks. It's nothing special, but it's friendly.\n\nWhat colours do you usually wear? — Mostly dark blue and grey, because they're easy to match and I don't like thinking about clothes in the morning. But I've got one bright yellow jacket that I love.\n\nHave you ever built or repaired a piece of furniture? — Yes, once. I put together a bookcase that came in a box. It took me about three hours, and one of the shelves is still a bit crooked, but it holds my books!"
+    },
+    "part2": {
+      "promptText": "Describe a building that you like.",
+      "points": ["where the building is", "what it looks like", "what it is used for", "and explain why you like it"],
+      "modelAnswer": "I'd like to talk about the old railway station in my home town. It's right in the centre, opposite the main market, so almost everyone in the town knows it and uses it as a meeting point.\n\nIt was built about a hundred years ago, and it's not very big. It's painted white, with a red roof and tall windows with wooden frames. The thing you notice first is a round clock above the entrance. Inside, there's a high ceiling and a floor with black and white tiles, and because of that it always feels cool, even when it's really hot outside.\n\nIt's still used as a station, although there are only about six or seven trains a day now. A few years ago, they repaired the part that used to be an office, and they turned it into a little café. There are old photographs on the walls, showing the station when the first trains arrived. So nowadays people go there even when they aren't travelling anywhere.\n\nI think I like it for two reasons. First, it's got a lot of memories for me. When I was small, my uncle lived in another city, and we used to wait for him on the platform every New Year. I can still remember how excited I was when I heard the train coming. And second, I like the fact that they didn't pull it down. A lot of old buildings in my town have been replaced by shopping centres that all look the same. The station is different. It has its own character, and when I see that clock from the bus, I know that I'm home. So yes, it isn't famous, and tourists probably wouldn't notice it, but it's my favourite building."
+    },
+    "part3": {
+      "topic": "Buildings and architecture",
+      "questions": ["What kinds of old buildings are important in your country?", "Should governments spend money on protecting old buildings?", "Why do many modern cities look similar to each other?", "Is it better to live in a flat or in a house?", "How can the design of a building affect the way people feel?", "What do you think homes will be like in fifty years?"],
+      "modelAnswer": "Should governments spend money on protecting old buildings? — I think so, yes, but not on every old building. Some of them are really part of a country's history, and once they're gone, you can't get them back. They also attract visitors, so the money may come back in the end. But if a building is just old and dangerous and nobody uses it, it might be better to spend the money on schools or housing.\n\nHow can the design of a building affect the way people feel? — Quite a lot, I'd say. For example, if an office has big windows and some plants, people probably feel more relaxed than in a dark room with no fresh air. I noticed this at my old school. The library had lots of natural light, and students liked staying there. The classrooms were small and grey, and everyone wanted to leave as soon as possible."
+    }
+  }
+}

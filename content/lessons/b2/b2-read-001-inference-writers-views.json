@@ -231,6 +231,56 @@
       "explanation": "Penulis berpendapat tentang pemotongan jam buka dan prioritas malam hari kerja, tetapi tidak menyatakan pendapat tentang hari Minggu.",
       "topics": ["society-culture", "everyday-services"],
       "estimatedSeconds": 45
+    },
+    {
+      "code": "B2-READ-001-Q8",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer shares hotel owners' concern about the effect of the tax on visitor numbers.",
+        "context": "The Tourist Tax\n\nSeveral coastal towns now charge visitors a small daily tax. Hotel owners insist that this will drive tourists away, yet there is little sign of it: bookings in the first town to adopt the tax have held steady for three years. What does trouble me is the way the money is spent. In most towns it simply disappears into the general budget, so residents see no benefit from the crowds they have to put up with. If councils set the income aside for beaches, paths and public toilets, opposition to the tax among local people would probably fade.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "NO",
+      "explanation": "Kekhawatiran itu milik hotel owners. Penulis membantahnya dengan 'yet there is little sign of it' dan data pemesanan yang stabil → NO. YES menjebak karena penulis juga punya keluhan, tetapi tentang penggunaan uangnya, bukan jumlah wisatawan.",
+      "evidence": "'yet there is little sign of it: bookings in the first town to adopt the tax have held steady for three years'",
+      "topics": ["travel-tourism", "economy-business"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B2-READ-001-Q9",
+      "type": "YES_NO_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The writer is dissatisfied with how most towns use the money from the tax.",
+        "context": "The Tourist Tax\n\nSeveral coastal towns now charge visitors a small daily tax. Hotel owners insist that this will drive tourists away, yet there is little sign of it: bookings in the first town to adopt the tax have held steady for three years. What does trouble me is the way the money is spent. In most towns it simply disappears into the general budget, so residents see no benefit from the crowds they have to put up with. If councils set the income aside for beaches, paths and public toilets, opposition to the tax among local people would probably fade.",
+        "instructions": "Tulis YES, NO, atau NOT GIVEN."
+      },
+      "answerKey": "YES",
+      "explanation": "'What does trouble me is the way the money is spent' menyatakan sikap penulis secara langsung, dan 'in most towns it simply disappears into the general budget' menjelaskan alasannya. 'Trouble me' = 'dissatisfied'.",
+      "evidence": "'What does trouble me is the way the money is spent.'",
+      "topics": ["travel-tourism", "government-law"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "B2-READ-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "What can be inferred about local people in these towns?",
+        "context": "The Tourist Tax\n\nSeveral coastal towns now charge visitors a small daily tax. Hotel owners insist that this will drive tourists away, yet there is little sign of it: bookings in the first town to adopt the tax have held steady for three years. What does trouble me is the way the money is spent. In most towns it simply disappears into the general budget, so residents see no benefit from the crowds they have to put up with. If councils set the income aside for beaches, paths and public toilets, opposition to the tax among local people would probably fade."
+      },
+      "options": [
+        { "id": "A", "text": "Some of them currently object to the tax." },
+        { "id": "B", "text": "Most of them would like fewer hotels." },
+        { "id": "C", "text": "They have to pay the tax as well." },
+        { "id": "D", "text": "They already use better beaches and paths." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Opposition to the tax among local people would probably fade' hanya masuk akal jika saat ini memang ada warga yang menolak → A. B tidak dibahas, dan C tidak didukung karena tax dikenakan pada visitors. D bertentangan dengan 'residents see no benefit'.",
+      "evidence": "'opposition to the tax among local people would probably fade'",
+      "topics": ["travel-tourism", "society-culture"],
+      "estimatedSeconds": 80
     }
   ]
 }

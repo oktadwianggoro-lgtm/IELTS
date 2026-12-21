@@ -242,6 +242,57 @@
       "explanation": "Lesson menganjurkan jawaban sementara dan mengunci jawaban hanya setelah pembicara berpindah ke isi soal berikutnya.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "ENR-LIST-001-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 5,
+      "prompt": {
+        "text": "What do the students agree to do FIRST?",
+        "context": "Omar: Let's start by writing the questionnaire.\nLin: Shouldn't we check what's been published? Otherwise we'll ask things people already know.\nOmar: I suppose so. The library's closed till Thursday, though.\nLin: The database isn't. We can search it from home tonight.\nOmar: Fair enough. Questionnaire after that, then."
+      },
+      "options": [
+        { "id": "A", "text": "write the questionnaire" },
+        { "id": "B", "text": "visit the library" },
+        { "id": "C", "text": "interview other students" },
+        { "id": "D", "text": "search for published studies online" }
+      ],
+      "answerKey": "D",
+      "explanation": "'Fair enough. Questionnaire after that, then' menunjukkan Omar menerima usul Lin: mencari di database dulu. A adalah rencana awal yang kini menjadi langkah kedua. B gugur karena perpustakaan tutup, dan C tidak pernah disebut.",
+      "topics": ["education"],
+      "estimatedSeconds": 60
+    },
+    {
+      "code": "ENR-LIST-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Amount each person must pay the organiser: £____",
+        "context": "Organiser: It's forty-five pounds each, including the coach. Oh, hang on, that was with the museum ticket, and we've dropped the museum, so take off eight. Lunch isn't covered, by the way; you'll need about ten for that.",
+        "instructions": "Write A NUMBER."
+      },
+      "answerKey": "37",
+      "acceptedAnswers": [
+        "£37",
+        "thirty-seven",
+        "37 pounds"
+      ],
+      "explanation": "'Oh, hang on' menandai koreksi: 45 − 8 = 37. Angka 45 berlaku untuk rencana lama. Angka 10 untuk makan siang tidak dibayarkan ke organiser, jadi jangan ditambahkan.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "ENR-LIST-001-Q10",
+      "type": "TRUE_FALSE_NOT_GIVEN",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Statement: The lecturer still believes that the stones were a calendar.",
+        "context": "Lecturer: I used to tell my students, quite confidently, that the stones formed a calendar. The alignment looked too neat to be chance. Since then, soil analysis has shown that several of the stones were moved in the nineteenth century, so I'm afraid that idea has had to go."
+      },
+      "answerKey": "FALSE",
+      "explanation": "'I used to tell my students' menandai pendapat lama, dan 'that idea has had to go' berarti gagasan itu sudah ditinggalkan. Pernyataan memakai 'still believes', sehingga bertentangan dengan transkrip.",
+      "topics": ["science"],
+      "estimatedSeconds": 50
     }
   ]
 }

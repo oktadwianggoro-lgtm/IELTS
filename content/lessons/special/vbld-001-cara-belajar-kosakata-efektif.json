@@ -166,6 +166,7 @@
         "instructions": "Tulis satu kata (collocation yang tepat)."
       },
       "answerKey": "heavy",
+      "acceptedAnswers": ["torrential"],
       "explanation": "Collocation untuk hujan lebat adalah 'heavy rain', bukan 'big rain'.",
       "topics": ["environment"],
       "estimatedSeconds": 20
@@ -244,6 +245,49 @@
       "explanation": "Collocation yang umum: 'carry out research' atau 'do research'.",
       "topics": ["science"],
       "estimatedSeconds": 25
+    },
+    {
+      "code": "VBLD-001-Q8",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 2,
+      "prompt": {
+        "text": "Find and fix the error: \"The company did a decision to close two shops.\"",
+        "instructions": "Tulis kalimat yang sudah diperbaiki."
+      },
+      "answerKey": "The company made a decision to close two shops.",
+      "acceptedAnswers": ["The company decided to close two shops.", "The company took a decision to close two shops."],
+      "explanation": "Collocation yang benar adalah 'make a decision', dan bentuk lampaunya 'made a decision'. 'Did a decision' adalah terjemahan langsung dari 'melakukan keputusan'. Satu kata kerja 'decided' juga benar.",
+      "topics": ["economy-business"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "VBLD-001-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 4,
+      "prompt": {
+        "text": "The problem is getting worse, so leaders must act quickly and ____. (decide)",
+        "instructions": "Ubah kata dalam kurung ke bentuk yang tepat (satu kata)."
+      },
+      "answerKey": "decisively",
+      "explanation": "Kata ini menjelaskan verb 'act' dan sejajar dengan adverb 'quickly', jadi dibutuhkan adverb: 'decisively' (dengan tegas). 'Decision' adalah noun dan 'decisive' adalah adjective, jadi keduanya tidak bisa menjelaskan 'act'.",
+      "topics": ["academic-discussion"],
+      "estimatedSeconds": 40
+    },
+    {
+      "code": "VBLD-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which notebook entry will help you USE the word best?" },
+      "options": [
+        { "id": "A", "text": "opportunity = kesempatan" },
+        { "id": "B", "text": "opportunity, opportunity, opportunity" },
+        { "id": "C", "text": "opportunity: a long word with five syllables" },
+        { "id": "D", "text": "opportunity (n): have the opportunity to + verb. 'I had the opportunity to study in Japan.'" }
+      ],
+      "answerKey": "D",
+      "explanation": "D mencatat jenis kata, pola pemakaian, dan contoh kalimat, jadi Anda tahu cara memakainya. A hanya memberi arti, B hanya mengulang ejaan, dan C hanya memberi informasi pelafalan yang tidak menunjukkan cara pakai.",
+      "topics": ["education"],
+      "estimatedSeconds": 35
     }
   ]
 }

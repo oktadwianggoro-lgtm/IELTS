@@ -46,7 +46,7 @@
         "reason": "Dua kegiatan panjang yang berlangsung bersamaan diungkapkan dengan past continuous, dan past continuous WAJIB memakai was/were + V-ing. Penutur Indonesia sering menghilangkan 'was/were' karena bahasa Indonesia cukup memakai kata 'sedang'."
       }
     ],
-    "realWorldExample": "Saat bercerita kepada teman tentang liburan: 'Last month I went to Yogyakarta with my family. We were walking around Malioboro when it started to rain, so we ran into a small café. I have never tasted such good gudeg before!' — tiga tense bekerja sama dalam satu cerita pendek.",
+    "realWorldExample": "Saat bercerita kepada teman tentang liburan: 'Last month I went to Yogyakarta with my family. We were walking around Malioboro when it started to rain, so we ran into a small café. I have never tasted such good gudeg in my life!' — tiga tense bekerja sama dalam satu cerita pendek.",
     "ieltsExample": "Speaking Part 1 — Examiner: 'Have you ever travelled abroad?' Jawaban baik: 'Yes, I have. I went to Singapore in 2022 for a family holiday. Actually, I haven't been to any other country yet, but I'd love to visit Korea.' Perhatikan: pertanyaan dengan present perfect dijawab dengan 'Yes, I have', lalu detail waktunya memakai past simple.",
     "tables": [
       {
@@ -209,7 +209,7 @@
         "instructions": "Tulis bagian yang hilang saja (3 kata)."
       },
       "answerKey": "have never been",
-      "acceptedAnswers": ["'ve never been", "have never flown", "'ve never flown"],
+      "acceptedAnswers": ["'ve never been", "have never flown", "'ve never flown", "have never travelled", "have never traveled"],
       "explanation": "'Pertama kali' berarti sebelumnya belum pernah, dan kalimatnya tentang SEKARANG ('This is…') → present perfect dengan never: 'I have never been on a plane before.' 'Had never been' (past perfect) salah karena tidak ada titik waktu masa lalu sebagai acuan; 'never went' juga salah karena pengalaman sampai sekarang memakai present perfect.",
       "topics": ["travel-tourism"],
       "estimatedSeconds": 40
@@ -239,6 +239,53 @@
       "explanation": "Pertanyaan present perfect dijawab singkat dengan auxiliary yang sama: 'Yes, I have.' Bukan 'Yes, I did' atau 'Yes, I was'.",
       "topics": ["society-culture"],
       "estimatedSeconds": 15
+    },
+    {
+      "code": "A2-GRAM-001-Q8",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "I ____ (lose) my phone yesterday while I ____ (run) for the bus.",
+        "instructions": "Tulis kedua bentuk kata kerja, dipisahkan koma (mis. 'saw, was eating')."
+      },
+      "answerKey": "lost, was running",
+      "acceptedAnswers": ["lost,was running", "lost was running", "lost and was running", "lost / was running"],
+      "explanation": "Kehilangan ponsel adalah kejadian singkat yang selesai kemarin → past simple 'lost'. Berlari adalah kegiatan latar yang sedang berlangsung ('while') → past continuous 'was running'. 'Have lost' salah karena ada 'yesterday'.",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-GRAM-001-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using 'yet': \"The guests are still on their way.\" → \"The guests ____ yet.\"",
+        "instructions": "Pakai kata kerja 'arrive' dalam bentuk negatif. Tulis bagian yang hilang saja."
+      },
+      "answerKey": "haven't arrived",
+      "acceptedAnswers": ["have not arrived"],
+      "explanation": "Tamu masih di jalan, artinya sampai sekarang mereka belum tiba → present perfect negatif + yet: 'haven't arrived yet'. Subjek jamak (guests) memakai 'have', bukan 'has'. 'Didn't arrive' berarti kejadiannya sudah selesai di masa lalu, padahal mereka masih akan datang.",
+      "topics": ["society-culture"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A2-GRAM-001-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Read the sentence. What does it mean?",
+        "context": "\"When the teacher came in, the students were opening their books.\""
+      },
+      "options": [
+        { "id": "A", "text": "The students were in the middle of opening their books when the teacher arrived." },
+        { "id": "B", "text": "The students started to open their books after the teacher arrived." },
+        { "id": "C", "text": "The students finished opening their books before the teacher arrived." },
+        { "id": "D", "text": "The students did not open their books." }
+      ],
+      "answerKey": "A",
+      "explanation": "'Were opening' (past continuous) berarti kegiatan itu sudah berlangsung ketika guru masuk, jadi A benar. B akan ditulis 'When the teacher came in, the students opened their books' (dua kejadian berurutan). C dan D salah karena kegiatannya belum selesai dan memang terjadi.",
+      "topics": ["education"],
+      "estimatedSeconds": 50
     }
   ]
 }

@@ -269,6 +269,53 @@
       "explanation": "'Yesterday' → past simple: buy → bought. 'Furniture' uncountable, jadi tanpa -s.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 35
+    },
+    {
+      "code": "A1-GRAM-002-Q9",
+      "type": "GAP_FILL",
+      "difficulty": 3,
+      "prompt": {
+        "text": "How ____ luggage did you bring?",
+        "instructions": "Isi dengan 'much' atau 'many'.",
+        "context": "A: \"How ____ luggage did you bring?\" B: \"Not a lot. Just one small bag and a jacket.\""
+      },
+      "answerKey": "much",
+      "explanation": "'Luggage' adalah uncountable (tidak ada 'luggages'), jadi memakai 'how much'. 'Many' hanya cocok untuk benda yang bisa dihitung, misalnya 'How many bags did you bring?'",
+      "topics": ["travel-tourism"],
+      "estimatedSeconds": 30
+    },
+    {
+      "code": "A1-GRAM-002-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Write the question for this answer: \"Dewi bought her laptop in Singapore.\"",
+        "instructions": "Tanyakan TEMPATNYA. Tulis satu pertanyaan lengkap, mulai dengan 'Where'."
+      },
+      "answerKey": "Where did Dewi buy her laptop?",
+      "acceptedAnswers": ["Where did she buy her laptop?", "Where did Dewi buy the laptop?", "Where did she buy the laptop?", "Where did Dewi buy it?", "Where did she buy it?"],
+      "explanation": "Pertanyaan past simple: kata tanya + did + subjek + kata kerja dasar. Karena 'did' sudah menandakan masa lalu, 'bought' kembali menjadi 'buy'. 'Where did Dewi bought…' dan 'Where Dewi bought…' keduanya salah.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-GRAM-002-Q11",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Choose the words that complete the text in the correct order.",
+        "context": "Yesterday we ____ to the market at six. It was very quiet because there were only ____ customers, but the farmers ____ a lot of fresh fruit."
+      },
+      "options": [
+        { "id": "A", "text": "went / a few / had" },
+        { "id": "B", "text": "went / a little / had" },
+        { "id": "C", "text": "go / a few / have" },
+        { "id": "D", "text": "goed / a few / had" }
+      ],
+      "answerKey": "A",
+      "explanation": "'Yesterday' menuntut past simple: went dan had. 'Customers' bisa dihitung, jadi memakai 'a few'. B salah karena 'a little' hanya untuk uncountable, C memakai present tense, dan D salah karena bentuk 'goed' tidak ada.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 45
     }
   ]
 }

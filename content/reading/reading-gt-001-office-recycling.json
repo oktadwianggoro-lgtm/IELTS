@@ -96,7 +96,7 @@
         "instructions": "Jawab TIDAK LEBIH DARI TIGA KATA."
       },
       "answerKey": "Priya Shah",
-      "acceptedAnswers": ["the Office Manager", "Office Manager", "Priya Shah Office Manager"],
+      "acceptedAnswers": ["the Office Manager", "Office Manager"],
       "explanation": "Paragraf E: \"contact the Office Manager, Priya Shah, at extension 204.\"",
       "evidence": "Paragraf E: \"Staff who have questions about the new policy should contact the Office Manager, Priya Shah.\"",
       "topics": ["workplace"],

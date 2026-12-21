@@ -253,6 +253,66 @@
       "explanation": "Matching features TIDAK mengikuti urutan teks; yang berurutan adalah matching sentence endings.",
       "topics": ["test-strategy"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "B2-READ-002-Q8",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which researcher describes an unwanted social effect of urban trees?",
+        "context": "Trees in the City\n\nPlanting trees in cities is widely recommended, but researchers have reached rather different conclusions about it. Ecologist Lena Hartmann surveyed 40 streets and reported that those with mature trees were up to four degrees cooler in summer than streets without any. Economist Paulo Reyes examined house sales in the same city. Homes near trees sold for more, he found, and this pushed some poorer families out of the area. Engineer Mei Tanaka has looked below the ground. Her measurements show that roots damage pavements mainly where the soil is too compacted for them to grow downwards. She therefore argues that cities should prepare the soil properly instead of choosing smaller species.",
+        "instructions": "Choose A, B, or C."
+      },
+      "options": [
+        { "id": "A", "text": "Lena Hartmann" },
+        { "id": "B", "text": "Paulo Reyes" },
+        { "id": "C", "text": "Mei Tanaka" }
+      ],
+      "answerKey": "B",
+      "explanation": "Reyes menemukan rumah di dekat pohon lebih mahal sehingga 'pushed some poorer families out of the area' → dampak sosial yang tidak diinginkan. Tanaka juga menyebut dampak negatif, tetapi pada trotoar (fisik), bukan pada masyarakat.",
+      "evidence": "'this pushed some poorer families out of the area'",
+      "topics": ["cities-housing", "environment"],
+      "estimatedSeconds": 65
+    },
+    {
+      "code": "B2-READ-002-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Complete the sentence: \"According to Tanaka, tree roots usually harm pavements when…\"",
+        "context": "Trees in the City\n\nPlanting trees in cities is widely recommended, but researchers have reached rather different conclusions about it. Ecologist Lena Hartmann surveyed 40 streets and reported that those with mature trees were up to four degrees cooler in summer than streets without any. Economist Paulo Reyes examined house sales in the same city. Homes near trees sold for more, he found, and this pushed some poorer families out of the area. Engineer Mei Tanaka has looked below the ground. Her measurements show that roots damage pavements mainly where the soil is too compacted for them to grow downwards. She therefore argues that cities should prepare the soil properly instead of choosing smaller species."
+      },
+      "options": [
+        { "id": "A", "text": "smaller species are planted." },
+        { "id": "B", "text": "summers become too hot." },
+        { "id": "C", "text": "there are too many trees in one street." },
+        { "id": "D", "text": "they are unable to grow deeper into the soil." }
+      ],
+      "answerKey": "D",
+      "explanation": "'Too compacted for them to grow downwards' = 'unable to grow deeper into the soil'. A memakai kata dari teks, tetapi Tanaka hanya menolak solusi memilih spesies kecil. B berasal dari topik Hartmann (suhu), dan C tidak disebut.",
+      "evidence": "'roots damage pavements mainly where the soil is too compacted for them to grow downwards'",
+      "topics": ["cities-housing", "science"],
+      "estimatedSeconds": 70
+    },
+    {
+      "code": "B2-READ-002-Q10",
+      "type": "MATCHING",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which researcher recommends a change in the way cities carry out planting?",
+        "context": "Trees in the City\n\nPlanting trees in cities is widely recommended, but researchers have reached rather different conclusions about it. Ecologist Lena Hartmann surveyed 40 streets and reported that those with mature trees were up to four degrees cooler in summer than streets without any. Economist Paulo Reyes examined house sales in the same city. Homes near trees sold for more, he found, and this pushed some poorer families out of the area. Engineer Mei Tanaka has looked below the ground. Her measurements show that roots damage pavements mainly where the soil is too compacted for them to grow downwards. She therefore argues that cities should prepare the soil properly instead of choosing smaller species.",
+        "instructions": "Choose A, B, or C."
+      },
+      "options": [
+        { "id": "A", "text": "Lena Hartmann" },
+        { "id": "B", "text": "Paulo Reyes" },
+        { "id": "C", "text": "Mei Tanaka" }
+      ],
+      "answerKey": "C",
+      "explanation": "'She therefore argues that cities should prepare the soil properly' adalah rekomendasi ('should'). 'She' merujuk ke Tanaka, jadi kata ganti harus dilacak. Hartmann dan Reyes hanya melaporkan temuan tanpa memberi saran.",
+      "evidence": "'She therefore argues that cities should prepare the soil properly instead of choosing smaller species.'",
+      "topics": ["cities-housing", "environment"],
+      "estimatedSeconds": 60
     }
   ]
 }

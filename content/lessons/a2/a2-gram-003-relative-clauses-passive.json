@@ -178,7 +178,7 @@
         "instructions": "Tulis kalimat yang sudah diperbaiki."
       },
       "answerKey": "The laptop which I bought last year is very fast.",
-      "acceptedAnswers": ["The laptop which I bought last year is very fast", "The laptop that I bought last year is very fast.", "The laptop I bought last year is very fast."],
+      "acceptedAnswers": ["The laptop which I bought last year is very fast", "The laptop that I bought last year is very fast.", "The laptop I bought last year is very fast.", "The laptop, which I bought last year, is very fast."],
       "explanation": "'Which' sudah menggantikan 'the laptop', jadi 'it' tidak boleh diulang.",
       "topics": ["technology"],
       "estimatedSeconds": 30
@@ -242,6 +242,51 @@
       "explanation": "Kalimat aktif diubah ke passive tanpa mengubah pelaku: objek (the station) menjadi subjek, ditambah was + V3 + by + pelaku. A dan D membuat stasiun menjadi pelaku (maknanya mustahil), sedangkan C membalik siapa merancang siapa.",
       "topics": ["cities-housing"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "A2-GRAM-003-Q8",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Join the two sentences using 'who': \"The woman is a lawyer. She lives next door.\"",
+        "instructions": "Mulai dengan 'The woman who'. Tulis satu kalimat lengkap."
+      },
+      "answerKey": "The woman who lives next door is a lawyer.",
+      "explanation": "'Who' menggantikan 'she', dan relative clause diletakkan langsung setelah kata benda yang dijelaskan (the woman). 'The woman who she lives next door…' salah karena 'she' diulang, padahal 'who' sudah menjadi subjek.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 55
+    },
+    {
+      "code": "A2-GRAM-003-Q9",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite in the passive: \"They repaired the roads last month.\" → \"The roads ____ last month.\"",
+        "instructions": "Tulis 2 kata yang hilang."
+      },
+      "answerKey": "were repaired",
+      "explanation": "'Repaired' + 'last month' = past simple, jadi past passive: was/were + V3. Subjek baru 'the roads' jamak → 'were repaired'. 'Was repaired' salah karena subjeknya jamak, dan 'are repaired' salah waktu.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A2-GRAM-003-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Which statement is correct?",
+        "context": "The old post office, where letters were sorted by hand, was turned into a café in 2015."
+      },
+      "options": [
+        { "id": "A", "text": "A café was turned into a post office in 2015." },
+        { "id": "B", "text": "The post office was opened in 2015." },
+        { "id": "C", "text": "Letters are sorted in the café today." },
+        { "id": "D", "text": "In the past, people sorted letters in this building." }
+      ],
+      "answerKey": "D",
+      "explanation": "'Where letters were sorted by hand' berarti dahulu orang menyortir surat di gedung itu, jadi D benar (pasif diubah menjadi aktif). A membalik arah perubahan, B salah karena 2015 adalah tahun gedung itu MENJADI café, bukan tahun kantor pos dibuka, dan C salah karena penyortiran terjadi di masa lalu.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 60
     }
   ]
 }

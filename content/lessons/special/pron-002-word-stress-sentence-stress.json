@@ -150,7 +150,7 @@
         { "id": "A", "text": "INcrease" },
         { "id": "B", "text": "inCREASE" },
         { "id": "C", "text": "IN-CREASE (equal stress)" },
-        { "id": "D", "text": "increASE" }
+        { "id": "D", "text": "in-crease (no stressed syllable)" }
       ],
       "answerKey": "B",
       "explanation": "Sebagai verb, 'increase' ditekan di suku kedua: inCREASE.",
@@ -231,6 +231,55 @@
       "explanation": "Keduanya berakhiran -ity dan ditekan tepat sebelum akhiran: uni-VER-sity, com-MU-nity.",
       "topics": ["pronunciation"],
       "estimatedSeconds": 30
+    },
+    {
+      "code": "PRON-002-Q8",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "In which sentence is 'record' stressed on the FIRST syllable?" },
+      "options": [
+        { "id": "A", "text": "Please record your answer." },
+        { "id": "B", "text": "They want to record a song." },
+        { "id": "C", "text": "She broke the world record." },
+        { "id": "D", "text": "We record every meeting." }
+      ],
+      "answerKey": "C",
+      "explanation": "Di C, 'record' adalah noun ('the world record'), jadi tekanannya di depan: REcord. Di A, B, dan D, 'record' adalah verb (merekam/mencatat), jadi dibaca reCORD.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "PRON-002-Q9",
+      "type": "SHORT_ANSWER",
+      "difficulty": 3,
+      "prompt": {
+        "text": "The word 'electricity' has five syllables: e - lec - tri - ci - ty. Which syllable has the main stress?",
+        "instructions": "Tulis angkanya saja: 1, 2, 3, 4, atau 5."
+      },
+      "answerKey": "3",
+      "acceptedAnswers": ["third", "3rd", "three"],
+      "explanation": "Akhiran -ity menarik tekanan utama ke suku kata tepat sebelumnya: e-lec-TRI-ci-ty. Walaupun 'electric' ditekan di suku kedua (e-LEC-tric), tekanannya berpindah setelah mendapat akhiran -ity.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
+    },
+    {
+      "code": "PRON-002-Q10",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Which reply has the most natural stress?",
+        "context": "Your friend asks: 'Did you buy the red shirt?' In fact, you bought the blue one."
+      },
+      "options": [
+        { "id": "A", "text": "No, I BOUGHT the blue one." },
+        { "id": "B", "text": "No, I bought THE blue one." },
+        { "id": "C", "text": "No, I bought the blue ONE." },
+        { "id": "D", "text": "No, I bought the BLUE one." }
+      ],
+      "answerKey": "D",
+      "explanation": "Informasi yang dikoreksi adalah warnanya (red vs blue), jadi 'BLUE' yang ditekan (contrastive stress). A menekankan tindakan membeli, padahal itu tidak dipertanyakan. B dan C menekan kata yang tidak membawa informasi baru.",
+      "topics": ["pronunciation"],
+      "estimatedSeconds": 35
     }
   ]
 }

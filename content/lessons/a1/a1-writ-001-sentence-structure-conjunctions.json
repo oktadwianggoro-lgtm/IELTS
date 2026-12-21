@@ -189,7 +189,7 @@
       "difficulty": 2,
       "prompt": {
         "text": "I missed the bus, ____ I was late for class.",
-        "instructions": "Isi dengan satu konjungsi: and, but, or, because, so."
+        "instructions": "Isi dengan satu konjungsi yang paling jelas menunjukkan hubungan sebab-akibat: and, but, or, because, so."
       },
       "answerKey": "so",
       "explanation": "Terlambat masuk kelas adalah akibat dari ketinggalan bus, jadi memakai 'so'. 'Because' membalik logikanya (terlambat bukan sebab ketinggalan bus), dan 'and' hanya menambah informasi tanpa menunjukkan hubungan sebab-akibat.",
@@ -224,8 +224,8 @@
         "instructions": "Tulis satu kalimat lengkap."
       },
       "answerKey": "I like my school because the teachers are friendly.",
-      "acceptedAnswers": ["I like my school because the teachers are friendly"],
-      "explanation": "Alasan (the teachers are friendly) diletakkan setelah 'because', dan kalimat utama tetap di depan.",
+      "acceptedAnswers": ["I like my school because the teachers are friendly", "Because the teachers are friendly, I like my school."],
+      "explanation": "Alasan (the teachers are friendly) diletakkan setelah 'because', dan kalimat utama tetap di depan. Urutan terbalik juga benar jika memakai koma: 'Because the teachers are friendly, I like my school.'",
       "topics": ["education"],
       "estimatedSeconds": 30
     },
@@ -258,6 +258,50 @@
       "explanation": "Kalimat butuh subjek ('it') dan kata kerja ('is'). Opsi lain kehilangan salah satunya.",
       "topics": ["personal-information"],
       "estimatedSeconds": 20
+    },
+    {
+      "code": "A1-WRIT-001-Q9",
+      "type": "MULTIPLE_CHOICE",
+      "difficulty": 3,
+      "prompt": { "text": "Which is a complete and correct sentence?" },
+      "options": [
+        { "id": "A", "text": "The shop was closed, so we went home." },
+        { "id": "B", "text": "Because the shop was closed." },
+        { "id": "C", "text": "Because the shop was closed, so we went home." },
+        { "id": "D", "text": "We went home because was closed." }
+      ],
+      "answerKey": "A",
+      "explanation": "A punya dua klausa lengkap yang dihubungkan 'so' (sebab → akibat). B hanya anak kalimat dengan 'because', tanpa kalimat utama. C memakai 'because' dan 'so' sekaligus, dan D kehilangan subjek ('it') sebelum 'was closed'.",
+      "topics": ["everyday-services"],
+      "estimatedSeconds": 45
+    },
+    {
+      "code": "A1-WRIT-001-Q10",
+      "type": "SENTENCE_TRANSFORMATION",
+      "difficulty": 3,
+      "prompt": {
+        "text": "Rewrite using 'so': \"I stayed at home because it was raining.\"",
+        "instructions": "Mulai dengan 'It was raining'. Tulis satu kalimat lengkap."
+      },
+      "answerKey": "It was raining, so I stayed at home.",
+      "acceptedAnswers": ["It was raining so I stayed at home.", "It was raining, so I stayed home.", "It was raining so I stayed home."],
+      "explanation": "'Because' diikuti sebab, sedangkan 'so' diikuti akibat. Jadi sebabnya (it was raining) ditulis dulu, lalu 'so' + akibatnya (I stayed at home). Makna kedua kalimat sama, hanya arah logikanya dibalik.",
+      "topics": ["personal-information"],
+      "estimatedSeconds": 50
+    },
+    {
+      "code": "A1-WRIT-001-Q11",
+      "type": "ERROR_CORRECTION",
+      "difficulty": 4,
+      "prompt": {
+        "text": "Find and fix the errors: \"My city very hot, but I like.\"",
+        "instructions": "Ada DUA kata yang hilang. Tulis kalimat lengkap yang sudah diperbaiki."
+      },
+      "answerKey": "My city is very hot, but I like it.",
+      "acceptedAnswers": ["My city is very hot but I like it."],
+      "explanation": "Klausa pertama tidak punya kata kerja, jadi tambahkan 'is'. Klausa kedua: 'like' membutuhkan object, jadi tambahkan 'it' (= my city). Kalimat 'I like' tanpa object tidak lengkap dalam bahasa Inggris.",
+      "topics": ["cities-housing"],
+      "estimatedSeconds": 50
     }
   ]
 }
