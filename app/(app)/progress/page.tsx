@@ -162,13 +162,13 @@ export default async function ProgressPage() {
             </p>
           ) : (
             <ol className="space-y-1 text-sm">
-              {leaderboard.map((entry, i) => (
+              {leaderboard.map((entry) => (
                 <li
-                  key={`${entry.alias}-${i}`}
+                  key={entry.rank}
                   className={`flex justify-between rounded px-2 py-1 ${entry.isCurrentUser ? "bg-brand-navy/10 font-medium" : ""}`}
                 >
                   <span>
-                    {i + 1}. {entry.alias}
+                    {entry.rank}. {entry.alias}
                     {entry.isCurrentUser ? (
                       <Badge className="ml-2" variant="outline">
                         {tr("Anda", "You")}

@@ -13,6 +13,12 @@ export function RegisterServiceWorker() {
       });
     };
 
+    // Hydration can finish after `load` has fired; waiting for it then would
+    // mean the service worker is never registered.
+    if (document.readyState === "complete") {
+      register();
+      return;
+    }
     window.addEventListener("load", register);
     return () => window.removeEventListener("load", register);
   }, []);

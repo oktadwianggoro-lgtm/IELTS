@@ -16,6 +16,8 @@ import {
 import { cn } from "@/lib/utils";
 import { countWords as wordCount } from "@/lib/content/word-count";
 import { useTr } from "@/lib/i18n/locale-provider";
+import { SaveNote } from "@/components/tryout/self-rating";
+import { useLatestSaver } from "@/components/tryout/use-latest-saver";
 
 type VisualData = { type: "table"; headers: string[]; rows: string[][] } | null;
 
@@ -45,6 +47,9 @@ export function WritingTaskWorkspace({
   revealedChecklist: string[] | null;
 }) {
   const tr = useTr();
+  const assessment = useLatestSaver((v: { id: string; items: Record<string, boolean> }) =>
+    updateSelfAssessmentAction(v.id, v.items).then(() => true),
+  );
   const [submission, setSubmission] = useState(initialSubmission);
   const [outline, setOutline] = useState(initialSubmission?.outline ?? "");
   const [body, setBody] = useState(initialSubmission?.body ?? "");
@@ -124,7 +129,7 @@ export function WritingTaskWorkspace({
     if (!submission) return;
     const next = { ...selfAssessment, [key]: checked };
     setSelfAssessment(next);
-    void updateSelfAssessmentAction(submission.id, next);
+    void assessment.save({ id: submission.id, items: next });
   }
 
   const wc = wordCount(body);
@@ -296,6 +301,7 @@ export function WritingTaskWorkspace({
                     <span>{item}</span>
                   </label>
                 ))}
+                <SaveNote status={assessment.status} />
                 <p className="text-muted-foreground text-xs">
                   {tr(
                     "Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.",

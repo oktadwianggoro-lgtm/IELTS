@@ -10,6 +10,7 @@ import {
   getNextRecommendedLesson,
 } from "@/lib/gamification/dashboard-data";
 import { getDashboardNotifications, maybeSendDailyReminder } from "@/lib/gamification/reminders";
+import { getLearningSummary } from "@/lib/gamification/summary";
 import { getTr } from "@/lib/i18n/get-tr";
 import { PEDAGOGICAL_LEVEL_LABEL } from "@/lib/content/labels";
 import type { PedagogicalLevel } from "@prisma/client";
@@ -53,7 +54,7 @@ export default async function DashboardPage() {
     longestStreakDays: streak.longestStreakDays,
   });
 
-  const [achievements, weeklyAccuracy, recentActivity, lastTestResult, nextLesson, notifications] =
+  const [achievements, weeklyAccuracy, recentActivity, lastTestResult, nextLesson, notifications, summary] =
     await Promise.all([
       getUserAchievements(sessionUser.id),
       getWeeklyAccuracy(sessionUser.id),
@@ -61,6 +62,7 @@ export default async function DashboardPage() {
       getLastTestResult(sessionUser.id),
       getNextRecommendedLesson(sessionUser.id),
       getDashboardNotifications(sessionUser.id, tr),
+      getLearningSummary(sessionUser.id),
     ]);
 
   // A reminder email must never take the dashboard down (SMTP outage,
@@ -103,6 +105,7 @@ export default async function DashboardPage() {
       diagnosticCompleted={diagnosticCount > 0}
       nextLesson={nextLesson}
       notifications={notifications}
+      summary={summary}
     />
   );
 }

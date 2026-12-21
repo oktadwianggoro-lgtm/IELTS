@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { MOCK_SOURCE } from "@/lib/content/pack-schema";
 import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/labels";
 import type { ReadingExamType } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -16,7 +17,7 @@ export default async function ReadingLabPage() {
   const { tr } = await getTr();
 
   const passages = await prisma.readingPassage.findMany({
-    where: { reviewStatus: "PUBLISHED" },
+    where: { reviewStatus: "PUBLISHED", sourceType: { not: MOCK_SOURCE } },
     orderBy: [{ examType: "asc" }, { title: "asc" }],
     include: { _count: { select: { questions: { where: { reviewStatus: "PUBLISHED" } } } } },
   });

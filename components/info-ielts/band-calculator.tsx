@@ -4,7 +4,8 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { calculateOverallBand } from "@/lib/scoring/overall-band";
+import { interpretBands, type BandInterpretation, type SkillKey } from "@/lib/scoring/interpret-bands";
+import { BAND_SCALE } from "@/lib/scoring/band-examples";
 import { useTr } from "@/lib/i18n/locale-provider";
 
 const BAND_OPTIONS = Array.from({ length: 19 }, (_, i) => (i * 0.5).toFixed(1));
@@ -15,8 +16,6 @@ const SKILLS = [
   { key: "writing", label: "Writing" },
   { key: "speaking", label: "Speaking" },
 ] as const;
-
-type SkillKey = (typeof SKILLS)[number]["key"];
 
 /**
  * Pure client-side calculation — `calculateOverallBand()` has no "server
@@ -34,7 +33,7 @@ export function BandCalculator() {
     writing: "6.0",
     speaking: "6.0",
   });
-  const [result, setResult] = useState<number | null>(null);
+  const [result, setResult] = useState<BandInterpretation | null>(null);
 
   function update(key: SkillKey, value: string | null) {
     if (!value) return;
@@ -43,14 +42,19 @@ export function BandCalculator() {
   }
 
   function handleCalculate() {
-    const overall = calculateOverallBand([
-      Number(bands.listening),
-      Number(bands.reading),
-      Number(bands.writing),
-      Number(bands.speaking),
-    ]);
-    setResult(overall);
+    setResult(
+      interpretBands({
+        listening: Number(bands.listening),
+        reading: Number(bands.reading),
+        writing: Number(bands.writing),
+        speaking: Number(bands.speaking),
+      }),
+    );
   }
+
+  const level = result ? BAND_SCALE.find((b) => b.band === Math.floor(result.overall)) : null;
+  const names = (keys: SkillKey[]) =>
+    keys.map((k) => SKILLS.find((x) => x.key === k)!.label).join(", ");
 
   return (
     <div className="space-y-4">
@@ -77,12 +81,33 @@ export function BandCalculator() {
         {tr("Hitung Overall Band", "Calculate Overall Band")}
       </Button>
       {result !== null ? (
-        <p className="text-sm">
-          {tr("Estimasi overall band:", "Estimated overall band:")}{" "}
-          <span className="text-lg font-semibold" data-testid="band-calculator-result">
-            {result}
-          </span>
-        </p>
+        <div className="border-border space-y-2 rounded-lg border p-4 text-sm" aria-live="polite">
+          <p>
+            {tr("Estimasi overall band:", "Estimated overall band:")}{" "}
+            <span className="text-2xl font-bold" data-testid="band-calculator-result">
+              {result.overall}
+            </span>{" "}
+            <span className="text-muted-foreground">
+              ({tr("rata-rata", "average")} {result.average.toFixed(3)})
+            </span>
+          </p>
+          {level ? (
+            <p>
+              <strong>{level.name}.</strong> {tr(level.ability.id, level.ability.en)}
+            </p>
+          ) : null}
+          {result.strongest.length > 0 ? (
+            <p>
+              {tr("Terkuat", "Strongest")}: {names(result.strongest)}. {tr("Terlemah", "Weakest")}:{" "}
+              {names(result.weakest)}.
+            </p>
+          ) : null}
+          <ul className="list-disc space-y-1 pl-5">
+            {result.advice.map((a) => (
+              <li key={a.en}>{tr(a.id, a.en)}</li>
+            ))}
+          </ul>
+        </div>
       ) : null}
       <p className="text-muted-foreground text-xs">
         {tr(

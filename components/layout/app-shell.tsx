@@ -24,10 +24,10 @@ export function AppShell({
   return (
     <div className="bg-background flex min-h-screen">
       <SidebarNav showAdmin={showAdmin} />
-      <div className="flex min-h-screen flex-1 flex-col">
+      <div className="flex min-h-screen min-w-0 flex-1 flex-col">
         <SiteHeader user={user} />
         <AccountBanners emailVerified={emailVerified} onboardingCompleted={onboardingCompleted} />
-        <main className="flex flex-1 flex-col pb-20 lg:pb-0">{children}</main>
+        <main className="flex min-w-0 flex-1 flex-col pb-20 lg:pb-0">{children}</main>
       </div>
       <BottomNav showAdmin={showAdmin} />
     </div>

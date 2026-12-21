@@ -1,7 +1,7 @@
 // Success IELTS service worker — Fase 15.
 //
 // Deliberately narrow scope: only the public, non-authenticated shell
-// (landing, Info IELTS, Privasi, login/register, offline fallback) and
+// (landing, Info IELTS, Privasi, offline fallback) and
 // Next.js's content-hashed static assets are cached. Every other route —
 // dashboard, every Lab, Tryout, admin, all /api/* — is left untouched here
 // (network falls through to the browser's normal handling) because that
@@ -11,8 +11,11 @@
 // offline fallback for the marketing/info shell", not full offline-first
 // content caching — see D-042.
 
-const CACHE_NAME = "success-ielts-shell-v1";
-const PUBLIC_SHELL_PATHS = ["/", "/info-ielts", "/privasi", "/login", "/register", "/offline"];
+const CACHE_NAME = "success-ielts-shell-v2";
+// Never list a path that can redirect into the app (/login, /register). The
+// install fetch would follow /register -> /dashboard -> /api/tamu, create a
+// guest account in the background and overwrite a staff sign-in in progress.
+const PUBLIC_SHELL_PATHS = ["/", "/info-ielts", "/privasi", "/offline"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

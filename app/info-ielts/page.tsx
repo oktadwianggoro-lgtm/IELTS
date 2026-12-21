@@ -345,6 +345,15 @@ export default async function InfoIeltsPage() {
             </Card>
           </div>
 
+          <p className="leading-relaxed">
+            <Link href="/skor-ielts" className="text-link-accent font-medium underline">
+              {tr(
+                "Penjelasan lengkap skor IELTS: arti band 0–9, tabel jumlah benar, dan contoh jawaban Band 5–9",
+                "IELTS band scores explained: what bands 0–9 mean, raw score tables and Band 5–9 sample answers",
+              )}
+            </Link>
+          </p>
+
           <Card id="kalkulator" className="scroll-mt-24">
             <CardHeader>
               <CardTitle className="text-xl">

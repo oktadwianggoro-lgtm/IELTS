@@ -52,13 +52,16 @@ export async function getSkillProgress(userId: string): Promise<SkillProgress[]>
   });
 }
 
-export type LeaderboardEntry = { alias: string; xp: number; isCurrentUser: boolean };
+export type LeaderboardEntry = { rank: number; alias: string; xp: number; isCurrentUser: boolean };
 
 /**
  * Only ever includes users who explicitly opted in
  * (`UserPreference.leaderboardOptIn`), and only ever shows their chosen
  * alias — never a real name or email (Master Prompt §8.11: "Leaderboard
  * opsional dengan nama samaran dan opt-out").
+ *
+ * Pengguna yang ikut tetapi di luar `limit` teratas tetap ditambahkan di
+ * akhir dengan peringkat aslinya, supaya selalu melihat posisinya sendiri.
  */
 export async function getLeaderboard(
   currentUserId: string,
@@ -79,6 +82,11 @@ export async function getLeaderboard(
 
   return withXp
     .sort((a, b) => b.xp - a.xp)
-    .slice(0, limit)
-    .map((u) => ({ alias: u.alias, xp: u.xp, isCurrentUser: u.id === currentUserId }));
+    .map((u, i) => ({
+      rank: i + 1,
+      alias: u.alias,
+      xp: u.xp,
+      isCurrentUser: u.id === currentUserId,
+    }))
+    .filter((u) => u.rank <= limit || u.isCurrentUser);
 }

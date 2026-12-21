@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { MOCK_SOURCE } from "@/lib/content/pack-schema";
 import { getLabels } from "@/lib/content/labels";
 import type { ListeningSection } from "@prisma/client";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -17,7 +18,7 @@ export default async function ListeningLabPage() {
   const labels = getLabels(locale);
 
   const passages = await prisma.listeningPassage.findMany({
-    where: { reviewStatus: "PUBLISHED" },
+    where: { reviewStatus: "PUBLISHED", sourceType: { not: MOCK_SOURCE } },
     orderBy: [{ section: "asc" }, { title: "asc" }],
     include: { _count: { select: { questions: { where: { reviewStatus: "PUBLISHED" } } } } },
   });

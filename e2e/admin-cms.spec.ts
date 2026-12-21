@@ -54,7 +54,7 @@ test.describe("Admin CMS — Fase 13", () => {
     await expect(page).toHaveURL(new RegExp(`/admin/test-builder/${code}$`), { timeout: 10_000 });
 
     const passage = await prisma.readingPassage.findFirstOrThrow({
-      where: { reviewStatus: "PUBLISHED" },
+      where: { reviewStatus: "PUBLISHED", sourceType: { not: "mock" } },
     });
     await page.getByRole("combobox").click();
     await page.getByRole("option", { name: passage.title }).click();
@@ -89,7 +89,7 @@ test.describe("Admin CMS — Fase 13", () => {
     const reportText = `Verifikasi E2E Fase 13 (${Date.now()}).`;
 
     const passage = await prisma.readingPassage.findFirstOrThrow({
-      where: { reviewStatus: "PUBLISHED" },
+      where: { reviewStatus: "PUBLISHED", sourceType: { not: "mock" } },
       include: { questions: { take: 1 } },
     });
     await page.goto(`/reading-lab/${passage.code}`);

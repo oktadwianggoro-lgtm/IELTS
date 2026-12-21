@@ -98,7 +98,14 @@ function PracticeCard({
   );
 }
 
-export function PracticeSessionForm({ questions }: { questions: QuizQuestionPublic[] }) {
+export function PracticeSessionForm({
+  questions,
+  seconds,
+}: {
+  questions: QuizQuestionPublic[];
+  /** Batas waktu sesi (mode "Lawan waktu"). */
+  seconds?: number;
+}) {
   const tr = useTr();
   const { locale } = useLocale();
   const errorReasonLabel = getLabels(locale).errorReason;
@@ -109,7 +116,18 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
   const [pending, startTransition] = useTransition();
 
   const current = questions[index];
-  const done = index >= questions.length;
+  const [left, setLeft] = useState(seconds ?? 0);
+  const timeUp = seconds !== undefined && left <= 0;
+  const done = index >= questions.length || timeUp;
+
+  useEffect(() => {
+    if (seconds === undefined || done) return;
+    const end = Date.now() + left * 1000;
+    const id = setInterval(() => setLeft(Math.max(0, Math.round((end - Date.now()) / 1000))), 500);
+    return () => clearInterval(id);
+    // Hitungan dimulai sekali per sesi, bukan setiap detik.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [seconds, done]);
 
   function handleCheck(submittedRaw: string, timeSpentMs: number) {
     const submitted = toSubmittedValue(current, submittedRaw);
@@ -124,6 +142,7 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
    * server page for a newly sampled set (same URL, so ?fokus= is kept). */
   function handleRestart() {
     setIndex(0);
+    setLeft(seconds ?? 0);
     setResults({});
     setReasons({});
     startTransition(() => router.refresh());
@@ -146,7 +165,11 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
       <div className="space-y-4">
         <Card className="border-brand-navy/20 bg-brand-navy/5">
           <CardHeader>
-            <CardTitle>{tr("Sesi latihan selesai", "Practice session complete")}</CardTitle>
+            <CardTitle>
+              {timeUp
+                ? tr("Waktu habis", "Time is up")
+                : tr("Sesi latihan selesai", "Practice session complete")}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-1">
             <p className="text-sm">
@@ -229,6 +252,11 @@ export function PracticeSessionForm({ questions }: { questions: QuizQuestionPubl
       <Progress value={(index / questions.length) * 100} />
       <p className="text-muted-foreground text-sm">
         {tr("Soal", "Question")} {index + 1} / {questions.length}
+        {seconds !== undefined ? (
+          <span role="timer" className="ml-3 font-semibold tabular-nums">
+            {Math.floor(left / 60)}:{String(left % 60).padStart(2, "0")}
+          </span>
+        ) : null}
       </p>
 
       <PracticeCard

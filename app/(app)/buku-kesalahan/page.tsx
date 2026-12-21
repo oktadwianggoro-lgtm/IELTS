@@ -4,6 +4,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { MistakeReviewSession } from "@/components/mistake-book/mistake-review-session";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { MOCK_SOURCE } from "@/lib/content/pack-schema";
 import { SKILL_AREA_LABEL } from "@/lib/content/labels";
 import { getTr } from "@/lib/i18n/get-tr";
 import type { SkillArea } from "@prisma/client";
@@ -23,8 +24,22 @@ export default async function BukuKesalahanPage() {
       include: {
         question: {
           include: {
-            listeningPassage: { select: { code: true, title: true } },
-            readingPassage: { select: { code: true, title: true } },
+            listeningPassage: {
+              select: {
+                code: true,
+                title: true,
+                sourceType: true,
+                mockTestSections: { select: { mockTest: { select: { code: true } } }, take: 1 },
+              },
+            },
+            readingPassage: {
+              select: {
+                code: true,
+                title: true,
+                sourceType: true,
+                mockTestSections: { select: { mockTest: { select: { code: true } } }, take: 1 },
+              },
+            },
           },
         },
       },
@@ -53,12 +68,18 @@ export default async function BukuKesalahanPage() {
   for (const e of passageEntries) {
     const lp = e.question.listeningPassage;
     const rp = e.question.readingPassage;
-    const href = lp ? `/listening-lab/${lp.code}` : `/reading-lab/${rp!.code}`;
+    const passage = (lp ?? rp)!;
+    const isMock = passage.sourceType === MOCK_SOURCE;
+    const href = isMock
+      ? `/tryout/${passage.mockTestSections[0]?.mockTest.code}`
+      : lp
+        ? `/listening-lab/${lp.code}`
+        : `/reading-lab/${passage.code}`;
     const prev = labLinks.get(href);
     labLinks.set(href, {
       href,
       title: (lp ?? rp)!.title,
-      lab: lp ? "Listening Lab" : "Reading Lab",
+      lab: isMock ? tr("Paket tryout", "Mock test pack") : lp ? "Listening Lab" : "Reading Lab",
       count: (prev?.count ?? 0) + 1,
     });
   }

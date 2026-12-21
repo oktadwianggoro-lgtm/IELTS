@@ -22,6 +22,11 @@ export interface Dictionary {
     studyPlan: string;
     progress: string;
     infoIelts: string;
+    bandScores: string;
+    groupLearn: string;
+    groupPractice: string;
+    groupTest: string;
+    groupProgress: string;
     profile: string;
     more: string;
   };
@@ -89,6 +94,11 @@ export const dictionary: Record<Locale, Dictionary> = {
       studyPlan: "Rencana Belajar",
       progress: "Progress & Laporan",
       infoIelts: "Info IELTS",
+      bandScores: "Skor IELTS",
+      groupLearn: "Belajar",
+      groupPractice: "Latihan",
+      groupTest: "Tryout",
+      groupProgress: "Kemajuan Saya",
       profile: "Profil & Langganan",
       more: "Lainnya",
     },
@@ -180,6 +190,11 @@ export const dictionary: Record<Locale, Dictionary> = {
       studyPlan: "Study Plan",
       progress: "Progress & Reports",
       infoIelts: "IELTS Info",
+      bandScores: "IELTS Scores",
+      groupLearn: "Learn",
+      groupPractice: "Practice",
+      groupTest: "Mock Test",
+      groupProgress: "My Progress",
       profile: "Profile & Subscription",
       more: "More",
     },

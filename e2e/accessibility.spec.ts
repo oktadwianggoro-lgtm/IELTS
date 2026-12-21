@@ -30,6 +30,35 @@ test.describe("Accessibility (axe-core)", () => {
     expect(await scan(page)).toEqual([]);
   });
 
+  for (const theme of ["light", "dark"] as const)
+    test(`band score page has no critical/serious violations (${theme})`, async ({ page }) => {
+      await page.emulateMedia({ colorScheme: theme });
+      await page.goto("/skor-ielts");
+      expect(await scan(page)).toEqual([]);
+    });
+
+  test("mock test catalogue and pack page have no critical/serious violations", async ({
+    page,
+  }) => {
+    await registerAndLandOnDashboard(page, "a11y-pack");
+    await page.goto("/tryout");
+    expect(await scan(page)).toEqual([]);
+    await page.goto("/tryout/paket/PAKET-01");
+    expect(await scan(page)).toEqual([]);
+  });
+
+  test("exam screens have no critical/serious violations", async ({ page }) => {
+    await registerAndLandOnDashboard(page, "a11y-exam");
+    await page.goto("/tryout/P01-READING");
+    await page.getByRole("button", { name: "Mulai Tryout" }).click();
+    await expect(page.getByText("0 / 40 terjawab")).toBeVisible();
+    expect(await scan(page)).toEqual([]);
+    await page.goto("/tryout/paket/PAKET-01/writing");
+    await page.getByRole("button", { name: "Mulai Writing" }).click();
+    await expect(page.getByLabel("Jawaban Task 1")).toBeVisible();
+    expect(await scan(page)).toEqual([]);
+  });
+
   test("Privacy page has no critical/serious violations", async ({ page }) => {
     await page.goto("/privasi");
     expect(await scan(page)).toEqual([]);

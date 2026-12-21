@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   // that and fails the build (D-046). Opting it out of bundling falls back
   // to native Node `require`, which handles it fine.
   serverExternalPackages: ["@ffmpeg-installer/ffmpeg"],
+  // Batas bawaan Server Action 1 MB: rekaman Speaking > 1 menit gagal terunggah.
+  // Batas per berkas tetap diperiksa di masing-masing action (15 MB).
+  experimental: { serverActions: { bodySizeLimit: "16mb" } },
   async headers() {
     return [
       {

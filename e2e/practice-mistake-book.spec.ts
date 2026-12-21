@@ -117,7 +117,7 @@ test.describe("Buku Kesalahan (mistake book) review", () => {
     // state, destroying the completion screen) — confirmed fully resolved
     // across repeated isolated/warm-server runs; this timeout bump only
     // covers the unrelated cold-start contention.
-    test.setTimeout(90_000);
+    test.setTimeout(180_000);
     const email = await registerAndLandOnDashboard(page, "mistake-review-no-skip");
 
     await page.goto("/latihan-harian");
@@ -168,8 +168,12 @@ test.describe("Buku Kesalahan (mistake book) review", () => {
         .getByRole("button", { name: /Mudah|Lanjut/ })
         .first()
         .click();
+      // Tunggu kartu lama benar-benar hilang; mengisi kartu yang sedang diganti
+      // membuat kartu baru kosong dan tombol Periksa mati selamanya.
+      await page
+        .getByText("Jawaban yang diharapkan:")
+        .waitFor({ state: "detached", timeout: 15_000 });
       reviewed++;
-      await page.waitForTimeout(150);
     }
 
     expect(reviewed).toBe(dueBefore.length);

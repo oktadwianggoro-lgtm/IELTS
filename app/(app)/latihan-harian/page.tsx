@@ -4,19 +4,11 @@ import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { generatePracticeSet, type PracticeCandidate } from "@/lib/practice/generate-set";
 import type { QuizQuestionPublic } from "@/components/content/question-input";
-import type { SkillArea } from "@prisma/client";
+import { PRACTICE_MODES, levelsForBand } from "@/lib/practice/modes";
+import { rankWeakSkills } from "@/lib/practice/weak-skills";
+import { getRecentSkillAccuracy } from "@/lib/gamification/summary";
 import Link from "next/link";
 import { getTr } from "@/lib/i18n/get-tr";
-
-const SET_SIZE = 15;
-
-/** `?fokus=` values → the skill the set is limited to (from /grammar-vocabulary). */
-const FOCUS: Record<string, SkillArea> = {
-  grammar: "GRAMMAR",
-  vocabulary: "VOCABULARY",
-  pronunciation: "PRONUNCIATION",
-  strategi: "TEST_STRATEGY",
-};
 
 function shuffle<T>(arr: T[]): T[] {
   const result = [...arr];
@@ -35,10 +27,14 @@ export default async function LatihanHarianPage({
   const user = await requireUser();
   const { tr } = await getTr();
   const { fokus } = await searchParams;
-  const focusSkill = fokus ? FOCUS[fokus] : undefined;
+  const mode = PRACTICE_MODES.find((m) => m.key === (fokus ?? "")) ?? PRACTICE_MODES[0];
+  const profile = await prisma.profile.findUnique({
+    where: { userId: user.id },
+    select: { targetOverallBand: true },
+  });
   const now = new Date();
 
-  const [allQuestions, latestDiagnostic, recentProgress, dueMistakes] = await Promise.all([
+  const [allQuestions, latestDiagnostic, recentProgress, dueMistakes, recentAccuracy] = await Promise.all([
     prisma.question.findMany({
       // Listening/Reading questions need their passage for context — see
       // docs/DECISIONS.md D-030/D-034. Scoped to their own labs only.
@@ -46,7 +42,10 @@ export default async function LatihanHarianPage({
         reviewStatus: "PUBLISHED",
         listeningPassageId: null,
         readingPassageId: null,
-        ...(focusSkill ? { skill: focusSkill } : {}),
+        ...mode.where,
+        ...(mode.key === "tantangan"
+          ? { lesson: { level: { in: levelsForBand(profile?.targetOverallBand) } } }
+          : {}),
       },
       select: {
         id: true,
@@ -73,6 +72,7 @@ export default async function LatihanHarianPage({
       where: { userId: user.id, nextReviewAt: { lte: now } },
       select: { questionId: true },
     }),
+    getRecentSkillAccuracy(user.id),
   ]);
 
   const candidates: PracticeCandidate[] = allQuestions.map((q) => ({
@@ -83,10 +83,11 @@ export default async function LatihanHarianPage({
 
   const selected = generatePracticeSet({
     candidates: shuffle(candidates),
-    weakSkillsAscending: (latestDiagnostic?.skillEstimates ?? []).map((s) => s.skill),
+    weakSkillsAscending: rankWeakSkills(recentAccuracy, latestDiagnostic?.skillEstimates ?? []),
     recentLessonIds: new Set(recentProgress.map((p) => p.lessonId)),
     dueReviewQuestionIds: new Set(dueMistakes.map((m) => m.questionId)),
-    size: SET_SIZE,
+    size: mode.size,
+    weights: mode.weights,
   });
 
   const byId = new Map(allQuestions.map((q) => [q.id, q]));
@@ -105,59 +106,23 @@ export default async function LatihanHarianPage({
       <div>
         <h1 className="text-2xl font-semibold tracking-tight">
           {tr("Latihan Harian", "Daily Practice")}
-          {focusSkill
-            ? ` — ${focusSkill === "TEST_STRATEGY" ? "Test Strategy" : focusSkill.charAt(0) + focusSkill.slice(1).toLowerCase()}`
-            : ""}
+          {mode.key ? ` — ${tr(mode.label.id, mode.label.en)}` : ""}
         </h1>
         <p className="text-muted-foreground mt-1 text-sm">
-          {focusSkill
-            ? tr(
-                "Set latihan terfokus: semua soal dari satu area, diprioritaskan dari materi yang baru Anda pelajari dan review Buku Kesalahan yang jatuh tempo.",
-                "Focused set: every question comes from one area, prioritising what you studied recently and Mistake Book reviews that are due.",
-              )
-            : tr(
-                "Set latihan adaptif: campuran soal dari area kelemahan Anda, materi yang baru dipelajari, dan review Buku Kesalahan yang sudah jatuh tempo.",
-                "Adaptive set: a mix of questions from your weak areas, recently studied material, and Mistake Book reviews that are due.",
-              )}
+          {tr(mode.note.id, mode.note.en)}
         </p>
         <nav
           aria-label={tr("Fokus latihan", "Practice focus")}
           className="mt-3 flex flex-wrap gap-2 text-sm"
         >
-          {[
-            {
-              href: "/latihan-harian",
-              label: tr("Campuran adaptif", "Adaptive mix"),
-              on: !focusSkill,
-            },
-            {
-              href: "/latihan-harian?fokus=grammar",
-              label: "Grammar",
-              on: focusSkill === "GRAMMAR",
-            },
-            {
-              href: "/latihan-harian?fokus=vocabulary",
-              label: "Vocabulary",
-              on: focusSkill === "VOCABULARY",
-            },
-            {
-              href: "/latihan-harian?fokus=pronunciation",
-              label: "Pronunciation",
-              on: focusSkill === "PRONUNCIATION",
-            },
-            {
-              href: "/latihan-harian?fokus=strategi",
-              label: tr("Strategi Tes", "Test Strategy"),
-              on: focusSkill === "TEST_STRATEGY",
-            },
-          ].map((f) => (
+          {PRACTICE_MODES.map((m) => (
             <Link
-              key={f.href}
-              href={f.href}
-              aria-current={f.on ? "page" : undefined}
-              className={`rounded-full border px-3 py-1 transition-colors ${f.on ? "bg-brand-navy border-brand-navy text-white" : "hover:border-brand-navy"}`}
+              key={m.key}
+              href={m.key ? `/latihan-harian?fokus=${m.key}` : "/latihan-harian"}
+              aria-current={m === mode ? "page" : undefined}
+              className={`rounded-full border px-3 py-1 transition-colors ${m === mode ? "bg-brand-navy border-brand-navy text-brand-navy-foreground" : "hover:border-brand-navy"}`}
             >
-              {f.label}
+              {tr(m.label.id, m.label.en)}
             </Link>
           ))}
         </nav>
@@ -173,7 +138,7 @@ export default async function LatihanHarianPage({
           </CardContent>
         </Card>
       ) : (
-        <PracticeSessionForm key={fokus ?? "mix"} questions={publicQuestions} />
+        <PracticeSessionForm key={mode.key} questions={publicQuestions} seconds={mode.seconds} />
       )}
     </div>
   );

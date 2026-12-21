@@ -7,7 +7,12 @@ import { sm2Review } from "@/lib/srs/sm2";
 /** Passage-bound questions can't be reviewed as text-only cards in
  * /buku-kesalahan (it links back to the lab instead), so a correct answer in
  * the Listening/Reading Lab IS their review: it advances their SM-2 schedule. */
-const LAB_REVIEW_SOURCES: AttemptSource[] = ["LISTENING_PRACTICE", "READING_PRACTICE"];
+const LAB_REVIEW_SOURCES: AttemptSource[] = [
+  "LISTENING_PRACTICE",
+  "READING_PRACTICE",
+  // Soal paket tryout tidak punya halaman lab; mengulang tesnya adalah review-nya.
+  "TRYOUT",
+];
 
 export type RecordedAttemptResult = { correct: boolean; explanation: string };
 

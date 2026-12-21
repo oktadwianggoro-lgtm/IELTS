@@ -43,6 +43,15 @@ test.describe("PWA", () => {
     await expect(page).toHaveURL(/\/offline$/);
     await expect(page.getByText(/sedang offline/i)).toBeVisible();
   });
+
+  test("installing the service worker never creates a guest session", async ({ page }) => {
+    await page.goto("/login");
+    await page.evaluate(async () => {
+      await navigator.serviceWorker.ready;
+    });
+    const session = await page.request.get("/api/auth/session");
+    expect(await session.json()).toBeNull();
+  });
 });
 
 test.describe("Privacy page", () => {

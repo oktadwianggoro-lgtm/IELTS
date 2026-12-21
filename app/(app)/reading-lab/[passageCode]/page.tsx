@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ReadingPassageWorkspace } from "@/components/reading/reading-passage-workspace";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { MOCK_SOURCE } from "@/lib/content/pack-schema";
 import { PEDAGOGICAL_LEVEL_LABEL, READING_EXAM_TYPE_LABEL } from "@/lib/content/labels";
 import type { QuizQuestionPublic } from "@/components/content/question-input";
 import { getTr } from "@/lib/i18n/get-tr";
@@ -24,7 +25,7 @@ export default async function ReadingPassagePage({
     include: { questions: { where: { reviewStatus: "PUBLISHED" } } },
   });
 
-  if (!passage || passage.reviewStatus !== "PUBLISHED") notFound();
+  if (!passage || passage.reviewStatus !== "PUBLISHED" || passage.sourceType === MOCK_SOURCE) notFound();
 
   const paragraphs = passage.paragraphs as { label: string; text: string }[];
 

@@ -16,6 +16,8 @@ import {
   type SpeakingSubmissionDraft,
 } from "@/app/(app)/speaking-lab/[promptCode]/actions";
 import { useTr } from "@/lib/i18n/locale-provider";
+import { SaveNote } from "@/components/tryout/self-rating";
+import { useLatestSaver } from "@/components/tryout/use-latest-saver";
 
 type Phase =
   | "not-started"
@@ -75,6 +77,9 @@ export function SpeakingPromptWorkspace({
   revealedChecklist: string[] | null;
 }) {
   const tr = useTr();
+  const assessment = useLatestSaver((v: { id: string; items: Record<string, boolean> }) =>
+    updateSpeakingSelfAssessmentAction(v.id, v.items).then(() => true),
+  );
   const [submission, setSubmission] = useState(initialSubmission);
   const [phase, setPhase] = useState<Phase>(() => initialPhase(initialSubmission));
   const [fallbackText, setFallbackText] = useState(initialSubmission?.fallbackText ?? "");
@@ -321,7 +326,7 @@ export function SpeakingPromptWorkspace({
     if (!submission) return;
     const next = { ...selfAssessment, [key]: checked };
     setSelfAssessment(next);
-    void updateSpeakingSelfAssessmentAction(submission.id, next);
+    void assessment.save({ id: submission.id, items: next });
   }
 
   if (!submission) {
@@ -625,6 +630,7 @@ export function SpeakingPromptWorkspace({
                     <span>{item}</span>
                   </label>
                 ))}
+                <SaveNote status={assessment.status} />
                 <p className="text-muted-foreground text-xs">
                   {tr(
                     "Ini refleksi mandiri, bukan penilaian otomatis atau skor resmi IELTS.",

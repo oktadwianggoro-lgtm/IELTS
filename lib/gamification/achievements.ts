@@ -21,13 +21,23 @@ export async function evaluateAndAwardAchievements(
   userId: string,
   context: { onboardingCompleted: boolean; longestStreakDays: number },
 ): Promise<void> {
-  const [diagnosticCount, questionAttemptCount, writingCount, speakingCount, tryoutCount] =
-    await Promise.all([
+  const done = { in: ["SUBMITTED" as const, "AUTO_SUBMITTED" as const] };
+  const [
+    diagnosticCount,
+    questionAttemptCount,
+    writingCount,
+    speakingCount,
+    tryoutCount,
+    packWriting,
+    packSpeaking,
+  ] = await Promise.all([
       prisma.diagnosticResult.count({ where: { userId, status: "COMPLETED" } }),
       prisma.questionAttempt.count({ where: { userId } }),
       prisma.writingSubmission.count({ where: { userId, status: "SUBMITTED" } }),
       prisma.speakingSubmission.count({ where: { userId, status: "COMPLETED" } }),
-      prisma.attempt.count({ where: { userId, status: { in: ["SUBMITTED", "AUTO_SUBMITTED"] } } }),
+      prisma.attempt.count({ where: { userId, status: done } }),
+      prisma.packageAttempt.count({ where: { userId, skill: "WRITING", status: done } }),
+      prisma.packageAttempt.count({ where: { userId, skill: "SPEAKING", status: done } }),
     ]);
 
   const qualifies: Record<AchievementCode, boolean> = {
@@ -35,9 +45,9 @@ export async function evaluateAndAwardAchievements(
     FIRST_DIAGNOSTIC: diagnosticCount > 0,
     STREAK_7: context.longestStreakDays >= 7,
     HUNDRED_QUESTIONS: questionAttemptCount >= 100,
-    FIRST_WRITING: writingCount > 0,
-    FIRST_SPEAKING: speakingCount > 0,
-    FIRST_TRYOUT: tryoutCount > 0,
+    FIRST_WRITING: writingCount + packWriting > 0,
+    FIRST_SPEAKING: speakingCount + packSpeaking > 0,
+    FIRST_TRYOUT: tryoutCount + packWriting + packSpeaking > 0,
   };
 
   const codesToAward = Object.entries(qualifies)

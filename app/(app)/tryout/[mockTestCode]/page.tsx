@@ -2,7 +2,11 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { AttemptRunner, type AttemptSectionData } from "@/components/tryout/attempt-runner";
+import {
+  AttemptRunner,
+  type AttemptQuestionData,
+  type AttemptSectionData,
+} from "@/components/tryout/attempt-runner";
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
 import { getLabels } from "@/lib/content/labels";
@@ -23,6 +27,8 @@ export default async function MockTestPage({
     where: { code: mockTestCode },
     include: {
       blueprint: true,
+      packageAsListening: { select: { code: true, title: true } },
+      packageAsReading: { select: { code: true, title: true } },
       sections: {
         orderBy: { order: "asc" },
         include: {
@@ -42,10 +48,8 @@ export default async function MockTestPage({
   });
   if (!mockTest || mockTest.reviewStatus !== "PUBLISHED") notFound();
 
-  // Never sent to the client at any point during an attempt — this is
-  // exam mode only in this phase (no per-question explanation/evidence
-  // review like the Lab's practice mode; see D-038). Only prompt/options/
-  // type/wordLimit, matching every other lab's QuizQuestionPublic shape.
+  // Kunci dan pembahasan tidak pernah ikut ke klien di sini: mode latihan
+  // memintanya per soal lewat checkAnswerAction, mode ujian setelah submit.
   // A section with neither passage (or with no published questions) can't
   // be sat — skip it rather than crash on a missing relation.
   const sections: AttemptSectionData[] = mockTest.sections.flatMap((s): AttemptSectionData[] => {
@@ -61,7 +65,7 @@ export default async function MockTestPage({
           questions: sortQuestionsByCode(s.listeningPassage.questions).map((q) => ({
             code: q.code,
             type: q.type,
-            prompt: q.prompt as { text: string; instructions?: string },
+            prompt: q.prompt as AttemptQuestionData["prompt"],
             options: q.options as { id: string; text: string }[] | null,
             wordLimit: q.wordLimit,
           })),
@@ -80,7 +84,7 @@ export default async function MockTestPage({
         questions: sortQuestionsByCode(readingPassage.questions).map((q) => ({
           code: q.code,
           type: q.type,
-          prompt: q.prompt as { text: string; instructions?: string },
+          prompt: q.prompt as AttemptQuestionData["prompt"],
           options: q.options as { id: string; text: string }[] | null,
           wordLimit: q.wordLimit,
         })),
@@ -93,6 +97,8 @@ export default async function MockTestPage({
     orderBy: { startedAt: "desc" },
   });
 
+  const pack = mockTest.packageAsListening ?? mockTest.packageAsReading;
+
   return (
     <div className="page-container space-y-6 p-4 sm:p-6 lg:p-8">
       <nav
@@ -103,6 +109,14 @@ export default async function MockTestPage({
           Tryout IELTS
         </Link>
         <span>/</span>
+        {pack ? (
+          <>
+            <Link href={`/tryout/paket/${pack.code}`} className="hover:underline">
+              {pack.title}
+            </Link>
+            <span>/</span>
+          </>
+        ) : null}
         <span>{mockTest.title}</span>
       </nav>
 
@@ -133,6 +147,8 @@ export default async function MockTestPage({
           mockTestCode={mockTest.code}
           sections={sections}
           latestAttemptId={latestAttempt?.id ?? null}
+          minutes={Math.round(mockTest.blueprint.totalSeconds / 60)}
+          backHref={pack ? `/tryout/paket/${pack.code}` : "/tryout"}
         />
       )}
     </div>

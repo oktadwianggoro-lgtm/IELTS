@@ -24,6 +24,8 @@ import { useLocale, useTr } from "@/lib/i18n/locale-provider";
 import { intlLocale } from "@/lib/i18n/tr";
 import { achievementText } from "@/lib/gamification/catalog";
 import { cn } from "@/lib/utils";
+import { LearningSummary } from "@/components/dashboard/learning-summary";
+import type { LearningSummaryData } from "@/lib/gamification/summary";
 
 const ACHIEVEMENT_ICONS: Record<string, LucideIcon> = {
   Compass,
@@ -85,6 +87,7 @@ export function DashboardContent({
   lastTestResult,
   nextLesson,
   notifications,
+  summary,
 }: {
   userName: string | null;
   onboardingCompleted: boolean;
@@ -98,6 +101,7 @@ export function DashboardContent({
   lastTestResult: DashboardLastTestResult;
   nextLesson: { title: string; href: string } | null;
   notifications: { id: string; message: string; href?: string }[];
+  summary: LearningSummaryData;
 }) {
   const { t, locale } = useLocale();
   const tr = useTr();
@@ -182,7 +186,9 @@ export function DashboardContent({
         </CardContent>
       </Card>
 
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-4">
+      <LearningSummary summary={summary} />
+
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         <Card>
           <CardHeader className="flex-row items-center gap-2 space-y-0">
             <Flame

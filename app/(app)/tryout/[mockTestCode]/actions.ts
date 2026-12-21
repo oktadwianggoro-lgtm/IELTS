@@ -2,6 +2,8 @@
 
 import { requireUser } from "@/lib/auth/rbac";
 import { prisma } from "@/lib/db";
+import { describeExpectedAnswer, gradeAnswer } from "@/lib/content/grade-answer";
+import { sortQuestionsByCode } from "@/lib/content/sort-questions";
 import { recordQuestionAttempt } from "@/lib/practice/record-attempt";
 import { rawToBand } from "@/lib/scoring/raw-to-band";
 import type { AttemptStatus } from "@prisma/client";
@@ -20,8 +22,13 @@ export type AttemptResult = {
   weakTopics: { topic: string; wrongCount: number }[];
 };
 
+export type AttemptMode = "EXAM" | "PRACTICE";
+/** Mode latihan tidak dibatasi waktu; tenggat ini hanya menutup sesi yang terlupakan. */
+const PRACTICE_SECONDS = 30 * 24 * 60 * 60;
+
 export type AttemptState = {
   id: string;
+  mode: AttemptMode;
   status: AttemptStatus;
   deadlineAt: string;
   answers: Record<string, string | string[]>;
@@ -38,8 +45,10 @@ export type AttemptState = {
  */
 export async function startOrResumeAttemptAction(
   mockTestCode: string,
+  mode: AttemptMode = "EXAM",
 ): Promise<AttemptState | { error: string }> {
   const user = await requireUser();
+  if (mode !== "EXAM" && mode !== "PRACTICE") mode = "EXAM";
   const mockTest = await prisma.mockTest.findUnique({
     where: { code: mockTestCode },
     include: { blueprint: true },
@@ -50,7 +59,7 @@ export async function startOrResumeAttemptAction(
   }
 
   const existing = await prisma.attempt.findFirst({
-    where: { userId: user.id, mockTestId: mockTest.id, status: "IN_PROGRESS" },
+    where: { userId: user.id, mockTestId: mockTest.id, status: "IN_PROGRESS", mode },
     orderBy: { startedAt: "desc" },
   });
 
@@ -62,9 +71,12 @@ export async function startOrResumeAttemptAction(
   }
 
   const startedAt = new Date();
-  const deadlineAt = new Date(startedAt.getTime() + mockTest.blueprint.totalSeconds * 1000);
+  const deadlineAt = new Date(
+    startedAt.getTime() +
+      (mode === "PRACTICE" ? PRACTICE_SECONDS : mockTest.blueprint.totalSeconds) * 1000,
+  );
   const attempt = await prisma.attempt.create({
-    data: { userId: user.id, mockTestId: mockTest.id, startedAt, deadlineAt },
+    data: { userId: user.id, mockTestId: mockTest.id, mode, startedAt, deadlineAt },
   });
   await prisma.attemptEvent.create({ data: { attemptId: attempt.id, type: "started" } });
 
@@ -190,7 +202,7 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
     },
   });
   if (attempt.status !== "IN_PROGRESS") {
-    return attempt as typeof attempt & { result: AttemptResult | null };
+    return { ...attempt, result: attempt.result as AttemptResult | null };
   }
 
   const now = new Date();
@@ -225,23 +237,13 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
   const accuracyByType: Record<string, { correct: number; total: number }> = {};
   const wrongTopicCounts = new Map<string, number>();
   let rawScore = 0;
-
-  for (const question of allQuestions) {
+  const graded = allQuestions.map((question) => {
     const answer = answerByQuestionId.get(question.id);
     const submitted = (answer?.value as string | string[] | undefined) ?? "";
+    return { question, answer, submitted, correct: gradeAnswer(question, submitted) };
+  });
 
-    // Grades once, logs a QuestionAttempt, and feeds Buku Kesalahan on a
-    // miss — same shared helper every other graded surface uses (D-030/
-    // D-034 lineage). See docs/SCORING.md §4 for why timeSpentMs is 0 here
-    // (no reliable per-question timing inside one continuous whole-test
-    // timer).
-    const { correct } = await recordQuestionAttempt(
-      attempt.userId,
-      question,
-      submitted,
-      0,
-      "TRYOUT",
-    );
+  for (const { question, correct } of graded) {
     if (correct) rawScore += 1;
 
     accuracyByType[question.type] ??= { correct: 0, total: 0 };
@@ -253,10 +255,6 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
         wrongTopicCounts.set(qt.topic.name, (wrongTopicCounts.get(qt.topic.name) ?? 0) + 1);
       }
     }
-
-    if (answer) {
-      await prisma.attemptAnswer.update({ where: { id: answer.id }, data: { correct } });
-    }
   }
 
   // Raw-score conversion tables are published for a full 40-question
@@ -264,6 +262,7 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
   // would overstate precision, so those get raw score + percentage only.
   const skill = attempt.mockTest.blueprint.skill;
   const bandEligible =
+    attempt.mode === "EXAM" &&
     allQuestions.length === FULL_TEST_QUESTIONS && (skill === "LISTENING" || skill === "READING");
   const bandResult = bandEligible
     ? await rawToBand(rawScore, skill, attempt.mockTest.blueprint.examType)
@@ -284,19 +283,32 @@ async function finalize(attemptId: string, status: "SUBMITTED" | "AUTO_SUBMITTED
     weakTopics,
   };
 
-  const updated = await prisma.attempt.update({
-    where: { id: attemptId },
+  // Klaim atomik: bila dua permintaan submit datang bersamaan (klik ganda, timer
+  // habis saat tombol ditekan), hanya satu yang mencatat jawaban dan XP.
+  const claimed = await prisma.attempt.updateMany({
+    where: { id: attemptId, status: "IN_PROGRESS" },
     data: { status, submittedAt: now, result: result as object },
   });
+  const updated = await prisma.attempt.findUniqueOrThrow({ where: { id: attemptId } });
+  if (claimed.count === 0) return { ...updated, result: updated.result as AttemptResult | null };
+
+  // Masuk riwayat jawaban dan Buku Kesalahan. timeSpentMs 0: satu timer untuk
+  // seluruh tes, jadi tidak ada waktu per soal (docs/SCORING.md §4).
+  for (const { question, answer, submitted, correct } of graded) {
+    await recordQuestionAttempt(attempt.userId, question, submitted, 0, "TRYOUT");
+    if (answer)
+      await prisma.attemptAnswer.update({ where: { id: answer.id }, data: { correct } });
+  }
   await prisma.attemptEvent.create({
     data: { attemptId, type: status === "AUTO_SUBMITTED" ? "auto_submitted" : "submitted" },
   });
 
-  return { ...updated, result } as typeof attempt & { result: AttemptResult };
+  return { ...updated, result };
 }
 
 async function toAttemptState(attempt: {
   id: string;
+  mode: string;
   status: AttemptStatus;
   deadlineAt: Date;
   flaggedQuestionCodes: unknown;
@@ -313,10 +325,119 @@ async function toAttemptState(attempt: {
 
   return {
     id: attempt.id,
+    mode: attempt.mode === "PRACTICE" ? "PRACTICE" : "EXAM",
     status: attempt.status,
     deadlineAt: attempt.deadlineAt.toISOString(),
     answers,
     flaggedQuestionCodes: (attempt.flaggedQuestionCodes as string[]) ?? [],
     result: (attempt.result as AttemptResult | null) ?? null,
+  };
+}
+
+export type AnswerFeedback = {
+  correct: boolean;
+  expected: string;
+  explanation: string;
+  evidence: string | null;
+};
+
+/** Mode latihan saja: memeriksa satu soal tanpa mengakhiri sesi. Di mode ujian
+ * kunci tidak pernah dikirim sebelum submit. */
+export async function checkAnswerAction(
+  attemptId: string,
+  questionCode: string,
+  value: string | string[],
+): Promise<AnswerFeedback | { error: string }> {
+  const user = await requireUser();
+  const { tr } = await getTr();
+  const attempt = await prisma.attempt.findUnique({
+    where: { id: attemptId },
+    include: { mockTest: { include: { sections: true } } },
+  });
+  if (!attempt || attempt.userId !== user.id || attempt.mode !== "PRACTICE")
+    return { error: tr("Hanya tersedia di mode latihan.", "Only available in practice mode.") };
+  const question = await prisma.question.findUnique({ where: { code: questionCode } });
+  const inTest = attempt.mockTest.sections.some(
+    (s) =>
+      question &&
+      ((s.listeningPassageId && s.listeningPassageId === question.listeningPassageId) ||
+        (s.readingPassageId && s.readingPassageId === question.readingPassageId)),
+  );
+  if (!question || !inTest) return { error: tr("Soal tidak ditemukan.", "Question not found.") };
+  return {
+    correct: gradeAnswer(question, value),
+    expected: describeExpectedAnswer(question),
+    explanation: question.explanation,
+    evidence: question.evidence,
+  };
+}
+
+export type ReviewItem = AnswerFeedback & { code: string; submitted: string };
+export type AttemptReview = {
+  items: ReviewItem[];
+  transcripts: { order: number; turns: { speaker: string; text: string }[] }[];
+};
+
+/** Pembahasan lengkap + transkrip; hanya setelah attempt selesai. */
+export async function getAttemptReviewAction(
+  attemptId: string,
+): Promise<AttemptReview | { error: string }> {
+  const user = await requireUser();
+  const { tr } = await getTr();
+  const attempt = await prisma.attempt.findUnique({
+    where: { id: attemptId },
+    include: {
+      answers: true,
+      mockTest: {
+        include: {
+          sections: {
+            orderBy: { order: "asc" },
+            include: {
+              listeningPassage: { include: { questions: true } },
+              readingPassage: { include: { questions: true } },
+            },
+          },
+        },
+      },
+    },
+  });
+  if (!attempt || attempt.userId !== user.id || attempt.status === "IN_PROGRESS")
+    return {
+      error: tr("Pembahasan tersedia setelah tes selesai.", "The review opens after the test."),
+    };
+  const byQuestion = new Map(attempt.answers.map((x) => [x.questionId, x]));
+  const { sections } = attempt.mockTest;
+  return {
+    items: sections.flatMap((s) =>
+      sortQuestionsByCode(
+        (s.listeningPassage ?? s.readingPassage)?.questions.filter(
+          (q) => q.reviewStatus === "PUBLISHED",
+        ) ?? [],
+      ).map((q) => {
+        const value = (byQuestion.get(q.id)?.value as string | string[] | undefined) ?? "";
+        const raw = Array.isArray(value) ? value.join(", ") : value;
+        const option = (q.options as { id: string; text: string }[] | null)?.find(
+          (o) => o.id === raw,
+        );
+        return {
+          code: q.code,
+          submitted: option?.text ?? raw,
+          correct: gradeAnswer(q, value),
+          expected: describeExpectedAnswer(q),
+          explanation: q.explanation,
+          evidence: q.evidence,
+        };
+      }),
+    ),
+    transcripts: sections.flatMap((s) =>
+      s.listeningPassage
+        ? [
+            {
+              order: s.order,
+              turns: s.listeningPassage.script as { speaker: string; text: string }[],
+            },
+          ]
+        : [],
+    ),
   };
 }

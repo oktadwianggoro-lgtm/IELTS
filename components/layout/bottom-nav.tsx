@@ -63,28 +63,41 @@ export function BottomNav({ showAdmin = false }: { showAdmin?: boolean }) {
               <SheetHeader>
                 <SheetTitle>{t.nav.more}</SheetTitle>
               </SheetHeader>
-              <div className="grid grid-cols-2 gap-2 px-4 pb-6">
-                {navGroups
-                  .flatMap((g) => g.items)
-                  .filter((item) => !mobilePrimaryHrefs.includes(item.href))
-                  .map((item) => {
-                    const Icon = item.icon;
-                    const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
-                    return (
-                      <Link
-                        key={item.href}
-                        href={item.href}
-                        onClick={() => setOpen(false)}
-                        className={cn(
-                          "border-border flex items-center gap-2 rounded-md border px-3 py-2 text-sm font-medium",
-                          active && "border-brand-navy text-brand-navy",
-                        )}
-                      >
-                        <Icon className="h-4 w-4 shrink-0" aria-hidden />
-                        <span className="truncate">{t.nav[item.key]}</span>
-                      </Link>
-                    );
-                  })}
+              <div className="space-y-4 px-4 pb-6">
+                {navGroups.map((group) => {
+                  const items = group.items.filter((i) => !mobilePrimaryHrefs.includes(i.href));
+                  if (items.length === 0) return null;
+                  return (
+                    <div key={group.key}>
+                      {group.label ? (
+                        <p className="text-muted-foreground mb-1.5 text-xs font-semibold">
+                          {t.nav[group.label]}
+                        </p>
+                      ) : null}
+                      <div className="grid grid-cols-2 gap-2">
+                        {items.map((item) => {
+                          const Icon = item.icon;
+                          const active =
+                            pathname === item.href || pathname.startsWith(`${item.href}/`);
+                          return (
+                            <Link
+                              key={item.href}
+                              href={item.href}
+                              onClick={() => setOpen(false)}
+                              className={cn(
+                                "border-border flex min-h-11 items-center gap-2 rounded-md border px-3 py-2 text-sm font-medium",
+                                active && "border-brand-navy text-brand-navy",
+                              )}
+                            >
+                              <Icon className="h-4 w-4 shrink-0" aria-hidden />
+                              <span className="truncate">{t.nav[item.key]}</span>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  );
+                })}
                 {showAdmin ? (
                   <Link
                     href="/admin"

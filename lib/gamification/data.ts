@@ -15,6 +15,7 @@ async function getActivityDates(userId: string): Promise<Date[]> {
     writingSubmissions,
     speakingSubmissions,
     tryoutAttempts,
+    packageAttempts,
   ] = await Promise.all([
     prisma.questionAttempt.findMany({ where: { userId }, select: { attemptedAt: true } }),
     prisma.lessonProgress.findMany({
@@ -33,6 +34,10 @@ async function getActivityDates(userId: string): Promise<Date[]> {
       where: { userId, status: { in: [...COMPLETED_ATTEMPT_STATUSES] } },
       select: { submittedAt: true },
     }),
+    prisma.packageAttempt.findMany({
+      where: { userId, status: { in: [...COMPLETED_ATTEMPT_STATUSES] } },
+      select: { submittedAt: true },
+    }),
   ]);
 
   return [
@@ -41,6 +46,7 @@ async function getActivityDates(userId: string): Promise<Date[]> {
     ...writingSubmissions.map((w) => w.submittedAt!),
     ...speakingSubmissions.map((s) => s.completedAt!),
     ...tryoutAttempts.map((a) => a.submittedAt!),
+    ...packageAttempts.map((a) => a.submittedAt!),
   ];
 }
 
@@ -64,20 +70,33 @@ export async function getUserXp(userId: string): Promise<XpSummary> {
   // Writing/Speaking completions (free-response tasks with no
   // corresponding QuestionAttempt rows at all) to avoid double-counting
   // the same correct answer twice under two different categories.
-  const [lessonsCompleted, correctPracticeAnswers, writingCount, speakingCount, tryoutCount] =
-    await Promise.all([
+  const done = { status: { in: [...COMPLETED_ATTEMPT_STATUSES] } };
+  const [
+    lessonsCompleted,
+    correctPracticeAnswers,
+    writingCount,
+    speakingCount,
+    tryoutCount,
+    packageCount,
+  ] = await Promise.all([
       prisma.lessonProgress.count({ where: { userId, status: "COMPLETED" } }),
-      prisma.questionAttempt.count({ where: { userId, correct: true } }),
+      // Satu soal dihitung sekali per hari, supaya mengirim ulang jawaban yang
+      // sama (refresh, permintaan ganda) tidak menggandakan XP.
+      prisma.$queryRaw<{ n: number }[]>`
+        SELECT COUNT(DISTINCT ("questionId", "attemptedAt"::date))::int AS n
+        FROM question_attempts WHERE "userId" = ${userId} AND correct`.then((r) => r[0].n),
       prisma.writingSubmission.count({ where: { userId, status: "SUBMITTED" } }),
       prisma.speakingSubmission.count({ where: { userId, status: "COMPLETED" } }),
-      prisma.attempt.count({ where: { userId, status: { in: [...COMPLETED_ATTEMPT_STATUSES] } } }),
+      // Mode latihan bukan tryout; jawabannya yang benar tetap dapat XP di atas.
+      prisma.attempt.count({ where: { userId, mode: "EXAM", ...done } }),
+      prisma.packageAttempt.count({ where: { userId, ...done } }),
     ]);
 
   const xp = computeXp({
     lessonsCompleted,
     correctPracticeAnswers,
     labAttemptsCompleted: writingCount + speakingCount,
-    tryoutAttemptsCompleted: tryoutCount,
+    tryoutAttemptsCompleted: tryoutCount + packageCount,
   });
 
   return { xp, level: computeLevel(xp), ...xpIntoCurrentLevel(xp) };

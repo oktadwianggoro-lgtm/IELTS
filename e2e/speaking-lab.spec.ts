@@ -121,6 +121,7 @@ test.describe("Speaking Lab", () => {
     const firstCheckbox = page.getByRole("checkbox").first();
     await firstCheckbox.click();
     await expect(firstCheckbox).toHaveAttribute("data-checked", "");
+    await expect(page.getByText("Penilaian tersimpan")).toBeVisible();
 
     await page.reload();
     await expect(page.getByText("Self-Assessment", { exact: true })).toBeVisible();

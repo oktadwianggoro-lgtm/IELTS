@@ -9,6 +9,7 @@ const PUBLIC_PATHS = [
   "/forgot-password",
   "/reset-password",
   "/info-ielts",
+  "/skor-ielts",
   "/privasi",
   "/sitemap.xml",
   "/robots.txt",

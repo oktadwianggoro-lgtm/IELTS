@@ -23,12 +23,19 @@ test.afterAll(async () => {
 
 async function answerAllQuestions(page: import("@playwright/test").Page) {
   const main = page.locator("main");
+  // Soal matching dengan opsi bersama memakai dropdown.
+  for (const sel of await main.locator("select").all()) await sel.selectOption({ index: 1 });
   for (const inp of await main.locator('input:not([type="radio"])').all()) {
     await inp.fill("test answer");
   }
   for (const group of await main.locator('[role="radiogroup"]').all()) {
     await group.locator('[role="radio"]').first().click();
   }
+}
+
+async function submit(page: import("@playwright/test").Page) {
+  await page.getByRole("button", { name: "Selesai & Submit" }).first().click();
+  await page.getByRole("button", { name: "Ya, kirim" }).click();
 }
 
 test.describe("Tryout", () => {
@@ -82,7 +89,7 @@ test.describe("Tryout", () => {
     await expect(page.getByText("terjawab")).toBeVisible({ timeout: 10_000 });
 
     await answerAllQuestions(page);
-    await page.getByRole("button", { name: "Selesai & Submit" }).click();
+    await submit(page);
     await expect(page.getByText("Hasil", { exact: true })).toBeVisible({ timeout: 10_000 });
     await expect(page.getByText("Raw score", { exact: true })).toBeVisible();
     await expect(page.getByText("Akurasi per Tipe Soal")).toBeVisible();
@@ -134,7 +141,7 @@ test.describe("Tryout", () => {
     await page.getByRole("button", { name: "Mulai Tryout" }).click();
     await expect(page.getByText("terjawab")).toBeVisible({ timeout: 10_000 });
     await answerAllQuestions(page);
-    await page.getByRole("button", { name: "Selesai & Submit" }).click();
+    await submit(page);
     await expect(page.getByText("Hasil", { exact: true })).toBeVisible({ timeout: 10_000 });
 
     await page.getByRole("button", { name: "Coba Lagi" }).click();

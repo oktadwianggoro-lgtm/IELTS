@@ -21,6 +21,11 @@ export function SidebarNav({ showAdmin = false }: { showAdmin?: boolean }) {
       <nav className="flex-1 space-y-5 overflow-y-auto px-3 py-5" aria-label={tr("Navigasi utama", "Main navigation")}>
         {navGroups.map((group) => (
           <div key={group.key}>
+            {group.label ? (
+              <p className="text-muted-foreground mb-1 px-3 text-xs font-semibold">
+                {t.nav[group.label]}
+              </p>
+            ) : null}
             <ul className="space-y-1">
               {group.items.map((item) => {
                 const active = pathname === item.href || pathname.startsWith(`${item.href}/`);
