@@ -1576,3 +1576,53 @@ identik. Tidak ada login, API, atau koneksi database; sinkronisasi diganti cadan
 React Native/Flutter/Compose (menulis ulang semua UI & logika); Unity (berat, tanpa kebutuhan 3D).
 **Konsekuensi.** Progres Android dan web tidak tersinkron. Konten Android diperbarui dengan
 `npm run content` + build APK baru. Detail: `aplikasi-android/ANDROID_ARCHITECTURE.md`.
+
+### D-050: Satu paket tryout = satu berkas JSON
+
+- **Keputusan:** Setiap paket ditulis di `content/paket/paket-NN.json`.
+  `expandPack()` (`lib/content/expand-pack.ts`) mengubahnya menjadi bacaan, audio,
+  soal, dan `MockTest` biasa; `TestPackage` mengikat keempat skill. Penilai, timer,
+  dan Buku Kesalahan yang lama dipakai apa adanya.
+- **Kenapa:** satu paket bisa ditulis, diperiksa, dan diperbaiki sebagai satu
+  kesatuan. Berkas itu juga dipakai skrip konten Android, jadi isinya selalu sama.
+- **Konsekuensi:** bacaan dan audio paket berada di tabel yang sama dengan Lab.
+  Halaman Lab harus menyaringnya; ada tes browser untuk itu.
+
+### D-051: Mode Ujian dan Latihan dipisah di tingkat percobaan
+
+- **Keputusan:** `Attempt.mode` bernilai `EXAM` atau `PRACTICE`. Latihan tidak
+  berwaktu, boleh memeriksa per soal, dan tidak menghasilkan band.
+- **Kenapa:** band dari pengerjaan yang kuncinya sudah terlihat akan menyesatkan.
+  Kunci tidak dikirim ke browser selama mode Ujian berjalan.
+
+### D-052: Writing dan Speaking dinilai sendiri, bukan otomatis
+
+- **Keputusan:** siswa memilih tingkat untuk empat kriteria resmi sambil melihat
+  penjelasan dan contoh jawaban. Band dihitung dari pilihan itu dan selalu diberi
+  label penilaian diri.
+- **Ditolak:** skor dari jumlah kata atau aturan sederhana, karena terlihat seperti
+  penilaian padahal bukan.
+
+### D-053: Audio paket memakai suara Windows
+
+- **Keputusan:** audio dibuat luring dengan suara Windows (David dan Zira) lalu
+  disimpan sebagai MP3. Pembicara lain dibedakan lewat nada.
+- **Batasan:** kedua suara beraksen Amerika dan terdengar sintetis. Aksen Inggris
+  dan Australia belum ada. Mengganti suara cukup dengan membuat ulang audio lewat
+  `scripts/content/generate-pack-audio.ts`; naskahnya tidak berubah.
+
+### D-054: Penyimpanan penilaian mengirim nilai terbaru saja
+
+- **Masalah:** setiap pilihan memicu satu server action. Next.js menjalankannya
+  berurutan, sehingga pilihan terakhir hilang bila halaman segera ditutup.
+- **Keputusan:** `useLatestSaver` mengirim satu permintaan sekaligus dengan nilai
+  terbaru, dan halaman menampilkan "Penilaian tersimpan". Dipakai di tryout, Writing
+  Lab, dan Speaking Lab.
+
+### D-055: Service worker tidak boleh menyimpan halaman yang mengalihkan
+
+- **Masalah:** `/register` ada di daftar simpan `public/sw.js`. Sejak D-048 halaman
+  itu mengalihkan ke `/dashboard` lalu `/api/tamu`, sehingga pemasangan service
+  worker membuat akun tamu dan bisa menimpa login staf yang sedang berjalan.
+- **Keputusan:** hanya `/`, `/info-ielts`, `/privasi`, dan `/offline` yang disimpan.
+  Tes browser memastikan pemasangannya tidak membuat sesi.

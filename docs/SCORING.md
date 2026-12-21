@@ -60,9 +60,8 @@ ini atau dari kode `lib/scoring/`.
 - Writing dan Speaking **tidak punya raw score** sama sekali (dinilai langsung
   lewat kriteria/rubrik oleh examiner resmi, bukan dihitung dari jumlah benar) —
   `rawToBand()` hanya berlaku untuk `section: LISTENING | READING`. Di aplikasi
-  ini, Writing/Speaking Lab (Fase 9/10) memakai self-assessment checklist, bukan
-  skor numerik otomatis (lihat D-035, D-037) — jadi tidak ada "raw-to-band" untuk
-  dikonversi untuk kedua skill ini.
+  ini, Lab memakai daftar periksa, sedangkan paket tryout memakai penilaian diri
+  per kriteria (§4.2). Keduanya bukan hasil konversi jumlah benar.
 
 ## 3. Overall band (rata-rata 4 skill)
 
@@ -101,7 +100,9 @@ tidak terpengaruh floating-point error pada nilai seperti 0.25.
 | 7, 7, 7, 7              | 7.0       | 7.0         | trivial          |
 | 0, 0, 0, 0 / 9, 9, 9, 9 | 0 / 9     | 0 / 9       | batas bawah/atas |
 
-## 4. Hasil Tryout (Attempt)
+## 4. Hasil Tryout
+
+### 4.1 Listening dan Reading
 
 Satu `Attempt` (lihat `docs/ARCHITECTURE.md` §16) menghasilkan, saat submit
 (manual atau auto-submit):
@@ -117,15 +118,37 @@ Satu `Attempt` (lihat `docs/ARCHITECTURE.md` §16) menghasilkan, saat submit
 - `weakTopics` — topik (dari `Question.topics`) dengan proporsi salah tertinggi di
   attempt ini, dipakai untuk rekomendasi lesson.
 
-Karena setiap `MockTest` yang di-seed di fase ini hanya mencakup **satu skill**
-(LISTENING atau READING — lihat D-038), `Attempt` saat ini TIDAK menghasilkan
-overall band 4-skill secara otomatis; `calculateOverallBand()` tersedia dan diuji
-penuh untuk dipakai begitu alur full mock test 4-skill dibangun (di luar cakupan
-fase ini, lihat D-038).
+Mode Latihan tidak menghasilkan band, karena kunci boleh dibuka saat mengerjakan.
 
-## 5. Keterbatasan fase ini (ringkasan)
+### 4.2 Writing dan Speaking: penilaian diri
 
-- Tidak ada "Full Mock Test" 4-skill gabungan — hanya sectional/mini-mock
-  Listening dan Reading. Lihat D-038.
-- `BandConversionTable` diisi lewat `prisma/seed.ts`, bukan lewat UI admin
-  penuh — "test builder" admin ada di cakupan Fase 13.
+`lib/scoring/self-assessment.ts`. Siswa memilih tingkat untuk empat kriteria:
+
+- **Writing**: Task Achievement atau Task Response, Coherence and Cohesion, Lexical
+  Resource, Grammatical Range and Accuracy. Band tiap tugas adalah rata-rata
+  kriterianya, dan Task 2 berbobot dua kali Task 1.
+- **Speaking**: Fluency and Coherence, Lexical Resource, Grammatical Range and
+  Accuracy, Pronunciation, dirata-rata.
+
+Belum semua kriteria diisi berarti belum ada band. Hasilnya tidak pernah disebut
+skor otomatis atau resmi.
+
+### 4.3 Jenis angka di aplikasi
+
+| Angka | Asal | Boleh dianggap band? |
+| --- | --- | --- |
+| Band Listening/Reading | 40 soal dalam mode Ujian, lewat tabel | Perkiraan |
+| Band Writing/Speaking | Penilaian diri | Perkiraan kasar |
+| Overall | Rata-rata empat band di atas | Perkiraan |
+| Ketepatan (%) | Jawaban benar di pelajaran, Lab, dan latihan | Tidak |
+| Level dan XP | Banyaknya latihan | Tidak |
+
+## 5. Keterbatasan
+
+- Tabel jumlah benar dicocokkan ulang pada Desember 2026 dengan rata-rata di
+  ielts.org. Satu perbedaan tersisa: General Training Reading band 7 dimulai dari
+  34 benar. Halaman IDP di §2.2 menolak akses otomatis saat itu, jadi belum dicek
+  ulang.
+- Tingkat kesulitan paket ditentukan penyusun, bukan dari uji statistik peserta.
+- Penilaian diri cenderung terlalu tinggi atau rendah. Untuk keputusan penting,
+  minta penilaian guru atau ikuti tes resmi.

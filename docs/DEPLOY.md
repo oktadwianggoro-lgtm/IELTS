@@ -99,8 +99,9 @@ tied to a specific thing elsewhere in the app that breaks without them
 
 ## 5. Verify end to end
 
-Visit `https://YOUR_DOMAIN`, register an account, and confirm sign-in/
-sign-out works (this is the flow D-036/D-042/D-044 spent the most effort
+Visit `https://YOUR_DOMAIN/dashboard` (a guest account is created
+automatically), then sign in at `/login` as the seeded admin and confirm
+sign-in/sign-out works (this is the flow D-036/D-042/D-044 spent the most effort
 getting right — worth checking for real on the actual deployment target,
 not just trusting local E2E results).
 
@@ -115,6 +116,17 @@ docker compose -f docker-compose.prod.yml up -d --build
 Rebuilds the image and recreates the `app` container; `postgres` and its
 data volume are untouched. Migrations run automatically on the new
 container's first start, same as initial setup.
+
+### Upgrading to the 30-pack release (December 2026)
+
+- The migration `20261221100233_paket_tryout` only adds a column and two tables.
+  Take a `pg_dump` first anyway.
+- Import the packs after the new container starts, otherwise `/tryout` has no
+  packs: run `npm run content:import:publish` inside the `app` container.
+- The repository and image grow by about 100 MB of audio.
+- Speaking uploads need up to 16 MB. `next.config.ts` and
+  `deploy/nginx.conf.example` already allow it; if your live Nginx file is older,
+  check that it has `client_max_body_size 16m;`.
 
 ## Backups
 

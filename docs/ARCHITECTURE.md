@@ -118,6 +118,8 @@ mengikuti otomatis karena tidak ada warna yang di-hardcode di komponen.
 
 ## 5. Navigasi dan "honest empty state"
 
+> Catatan sejarah Fase 0. Semua menu kini punya halaman nyata; lihat §22.
+
 `lib/nav-config.ts` adalah satu sumber data untuk 16 menu pada Master Prompt §5
 (dikurangi menu admin, yang menyusul di Fase 13). Setiap item punya `plannedPhase`
 opsional yang dirender di halaman stub. Hanya **Beranda** yang punya halaman nyata
@@ -552,9 +554,9 @@ mode ujian). Model baru: `BandConversionTable`, `TestBlueprint`/
   MockTestSection adalah `Question` yang sama persis dengan yang dipakai
   Listening/Reading Lab (lewat `listeningPassageId`/`readingPassageId`
   yang sudah ada) — tidak ada passage/soal baru dibuat untuk Tryout.
-- **Satu skill per MockTest** (lihat D-038) — setiap mock test yang
-  di-seed hanya LISTENING atau READING, tidak ada full 4-skill mock dalam
-  satu attempt bertimer tunggal.
+- **Satu skill per MockTest** (lihat D-038) — setiap mock test hanya
+  LISTENING atau READING. Paket empat skill mengikat dua MockTest dengan
+  Writing dan Speaking lewat `TestPackage` (§22).
 - **Scoring terdokumentasi penuh** (`docs/SCORING.md`,
   `lib/scoring/overall-band.ts`, `lib/scoring/raw-to-band.ts`) — tidak ada
   angka konversi yang di-hardcode; `rawToBand()` selalu membaca
@@ -775,9 +777,34 @@ Lihat `README.md` untuk perintah lengkap. Ringkas:
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
+npm run dev        # http://localhost:3200
 npm run lint
 npm run typecheck
 npm run test        # Vitest unit test
 npm run test:e2e     # Playwright (otomatis build + start di port 3100)
 ```
+
+## 22. Paket tryout, skor, dan mode latihan (Desember 2026)
+
+```
+content/paket/paket-NN.json
+  │ lib/content/pack-schema.ts   memeriksa bentuk
+  │ lib/content/expand-pack.ts   mengubah ke soal, bacaan, audio, MockTest
+  ├─ scripts/content/import.ts → PostgreSQL (TestPackage + dua MockTest)
+  └─ aplikasi-android/scripts/build-content.mjs → JSON di dalam APK
+```
+
+- **Halaman**: `/tryout` (katalog), `/tryout/paket/[code]` (isi paket), dan di
+  bawahnya `writing` serta `speaking`. Listening dan Reading memakai
+  `AttemptRunner` di `/tryout/[mockTestCode]`.
+- **Data**: `package_attempts` menyimpan tulisan, rekaman, dan penilaian diri;
+  `attempts.mode` membedakan Ujian dan Latihan.
+- **Kunci jawaban** hanya dikirim setelah selesai, atau per soal di mode Latihan.
+- **Skor**: `lib/scoring/` berisi penilaian diri, deskripsi band, dan contoh
+  jawaban. Dipakai bersama oleh web dan Android.
+- **Latihan Harian**: `lib/practice/modes.ts` mendefinisikan 11 mode, dipilih lewat
+  `?fokus=`.
+- **Alat pemeriksa**: `scripts/content/check-packs.ts` (struktur, bukti jawaban,
+  sebaran kunci, duplikasi) dan `compare-blind.ts` (uji tanpa melihat kunci).
+- **Menu**: `lib/nav-config.ts` mengelompokkan menu; panel bawah di HP memuat
+  empat menu utama dan "Lainnya".

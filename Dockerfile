@@ -39,6 +39,9 @@ COPY --from=builder /app/node_modules/.prisma ./node_modules/.prisma
 # Next's bundler), so its own raw source imports — lib/auth/password.ts,
 # lib/gamification/catalog.ts — must exist as files here too.
 COPY --from=builder /app/lib ./lib
+# Materials and their importer: `npm run content:import:publish` (docs/DEPLOY.md).
+COPY --from=builder /app/content ./content
+COPY --from=builder /app/scripts/content ./scripts/content
 COPY --from=builder /app/tsconfig.json ./tsconfig.json
 COPY docker-entrypoint.sh ./docker-entrypoint.sh
 RUN chmod +x ./docker-entrypoint.sh \

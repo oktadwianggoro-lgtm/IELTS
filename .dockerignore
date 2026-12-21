@@ -24,3 +24,7 @@
 .git
 .claude/
 docker-compose.dev.yml
+
+# The Android app has its own build, and .local holds this machine's database.
+/aplikasi-android/
+/.local/

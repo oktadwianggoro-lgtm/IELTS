@@ -2,6 +2,50 @@
 
 Semua perubahan penting pada Success IELTS dicatat di sini, per fase pengembangan.
 
+## Desember 2026: 30 paket tryout, penjelasan skor, dan Android 1.1.0
+
+### Ditambahkan
+
+- **30 paket tryout Academic** empat skill (`/tryout`), dari Foundation sampai
+  Expert: 2.400 soal Listening dan Reading, 120 audio, 60 tugas Writing, dan 30
+  set Speaking. Tidak ada soal yang diambil dari Lab.
+- **Mode Ujian dan Latihan** untuk setiap skill di paket.
+- **Ujian Writing dan Speaking** dengan timer, rekaman, contoh jawaban, dan
+  penilaian diri per kriteria.
+- **Halaman Skor IELTS** (`/skor-ielts`): arti band 0–9, tabel jumlah benar,
+  kriteria, contoh jawaban Band 5–9, dan kalkulator.
+- **11 mode Latihan Harian**, antara lain kuis cepat, lawan waktu, parafrase, dan
+  koreksi kesalahan.
+- **318 soal baru** di pelajaran (751 menjadi 1.069).
+- **Android 1.1.0**: 30 paket, halaman skor, dan mode latihan yang sama, tetap
+  tanpa internet. Cadangan dari versi 1.0.0 tetap bisa dipulihkan. Ukuran APK
+  naik dari 12 MB menjadi 112 MB karena audio paket.
+
+### Diubah
+
+- Menu dikelompokkan menjadi Belajar, Latihan, Tryout, dan Kemajuan Saya.
+- Beranda menampilkan perkiraan band, ketepatan per skill, dan langkah berikutnya
+  dari data sebenarnya.
+- Papan peringkat selalu menampilkan posisi Anda, juga di luar sepuluh besar.
+- Kontras warna mode gelap dan aplikasi Android diperbaiki.
+
+### Diperbaiki
+
+- 890 soal lama diperiksa ulang: 3 kunci salah, 63 soal ambigu, dan 9 pembahasan
+  yang kurang. Lihat `docs/AUDIT-MATERI.md`.
+- Jawaban terakhir di tryout hilang bila langsung dikirim.
+- Kirim ganda dan pengerjaan ulang menggandakan XP.
+- Rekaman Speaking di atas 1 MB ditolak server.
+- Halaman ujian melebar melewati layar sehingga timer tidak terlihat.
+- Login admin atau guru kadang tertimpa akun tamu yang dibuat service worker.
+- Centang penilaian diri di Writing Lab dan Speaking Lab kadang tidak tersimpan.
+- Service worker tidak terpasang bila halaman selesai dimuat terlalu cepat.
+
+### Database
+
+- Migrasi `20261221100233_paket_tryout` hanya menambah: kolom `attempts.mode`,
+  tabel `test_packages` dan `package_attempts`. Data lama tidak berubah.
+
 ## Belum dirilis — Aplikasi Android "Okta Goes to Oxford"
 
 ### Ditambahkan
